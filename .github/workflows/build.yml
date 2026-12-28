@@ -1,0 +1,20 @@
+name: Verificare manual
+on:
+  pull_request:
+  push:
+    branches: ["20.0"]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Fără note interne în articole
+        run: "! grep -rnE '^(de_confirmat|surse|stare|verificat_pacioli):' content"
+      - run: sphinx-build -c . -W --keep-going -n -b html content _build/html
