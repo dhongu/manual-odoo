@@ -14,6 +14,7 @@ myst_heading_anchors = 3
 
 html_theme = "furo"
 html_title = "Manual Odoo 20"
+html_baseurl = "https://dhongu.github.io/manual-odoo/20.0/"
 html_static_path = ["static"]
 html_css_files = ["terrabit.css"]
 templates_path = ["templates"]
