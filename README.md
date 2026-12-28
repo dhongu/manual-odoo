@@ -4,6 +4,8 @@ Manualele Terrabit Solutions pentru Odoo, în limba română. Fiecare versiune O
 
 Repo-ul este în lucru: conține primele articole din capitolul Casierie.
 
+Site-ul: <https://dhongu.github.io/manual-odoo/20.0/>. Se actualizează automat după fiecare merge în `20.0`.
+
 ## Cum corectați un articol
 
 1. Deschideți articolul din `content/` și modificați textul (Markdown).
