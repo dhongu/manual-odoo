@@ -1,0 +1,247 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Tabloul Casă și bancă și alertele de trezorerie"
+msgstr "The Cash and Bank dashboard and the treasury alerts"
+
+msgid "Tabloul **Casă și bancă** afișează pe un singur ecran soldul fiecărei case și al fiecărui cont bancar. Odoo creează în plus două alerte zilnice pentru responsabilul de trezorerie."
+msgstr "The **Cash and Bank** dashboard shows the balance of every cash desk and every bank account on a single screen. Odoo also creates two daily alerts for the treasury responsible."
+
+msgid "Tabloul doar citește contabilitatea, deci nu creează și nu modifică note contabile."
+msgstr "The dashboard only reads the accounting data, so it does not create or change journal entries."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Verificați că aveți cel puțin dreptul de citire în aplicația **Contabilitate**. Fără acest drept, Odoo nu afișează meniul **Casă și bancă**."
+msgstr "Make sure that you have at least the read access right in the **Accounting** app. Without this right, Odoo does not show the **Cash and Bank** menu."
+
+msgid "Verificați că fiecare jurnal de casă și de bancă are un cont implicit, deoarece tabloul afișează doar aceste jurnale."
+msgstr "Make sure that each cash and bank journal has a default account, because the dashboard shows only these journals."
+
+msgid "1. Configurați alertele"
+msgstr "1\\. Set up the alerts"
+
+msgid "În aplicația **Contabilitate**, deschideți meniul **Configurare → Setări** și găsiți secțiunea **Casierie și bancă (RO)**."
+msgstr "In the **Accounting** app, open the menu **Configuration → Settings** and find the section **Cash and Bank (RO)**."
+
+msgid "În grupul **Alertă tranzacții nereconciliate**, introduceți numărul de zile. Valoarea implicită este 7, iar valoarea 0 oprește alerta."
+msgstr "In the group **Unreconciled Transactions Alert**, enter the number of days. The default value is 7, and the value 0 stops the alert."
+
+msgid "Selectați utilizatorul în câmpul **Responsabil trezorerie** și salvați."
+msgstr "Select the user in the **Treasury Responsible** field and save."
+
+msgid "**Atenție:** dacă nu selectați responsabilul, Odoo nu creează nicio alertă."
+msgstr "**Warning:** if you do not select the responsible user, Odoo does not create any alert."
+
+msgid "![Secțiunea Casierie și bancă (RO) din setări, cu numărul de zile, responsabilul de trezorerie și plafoanele](images/cb_01_setari.png)"
+msgstr "![The Cash and Bank (RO) section in the settings, with the number of days, the treasury responsible and the limits](images/cb_01_setari.png)"
+
+msgid "Secțiunea Casierie și bancă (RO) din setări, cu numărul de zile, responsabilul de trezorerie și plafoanele"
+msgstr "The Cash and Bank (RO) section in the settings, with the number of days, the treasury responsible and the limits"
+
+msgid "2. Citiți alertele"
+msgstr "2\\. Read the alerts"
+
+msgid "Odoo verifică zilnic jurnalele și creează o activitate pentru responsabilul de trezorerie:"
+msgstr "Odoo checks the journals every day and creates an activity for the treasury responsible:"
+
+msgid "Jurnal"
+msgstr "Journal"
+
+msgid "Când apare alerta"
+msgstr "When the alert appears"
+
+msgid "Ce conține"
+msgstr "What it contains"
+
+msgid "de bancă"
+msgstr "bank"
+
+msgid "există tranzacții din extras nereconciliate, mai vechi decât numărul de zile setat"
+msgstr "there are unreconciled statement transactions older than the number of days in the settings"
+
+msgid "numărul tranzacțiilor și suma lor"
+msgstr "the number of transactions and their amount"
+
+msgid "de casă"
+msgstr "cash"
+
+msgid "soldul casei depășește 50.000 lei"
+msgstr "the cash balance exceeds RON 50,000"
+
+msgid "soldul și obligația de a depune excedentul la bancă"
+msgstr "the balance and the obligation to deposit the excess at the bank"
+
+msgid "Găsiți activitatea pe formularul jurnalului, în lista de activități a responsabilului și pe tabloul de bord al aplicației **Contabilitate**."
+msgstr "You find the activity on the journal form, in the activity list of the responsible user and on the dashboard of the **Accounting** app."
+
+msgid "Odoo actualizează zilnic aceeași activitate și nu creează una nouă. După ce reconciliați tranzacțiile, Odoo marchează activitatea ca efectuată."
+msgstr "Odoo updates the same activity every day and does not create a new one. After you reconcile the transactions, Odoo marks the activity as done."
+
+msgid "Alerta de sold este informativă, deci Odoo nu blochează încasările în numerar peste plafonul casei."
+msgstr "The balance alert is for information, so Odoo does not block cash receipts above the cash balance limit."
+
+msgid "![Activitatea de alertă de pe un jurnal de bancă, cu numărul și suma tranzacțiilor nereconciliate](images/cb_06_activitate_jurnal.png)"
+msgstr "![The alert activity on a bank journal, with the number and the amount of the unreconciled transactions](images/cb_06_activitate_jurnal.png)"
+
+msgid "Activitatea de alertă de pe un jurnal de bancă, cu numărul și suma tranzacțiilor nereconciliate"
+msgstr "The alert activity on a bank journal, with the number and the amount of the unreconciled transactions"
+
+msgid "3. Deschideți tabloul"
+msgstr "3\\. Open the dashboard"
+
+msgid "În aplicația **Contabilitate**, deschideți meniul **Contabilitate → Casă și bancă**."
+msgstr "In the **Accounting** app, open the menu **Accounting → Cash and Bank**."
+
+msgid "Odoo afișează două secțiuni, **Casierii** și **Conturi bancare**, cu câte un card pentru fiecare jurnal."
+msgstr "Odoo shows two sections, **Cash Registers** and **Bank Accounts**, with one card for each journal."
+
+msgid "Selectați perioada cu butoanele **Azi**, **Săptămâna aceasta**, **Luna aceasta** sau **Anul acesta**. Perioada implicită este luna curentă."
+msgstr "Select the period with the buttons **Today**, **This Week**, **This Month** or **This Year**. The default period is the current month."
+
+msgid "![Tabloul Casă și bancă, cu o casierie peste plafon și un cont bancar cu tranzacții nereconciliate](images/cb_07_tablou_casa_banca.png)"
+msgstr "![The Cash and Bank dashboard, with a cash desk above the limit and a bank account with unreconciled transactions](images/cb_07_tablou_casa_banca.png)"
+
+msgid "Tabloul Casă și bancă, cu o casierie peste plafon și un cont bancar cu tranzacții nereconciliate"
+msgstr "The Cash and Bank dashboard, with a cash desk above the limit and a bank account with unreconciled transactions"
+
+msgid "4. Citiți un card"
+msgstr "4\\. Read a card"
+
+msgid "Element"
+msgstr "Element"
+
+msgid "Ce arată"
+msgstr "What it shows"
+
+msgid "Soldul, cu cifre mari"
+msgstr "The balance, in large figures"
+
+msgid "soldul contabil al contului la data de azi, din notele contabile confirmate"
+msgstr "the accounting balance of the account today, from the posted journal entries"
+
+msgid "**Încasări** și **Plăți**"
+msgstr "**Receipts** and **Payments**"
+
+msgid "totalul intrărilor și al ieșirilor din perioada selectată"
+msgstr "the total money in and money out for the selected period"
+
+msgid "Graficul din dreapta sus"
+msgstr "The chart in the top right corner"
+
+msgid "soldul de la sfârșitul fiecăreia dintre ultimele 30 de zile"
+msgstr "the balance at the end of each of the last 30 days"
+
+msgid "Soldul în valută"
+msgstr "The balance in foreign currency"
+
+msgid "la conturile în valută, soldul în moneda contului"
+msgstr "for accounts in foreign currency, the balance in the currency of the account"
+
+msgid "Bara plafonului, la casierii"
+msgstr "The limit bar, for cash desks"
+
+msgid "verde sub plafonul casei, roșie peste plafon, cu mesajul „Peste plafonul de casă de”"
+msgstr "green below the cash limit, red above the limit, with the message “Over the cash limit of”"
+
+msgid "**Nereconciliate**, la conturi bancare"
+msgstr "**Unreconciled**, for bank accounts"
+
+msgid "numărul tranzacțiilor nereconciliate și, în paranteză, câte sunt întârziate"
+msgstr "the number of unreconciled transactions and, in brackets, how many are overdue"
+
+msgid "Perioada selectată schimbă doar **Încasări** și **Plăți**. Soldul rămâne cel de la data curentă."
+msgstr "The selected period changes only **Receipts** and **Payments**. The balance always shows the current date."
+
+msgid "5. Verificați soldurile"
+msgstr "5\\. Check the balances"
+
+msgid "Verificați că soldul fiecărei casierii este egal cu soldul contului ei din balanță, la aceeași dată."
+msgstr "Make sure that the balance of each cash desk is equal to the balance of its account in the trial balance, on the same date."
+
+msgid "Dacă o casierie are bara roșie, depuneți excedentul la bancă în două zile lucrătoare."
+msgstr "If a cash desk has a red bar, deposit the excess at the bank within two working days."
+
+msgid "Sumele pentru salarii și alte plăți către persoane fizice pot depăși plafonul timp de trei zile lucrătoare."
+msgstr "Amounts for salaries and other payments to private individuals can exceed the limit for three working days."
+
+msgid "Dacă un cont bancar are tranzacții întârziate, reconciliați tranzacțiile."
+msgstr "If a bank account has overdue transactions, reconcile the transactions."
+
+msgid "Tabloul afișează soldul contabil, nu soldul din extrasul băncii. O diferență între cele două arată tranzacții nereconciliate sau operațiuni neînregistrate."
+msgstr "The dashboard shows the accounting balance, not the balance on the bank statement. A difference between the two shows unreconciled transactions or operations that are not recorded."
+
+msgid "6. Deschideți detaliile"
+msgstr "6\\. Open the details"
+
+msgid "Apăsați **Mișcări** pe card pentru a deschide notele contabile confirmate ale contului, din perioada selectată."
+msgstr "Click **Movements** on the card to open the posted journal entries of the account for the selected period."
+
+msgid "Apăsați **Reconciliază** pe cardul unui cont bancar pentru a deschide reconcilierea bancară a jurnalului."
+msgstr "Click **Reconcile** on the card of a bank account to open the bank reconciliation of the journal."
+
+msgid "Butonul **Reconciliază** apare doar la conturile bancare care au tranzacții nereconciliate."
+msgstr "The **Reconcile** button appears only for bank accounts that have unreconciled transactions."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Ce vedeți"
+msgstr "What you see"
+
+msgid "Cauza"
+msgstr "Cause"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "O plată în numerar confirmată lipsește de pe tablou"
+msgstr "A confirmed cash payment is missing from the dashboard"
+
+msgid "Tabloul arată contul casei, iar plata nu este încă înregistrată în registrul de casă"
+msgstr "The dashboard shows the cash account, and the payment is not yet recorded in the cash register"
+
+msgid "Înregistrați operațiunea în registrul de casă și reconciliați-o cu plata"
+msgstr "Record the operation in the cash register and reconcile it with the payment"
+
+msgid "Un jurnal lipsește de pe tablou"
+msgstr "A journal is missing from the dashboard"
+
+msgid "Jurnalul nu are cont implicit sau aparține altei companii"
+msgstr "The journal has no default account or belongs to another company"
+
+msgid "Selectați contul implicit pe jurnal sau selectați compania"
+msgstr "Select the default account on the journal or select the company"
+
+msgid "Alerta de sold apare, dar casa pare mică"
+msgstr "The balance alert appears, but the cash amount seems small"
+
+msgid "Operațiuni de casă sunt neconfirmate sau au data greșită"
+msgstr "Some cash operations are not confirmed or have the wrong date"
+
+msgid "Verificați soldul în raportul **Registru de casă**"
+msgstr "Check the balance in the **Cash Register** report"
+
+msgid "Odoo nu creează alerte"
+msgstr "Odoo does not create alerts"
+
+msgid "Lipsește responsabilul de trezorerie sau numărul de zile este 0"
+msgstr "The treasury responsible is missing or the number of days is 0"
+
+msgid "Completați setările din pasul 1"
+msgstr "Fill in the settings from step 1"
+

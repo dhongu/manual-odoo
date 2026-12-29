@@ -1,0 +1,355 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Registrul de casă"
+msgstr "Cash register"
+
+msgid "În **Registrul de casă** înregistrați și urmăriți mișcările zilnice de numerar ale companiei: încasările de la clienți, plățile către furnizori și transferurile de numerar cu banca."
+msgstr "In the **Cash Register** you record and follow the daily cash movements of the company: receipts from customers, payments to vendors and cash transfers with the bank."
+
+msgid "Companiile care au încasări sau plăți în numerar întocmesc zilnic registrul de casă. Fiecare registru acoperă o zi de lucru și cuprinde soldul inițial, lista mișcărilor și soldul final. Deoarece păstrează urma fiecărei încasări și plăți, vă ajută să găsiți diferențele de casă înainte de închiderea perioadei contabile."
+msgstr "In Romania, companies that receive or pay cash must prepare a cash register every day. Each register covers one working day and contains the starting balance, the list of movements and the final balance. Because it keeps a trace of every receipt and payment, it helps you find cash differences before you close the accounting period."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Verificați că aveți dreptul de acces **Administrator** în aplicația **Contabilitate**. Fără acest drept, Odoo nu afișează meniul din pasul 1."
+msgstr "Make sure that you have the **Administrator** access right in the **Accounting** app. Without this right, Odoo does not show the menu from step 1."
+
+msgid "Verificați că există un jurnal de tip **Numerar** pentru casă."
+msgstr "Make sure that there is a journal of type **Cash** for the cash desk."
+
+msgid "Dacă firma are mai multe case, de exemplu la sediu și la un punct de lucru, creați câte un jurnal de tip **Numerar** pentru fiecare."
+msgstr "If the company has several cash desks, for example at the head office and at a branch, create a journal of type **Cash** for each one."
+
+msgid "Selectați pe fiecare jurnal un cont de numerar propriu, deoarece soldurile a două jurnale cu același cont se amestecă."
+msgstr "Select a separate cash account on each journal, because the balances of two journals with the same account are mixed."
+
+msgid "Dacă jurnalul are câmpul **Punct de lucru**, completați-l cu punctul de lucru al casei."
+msgstr "If the journal has the **Operating Unit** field, fill it in with the operating unit of the cash desk."
+
+msgid "1. Deschideți lista registrelor de casă"
+msgstr "1\\. Open the list of cash registers"
+
+msgid "În aplicația **Contabilitate**, deschideți meniul **Contabilitate → Registrul de casă**."
+msgstr "In the **Accounting** app, open the menu **Accounting → Cash Register**."
+
+msgid "![Meniul Contabilitate, cu opțiunea Registrul de casă](images/zi_16_meniu_registru.png)"
+msgstr "![The Accounting menu, with the Cash Register option](images/zi_16_meniu_registru.png)"
+
+msgid "Meniul Contabilitate, cu opțiunea Registrul de casă"
+msgstr "The Accounting menu, with the Cash Register option"
+
+msgid "Puteți deschide lista și din tabloul de bord, cu un clic pe cardul casei."
+msgstr "You can also open the list from the dashboard, with a click on the card of the cash desk."
+
+msgid "Odoo afișează lista registrelor, cu un rând pentru fiecare casă și zi. Coloana **Stare** arată dacă ziua este **Deschisă** sau **Închisă**."
+msgstr "Odoo shows the list of registers, with one row for each cash desk and day. The **State** column shows if the day is **Open** or **Closed**."
+
+msgid "![Lista registrelor de casă, cu soldul inițial, soldul final și starea fiecărei zile](images/zi_02_lista_registre.png)"
+msgstr "![The list of cash registers, with the starting balance, the final balance and the state of each day](images/zi_02_lista_registre.png)"
+
+msgid "Lista registrelor de casă, cu soldul inițial, soldul final și starea fiecărei zile"
+msgstr "The list of cash registers, with the starting balance, the final balance and the state of each day"
+
+msgid "2. Deschideți registrul zilei"
+msgstr "2\\. Open the register of the day"
+
+msgid "Registrul zilei se creează automat sau manual."
+msgstr "The register of the day is created automatically or manually."
+
+msgid "**Automat.** Când confirmați o încasare sau o plată în numerar din meniul **Clienți** sau **Furnizori**, Odoo creează registrul pentru casa și data plății, dacă acesta nu există deja."
+msgstr "**Automatically.** When you confirm a cash receipt or a cash payment from the **Customers** or **Vendors** menu, Odoo creates the register for the cash desk and the payment date, if it does not exist yet."
+
+msgid "**Manual.** Dacă registrul zilei nu există, îl puteți crea din lista registrelor:"
+msgstr "**Manually.** If the register of the day does not exist, you can create it from the list of registers:"
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "Verificați câmpul **Data**, pe care Odoo îl completează cu data curentă."
+msgstr "Check the **Date** field, which Odoo fills in with the current date."
+
+msgid "În câmpul **Jurnal**, selectați jurnalul de tip **Numerar** al casei, apoi salvați registrul."
+msgstr "In the **Journal** field, select the journal of type **Cash** of the cash desk, then save the register."
+
+msgid "Odoo generează numărul registrului și calculează **Sold inițial**, care este egal cu soldul final al zilei precedente. Nu este nevoie să completați soldul manual."
+msgstr "Odoo generates the register number and calculates the **Starting Balance**, which is equal to the final balance of the previous day. You do not need to fill in the balance manually."
+
+msgid "Pentru aceeași casă și aceeași zi poate exista un singur registru, deci Odoo blochează salvarea celui de-al doilea."
+msgstr "Only one register can exist for the same cash desk and the same day, so Odoo does not let you save a second one."
+
+msgid "![Registrul de casă al unei zile, cu butoanele de lucru, soldurile și lista de mișcări](images/zi_03_formular_registru.png)"
+msgstr "![The cash register of a day, with the action buttons, the balances and the list of movements](images/zi_03_formular_registru.png)"
+
+msgid "Registrul de casă al unei zile, cu butoanele de lucru, soldurile și lista de mișcări"
+msgstr "The cash register of a day, with the action buttons, the balances and the list of movements"
+
+msgid "3. Înregistrați o încasare"
+msgstr "3\\. Record a receipt"
+
+msgid "Deschideți registrul zilei și apăsați **Încasare**."
+msgstr "Open the register of the day and click **Add Receipt**."
+
+msgid "Selectați **Tip document**. Pentru o încasare de la un client, selectați **Chitanță client**."
+msgstr "Select the **Cash Document Type**. For a receipt from a customer, select **Customer Receipt**."
+
+msgid "Selectați **Dispoziție de încasare** doar pentru sume care nu sunt venituri din exploatare, de exemplu un avans nefolosit."
+msgstr "Select **Cash Collection** only for amounts that are not operating income, for example an unused cash advance."
+
+msgid "Selectați clientul și completați câmpul **Valoare**."
+msgstr "Select the customer and fill in the **Amount** field."
+
+msgid "![Încasarea în ciornă, completată](images/zi_17_incasare_ciorna.png)"
+msgstr "![The draft receipt, filled in](images/zi_17_incasare_ciorna.png)"
+
+msgid "Încasarea în ciornă, completată"
+msgstr "The draft receipt, filled in"
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Odoo generează numărul documentului și trece încasarea direct în starea **Plătit**. Numărul începe cu **CH** la o chitanță de client și cu **DI** la o dispoziție de încasare."
+msgstr "Odoo generates the document number and moves the receipt directly to the **Paid** state. The number starts with **CH** for a customer receipt and with **DI** for a cash collection."
+
+msgid "![Încasarea confirmată, în starea Plătit](images/zi_18_incasare_confirmata.png)"
+msgstr "![The confirmed receipt, in the Paid state](images/zi_18_incasare_confirmata.png)"
+
+msgid "Încasarea confirmată, în starea Plătit"
+msgstr "The confirmed receipt, in the Paid state"
+
+msgid "Puteți încasa o factură și direct din factură, dacă selectați jurnalul casei în fereastra de plată."
+msgstr "You can also receive the payment directly from the invoice, if you select the journal of the cash desk in the payment window."
+
+msgid "4. Înregistrați o plată"
+msgstr "4\\. Record a payment"
+
+msgid "Deschideți registrul zilei și apăsați **Plată**."
+msgstr "Open the register of the day and click **Add Payment**."
+
+msgid "Odoo deschide formularul cu **Tip document** = **Chitanță furnizor**, iar câmpul partenerului se numește **Furnizor**."
+msgstr "Odoo opens the form with **Cash Document Type** = **Supplier Receipt**, and the partner field is named **Vendor**."
+
+msgid "Selectați furnizorul și completați câmpul **Valoare**."
+msgstr "Select the vendor and fill in the **Amount** field."
+
+msgid "![Plata în ciornă, completată](images/zi_19_plata_ciorna.png)"
+msgstr "![The draft payment, filled in](images/zi_19_plata_ciorna.png)"
+
+msgid "Plata în ciornă, completată"
+msgstr "The draft payment, filled in"
+
+msgid "Odoo generează numărul documentului și trece plata direct în starea **Plătit**. Numărul începe cu **PL** la o chitanță de furnizor și cu **DP** la o dispoziție de plată."
+msgstr "Odoo generates the document number and moves the payment directly to the **Paid** state. The number starts with **PL** for a supplier receipt and with **DP** for a payment disposal."
+
+msgid "![Plata confirmată, în starea Plătit](images/zi_20_plata_confirmata.png)"
+msgstr "![The confirmed payment, in the Paid state](images/zi_20_plata_confirmata.png)"
+
+msgid "Plata confirmată, în starea Plătit"
+msgstr "The confirmed payment, in the Paid state"
+
+msgid "5. Înregistrați un transfer de numerar cu banca"
+msgstr "5\\. Record a cash transfer with the bank"
+
+msgid "Folosiți butonul **Operație** pentru mișcările fără factură: transferul cu banca, un avans de trezorerie sau restituirea unui avans."
+msgstr "Use the **Operation** button for movements without an invoice: a transfer with the bank, a cash advance to an employee or the return of an advance."
+
+msgid "**Atenție:** Odoo nu verifică plafoanele de numerar la mișcările făcute cu **Operație**."
+msgstr "**Warning:** Odoo does not check the cash limits for movements made with **Operation**."
+
+msgid "**Atenție:** sensul operației se referă la casă, nu la bancă. Dacă selectați sensul greșit, soldul casei este greșit."
+msgstr "**Warning:** the direction of the operation refers to the cash desk, not to the bank. If you select the wrong direction, the cash balance is wrong."
+
+msgid "**Depunere**: banii intră în casă, ridicați de la bancă, de exemplu pentru mărunt sau pentru plăți curente."
+msgstr "**Cash In**: money enters the cash desk after a withdrawal from the bank, for example for change or for current payments."
+
+msgid "**Retragere**: banii ies din casă și se depun la bancă."
+msgstr "**Cash Out**: money leaves the cash desk and is deposited at the bank."
+
+msgid "Pentru a înregistra transferul:"
+msgstr "To record the transfer:"
+
+msgid "Deschideți registrul zilei și apăsați **Operație**."
+msgstr "Open the register of the day and click **Operation**."
+
+msgid "În câmpul **Operație**, selectați **Depunere** sau **Retragere**."
+msgstr "In the **Operation** field, select **Cash In** or **Cash Out**."
+
+msgid "Completați câmpurile **Suma** și **Descriere**."
+msgstr "Fill in the **Amount** and **Description** fields."
+
+msgid "Verificați câmpul **Cont**. Pentru un transfer cu banca, păstrați contul de transfer intern propus de Odoo, de regulă 581."
+msgstr "Check the **Account** field. For a transfer with the bank, keep the internal transfer account proposed by Odoo, usually 581."
+
+msgid "Pentru un avans de trezorerie sau restituirea lui, înlocuiți contul cu 542. Completați **Partener** cu titularul avansului."
+msgstr "For a cash advance to an employee or its return, replace the account with 542. Fill in **Partner** with the holder of the advance."
+
+msgid "Apăsați **Confirmare**."
+msgstr "Click **Confirm**."
+
+msgid "![Fereastra Operațiune registrul de casă, cu câmpurile Operație, Suma, Descriere, Partener și Cont](images/zi_04_wizard_operatiune.png)"
+msgstr "![The Cash Register Operation window, with the Operation, Amount, Description, Partner and Account fields](images/zi_04_wizard_operatiune.png)"
+
+msgid "Fereastra Operațiune registrul de casă, cu câmpurile Operație, Suma, Descriere, Partener și Cont"
+msgstr "The Cash Register Operation window, with the Operation, Amount, Description, Partner and Account fields"
+
+msgid "Odoo generează nota contabilă și adaugă mișcarea în registru. Nota conține doar partea de casă a transferului, deci partea de bancă se înregistrează separat, din extrasul de cont."
+msgstr "Odoo generates the journal entry and adds the movement to the register. The entry contains only the cash side of the transfer, so the bank side is recorded separately, from the bank statement."
+
+msgid "Câmpul Partener"
+msgstr "The Partner field"
+
+msgid "Câmpul **Partener** este opțional. La un transfer cu banca, el arată doar cine este asociat cu mișcarea de numerar: angajatul care a adus banii, administratorul care a depus sau a ridicat suma ori banca, dacă are o fișă de contact."
+msgstr "The **Partner** field is optional. For a transfer with the bank, it only shows who is associated with the cash movement: the employee who brought the money, the administrator who deposited or withdrew the amount, or the bank, if it has a contact record."
+
+msgid "Dacă nu este implicată o anumită persoană, lăsați câmpul necompletat. Suma și conturile din nota contabilă rămân aceleași."
+msgstr "If no specific person is involved, leave the field empty. The amount and the accounts in the journal entry stay the same."
+
+msgid "6. Verificați soldul curent"
+msgstr "6\\. Check the current balance"
+
+msgid "Deschideți registrul zilei și verificați câmpul **Sold final**, care este egal cu **Sold inițial** plus totalul mișcărilor."
+msgstr "Open the register of the day and check the **Finished Balance** field, which is equal to the **Starting Balance** plus the total of the movements."
+
+msgid "Odoo recalculează soldul după fiecare mișcare, pentru ziua respectivă și pentru zilele următoare. Dacă pagina nu afișează soldul actualizat, apăsați **Împrospătare**."
+msgstr "Odoo recalculates the balance after each movement, for that day and for the following days. If the page does not show the updated balance, click **Refresh**."
+
+msgid "Dacă o încasare sau o plată confirmată lipsește din registru, cereți contabilului să verifice conturile metodelor de plată ale jurnalului."
+msgstr "If a confirmed receipt or payment is missing from the register, ask the accountant to check the accounts of the journal's payment methods."
+
+msgid "7. Tipăriți sau exportați registrul"
+msgstr "7\\. Print or export the register"
+
+msgid "Formatul depinde de perioada de care aveți nevoie:"
+msgstr "The format depends on the period that you need:"
+
+msgid "Perioada"
+msgstr "Period"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "De unde"
+msgstr "From where"
+
+msgid "O zi"
+msgstr "One day"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "registrul deschis"
+msgstr "the open register"
+
+msgid "Mai multe zile, câte un registru pe zi"
+msgstr "Several days, one register per day"
+
+msgid "lista registrelor"
+msgstr "the list of registers"
+
+msgid "Un interval de date"
+msgstr "A date range"
+
+msgid "PDF sau XLSX (Excel)"
+msgstr "PDF or XLSX (Excel)"
+
+msgid "raportul **Registru de casă**"
+msgstr "the **Cash Register** report"
+
+msgid "Registrul unei zile"
+msgstr "The register of one day"
+
+msgid "Deschideți registrul zilei și apăsați **Tipărire**."
+msgstr "Open the register of the day and click **Print**."
+
+msgid "Pentru mai multe zile, selectați rândurile în lista registrelor și apăsați **Tipărire**."
+msgstr "For several days, select the rows in the list of registers and click **Print**."
+
+msgid "Puteți tipări și din meniul **Acțiuni**: apăsați pictograma ⚙ de lângă numărul registrului, apoi selectați **Registrul de casă**."
+msgstr "You can also print from the **Actions** menu: click the ⚙ icon next to the register number, then select **Cash Register**."
+
+msgid "![Meniul Acțiuni al registrului, cu opțiunea de tipărire](images/zi_21_actiuni_tiparire.png)"
+msgstr "![The Actions menu of the register, with the print option](images/zi_21_actiuni_tiparire.png)"
+
+msgid "Meniul Acțiuni al registrului, cu opțiunea de tipărire"
+msgstr "The Actions menu of the register, with the print option"
+
+msgid "Odoo generează un fișier PDF cu soldul reportat din ziua precedentă, toate mișcările zilei, totalul încasărilor, totalul plăților și soldul de la sfârșitul zilei."
+msgstr "Odoo generates a PDF file with the balance carried over from the previous day, all the movements of the day, the total receipts, the total payments and the balance at the end of the day."
+
+msgid "![Registrul de casă tipărit, cu soldul reportat, mișcările zilei, totalurile și soldul de la sfârșitul zilei](images/zi_05_raport_pdf.png)"
+msgstr "![The printed cash register, with the balance carried over, the movements of the day, the totals and the balance at the end of the day](images/zi_05_raport_pdf.png)"
+
+msgid "Registrul de casă tipărit, cu soldul reportat, mișcările zilei, totalurile și soldul de la sfârșitul zilei"
+msgstr "The printed cash register, with the balance carried over, the movements of the day, the totals and the balance at the end of the day"
+
+msgid "Registrul pe un interval de date"
+msgstr "The register for a date range"
+
+msgid "Deschideți meniul **Raportare → Rapoarte de extras → Registru de casă** și selectați intervalul de date."
+msgstr "Open the menu **Reporting → Statement Reports → Cash Register** and select the date range."
+
+msgid "Dacă aveți mai multe case, selectați jurnalul casei în filtrul **Jurnale**."
+msgstr "If you have several cash desks, select the journal of the cash desk in the **Journals** filter."
+
+msgid "![Raportul Registru de casă pe luna curentă, cu câte o secțiune pentru fiecare zi](images/reg_01_registru_deschis.png)"
+msgstr "![The Cash Register report for the current month, with one section for each day](images/reg_01_registru_deschis.png)"
+
+msgid "Raportul Registru de casă pe luna curentă, cu câte o secțiune pentru fiecare zi"
+msgstr "The Cash Register report for the current month, with one section for each day"
+
+msgid "Apăsați pe rândul unei zile pentru a afișa mișcările zilei."
+msgstr "Click the row of a day to show the movements of that day."
+
+msgid "Odoo afișează rândul **Report (sold ziua precedentă)**, mișcările zilei și rândul **Sold final (report ziua următoare)**. Fiecare mișcare are suma în **Încasări** sau **Plăți**, **Cont corespondent** și **Sold**."
+msgstr "Odoo shows the row **Carry-over (previous day balance)**, the movements of the day and the row **Closing Balance (carry-over to next day)**. Each movement has its amount under **Receipts** or **Payments**, a **Counterpart Account** and a **Balance**."
+
+msgid "![O zi desfășurată în raport: rândul de report, mișcările cu sold după fiecare operațiune și rândul de sold final](images/reg_03_zi_report_linii_sold.png)"
+msgstr "![A day expanded in the report: the carry-over row, the movements with the balance after each operation and the closing balance row](images/reg_03_zi_report_linii_sold.png)"
+
+msgid "O zi desfășurată în raport: rândul de report, mișcările cu sold după fiecare operațiune și rândul de sold final"
+msgstr "A day expanded in the report: the carry-over row, the movements with the balance after each operation and the closing balance row"
+
+msgid "Pentru a deschide nota contabilă a unei mișcări, apăsați săgeata de pe rând și selectați **Afișare notă contabilă**."
+msgstr "To open the journal entry of a movement, click the arrow on its row and select **View Journal Entry**."
+
+msgid "Verificați că în coloana **Sold** nu există valori negative, apoi apăsați **PDF** sau **XLSX**."
+msgstr "Make sure that there are no negative values in the **Balance** column, then click **PDF** or **XLSX**."
+
+msgid "Odoo generează fișierul pentru intervalul selectat."
+msgstr "Odoo generates the file for the selected range."
+
+msgid "**Atenție:** soldul casei nu poate fi negativ. Un sold negativ arată că lipsește o operațiune sau că o operațiune are data greșită."
+msgstr "**Warning:** the cash balance cannot be negative. A negative balance shows that an operation is missing or has the wrong date."
+
+msgid "Pasul următor"
+msgstr "Next step"
+
+msgid "La sfârșitul zilei, numărați numerarul și închideți ziua:"
+msgstr "At the end of the day, count the cash and close the day:"
+
+msgid "Deschideți registrul zilei și apăsați **Numără numerarul**, apoi introduceți numărul de bancnote și de monede."
+msgstr "Open the register of the day and click **Count Cash**, then enter the number of banknotes and coins."
+
+msgid "Dacă apare o diferență, stabiliți cu contabilul contul potrivit și apăsați **Înregistrează diferența**."
+msgstr "If there is a difference, agree on the correct account with the accountant and click **Record Difference**."
+
+msgid "Apăsați **Închide ziua** și confirmați cu **Ok**."
+msgstr "Click **Close Day** and confirm with **Ok**."
+
+msgid "**Atenție:** după închidere, Odoo blochează orice notă contabilă pe contul casei cu data zilei închise sau cu o dată anterioară."
+msgstr "**Warning:** after closing, Odoo blocks any journal entry on the cash account dated on the closed day or earlier."
+

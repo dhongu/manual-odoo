@@ -1,0 +1,166 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Dispoziția de plată sau de încasare către casierie"
+msgstr "Cash payment or receipt order"
+
+msgid "Dispoziția de casă (cod 14-4-4) dispune casieriei o plată sau o încasare. La plățile fără alt document, este și document justificativ pentru registrul de casă. Întocmiți dispoziția când nu există alt document care dispune operațiunea, de exemplu la un avans de trezorerie sau la restituirea banilor pentru o marfă returnată cu bon fiscal."
+msgstr "The cash order (code 14-4-4) instructs the cash desk to pay out or receive cash. For payments with no other document, it is also the supporting document for the cash register. Issue a cash order when no other document authorises the operation, for example for a cash advance to an employee or a refund for goods returned with a fiscal receipt."
+
+msgid "Folosiți dispoziția de încasare pentru sume care nu sunt venituri din vânzări, de exemplu un avans nefolosit."
+msgstr "Use a receipt order for amounts that are not sales income, for example an unused cash advance."
+
+msgid "**Atenție:** dispoziția nu generează notă contabilă și nu verifică plafoanele de numerar. Verificați plafonul înainte de plată. Nota contabilă se înregistrează separat, la plata sau la încasarea din casă."
+msgstr "**Warning:** the cash order does not create a journal entry and does not check the cash limits. Check the limit before you pay. The journal entry is recorded separately, when cash is paid out or received."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Verificați că există un jurnal de tip **Numerar** pentru casierie."
+msgstr "Make sure that the cash desk has a journal of type **Cash**."
+
+msgid "Pregătiți actul de identitate al beneficiarului și documentul sursă, de exemplu bonul fiscal al mărfii returnate."
+msgstr "Prepare the identity document of the beneficiary and the source document, for example the fiscal receipt of the returned goods."
+
+msgid "1. Creați dispoziția"
+msgstr "1\\. Create the cash order"
+
+msgid "În aplicația **Contabilitate**, deschideți meniul **Contabilitate → Dispoziții de casă**."
+msgstr "In the **Accounting** app, open the menu **Accounting → Cash Orders**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "2. Completați dispoziția"
+msgstr "2\\. Fill in the cash order"
+
+msgid "În câmpul **Operațiune**, selectați **Dispoziție de plată** sau **Dispoziție de încasare**."
+msgstr "In the **Operation** field, select **Payment Order** or **Receipt Order**."
+
+msgid "Verificați câmpul **Dată** și selectați jurnalul casei în câmpul **Casierie**."
+msgstr "Check the **Date** field and select the cash journal in the **Cash Desk** field."
+
+msgid "Selectați persoana în câmpul **Beneficiar** și completați câmpul **Act de identitate**."
+msgstr "Select the person in the **Beneficiary** field and fill in the **Identity Document** field."
+
+msgid "Completați câmpul **Sumă**."
+msgstr "Fill in the **Amount** field."
+
+msgid "În câmpul **Pentru**, completați motivul, apoi completați **Document sursă**."
+msgstr "In the **Reason** field, enter the reason, then fill in **Source Document**."
+
+msgid "Odoo păstrează actul de identitate doar pe dispoziție, nu și în fișa beneficiarului."
+msgstr "Odoo keeps the identity document only on the cash order, not on the contact of the beneficiary."
+
+msgid "3. Emiteți și tipăriți dispoziția"
+msgstr "3\\. Issue and print the cash order"
+
+msgid "Verificați datele, deoarece după emitere câmpurile nu se mai pot modifica."
+msgstr "Check the data, because you cannot change the fields after the order is issued."
+
+msgid "Apăsați **Tipărește**."
+msgstr "Click **Print**."
+
+msgid "Odoo emite dispoziția și generează documentul tipărit, deci nu este nevoie să apăsați întâi **Confirmă**. Dispoziția trece în starea **Emisă** și primește numărul, de exemplu DPCSH1/2026/00001. Numerotarea este separată pe casierie și pe operațiune și reîncepe în fiecare an."
+msgstr "Odoo issues the cash order and generates the printed document, so you do not need to click **Confirm** first. The order moves to the **Issued** state and receives its number, for example DPCSH1/2026/00001. Numbering is separate for each cash desk and operation, and restarts every year."
+
+msgid "![Dispoziția de plată către casierie în starea Emisă, cu numărul generat](images/cb_08_dispozitie_plata.png)"
+msgstr "![Cash payment order in the Issued state, with the generated number](images/cb_08_dispozitie_plata.png)"
+
+msgid "Dispoziția de plată către casierie în starea Emisă, cu numărul generat"
+msgstr "Cash payment order in the Issued state, with the generated number"
+
+msgid "Verificați că suma în litere este egală cu suma în cifre, apoi predați dispoziția casierului."
+msgstr "Make sure that the amount in words matches the amount in figures, then give the order to the cashier."
+
+msgid "Documentul tipărit conține datele companiei, casieria, data, numărul, beneficiarul cu actul de identitate, suma în cifre și în litere, motivul și documentul sursă."
+msgstr "The printed document contains the company details, the cash desk, the date, the number, the beneficiary with the identity document, the amount in figures and in words, the reason and the source document."
+
+msgid "![Dispoziția de plată tipărită, cu suma în cifre și în litere](images/cb_09_dispozitie_plata_pdf.png)"
+msgstr "![Printed payment order, with the amount in figures and in words](images/cb_09_dispozitie_plata_pdf.png)"
+
+msgid "Dispoziția de plată tipărită, cu suma în cifre și în litere"
+msgstr "Printed payment order, with the amount in figures and in words"
+
+msgid "Dacă dispoziția este deja emisă, apăsați din nou **Tipărește**. Odoo o retipărește cu același număr."
+msgstr "If the order is already issued, click **Print** again. Odoo reprints it with the same number."
+
+msgid "4. Înregistrați plata sau încasarea"
+msgstr "4\\. Record the payment or the receipt"
+
+msgid "Înregistrați separat mișcarea de numerar în registrul de casă și scrieți pe ea numărul dispoziției."
+msgstr "Record the cash movement separately in the cash register and write the number of the cash order on it."
+
+msgid "**Atenție:** plata din casă poate primi și ea un număr DP, iar încasarea un număr DI. Documentul justificativ este dispoziția tipărită și semnată. Nu tipăriți o a doua dispoziție pentru aceeași sumă."
+msgstr "**Warning:** the cash payment can also receive a DP number, and the cash receipt a DI number. The supporting document is the printed and signed cash order. Do not print a second order for the same amount."
+
+msgid "Nota contabilă depinde de situație:"
+msgstr "The journal entry depends on the situation:"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Nota contabilă"
+msgstr "Journal entry"
+
+msgid "Retur pe bon fiscal"
+msgstr "Return with a fiscal receipt"
+
+msgid "stornarea venitului și a TVA, cu ieșirea banilor din casă (707 și 4427 = 5311), și reintrarea mărfii în stoc"
+msgstr "reversal of the income and the VAT, with the cash paid out (707 and 4427 = 5311), and return of the goods to stock"
+
+msgid "Retur cu factură de stornare"
+msgstr "Return with a credit note"
+
+msgid "factura de stornare, apoi restituirea sumei către client (4111 = 5311)"
+msgstr "the credit note, then the refund to the customer (4111 = 5311)"
+
+msgid "Avans de trezorerie"
+msgstr "Cash advance to an employee"
+
+msgid "acordarea avansului din casă (542 = 5311)"
+msgstr "payment of the advance from the cash desk (542 = 5311)"
+
+msgid "La retur, TVA se stornează cu cota de la vânzarea inițială."
+msgstr "For a return, reverse the VAT at the rate of the original sale."
+
+msgid "Dosarul de retur"
+msgstr "The return file"
+
+msgid "La returul pe bon fiscal, păstrați împreună:"
+msgstr "For a return with a fiscal receipt, keep together:"
+
+msgid "nota de recepție și constatare de diferențe, întocmită pe baza bonului;"
+msgstr "the goods received note with the recorded differences, issued on the basis of the receipt;"
+
+msgid "dispoziția de plată semnată."
+msgstr "the signed payment order."
+
+msgid "Normele cer în dosar și factura. Stabiliți cu contabilul cum o emiteți când vânzarea s-a făcut doar pe bon fiscal."
+msgstr "The regulations also require the invoice in the file. Agree with the accountant how to issue it when the sale was made only with a fiscal receipt."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Pentru a anula o dispoziție, apăsați **Anulează**."
+msgstr "To cancel a cash order, click **Cancel**."
+
+msgid "Dacă dispoziția este greșită, anulați-o, păstrați-o și creați una nouă. Nu corectați o dispoziție emisă."
+msgstr "If the cash order is wrong, cancel it, keep it and create a new one. Do not correct an issued order."
+
+msgid "**Resetează la ciornă** păstrează numărul documentului, deci nu îl folosiți pentru corecturi."
+msgstr "**Reset to Draft** keeps the document number, so do not use it for corrections."
+

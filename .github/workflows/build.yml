@@ -17,7 +17,14 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Fără note interne în articole
         run: "! grep -rnE '^(de_confirmat|surse|stare|verificat_pacioli):' content"
-      - run: sphinx-build -c . -d _build/doctrees -W --keep-going -n -b html content _build/html
+      - name: Traduceri
+        run: python tools/traduceri.py verifica
+      - name: Site în română
+        run: sphinx-build -c . -d _build/doctrees -W --keep-going -n -b html content _build/html
+      - name: Site în engleză
+        run: sphinx-build -c . -d _build/doctrees-en -W --keep-going -n -b html content _build/html/en
+        env:
+          MANUAL_LIMBA: en
       - uses: actions/upload-artifact@v4
         if: github.event_name == 'push'
         with:

@@ -1,11 +1,22 @@
-"""Manualul Terrabit pentru Odoo: configurarea Sphinx."""
+"""Manualul Terrabit pentru Odoo: configurarea Sphinx.
+
+Limba se alege cu variabila de mediu MANUAL_LIMBA: „ro” (implicit) sau „en”.
+"""
+
+import os
+
+LIMBA = os.environ.get("MANUAL_LIMBA", "ro")
+ADRESA = "https://dhongu.github.io/manual-odoo/20.0/"
+# Limba sursă este la rădăcina versiunii, celelalte într-un subfolder: 20.0/ și 20.0/en/.
+LIMBI = {"ro": ("Română", ""), "en": ("English", "en/")}
 
 project = "Manual Odoo"
 author = "Terrabit Solutions"
 copyright = "2026, Terrabit Solutions"
 release = version = "20.0"
-language = "ro"
+language = LIMBA
 locale_dirs = ["../locale"]
+gettext_compact = False
 
 extensions = ["myst_parser", "sphinx_copybutton"]
 source_suffix = {".md": "markdown"}
@@ -14,8 +25,8 @@ myst_enable_extensions = ["colon_fence", "deflist"]
 myst_heading_anchors = 3
 
 html_theme = "furo"
-html_title = "Manual Odoo 20"
-html_baseurl = "https://dhongu.github.io/manual-odoo/20.0/"
+html_title = {"ro": "Manual Odoo 20", "en": "Odoo 20 Manual"}[LIMBA]
+html_baseurl = ADRESA + LIMBI[LIMBA][1]
 html_static_path = ["static"]
 html_css_files = ["terrabit.css"]
 templates_path = ["templates"]
@@ -26,7 +37,8 @@ html_theme_options = {
     "source_repository": "https://github.com/dhongu/manual-odoo/",
     "source_branch": "20.0",
     "source_directory": "content/",
-    "top_of_page_buttons": ["edit"],
+    # Butonul deschide articolul în română, deci pe paginile traduse nu apare.
+    "top_of_page_buttons": ["edit"] if LIMBA == "ro" else [],
     "light_logo": "terrabit_logo.svg",
     "dark_logo": "terrabit_logo_dark.svg",
     "light_css_variables": {
@@ -44,6 +56,7 @@ html_sidebars = {
     "**": [
         "sidebar/brand.html",
         "versiuni.html",
+        "limbi.html",
         "sidebar/search.html",
         "sidebar/scroll-start.html",
         "sidebar/navigation.html",
@@ -80,9 +93,11 @@ ETICHETE = {
 
 
 def traduce_etichetele(app, exception):
-    if exception or app.builder.format != "html":
+    if exception or app.builder.format != "html" or LIMBA != "ro":
         return
     for pagina in app.outdir.rglob("*.html"):
+        if pagina.relative_to(app.outdir).parts[0] in LIMBI:  # paginile traduse, construite separat
+            continue
         text = pagina.read_text(encoding="utf-8")
         nou = text
         for en, ro in ETICHETE.items():
@@ -92,5 +107,20 @@ def traduce_etichetele(app, exception):
             pagina.write_text(nou, encoding="utf-8")
 
 
+def adauga_limbile(app, pagename, templatename, context, doctree):
+    """Datele pentru selectorul de limbă și legăturile hreflang, pentru aceeași pagină."""
+    radacina = context["content_root"] + ("" if LIMBA == "ro" else "../")
+    context["limbi"] = [
+        {"cod": cod, "nume": nume, "activa": cod == LIMBA, "url": f"{radacina}{folder}{pagename}.html"}
+        for cod, (nume, folder) in LIMBI.items()
+    ]
+    if doctree is not None:
+        context["metatags"] = context.get("metatags", "") + "".join(
+            f'\n<link rel="alternate" hreflang="{cod}" href="{ADRESA}{folder}{pagename}.html">'
+            for cod, (_nume, folder) in LIMBI.items()
+        )
+
+
 def setup(app):
+    app.connect("html-page-context", adauga_limbile)
     app.connect("build-finished", traduce_etichetele)

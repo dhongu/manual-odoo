@@ -1,0 +1,337 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Monetarul și închiderea zilei"
+msgstr "Cash count and day closing"
+
+msgid "La sfârșitul zilei, casierul numără numerarul, înregistrează diferența față de registru și închide ziua. După închidere, Odoo blochează orice notă contabilă pe contul casei cu data zilei închise sau cu o dată anterioară."
+msgstr "At the end of the day, the cashier counts the cash, records the difference from the register and closes the day. After closing, Odoo blocks any journal entry on the cash account dated on the closed day or earlier."
+
+msgid "Cine lucrează în registru"
+msgstr "Who works in the register"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce poate face"
+msgstr "What this role can do"
+
+msgid "Contabil, cu dreptul **Administrator** în aplicația **Contabilitate**"
+msgstr "Accountant, with the **Administrator** right in the **Accounting** app"
+
+msgid "toate operațiunile, pe toate casele, inclusiv redeschiderea zilei"
+msgstr "all operations, on all cash desks, including reopening the day"
+
+msgid "Casier, cu dreptul **Operator registru de casă**"
+msgstr "Cashier, with the **Cash register operator** right"
+
+msgid "numără numerarul, înregistrează diferența și închide ziua, doar pe casele la care este alocat"
+msgstr "counts the cash, records the difference and closes the day, only on the assigned cash desks"
+
+msgid "Casierul deschide registrul din aplicația **Registru de casă**. Contabilul îl alocă în câmpul **Operatori casă** de pe jurnalul casei. Dacă lista este goală, niciun operator nu vede casa."
+msgstr "The cashier opens the register from the **Cash Register** app. The accountant assigns the cashier in the **Cash Register Operators** field on the journal of the cash desk. If the list is empty, no operator sees the cash desk."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Verificați că toate încasările, plățile și operațiile zilei sunt înregistrate în registrul de casă."
+msgstr "Make sure that all receipts, payments and operations of the day are recorded in the cash register."
+
+msgid "Verificați cupiurile în meniul **Configurare → Cupiuri numerar**. Odoo are cupiurile pentru leu și euro; pentru altă valută, adăugați cupiurile."
+msgstr "Check the denominations in the menu **Configuration → Cash Denominations**. Odoo has the denominations for the Romanian leu and the euro; for another currency, add the denominations."
+
+msgid "Dacă procedura internă cere numărarea zilnică, bifați pe jurnalul casei opțiunea **Monetar obligatoriu la închiderea zilei**."
+msgstr "If your internal procedure requires a daily count, select the option **Cash Count Required at Closing** on the journal of the cash desk."
+
+msgid "Cereți contabilului să verifice **Cont profit** și **Cont pierderi** de pe jurnalul casei, deoarece Odoo le propune pentru diferențe. Dacă jurnalul a rămas pe conturile generice 999, Odoo propune 65882 pentru lipsă și 7588 pentru plus."
+msgstr "Ask the accountant to check the **Profit Account** and the **Loss Account** on the journal of the cash desk, because Odoo proposes them for differences. If the journal still has the generic 999 accounts, Odoo proposes 65882 for a shortage and 7588 for a surplus."
+
+msgid "![Lista cupiurilor de numerar, cu moneda, valoarea și tipul fiecărei cupiuri](images/zi_11_cupiuri.png)"
+msgstr "![The list of cash denominations, with the currency, the value and the type of each denomination](images/zi_11_cupiuri.png)"
+
+msgid "Lista cupiurilor de numerar, cu moneda, valoarea și tipul fiecărei cupiuri"
+msgstr "The list of cash denominations, with the currency, the value and the type of each denomination"
+
+msgid "1. Numărați numerarul"
+msgstr "1\\. Count the cash"
+
+msgid "Deschideți registrul zilei și apăsați **Numără numerarul**."
+msgstr "Open the register of the day and click **Count Cash**."
+
+msgid "Odoo afișează pagina **Monetar**, cu un rând pentru fiecare cupiură activă din moneda casei."
+msgstr "Odoo shows the **Cash Count** page, with one row for each active denomination in the currency of the cash desk."
+
+msgid "Completați coloana **Cantitate** cu numărul de bucăți din fiecare cupiură."
+msgstr "Fill in the **Quantity** column with the number of pieces of each denomination."
+
+msgid "Odoo calculează **Numerar numărat** și **Diferență la numărare**, care este numerarul numărat minus **Sold final**. O lipsă apare cu roșu, iar un plus apare cu verde."
+msgstr "Odoo calculates **Counted Cash** and **Count Difference**, which is the counted cash minus the **Finished Balance**. A shortage is shown in red and a surplus is shown in green."
+
+msgid "![Registrul zilei cu pagina Monetar completată, numerarul numărat și diferența la numărare](images/zi_12_monetar_numarare.png)"
+msgstr "![The register of the day with the Cash Count page filled in, the counted cash and the count difference](images/zi_12_monetar_numarare.png)"
+
+msgid "Registrul zilei cu pagina Monetar completată, numerarul numărat și diferența la numărare"
+msgstr "The register of the day with the Cash Count page filled in, the counted cash and the count difference"
+
+msgid "Dacă apăsați din nou **Numără numerarul**, Odoo adaugă doar cupiurile care lipsesc și păstrează cantitățile completate."
+msgstr "If you click **Count Cash** again, Odoo adds only the missing denominations and keeps the quantities that you filled in."
+
+msgid "2. Tipăriți monetarul"
+msgstr "2\\. Print the cash count"
+
+msgid "Apăsați **Tipărește monetarul**."
+msgstr "Click **Print Cash Count**."
+
+msgid "Odoo generează situația numerarului pe cupiuri, cu numerarul numărat, soldul scriptic și diferența."
+msgstr "Odoo generates the statement of the cash by denomination, with the counted cash, the book balance and the difference."
+
+msgid "Semnați documentul împreună cu persoana care verifică și păstrați documentul lângă registrul zilei."
+msgstr "Sign the document together with the person who checks it and keep it with the register of the day."
+
+msgid "**Sfat:** tipăriți monetarul înainte de a înregistra diferența. Astfel, documentul arată lipsa sau plusul constatat."
+msgstr "**Tip:** print the cash count before you record the difference. In this way, the document shows the shortage or the surplus that you found."
+
+msgid "![Monetarul tipărit, cu bancnotele și monedele pe grupuri, numerarul numărat, soldul scriptic și diferența](images/zi_13_monetar_pdf.png)"
+msgstr "![The printed cash count, with the banknotes and coins in groups, the counted cash, the book balance and the difference](images/zi_13_monetar_pdf.png)"
+
+msgid "Monetarul tipărit, cu bancnotele și monedele pe grupuri, numerarul numărat, soldul scriptic și diferența"
+msgstr "The printed cash count, with the banknotes and coins in groups, the counted cash, the book balance and the difference"
+
+msgid "3. Înregistrați diferența"
+msgstr "3\\. Record the difference"
+
+msgid "Butonul **Înregistrează diferența** apare doar dacă diferența nu este zero."
+msgstr "The **Record Difference** button appears only if the difference is not zero."
+
+msgid "Apăsați **Înregistrează diferența**."
+msgstr "Click **Record Difference**."
+
+msgid "Odoo deschide fereastra **Operațiune registrul de casă**, completată cu **Retragere** pentru o lipsă sau cu **Depunere** pentru un plus, și cu suma diferenței."
+msgstr "Odoo opens the **Cash Register Operation** window, filled in with **Cash Out** for a shortage or **Cash In** for a surplus, and with the amount of the difference."
+
+msgid "**Atenție:** Odoo propune contul de pierderi sau de profit al jurnalului, dar nu alege contul potrivit situației. Verificați câmpul **Cont** împreună cu contabilul înainte de confirmare."
+msgstr "**Warning:** Odoo proposes the loss or profit account of the journal, but does not choose the account that fits the situation. Check the **Account** field with the accountant before you confirm."
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Lipsă care nu se impută nimănui"
+msgstr "Shortage that is not charged to anyone"
+
+msgid "contul de pierderi al jurnalului: 6588, de preferat analiticul nedeductibil 65882"
+msgstr "the loss account of the journal: 6588, preferably the non-deductible sub-account 65882"
+
+msgid "Plus de casă"
+msgstr "Cash surplus"
+
+msgid "contul de profit al jurnalului, de regulă 7588"
+msgstr "the profit account of the journal, usually 7588"
+
+msgid "Diferență în curs de clarificare"
+msgstr "Difference under investigation"
+
+msgid "473, temporar, până la clarificare"
+msgstr "473, temporarily, until it is clarified"
+
+msgid "Lipsă imputată casierului, cu acordul lui, pe baza notei de constatare"
+msgstr "Shortage charged to the cashier, with the cashier's agreement, based on the report of findings"
+
+msgid "4282"
+msgstr "4282"
+
+msgid "Codul fiscal nu menționează expres lipsa de numerar. Varianta prudentă este să o tratați ca nedeductibilă la impozitul pe profit. Contabilul decide pe baza documentelor."
+msgstr "The Romanian Tax Code does not explicitly mention cash shortages. The prudent option is to treat the shortage as non-deductible for corporate income tax. The accountant decides based on the documents."
+
+msgid "Dacă ați înregistrat deja lipsa pe cheltuială și o imputați ulterior, contabilul înregistrează 4282 = 7588."
+msgstr "If you already recorded the shortage as an expense and charge it to someone later, the accountant records 4282 = 7588."
+
+msgid "Verificați câmpul **Cont** și apăsați **Confirmare**."
+msgstr "Check the **Account** field and click **Confirm**."
+
+msgid "![Fereastra Operațiune registrul de casă, completată cu diferența de la monetar](images/zi_14_inregistrare_diferenta.png)"
+msgstr "![The Cash Register Operation window, filled in with the difference from the cash count](images/zi_14_inregistrare_diferenta.png)"
+
+msgid "Fereastra Operațiune registrul de casă, completată cu diferența de la monetar"
+msgstr "The Cash Register Operation window, filled in with the difference from the cash count"
+
+msgid "Odoo adaugă mișcarea în registru și recalculează soldul. **Sold final** devine egal cu **Numerar numărat**, iar butonul **Înregistrează diferența** dispare."
+msgstr "Odoo adds the movement to the register and recalculates the balance. The **Finished Balance** becomes equal to the **Counted Cash**, and the **Record Difference** button disappears."
+
+msgid "![Registrul după înregistrarea diferenței, cu linia nouă și diferența la numărare zero](images/zi_15_monetar_inregistrat.png)"
+msgstr "![The register after the difference is recorded, with the new line and a count difference of zero](images/zi_15_monetar_inregistrat.png)"
+
+msgid "Registrul după înregistrarea diferenței, cu linia nouă și diferența la numărare zero"
+msgstr "The register after the difference is recorded, with the new line and a count difference of zero"
+
+msgid "La o casă în valută, Odoo blochează butonul. Contabilul înregistrează diferența printr-o notă contabilă cu suma în valută."
+msgstr "For a cash desk in foreign currency, Odoo blocks the button. The accountant records the difference with a journal entry that has the amount in foreign currency."
+
+msgid "4. Închideți ziua"
+msgstr "4\\. Close the day"
+
+msgid "**Atenție:** închiderea unei zile blochează și toate zilele dinaintea ei, chiar dacă apar ca **Deschisă**. Închideți zilele în ordine, una câte una."
+msgstr "**Warning:** closing a day also blocks all the days before it, even if they are shown as **Open**. Close the days in order, one by one."
+
+msgid "Apăsați **Închide ziua** și confirmați cu **Ok**."
+msgstr "Click **Close Day** and confirm with **Ok**."
+
+msgid "![Fereastra de confirmare a închiderii zilei, cu efectul închiderii](images/zi_06_confirmare_inchidere.png)"
+msgstr "![The confirmation window for closing the day, with the effect of closing](images/zi_06_confirmare_inchidere.png)"
+
+msgid "Fereastra de confirmare a închiderii zilei, cu efectul închiderii"
+msgstr "The confirmation window for closing the day, with the effect of closing"
+
+msgid "Odoo trece registrul în starea **Închisă** și completează **Sold la închidere**, **Închisă de** și **Închisă la**."
+msgstr "Odoo moves the register to the **Closed** state and fills in **Balance at Closing**, **Closed By** and **Closed On**."
+
+msgid "Pe un registru închis, butoanele **Încasare**, **Plată**, **Operație** și **Închide ziua** dispar și apare butonul **Redeschide**. Registrul și monetarul nu se mai pot modifica sau șterge."
+msgstr "On a closed register, the buttons **Add Receipt**, **Add Payment**, **Operation** and **Close Day** disappear and the **Reopen** button appears. The register and the cash count can no longer be changed or deleted."
+
+msgid "![Registrul închis, cu starea Închisă, soldul la închidere, utilizatorul și data închiderii](images/zi_07_registru_inchis.png)"
+msgstr "![The closed register, with the Closed state, the balance at closing, the user and the closing date](images/zi_07_registru_inchis.png)"
+
+msgid "Registrul închis, cu starea Închisă, soldul la închidere, utilizatorul și data închiderii"
+msgstr "The closed register, with the Closed state, the balance at closing, the user and the closing date"
+
+msgid "Odoo blochează închiderea în următoarele cazuri:"
+msgstr "Odoo blocks closing in the following cases:"
+
+msgid "Data registrului este în viitor."
+msgstr "The date of the register is in the future."
+
+msgid "Soldul final este negativ."
+msgstr "The final balance is negative."
+
+msgid "Monetarul este obligatoriu, dar lipsește sau are o diferență neînregistrată."
+msgstr "The cash count is required, but it is missing or has a difference that is not recorded."
+
+msgid "5. Corectați o operațiune dintr-o zi închisă"
+msgstr "5\\. Correct an operation from a closed day"
+
+msgid "Dacă încercați să postați o notă pe contul casei cu data unei zile închise, Odoo blochează nota. La fel blochează readucerea în ciornă și ștergerea unei astfel de note."
+msgstr "If you try to post an entry on the cash account dated on a closed day, Odoo blocks the entry. Odoo also blocks resetting such an entry to draft and deleting it."
+
+msgid "![Mesajul de blocare afișat la postarea unei note într-o zi închisă](images/zi_08_blocare_postare.png)"
+msgstr "![The blocking message shown when you post an entry on a closed day](images/zi_08_blocare_postare.png)"
+
+msgid "Mesajul de blocare afișat la postarea unei note într-o zi închisă"
+msgstr "The blocking message shown when you post an entry on a closed day"
+
+msgid "Corectați de regulă fără redeschidere:"
+msgstr "As a rule, make the correction without reopening the day:"
+
+msgid "Înregistrați o notă de corecție sau un storno cu data la care ați constatat eroarea."
+msgstr "Record a correction entry or a reversal dated on the day when you found the error."
+
+msgid "Scrieți în notă numărul și data operațiunii corectate."
+msgstr "Write the number and the date of the corrected operation in the entry."
+
+msgid "Dacă eroarea ține de un an precedent sau afectează TVA, cereți contabilului să facă nota."
+msgstr "If the error belongs to a previous year or affects VAT, ask the accountant to make the entry."
+
+msgid "Documentul justificativ păstrează data reală a operațiunii. Zilele închise rămân neschimbate, iar corecția apare în registrul zilei curente."
+msgstr "The supporting document keeps the real date of the operation. The closed days stay unchanged, and the correction appears in the register of the current day."
+
+msgid "6. Redeschideți ziua"
+msgstr "6\\. Reopen the day"
+
+msgid "Butonul **Redeschide** apare doar contabilului. Redeschideți ziua doar dacă este necesar ca o corecție să apară chiar în ziua greșită. Nu redeschideți o zi dintr-o lună deja declarată fără acordul contabilului-șef."
+msgstr "The **Reopen** button appears only for the accountant. Reopen the day only if the correction must appear on the exact day of the error. Do not reopen a day from a month that is already declared without the agreement of the chief accountant."
+
+msgid "**Atenție:** Odoo redeschide și zilele închise de după ziua selectată, pentru aceeași casă."
+msgstr "**Warning:** Odoo also reopens the closed days after the selected day, for the same cash desk."
+
+msgid "Deschideți registrul închis, apăsați **Redeschide** și confirmați cu **Ok**."
+msgstr "Open the closed register, click **Reopen** and confirm with **Ok**."
+
+msgid "![Fereastra de confirmare a redeschiderii, cu avertismentul despre zilele următoare](images/zi_09_confirmare_redeschidere.png)"
+msgstr "![The confirmation window for reopening, with the warning about the following days](images/zi_09_confirmare_redeschidere.png)"
+
+msgid "Fereastra de confirmare a redeschiderii, cu avertismentul despre zilele următoare"
+msgstr "The confirmation window for reopening, with the warning about the following days"
+
+msgid "Odoo trece registrul în starea **Deschisă** și păstrează în istoric cine a închis, cine a redeschis și soldul de la închidere."
+msgstr "Odoo moves the register to the **Open** state and keeps in the history who closed it, who reopened it and the balance at closing."
+
+msgid "Înregistrați corecția, apoi închideți din nou toate zilele redeschise, în ordine."
+msgstr "Record the correction, then close all the reopened days again, in order."
+
+msgid "![Registrul redeschis, cu închiderea și redeschiderea vizibile în istoric](images/zi_10_registru_redeschis.png)"
+msgstr "![The reopened register, with the closing and the reopening visible in the history](images/zi_10_registru_redeschis.png)"
+
+msgid "Registrul redeschis, cu închiderea și redeschiderea vizibile în istoric"
+msgstr "The reopened register, with the closing and the reopening visible in the history"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Mesajul începe cu"
+msgstr "The message starts with"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Nu se poate închide o zi din viitor”"
+msgstr "“A day in the future cannot be closed”"
+
+msgid "Închideți ziua după ce s-a încheiat"
+msgstr "Close the day after it has ended"
+
+msgid "„Soldul registrului de casă … este negativ”"
+msgstr "“The balance of cash register … is negative”"
+
+msgid "Înregistrați încasarea care lipsește sau corectați data unei note"
+msgstr "Record the missing receipt or correct the date of an entry"
+
+msgid "„Numărați numerarul pe cupiuri înainte de închiderea registrului de casă”"
+msgstr "“Count the cash by denomination before closing cash register”"
+
+msgid "Numărați numerarul, apoi închideți ziua"
+msgstr "Count the cash, then close the day"
+
+msgid "„Numerarul numărat în registrul de casă … diferă de soldul contului casei”"
+msgstr "“The counted cash of cash register … differs from the balance of the cash account”"
+
+msgid "Verificați numărarea și înregistrați diferența"
+msgstr "Check the count and record the difference"
+
+msgid "„Monetarul unei zile închise nu se poate modifica”"
+msgstr "“The cash count of a closed day cannot be changed”"
+
+msgid "Redeschideți ziua, corectați și închideți din nou"
+msgstr "Reopen the day, make the correction and close the day again"
+
+msgid "„Doar un contabil poate redeschide un registru de casă închis”"
+msgstr "“Only an accountant can reopen a closed cash register.”"
+
+msgid "Cereți contabilului să redeschidă ziua"
+msgstr "Ask the accountant to reopen the day"
+
+msgid "„Nu sunteți alocat ca operator al casieriei”"
+msgstr "“You are not assigned as operator of the cash desk”"
+
+msgid "Cereți contabilului să vă adauge în **Operatori casă**"
+msgstr "Ask the accountant to add you to **Cash Register Operators**"
+
+msgid "„Nu sunt definite cupiuri pentru”"
+msgstr "“No denominations are defined for”"
+
+msgid "Adăugați cupiurile valutei în **Cupiuri numerar**"
+msgstr "Add the denominations of the currency in **Cash Denominations**"
+
