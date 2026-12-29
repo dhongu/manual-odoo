@@ -41,7 +41,7 @@ Documentul tipărit conține datele companiei, casieria, data, numărul, benefic
 
 ![Dispoziția de plată tipărită, cu suma în cifre și în litere](images/cb_09_dispozitie_plata_pdf.png)
 
-Dacă dispoziția este deja emisă, tipăriți-o din meniul cu rotița de lângă număr, opțiunea **Dispoziție de casă (14-4-4)**.
+Dacă dispoziția este deja emisă, apăsați din nou **Tipărește**. Odoo o retipărește cu același număr.
 
 ## 4. Înregistrați plata sau încasarea
 
@@ -73,4 +73,3 @@ Normele cer în dosar și factura. Stabiliți cu contabilul cum o emiteți când
 - Pentru a anula o dispoziție, apăsați **Anulează**.
 - Dacă dispoziția este greșită, anulați-o, păstrați-o și creați una nouă. Nu corectați o dispoziție emisă.
 - **Resetează la ciornă** păstrează numărul documentului, deci nu îl folosiți pentru corecturi.
-- Dacă Odoo afișează mesajul „Dispoziția de casă … nu mai este ciornă”, dispoziția este deja emisă. Tipăriți-o din meniul cu rotița.
