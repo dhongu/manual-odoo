@@ -158,12 +158,12 @@
   </symbol>
 </svg>
 
-<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
-<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Afișează sau ascunde meniul">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Afișează sau ascunde cuprinsul paginii">
 <label class="overlay sidebar-overlay" for="__navigation"></label>
 <label class="overlay toc-overlay" for="__toc"></label>
 
-<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+<a class="skip-to-content muted-link" href="#furo-main-content">Salt la conținut</a>
 
 
 
@@ -179,7 +179,7 @@
     </div>
     <div class="header-right">
       <div class="theme-toggle-container theme-toggle-header">
-        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+        <button class="theme-toggle" aria-label="Schimbă tema: luminoasă, întunecată sau automată">
           <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
           <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
           <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -212,7 +212,7 @@
 </form>
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
   <ul class="current">
-<li class="toctree-l1 current has-children"><a class="reference internal" href="../casierie.html">Casierie</a><input aria-label="Toggle navigation of Casierie" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="../casierie.html">Casierie</a><input aria-label="Afișează sau ascunde capitolul Casierie" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Registrul de casă</a></li>
 <li class="toctree-l2"><a class="reference internal" href="03-tabloul-casa-si-banca.html">Tabloul Casă și bancă și alertele de trezorerie</a></li>
 </ul>
@@ -231,16 +231,16 @@
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
             <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
           </svg>
-          <span>Back to top</span>
+          <span>Înapoi sus</span>
         </a>
         <div class="content-icon-container">
           <div class="edit-this-page">
-  <a class="muted-link" href="https://github.com/dhongu/manual-odoo/edit/20.0/content/casierie/01-registrul-de-casa.md" rel="edit" title="Edit this page">
+  <a class="muted-link" href="https://github.com/dhongu/manual-odoo/edit/20.0/content/casierie/01-registrul-de-casa.md" rel="edit" title="Editează pagina">
     <svg><use href="#svg-pencil"></use></svg>
-    <span class="visually-hidden">Edit this page</span>
+    <span class="visually-hidden">Editează pagina</span>
   </a>
 </div><div class="theme-toggle-container theme-toggle-content">
-            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+            <button class="theme-toggle" aria-label="Schimbă tema: luminoasă, întunecată sau automată">
               <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
               <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
               <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
@@ -416,7 +416,13 @@
 </section>
 <section id="pasul-urmator">
 <span id="pasul-următor"></span><h2>Pasul următor<a class="headerlink" href="#pasul-urmator" title="Link to this heading">¶</a></h2>
-<p>La sfârșitul zilei, numărați numerarul și închideți ziua. Vedeți articolul <strong>Monetarul și închiderea zilei</strong>.</p>
+<p>La sfârșitul zilei, numărați numerarul și închideți ziua:</p>
+<ul class="simple">
+<li><p>Deschideți registrul zilei și apăsați <strong>Numără numerarul</strong>, apoi introduceți numărul de bancnote și de monede.</p></li>
+<li><p>Dacă apare o diferență, stabiliți cu contabilul contul potrivit și apăsați <strong>Înregistrează diferența</strong>.</p></li>
+<li><p>Apăsați <strong>Închide ziua</strong> și confirmați cu <strong>Ok</strong>.</p></li>
+</ul>
+<p><strong>Atenție:</strong> după închidere, Odoo blochează orice notă contabilă pe contul casei cu data zilei închise sau cu o dată anterioară.</p>
 </section>
 </section>
 
@@ -428,7 +434,7 @@
           <a class="next-page" href="03-tabloul-casa-si-banca.html">
               <div class="page-info">
                 <div class="context">
-                  <span>Next</span>
+                  <span>Următorul</span>
                 </div>
                 <div class="title">Tabloul Casă și bancă și alertele de trezorerie</div>
               </div>
@@ -438,7 +444,7 @@
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
-                  <span>Previous</span>
+                  <span>Anteriorul</span>
                 </div>
                 
                 <div class="title">Casierie</div>
@@ -451,8 +457,7 @@
             <div class="copyright">
                 Copyright &#169; 2026, Terrabit Solutions
             </div>
-            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
-            
+            Realizat cu 
             <a href="https://github.com/pradyunsg/furo">Furo</a>
             
           </div>
@@ -469,7 +474,7 @@
       <div class="toc-sticky toc-scroll">
         <div class="toc-title-container">
           <span class="toc-title">
-            On this page
+            Pe această pagină
           </span>
         </div>
         <div class="toc-tree-container">
