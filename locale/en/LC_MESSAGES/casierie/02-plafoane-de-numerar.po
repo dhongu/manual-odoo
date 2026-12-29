@@ -1,0 +1,344 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Plafoanele de numerar"
+msgstr "Cash limits"
+
+msgid "Odoo verifică plafoanele din Legea 70/2015 la confirmarea fiecărei plăți și încasări în numerar. Dacă operațiunea depășește un plafon, Odoo blochează confirmarea și afișează plafonul depășit."
+msgstr "Odoo checks the limits of the Romanian Law 70/2015 when you confirm each cash payment and receipt. If the operation exceeds a limit, Odoo blocks the confirmation and shows the limit that was exceeded."
+
+msgid "Verificarea se aplică documentelor **Încasare** și **Plată** care au partener. Mișcările făcute cu butonul **Operație** din registrul de casă nu sunt verificate."
+msgstr "The check applies to **Receipt** and **Payment** documents that have a partner. Movements made with the **Operation** button of the cash register are not checked."
+
+msgid "Verificarea se face înainte de generarea notei contabile, deci nu rămân note de stornat."
+msgstr "The check is made before the journal entry is generated, so there are no entries to reverse."
+
+msgid "Plafoanele verificate"
+msgstr "Limits that Odoo checks"
+
+msgid "Plafon"
+msgstr "Limit"
+
+msgid "Valoare implicită"
+msgstr "Default value"
+
+msgid "Ce face Odoo"
+msgstr "What Odoo does"
+
+msgid "Încasări și plăți cu o firmă, PFA, întreprindere individuală sau liber-profesionist, pe zi"
+msgstr "Receipts and payments with a company, sole trader (PFA), individual enterprise or freelancer, per day"
+
+msgid "5.000 lei"
+msgstr "RON 5,000"
+
+msgid "blochează operațiunea"
+msgstr "blocks the operation"
+
+msgid "Încasări și plăți cu o persoană fizică, pe zi"
+msgstr "Receipts and payments with a private individual, per day"
+
+msgid "10.000 lei"
+msgstr "RON 10,000"
+
+msgid "Total plăți către firme, PFA, întreprinderi individuale și liber-profesioniști, pe zi"
+msgstr "Total payments to companies, sole traders (PFA), individual enterprises and freelancers, per day"
+
+msgid "Numerar pe aceeași factură"
+msgstr "Cash on the same invoice"
+
+msgid "plafonul partenerului"
+msgstr "the limit of the partner"
+
+msgid "Soldul casei la sfârșitul zilei"
+msgstr "Cash balance at the end of the day"
+
+msgid "50.000 lei"
+msgstr "RON 50,000"
+
+msgid "creează o alertă, nu blochează"
+msgstr "creates an alert, does not block"
+
+msgid "Odoo stabilește plafonul după codul fiscal al partenerului: cu cod fiscal aplică 5.000 lei, fără cod fiscal aplică 10.000 lei."
+msgstr "Odoo chooses the limit from the tax ID of the partner: with a tax ID it applies RON 5,000, without a tax ID it applies RON 10,000."
+
+msgid "**Atenție:** completați codul fiscal pe contactul fiecărei firme și al fiecărui PFA înainte de prima operațiune în numerar. Altfel, Odoo permite 10.000 lei, deși legea permite 5.000 lei."
+msgstr "**Warning:** fill in the tax ID on the contact of every company and every sole trader (PFA) before the first cash operation. Otherwise, Odoo allows RON 10,000, although the law allows RON 5,000."
+
+#, python-format
+msgid "Legea prevede o amendă de 25% din suma care depășește plafonul, dar nu mai puțin de 500 lei."
+msgstr "The law sets a fine of 25% of the amount above the limit, but not less than RON 500."
+
+msgid "**Atenție:** legea interzice numerarul la împrumuturile cu persoane fizice, inclusiv la restituirea lor, indiferent de sumă. De exemplu, asociatul nu poate împrumuta firma în numerar. Odoo nu verifică această regulă."
+msgstr "**Warning:** the law forbids cash for loans with private individuals, including their repayment, whatever the amount. For example, a shareholder cannot lend cash to the company. Odoo does not check this rule."
+
+msgid "Odoo adună separat încasările și separat plățile în numerar din aceeași zi cu același partener. Dacă partenerul este o companie cu mai multe contacte, Odoo adună operațiunile tuturor contactelor."
+msgstr "Odoo adds up cash receipts and cash payments separately, for the same day and the same partner. If the partner is a company with several contacts, Odoo adds up the operations of all its contacts."
+
+msgid "Sumele în valută se convertesc în moneda companiei la data plății. Plățile din jurnalele de bancă nu se verifică."
+msgstr "Amounts in foreign currency are converted to the company currency at the payment date. Payments from bank journals are not checked."
+
+msgid "Odoo verifică zilnic soldul fiecărei case și trimite alerta responsabilului de trezorerie. Depuneți la bancă suma peste plafon în cel mult două zile lucrătoare. Legea admite depășirea timp de trei zile lucrătoare pentru salarii și alte operațiuni cu persoane fizice."
+msgstr "Odoo checks the balance of each cash desk every day and sends the alert to the treasury responsible. Deposit the amount above the limit at the bank within two working days. The law allows a higher balance for three working days for salaries and other operations with private individuals."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Verificați că aveți dreptul de a modifica setările aplicației **Contabilitate**."
+msgstr "Make sure that you have the right to change the settings of the **Accounting** app."
+
+msgid "Verificați că țara fiscală a companiei este România, deoarece Odoo verifică plafoanele doar pentru aceste companii."
+msgstr "Make sure that the fiscal country of the company is Romania, because Odoo checks the limits only for these companies."
+
+msgid "1. Verificați plafoanele"
+msgstr "1\\. Check the limits"
+
+msgid "În aplicația **Contabilitate**, deschideți meniul **Configurare → Setări** și găsiți secțiunea **Casierie și bancă (RO)**."
+msgstr "In the **Accounting** app, open the menu **Configuration → Settings** and find the section **Cash and Bank (RO)**."
+
+msgid "În grupul **Plafoane numerar (Legea 70/2015)**, verificați că opțiunea **Impune plafoane numerar (Legea 70/2015)** este bifată."
+msgstr "In the group **Cash Limits (Law 70/2015)**, make sure that the option **Enforce Cash Limits (Law 70/2015)** is selected."
+
+msgid "Selectați **Responsabilul de trezorerie**. Fără el, Odoo nu trimite alerta de sold."
+msgstr "Select the **Treasury Responsible**. Without it, Odoo does not send the balance alert."
+
+msgid "Verificați valorile celor patru plafoane și salvați."
+msgstr "Check the values of the four limits and save."
+
+msgid "**Atenție:** modificați plafoanele doar împreună cu contabilul. Un plafon modificat se aplică tuturor partenerilor, atât la încasări, cât și la plăți. Dacă debifați opțiunea, Odoo nu mai blochează nicio operațiune."
+msgstr "**Warning:** change the limits only together with the accountant. A changed limit applies to all partners, for both receipts and payments. If you clear the option, Odoo no longer blocks any operation."
+
+msgid "Legea prevede plafoane mai mari pentru unele magazine:"
+msgstr "The law sets higher limits for some stores:"
+
+msgid "Magazinele cash and carry pot încasa 10.000 lei pe zi de la o firmă. Plafonul plăților către furnizorii obișnuiți rămâne 5.000 lei."
+msgstr "Cash and carry stores can receive RON 10,000 per day from one company. The limit for payments to regular vendors stays RON 5,000."
+
+msgid "Magazinele cash and carry, supermagazinele și hipermagazinele pot avea în casă 500.000 lei la sfârșitul zilei."
+msgstr "Cash and carry stores, supermarkets and hypermarkets can hold RON 500,000 in cash at the end of the day."
+
+msgid "![Secțiunea Casierie și bancă (RO) din setări, cu alerta de tranzacții nereconciliate și plafoanele de numerar](images/cb_01_setari.png)"
+msgstr "![The Cash and Bank (RO) section in the settings, with the unreconciled transactions alert and the cash limits](images/cb_01_setari.png)"
+
+msgid "Secțiunea Casierie și bancă (RO) din setări, cu alerta de tranzacții nereconciliate și plafoanele de numerar"
+msgstr "The Cash and Bank (RO) section in the settings, with the unreconciled transactions alert and the cash limits"
+
+msgid "2. Înregistrați o plată în numerar sub plafon"
+msgstr "2\\. Record a cash payment below the limit"
+
+msgid "Deschideți meniul **Furnizori → Plăți** și creați o plată în jurnalul casei, de exemplu de 4.000 lei."
+msgstr "Open the menu **Vendors → Payments** and create a payment in the cash journal, for example RON 4,000."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Odoo confirmă plata, deoarece totalul zilei cu acest partener este sub 5.000 lei."
+msgstr "Odoo confirms the payment, because the total of the day with this partner is below RON 5,000."
+
+msgid "![Plată în numerar de 4.000 lei către o persoană juridică, confirmată](images/cb_02_plata_numerar.png)"
+msgstr "![Cash payment of RON 4,000 to a legal entity, confirmed](images/cb_02_plata_numerar.png)"
+
+msgid "Plată în numerar de 4.000 lei către o persoană juridică, confirmată"
+msgstr "Cash payment of RON 4,000 to a legal entity, confirmed"
+
+msgid "3. Ce se întâmplă la depășirea plafonului zilnic"
+msgstr "3\\. What happens when the daily limit is exceeded"
+
+msgid "Dacă în aceeași zi confirmați o a doua plată de 1.500 lei către același partener, totalul zilei ajunge la 5.500 lei. Odoo blochează plata și afișează plafonul, partenerul, data și totalul."
+msgstr "If you confirm a second payment of RON 1,500 to the same partner on the same day, the total of the day reaches RON 5,500. Odoo blocks the payment and shows the limit, the partner, the date and the total."
+
+msgid "![Mesajul de blocare la depășirea plafonului zilnic pentru un partener](images/cb_03_eroare_plafon.png)"
+msgstr "![The blocking message when the daily limit for a partner is exceeded](images/cb_03_eroare_plafon.png)"
+
+msgid "Mesajul de blocare la depășirea plafonului zilnic pentru un partener"
+msgstr "The blocking message when the daily limit for a partner is exceeded"
+
+msgid "Pentru a continua, plătiți diferența prin bancă sau în altă zi."
+msgstr "To continue, pay the difference by bank or on another day."
+
+msgid "**Atenție:** dacă suma ține de aceeași factură, plata în altă zi nu este permisă. Vedeți pasul 4."
+msgstr "**Warning:** if the amount belongs to the same invoice, payment on another day is not allowed. See step 4."
+
+msgid "4. Ce se întâmplă la o factură peste plafon"
+msgstr "4\\. What happens for an invoice above the limit"
+
+msgid "O factură cu valoare peste plafon se achită în numerar cel mult până la plafon. Diferența se achită prin bancă, chiar dacă plățile sunt în zile diferite."
+msgstr "An invoice with a value above the limit can be paid in cash only up to the limit. The difference is paid by bank, even if the payments are on different days."
+
+msgid "**Sfat:** plătiți partea în numerar într-o singură tranșă, deoarece legea interzice plățile fragmentate. Odoo permite mai multe tranșe dacă împreună nu depășesc plafonul."
+msgstr "**Tip:** pay the cash part in a single payment, because the law forbids split payments. Odoo allows several payments if together they do not exceed the limit."
+
+msgid "Exemplu, pentru o factură de 12.100 lei către o firmă:"
+msgstr "Example, for an invoice of RON 12,100 to a company:"
+
+msgid "Plata"
+msgstr "Payment"
+
+msgid "Sumă"
+msgstr "Amount"
+
+msgid "Rezultat"
+msgstr "Result"
+
+msgid "numerar"
+msgstr "cash"
+
+msgid "4.000 lei"
+msgstr "RON 4,000"
+
+msgid "permisă"
+msgstr "allowed"
+
+msgid "bancă"
+msgstr "bank"
+
+msgid "6.000 lei"
+msgstr "RON 6,000"
+
+msgid "numerar, restul"
+msgstr "cash, the rest"
+
+msgid "2.100 lei"
+msgstr "RON 2,100"
+
+msgid "blocată: numerarul pe factură ajunge la 6.100 lei"
+msgstr "blocked: the cash on the invoice reaches RON 6,100"
+
+msgid "bancă, restul"
+msgstr "bank, the rest"
+
+msgid "Deschideți factura și apăsați **Plătește**."
+msgstr "Open the invoice and click **Pay**."
+
+msgid "![Fereastra de plată deschisă pe factură, cu restul de 2.100 lei propus în jurnalul casei](images/cb_04_factura_inregistrare_plata.png)"
+msgstr "![The payment window opened on the invoice, with the remaining RON 2,100 proposed in the cash journal](images/cb_04_factura_inregistrare_plata.png)"
+
+msgid "Fereastra de plată deschisă pe factură, cu restul de 2.100 lei propus în jurnalul casei"
+msgstr "The payment window opened on the invoice, with the remaining RON 2,100 proposed in the cash journal"
+
+msgid "Dacă jurnalul propus este al casei și numerarul pe factură depășește plafonul, selectați un jurnal de bancă."
+msgstr "If the proposed journal is a cash journal and the cash on the invoice exceeds the limit, select a bank journal."
+
+msgid "Apăsați **Crează plata**."
+msgstr "Click **Create Payment**."
+
+msgid "Dacă păstrați jurnalul casei, Odoo blochează plata și afișează suma maximă care se poate achita în numerar."
+msgstr "If you keep the cash journal, Odoo blocks the payment and shows the maximum amount that can be paid in cash."
+
+msgid "![Mesajul de blocare a plății fragmentate în numerar pe o factură peste plafon](images/cb_05_eroare_fragmentare.png)"
+msgstr "![The message that blocks a split cash payment on an invoice above the limit](images/cb_05_eroare_fragmentare.png)"
+
+msgid "Mesajul de blocare a plății fragmentate în numerar pe o factură peste plafon"
+msgstr "The message that blocks a split cash payment on an invoice above the limit"
+
+msgid "Regula se aplică oricărei plăți în numerar pe factură, nu doar celei de-a doua. O factură sub plafon se poate achita integral în numerar, dacă totalul zilei cu partenerul nu depășește plafonul."
+msgstr "The rule applies to any cash payment on the invoice, not only to the second one. An invoice below the limit can be paid fully in cash, if the total of the day with the partner does not exceed the limit."
+
+msgid "Odoo face această verificare doar când plata este reconciliată cu factura. Înregistrați plata cu butonul **Plătește** de pe factură."
+msgstr "Odoo makes this check only when the payment is reconciled with the invoice. Record the payment with the **Pay** button on the invoice."
+
+msgid "Situații pe care Odoo nu le tratează separat"
+msgstr "Situations that Odoo does not handle separately"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce prevede legea"
+msgstr "What the law says"
+
+msgid "Vânzare în rate către o persoană fizică"
+msgstr "Sale in instalments to a private individual"
+
+msgid "permite ratele în numerar la o factură peste 10.000 lei"
+msgstr "allows cash instalments for an invoice above RON 10,000"
+
+msgid "blochează ratele care depășesc plafonul pe factură"
+msgstr "blocks the instalments that exceed the limit on the invoice"
+
+msgid "Restituire către o persoană fizică fără cont bancar"
+msgstr "Refund to a private individual without a bank account"
+
+msgid "permite restituirea integrală în numerar, pe baza declarației persoanei"
+msgstr "allows the full refund in cash, based on a statement from that person"
+
+msgid "blochează suma peste 10.000 lei"
+msgstr "blocks the amount above RON 10,000"
+
+msgid "Avans spre decontare"
+msgstr "Cash advance to an employee"
+
+msgid "cel mult 5.000 lei pe zi pentru plățile făcute de fiecare persoană din avans"
+msgstr "at most RON 5,000 per day for the payments made by each person from the advance"
+
+msgid "nu verifică aceste plăți"
+msgstr "does not check these payments"
+
+msgid "Taxe plătite la buget"
+msgstr "Taxes paid to the state budget"
+
+msgid "nu prevede plafon"
+msgstr "does not set a limit"
+
+msgid "blochează suma peste plafon, dacă o înregistrați ca **Plată**"
+msgstr "blocks the amount above the limit, if you record it as a **Payment**"
+
+msgid "În aceste situații, cereți sfatul contabilului înainte de operațiune."
+msgstr "In these situations, ask the accountant for advice before the operation."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Mesajul începe cu"
+msgstr "The message starts with"
+
+msgid "Cauza"
+msgstr "Cause"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Legea 70/2015: plafonul zilnic de numerar per partener”"
+msgstr "“Law 70/2015: the daily cash limit per partner”"
+
+msgid "Totalul zilei cu partenerul depășește 5.000 lei sau 10.000 lei"
+msgstr "The total of the day with the partner exceeds RON 5,000 or RON 10,000"
+
+msgid "Plătiți diferența prin bancă"
+msgstr "Pay the difference by bank"
+
+msgid "„Legea 70/2015: plafonul total zilnic al plăților în numerar către persoane juridice”"
+msgstr "“Law 70/2015: the total daily cash payment limit to legal entities”"
+
+msgid "Plățile zilei către partenerii cu cod fiscal depășesc 10.000 lei"
+msgstr "The payments of the day to partners with a tax ID exceed RON 10,000"
+
+msgid "Plătiți prin bancă sau în altă zi, dar nu pentru aceeași factură"
+msgstr "Pay by bank or on another day, but not for the same invoice"
+
+msgid "„Legea 70/2015 (plăți fragmentate)”"
+msgstr "“Law 70/2015 (split payments)”"
+
+msgid "Numerarul pe factură depășește plafonul"
+msgstr "The cash on the invoice exceeds the limit"
+
+msgid "Achitați diferența facturii prin bancă"
+msgstr "Pay the difference of the invoice by bank"
+
+msgid "Dacă Odoo blochează o plată care se face prin bancă, verificați jurnalul plății. Un jurnal de tip **Numerar** intră în verificare, chiar dacă operațiunea este bancară."
+msgstr "If Odoo blocks a payment that is made by bank, check the journal of the payment. A journal of type **Cash** is included in the check, even if the operation is a bank operation."
+
+msgid "Dacă Odoo nu blochează o operațiune de peste 5.000 lei cu o firmă, verificați codul fiscal de pe contactul ei."
+msgstr "If Odoo does not block an operation above RON 5,000 with a company, check the tax ID on its contact."
+
