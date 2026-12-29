@@ -2,7 +2,7 @@
 
 Manualele Terrabit Solutions pentru Odoo, în limba română, cu traducere în engleză. Fiecare versiune Odoo are ramura ei; aceasta este `20.0`.
 
-Repo-ul este în lucru: conține primele articole din capitolul Casierie.
+Repo-ul este în lucru: conține capitolul Casierie și primele articole din capitolul Vânzări.
 
 Site-ul: <https://dhongu.github.io/manual-odoo/20.0/>. Versiunea în engleză este în subfolderul [`en/`](https://dhongu.github.io/manual-odoo/20.0/en/). Ambele se actualizează automat după fiecare merge în `20.0`.
 
