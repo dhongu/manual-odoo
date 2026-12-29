@@ -1,0 +1,516 @@
+<!doctype html>
+<html class="no-js" lang="ro" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="prev" title="Dispoziția de plată sau de încasare către casierie" href="04-dispozitia-de-casa.html">
+        <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/casierie/05-monetarul-si-inchiderea-zilei.html">
+        <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
+        <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
+
+    <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
+        <title>Monetarul și închiderea zilei - Manual Odoo 20</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/terrabit.css?v=6ecda574" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #006F42;
+  --color-brand-content: #006F42;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #9CCB8E;
+  --color-brand-content: #9CCB8E;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #9CCB8E;
+  --color-brand-content: #9CCB8E;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Afișează sau ascunde meniul">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Afișează sau ascunde cuprinsul paginii">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Salt la conținut</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">Manual Odoo 20</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Schimbă tema: luminoasă, întunecată sau automată">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  <div class="sidebar-logo-container">
+    <img class="sidebar-logo only-light" src="../_static/terrabit_logo.svg" alt="Light Logo"/>
+    <img class="sidebar-logo only-dark" src="../_static/terrabit_logo_dark.svg" alt="Dark Logo"/>
+  </div>
+  
+  <span class="sidebar-brand-text">Manual Odoo 20</span>
+  
+</a><div class="tb-versiuni">
+  <span class="tb-versiune-activa" aria-current="true">Odoo 20</span>
+  <a href="https://www.terrabit.ro/manuale">Odoo 19</a>
+</div><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Căutare" name="q" aria-label="Căutare">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="../casierie.html">Casierie</a><input aria-label="Afișează sau ascunde capitolul Casierie" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="01-registrul-de-casa.html">Registrul de casă</a></li>
+<li class="toctree-l2"><a class="reference internal" href="02-plafoane-de-numerar.html">Plafoanele de numerar</a></li>
+<li class="toctree-l2"><a class="reference internal" href="03-tabloul-casa-si-banca.html">Tabloul Casă și bancă și alertele de trezorerie</a></li>
+<li class="toctree-l2"><a class="reference internal" href="04-dispozitia-de-casa.html">Dispoziția de plată sau de încasare către casierie</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Monetarul și închiderea zilei</a></li>
+</ul>
+</li>
+</ul>
+
+</div></div>
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Înapoi sus</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="edit-this-page">
+  <a class="muted-link" href="https://github.com/dhongu/manual-odoo/edit/20.0/content/casierie/05-monetarul-si-inchiderea-zilei.md" rel="edit" title="Editează pagina">
+    <svg><use href="#svg-pencil"></use></svg>
+    <span class="visually-hidden">Editează pagina</span>
+  </a>
+</div><div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Schimbă tema: luminoasă, întunecată sau automată">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="monetarul-si-inchiderea-zilei">
+<span id="monetarul-și-închiderea-zilei"></span><h1>Monetarul și închiderea zilei<a class="headerlink" href="#monetarul-si-inchiderea-zilei" title="Link to this heading">¶</a></h1>
+<p>La sfârșitul zilei, casierul numără numerarul, înregistrează diferența față de registru și închide ziua. După închidere, Odoo blochează orice notă contabilă pe contul casei cu data zilei închise sau cu o dată anterioară.</p>
+<section id="cine-lucreaza-in-registru">
+<span id="cine-lucrează-în-registru"></span><h2>Cine lucrează în registru<a class="headerlink" href="#cine-lucreaza-in-registru" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Rol</p></th>
+<th class="head"><p>Ce poate face</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Contabil, cu dreptul <strong>Administrator</strong> în aplicația <strong>Contabilitate</strong></p></td>
+<td><p>toate operațiunile, pe toate casele, inclusiv redeschiderea zilei</p></td>
+</tr>
+<tr class="row-odd"><td><p>Casier, cu dreptul <strong>Operator registru de casă</strong></p></td>
+<td><p>numără numerarul, înregistrează diferența și închide ziua, doar pe casele la care este alocat</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Casierul deschide registrul din aplicația <strong>Registru de casă</strong>. Contabilul îl alocă în câmpul <strong>Operatori casă</strong> de pe jurnalul casei. Dacă lista este goală, niciun operator nu vede casa.</p>
+</section>
+<section id="inainte-de-a-incepe">
+<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Verificați că toate încasările, plățile și operațiile zilei sunt înregistrate în registrul de casă.</p></li>
+<li><p>Verificați cupiurile în meniul <strong>Configurare → Cupiuri numerar</strong>. Odoo are cupiurile pentru leu și euro; pentru altă valută, adăugați cupiurile.</p></li>
+<li><p>Dacă procedura internă cere numărarea zilnică, bifați pe jurnalul casei opțiunea <strong>Monetar obligatoriu la închiderea zilei</strong>.</p></li>
+<li><p>Cereți contabilului să verifice <strong>Cont profit</strong> și <strong>Cont pierderi</strong> de pe jurnalul casei, deoarece Odoo le propune pentru diferențe. Dacă jurnalul a rămas pe conturile generice 999, Odoo propune 65882 pentru lipsă și 7588 pentru plus.</p></li>
+</ul>
+<p><img alt="Lista cupiurilor de numerar, cu moneda, valoarea și tipul fiecărei cupiuri" src="../_images/zi_11_cupiuri.png" /></p>
+</section>
+<section id="numarati-numerarul">
+<span id="1-numărați-numerarul"></span><h2>1. Numărați numerarul<a class="headerlink" href="#numarati-numerarul" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Deschideți registrul zilei și apăsați <strong>Numără numerarul</strong>.</p></li>
+</ul>
+<p>Odoo afișează pagina <strong>Monetar</strong>, cu un rând pentru fiecare cupiură activă din moneda casei.</p>
+<ul class="simple">
+<li><p>Completați coloana <strong>Cantitate</strong> cu numărul de bucăți din fiecare cupiură.</p></li>
+</ul>
+<p>Odoo calculează <strong>Numerar numărat</strong> și <strong>Diferență la numărare</strong>, care este numerarul numărat minus <strong>Sold final</strong>. O lipsă apare cu roșu, iar un plus apare cu verde.</p>
+<p><img alt="Registrul zilei cu pagina Monetar completată, numerarul numărat și diferența la numărare" src="../_images/zi_12_monetar_numarare.png" /></p>
+<p>Dacă apăsați din nou <strong>Numără numerarul</strong>, Odoo adaugă doar cupiurile care lipsesc și păstrează cantitățile completate.</p>
+</section>
+<section id="tipariti-monetarul">
+<span id="2-tipăriți-monetarul"></span><h2>2. Tipăriți monetarul<a class="headerlink" href="#tipariti-monetarul" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Apăsați <strong>Tipărește monetarul</strong>.</p></li>
+</ul>
+<p>Odoo generează situația numerarului pe cupiuri, cu numerarul numărat, soldul scriptic și diferența.</p>
+<ul class="simple">
+<li><p>Semnați documentul împreună cu persoana care verifică și păstrați documentul lângă registrul zilei.</p></li>
+</ul>
+<p><strong>Sfat:</strong> tipăriți monetarul înainte de a înregistra diferența. Astfel, documentul arată lipsa sau plusul constatat.</p>
+<p><img alt="Monetarul tipărit, cu bancnotele și monedele pe grupuri, numerarul numărat, soldul scriptic și diferența" src="../_images/zi_13_monetar_pdf.png" /></p>
+</section>
+<section id="inregistrati-diferenta">
+<span id="3-înregistrați-diferența"></span><h2>3. Înregistrați diferența<a class="headerlink" href="#inregistrati-diferenta" title="Link to this heading">¶</a></h2>
+<p>Butonul <strong>Înregistrează diferența</strong> apare doar dacă diferența nu este zero.</p>
+<ul class="simple">
+<li><p>Apăsați <strong>Înregistrează diferența</strong>.</p></li>
+</ul>
+<p>Odoo deschide fereastra <strong>Operațiune registrul de casă</strong>, completată cu <strong>Retragere</strong> pentru o lipsă sau cu <strong>Depunere</strong> pentru un plus, și cu suma diferenței.</p>
+<p><strong>Atenție:</strong> Odoo propune contul de pierderi sau de profit al jurnalului, dar nu alege contul potrivit situației. Verificați câmpul <strong>Cont</strong> împreună cu contabilul înainte de confirmare.</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Situație</p></th>
+<th class="head"><p>Cont</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Lipsă care nu se impută nimănui</p></td>
+<td><p>contul de pierderi al jurnalului: 6588, de preferat analiticul nedeductibil 65882</p></td>
+</tr>
+<tr class="row-odd"><td><p>Plus de casă</p></td>
+<td><p>contul de profit al jurnalului, de regulă 7588</p></td>
+</tr>
+<tr class="row-even"><td><p>Diferență în curs de clarificare</p></td>
+<td><p>473, temporar, până la clarificare</p></td>
+</tr>
+<tr class="row-odd"><td><p>Lipsă imputată casierului, cu acordul lui, pe baza notei de constatare</p></td>
+<td><p>4282</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Codul fiscal nu menționează expres lipsa de numerar. Varianta prudentă este să o tratați ca nedeductibilă la impozitul pe profit. Contabilul decide pe baza documentelor.</p>
+<p>Dacă ați înregistrat deja lipsa pe cheltuială și o imputați ulterior, contabilul înregistrează 4282 = 7588.</p>
+<ul class="simple">
+<li><p>Verificați câmpul <strong>Cont</strong> și apăsați <strong>Confirmare</strong>.</p></li>
+</ul>
+<p><img alt="Fereastra Operațiune registrul de casă, completată cu diferența de la monetar" src="../_images/zi_14_inregistrare_diferenta.png" /></p>
+<p>Odoo adaugă mișcarea în registru și recalculează soldul. <strong>Sold final</strong> devine egal cu <strong>Numerar numărat</strong>, iar butonul <strong>Înregistrează diferența</strong> dispare.</p>
+<p><img alt="Registrul după înregistrarea diferenței, cu linia nouă și diferența la numărare zero" src="../_images/zi_15_monetar_inregistrat.png" /></p>
+<p>La o casă în valută, Odoo blochează butonul. Contabilul înregistrează diferența printr-o notă contabilă cu suma în valută.</p>
+</section>
+<section id="inchideti-ziua">
+<span id="4-închideți-ziua"></span><h2>4. Închideți ziua<a class="headerlink" href="#inchideti-ziua" title="Link to this heading">¶</a></h2>
+<p><strong>Atenție:</strong> închiderea unei zile blochează și toate zilele dinaintea ei, chiar dacă apar ca <strong>Deschisă</strong>. Închideți zilele în ordine, una câte una.</p>
+<ul class="simple">
+<li><p>Apăsați <strong>Închide ziua</strong> și confirmați cu <strong>Ok</strong>.</p></li>
+</ul>
+<p><img alt="Fereastra de confirmare a închiderii zilei, cu efectul închiderii" src="../_images/zi_06_confirmare_inchidere.png" /></p>
+<p>Odoo trece registrul în starea <strong>Închisă</strong> și completează <strong>Sold la închidere</strong>, <strong>Închisă de</strong> și <strong>Închisă la</strong>.</p>
+<p>Pe un registru închis, butoanele <strong>Încasare</strong>, <strong>Plată</strong>, <strong>Operație</strong> și <strong>Închide ziua</strong> dispar și apare butonul <strong>Redeschide</strong>. Registrul și monetarul nu se mai pot modifica sau șterge.</p>
+<p><img alt="Registrul închis, cu starea Închisă, soldul la închidere, utilizatorul și data închiderii" src="../_images/zi_07_registru_inchis.png" /></p>
+<p>Odoo blochează închiderea în următoarele cazuri:</p>
+<ul class="simple">
+<li><p>Data registrului este în viitor.</p></li>
+<li><p>Soldul final este negativ.</p></li>
+<li><p>Monetarul este obligatoriu, dar lipsește sau are o diferență neînregistrată.</p></li>
+</ul>
+</section>
+<section id="corectati-o-operatiune-dintr-o-zi-inchisa">
+<span id="5-corectați-o-operațiune-dintr-o-zi-închisă"></span><h2>5. Corectați o operațiune dintr-o zi închisă<a class="headerlink" href="#corectati-o-operatiune-dintr-o-zi-inchisa" title="Link to this heading">¶</a></h2>
+<p>Dacă încercați să postați o notă pe contul casei cu data unei zile închise, Odoo blochează nota. La fel blochează readucerea în ciornă și ștergerea unei astfel de note.</p>
+<p><img alt="Mesajul de blocare afișat la postarea unei note într-o zi închisă" src="../_images/zi_08_blocare_postare.png" /></p>
+<p>Corectați de regulă fără redeschidere:</p>
+<ul class="simple">
+<li><p>Înregistrați o notă de corecție sau un storno cu data la care ați constatat eroarea.</p></li>
+<li><p>Scrieți în notă numărul și data operațiunii corectate.</p></li>
+</ul>
+<p>Dacă eroarea ține de un an precedent sau afectează TVA, cereți contabilului să facă nota.</p>
+<p>Documentul justificativ păstrează data reală a operațiunii. Zilele închise rămân neschimbate, iar corecția apare în registrul zilei curente.</p>
+</section>
+<section id="redeschideti-ziua">
+<span id="6-redeschideți-ziua"></span><h2>6. Redeschideți ziua<a class="headerlink" href="#redeschideti-ziua" title="Link to this heading">¶</a></h2>
+<p>Butonul <strong>Redeschide</strong> apare doar contabilului. Redeschideți ziua doar dacă este necesar ca o corecție să apară chiar în ziua greșită. Nu redeschideți o zi dintr-o lună deja declarată fără acordul contabilului-șef.</p>
+<p><strong>Atenție:</strong> Odoo redeschide și zilele închise de după ziua selectată, pentru aceeași casă.</p>
+<ul class="simple">
+<li><p>Deschideți registrul închis, apăsați <strong>Redeschide</strong> și confirmați cu <strong>Ok</strong>.</p></li>
+</ul>
+<p><img alt="Fereastra de confirmare a redeschiderii, cu avertismentul despre zilele următoare" src="../_images/zi_09_confirmare_redeschidere.png" /></p>
+<p>Odoo trece registrul în starea <strong>Deschisă</strong> și păstrează în istoric cine a închis, cine a redeschis și soldul de la închidere.</p>
+<ul class="simple">
+<li><p>Înregistrați corecția, apoi închideți din nou toate zilele redeschise, în ordine.</p></li>
+</ul>
+<p><img alt="Registrul redeschis, cu închiderea și redeschiderea vizibile în istoric" src="../_images/zi_10_registru_redeschis.png" /></p>
+</section>
+<section id="cazuri-speciale">
+<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Mesajul începe cu</p></th>
+<th class="head"><p>Ce faceți</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>„Nu se poate închide o zi din viitor”</p></td>
+<td><p>Închideți ziua după ce s-a încheiat</p></td>
+</tr>
+<tr class="row-odd"><td><p>„Soldul registrului de casă … este negativ”</p></td>
+<td><p>Înregistrați încasarea care lipsește sau corectați data unei note</p></td>
+</tr>
+<tr class="row-even"><td><p>„Numărați numerarul pe cupiuri înainte de închiderea registrului de casă”</p></td>
+<td><p>Numărați numerarul, apoi închideți ziua</p></td>
+</tr>
+<tr class="row-odd"><td><p>„Numerarul numărat în registrul de casă … diferă de soldul contului casei”</p></td>
+<td><p>Verificați numărarea și înregistrați diferența</p></td>
+</tr>
+<tr class="row-even"><td><p>„Monetarul unei zile închise nu se poate modifica”</p></td>
+<td><p>Redeschideți ziua, corectați și închideți din nou</p></td>
+</tr>
+<tr class="row-odd"><td><p>„Doar un contabil poate redeschide un registru de casă închis”</p></td>
+<td><p>Cereți contabilului să redeschidă ziua</p></td>
+</tr>
+<tr class="row-even"><td><p>„Nu sunteți alocat ca operator al casieriei”</p></td>
+<td><p>Cereți contabilului să vă adauge în <strong>Operatori casă</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p>„Nu sunt definite cupiuri pentru”</p></td>
+<td><p>Adăugați cupiurile valutei în <strong>Cupiuri numerar</strong></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          
+          <a class="prev-page" href="04-dispozitia-de-casa.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Anteriorul</span>
+                </div>
+                
+                <div class="title">Dispoziția de plată sau de încasare către casierie</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2026, Terrabit Solutions
+            </div>
+            Realizat cu 
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            Pe această pagină
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Monetarul și închiderea zilei</a><ul>
+<li><a class="reference internal" href="#cine-lucreaza-in-registru">Cine lucrează în registru</a></li>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
+<li><a class="reference internal" href="#numarati-numerarul">1. Numărați numerarul</a></li>
+<li><a class="reference internal" href="#tipariti-monetarul">2. Tipăriți monetarul</a></li>
+<li><a class="reference internal" href="#inregistrati-diferenta">3. Înregistrați diferența</a></li>
+<li><a class="reference internal" href="#inchideti-ziua">4. Închideți ziua</a></li>
+<li><a class="reference internal" href="#corectati-o-operatiune-dintr-o-zi-inchisa">5. Corectați o operațiune dintr-o zi închisă</a></li>
+<li><a class="reference internal" href="#redeschideti-ziua">6. Redeschideți ziua</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=e8839364"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/translations.js?v=055b6fdf"></script>
+    </body>
+</html>

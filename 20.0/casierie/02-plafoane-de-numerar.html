@@ -1,0 +1,535 @@
+<!doctype html>
+<html class="no-js" lang="ro" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Tabloul Casă și bancă și alertele de trezorerie" href="03-tabloul-casa-si-banca.html"><link rel="prev" title="Registrul de casă" href="01-registrul-de-casa.html">
+        <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/casierie/02-plafoane-de-numerar.html">
+        <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
+        <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
+
+    <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
+        <title>Plafoanele de numerar - Manual Odoo 20</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/terrabit.css?v=6ecda574" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #006F42;
+  --color-brand-content: #006F42;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #9CCB8E;
+  --color-brand-content: #9CCB8E;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #9CCB8E;
+  --color-brand-content: #9CCB8E;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Afișează sau ascunde meniul">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Afișează sau ascunde cuprinsul paginii">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Salt la conținut</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">Manual Odoo 20</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Schimbă tema: luminoasă, întunecată sau automată">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  <div class="sidebar-logo-container">
+    <img class="sidebar-logo only-light" src="../_static/terrabit_logo.svg" alt="Light Logo"/>
+    <img class="sidebar-logo only-dark" src="../_static/terrabit_logo_dark.svg" alt="Dark Logo"/>
+  </div>
+  
+  <span class="sidebar-brand-text">Manual Odoo 20</span>
+  
+</a><div class="tb-versiuni">
+  <span class="tb-versiune-activa" aria-current="true">Odoo 20</span>
+  <a href="https://www.terrabit.ro/manuale">Odoo 19</a>
+</div><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Căutare" name="q" aria-label="Căutare">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="../casierie.html">Casierie</a><input aria-label="Afișează sau ascunde capitolul Casierie" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="01-registrul-de-casa.html">Registrul de casă</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Plafoanele de numerar</a></li>
+<li class="toctree-l2"><a class="reference internal" href="03-tabloul-casa-si-banca.html">Tabloul Casă și bancă și alertele de trezorerie</a></li>
+<li class="toctree-l2"><a class="reference internal" href="04-dispozitia-de-casa.html">Dispoziția de plată sau de încasare către casierie</a></li>
+<li class="toctree-l2"><a class="reference internal" href="05-monetarul-si-inchiderea-zilei.html">Monetarul și închiderea zilei</a></li>
+</ul>
+</li>
+</ul>
+
+</div></div>
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Înapoi sus</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="edit-this-page">
+  <a class="muted-link" href="https://github.com/dhongu/manual-odoo/edit/20.0/content/casierie/02-plafoane-de-numerar.md" rel="edit" title="Editează pagina">
+    <svg><use href="#svg-pencil"></use></svg>
+    <span class="visually-hidden">Editează pagina</span>
+  </a>
+</div><div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Schimbă tema: luminoasă, întunecată sau automată">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="plafoanele-de-numerar">
+<h1>Plafoanele de numerar<a class="headerlink" href="#plafoanele-de-numerar" title="Link to this heading">¶</a></h1>
+<p>Odoo verifică plafoanele din Legea 70/2015 la confirmarea fiecărei plăți și încasări în numerar. Dacă operațiunea depășește un plafon, Odoo blochează confirmarea și afișează plafonul depășit.</p>
+<p>Verificarea se aplică documentelor <strong>Încasare</strong> și <strong>Plată</strong> care au partener. Mișcările făcute cu butonul <strong>Operație</strong> din registrul de casă nu sunt verificate.</p>
+<p>Verificarea se face înainte de generarea notei contabile, deci nu rămân note de stornat.</p>
+<section id="plafoanele-verificate">
+<h2>Plafoanele verificate<a class="headerlink" href="#plafoanele-verificate" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Plafon</p></th>
+<th class="head"><p>Valoare implicită</p></th>
+<th class="head"><p>Ce face Odoo</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Încasări și plăți cu o firmă, PFA, întreprindere individuală sau liber-profesionist, pe zi</p></td>
+<td><p>5.000 lei</p></td>
+<td><p>blochează operațiunea</p></td>
+</tr>
+<tr class="row-odd"><td><p>Încasări și plăți cu o persoană fizică, pe zi</p></td>
+<td><p>10.000 lei</p></td>
+<td><p>blochează operațiunea</p></td>
+</tr>
+<tr class="row-even"><td><p>Total plăți către firme, PFA, întreprinderi individuale și liber-profesioniști, pe zi</p></td>
+<td><p>10.000 lei</p></td>
+<td><p>blochează operațiunea</p></td>
+</tr>
+<tr class="row-odd"><td><p>Numerar pe aceeași factură</p></td>
+<td><p>plafonul partenerului</p></td>
+<td><p>blochează operațiunea</p></td>
+</tr>
+<tr class="row-even"><td><p>Soldul casei la sfârșitul zilei</p></td>
+<td><p>50.000 lei</p></td>
+<td><p>creează o alertă, nu blochează</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Odoo stabilește plafonul după codul fiscal al partenerului: cu cod fiscal aplică 5.000 lei, fără cod fiscal aplică 10.000 lei.</p>
+<p><strong>Atenție:</strong> completați codul fiscal pe contactul fiecărei firme și al fiecărui PFA înainte de prima operațiune în numerar. Altfel, Odoo permite 10.000 lei, deși legea permite 5.000 lei.</p>
+<p>Legea prevede o amendă de 25% din suma care depășește plafonul, dar nu mai puțin de 500 lei.</p>
+<p><strong>Atenție:</strong> legea interzice numerarul la împrumuturile cu persoane fizice, inclusiv la restituirea lor, indiferent de sumă. De exemplu, asociatul nu poate împrumuta firma în numerar. Odoo nu verifică această regulă.</p>
+<p>Odoo adună separat încasările și separat plățile în numerar din aceeași zi cu același partener. Dacă partenerul este o companie cu mai multe contacte, Odoo adună operațiunile tuturor contactelor.</p>
+<p>Sumele în valută se convertesc în moneda companiei la data plății. Plățile din jurnalele de bancă nu se verifică.</p>
+<p>Odoo verifică zilnic soldul fiecărei case și trimite alerta responsabilului de trezorerie. Depuneți la bancă suma peste plafon în cel mult două zile lucrătoare. Legea admite depășirea timp de trei zile lucrătoare pentru salarii și alte operațiuni cu persoane fizice.</p>
+</section>
+<section id="inainte-de-a-incepe">
+<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Verificați că aveți dreptul de a modifica setările aplicației <strong>Contabilitate</strong>.</p></li>
+<li><p>Verificați că țara fiscală a companiei este România, deoarece Odoo verifică plafoanele doar pentru aceste companii.</p></li>
+</ul>
+</section>
+<section id="verificati-plafoanele">
+<span id="1-verificați-plafoanele"></span><h2>1. Verificați plafoanele<a class="headerlink" href="#verificati-plafoanele" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>În aplicația <strong>Contabilitate</strong>, deschideți meniul <strong>Configurare → Setări</strong> și găsiți secțiunea <strong>Casierie și bancă (RO)</strong>.</p></li>
+<li><p>În grupul <strong>Plafoane numerar (Legea 70/2015)</strong>, verificați că opțiunea <strong>Impune plafoane numerar (Legea 70/2015)</strong> este bifată.</p></li>
+<li><p>Selectați <strong>Responsabilul de trezorerie</strong>. Fără el, Odoo nu trimite alerta de sold.</p></li>
+<li><p>Verificați valorile celor patru plafoane și salvați.</p></li>
+</ul>
+<p><strong>Atenție:</strong> modificați plafoanele doar împreună cu contabilul. Un plafon modificat se aplică tuturor partenerilor, atât la încasări, cât și la plăți. Dacă debifați opțiunea, Odoo nu mai blochează nicio operațiune.</p>
+<p>Legea prevede plafoane mai mari pentru unele magazine:</p>
+<ul class="simple">
+<li><p>Magazinele cash and carry pot încasa 10.000 lei pe zi de la o firmă. Plafonul plăților către furnizorii obișnuiți rămâne 5.000 lei.</p></li>
+<li><p>Magazinele cash and carry, supermagazinele și hipermagazinele pot avea în casă 500.000 lei la sfârșitul zilei.</p></li>
+</ul>
+<p><img alt="Secțiunea Casierie și bancă (RO) din setări, cu alerta de tranzacții nereconciliate și plafoanele de numerar" src="../_images/cb_01_setari.png" /></p>
+</section>
+<section id="inregistrati-o-plata-in-numerar-sub-plafon">
+<span id="2-înregistrați-o-plată-în-numerar-sub-plafon"></span><h2>2. Înregistrați o plată în numerar sub plafon<a class="headerlink" href="#inregistrati-o-plata-in-numerar-sub-plafon" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Deschideți meniul <strong>Furnizori → Plăți</strong> și creați o plată în jurnalul casei, de exemplu de 4.000 lei.</p></li>
+<li><p>Apăsați <strong>Confirmă</strong>.</p></li>
+</ul>
+<p>Odoo confirmă plata, deoarece totalul zilei cu acest partener este sub 5.000 lei.</p>
+<p><img alt="Plată în numerar de 4.000 lei către o persoană juridică, confirmată" src="../_images/cb_02_plata_numerar.png" /></p>
+</section>
+<section id="ce-se-intampla-la-depasirea-plafonului-zilnic">
+<span id="3-ce-se-întâmplă-la-depășirea-plafonului-zilnic"></span><h2>3. Ce se întâmplă la depășirea plafonului zilnic<a class="headerlink" href="#ce-se-intampla-la-depasirea-plafonului-zilnic" title="Link to this heading">¶</a></h2>
+<p>Dacă în aceeași zi confirmați o a doua plată de 1.500 lei către același partener, totalul zilei ajunge la 5.500 lei. Odoo blochează plata și afișează plafonul, partenerul, data și totalul.</p>
+<p><img alt="Mesajul de blocare la depășirea plafonului zilnic pentru un partener" src="../_images/cb_03_eroare_plafon.png" /></p>
+<p>Pentru a continua, plătiți diferența prin bancă sau în altă zi.</p>
+<p><strong>Atenție:</strong> dacă suma ține de aceeași factură, plata în altă zi nu este permisă. Vedeți pasul 4.</p>
+</section>
+<section id="ce-se-intampla-la-o-factura-peste-plafon">
+<span id="4-ce-se-întâmplă-la-o-factură-peste-plafon"></span><h2>4. Ce se întâmplă la o factură peste plafon<a class="headerlink" href="#ce-se-intampla-la-o-factura-peste-plafon" title="Link to this heading">¶</a></h2>
+<p>O factură cu valoare peste plafon se achită în numerar cel mult până la plafon. Diferența se achită prin bancă, chiar dacă plățile sunt în zile diferite.</p>
+<p><strong>Sfat:</strong> plătiți partea în numerar într-o singură tranșă, deoarece legea interzice plățile fragmentate. Odoo permite mai multe tranșe dacă împreună nu depășesc plafonul.</p>
+<p>Exemplu, pentru o factură de 12.100 lei către o firmă:</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Plata</p></th>
+<th class="head"><p>Sumă</p></th>
+<th class="head"><p>Rezultat</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>numerar</p></td>
+<td><p>4.000 lei</p></td>
+<td><p>permisă</p></td>
+</tr>
+<tr class="row-odd"><td><p>bancă</p></td>
+<td><p>6.000 lei</p></td>
+<td><p>permisă</p></td>
+</tr>
+<tr class="row-even"><td><p>numerar, restul</p></td>
+<td><p>2.100 lei</p></td>
+<td><p>blocată: numerarul pe factură ajunge la 6.100 lei</p></td>
+</tr>
+<tr class="row-odd"><td><p>bancă, restul</p></td>
+<td><p>2.100 lei</p></td>
+<td><p>permisă</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul class="simple">
+<li><p>Deschideți factura și apăsați <strong>Plătește</strong>.</p></li>
+</ul>
+<p><img alt="Fereastra de plată deschisă pe factură, cu restul de 2.100 lei propus în jurnalul casei" src="../_images/cb_04_factura_inregistrare_plata.png" /></p>
+<ul class="simple">
+<li><p>Dacă jurnalul propus este al casei și numerarul pe factură depășește plafonul, selectați un jurnal de bancă.</p></li>
+<li><p>Apăsați <strong>Crează plata</strong>.</p></li>
+</ul>
+<p>Dacă păstrați jurnalul casei, Odoo blochează plata și afișează suma maximă care se poate achita în numerar.</p>
+<p><img alt="Mesajul de blocare a plății fragmentate în numerar pe o factură peste plafon" src="../_images/cb_05_eroare_fragmentare.png" /></p>
+<p>Regula se aplică oricărei plăți în numerar pe factură, nu doar celei de-a doua. O factură sub plafon se poate achita integral în numerar, dacă totalul zilei cu partenerul nu depășește plafonul.</p>
+<p>Odoo face această verificare doar când plata este reconciliată cu factura. Înregistrați plata cu butonul <strong>Plătește</strong> de pe factură.</p>
+</section>
+<section id="situatii-pe-care-odoo-nu-le-trateaza-separat">
+<span id="situații-pe-care-odoo-nu-le-tratează-separat"></span><h2>Situații pe care Odoo nu le tratează separat<a class="headerlink" href="#situatii-pe-care-odoo-nu-le-trateaza-separat" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Situația</p></th>
+<th class="head"><p>Ce prevede legea</p></th>
+<th class="head"><p>Ce face Odoo</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Vânzare în rate către o persoană fizică</p></td>
+<td><p>permite ratele în numerar la o factură peste 10.000 lei</p></td>
+<td><p>blochează ratele care depășesc plafonul pe factură</p></td>
+</tr>
+<tr class="row-odd"><td><p>Restituire către o persoană fizică fără cont bancar</p></td>
+<td><p>permite restituirea integrală în numerar, pe baza declarației persoanei</p></td>
+<td><p>blochează suma peste 10.000 lei</p></td>
+</tr>
+<tr class="row-even"><td><p>Avans spre decontare</p></td>
+<td><p>cel mult 5.000 lei pe zi pentru plățile făcute de fiecare persoană din avans</p></td>
+<td><p>nu verifică aceste plăți</p></td>
+</tr>
+<tr class="row-odd"><td><p>Taxe plătite la buget</p></td>
+<td><p>nu prevede plafon</p></td>
+<td><p>blochează suma peste plafon, dacă o înregistrați ca <strong>Plată</strong></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>În aceste situații, cereți sfatul contabilului înainte de operațiune.</p>
+</section>
+<section id="cazuri-speciale">
+<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Mesajul începe cu</p></th>
+<th class="head"><p>Cauza</p></th>
+<th class="head"><p>Ce faceți</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>„Legea 70/2015: plafonul zilnic de numerar per partener”</p></td>
+<td><p>Totalul zilei cu partenerul depășește 5.000 lei sau 10.000 lei</p></td>
+<td><p>Plătiți diferența prin bancă</p></td>
+</tr>
+<tr class="row-odd"><td><p>„Legea 70/2015: plafonul total zilnic al plăților în numerar către persoane juridice”</p></td>
+<td><p>Plățile zilei către partenerii cu cod fiscal depășesc 10.000 lei</p></td>
+<td><p>Plătiți prin bancă sau în altă zi, dar nu pentru aceeași factură</p></td>
+</tr>
+<tr class="row-even"><td><p>„Legea 70/2015 (plăți fragmentate)”</p></td>
+<td><p>Numerarul pe factură depășește plafonul</p></td>
+<td><p>Achitați diferența facturii prin bancă</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Dacă Odoo blochează o plată care se face prin bancă, verificați jurnalul plății. Un jurnal de tip <strong>Numerar</strong> intră în verificare, chiar dacă operațiunea este bancară.</p>
+<p>Dacă Odoo nu blochează o operațiune de peste 5.000 lei cu o firmă, verificați codul fiscal de pe contactul ei.</p>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="03-tabloul-casa-si-banca.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Următorul</span>
+                </div>
+                <div class="title">Tabloul Casă și bancă și alertele de trezorerie</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="01-registrul-de-casa.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Anteriorul</span>
+                </div>
+                
+                <div class="title">Registrul de casă</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2026, Terrabit Solutions
+            </div>
+            Realizat cu 
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            Pe această pagină
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Plafoanele de numerar</a><ul>
+<li><a class="reference internal" href="#plafoanele-verificate">Plafoanele verificate</a></li>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
+<li><a class="reference internal" href="#verificati-plafoanele">1. Verificați plafoanele</a></li>
+<li><a class="reference internal" href="#inregistrati-o-plata-in-numerar-sub-plafon">2. Înregistrați o plată în numerar sub plafon</a></li>
+<li><a class="reference internal" href="#ce-se-intampla-la-depasirea-plafonului-zilnic">3. Ce se întâmplă la depășirea plafonului zilnic</a></li>
+<li><a class="reference internal" href="#ce-se-intampla-la-o-factura-peste-plafon">4. Ce se întâmplă la o factură peste plafon</a></li>
+<li><a class="reference internal" href="#situatii-pe-care-odoo-nu-le-trateaza-separat">Situații pe care Odoo nu le tratează separat</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=e8839364"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/translations.js?v=055b6fdf"></script>
+    </body>
+</html>
