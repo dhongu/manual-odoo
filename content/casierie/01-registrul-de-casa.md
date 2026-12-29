@@ -159,4 +159,10 @@ Odoo generează fișierul pentru intervalul selectat.
 
 ## Pasul următor
 
-La sfârșitul zilei, numărați numerarul și închideți ziua. Vedeți articolul **Monetarul și închiderea zilei**.
+La sfârșitul zilei, numărați numerarul și închideți ziua:
+
+- Deschideți registrul zilei și apăsați **Numără numerarul**, apoi introduceți numărul de bancnote și de monede.
+- Dacă apare o diferență, stabiliți cu contabilul contul potrivit și apăsați **Înregistrează diferența**.
+- Apăsați **Închide ziua** și confirmați cu **Ok**.
+
+**Atenție:** după închidere, Odoo blochează orice notă contabilă pe contul casei cu data zilei închise sau cu o dată anterioară.

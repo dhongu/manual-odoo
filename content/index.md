@@ -2,7 +2,7 @@
 
 Manualele Terrabit pentru Odoo 20: pașii de lucru, setările și mesajele pe care le puteți întâlni.
 
-Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „monetar” sau „plafon”.
+Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „încasare” sau „plafon”.
 
 ```{toctree}
 :maxdepth: 2

@@ -5,6 +5,7 @@ author = "Terrabit Solutions"
 copyright = "2026, Terrabit Solutions"
 release = version = "20.0"
 language = "ro"
+locale_dirs = ["../locale"]
 
 extensions = ["myst_parser", "sphinx_copybutton"]
 source_suffix = {".md": "markdown"}
@@ -20,6 +21,7 @@ html_css_files = ["terrabit.css"]
 templates_path = ["templates"]
 html_copy_source = False
 html_show_sourcelink = False
+html_show_sphinx = False
 html_theme_options = {
     "source_repository": "https://github.com/dhongu/manual-odoo/",
     "source_branch": "20.0",
@@ -67,3 +69,28 @@ class SearchRomanianFaraDiacritice(SearchRomanian):
 
 
 languages["ro"] = SearchRomanianFaraDiacritice
+
+
+# Furo are câteva etichete pentru cititoarele de ecran scrise direct în șablon, fără traducere.
+ETICHETE = {
+    "Toggle site navigation sidebar": "Afișează sau ascunde meniul",
+    "Toggle table of contents sidebar": "Afișează sau ascunde cuprinsul paginii",
+    "Toggle Light / Dark / Auto color theme": "Schimbă tema: luminoasă, întunecată sau automată",
+}
+
+
+def traduce_etichetele(app, exception):
+    if exception or app.builder.format != "html":
+        return
+    for pagina in app.outdir.rglob("*.html"):
+        text = pagina.read_text(encoding="utf-8")
+        nou = text
+        for en, ro in ETICHETE.items():
+            nou = nou.replace(f'aria-label="{en}"', f'aria-label="{ro}"')
+        nou = nou.replace("Toggle navigation of ", "Afișează sau ascunde capitolul ")
+        if nou != text:
+            pagina.write_text(nou, encoding="utf-8")
+
+
+def setup(app):
+    app.connect("build-finished", traduce_etichetele)
