@@ -13,4 +13,6 @@ vanzari
 achizitii
 inventar
 casierie
+punct-de-vanzare
+cheltuieli
 ```
