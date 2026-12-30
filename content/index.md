@@ -7,5 +7,6 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „încasare�
 ```{toctree}
 :maxdepth: 2
 
+vanzari
 casierie
 ```
