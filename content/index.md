@@ -12,5 +12,6 @@ contacte
 vanzari
 achizitii
 inventar
+contabilitate
 casierie
 ```
