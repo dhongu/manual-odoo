@@ -91,13 +91,11 @@ Fără termen de plată, proforma arată 100% din comandă.
 
 Documentul are numărul comenzii urmat de **/2**. Cu modulul Terrabit de plăți pe comenzi, suma este totalul comenzii minus încasarea. Dacă nu există încasare, documentul arată un avans de 100%.
 
-Fără acest modul, suma este totalul comenzii minus prima linie a termenului de plată.
+Fără acest modul, suma este totalul comenzii minus prima linie a termenului de plată. Dacă oferta nu are termen de plată, suma este totalul comenzii.
 
 ![Proforma finală fără modulul de plăți pe comenzi, la un termen de plată 50% și 50%](images/of_13_proforma_finala.png)
 
 Dacă suma este un rest de plată, linia are textul **Sold … conform comenzii #**.
-
-**Atenție:** dacă oferta nu are termen de plată, proforma finală arată totalul comenzii și nu scade încasarea. Alegeți **Termene plată** înainte să o tipăriți.
 
 **Atenție:** fără modulul Terrabit de plăți pe comenzi, documentul presupune că avansul a fost încasat. Verificați încasarea înainte să îl trimiteți.
 
