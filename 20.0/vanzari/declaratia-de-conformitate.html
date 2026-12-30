@@ -1,0 +1,564 @@
+<!doctype html>
+<html class="no-js" lang="ro" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/vanzari/declaratia-de-conformitate.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/declaratia-de-conformitate.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Retur produse stocabile" href="retur-produse-stocabile.html"><link rel="prev" title="Greutatea și volumul pe comenzi și facturi" href="greutate-si-volum-pe-documente.html">
+        <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/vanzari/declaratia-de-conformitate.html">
+        <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
+        <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
+
+    <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
+        <title>Declarația de conformitate pe lot, livrare și factură - Manual Odoo 20</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/terrabit.css?v=6ecda574" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #006F42;
+  --color-brand-content: #006F42;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #9CCB8E;
+  --color-brand-content: #9CCB8E;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #9CCB8E;
+  --color-brand-content: #9CCB8E;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Afișează sau ascunde meniul">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Afișează sau ascunde cuprinsul paginii">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Salt la conținut</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">Manual Odoo 20</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Schimbă tema: luminoasă, întunecată sau automată">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  <div class="sidebar-logo-container">
+    <img class="sidebar-logo only-light" src="../_static/terrabit_logo.svg" alt="Light Logo"/>
+    <img class="sidebar-logo only-dark" src="../_static/terrabit_logo_dark.svg" alt="Dark Logo"/>
+  </div>
+  
+  <span class="sidebar-brand-text">Manual Odoo 20</span>
+  
+</a><div class="tb-versiuni">
+  <span class="tb-versiune-activa" aria-current="true">Odoo 20</span>
+  <a href="https://www.terrabit.ro/manuale">Odoo 19</a>
+</div><div class="tb-versiuni tb-limbi">
+  <span class="tb-versiune-activa" aria-current="true" lang="ro">Română</span>
+  <a href="../en/vanzari/declaratia-de-conformitate.html" hreflang="en" lang="en">English</a>
+</div><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Căutare" name="q" aria-label="Căutare">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="../vanzari.html">Vânzări</a><input aria-label="Afișează sau ascunde capitolul Vânzări" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta.html">Formular de ofertă</a></li>
+<li class="toctree-l2"><a class="reference internal" href="configurare-liste-de-pret.html">Configurare liste de preț</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-reducere.html">Comandă de vânzare cu reducere</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cantitate-minima-si-multiplu.html">Cantitate minimă și multiplu de vânzare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scanare-cotatie.html">Adăugarea produselor pe cotație prin scanare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-in-valuta.html">Comandă de vânzare în valută</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html">Comandă de vânzare - livrare integrală</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-cu-restanta.html">Comandă de vânzare - livrare cu restanță</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Comandă de vânzare - servicii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Vânzare de produse făcute la comandă (MTO)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Livrare directă de la furnizor la client</a></li>
+<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
+<li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Amânarea livrării până la încasare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Declarația de conformitate pe lot, livrare și factură</a></li>
+<li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Retur produse stocabile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Comandă de vânzare cu factură de avans</a></li>
+<li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Facturarea din livrări și loturi</a></li>
+<li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Vânzare directă cu livrare din factură</a></li>
+<li class="toctree-l2"><a class="reference internal" href="facturare-doar-din-comenzi.html">Facturarea produselor stocabile din comenzi</a></li>
+<li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Încasarea comenzilor de vânzare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Verificarea comenzilor înainte de procesare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Verificarea zilnică a comenzilor și livrărilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="urmarire-comenzi-in-lista.html">Urmărirea comenzilor și a stadiului lor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="marja/01-controlul-marjei-prezentare-si-configurare.html">Controlul costului, marjei și profitului pe vânzări</a></li>
+<li class="toctree-l2"><a class="reference internal" href="marja/02-marja-pe-comanda-si-vanzarea-sub-cost.html">Marja pe comandă și vânzarea sub cost</a></li>
+<li class="toctree-l2"><a class="reference internal" href="marja/03-costul-marfii-si-costul-kitului.html">Costul mărfii pe comandă și costul kitului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="marja/04-costul-pe-factura-si-raportul-de-profit.html">Costul pe factură și raportul de profit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="marja/05-vanzarile-din-magazin-in-raportul-de-profit.html">Vânzările din magazin în raportul de profit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Tabloul de bord al vânzărilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="analiza-vanzarilor-si-facturilor.html">Analiza vânzărilor și a facturilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri.html">Generare AWB curieri</a></li>
+<li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="retururi-si-garantii/01-retururi-si-garantii-rma.html">Retururi și garanții (RMA)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="retururi-si-garantii/02-cererea-de-retur-din-portal.html">Cererea de retur din contul clientului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="retururi-si-garantii/03-aprobarea-si-trimiterea-coletului.html">Aprobarea cererii și trimiterea coletului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="retururi-si-garantii/04-receptia-si-verificarea.html">Recepția coletului și verificarea produselor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="retururi-si-garantii/05-rezolvarea-si-inchiderea.html">Rezolvarea și închiderea cererii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="retururi-si-garantii/06-extensii-loturi-retragere-asistenta.html">Extensii: loturi, retragerea din contract și asistența</a></li>
+<li class="toctree-l2"><a class="reference internal" href="limita-de-credit/01-control-limita-de-credit.html">Control limită de credit pentru parteneri</a></li>
+<li class="toctree-l2"><a class="reference internal" href="limita-de-credit/02-setarile-verificarii.html">Setările verificării limitei de credit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="limita-de-credit/03-confirmarea-comenzilor-peste-limita.html">Confirmarea comenzilor peste limita de credit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="limita-de-credit/04-aprobarea-comenzilor-peste-limita.html">Aprobarea comenzilor peste limita de credit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="limita-de-credit/05-derogarea-temporara.html">Derogarea temporară de la limita de credit</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../achizitii.html">Achiziții</a><input aria-label="Afișează sau ascunde capitolul Achiziții" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/achizitie-integrala-produse-stocabile.html">Achiziție integrală produse stocabile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.html">Achiziție produse stocabile cu recepție pe bază de aviz</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/achizitie-de-servicii.html">Achiziție de servicii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/retur-de-produse-stocabile.html">Retur de produse stocabile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/cerere-de-oferta-comparativa-oferte-alternative.html">Cerere de ofertă comparativă (oferte alternative)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/aprovizionare-la-comanda-mto.html">Aprovizionare la comandă (MTO)</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../casierie.html">Casierie</a><input aria-label="Afișează sau ascunde capitolul Casierie" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/01-registrul-de-casa.html">Registrul de casă</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/02-plafoane-de-numerar.html">Plafoanele de numerar</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/03-tabloul-casa-si-banca.html">Tabloul Casă și bancă și alertele de trezorerie</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/04-dispozitia-de-casa.html">Dispoziția de plată sau de încasare către casierie</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/05-monetarul-si-inchiderea-zilei.html">Monetarul și închiderea zilei</a></li>
+</ul>
+</li>
+</ul>
+
+</div></div>
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Înapoi sus</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="edit-this-page">
+  <a class="muted-link" href="https://github.com/dhongu/manual-odoo/edit/20.0/content/vanzari/declaratia-de-conformitate.md" rel="edit" title="Editează pagina">
+    <svg><use href="#svg-pencil"></use></svg>
+    <span class="visually-hidden">Editează pagina</span>
+  </a>
+</div><div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Schimbă tema: luminoasă, întunecată sau automată">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="declaratia-de-conformitate-pe-lot-livrare-si-factura">
+<span id="declarația-de-conformitate-pe-lot-livrare-și-factură"></span><h1>Declarația de conformitate pe lot, livrare și factură<a class="headerlink" href="#declaratia-de-conformitate-pe-lot-livrare-si-factura" title="Link to this heading">¶</a></h1>
+<p>Mulți clienți cer, odată cu marfa, o declarație că produsele respectă standardele și specificațiile producătorului. Odoo tipărește această declarație din lot, din livrare sau din factură, cu număr și dată.</p>
+<p>Articolul este pentru responsabilul de calitate, gestionar și operatorul de facturare.</p>
+<p>La prima tipărire, Odoo creează declarația și îi dă un număr de forma DC/00001. La tipăririle următoare, Odoo folosește din nou aceeași declarație.</p>
+<p><strong>Atenție:</strong> textul declarației este fix. Această declarație nu înlocuiește declarația UE de conformitate pentru produsele cu marcaj CE. Dacă un client cere alt formular, aveți nevoie de un raport separat.</p>
+<section id="inainte-de-a-incepe">
+<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<p>Configurarea se face o singură dată. Aveți nevoie de:</p>
+<ul class="simple">
+<li><p>adresa și CUI-ul companiei, completate, deoarece apar pe declarație;</p></li>
+<li><p>numărul de la Registrul Comerțului, care apare dacă este completat în localizarea românească;</p></li>
+<li><p>dreptul de utilizator în <strong>Vânzări</strong>, pentru meniul declarațiilor, și în <strong>Inventar</strong>, pentru loturi și livrări.</p></li>
+</ul>
+<p>Dacă lucrați cu loturi:</p>
+<ul class="simple">
+<li><p>Deschideți <strong>Inventar → Configurare → Setări</strong> și bifați <strong>Loturi &amp; Numere seriale</strong>. Salvați.</p></li>
+<li><p>Pe fiecare produs urmărit pe loturi, deschideți pagina <strong>Inventar</strong>.</p></li>
+<li><p>Dacă declarația trebuie să arate data expirării, bifați <strong>Data expirării</strong>.</p></li>
+</ul>
+</section>
+<section id="completati-referintele-de-calitate-pe-produs">
+<span id="1-completați-referințele-de-calitate-pe-produs"></span><h2>1. Completați referințele de calitate pe produs<a class="headerlink" href="#completati-referintele-de-calitate-pe-produs" title="Link to this heading">¶</a></h2>
+<p><strong>Cine face pasul:</strong> responsabilul de calitate.</p>
+<ul class="simple">
+<li><p>Deschideți <strong>Vânzări → Produse → Produse</strong> și deschideți produsul.</p></li>
+<li><p>Deschideți pagina <strong>Control calitate</strong>.</p></li>
+<li><p>Completați <strong>Standardul de firmă</strong>, <strong>Fișa tehnică</strong>, <strong>Specificație tehnică</strong> și <strong>Standarde</strong>.</p></li>
+</ul>
+<p><strong>Fișa tehnică</strong> și <strong>Specificație tehnică</strong> sunt texte, de exemplu „FT-14/2025”. În <strong>Standarde</strong> scrieți standardele aplicabile și, dacă este nevoie, condițiile de păstrare.</p>
+<p>Declarația tipărește doar referințele completate.</p>
+<p><img alt="Pagina Control calitate a unui produs, cu standardul de firmă, fișa tehnică, specificația tehnică și standardele completate" src="../_images/dcf_01_produs_control_calitate.png" /></p>
+</section>
+<section id="completati-data-producerii-pe-lot">
+<span id="2-completați-data-producerii-pe-lot"></span><h2>2. Completați data producerii pe lot<a class="headerlink" href="#completati-data-producerii-pe-lot" title="Link to this heading">¶</a></h2>
+<p><strong>Cine face pasul:</strong> responsabilul de calitate sau gestionarul.</p>
+<ul class="simple">
+<li><p>Deschideți <strong>Inventar → Produse → Loturi / Numere seriale</strong> și deschideți lotul.</p></li>
+<li><p>În secțiunea <strong>Informații</strong>, completați <strong>Data producere</strong>. Salvați.</p></li>
+</ul>
+<p>Data producerii devine data declarației lotului. La loturile cu dată de expirare, ea este și data planului de control al calității. <strong>Data producere</strong> nu modifică data expirării.</p>
+<p><strong>Atenție:</strong> completați data înainte de prima tipărire. Declarația păstrează data pe care o are la creare. Dacă ștergeți data, Odoo pune la loc data creării lotului.</p>
+<p><img alt="Formularul unui lot, cu câmpul Data producere în secțiunea Informații" src="../_images/dcf_02_lot_data_producere.png" /></p>
+</section>
+<section id="tipariti-declaratia-din-lot">
+<span id="3-tipăriți-declarația-din-lot"></span><h2>3. Tipăriți declarația din lot<a class="headerlink" href="#tipariti-declaratia-din-lot" title="Link to this heading">¶</a></h2>
+<p><strong>Cine face pasul:</strong> gestionarul sau responsabilul de calitate.</p>
+<ul class="simple">
+<li><p>În formularul lotului, apăsați meniul <strong>⋮</strong>.</p></li>
+<li><p>Selectați <strong>Tipăriți → Declarație de conformitate</strong>.</p></li>
+</ul>
+<p>Odoo creează declarația lotului, dacă nu există, și generează PDF-ul. Dacă lotul nu are dată de producere, declarația primește data zilei.</p>
+<p>Înainte de a trimite documentul, verificați:</p>
+<ol class="arabic simple">
+<li><p>compania care emite declarația: nume, CUI, număr de registru și adresă;</p></li>
+<li><p>numele produsului, numărul lotului și data expirării, dacă lotul are expirare;</p></li>
+<li><p>lista de sub „este realizat în conformitate cu”;</p></li>
+<li><p>data planului de control al calității.</p></li>
+</ol>
+<p><img alt="Declarația de conformitate DC/00001 pentru o vopsea lavabilă, cu lotul, data expirării, standardele și rândul de semnătură" src="../_images/dcf_03_declaratie_din_lot.png" /></p>
+<p>Odoo nu tipărește semnătura. Semnați documentul după tipărire. Capturile arată o companie demonstrativă fără CUI și număr de registru.</p>
+</section>
+<section id="tipariti-declaratiile-din-livrare">
+<span id="4-tipăriți-declarațiile-din-livrare"></span><h2>4. Tipăriți declarațiile din livrare<a class="headerlink" href="#tipariti-declaratiile-din-livrare" title="Link to this heading">¶</a></h2>
+<p><strong>Cine face pasul:</strong> gestionarul.</p>
+<p>Declarațiile se tipăresc doar pentru livrările către clienți. Pe o recepție, un retur sau un transfer intern, Odoo afișează un mesaj și nu creează declarații. Regula este aceeași pentru formularul 2.</p>
+<ul class="simple">
+<li><p>Deschideți <strong>Inventar → Operații → Transferuri → Livrări</strong> și deschideți livrarea.</p></li>
+<li><p>Apăsați meniul <strong>⋮</strong> și selectați <strong>Tipăriți</strong>.</p></li>
+<li><p>Selectați <strong>Declarație de conformitate</strong>.</p></li>
+</ul>
+<p><img alt="Livrare în starea Efectuat, cu meniul Tipăriți și cele două declarații de conformitate" src="../_images/dcf_04_livrare_meniu_tiparire.png" /></p>
+<p>Odoo tipărește câte o declarație pentru fiecare lot livrat. Pentru fiecare produs fără lot tipărește o declarație pe produs, cu data efectivă a livrării. Serviciile nu primesc declarație.</p>
+<p>Verificați că apar toate loturile și toate produsele fără lot din livrare. Pentru pașii de livrare, vedeți articolul <a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html"><span class="std std-doc">Comandă de vânzare - livrare integrală</span></a>.</p>
+<p><img alt="Două declarații de conformitate tipărite dintr-o livrare: una pentru un produs cu lot și una pentru un produs fără lot" src="../_images/dcf_05_declaratie_din_livrare.png" /></p>
+</section>
+<section id="tipariti-declaratia-pe-livrare-formularul-2">
+<span id="5-tipăriți-declarația-pe-livrare-formularul-2"></span><h2>5. Tipăriți declarația pe livrare (formularul 2)<a class="headerlink" href="#tipariti-declaratia-pe-livrare-formularul-2" title="Link to this heading">¶</a></h2>
+<p><strong>Cine face pasul:</strong> gestionarul.</p>
+<p>Folosiți acest formular dacă clientul vrea un singur document pentru toată livrarea. El conține un angajament privind siguranța consumatorilor, siguranța alimentelor și condițiile de păstrare.</p>
+<ul class="simple">
+<li><p>În livrare, apăsați meniul <strong>⋮</strong> și selectați <strong>Tipăriți</strong>.</p></li>
+<li><p>Selectați <strong>Declarație de conformitate 2</strong>.</p></li>
+</ul>
+<p>Folosiți formularul doar pentru produsele la care firma poate susține acest angajament. Responsabilul de calitate aprobă folosirea lui.</p>
+<p><strong>Atenție:</strong> nu folosiți formularul la produsele cu dată limită de consum. Păstrați o copie a documentului semnat.</p>
+<p>Documentul arată compania, punctul de lucru al depozitului, comanda clientului și un tabel cu produsele. Coloana <strong>Condiții de păstrare și transport</strong> preia textul din <strong>Standarde</strong> de pe produs.</p>
+<p>Coloana <strong>Data expirării</strong> arată data din câmpul <strong>Expirare</strong> al lotului.</p>
+<p>La comandă apare referința clientului, deci completați <strong>Referință Client</strong> în comandă. Formularul 2 nu are număr și nu apare în lista declarațiilor.</p>
+<p><img alt="Declarația de conformitate 2, cu tabelul produselor, cantitățile, loturile și condițiile de păstrare" src="../_images/dcf_06_declaratie_formular_2.png" /></p>
+</section>
+<section id="tipariti-declaratiile-din-factura">
+<span id="6-tipăriți-declarațiile-din-factură"></span><h2>6. Tipăriți declarațiile din factură<a class="headerlink" href="#tipariti-declaratiile-din-factura" title="Link to this heading">¶</a></h2>
+<p><strong>Cine face pasul:</strong> operatorul de facturare.</p>
+<ul class="simple">
+<li><p>Deschideți <strong>Facturare → Clienți → Facturi</strong> și deschideți factura client postată.</p></li>
+<li><p>Apăsați meniul <strong>⋮</strong> și selectați <strong>Tipăriți → Declarație de conformitate</strong>.</p></li>
+</ul>
+<p>Raportul funcționează pentru facturile de client și chitanțele de vânzare postate. Pe o factură de furnizor, o notă de credit sau o factură în ciornă ori anulată, Odoo afișează un mesaj și nu creează declarații.</p>
+<p>Odoo tipărește o declarație pentru fiecare lot livrat pe comanda facturată. Celelalte produse primesc o declarație pe produs, cu data facturii. Serviciile, secțiunile, notele și liniile fără produs sunt ignorate.</p>
+<p>Un lot folosește mereu aceeași declarație. Un produs fără lot o folosește din nou doar dacă data facturii este data livrării. Altfel, Odoo creează o declarație cu alt număr, deci comparați numerele cu cele din livrare.</p>
+<p>Pentru facturare, vedeți articolul <a class="reference internal" href="facturare-din-livrari.html"><span class="std std-doc">Facturarea din livrări și loturi</span></a>.</p>
+</section>
+<section id="gasiti-si-corectati-declaratiile">
+<span id="7-găsiți-și-corectați-declarațiile"></span><h2>7. Găsiți și corectați declarațiile<a class="headerlink" href="#gasiti-si-corectati-declaratiile" title="Link to this heading">¶</a></h2>
+<p><strong>Cine face pasul:</strong> responsabilul de calitate.</p>
+<ul class="simple">
+<li><p>Deschideți <strong>Vânzări → Produse → Declarație de conformitate</strong>.</p></li>
+</ul>
+<p>Lista arată <strong>Număr</strong>, <strong>Data Declarație</strong>, <strong>Produs</strong>, <strong>Lot</strong> și referințele de calitate.</p>
+<p><img alt="Lista declarațiilor de conformitate, cu număr, dată, produs și lot" src="../_images/dcf_08_lista_declaratii.png" /></p>
+<p>Declarațiile create anterior din recepții sau din facturi de furnizor rămân în listă. Verificați-le și decideți ce faceți cu ele.</p>
+<p>În formularul unei declarații puteți corecta <strong>Produs</strong>, <strong>Lot</strong> și <strong>Data Declarație</strong>. Referințele de calitate doar se afișează. Le modificați pe produs.</p>
+<p><strong>Atenție:</strong> o declarație retipărită arată referințele actuale ale produsului, nu cele de la prima tipărire.</p>
+<p>Pentru a retipări, apăsați meniul <strong>⋮</strong> și selectați <strong>Tipăriți → Declarație de conformitate</strong>.</p>
+<p><img alt="Formularul declarației DC/00001, cu produsul, lotul, data și referințele de calitate" src="../_images/dcf_09_declaratie_formular.png" /></p>
+<p>Pentru o declarație pe care o faceți fără tipărire, apăsați <strong>Nou(ă)</strong> în listă. Introduceți numărul manual, deoarece Odoo numerotează doar declarațiile create la tipărire.</p>
+</section>
+<section id="cazuri-speciale">
+<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Situație</p></th>
+<th class="head"><p>Ce faceți</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Data declarației este veche după ce ați schimbat <strong>Data producere</strong></p></td>
+<td><p>Corectați <strong>Data Declarație</strong> în formularul declarației.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Mesajul „Declarația de conformitate se emite doar pentru facturile de client postate. …”</p></td>
+<td><p>Tipăriți din factura de client postată.</p></td>
+</tr>
+<tr class="row-even"><td><p>Mesajul „Declarația de conformitate se emite doar pentru livrările către clienți. …”</p></td>
+<td><p>Tipăriți din livrarea către client.</p></td>
+</tr>
+<tr class="row-odd"><td><p>O referință de calitate nu apare pe declarație</p></td>
+<td><p>Completați pagina <strong>Control calitate</strong> a produsului.</p></td>
+</tr>
+<tr class="row-even"><td><p>Livrarea nu este încă validată</p></td>
+<td><p>Validați livrarea înainte de tipărire. Altfel, produsul fără lot primește data zilei.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Lucrați cu mai multe companii</p></td>
+<td><p>Declarația se emite de compania documentului. Un lot comun primește o declarație în fiecare companie care îl tipărește.</p></td>
+</tr>
+<tr class="row-even"><td><p>Selectați în listă mai multe transferuri</p></td>
+<td><p>Odoo tipărește declarațiile doar pentru livrările din selecție.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Declarația în română sau în engleză</p></td>
+<td><p>Textul de răspundere are alt conținut în fiecare limbă. Cele două variante nu sunt echivalente. Responsabilul de calitate aprobă textul înainte de trimitere.</p></td>
+</tr>
+<tr class="row-even"><td><p>Formularul 2 arată „Registration Nr.”</p></td>
+<td><p>Rubrica este în engleză și rămâne goală.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Declarația nu generează note contabile.</p>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="retur-produse-stocabile.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Următorul</span>
+                </div>
+                <div class="title">Retur produse stocabile</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="greutate-si-volum-pe-documente.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Anteriorul</span>
+                </div>
+                
+                <div class="title">Greutatea și volumul pe comenzi și facturi</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2026, Terrabit Solutions
+            </div>
+            Realizat cu 
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            Pe această pagină
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Declarația de conformitate pe lot, livrare și factură</a><ul>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
+<li><a class="reference internal" href="#completati-referintele-de-calitate-pe-produs">1. Completați referințele de calitate pe produs</a></li>
+<li><a class="reference internal" href="#completati-data-producerii-pe-lot">2. Completați data producerii pe lot</a></li>
+<li><a class="reference internal" href="#tipariti-declaratia-din-lot">3. Tipăriți declarația din lot</a></li>
+<li><a class="reference internal" href="#tipariti-declaratiile-din-livrare">4. Tipăriți declarațiile din livrare</a></li>
+<li><a class="reference internal" href="#tipariti-declaratia-pe-livrare-formularul-2">5. Tipăriți declarația pe livrare (formularul 2)</a></li>
+<li><a class="reference internal" href="#tipariti-declaratiile-din-factura">6. Tipăriți declarațiile din factură</a></li>
+<li><a class="reference internal" href="#gasiti-si-corectati-declaratiile">7. Găsiți și corectați declarațiile</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=e8839364"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script src="../_static/translations.js?v=055b6fdf"></script>
+    </body>
+</html>

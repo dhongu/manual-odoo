@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/vanzari/comanda-de-vanzare-cu-factura-de-avans.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/comanda-de-vanzare-cu-factura-de-avans.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Comandă de vânzare - servicii" href="comanda-de-vanzare-servicii.html"><link rel="prev" title="Comandă de vânzare - livrare cu restanță" href="comanda-de-vanzare-livrare-cu-restanta.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/comanda-de-vanzare-cu-factura-de-avans.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Facturarea din livrări și loturi" href="facturare-din-livrari.html"><link rel="prev" title="Retur produse stocabile" href="retur-produse-stocabile.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/vanzari/comanda-de-vanzare-cu-factura-de-avans.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -221,12 +221,34 @@
 <li class="toctree-l2"><a class="reference internal" href="formular-de-oferta.html">Formular de ofertă</a></li>
 <li class="toctree-l2"><a class="reference internal" href="configurare-liste-de-pret.html">Configurare liste de preț</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-reducere.html">Comandă de vânzare cu reducere</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cantitate-minima-si-multiplu.html">Cantitate minimă și multiplu de vânzare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scanare-cotatie.html">Adăugarea produselor pe cotație prin scanare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-in-valuta.html">Comandă de vânzare în valută</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html">Comandă de vânzare - livrare integrală</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-cu-restanta.html">Comandă de vânzare - livrare cu restanță</a></li>
-<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Comandă de vânzare cu factură de avans</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Comandă de vânzare - servicii</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Vânzare de produse făcute la comandă (MTO)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Livrare directă de la furnizor la client</a></li>
+<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
+<li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Amânarea livrării până la încasare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
+<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
 <li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Retur produse stocabile</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Comandă de vânzare cu factură de avans</a></li>
+<li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Facturarea din livrări și loturi</a></li>
+<li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Vânzare directă cu livrare din factură</a></li>
+<li class="toctree-l2"><a class="reference internal" href="facturare-doar-din-comenzi.html">Facturarea produselor stocabile din comenzi</a></li>
+<li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Încasarea comenzilor de vânzare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Verificarea comenzilor înainte de procesare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Verificarea zilnică a comenzilor și livrărilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="urmarire-comenzi-in-lista.html">Urmărirea comenzilor și a stadiului lor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="marja/01-controlul-marjei-prezentare-si-configurare.html">Controlul costului, marjei și profitului pe vânzări</a></li>
+<li class="toctree-l2"><a class="reference internal" href="marja/02-marja-pe-comanda-si-vanzarea-sub-cost.html">Marja pe comandă și vânzarea sub cost</a></li>
+<li class="toctree-l2"><a class="reference internal" href="marja/03-costul-marfii-si-costul-kitului.html">Costul mărfii pe comandă și costul kitului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="marja/04-costul-pe-factura-si-raportul-de-profit.html">Costul pe factură și raportul de profit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="marja/05-vanzarile-din-magazin-in-raportul-de-profit.html">Vânzările din magazin în raportul de profit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Tabloul de bord al vânzărilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="analiza-vanzarilor-si-facturilor.html">Analiza vânzărilor și a facturilor</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri.html">Generare AWB curieri</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
 <li class="toctree-l2"><a class="reference internal" href="retururi-si-garantii/01-retururi-si-garantii-rma.html">Retururi și garanții (RMA)</a></li>
@@ -432,23 +454,23 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="comanda-de-vanzare-servicii.html">
+          <a class="next-page" href="facturare-din-livrari.html">
               <div class="page-info">
                 <div class="context">
                   <span>Următorul</span>
                 </div>
-                <div class="title">Comandă de vânzare - servicii</div>
+                <div class="title">Facturarea din livrări și loturi</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="comanda-de-vanzare-livrare-cu-restanta.html">
+          <a class="prev-page" href="retur-produse-stocabile.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Anteriorul</span>
                 </div>
                 
-                <div class="title">Comandă de vânzare - livrare cu restanță</div>
+                <div class="title">Retur produse stocabile</div>
                 
               </div>
             </a>
