@@ -11,7 +11,7 @@
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
 
     <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
-        <title>Tabloul de bord al vânzărilor - Odoo 20 Manual</title>
+        <title>Sales dashboard - Odoo 20 Manual</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -245,25 +245,25 @@
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Sales order - services</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Dropshipping from the vendor to the customer</a></li>
-<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
-<li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Amânarea livrării până la încasare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
-<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
+<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Lines added automatically to a sale: deposits, packaging, pallets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Delaying a delivery until payment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Weight and volume on orders and invoices</a></li>
+<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declaration of conformity per lot, delivery and invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Return of storable products</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Invoicing from deliveries and batches</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Direct sale with delivery from the invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-doar-din-comenzi.html">Invoicing storable products from orders</a></li>
-<li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Încasarea comenzilor de vânzare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Verificarea comenzilor înainte de procesare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Verificarea zilnică a comenzilor și livrărilor</a></li>
-<li class="toctree-l2"><a class="reference internal" href="urmarire-comenzi-in-lista.html">Urmărirea comenzilor și a stadiului lor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Collecting payment for sales orders</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Order verification before processing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Daily verification of orders and deliveries</a></li>
+<li class="toctree-l2"><a class="reference internal" href="urmarire-comenzi-in-lista.html">Tracking orders and their stage</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/01-controlul-marjei-prezentare-si-configurare.html">Controlul costului, marjei și profitului pe vânzări</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/02-marja-pe-comanda-si-vanzarea-sub-cost.html">Marja pe comandă și vânzarea sub cost</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/03-costul-marfii-si-costul-kitului.html">Costul mărfii pe comandă și costul kitului</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/04-costul-pe-factura-si-raportul-de-profit.html">Costul pe factură și raportul de profit</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/05-vanzarile-din-magazin-in-raportul-de-profit.html">Vânzările din magazin în raportul de profit</a></li>
-<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Tabloul de bord al vânzărilor</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Sales dashboard</a></li>
 <li class="toctree-l2"><a class="reference internal" href="analiza-vanzarilor-si-facturilor.html">Sales and invoice analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri.html">Generare AWB curieri</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
@@ -404,136 +404,136 @@
         </div>
         <article role="main" id="furo-main-content">
           <section id="tabloul-de-bord-al-vanzarilor">
-<span id="tabloul-de-bord-al-vânzărilor"></span><h1>Tabloul de bord al vânzărilor<a class="headerlink" href="#tabloul-de-bord-al-vanzarilor" title="Link to this heading">¶</a></h1>
-<p>Tabloul arată într-un singur ecran ce aveți de făcut acum și cum a mers perioada aleasă. Este pentru agentul și managerul de vânzări.</p>
-<p>Spre deosebire de rapoartele standard Odoo din <strong>Vânzări → Raportare</strong>, care analizează date, acest ecran numără lucrurile de urmărit și deschide lista lor. Pentru analiza pe ani, județ sau furnizor, vedeți articolul <a class="reference internal" href="analiza-vanzarilor-si-facturilor.html"><span class="std std-doc">Analiza vânzărilor și a facturilor</span></a>.</p>
-<p><strong>Atenție:</strong> cifrele sunt indicatori de lucru. Nu le folosiți ca cifre contabile.</p>
+<span id="tabloul-de-bord-al-vânzărilor"></span><h1>Sales dashboard<a class="headerlink" href="#tabloul-de-bord-al-vanzarilor" title="Link to this heading">¶</a></h1>
+<p>The dashboard shows on a single screen what you have to do now and how the chosen period went. It is for the salesperson and the sales manager.</p>
+<p>Unlike the standard Odoo reports in <strong>Sales → Reporting</strong>, which analyze data, this screen counts the things to follow up and opens their list. For the analysis by year, county or vendor, see the article <a class="reference internal" href="analiza-vanzarilor-si-facturilor.html"><span class="std std-doc">Sales and invoice analysis</span></a>.</p>
+<p><strong>Warning:</strong> the figures are working indicators. Do not use them as accounting figures.</p>
 <section id="inainte-de-a-incepe">
-<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Aveți nevoie de un rol în <strong>Vânzări</strong>.</p></li>
-<li><p>Pentru <strong>Echipa mea</strong>, fiți membru sau lider al unei echipe de vânzări.</p></li>
-<li><p>Cardurile de colete apar doar dacă este instalată urmărirea stării livrărilor.</p></li>
-<li><p>Cardurile de retur apar doar dacă sunt instalate retururile și aveți drepturi în <strong>Retururi și garanții</strong>.</p></li>
+<li><p>You need a role in <strong>Sales</strong>.</p></li>
+<li><p>For <strong>My Team</strong>, you must be a member or the leader of a sales team.</p></li>
+<li><p>The parcel cards appear only if delivery status tracking is installed.</p></li>
+<li><p>The return cards appear only if returns are installed and you have rights in <strong>Returns and Warranty Claims</strong>.</p></li>
 </ul>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Rol în <strong>Vânzări</strong></p></th>
-<th class="head"><p>Butoane disponibile</p></th>
-<th class="head"><p>Sume</p></th>
+<tr class="row-odd"><th class="head"><p>Role in <strong>Sales</strong></p></th>
+<th class="head"><p>Available buttons</p></th>
+<th class="head"><p>Amounts</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Utilizator: Numai documente proprii</strong></p></td>
-<td><p><strong>Vânzările mele</strong>, <strong>Echipa mea</strong></p></td>
-<td><p>Nu</p></td>
+<tr class="row-even"><td><p><strong>User: Own Documents Only</strong></p></td>
+<td><p><strong>My Sales</strong>, <strong>My Team</strong></p></td>
+<td><p>No</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Utilizator: Toate documentele</strong></p></td>
-<td><p>Plus <strong>Toată firma</strong></p></td>
-<td><p>Nu</p></td>
+<tr class="row-odd"><td><p><strong>User: All Documents</strong></p></td>
+<td><p>Plus <strong>Whole Company</strong></p></td>
+<td><p>No</p></td>
 </tr>
 <tr class="row-even"><td><p><strong>Administrator</strong></p></td>
-<td><p>Toate trei</p></td>
-<td><p>Da</p></td>
+<td><p>All three</p></td>
+<td><p>Yes</p></td>
 </tr>
 </tbody>
 </table>
 </div>
 </section>
 <section id="deschideti-tabloul">
-<span id="1-deschideți-tabloul"></span><h2>1. Deschideți tabloul<a class="headerlink" href="#deschideti-tabloul" title="Link to this heading">¶</a></h2>
+<span id="1-deschideți-tabloul"></span><h2>1. Open the dashboard<a class="headerlink" href="#deschideti-tabloul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Tablou de bord</strong>.</p></li>
-<li><p>Alegeți <strong>Vânzările mele</strong>, <strong>Echipa mea</strong> sau <strong>Toată firma</strong>.</p></li>
-<li><p>La <strong>Rezultate</strong>, alegeți <strong>7 zile</strong>, <strong>30 zile</strong>, <strong>90 zile</strong> sau <strong>365 zile</strong>.</p></li>
+<li><p>Open <strong>Sales → Dashboard</strong>.</p></li>
+<li><p>Choose <strong>My Sales</strong>, <strong>My Team</strong> or <strong>Whole Company</strong>.</p></li>
+<li><p>Under <strong>Results</strong>, choose <strong>7 days</strong>, <strong>30 days</strong>, <strong>90 days</strong> or <strong>365 days</strong>.</p></li>
 </ul>
-<p>Odoo pornește cu <strong>Vânzările mele</strong> și <strong>30 zile</strong>. „Firma” înseamnă companiile selectate în selectorul de companii, nu doar una.</p>
-<p><img alt="Tabloul de bord al vânzărilor, pe toată firma, cu cardurile De făcut acum și rezultatele pe 30 de zile" src="../_images/tbv_01_bord_vanzari.png" /></p>
+<p>Odoo starts with <strong>My Sales</strong> and <strong>30 days</strong>. “Company” means the companies selected in the company selector, not only one.</p>
+<p><img alt="The sales dashboard, for the whole company, with the To Do Now cards and the results for 30 days" src="../_images/tbv_01_bord_vanzari.en.png" /></p>
 </section>
 <section id="cititi-de-facut-acum">
-<span id="2-citiți-de-făcut-acum"></span><h2>2. Citiți „De făcut acum”<a class="headerlink" href="#cititi-de-facut-acum" title="Link to this heading">¶</a></h2>
-<p>Aceste carduri numără starea de acum. Butoanele de perioadă nu le schimbă.</p>
-<p>Sub cifră, managerul vede la unele carduri valoarea fără TVA a comenzilor întregi, în moneda companiei curente. Odoo convertește alte monede la cursul de azi.</p>
+<span id="2-citiți-de-făcut-acum"></span><h2>2. Read “To Do Now”<a class="headerlink" href="#cititi-de-facut-acum" title="Link to this heading">¶</a></h2>
+<p>These cards count the current state. The period buttons do not change them.</p>
+<p>Under the figure, the manager sees on some cards the untaxed value of the whole orders, in the currency of the current company. Odoo converts other currencies at today’s rate.</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Card</p></th>
-<th class="head"><p>Ce numără</p></th>
-<th class="head"><p>Valoare sub cifră</p></th>
+<th class="head"><p>What it counts</p></th>
+<th class="head"><p>Value under the figure</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Oferte deschise</strong></p></td>
-<td><p>Oferte în ciornă sau trimise, de orice vechime</p></td>
-<td><p>Da</p></td>
+<tr class="row-even"><td><p><strong>Open Quotations</strong></p></td>
+<td><p>Draft or sent quotations, of any age</p></td>
+<td><p>Yes</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Oferte expirate</strong></p></td>
-<td><p>Oferte deschise cu data de expirare înainte de azi</p></td>
-<td><p>Da</p></td>
+<tr class="row-odd"><td><p><strong>Expired Quotations</strong></p></td>
+<td><p>Open quotations with an expiration date before today</p></td>
+<td><p>Yes</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Oferte de urmărit</strong></p></td>
-<td><p>Oferte trimise, cu data ofertei mai veche de 7 zile, neexpirate</p></td>
-<td><p>Da</p></td>
+<tr class="row-even"><td><p><strong>Quotations to Follow Up</strong></p></td>
+<td><p>Sent quotations, with a quotation date older than 7 days, not expired</p></td>
+<td><p>Yes</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Comenzi de livrat</strong></p></td>
-<td><p>Comenzi confirmate cu livrare începută sau neîncepută, încă incompletă</p></td>
-<td><p>Da</p></td>
+<tr class="row-odd"><td><p><strong>Orders to Deliver</strong></p></td>
+<td><p>Confirmed orders with a delivery started or not started, still incomplete</p></td>
+<td><p>Yes</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Livrări întârziate</strong></p></td>
-<td><p>Comenzi de livrat cu o livrare neefectuată, planificată înainte de azi</p></td>
-<td><p>Da</p></td>
+<tr class="row-even"><td><p><strong>Late Deliveries</strong></p></td>
+<td><p>Orders to deliver with a delivery not done, scheduled before today</p></td>
+<td><p>Yes</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Comenzi de facturat</strong></p></td>
-<td><p>Comenzi confirmate cu cantități de facturat</p></td>
-<td><p>Da, toată comanda, nu doar restul de facturat</p></td>
+<tr class="row-odd"><td><p><strong>Orders to Invoice</strong></p></td>
+<td><p>Confirmed orders with quantities to invoice</p></td>
+<td><p>Yes, the whole order, not only the rest to invoice</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p><strong>Oferte de urmărit</strong> numără de la data ofertei, nu de la data trimiterii. <strong>Livrări întârziate</strong> numără comenzi, nu transferuri.</p>
-<p>Cardurile se suprapun, deci nu le adunați. O comandă întârziată apare și la <strong>Comenzi de livrat</strong>.</p>
+<p><strong>Quotations to Follow Up</strong> counts from the quotation date, not from the date of sending. <strong>Late Deliveries</strong> counts orders, not transfers.</p>
+<p>The cards overlap, so do not add them up. A late order also appears in <strong>Orders to Deliver</strong>.</p>
 <section id="carduri-de-colete">
-<h3>Carduri de colete<a class="headerlink" href="#carduri-de-colete" title="Link to this heading">¶</a></h3>
-<p>Apar doar cu funcțiile de livrare. Ele numără transferuri de ieșire ale comenzilor, create în ultimele 60 de zile, fără cele anulate. Nu au valori.</p>
+<h3>Parcel cards<a class="headerlink" href="#carduri-de-colete" title="Link to this heading">¶</a></h3>
+<p>They appear only with the delivery functions. They count outgoing transfers of the orders, created in the last 60 days, without the cancelled ones. They have no values.</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Card</p></th>
-<th class="head"><p>Ce numără</p></th>
+<th class="head"><p>What it counts</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Colete de pregătit</strong></p></td>
-<td><p>Livrări pregătite în depozit, cu transportator și fără AWB</p></td>
+<tr class="row-even"><td><p><strong>Parcels to Prepare</strong></p></td>
+<td><p>Deliveries ready in the warehouse, with a carrier and without an AWB</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>De ridicat de curier</strong></p></td>
-<td><p>Colete în starea <strong>Avizat</strong> (AWB generat, nepreluate)</p></td>
+<tr class="row-odd"><td><p><strong>Awaiting Courier Pickup</strong></p></td>
+<td><p>Parcels in the <strong>Pre advice</strong> state (AWB generated, not picked up)</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Colete în curs de livrare</strong></p></td>
-<td><p>Colete <strong>În tranzit</strong>, <strong>În depozit curier</strong> sau <strong>În livrare</strong></p></td>
+<tr class="row-even"><td><p><strong>Parcels on the Way</strong></p></td>
+<td><p>Parcels <strong>In Transit</strong>, <strong>In Carrier Warehouse</strong> or <strong>In delivery</strong></p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Un transfer poate fi <strong>Efectuat</strong> în depozit, dar coletul să nu fie încă preluat de curier.</p>
+<p>A transfer can be <strong>Done</strong> in the warehouse while the courier has not yet picked up the parcel.</p>
 </section>
 <section id="carduri-de-retur">
-<h3>Carduri de retur<a class="headerlink" href="#carduri-de-retur" title="Link to this heading">¶</a></h3>
-<p>Apar doar cu funcțiile de retur. Ele numără cereri, de orice vechime, fără valori.</p>
+<h3>Return cards<a class="headerlink" href="#carduri-de-retur" title="Link to this heading">¶</a></h3>
+<p>They appear only with the return functions. They count requests, of any age, without values.</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Card</p></th>
-<th class="head"><p>Ce numără</p></th>
+<th class="head"><p>What it counts</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Retururi de aprobat</strong></p></td>
-<td><p>Cereri de retur și de garanție în starea <strong>Trimis</strong></p></td>
+<tr class="row-even"><td><p><strong>Returns to Approve</strong></p></td>
+<td><p>Return and warranty requests in the <strong>Submitted</strong> state</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Retururi în curs</strong></p></td>
-<td><p>Cereri <strong>Aprobat</strong>, <strong>Așteptăm coletul</strong>, <strong>Primit</strong> sau <strong>Verificat</strong></p></td>
+<tr class="row-odd"><td><p><strong>Returns in Progress</strong></p></td>
+<td><p><strong>Approved</strong>, <strong>Awaiting Parcel</strong>, <strong>Received</strong> or <strong>Inspected</strong> requests</p></td>
 </tr>
 </tbody>
 </table>
@@ -541,107 +541,107 @@
 </section>
 </section>
 <section id="cititi-rezultate">
-<span id="3-citiți-rezultate"></span><h2>3. Citiți „Rezultate”<a class="headerlink" href="#cititi-rezultate" title="Link to this heading">¶</a></h2>
-<p>Perioada înseamnă ultimele 7, 30, 90 sau 365 de zile până acum. Fiecare card compară cu perioada anterioară de aceeași lungime și arată o linie de evoluție.</p>
+<span id="3-citiți-rezultate"></span><h2>3. Read “Results”<a class="headerlink" href="#cititi-rezultate" title="Link to this heading">¶</a></h2>
+<p>The period means the last 7, 30, 90 or 365 days up to now. Each card compares with the previous period of the same length and shows a trend line.</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Card</p></th>
-<th class="head"><p>Ce numără</p></th>
-<th class="head"><p>După ce dată</p></th>
-<th class="head"><p>TVA</p></th>
+<th class="head"><p>What it counts</p></th>
+<th class="head"><p>By which date</p></th>
+<th class="head"><p>VAT</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Oferte emise</strong></p></td>
-<td><p>Toate ofertele și comenzile create, inclusiv anulate</p></td>
-<td><p>Data creării</p></td>
-<td><p>Număr</p></td>
+<tr class="row-even"><td><p><strong>Quotations Issued</strong></p></td>
+<td><p>All quotations and orders created, including cancelled ones</p></td>
+<td><p>Creation date</p></td>
+<td><p>Count</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Comenzi confirmate</strong></p></td>
-<td><p>Comenzi în starea confirmată</p></td>
-<td><p>Data comenzii</p></td>
-<td><p>Număr</p></td>
+<tr class="row-odd"><td><p><strong>Orders Confirmed</strong></p></td>
+<td><p>Orders in the confirmed state</p></td>
+<td><p>Order date</p></td>
+<td><p>Count</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Vânzări, fără TVA</strong> (manager)</p></td>
-<td><p>Valoarea comenzilor confirmate, convertită la cursul de azi</p></td>
-<td><p>Data comenzii</p></td>
-<td><p>Fără</p></td>
+<tr class="row-even"><td><p><strong>Sales, Untaxed</strong> (manager)</p></td>
+<td><p>The value of the confirmed orders, converted at today’s rate</p></td>
+<td><p>Order date</p></td>
+<td><p>Without</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Rată de conversie</strong></p></td>
-<td><p>Ce pondere din ofertele create în perioadă sunt azi comenzi</p></td>
-<td><p>Data creării</p></td>
-<td><p>Procent</p></td>
+<tr class="row-odd"><td><p><strong>Conversion Rate</strong></p></td>
+<td><p>What share of the quotations created in the period are orders today</p></td>
+<td><p>Creation date</p></td>
+<td><p>Percent</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Facturat, fără TVA</strong> (manager)</p></td>
-<td><p>Facturi client validate legate de comenzi, minus notele de credit</p></td>
-<td><p>Data facturii</p></td>
-<td><p>Fără</p></td>
+<tr class="row-even"><td><p><strong>Invoiced, Untaxed</strong> (manager)</p></td>
+<td><p>Posted customer invoices linked to orders, minus the credit notes</p></td>
+<td><p>Invoice date</p></td>
+<td><p>Without</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Cereri de retur</strong> (retururi)</p></td>
-<td><p>Cereri primite, fără <strong>Ciornă</strong> și <strong>Anulat</strong></p></td>
-<td><p>Data cererii</p></td>
-<td><p>Număr</p></td>
+<tr class="row-odd"><td><p><strong>Return Requests</strong> (returns)</p></td>
+<td><p>Requests received, without <strong>Draft</strong> and <strong>Cancelled</strong></p></td>
+<td><p>Request date</p></td>
+<td><p>Count</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p><strong>Facturat, fără TVA</strong> ia valoarea întreagă a unei facturi care are cel puțin o linie din comandă. Facturile fără comandă nu intră.</p>
-<p>Valoarea este în moneda companiei, la cursul din factură. Cu mai multe companii cu monede diferite, Odoo convertește la cursul de azi.</p>
-<p>La <strong>Vânzările mele</strong>, cardul ia facturile la care sunteți agentul de vânzări.</p>
-<p>Schimbarea procentuală lipsește când perioada anterioară este zero. La <strong>Rată de conversie</strong>, diferența apare în puncte procentuale (pp).</p>
+<p><strong>Invoiced, Untaxed</strong> takes the whole value of an invoice that has at least one line from the order. Invoices without an order are not included.</p>
+<p>The value is in the company currency, at the rate on the invoice. With several companies with different currencies, Odoo converts at today’s rate.</p>
+<p>In <strong>My Sales</strong>, the card takes the invoices for which you are the salesperson.</p>
+<p>The percentage change is missing when the previous period is zero. For <strong>Conversion Rate</strong>, the difference appears in percentage points (pp).</p>
 </section>
 <section id="deschideti-lista-unui-card">
-<span id="4-deschideți-lista-unui-card"></span><h2>4. Deschideți lista unui card<a class="headerlink" href="#deschideti-lista-unui-card" title="Link to this heading">¶</a></h2>
+<span id="4-deschideți-lista-unui-card"></span><h2>4. Open the list of a card<a class="headerlink" href="#deschideti-lista-unui-card" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Apăsați cardul.</p></li>
-<li><p>Deschideți documentul dorit din listă.</p></li>
-<li><p>Reveniți prin <strong>Tablou de bord vânzări</strong>, din bara de navigare.</p></li>
+<li><p>Click the card.</p></li>
+<li><p>Open the document that you want from the list.</p></li>
+<li><p>Return through <strong>Sales Dashboard</strong>, in the navigation bar.</p></li>
 </ul>
-<p>Lista conține înregistrările numărate, cu aceeași vizibilitate și perioadă. Totalul din listă poate fi cu TVA, deci nu îl comparați direct cu cardul.</p>
-<p><img alt="Lista deschisă din cardul Oferte de urmărit, cu trei oferte trimise" src="../_images/tbv_02_oferte_de_urmarit.png" /></p>
-<p><img alt="Lista deschisă din cardul Vânzări, fără TVA, cu comenzile perioadei și totalul cu TVA" src="../_images/tbv_05_vanzari_perioada.png" /></p>
-<p><img alt="Lista deschisă din cardul De ridicat de curier, cu două livrări cu AWB generat" src="../_images/tbv_03_colete_de_ridicat.png" /></p>
-<p><img alt="Lista deschisă din cardul Retururi de aprobat, cu două cereri în starea Trimis" src="../_images/tbv_04_retururi_de_aprobat.png" /></p>
+<p>The list contains the counted records, with the same visibility and period. The total in the list can include VAT, so do not compare it directly with the card.</p>
+<p><img alt="The list opened from the Quotations to Follow Up card, with three sent quotations" src="../_images/tbv_02_oferte_de_urmarit.en.png" /></p>
+<p><img alt="The list opened from the Sales, Untaxed card, with the orders of the period and the total with VAT" src="../_images/tbv_05_vanzari_perioada.en.png" /></p>
+<p><img alt="The list opened from the Awaiting Courier Pickup card, with two deliveries with a generated AWB" src="../_images/tbv_03_colete_de_ridicat.en.png" /></p>
+<p><img alt="The list opened from the Returns to Approve card, with two requests in the Submitted state" src="../_images/tbv_04_retururi_de_aprobat.en.png" /></p>
 </section>
 <section id="ce-vede-un-agent-de-vanzari">
-<span id="5-ce-vede-un-agent-de-vânzări"></span><h2>5. Ce vede un agent de vânzări<a class="headerlink" href="#ce-vede-un-agent-de-vanzari" title="Link to this heading">¶</a></h2>
-<p>Fără rolul <strong>Administrator</strong>, tabloul arată doar numere. Cardurile <strong>Vânzări, fără TVA</strong> și <strong>Facturat, fără TVA</strong> lipsesc.</p>
-<p>Cu <strong>Numai documente proprii</strong>, <strong>Echipa mea</strong> nu arată documentele colegilor, ci doar pe cele pe care aveți voie să le vedeți. Un drept suplimentar, de exemplu în <strong>Inventar</strong>, poate lărgi ce vedeți.</p>
-<p><img alt="Tabloul de bord văzut de un agent: doar numere, cu Vânzările mele și Echipa mea" src="../_images/tbv_06_bord_agent.png" /></p>
+<span id="5-ce-vede-un-agent-de-vânzări"></span><h2>5. What a salesperson sees<a class="headerlink" href="#ce-vede-un-agent-de-vanzari" title="Link to this heading">¶</a></h2>
+<p>Without the <strong>Administrator</strong> role, the dashboard shows only counts. The <strong>Sales, Untaxed</strong> and <strong>Invoiced, Untaxed</strong> cards are missing.</p>
+<p>With <strong>Own Documents Only</strong>, <strong>My Team</strong> does not show the documents of your colleagues, only those that you are allowed to see. An additional right, for example in <strong>Inventory</strong>, can widen what you see.</p>
+<p><img alt="The dashboard seen by a salesperson: only counts, with My Sales and My Team" src="../_images/tbv_06_bord_agent.en.png" /></p>
 </section>
 <section id="cazuri-speciale">
-<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Situație</p></th>
-<th class="head"><p>Ce faceți</p></th>
+<tr class="row-odd"><th class="head"><p>Situation</p></th>
+<th class="head"><p>What to do</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Lipsește <strong>Echipa mea</strong></p></td>
-<td><p>Adăugați utilizatorul într-o echipă de vânzări.</p></td>
+<tr class="row-even"><td><p><strong>My Team</strong> is missing</p></td>
+<td><p>Add the user to a sales team.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Lipsesc sumele</p></td>
-<td><p>Comportamentul este normal fără rolul <strong>Administrator</strong> în <strong>Vânzări</strong>.</p></td>
+<tr class="row-odd"><td><p>The amounts are missing</p></td>
+<td><p>This behavior is normal without the <strong>Administrator</strong> role in <strong>Sales</strong>.</p></td>
 </tr>
-<tr class="row-even"><td><p>Lipsesc cardurile de colete sau de retur</p></td>
-<td><p>Cereți administratorului să verifice modulele instalate și drepturile.</p></td>
+<tr class="row-even"><td><p>The parcel or return cards are missing</p></td>
+<td><p>Ask the administrator to check the installed modules and the rights.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Un colet mai vechi de 60 de zile nu apare</p></td>
-<td><p>Administratorul poate mări numărul de zile.</p></td>
+<tr class="row-odd"><td><p>A parcel older than 60 days does not appear</p></td>
+<td><p>The administrator can increase the number of days.</p></td>
 </tr>
-<tr class="row-even"><td><p>Vreți alt prag pentru <strong>Oferte de urmărit</strong></p></td>
-<td><p>Administratorul poate schimba numărul de zile.</p></td>
+<tr class="row-even"><td><p>You want another threshold for <strong>Quotations to Follow Up</strong></p></td>
+<td><p>The administrator can change the number of days.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Un card arată altă valoare decât raportul</p></td>
-<td><p>Verificați perioada, data folosită, TVA și companiile selectate.</p></td>
+<tr class="row-odd"><td><p>A card shows another value than the report</p></td>
+<td><p>Check the period, the date used, the VAT and the selected companies.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Tabloul nu modifică documente și nu generează note contabile.</p>
+<p>The dashboard does not change documents and creates no journal entries.</p>
 </section>
 </section>
 
@@ -699,18 +699,18 @@
         <div class="toc-tree-container">
           <div class="toc-tree">
             <ul>
-<li><a class="reference internal" href="#">Tabloul de bord al vânzărilor</a><ul>
-<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
-<li><a class="reference internal" href="#deschideti-tabloul">1. Deschideți tabloul</a></li>
-<li><a class="reference internal" href="#cititi-de-facut-acum">2. Citiți „De făcut acum”</a><ul>
-<li><a class="reference internal" href="#carduri-de-colete">Carduri de colete</a></li>
-<li><a class="reference internal" href="#carduri-de-retur">Carduri de retur</a></li>
+<li><a class="reference internal" href="#">Sales dashboard</a><ul>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a></li>
+<li><a class="reference internal" href="#deschideti-tabloul">1. Open the dashboard</a></li>
+<li><a class="reference internal" href="#cititi-de-facut-acum">2. Read “To Do Now”</a><ul>
+<li><a class="reference internal" href="#carduri-de-colete">Parcel cards</a></li>
+<li><a class="reference internal" href="#carduri-de-retur">Return cards</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#cititi-rezultate">3. Citiți „Rezultate”</a></li>
-<li><a class="reference internal" href="#deschideti-lista-unui-card">4. Deschideți lista unui card</a></li>
-<li><a class="reference internal" href="#ce-vede-un-agent-de-vanzari">5. Ce vede un agent de vânzări</a></li>
-<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+<li><a class="reference internal" href="#cititi-rezultate">3. Read “Results”</a></li>
+<li><a class="reference internal" href="#deschideti-lista-unui-card">4. Open the list of a card</a></li>
+<li><a class="reference internal" href="#ce-vede-un-agent-de-vanzari">5. What a salesperson sees</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>
 </ul>

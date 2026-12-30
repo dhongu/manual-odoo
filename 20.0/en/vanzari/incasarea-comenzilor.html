@@ -5,13 +5,13 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/vanzari/incasarea-comenzilor.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/incasarea-comenzilor.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Verificarea comenzilor înainte de procesare" href="verificare-comenzi.html"><link rel="prev" title="Invoicing storable products from orders" href="facturare-doar-din-comenzi.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/incasarea-comenzilor.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Order verification before processing" href="verificare-comenzi.html"><link rel="prev" title="Invoicing storable products from orders" href="facturare-doar-din-comenzi.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/incasarea-comenzilor.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
 
     <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
-        <title>Încasarea comenzilor de vânzare - Odoo 20 Manual</title>
+        <title>Collecting payment for sales orders - Odoo 20 Manual</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -245,25 +245,25 @@
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Sales order - services</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Dropshipping from the vendor to the customer</a></li>
-<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
-<li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Amânarea livrării până la încasare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
-<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
+<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Lines added automatically to a sale: deposits, packaging, pallets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Delaying a delivery until payment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Weight and volume on orders and invoices</a></li>
+<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declaration of conformity per lot, delivery and invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Return of storable products</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Invoicing from deliveries and batches</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Direct sale with delivery from the invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-doar-din-comenzi.html">Invoicing storable products from orders</a></li>
-<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Încasarea comenzilor de vânzare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Verificarea comenzilor înainte de procesare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Verificarea zilnică a comenzilor și livrărilor</a></li>
-<li class="toctree-l2"><a class="reference internal" href="urmarire-comenzi-in-lista.html">Urmărirea comenzilor și a stadiului lor</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Collecting payment for sales orders</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Order verification before processing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Daily verification of orders and deliveries</a></li>
+<li class="toctree-l2"><a class="reference internal" href="urmarire-comenzi-in-lista.html">Tracking orders and their stage</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/01-controlul-marjei-prezentare-si-configurare.html">Controlul costului, marjei și profitului pe vânzări</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/02-marja-pe-comanda-si-vanzarea-sub-cost.html">Marja pe comandă și vânzarea sub cost</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/03-costul-marfii-si-costul-kitului.html">Costul mărfii pe comandă și costul kitului</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/04-costul-pe-factura-si-raportul-de-profit.html">Costul pe factură și raportul de profit</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/05-vanzarile-din-magazin-in-raportul-de-profit.html">Vânzările din magazin în raportul de profit</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Tabloul de bord al vânzărilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Sales dashboard</a></li>
 <li class="toctree-l2"><a class="reference internal" href="analiza-vanzarilor-si-facturilor.html">Sales and invoice analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri.html">Generare AWB curieri</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
@@ -404,177 +404,177 @@
         </div>
         <article role="main" id="furo-main-content">
           <section id="incasarea-comenzilor-de-vanzare">
-<span id="încasarea-comenzilor-de-vânzare"></span><h1>Încasarea comenzilor de vânzare<a class="headerlink" href="#incasarea-comenzilor-de-vanzare" title="Link to this heading">¶</a></h1>
-<p>Acest articol descrie cum urmăriți banii primiți pentru o comandă de vânzare. Este util când clientul plătește înainte de livrare, prin transfer bancar, card sau la livrare.</p>
-<p>Pe fiecare comandă vedeți suma încasată, furnizorul de plată și starea încasării. În exemplu, o comandă de 1.210,00 lei se plătește prin transfer bancar.</p>
-<p><strong>Atenție:</strong> banii primiți înainte de livrare și de factură sunt un avans de la client. Factura pentru avans se emite cel târziu în a 15-a zi a lunii următoare încasării. Dacă marfa este deja livrată, termenul se socotește de la livrare. Dacă ați emis deja factura, nu mai este nevoie de alta.</p>
-<p>Discutați cu contabilul despre factura de avans. Pașii sunt în articolul <a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html"><span class="std std-doc">Comandă de vânzare cu factură de avans</span></a>.</p>
+<span id="încasarea-comenzilor-de-vânzare"></span><h1>Collecting payment for sales orders<a class="headerlink" href="#incasarea-comenzilor-de-vanzare" title="Link to this heading">¶</a></h1>
+<p>This article describes how to track the money received for a sales order. It is useful when the customer pays before delivery, by bank transfer, by card or on delivery.</p>
+<p>On each order, you see the amount received, the payment provider and the payment status. In the example, an order of 1,210.00 lei is paid by bank transfer.</p>
+<p><strong>Warning:</strong> in Romania, money received before delivery and before the invoice is a down payment from the customer. Issue the down payment invoice no later than the 15th day of the month after you receive the money. If the goods are already delivered, the deadline counts from the delivery. If you already issued the invoice, you do not need another one.</p>
+<p>Talk to your accountant about the down payment invoice. The steps are in the article <a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html"><span class="std std-doc">Sales order with a down payment invoice</span></a>.</p>
 <section id="inainte-de-a-incepe">
-<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
-<p>Aveți nevoie de dreptul <strong>Utilizator: Numai documente proprii</strong> în Vânzări sau de un drept mai mare. Dreptul de facturare nu este necesar. Cu acest drept, confirmați încasarea doar pe comenzile dumneavoastră.</p>
-<p>Administratorul face o singură dată configurarea:</p>
+<span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<p>You need the <strong>User: Own Documents Only</strong> right in Sales or a higher right. The invoicing right is not necessary. With this right, you confirm payments only on your own orders.</p>
+<p>The administrator does the configuration only once:</p>
 <ul class="simple">
-<li><p>În <strong>Vânzări → Configurare → Plăți</strong>, verificați că furnizorii de plată folosiți, de exemplu <strong>Transfer bancar</strong>, sunt activi.</p></li>
-<li><p>Un furnizor arhivat se găsește cu filtrul <strong>Arhivat</strong>. Dezarhivați-l înainte de utilizare.</p></li>
-<li><p>Pentru furnizorii de plată cu cardul, verificați câmpul <strong>Jurnal plată</strong> de pe furnizor.</p></li>
+<li><p>In <strong>Sales → Configuration → Payments</strong>, check that the payment providers you use, for example <strong>Wire Transfer</strong>, are active.</p></li>
+<li><p>You find an archived provider with the <strong>Archived</strong> filter. Unarchive it before use.</p></li>
+<li><p>For card payment providers, check the <strong>Payment Journal</strong> field on the provider.</p></li>
 </ul>
-<p><img alt="Lista furnizorilor de plată, cu furnizorul Transfer bancar evidențiat" src="../_images/icv_07_furnizor_transfer_bancar.png" /></p>
-<p>Facturarea automată este opțională:</p>
+<p><img alt="The list of payment providers, with the Wire Transfer provider highlighted" src="../_images/icv_07_furnizor_transfer_bancar.en.png" /></p>
+<p>Automatic invoicing is optional:</p>
 <ul class="simple">
-<li><p>În <strong>Vânzări → Configurare → Setări</strong>, bifați <strong>Facturare automată</strong>.</p></li>
-<li><p>Opțiunea apare doar dacă <strong>Politică de facturare</strong> este <strong>Cantități comandate</strong> și <strong>Plata online</strong> este activată.</p></li>
+<li><p>In <strong>Sales → Configuration → Settings</strong>, select <strong>Automatic Invoicing</strong>.</p></li>
+<li><p>The option appears only if <strong>Invoicing Policy</strong> is <strong>Ordered quantities</strong> and <strong>Online Payment</strong> is activated.</p></li>
 </ul>
-<p><img alt="Setările din Vânzări, cu opțiunile Plata online și Facturare automată bifate" src="../_images/icv_06_setari_plata_online.png" /></p>
-<p>Cu facturarea automată, Odoo facturează comanda confirmată când se confirmă o plată. Dacă plata este parțială, Odoo creează o factură de avans.</p>
-<p><strong>Atenție:</strong> la plata integrală, Odoo emite factura întregii comenzi, chiar dacă marfa nu este livrată. Întrebați contabilul înainte de a activa opțiunea.</p>
+<p><img alt="The Sales settings, with the Online Payment and Automatic Invoicing options selected" src="../_images/icv_06_setari_plata_online.en.png" /></p>
+<p>With automatic invoicing, Odoo invoices the confirmed order when a payment is confirmed. If the payment is partial, Odoo creates a down payment invoice.</p>
+<p><strong>Warning:</strong> on full payment, Odoo issues the invoice for the whole order, even if the goods are not delivered. Ask your accountant before you activate the option.</p>
 </section>
 <section id="verificati-starea-incasarii-pe-comanda">
-<span id="1-verificați-starea-încasării-pe-comandă"></span><h2>1. Verificați starea încasării pe comandă<a class="headerlink" href="#verificati-starea-incasarii-pe-comanda" title="Link to this heading">¶</a></h2>
+<span id="1-verificați-starea-încasării-pe-comandă"></span><h2>1. Check the payment status on the order<a class="headerlink" href="#verificati-starea-incasarii-pe-comanda" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Comenzi → Oferte</strong> sau <strong>Vânzări → Comenzi → Comenzi</strong>.</p></li>
-<li><p>Deschideți comanda.</p></li>
+<li><p>Open <strong>Sales → Orders → Quotations</strong> or <strong>Sales → Orders → Orders</strong>.</p></li>
+<li><p>Open the order.</p></li>
 </ul>
-<p>Sub <strong>Termene plată</strong> găsiți:</p>
+<p>Below <strong>Payment Terms</strong>, you find:</p>
 <ul class="simple">
-<li><p><strong>Încasare</strong>: suma încasată, în moneda comenzii, și furnizorul de plată;</p></li>
-<li><p><strong>Stare încasare</strong>: stadiul plății.</p></li>
+<li><p><strong>Payment</strong>: the amount received, in the currency of the order, and the payment provider;</p></li>
+<li><p><strong>Payment Status</strong>: the stage of the payment.</p></li>
 </ul>
-<p><img alt="Oferta cu Încasare 0,00 lei, furnizorul Transfer bancar și Stare încasare În așteptare" src="../_images/icv_01_comanda_plata_in_asteptare.png" /></p>
+<p><img alt="The quotation with Payment 0.00 lei, the Wire Transfer provider and Payment Status Pending" src="../_images/icv_01_comanda_plata_in_asteptare.en.png" /></p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Stare încasare</p></th>
-<th class="head"><p>Ce înseamnă</p></th>
+<tr class="row-odd"><th class="head"><p>Payment Status</p></th>
+<th class="head"><p>What it means</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Fără</strong></p></td>
-<td><p>Comanda nu are nicio plată.</p></td>
+<tr class="row-even"><td><p><strong>Without</strong></p></td>
+<td><p>The order has no payment.</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Inițiată</strong></p></td>
-<td><p>Există o plată începută sau cu eroare.</p></td>
+<tr class="row-odd"><td><p><strong>Initiated</strong></p></td>
+<td><p>There is a payment that is started or has an error.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>În așteptare</strong></p></td>
-<td><p>Clientul a ales o plată, dar banii nu sunt confirmați.</p></td>
+<tr class="row-even"><td><p><strong>Pending</strong></p></td>
+<td><p>The customer selected a payment, but the money is not confirmed.</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Autorizată</strong></p></td>
-<td><p>Plata cu cardul este autorizată, dar neîncasată.</p></td>
+<tr class="row-odd"><td><p><strong>Authorized</strong></p></td>
+<td><p>The card payment is authorized, but not captured.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Parțială</strong></p></td>
-<td><p>S-a încasat mai puțin decât totalul comenzii.</p></td>
+<tr class="row-even"><td><p><strong>Partial</strong></p></td>
+<td><p>The amount received is less than the order total.</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Efectuată</strong></p></td>
-<td><p>S-a încasat totalul comenzii.</p></td>
+<tr class="row-odd"><td><p><strong>Done</strong></p></td>
+<td><p>The order total is received.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Anulată</strong></p></td>
-<td><p>Plata a fost anulată.</p></td>
+<tr class="row-even"><td><p><strong>Cancelled</strong></p></td>
+<td><p>The payment was cancelled.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Verdele arată <strong>Efectuată</strong>, roșul arată <strong>Anulată</strong>, iar portocaliul arată o plată începută sau incompletă.</p>
-<p>Odoo calculează <strong>Încasare</strong> din plățile facturilor confirmate și din tranzacțiile de plată confirmate. Odoo ia valoarea cea mai mare dintre ele. Astfel, aceiași bani nu se adună de două ori.</p>
+<p>Green shows <strong>Done</strong>, red shows <strong>Cancelled</strong>, and orange shows a started or incomplete payment.</p>
+<p>Odoo calculates <strong>Payment</strong> from the payments of the confirmed invoices and from the confirmed payment transactions. Odoo takes the larger of the two values. In this way, the same money is not added twice.</p>
 </section>
 <section id="deschideti-fereastra-de-confirmare">
-<span id="2-deschideți-fereastra-de-confirmare"></span><h2>2. Deschideți fereastra de confirmare<a class="headerlink" href="#deschideti-fereastra-de-confirmare" title="Link to this heading">¶</a></h2>
-<p>Folosiți acest pas când ați văzut banii în extras sau i-ați primit în afara unei plăți online.</p>
+<span id="2-deschideți-fereastra-de-confirmare"></span><h2>2. Open the confirmation window<a class="headerlink" href="#deschideti-fereastra-de-confirmare" title="Link to this heading">¶</a></h2>
+<p>Use this step when you saw the money in the bank statement or received it outside an online payment.</p>
 <ul class="simple">
-<li><p>În comandă, apăsați pictograma <strong>⋮</strong> și selectați <strong>Confirmă încasarea</strong>.</p></li>
+<li><p>On the order, click the <strong>⋮</strong> icon and select <strong>Confirm Payment</strong>.</p></li>
 </ul>
-<p><img alt="Meniul de acțiuni al comenzii, cu opțiunea Confirmă încasarea" src="../_images/icv_02_meniu_actiuni_confirma_incasarea.png" /></p>
+<p><img alt="The actions menu of the order, with the Confirm Payment option" src="../_images/icv_02_meniu_actiuni_confirma_incasarea.en.png" /></p>
 </section>
 <section id="completati-si-confirmati-incasarea">
-<span id="3-completați-și-confirmați-încasarea"></span><h2>3. Completați și confirmați încasarea<a class="headerlink" href="#completati-si-confirmati-incasarea" title="Link to this heading">¶</a></h2>
-<p>Dacă există o plată neconfirmată, Odoo completează singur <strong>Tranzacție</strong>, <strong>Procesator încasare</strong>, <strong>Metodă de plată</strong> și <strong>Valoare</strong>. Altfel, <strong>Valoare</strong> propune restul de încasat.</p>
+<span id="3-completați-și-confirmați-încasarea"></span><h2>3. Fill in and confirm the payment<a class="headerlink" href="#completati-si-confirmati-incasarea" title="Link to this heading">¶</a></h2>
+<p>If there is an unconfirmed payment, Odoo fills in <strong>Transaction</strong>, <strong>Provider</strong>, <strong>Payment Method</strong> and <strong>Amount</strong> by itself. Otherwise, <strong>Amount</strong> suggests the remaining amount to receive.</p>
 <ul class="simple">
-<li><p>Verificați <strong>Procesator încasare</strong>, adică furnizorul prin care au venit banii.</p></li>
-<li><p>În <strong>Valoare</strong>, introduceți suma primită efectiv.</p></li>
-<li><p>În <strong>Dată încasare</strong>, introduceți data din extras.</p></li>
+<li><p>Check <strong>Provider</strong>, which is the provider through which the money came.</p></li>
+<li><p>In <strong>Amount</strong>, enter the amount actually received.</p></li>
+<li><p>In <strong>Payment Date</strong>, enter the date from the bank statement.</p></li>
 </ul>
-<p><img alt="Fereastra Confirmă încasarea, completată cu Transfer bancar și 1.210,00 lei" src="../_images/icv_03_wizard_confirma_incasarea.png" /></p>
-<p><strong>Atenție:</strong> <strong>Confirmă</strong> înregistrează banii ca primiți. Odoo poate confirma oferta și poate trimite clientului un e-mail.</p>
+<p><img alt="The Confirm Payment window, filled in with Wire Transfer and 1,210.00 lei" src="../_images/icv_03_wizard_confirma_incasarea.en.png" /></p>
+<p><strong>Warning:</strong> <strong>Confirm</strong> records the money as received. Odoo can confirm the quotation and can send the customer an email.</p>
 <ul class="simple">
-<li><p>Apăsați <strong>Confirmă</strong>.</p></li>
+<li><p>Click <strong>Confirm</strong>.</p></li>
 </ul>
-<p>Celelalte butoane au alt efect:</p>
+<p>The other buttons have a different effect:</p>
 <ul class="simple">
-<li><p><strong>Adaugă</strong>: salvează plata în așteptare, de exemplu când clientul doar a anunțat plata. Mai târziu, Odoo poate marca oferta ca trimisă și poate trimite clientului un e-mail despre plata în așteptare;</p></li>
-<li><p><strong>Renunță</strong>: închide fereastra fără modificări.</p></li>
+<li><p><strong>Add</strong>: saves the payment as pending, for example when the customer only announced the payment. Later, Odoo can mark the quotation as sent and can send the customer an email about the pending payment;</p></li>
+<li><p><strong>Cancel</strong>: closes the window without changes.</p></li>
 </ul>
 </section>
 <section id="verificati-rezultatul">
-<span id="4-verificați-rezultatul"></span><h2>4. Verificați rezultatul<a class="headerlink" href="#verificati-rezultatul" title="Link to this heading">¶</a></h2>
-<p>Comanda arată suma încasată și starea <strong>Efectuată</strong>. O sumă mai mică dă starea <strong>Parțială</strong>. Odoo scrie încasarea și data ei în istoricul comenzii.</p>
-<p><img alt="Comanda cu Încasare 1.210,00 lei și Stare încasare Efectuată" src="../_images/icv_04_comanda_incasata.png" /></p>
-<p>Dacă încasarea acoperă totalul sau avansul cerut pe ofertă, Odoo confirmă oferta. O confirmă și dacă oferta cere semnătură online și nu este semnată. Clientul primește atunci e-mailul de confirmare a comenzii. La o sumă mai mică, primește un e-mail despre plata confirmată și restul de plată.</p>
+<span id="4-verificați-rezultatul"></span><h2>4. Check the result<a class="headerlink" href="#verificati-rezultatul" title="Link to this heading">¶</a></h2>
+<p>The order shows the amount received and the <strong>Done</strong> status. A smaller amount gives the <strong>Partial</strong> status. Odoo records the payment and its date in the history of the order.</p>
+<p><img alt="The order with Payment 1,210.00 lei and Payment Status Done" src="../_images/icv_04_comanda_incasata.en.png" /></p>
+<p>If the payment covers the total or the down payment requested on the quotation, Odoo confirms the quotation. It confirms it even if the quotation requires an online signature and is not signed. The customer then receives the order confirmation email. For a smaller amount, the customer receives an email about the confirmed payment and the amount left to pay.</p>
 <ul class="simple">
-<li><p>Verificați starea din partea de sus a comenzii.</p></li>
-<li><p>Dacă a rămas <strong>Ofertă</strong>, apăsați <strong>Confirmă</strong>.</p></li>
+<li><p>Check the state at the top of the order.</p></li>
+<li><p>If it is still <strong>Quotation</strong>, click <strong>Confirm</strong>.</p></li>
 </ul>
-<p>La <strong>Transfer bancar</strong>, Odoo creează și plata în jurnalul de bancă, cu data din <strong>Dată încasare</strong>.</p>
-<p><strong>Atenție:</strong> nu înregistrați încă o plată pe factură. Altfel, aceeași încasare apare de două ori. Anunțați contabilul, care leagă plata de extras.</p>
-<p>Dacă există o linie de extras cu aceeași referință, același partener și aceeași sumă, Odoo poate confirma singur transferul.</p>
+<p>For <strong>Wire Transfer</strong>, Odoo also creates the payment in the bank journal, with the date from <strong>Payment Date</strong>.</p>
+<p><strong>Warning:</strong> do not record another payment on the invoice. Otherwise, the same money appears twice. Tell your accountant, who matches the payment with the bank statement.</p>
+<p>If there is a bank statement line with the same reference, the same partner and the same amount, Odoo can confirm the transfer by itself.</p>
 </section>
 <section id="urmariti-incasarile-in-lista-comenzilor">
-<span id="5-urmăriți-încasările-în-lista-comenzilor"></span><h2>5. Urmăriți încasările în lista comenzilor<a class="headerlink" href="#urmariti-incasarile-in-lista-comenzilor" title="Link to this heading">¶</a></h2>
+<span id="5-urmăriți-încasările-în-lista-comenzilor"></span><h2>5. Track the payments in the order list<a class="headerlink" href="#urmariti-incasarile-in-lista-comenzilor" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Comenzi → Comenzi</strong>.</p></li>
+<li><p>Open <strong>Sales → Orders → Orders</strong>.</p></li>
 </ul>
-<p>Coloana <strong>Stare încasare</strong> este vizibilă implicit. Puteți adăuga coloana <strong>Procesator încasare</strong> din selectorul de coloane.</p>
+<p>The <strong>Payment Status</strong> column is visible by default. You can add the <strong>Provider</strong> column from the column selector.</p>
 <ul class="simple">
-<li><p>Pentru o singură stare, apăsați unul dintre filtre: <strong>Fără plată</strong>, <strong>Plată inițiată</strong>, <strong>Plată în așteptare</strong> sau <strong>Plată autorizată</strong>.</p></li>
-<li><p>Alte filtre sunt <strong>Plătită parțial</strong>, <strong>Plată efectuată</strong> și <strong>Plată anulată</strong>.</p></li>
-<li><p>Pentru toate stările, selectați <strong>Grupează după → Stare încasare</strong>.</p></li>
+<li><p>For a single status, click one of the filters: <strong>Without payment</strong>, <strong>Payment initiated</strong>, <strong>Payment pending</strong> or <strong>Payment authorized</strong>.</p></li>
+<li><p>The other filters are <strong>Partially paid</strong>, <strong>Paid</strong> and <strong>Payment cancelled</strong>.</p></li>
+<li><p>For all statuses, select <strong>Group By → Payment Status</strong>.</p></li>
 </ul>
-<p><img alt="Lista comenzilor grupată după Stare încasare, cu grupurile Fără, Parțială, Efectuată și În așteptare" src="../_images/icv_05_lista_grupata_stare_incasare.png" /></p>
-<p><strong>Sfat:</strong> verificați zilnic filtrele <strong>Plată în așteptare</strong> și <strong>Plătită parțial</strong>. La plata în avans, livrați doar după starea <strong>Efectuată</strong>.</p>
+<p><img alt="The order list grouped by Payment Status, with the Without, Partial, Done and Pending groups" src="../_images/icv_05_lista_grupata_stare_incasare.en.png" /></p>
+<p><strong>Tip:</strong> check the <strong>Payment pending</strong> and <strong>Partially paid</strong> filters every day. For payment in advance, deliver only after the <strong>Done</strong> status.</p>
 </section>
 <section id="incasarea-in-numerar">
-<span id="încasarea-în-numerar"></span><h2>Încasarea în numerar<a class="headerlink" href="#incasarea-in-numerar" title="Link to this heading">¶</a></h2>
-<p>Fereastra <strong>Confirmă încasarea</strong> nu înregistrează bani în casă.</p>
-<p><strong>Atenție:</strong> numerarul are plafon zilnic: 5.000 lei de la o firmă și 10.000 lei de la o persoană fizică. Nu împărțiți suma în tranșe ca să evitați plafonul.</p>
+<span id="încasarea-în-numerar"></span><h2>Cash payment<a class="headerlink" href="#incasarea-in-numerar" title="Link to this heading">¶</a></h2>
+<p>The <strong>Confirm Payment</strong> window does not record money in the cash register.</p>
+<p><strong>Warning:</strong> in Romania, cash has a daily limit: 5,000 lei from a company and 10,000 lei from a natural person. Do not split the amount into instalments to avoid the limit.</p>
 <ul class="simple">
-<li><p>La vânzarea cu amănuntul către populație, încasarea în numerar sau cu cardul cere bon fiscal.</p></li>
-<li><p>La ramburs prin curier, confirmați cu contabilul cine emite documentul de încasare. Întrebați și dacă este nevoie de bon fiscal și dacă suma intră în plafonul de numerar.</p></li>
-<li><p>Dacă banii de la curier ajung în bancă, cu borderoul curierului, nu îi înregistrați în casă.</p></li>
-<li><p>Nu confirmați numerarul cu <strong>Transfer bancar</strong>, deoarece Odoo creează o plată în jurnalul de bancă.</p></li>
-<li><p>Înregistrați banii în casă, după articolul <a class="reference internal" href="../casierie/01-registrul-de-casa.html"><span class="std std-doc">Registrul de casă</span></a>.</p></li>
+<li><p>For retail sales to the public, a payment in cash or by card requires a fiscal receipt.</p></li>
+<li><p>For cash on delivery by courier, confirm with your accountant who issues the receipt document. Also ask whether a fiscal receipt is needed and whether the amount counts towards the cash limit.</p></li>
+<li><p>If the money from the courier reaches the bank, with the courier’s payment statement, do not record it in the cash register.</p></li>
+<li><p>Do not confirm cash with <strong>Wire Transfer</strong>, because Odoo creates a payment in the bank journal.</p></li>
+<li><p>Record the money in the cash register, as described in the article <a class="reference internal" href="../casierie/01-registrul-de-casa.html"><span class="std std-doc">Cash register</span></a>.</p></li>
 </ul>
-<p>După ce plata este legată de factură, suma apare în <strong>Încasare</strong>.</p>
+<p>After the payment is linked to the invoice, the amount appears in <strong>Payment</strong>.</p>
 </section>
 <section id="cazuri-speciale">
-<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Situație</p></th>
-<th class="head"><p>Ce faceți</p></th>
+<tr class="row-odd"><th class="head"><p>Situation</p></th>
+<th class="head"><p>What to do</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Comanda este încasată parțial și primiți restul.</p></td>
-<td><p>Deschideți din nou <strong>Confirmă încasarea</strong>. Odoo propune restul și adaugă o tranzacție nouă.</p></td>
+<tr class="row-even"><td><p>The order is partially paid and you receive the rest.</p></td>
+<td><p>Open <strong>Confirm Payment</strong> again. Odoo suggests the remaining amount and adds a new transaction.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Comanda este deja <strong>Efectuată</strong>.</p></td>
-<td><p><strong>Valoare</strong> propune 0. Închideți fereastra.</p></td>
+<tr class="row-odd"><td><p>The order is already <strong>Done</strong>.</p></td>
+<td><p><strong>Amount</strong> suggests 0. Close the window.</p></td>
 </tr>
-<tr class="row-even"><td><p>Apare „Introduceți suma încasată.”.</p></td>
-<td><p>Completați <strong>Valoare</strong> cu suma primită.</p></td>
+<tr class="row-even"><td><p>The message “Enter the amount received.” appears.</p></td>
+<td><p>Fill in <strong>Amount</strong> with the amount received.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Apare „Valoarea trebuie să fie pozitivă”.</p></td>
-<td><p>Introduceți o sumă pozitivă. Returul de bani se face din factură.</p></td>
+<tr class="row-odd"><td><p>The message “The amount must be positive” appears.</p></td>
+<td><p>Enter a positive amount. You refund money from the invoice.</p></td>
 </tr>
-<tr class="row-even"><td><p>Apare „Comanda are o plată autorizată (…)”.</p></td>
-<td><p>Capturați sau anulați plata din contul furnizorului de plată.</p></td>
+<tr class="row-even"><td><p>The message “The order has an authorized payment (…)” appears.</p></td>
+<td><p>Capture or void the payment from the account of the payment provider.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Apare „Tranzacția … nu mai așteaptă plata.”.</p></td>
-<td><p>Închideți fereastra și deschideți-o din nou.</p></td>
+<tr class="row-odd"><td><p>The message “The transaction … is no longer waiting for the payment.” appears.</p></td>
+<td><p>Close the window and open it again.</p></td>
 </tr>
-<tr class="row-even"><td><p>Nu vedeți comanda sau apare o eroare de acces.</p></td>
-<td><p>Comanda este a altui vânzător. Cereți-i lui sau unui utilizator cu <strong>Utilizator: Toate documentele</strong>.</p></td>
+<tr class="row-even"><td><p>You do not see the order or an access error appears.</p></td>
+<td><p>The order belongs to another salesperson. Ask that salesperson or a user with <strong>User: All Documents</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Comanda este <strong>Efectuată</strong>, dar nu are plată în contabilitate.</p></td>
-<td><p>Furnizorul nu are metodă de plată pe jurnal. Cereți contabilului să înregistreze plata.</p></td>
+<tr class="row-odd"><td><p>The order is <strong>Done</strong>, but has no payment in accounting.</p></td>
+<td><p>The provider has no payment method on the journal. Ask your accountant to record the payment.</p></td>
 </tr>
 </tbody>
 </table>
@@ -592,7 +592,7 @@
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Verificarea comenzilor înainte de procesare</div>
+                <div class="title">Order verification before processing</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
@@ -636,15 +636,15 @@
         <div class="toc-tree-container">
           <div class="toc-tree">
             <ul>
-<li><a class="reference internal" href="#">Încasarea comenzilor de vânzare</a><ul>
-<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
-<li><a class="reference internal" href="#verificati-starea-incasarii-pe-comanda">1. Verificați starea încasării pe comandă</a></li>
-<li><a class="reference internal" href="#deschideti-fereastra-de-confirmare">2. Deschideți fereastra de confirmare</a></li>
-<li><a class="reference internal" href="#completati-si-confirmati-incasarea">3. Completați și confirmați încasarea</a></li>
-<li><a class="reference internal" href="#verificati-rezultatul">4. Verificați rezultatul</a></li>
-<li><a class="reference internal" href="#urmariti-incasarile-in-lista-comenzilor">5. Urmăriți încasările în lista comenzilor</a></li>
-<li><a class="reference internal" href="#incasarea-in-numerar">Încasarea în numerar</a></li>
-<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+<li><a class="reference internal" href="#">Collecting payment for sales orders</a><ul>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a></li>
+<li><a class="reference internal" href="#verificati-starea-incasarii-pe-comanda">1. Check the payment status on the order</a></li>
+<li><a class="reference internal" href="#deschideti-fereastra-de-confirmare">2. Open the confirmation window</a></li>
+<li><a class="reference internal" href="#completati-si-confirmati-incasarea">3. Fill in and confirm the payment</a></li>
+<li><a class="reference internal" href="#verificati-rezultatul">4. Check the result</a></li>
+<li><a class="reference internal" href="#urmariti-incasarile-in-lista-comenzilor">5. Track the payments in the order list</a></li>
+<li><a class="reference internal" href="#incasarea-in-numerar">Cash payment</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>
 </ul>

@@ -5,13 +5,13 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/vanzari/urmarire-comenzi-in-lista.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/urmarire-comenzi-in-lista.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Controlul costului, marjei și profitului pe vânzări" href="marja/01-controlul-marjei-prezentare-si-configurare.html"><link rel="prev" title="Verificarea zilnică a comenzilor și livrărilor" href="verificare-comenzi-livrari.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/urmarire-comenzi-in-lista.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Controlul costului, marjei și profitului pe vânzări" href="marja/01-controlul-marjei-prezentare-si-configurare.html"><link rel="prev" title="Daily verification of orders and deliveries" href="verificare-comenzi-livrari.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/urmarire-comenzi-in-lista.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
 
     <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
-        <title>Urmărirea comenzilor și a stadiului lor - Odoo 20 Manual</title>
+        <title>Tracking orders and their stage - Odoo 20 Manual</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -245,25 +245,25 @@
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Sales order - services</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Dropshipping from the vendor to the customer</a></li>
-<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
-<li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Amânarea livrării până la încasare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
-<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
+<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Lines added automatically to a sale: deposits, packaging, pallets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Delaying a delivery until payment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Weight and volume on orders and invoices</a></li>
+<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declaration of conformity per lot, delivery and invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Return of storable products</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Invoicing from deliveries and batches</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Direct sale with delivery from the invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-doar-din-comenzi.html">Invoicing storable products from orders</a></li>
-<li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Încasarea comenzilor de vânzare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Verificarea comenzilor înainte de procesare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Verificarea zilnică a comenzilor și livrărilor</a></li>
-<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Urmărirea comenzilor și a stadiului lor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Collecting payment for sales orders</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Order verification before processing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Daily verification of orders and deliveries</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Tracking orders and their stage</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/01-controlul-marjei-prezentare-si-configurare.html">Controlul costului, marjei și profitului pe vânzări</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/02-marja-pe-comanda-si-vanzarea-sub-cost.html">Marja pe comandă și vânzarea sub cost</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/03-costul-marfii-si-costul-kitului.html">Costul mărfii pe comandă și costul kitului</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/04-costul-pe-factura-si-raportul-de-profit.html">Costul pe factură și raportul de profit</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/05-vanzarile-din-magazin-in-raportul-de-profit.html">Vânzările din magazin în raportul de profit</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Tabloul de bord al vânzărilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Sales dashboard</a></li>
 <li class="toctree-l2"><a class="reference internal" href="analiza-vanzarilor-si-facturilor.html">Sales and invoice analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri.html">Generare AWB curieri</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
@@ -404,181 +404,181 @@
         </div>
         <article role="main" id="furo-main-content">
           <section id="urmarirea-comenzilor-si-a-stadiului-lor">
-<span id="urmărirea-comenzilor-și-a-stadiului-lor"></span><h1>Urmărirea comenzilor și a stadiului lor<a class="headerlink" href="#urmarirea-comenzilor-si-a-stadiului-lor" title="Link to this heading">¶</a></h1>
-<p>Articolul arată unde vedeți dacă o comandă se poate livra, cât s-a livrat și unde a ajuns coletul. Este pentru vânzător, pentru responsabilul magazinului online și pentru cel care dă acces clienților în portal.</p>
-<p>Funcțiile de mai jos vin din module separate, deci le vedeți doar pe cele instalate.</p>
+<span id="urmărirea-comenzilor-și-a-stadiului-lor"></span><h1>Tracking orders and their stage<a class="headerlink" href="#urmarirea-comenzilor-si-a-stadiului-lor" title="Link to this heading">¶</a></h1>
+<p>This article shows where you see whether an order can be delivered, how much was delivered and where the parcel is. It is for the salesperson, for the person responsible for the online store and for the person who gives customers access to the portal.</p>
+<p>The functions below come from separate modules, so you see only the installed ones.</p>
 <section id="inainte-de-a-incepe">
-<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Aveți nevoie de dreptul de utilizator în <strong>Vânzări</strong>.</p></li>
-<li><p>Pentru coloana de stoc de pe linii, aveți nevoie și de drept în <strong>Inventar</strong>.</p></li>
-<li><p>Clientul are nevoie de acces la portal: pe contact, <strong>Acțiuni → Permite acces portal</strong>.</p></li>
+<li><p>You need user rights in <strong>Sales</strong>.</p></li>
+<li><p>For the stock column on the lines, you also need rights in <strong>Inventory</strong>.</p></li>
+<li><p>The customer needs portal access: on the contact, <strong>Actions → Grant portal access</strong>.</p></li>
 </ul>
 </section>
 <section id="urmariti-livrarea-din-lista">
-<span id="1-urmăriți-livrarea-din-listă"></span><h2>1. Urmăriți livrarea din listă<a class="headerlink" href="#urmariti-livrarea-din-lista" title="Link to this heading">¶</a></h2>
+<span id="1-urmăriți-livrarea-din-listă"></span><h2>1. Track the delivery from the list<a class="headerlink" href="#urmariti-livrarea-din-lista" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Comenzi → Comenzi</strong> sau <strong>Vânzări → Comenzi → Oferte</strong>.</p></li>
-<li><p>Citiți coloana <strong>Stare livrare</strong>.</p></li>
+<li><p>Open <strong>Sales → Orders → Orders</strong> or <strong>Sales → Orders → Quotations</strong>.</p></li>
+<li><p>Read the <strong>Delivery Status</strong> column.</p></li>
 </ul>
-<p>Albastru înseamnă nelivrat sau început, portocaliu livrat parțial, verde livrat în întregime. Roșu înseamnă că toate livrările sunt anulate. Această stare poate apărea în engleză, <strong>Cancelled</strong>. O ofertă neconfirmată nu are stare de livrare.</p>
-<p><img alt="Lista de oferte cu coloana Stare livrare: livrat în întregime, anulat, livrat parțial, nelivrat și o ofertă fără stare" src="../_images/urm_01_lista_stare_livrare.png" /></p>
+<p>Blue means not delivered or started, orange partially delivered, green fully delivered. Red means that all the deliveries are cancelled. In other interface languages, this status can appear in English: <strong>Cancelled</strong>. An unconfirmed quotation has no delivery status.</p>
+<p><img alt="The quotation list with the Delivery Status column: fully delivered, cancelled, partially delivered, not delivered and a quotation without status" src="../_images/urm_01_lista_stare_livrare.en.png" /></p>
 <ul class="simple">
-<li><p>În căutare, apăsați <strong>Livrare în curs</strong>, <strong>Livrat parțial</strong> sau <strong>Livrat în întregime</strong>.</p></li>
-<li><p>Pentru totaluri, grupați după <strong>Stare livrare</strong>.</p></li>
+<li><p>In the search, click <strong>Delivery in Progress</strong>, <strong>Partially Delivered</strong> or <strong>Fully Delivered</strong>.</p></li>
+<li><p>For totals, group by <strong>Delivery Status</strong>.</p></li>
 </ul>
-<p><strong>Livrare în curs</strong> cuprinde și comenzile livrate parțial. Comenzile anulate la livrare nu intră în niciun filtru, dar apar la grupare.</p>
-<p>Fiecare schimbare a stării apare în discuția comenzii, cu data și utilizatorul.</p>
-<p><img alt="Comandă de vânzare cu istoricul stării livrării în discuție: nelivrat, parțial, apoi livrat în întregime" src="../_images/urm_02_istoric_livrare.png" /></p>
+<p><strong>Delivery in Progress</strong> also includes the partially delivered orders. The orders with a cancelled delivery are not in any filter, but they appear when you group.</p>
+<p>Each change of the status appears in the chatter of the order, with the date and the user.</p>
+<p><img alt="Sales order with the history of the delivery status in the chatter: not delivered, partially, then fully delivered" src="../_images/urm_02_istoric_livrare.en.png" /></p>
 </section>
 <section id="vedeti-ce-se-poate-livra">
-<span id="2-vedeți-ce-se-poate-livra"></span><h2>2. Vedeți ce se poate livra<a class="headerlink" href="#vedeti-ce-se-poate-livra" title="Link to this heading">¶</a></h2>
-<p>Rândurile verzi sunt ofertele și comenzile pregătite. În căutare, filtrul <strong>Este gata</strong> le arată doar pe acestea.</p>
+<span id="2-vedeți-ce-se-poate-livra"></span><h2>2. See what can be delivered<a class="headerlink" href="#vedeti-ce-se-poate-livra" title="Link to this heading">¶</a></h2>
+<p>The green rows are the quotations and orders that are ready. In the search, the <strong>Is Ready</strong> filter shows only these.</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Comanda</p></th>
-<th class="head"><p>Când devine verde, după <strong>Politică de livrare</strong></p></th>
+<tr class="row-odd"><th class="head"><p>Order</p></th>
+<th class="head"><p>When it turns green, by <strong>Shipping Policy</strong></p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Ofertă, <strong>Cât mai curând posibil, cu restanțe</strong></p></td>
-<td><p>Cel puțin o linie are stoc disponibil.</p></td>
+<tr class="row-even"><td><p>Quotation, <strong>As soon as possible, with back orders</strong></p></td>
+<td><p>At least one line has available stock.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Ofertă, <strong>Când toate produsele sunt pregătite</strong></p></td>
-<td><p>Toate liniile au stoc disponibil.</p></td>
+<tr class="row-odd"><td><p>Quotation, <strong>When all products are ready</strong></p></td>
+<td><p>All lines have available stock.</p></td>
 </tr>
-<tr class="row-even"><td><p>Comandă confirmată, prima politică</p></td>
-<td><p>Cel puțin o mișcare are cantitate rezervată.</p></td>
+<tr class="row-even"><td><p>Confirmed order, first policy</p></td>
+<td><p>At least one move has a reserved quantity.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Comandă confirmată, a doua politică</p></td>
-<td><p>Toate cantitățile de livrat sunt rezervate.</p></td>
+<tr class="row-odd"><td><p>Confirmed order, second policy</p></td>
+<td><p>All the quantities to deliver are reserved.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>La oferte, stocul disponibil este cel din gestiune, minus ce aveți deja de livrat. Indicatorul se actualizează și la recepția mărfii, dar nu o rezervă. Comenzile facturate integral și cele anulate nu sunt verzi.</p>
-<p><strong>Atenție:</strong> o linie de serviciu nu are stoc. La a doua politică, o ofertă cu transport nu devine verde. La prima politică, o secțiune sau o notă poate face oferta verde fără stoc.</p>
-<p><img alt="Lista ofertelor filtrată după Este gata, cu rândurile afișate în verde" src="../_images/urm_09_lista_este_gata.png" /></p>
+<p>For quotations, the available stock is the stock on hand, minus what you already have to deliver. The indicator also updates when the goods are received, but it does not reserve them. Fully invoiced and cancelled orders are not green.</p>
+<p><strong>Warning:</strong> a service line has no stock. With the second policy, a quotation with transport does not turn green. With the first policy, a section or a note can turn the quotation green without stock.</p>
+<p><img alt="The quotation list filtered by Is Ready, with the rows shown in green" src="../_images/urm_09_lista_este_gata.en.png" /></p>
 <section id="stocul-pe-linia-comenzii">
-<h3>Stocul pe linia comenzii<a class="headerlink" href="#stocul-pe-linia-comenzii" title="Link to this heading">¶</a></h3>
+<h3>Stock on the order line<a class="headerlink" href="#stocul-pe-linia-comenzii" title="Link to this heading">¶</a></h3>
 <ul class="simple">
-<li><p>În liniile comenzii, deschideți selectorul de coloane și bifați <strong>Disponibil</strong>.</p></li>
+<li><p>In the order lines, open the column selector and select <strong>Available</strong>.</p></li>
 </ul>
-<p>Coloana arată prognoza, apoi stocul, livrările și recepțiile în așteptare. De exemplu, <strong>9.0 = 10.0 -3.0 +2.0</strong>. <strong>N/A</strong> înseamnă că toate valorile sunt zero.</p>
-<p><img alt="Linie de comandă cu coloana Disponibil: prognoza 9, din 10 în stoc, minus 3 de livrat, plus 2 de primit" src="../_images/urm_10_disponibil_pe_linie.png" /></p>
+<p>The column shows the forecast, then the stock, the pending deliveries and receipts. For example, <strong>9.0 = 10.0 -3.0 +2.0</strong>. <strong>N/A</strong> means that all the values are zero.</p>
+<p><img alt="Order line with the Available column: forecast 9, from 10 in stock, minus 3 to deliver, plus 2 to receive" src="../_images/urm_10_disponibil_pe_linie.en.png" /></p>
 </section>
 </section>
 <section id="gasiti-comanda-dupa-e-mail-sau-telefon">
-<span id="3-găsiți-comanda-după-e-mail-sau-telefon"></span><h2>3. Găsiți comanda după e-mail sau telefon<a class="headerlink" href="#gasiti-comanda-dupa-e-mail-sau-telefon" title="Link to this heading">¶</a></h2>
+<span id="3-găsiți-comanda-după-e-mail-sau-telefon"></span><h2>3. Find the order by email or phone<a class="headerlink" href="#gasiti-comanda-dupa-e-mail-sau-telefon" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Scrieți în căutare adresa de e-mail sau numărul, chiar parțial.</p></li>
-<li><p>Selectați <strong>Caută E-mail pentru</strong> sau <strong>Caută Telefon pentru</strong>.</p></li>
+<li><p>Type the email address or the number in the search, even partially.</p></li>
+<li><p>Select <strong>Search E-mail for</strong> or <strong>Search Phone for</strong>.</p></li>
 </ul>
-<p><img alt="Meniul de căutare cu opțiunile Caută E-mail pentru și Caută Telefon pentru" src="../_images/urm_11_cautare_email.png" /></p>
-<p>Odoo caută în datele clientului de pe comandă. Telefonul trebuie scris cu aceleași spații ca pe fișă, deci folosiți un singur grup de cifre.</p>
-<p><img alt="Lista comenzilor găsite după telefonul 0264, toate ale aceluiași client" src="../_images/urm_12_rezultat_telefon.png" /></p>
+<p><img alt="The search menu with the Search E-mail for and Search Phone for options" src="../_images/urm_11_cautare_email.en.png" /></p>
+<p>Odoo searches in the data of the customer on the order. The phone must be typed with the same spaces as on the form, so use a single group of digits.</p>
+<p><img alt="The list of orders found by the phone 0264, all of the same customer" src="../_images/urm_12_rezultat_telefon.en.png" /></p>
 </section>
 <section id="ce-vede-clientul-in-portal">
-<span id="4-ce-vede-clientul-în-portal"></span><h2>4. Ce vede clientul în portal<a class="headerlink" href="#ce-vede-clientul-in-portal" title="Link to this heading">¶</a></h2>
-<p>Clientul deschide <strong>Contul meu → Comenzi de vânzare</strong> sau <strong>Oferte</strong>.</p>
-<p>Coloana <strong>Referință</strong> arată <strong>Referință Client</strong> de pe comandă. O completați pe comandă, în pagina <strong>Alte informații</strong>.</p>
-<p><img alt="Lista comenzilor din portal, cu coloana Referință și caseta de căutare" src="../_images/urm_03_portal_referinta.png" /></p>
-<p>Clientul caută după <strong>Caută în referința clientului</strong>, <strong>Caută în Nume</strong> sau <strong>Caută în toate</strong>. Poate sorta după <strong>Nume comandă</strong> sau <strong>Referință client</strong>.</p>
-<p><img alt="Portal filtrat după textul PO-2026: trei comenzi care au textul în referință" src="../_images/urm_04_portal_cautare.png" /></p>
-<p>Cu etapa comenzii instalată, portalul are și coloana <strong>Status</strong>. Clientul filtrează după etapă sau după comenzi deschise și închise. Opțiunile <strong>All</strong>, <strong>Open Orders</strong> și <strong>Closed Orders</strong> apar în engleză.</p>
-<p><img alt="Lista comenzilor din portal cu coloana Status: așteaptă disponibilitatea, în livrare, livrată și de livrat" src="../_images/urm_05_portal_etapa.png" /></p>
+<span id="4-ce-vede-clientul-în-portal"></span><h2>4. What the customer sees in the portal<a class="headerlink" href="#ce-vede-clientul-in-portal" title="Link to this heading">¶</a></h2>
+<p>The customer opens <strong>My account → Sales Orders</strong> or <strong>Quotations</strong>.</p>
+<p>The <strong>Reference</strong> column shows the <strong>Customer Reference</strong> of the order. You fill it in on the order, on the <strong>Other Info</strong> tab.</p>
+<p><img alt="The list of orders in the portal, with the Reference column and the search box" src="../_images/urm_03_portal_referinta.en.png" /></p>
+<p>The customer searches with <strong>Search in Client Reference</strong>, <strong>Search in Name</strong> or <strong>Search in All</strong>. The customer can sort by <strong>Order Name</strong> or <strong>Client Reference</strong>.</p>
+<p><img alt="Portal filtered by the text PO-2026: three orders that have the text in the reference" src="../_images/urm_04_portal_cautare.en.png" /></p>
+<p>With the order stage installed, the portal also has the <strong>Status</strong> column. The customer filters by stage or by open and closed orders. The <strong>All</strong>, <strong>Open Orders</strong> and <strong>Closed Orders</strong> options appear in English in all interface languages.</p>
+<p><img alt="The list of orders in the portal with the Status column: waiting availability, in delivery, delivered and to be delivered" src="../_images/urm_05_portal_etapa.en.png" /></p>
 </section>
 <section id="urmariti-etapa-comenzilor-din-magazinul-online">
-<span id="5-urmăriți-etapa-comenzilor-din-magazinul-online"></span><h2>5. Urmăriți etapa comenzilor din magazinul online<a class="headerlink" href="#urmariti-etapa-comenzilor-din-magazinul-online" title="Link to this heading">¶</a></h2>
-<p>Coloana <strong>Etapă</strong> apare în listele <strong>Oferte</strong> și <strong>Comenzi</strong> și pe formularul comenzii. Odoo o calculează singur, deci nu o completați.</p>
+<span id="5-urmăriți-etapa-comenzilor-din-magazinul-online"></span><h2>5. Track the stage of the online store orders<a class="headerlink" href="#urmariti-etapa-comenzilor-din-magazinul-online" title="Link to this heading">¶</a></h2>
+<p>The <strong>Stage</strong> column appears in the <strong>Quotations</strong> and <strong>Orders</strong> lists and on the order form. Odoo calculates it by itself, so you do not fill it in.</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Etapă</p></th>
-<th class="head"><p>Ce înseamnă</p></th>
+<tr class="row-odd"><th class="head"><p>Stage</p></th>
+<th class="head"><p>What it means</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Plasată</strong></p></td>
-<td><p>Ofertă de pe site trimisă clientului, cu etapa detaliată activă.</p></td>
+<tr class="row-even"><td><p><strong>Placed</strong></p></td>
+<td><p>Website quotation sent to the customer, with the detailed stage active.</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>În procesare</strong></p></td>
-<td><p>Ofertă sau comandă în lucru.</p></td>
+<tr class="row-odd"><td><p><strong>In Process</strong></p></td>
+<td><p>Quotation or order being worked on.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Așteaptă disponibilitate</strong></p></td>
-<td><p>Marfa nu este rezervată.</p></td>
+<tr class="row-even"><td><p><strong>Waiting availability</strong></p></td>
+<td><p>The goods are not reserved.</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Amânată</strong></p></td>
-<td><p>Livrarea este amânată.</p></td>
+<tr class="row-odd"><td><p><strong>Postponed</strong></p></td>
+<td><p>The delivery is postponed.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>De livrat</strong></p></td>
-<td><p>Mai aveți produse de livrat.</p></td>
+<tr class="row-even"><td><p><strong>To Be Delivery</strong></p></td>
+<td><p>You still have products to deliver.</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Pre advice</strong></p></td>
-<td><p>Există AWB, dar curierul nu a preluat coletul. Doar cu etapa detaliată.</p></td>
+<td><p>There is an AWB, but the courier has not picked up the parcel. Only with the detailed stage.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>În livrare</strong></p></td>
-<td><p>Coletul este la curier.</p></td>
+<tr class="row-even"><td><p><strong>In Delivery</strong></p></td>
+<td><p>The parcel is with the courier.</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Livrată</strong></p></td>
-<td><p>Transferurile sunt validate sau curierul a predat coletul.</p></td>
+<tr class="row-odd"><td><p><strong>Delivered</strong></p></td>
+<td><p>The transfers are validated or the courier has delivered the parcel.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Anulată</strong></p></td>
-<td><p>Comanda este anulată.</p></td>
+<tr class="row-even"><td><p><strong>Canceled</strong></p></td>
+<td><p>The order is cancelled.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Un coș netrimis nu are etapă.</p>
-<p><img alt="Lista comenzilor cu coloana Etapă: de livrat, livrată, în livrare și așteaptă disponibilitatea" src="../_images/urm_06_lista_etapa.png" /></p>
+<p>A cart that was not sent has no stage.</p>
+<p><img alt="The list of orders with the Stage column: to be delivered, delivered, in delivery and waiting availability" src="../_images/urm_06_lista_etapa.en.png" /></p>
 <ul class="simple">
-<li><p>În căutare, folosiți filtrele <strong>Plasată</strong>, <strong>În procesare</strong> sau <strong>De livrat</strong>.</p></li>
+<li><p>In the search, use the <strong>Placed</strong>, <strong>In process</strong> or <strong>To Be Delivery</strong> filters.</p></li>
 </ul>
-<p><img alt="Meniul de filtre cu Plasată, În procesare și De livrat" src="../_images/urm_07_filtre_etapa.png" /></p>
+<p><img alt="The filter menu with Placed, In process and To Be Delivery" src="../_images/urm_07_filtre_etapa.en.png" /></p>
 <section id="urmarirea-coletului">
-<span id="urmărirea-coletului"></span><h3>Urmărirea coletului<a class="headerlink" href="#urmarirea-coletului" title="Link to this heading">¶</a></h3>
+<span id="urmărirea-coletului"></span><h3>Tracking the parcel<a class="headerlink" href="#urmarirea-coletului" title="Link to this heading">¶</a></h3>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Configurare → Setări</strong>, secțiunea <strong>Facturare</strong>.</p></li>
-<li><p>Bifați <strong>Etapă detaliată a comenzii</strong> și apăsați <strong>Salvează</strong>.</p></li>
+<li><p>Open <strong>Sales → Configuration → Settings</strong>, section <strong>Invoicing</strong>.</p></li>
+<li><p>Select <strong>Detailed order stage</strong> and click <strong>Save</strong>.</p></li>
 </ul>
-<p>Atunci etapa urmează starea de la curier: AWB generat, apoi <strong>În livrare</strong> și <strong>Livrată</strong>. Aveți nevoie de integrarea cu curierul. Odoo urmărește doar transferurile validate în ultimele 30 de zile.</p>
-<p><img alt="Setările Vânzări cu opțiunea Etapă detaliată a comenzii bifată" src="../_images/urm_08_setare_etapa.png" /></p>
+<p>The stage then follows the status from the courier: AWB generated, then <strong>In Delivery</strong> and <strong>Delivered</strong>. You need the courier integration. Odoo tracks only the transfers validated in the last 30 days.</p>
+<p><img alt="The Sales settings with the Detailed order stage option selected" src="../_images/urm_08_setare_etapa.en.png" /></p>
 </section>
 </section>
 <section id="cazuri-speciale">
-<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Situație</p></th>
-<th class="head"><p>Ce faceți</p></th>
+<tr class="row-odd"><th class="head"><p>Situation</p></th>
+<th class="head"><p>What to do</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Coloana <strong>Este gata</strong> este goală</p></td>
-<td><p>Citiți culoarea rândului sau folosiți filtrul <strong>Este gata</strong>. Coloana nu afișează valori.</p></td>
+<tr class="row-even"><td><p>The <strong>Is ready</strong> column is empty</p></td>
+<td><p>Read the color of the row or use the <strong>Is Ready</strong> filter. The column does not show values.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Coloana <strong>Stare livrare</strong> lipsește</p></td>
-<td><p>Afișați-o din selectorul de coloane.</p></td>
+<tr class="row-odd"><td><p>The <strong>Delivery Status</strong> column is missing</p></td>
+<td><p>Show it from the column selector.</p></td>
 </tr>
-<tr class="row-even"><td><p>Stare <strong>Nu a fost livrat</strong>, dar marfa a plecat</p></td>
-<td><p>Validați livrarea în <strong>Inventar</strong>.</p></td>
+<tr class="row-even"><td><p>The status is <strong>Not Delivered</strong>, but the goods have left</p></td>
+<td><p>Validate the delivery in <strong>Inventory</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Comanda nu se găsește după e-mail</p></td>
-<td><p>Folosiți criteriul <strong>Client</strong>, care caută și e-mailul contactelor.</p></td>
+<tr class="row-odd"><td><p>The order is not found by email</p></td>
+<td><p>Use the <strong>Customer</strong> criterion, which also searches the email of the contacts.</p></td>
 </tr>
-<tr class="row-even"><td><p>Căutarea arată de două ori criteriul <strong>Telefon</strong></p></td>
-<td><p>Alegeți oricare. Ambele caută în telefonul clientului.</p></td>
+<tr class="row-even"><td><p>The search shows the <strong>Phone</strong> criterion twice</p></td>
+<td><p>Choose either one. Both search in the phone of the customer.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Clientul nu vede comanda în portal</p></td>
-<td><p>Verificați clientul comenzii. Ofertele apar doar după trimitere.</p></td>
+<tr class="row-odd"><td><p>The customer does not see the order in the portal</p></td>
+<td><p>Check the customer of the order. Quotations appear only after they are sent.</p></td>
 </tr>
-<tr class="row-even"><td><p>Etapa nu s-a schimbat după activarea opțiunii</p></td>
-<td><p>Se recalculează la următoarea modificare a comenzii.</p></td>
+<tr class="row-even"><td><p>The stage has not changed after you activated the option</p></td>
+<td><p>It is recalculated at the next change of the order.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Produsele au fost returnate</p></td>
-<td><p>Etapa <strong>Returnată</strong> nu se setează automat.</p></td>
+<tr class="row-odd"><td><p>The products were returned</p></td>
+<td><p>The <strong>Returned</strong> stage is not set automatically.</p></td>
 </tr>
 </tbody>
 </table>
@@ -607,7 +607,7 @@
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Verificarea zilnică a comenzilor și livrărilor</div>
+                <div class="title">Daily verification of orders and deliveries</div>
                 
               </div>
             </a>
@@ -640,20 +640,20 @@
         <div class="toc-tree-container">
           <div class="toc-tree">
             <ul>
-<li><a class="reference internal" href="#">Urmărirea comenzilor și a stadiului lor</a><ul>
-<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
-<li><a class="reference internal" href="#urmariti-livrarea-din-lista">1. Urmăriți livrarea din listă</a></li>
-<li><a class="reference internal" href="#vedeti-ce-se-poate-livra">2. Vedeți ce se poate livra</a><ul>
-<li><a class="reference internal" href="#stocul-pe-linia-comenzii">Stocul pe linia comenzii</a></li>
+<li><a class="reference internal" href="#">Tracking orders and their stage</a><ul>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a></li>
+<li><a class="reference internal" href="#urmariti-livrarea-din-lista">1. Track the delivery from the list</a></li>
+<li><a class="reference internal" href="#vedeti-ce-se-poate-livra">2. See what can be delivered</a><ul>
+<li><a class="reference internal" href="#stocul-pe-linia-comenzii">Stock on the order line</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#gasiti-comanda-dupa-e-mail-sau-telefon">3. Găsiți comanda după e-mail sau telefon</a></li>
-<li><a class="reference internal" href="#ce-vede-clientul-in-portal">4. Ce vede clientul în portal</a></li>
-<li><a class="reference internal" href="#urmariti-etapa-comenzilor-din-magazinul-online">5. Urmăriți etapa comenzilor din magazinul online</a><ul>
-<li><a class="reference internal" href="#urmarirea-coletului">Urmărirea coletului</a></li>
+<li><a class="reference internal" href="#gasiti-comanda-dupa-e-mail-sau-telefon">3. Find the order by email or phone</a></li>
+<li><a class="reference internal" href="#ce-vede-clientul-in-portal">4. What the customer sees in the portal</a></li>
+<li><a class="reference internal" href="#urmariti-etapa-comenzilor-din-magazinul-online">5. Track the stage of the online store orders</a><ul>
+<li><a class="reference internal" href="#urmarirea-coletului">Tracking the parcel</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>
 </ul>

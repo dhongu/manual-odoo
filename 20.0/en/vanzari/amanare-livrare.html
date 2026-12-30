@@ -5,13 +5,13 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/vanzari/amanare-livrare.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/amanare-livrare.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Greutatea și volumul pe comenzi și facturi" href="greutate-si-volum-pe-documente.html"><link rel="prev" title="Linii adăugate automat la vânzare: garanții, ambalaje, paleți" href="linii-automate.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/amanare-livrare.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Weight and volume on orders and invoices" href="greutate-si-volum-pe-documente.html"><link rel="prev" title="Lines added automatically to a sale: deposits, packaging, pallets" href="linii-automate.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/amanare-livrare.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
 
     <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
-        <title>Amânarea livrării până la încasare - Odoo 20 Manual</title>
+        <title>Delaying a delivery until payment - Odoo 20 Manual</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -245,25 +245,25 @@
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Sales order - services</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Dropshipping from the vendor to the customer</a></li>
-<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
-<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Amânarea livrării până la încasare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
-<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
+<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Lines added automatically to a sale: deposits, packaging, pallets</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Delaying a delivery until payment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Weight and volume on orders and invoices</a></li>
+<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declaration of conformity per lot, delivery and invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Return of storable products</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Invoicing from deliveries and batches</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Direct sale with delivery from the invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-doar-din-comenzi.html">Invoicing storable products from orders</a></li>
-<li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Încasarea comenzilor de vânzare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Verificarea comenzilor înainte de procesare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Verificarea zilnică a comenzilor și livrărilor</a></li>
-<li class="toctree-l2"><a class="reference internal" href="urmarire-comenzi-in-lista.html">Urmărirea comenzilor și a stadiului lor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Collecting payment for sales orders</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Order verification before processing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Daily verification of orders and deliveries</a></li>
+<li class="toctree-l2"><a class="reference internal" href="urmarire-comenzi-in-lista.html">Tracking orders and their stage</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/01-controlul-marjei-prezentare-si-configurare.html">Controlul costului, marjei și profitului pe vânzări</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/02-marja-pe-comanda-si-vanzarea-sub-cost.html">Marja pe comandă și vânzarea sub cost</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/03-costul-marfii-si-costul-kitului.html">Costul mărfii pe comandă și costul kitului</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/04-costul-pe-factura-si-raportul-de-profit.html">Costul pe factură și raportul de profit</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/05-vanzarile-din-magazin-in-raportul-de-profit.html">Vânzările din magazin în raportul de profit</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Tabloul de bord al vânzărilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Sales dashboard</a></li>
 <li class="toctree-l2"><a class="reference internal" href="analiza-vanzarilor-si-facturilor.html">Sales and invoice analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri.html">Generare AWB curieri</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
@@ -404,141 +404,141 @@
         </div>
         <article role="main" id="furo-main-content">
           <section id="amanarea-livrarii-pana-la-incasare">
-<span id="amânarea-livrării-până-la-încasare"></span><h1>Amânarea livrării până la încasare<a class="headerlink" href="#amanarea-livrarii-pana-la-incasare" title="Link to this heading">¶</a></h1>
-<p>La vânzările cu plata în avans, depozitul nu trebuie să expedieze marfa înainte de încasare. Pentru aceasta, puteți amâna livrarea unei comenzi. O livrare amânată nu se poate valida.</p>
-<p>Amânarea nu generează note contabile. Articolul este pentru operatorul de vânzări și pentru gestionarul de depozit.</p>
-<p>Pentru clienții care cumpără pe credit, vedeți articolul <a class="reference internal" href="limita-de-credit/01-control-limita-de-credit.html"><span class="std std-doc">Control limită de credit pentru parteneri</span></a>.</p>
+<span id="amânarea-livrării-până-la-încasare"></span><h1>Delaying a delivery until payment<a class="headerlink" href="#amanarea-livrarii-pana-la-incasare" title="Link to this heading">¶</a></h1>
+<p>For sales with payment in advance, the warehouse must not ship the goods before the payment is received. For this, you can postpone the delivery of an order. A postponed delivery cannot be validated.</p>
+<p>Postponing does not generate journal entries. This article is for the sales operator and the warehouse keeper.</p>
+<p>For customers who buy on credit, see the article <a class="reference internal" href="limita-de-credit/01-control-limita-de-credit.html"><span class="std std-doc">Partner credit limit control</span></a>.</p>
 <section id="inainte-de-a-incepe">
-<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
-<p>Configurarea se face o singură dată, de un administrator.</p>
-<p><strong>Plata online.</strong> Folosiți această setare ca Odoo să amâne și să elibereze singur livrarea.</p>
+<span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<p>An administrator does the configuration only once.</p>
+<p><strong>Online payment.</strong> Use this setting so that Odoo postpones and releases the delivery by itself.</p>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Configurare → Plăți</strong> și deschideți furnizorul de plată.</p></li>
-<li><p>Bifați <strong>Livrare amânată</strong>. Salvați.</p></li>
+<li><p>Open <strong>Sales → Configuration → Payments</strong> and open the payment provider.</p></li>
+<li><p>Select <strong>Postponed Delivery</strong>. Save.</p></li>
 </ul>
-<p><img alt="Furnizorul de plată cu bifa Livrare amânată" src="../_images/aml_01_furnizor_plata_livrare_amanata.png" /></p>
-<p><strong>Plata prin transfer bancar.</strong> Folosiți această setare pentru comenzile unei echipe de vânzări.</p>
+<p><img alt="The payment provider with the Postponed Delivery checkbox" src="../_images/aml_01_furnizor_plata_livrare_amanata.en.png" /></p>
+<p><strong>Payment by bank transfer.</strong> Use this setting for the orders of a sales team.</p>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Configurare → Echipe</strong> și deschideți echipa.</p></li>
-<li><p>Bifați <strong>Amână livrarea pentru plata prin transfer</strong>. Salvați.</p></li>
+<li><p>Open <strong>Sales → Configuration → Teams</strong> and open the team.</p></li>
+<li><p>Select <strong>Postpone delivery for transfer payment</strong>. Save.</p></li>
 </ul>
-<p><img alt="Echipa de vânzări cu bifa Amână livrarea pentru plata prin transfer" src="../_images/aml_02_echipa_vanzari_transfer.png" /></p>
+<p><img alt="The sales team with the Postpone delivery for transfer payment checkbox" src="../_images/aml_02_echipa_vanzari_transfer.en.png" /></p>
 </section>
 <section id="cand-amana-odoo-singur-livrarea">
-<span id="când-amână-odoo-singur-livrarea"></span><h2>Când amână Odoo singur livrarea<a class="headerlink" href="#cand-amana-odoo-singur-livrarea" title="Link to this heading">¶</a></h2>
-<p>Odoo verifică plata la confirmarea comenzii. Comanda trebuie să aibă o tranzacție de plată neîncasată. Apoi trebuie îndeplinită una dintre condiții:</p>
+<span id="când-amână-odoo-singur-livrarea"></span><h2>When Odoo postpones the delivery by itself<a class="headerlink" href="#cand-amana-odoo-singur-livrarea" title="Link to this heading">¶</a></h2>
+<p>Odoo checks the payment when you confirm the order. The order must have a payment transaction that is not yet paid. Then one of these conditions must be met:</p>
 <ul class="simple">
-<li><p>furnizorul de plată are bifa <strong>Livrare amânată</strong>;</p></li>
-<li><p>plata este prin <strong>Transfer bancar</strong>, iar echipa comenzii are bifa pentru transfer.</p></li>
+<li><p>the payment provider has the <strong>Postponed Delivery</strong> checkbox selected;</p></li>
+<li><p>the payment is by <strong>Wire Transfer</strong>, and the team of the order has the transfer checkbox selected.</p></li>
 </ul>
-<p>Odoo nu amână singur:</p>
+<p>Odoo does not postpone by itself:</p>
 <ul class="simple">
-<li><p>o comandă fără tranzacție de plată, de exemplu una introdusă de un operator fără plată online;</p></li>
-<li><p>o comandă confirmată după ce plata este deja încasată.</p></li>
+<li><p>an order without a payment transaction, for example one entered by an operator without online payment;</p></li>
+<li><p>an order confirmed after the payment is already received.</p></li>
 </ul>
-<p>În aceste cazuri, amânați livrarea manual, dacă este nevoie.</p>
+<p>In these cases, postpone the delivery manually, if necessary.</p>
 </section>
 <section id="amanati-livrarea-din-comanda">
-<span id="1-amânați-livrarea-din-comandă"></span><h2>1. Amânați livrarea din comandă<a class="headerlink" href="#amanati-livrarea-din-comanda" title="Link to this heading">¶</a></h2>
-<p><strong>Cine face pasul:</strong> operatorul de vânzări, cu dreptul <strong>Inventar / Utilizator</strong>.</p>
+<span id="1-amânați-livrarea-din-comandă"></span><h2>1. Postpone the delivery from the order<a class="headerlink" href="#amanati-livrarea-din-comanda" title="Link to this heading">¶</a></h2>
+<p><strong>Who does this step:</strong> the sales operator, with the <strong>Inventory / User</strong> right.</p>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Comenzi → Comenzi</strong> și deschideți comanda confirmată.</p></li>
-<li><p>Apăsați <strong>Amână</strong>.</p></li>
+<li><p>Open <strong>Sales → Orders → Orders</strong> and open the confirmed order.</p></li>
+<li><p>Click <strong>Postpone</strong>.</p></li>
 </ul>
-<p><img alt="Comanda confirmată cu butonul Amână și butonul Livrare" src="../_images/aml_04_comanda_buton_amana.png" /></p>
-<p>Odoo amână toate livrările comenzii care nu sunt efectuate sau anulate. În locul butonului <strong>Amână</strong> apare <strong>Eliberează</strong>.</p>
+<p><img alt="The confirmed order with the Postpone button and the Delivery button" src="../_images/aml_04_comanda_buton_amana.en.png" /></p>
+<p>Odoo postpones all the deliveries of the order that are not done or cancelled. In place of the <strong>Postpone</strong> button, <strong>Release</strong> appears.</p>
 </section>
 <section id="verificati-livrarea-amanata">
-<span id="2-verificați-livrarea-amânată"></span><h2>2. Verificați livrarea amânată<a class="headerlink" href="#verificati-livrarea-amanata" title="Link to this heading">¶</a></h2>
-<p><strong>Cine face pasul:</strong> gestionarul de depozit.</p>
+<span id="2-verificați-livrarea-amânată"></span><h2>2. Check the postponed delivery<a class="headerlink" href="#verificati-livrarea-amanata" title="Link to this heading">¶</a></h2>
+<p><strong>Who does this step:</strong> the warehouse keeper.</p>
 <ul class="simple">
-<li><p>În comandă, apăsați butonul <strong>Livrare</strong>.</p></li>
+<li><p>In the order, click the <strong>Delivery</strong> button.</p></li>
 </ul>
-<p>Livrarea are banda <strong>Amânată</strong> și bifa <strong>Amânată</strong>. Dacă produsele sunt rezervate, starea este <strong>În așteptarea altei operații</strong>. Câmpul <strong>Stare disponibilitate</strong> arată în continuare dacă aveți marfa.</p>
-<p><img alt="Livrare amânată, cu banda Amânată și Stare disponibilitate" src="../_images/aml_05_livrare_amanata.png" /></p>
-<p>Dacă apăsați <strong>Validează</strong>, Odoo afișează mesajul „Transferul … este amânat”. Marfa rămâne în stoc.</p>
-<p><img alt="Mesajul afișat la validarea unei livrări amânate" src="../_images/aml_06_validare_refuzata.png" /></p>
+<p>The delivery has the <strong>Postponed</strong> ribbon and the <strong>Postponed</strong> checkbox. If the products are reserved, the state is <strong>Waiting Another Operation</strong>. The <strong>Available State</strong> field still shows whether you have the goods.</p>
+<p><img alt="Postponed delivery, with the Postponed ribbon and Available State" src="../_images/aml_05_livrare_amanata.en.png" /></p>
+<p>If you click <strong>Validate</strong>, Odoo shows the message “The transfer … is postponed”. The goods stay in stock.</p>
+<p><img alt="The message shown when you validate a postponed delivery" src="../_images/aml_06_validare_refuzata.en.png" /></p>
 </section>
 <section id="gasiti-comenzile-care-asteapta-eliberarea">
-<span id="3-găsiți-comenzile-care-așteaptă-eliberarea"></span><h2>3. Găsiți comenzile care așteaptă eliberarea<a class="headerlink" href="#gasiti-comenzile-care-asteapta-eliberarea" title="Link to this heading">¶</a></h2>
-<p><strong>Cine face pasul:</strong> operatorul de vânzări.</p>
+<span id="3-găsiți-comenzile-care-așteaptă-eliberarea"></span><h2>3. Find the orders that wait for release<a class="headerlink" href="#gasiti-comenzile-care-asteapta-eliberarea" title="Link to this heading">¶</a></h2>
+<p><strong>Who does this step:</strong> the sales operator.</p>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Comenzi → Comenzi</strong>.</p></li>
-<li><p>În căutare, selectați filtrul <strong>Livrare amânată</strong>.</p></li>
+<li><p>Open <strong>Sales → Orders → Orders</strong>.</p></li>
+<li><p>In the search, select the <strong>Postponed delivery</strong> filter.</p></li>
 </ul>
-<p><img alt="Lista comenzilor cu filtrul Livrare amânată" src="../_images/aml_07_comenzi_filtru_amanate.png" /></p>
-<p>Lista arată comenzile cu cel puțin o livrare amânată. Pentru fiecare comandă, verificați dacă banii au ajuns.</p>
-<p>În depozit, folosiți filtrul <strong>Amânată</strong> din <strong>Inventar → Operații → Transferuri → Livrări</strong>.</p>
+<p><img alt="The list of orders with the Postponed delivery filter" src="../_images/aml_07_comenzi_filtru_amanate.en.png" /></p>
+<p>The list shows the orders with at least one postponed delivery. For each order, check whether the money has arrived.</p>
+<p>In the warehouse, use the <strong>Postponed</strong> filter in <strong>Inventory → Operations → Transfers → Deliveries</strong>.</p>
 </section>
 <section id="eliberati-livrarea-dupa-incasare">
-<span id="4-eliberați-livrarea-după-încasare"></span><h2>4. Eliberați livrarea după încasare<a class="headerlink" href="#eliberati-livrarea-dupa-incasare" title="Link to this heading">¶</a></h2>
-<p>La plata online cu un furnizor cu <strong>Livrare amânată</strong>, Odoo eliberează singur livrarea când plata este confirmată.</p>
-<p>La plata prin transfer bancar, verificați încasarea în extrasul de cont. Apoi:</p>
+<span id="4-eliberați-livrarea-după-încasare"></span><h2>4. Release the delivery after payment<a class="headerlink" href="#eliberati-livrarea-dupa-incasare" title="Link to this heading">¶</a></h2>
+<p>For an online payment with a provider with <strong>Postponed Delivery</strong>, Odoo releases the delivery by itself when the payment is confirmed.</p>
+<p>For payment by bank transfer, check the payment in the bank statement. Then:</p>
 <ul class="simple">
-<li><p>Deschideți comanda.</p></li>
-<li><p>Apăsați <strong>Eliberează</strong>.</p></li>
+<li><p>Open the order.</p></li>
+<li><p>Click <strong>Release</strong>.</p></li>
 </ul>
-<p><img alt="Comanda cu livrarea amânată și butonul Eliberează" src="../_images/aml_08_comanda_buton_elibereaza.png" /></p>
-<p>Odoo scoate amânarea de pe toate livrările comenzii. Aceasta include livrările amânate manual din depozit. O livrare cu produse rezervate revine în starea <strong>Pregătit</strong>, iar depozitul o poate valida.</p>
-<p>La transfer bancar, confirmarea încasării pe comandă nu eliberează singură livrarea, dacă furnizorul nu are bifa <strong>Livrare amânată</strong>.</p>
-<p>Continuați livrarea ca în articolul <a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html"><span class="std std-doc">Comandă de vânzare - livrare integrală</span></a>.</p>
+<p><img alt="The order with the postponed delivery and the Release button" src="../_images/aml_08_comanda_buton_elibereaza.en.png" /></p>
+<p>Odoo removes the postponement from all the deliveries of the order. This includes the deliveries postponed manually from the warehouse. A delivery with reserved products goes back to the <strong>Ready</strong> state, and the warehouse can validate it.</p>
+<p>For a bank transfer, confirming the payment on the order does not release the delivery by itself, if the provider does not have the <strong>Postponed Delivery</strong> checkbox selected.</p>
+<p>Continue the delivery as in the article <a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html"><span class="std std-doc">Sales order - full delivery</span></a>.</p>
 </section>
 <section id="vedeti-ce-puteti-pregati">
-<span id="5-vedeți-ce-puteți-pregăti"></span><h2>5. Vedeți ce puteți pregăti<a class="headerlink" href="#vedeti-ce-puteti-pregati" title="Link to this heading">¶</a></h2>
+<span id="5-vedeți-ce-puteți-pregăti"></span><h2>5. See what you can prepare<a class="headerlink" href="#vedeti-ce-puteti-pregati" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Inventar → Operații → Transferuri → Livrări</strong>.</p></li>
-<li><p>Consultați coloana <strong>Stare disponibilitate</strong>.</p></li>
+<li><p>Open <strong>Inventory → Operations → Transfers → Deliveries</strong>.</p></li>
+<li><p>Look at the <strong>Available State</strong> column.</p></li>
 </ul>
-<p><img alt="Lista livrărilor cu coloana Stare disponibilitate" src="../_images/aml_09_livrari_disponibilitate.png" /></p>
-<p>Coloana arată <strong>Disponibil</strong>, <strong>Disponibil parțial</strong> sau <strong>Indisponibil</strong>. La livrările efectuate sau anulate, coloana este goală. Puteți filtra lista după aceleași trei valori.</p>
-<p>La politica de livrare <strong>Când toate produsele sunt pregătite</strong>, o rezervare parțială apare <strong>Indisponibil</strong>.</p>
-<p>O livrare <strong>Disponibil</strong> poate fi totuși amânată. Verificați și coloana <strong>Stare</strong>.</p>
+<p><img alt="The list of deliveries with the Available State column" src="../_images/aml_09_livrari_disponibilitate.en.png" /></p>
+<p>The column shows <strong>Available</strong>, <strong>Partially available</strong> or <strong>Unavailable</strong>. For done or cancelled deliveries, the column is empty. You can filter the list by the same three values.</p>
+<p>With the <strong>When all products are ready</strong> shipping policy, a partial reservation appears as <strong>Unavailable</strong>.</p>
+<p>An <strong>Available</strong> delivery can still be postponed. Also check the <strong>Status</strong> column.</p>
 </section>
 <section id="urmariti-coletul-dupa-expediere">
-<span id="6-urmăriți-coletul-după-expediere"></span><h2>6. Urmăriți coletul după expediere<a class="headerlink" href="#urmariti-coletul-dupa-expediere" title="Link to this heading">¶</a></h2>
+<span id="6-urmăriți-coletul-după-expediere"></span><h2>6. Track the parcel after shipping<a class="headerlink" href="#urmariti-coletul-dupa-expediere" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți livrarea efectuată.</p></li>
-<li><p>Consultați câmpul <strong>Stare livrare</strong>.</p></li>
+<li><p>Open the done delivery.</p></li>
+<li><p>Look at the <strong>Delivery State</strong> field.</p></li>
 </ul>
-<p><img alt="Livrare efectuată cu câmpul Stare livrare" src="../_images/aml_10_livrare_stare_colet.png" /></p>
-<p>Câmpul poate avea una dintre aceste valori:</p>
+<p><img alt="Done delivery with the Delivery State field" src="../_images/aml_10_livrare_stare_colet.en.png" /></p>
+<p>The field can have one of these values:</p>
 <ul class="simple">
-<li><p><strong>Ciornă</strong> (valoarea de la început);</p></li>
-<li><p><strong>Pregătită în depozit</strong>;</p></li>
-<li><p><strong>Avizat</strong>;</p></li>
-<li><p><strong>În tranzit</strong>;</p></li>
-<li><p><strong>În depozit curier</strong>;</p></li>
-<li><p><strong>În livrare</strong>;</p></li>
-<li><p><strong>Livrat</strong>;</p></li>
-<li><p><strong>Refuzat</strong>.</p></li>
+<li><p><strong>Draft</strong> (the initial value);</p></li>
+<li><p><strong>Ready in warehouse</strong>;</p></li>
+<li><p><strong>Pre advice</strong>;</p></li>
+<li><p><strong>In Transit</strong>;</p></li>
+<li><p><strong>In Carrier Warehouse</strong>;</p></li>
+<li><p><strong>In delivery</strong>;</p></li>
+<li><p><strong>Delivered</strong>;</p></li>
+<li><p><strong>Refused</strong>.</p></li>
 </ul>
-<p>Puteți alege valoarea manual. O integrare cu firma de curierat o poate actualiza automat. Validarea livrării nu schimbă singură valoarea în <strong>Livrat</strong>.</p>
-<p>În lista livrărilor, grupați după <strong>Stare livrare</strong> pentru a vedea coletele pe stări.</p>
+<p>You can select the value manually. An integration with the courier company can update it automatically. Validating the delivery does not by itself change the value to <strong>Delivered</strong>.</p>
+<p>In the list of deliveries, group by <strong>Delivery Status</strong> to see the parcels by state.</p>
 </section>
 <section id="cazuri-speciale">
-<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Situația</p></th>
-<th class="head"><p>Ce faceți</p></th>
+<tr class="row-odd"><th class="head"><p>Situation</p></th>
+<th class="head"><p>What to do</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>„Transferul … este amânat” la <strong>Validează</strong></p></td>
-<td><p>Verificați încasarea, apoi apăsați <strong>Eliberează</strong> pe comandă.</p></td>
+<tr class="row-even"><td><p>“The transfer … is postponed” on <strong>Validate</strong></p></td>
+<td><p>Check the payment, then click <strong>Release</strong> on the order.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Nu vedeți butoanele <strong>Amână</strong> și <strong>Eliberează</strong></p></td>
-<td><p>Comanda nu are livrări sau nu aveți dreptul <strong>Inventar / Utilizator</strong>. Fără acest drept, lipsesc și acțiunile din lista comenzilor.</p></td>
+<tr class="row-odd"><td><p>You do not see the <strong>Postpone</strong> and <strong>Release</strong> buttons</p></td>
+<td><p>The order has no deliveries or you do not have the <strong>Inventory / User</strong> right. Without this right, the actions in the order list are also missing.</p></td>
 </tr>
-<tr class="row-even"><td><p>Vreți să amânați sau să eliberați mai multe comenzi</p></td>
-<td><p>Selectați comenzile în listă. În meniul <strong>Acțiuni</strong>, alegeți <strong>Amână livrarea</strong> sau <strong>Eliberează livrarea</strong>. Odoo o aplică pe toate.</p></td>
+<tr class="row-even"><td><p>You want to postpone or release several orders</p></td>
+<td><p>Select the orders in the list. In the <strong>Actions</strong> menu, select <strong>Postpone Delivery</strong> or <strong>Release Delivery</strong>. Odoo applies it to all of them.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Trebuie amânat doar un transfer</p></td>
-<td><p>Deschideți transferul și bifați <strong>Amânată</strong>.</p></td>
+<tr class="row-odd"><td><p>Only one transfer must be postponed</p></td>
+<td><p>Open the transfer and select <strong>Postponed</strong>.</p></td>
 </tr>
-<tr class="row-even"><td><p>Livrarea parțială creează o restanță</p></td>
-<td><p>Restanța nu este amânată automat. Amânați-o din comandă, dacă este nevoie.</p></td>
+<tr class="row-even"><td><p>A partial delivery creates a backorder</p></td>
+<td><p>The backorder is not postponed automatically. Postpone it from the order, if necessary.</p></td>
 </tr>
 </tbody>
 </table>
@@ -556,7 +556,7 @@
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Greutatea și volumul pe comenzi și facturi</div>
+                <div class="title">Weight and volume on orders and invoices</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
@@ -567,7 +567,7 @@
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</div>
+                <div class="title">Lines added automatically to a sale: deposits, packaging, pallets</div>
                 
               </div>
             </a>
@@ -600,16 +600,16 @@
         <div class="toc-tree-container">
           <div class="toc-tree">
             <ul>
-<li><a class="reference internal" href="#">Amânarea livrării până la încasare</a><ul>
-<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
-<li><a class="reference internal" href="#cand-amana-odoo-singur-livrarea">Când amână Odoo singur livrarea</a></li>
-<li><a class="reference internal" href="#amanati-livrarea-din-comanda">1. Amânați livrarea din comandă</a></li>
-<li><a class="reference internal" href="#verificati-livrarea-amanata">2. Verificați livrarea amânată</a></li>
-<li><a class="reference internal" href="#gasiti-comenzile-care-asteapta-eliberarea">3. Găsiți comenzile care așteaptă eliberarea</a></li>
-<li><a class="reference internal" href="#eliberati-livrarea-dupa-incasare">4. Eliberați livrarea după încasare</a></li>
-<li><a class="reference internal" href="#vedeti-ce-puteti-pregati">5. Vedeți ce puteți pregăti</a></li>
-<li><a class="reference internal" href="#urmariti-coletul-dupa-expediere">6. Urmăriți coletul după expediere</a></li>
-<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+<li><a class="reference internal" href="#">Delaying a delivery until payment</a><ul>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a></li>
+<li><a class="reference internal" href="#cand-amana-odoo-singur-livrarea">When Odoo postpones the delivery by itself</a></li>
+<li><a class="reference internal" href="#amanati-livrarea-din-comanda">1. Postpone the delivery from the order</a></li>
+<li><a class="reference internal" href="#verificati-livrarea-amanata">2. Check the postponed delivery</a></li>
+<li><a class="reference internal" href="#gasiti-comenzile-care-asteapta-eliberarea">3. Find the orders that wait for release</a></li>
+<li><a class="reference internal" href="#eliberati-livrarea-dupa-incasare">4. Release the delivery after payment</a></li>
+<li><a class="reference internal" href="#vedeti-ce-puteti-pregati">5. See what you can prepare</a></li>
+<li><a class="reference internal" href="#urmariti-coletul-dupa-expediere">6. Track the parcel after shipping</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>
 </ul>

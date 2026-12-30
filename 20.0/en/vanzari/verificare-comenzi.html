@@ -5,13 +5,13 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/vanzari/verificare-comenzi.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/verificare-comenzi.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Verificarea zilnică a comenzilor și livrărilor" href="verificare-comenzi-livrari.html"><link rel="prev" title="Încasarea comenzilor de vânzare" href="incasarea-comenzilor.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/verificare-comenzi.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Daily verification of orders and deliveries" href="verificare-comenzi-livrari.html"><link rel="prev" title="Collecting payment for sales orders" href="incasarea-comenzilor.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/verificare-comenzi.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
 
     <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
-        <title>Verificarea comenzilor înainte de procesare - Odoo 20 Manual</title>
+        <title>Order verification before processing - Odoo 20 Manual</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -245,25 +245,25 @@
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Sales order - services</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Dropshipping from the vendor to the customer</a></li>
-<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
-<li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Amânarea livrării până la încasare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
-<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
+<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Lines added automatically to a sale: deposits, packaging, pallets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Delaying a delivery until payment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Weight and volume on orders and invoices</a></li>
+<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declaration of conformity per lot, delivery and invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Return of storable products</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Invoicing from deliveries and batches</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Direct sale with delivery from the invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-doar-din-comenzi.html">Invoicing storable products from orders</a></li>
-<li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Încasarea comenzilor de vânzare</a></li>
-<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Verificarea comenzilor înainte de procesare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Verificarea zilnică a comenzilor și livrărilor</a></li>
-<li class="toctree-l2"><a class="reference internal" href="urmarire-comenzi-in-lista.html">Urmărirea comenzilor și a stadiului lor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Collecting payment for sales orders</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Order verification before processing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Daily verification of orders and deliveries</a></li>
+<li class="toctree-l2"><a class="reference internal" href="urmarire-comenzi-in-lista.html">Tracking orders and their stage</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/01-controlul-marjei-prezentare-si-configurare.html">Controlul costului, marjei și profitului pe vânzări</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/02-marja-pe-comanda-si-vanzarea-sub-cost.html">Marja pe comandă și vânzarea sub cost</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/03-costul-marfii-si-costul-kitului.html">Costul mărfii pe comandă și costul kitului</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/04-costul-pe-factura-si-raportul-de-profit.html">Costul pe factură și raportul de profit</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/05-vanzarile-din-magazin-in-raportul-de-profit.html">Vânzările din magazin în raportul de profit</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Tabloul de bord al vânzărilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Sales dashboard</a></li>
 <li class="toctree-l2"><a class="reference internal" href="analiza-vanzarilor-si-facturilor.html">Sales and invoice analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri.html">Generare AWB curieri</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
@@ -404,221 +404,221 @@
         </div>
         <article role="main" id="furo-main-content">
           <section id="verificarea-comenzilor-inainte-de-procesare">
-<span id="verificarea-comenzilor-înainte-de-procesare"></span><h1>Verificarea comenzilor înainte de procesare<a class="headerlink" href="#verificarea-comenzilor-inainte-de-procesare" title="Link to this heading">¶</a></h1>
-<p>Unele comenzi nu trebuie procesate fără o verificare, de exemplu la un ramburs mare. Odoo reține comanda și arată motivul, iar un utilizator aprobă.</p>
-<p>Articolul este pentru operatorul de comenzi, pentru responsabilul de vânzări și pentru gestionarul de depozit. Verificarea nu generează note contabile.</p>
+<span id="verificarea-comenzilor-înainte-de-procesare"></span><h1>Order verification before processing<a class="headerlink" href="#verificarea-comenzilor-inainte-de-procesare" title="Link to this heading">¶</a></h1>
+<p>Some orders must not be processed without a check, for example when the cash on delivery amount is high. Odoo holds the order and shows the reason, and a user approves it.</p>
+<p>This article is for the order operator, the sales manager and the warehouse keeper. The verification creates no journal entries.</p>
 <section id="ce-functii-aveti">
-<span id="ce-funcții-aveți"></span><h2>Ce funcții aveți<a class="headerlink" href="#ce-functii-aveti" title="Link to this heading">¶</a></h2>
+<span id="ce-funcții-aveți"></span><h2>Which functions you have<a class="headerlink" href="#ce-functii-aveti" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Funcție</p></th>
-<th class="head"><p>Ce face</p></th>
-<th class="head"><p>Cu ce există</p></th>
+<tr class="row-odd"><th class="head"><p>Function</p></th>
+<th class="head"><p>What it does</p></th>
+<th class="head"><p>Available with</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Verificarea comenzii</p></td>
-<td><p>Arată motivele și le aprobați. Poate opri butonul <strong>Confirmă</strong> din formular.</p></td>
-<td><p>Doar cu modulul Terrabit pentru verificarea comenzilor.</p></td>
+<tr class="row-even"><td><p>Order verification</p></td>
+<td><p>Shows the reasons and you approve them. It can stop the <strong>Confirm</strong> button on the form.</p></td>
+<td><p>Only with the Terrabit module for order verification.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Reținerea livrării</p></td>
-<td><p>Blochează livrarea cât timp un motiv este deschis.</p></td>
-<td><p>Doar cu modulul Terrabit pentru livrări reținute.</p></td>
+<tr class="row-odd"><td><p>Delivery hold</p></td>
+<td><p>Blocks the delivery while a reason is open.</p></td>
+<td><p>Only with the Terrabit module for held deliveries.</p></td>
 </tr>
-<tr class="row-even"><td><p>Verificarea la curierat</p></td>
-<td><p>Judecă rambursul după suma de încasat și arată motivul la expediere.</p></td>
-<td><p>Doar cu modulul Terrabit pentru verificarea la curierat.</p></td>
+<tr class="row-even"><td><p>Courier verification</p></td>
+<td><p>Evaluates the cash on delivery by the amount to collect and shows the reason at shipping.</p></td>
+<td><p>Only with the Terrabit module for courier verification.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p><strong>Atenție:</strong> fără reținerea livrării, motivele de dinaintea livrării sunt doar un semnal. Livrarea poate fi validată.</p>
-<p>Butoanele <strong>Amână</strong> și <strong>Eliberează</strong> sunt descrise în articolul <a class="reference internal" href="amanare-livrare.html"><span class="std std-doc">Amânarea livrării până la încasare</span></a>.</p>
+<p><strong>Warning:</strong> without the delivery hold, the reasons before delivery are only a signal. The delivery can be validated.</p>
+<p>The <strong>Postpone</strong> and <strong>Release</strong> buttons are described in the article <a class="reference internal" href="amanare-livrare.html"><span class="std std-doc">Delaying a delivery until payment</span></a>.</p>
 </section>
 <section id="inainte-de-a-incepe">
-<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Pentru reguli, aveți nevoie de drepturi de administrator în <strong>Vânzări</strong>.</p></li>
-<li><p>Pentru aprobare, aveți nevoie de drepturi de utilizator în <strong>Vânzări</strong>.</p></li>
-<li><p>Unele reguli cer și grupul <strong>Aprobă comenzile reținute</strong>. Administratorii de vânzări îl au automat.</p></li>
+<li><p>For the rules, you need administrator rights in <strong>Sales</strong>.</p></li>
+<li><p>For approval, you need user rights in <strong>Sales</strong>.</p></li>
+<li><p>Some rules also require the <strong>Approve held sale orders</strong> group. Sales administrators have it automatically.</p></li>
 </ul>
 </section>
 <section id="activati-regulile">
-<span id="1-activați-regulile"></span><h2>1. Activați regulile<a class="headerlink" href="#activati-regulile" title="Link to this heading">¶</a></h2>
+<span id="1-activați-regulile"></span><h2>1. Activate the rules<a class="headerlink" href="#activati-regulile" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Configurare → Reguli de verificare comenzi</strong>.</p></li>
-<li><p>La fiecare regulă dorită, porniți comutatorul <strong>Activ</strong>.</p></li>
+<li><p>Open <strong>Sales → Configuration → Order Review Rules</strong>.</p></li>
+<li><p>For each rule that you want, turn on the <strong>Active</strong> switch.</p></li>
 </ul>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Regulă</p></th>
-<th class="head"><p>Reține comanda când</p></th>
-<th class="head"><p>Oprește</p></th>
+<tr class="row-odd"><th class="head"><p>Rule</p></th>
+<th class="head"><p>Holds the order when</p></th>
+<th class="head"><p>Stops</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Fereastră de așteptare după plasarea comenzii</strong></p></td>
-<td><p>Nu au trecut cele 15 minute.</p></td>
-<td><p>confirmarea</p></td>
+<tr class="row-even"><td><p><strong>Waiting window after the order is placed</strong></p></td>
+<td><p>The 15 minutes have not passed.</p></td>
+<td><p>the confirmation</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Ramburs mare</strong></p></td>
-<td><p>Rambursul depășește 3.500.</p></td>
-<td><p>livrarea</p></td>
+<tr class="row-odd"><td><p><strong>High cash on delivery</strong></p></td>
+<td><p>The cash on delivery exceeds 3,500.</p></td>
+<td><p>the delivery</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Plată online nefinalizată</strong></p></td>
-<td><p>Plata începută nu este încheiată.</p></td>
-<td><p>livrarea</p></td>
+<tr class="row-even"><td><p><strong>Online payment not completed</strong></p></td>
+<td><p>The started payment is not finished.</p></td>
+<td><p>the delivery</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Adresă de livrare incompletă</strong></p></td>
-<td><p>Lipsește localitatea, codul poștal sau telefonul.</p></td>
-<td><p>livrarea</p></td>
+<tr class="row-odd"><td><p><strong>Delivery address incomplete</strong></p></td>
+<td><p>The city, the postal code or the phone is missing.</p></td>
+<td><p>the delivery</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Ridicare la comandă online</strong></p></td>
-<td><p>O comandă online cere ridicare personală.</p></td>
-<td><p>livrarea</p></td>
+<tr class="row-even"><td><p><strong>Pickup on an online order</strong></p></td>
+<td><p>An online order asks for pickup by the customer.</p></td>
+<td><p>the delivery</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Produs de expediat separat, comandat cu alte produse</strong></p></td>
-<td><p>Produsul marcat apare lângă alte bunuri.</p></td>
-<td><p>livrarea</p></td>
+<tr class="row-odd"><td><p><strong>Product shipped separately, ordered with other goods</strong></p></td>
+<td><p>The marked product appears next to other goods.</p></td>
+<td><p>the delivery</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Aceste șase reguli sunt oprite la instalare. Pragul, minutele și <strong>Grup de aprobare</strong> se modifică în listă.</p>
-<p><img alt="Lista regulilor de verificare, cu poarta, tipul, pragul de ramburs și grupul de aprobare" src="../_images/vco_01_reguli.png" /></p>
-<p>Un motiv de tip <strong>Temporar</strong> dispare singur, odată cu condiția. Un motiv de tip <strong>Aprobare manuală</strong> așteaptă un utilizator, iar plata nefinalizată ajunge aici după 120 de minute.</p>
-<p><strong>Atenție:</strong> pragul de 3.500 este o regulă internă de verificare, nu un plafon legal. Aprobarea în Odoo nu schimbă regulile privind încasările în numerar. Pentru plafonul de numerar la ramburs, confirmați cu contabilul.</p>
+<p>These six rules are off at installation. You change the threshold, the minutes and the <strong>Approval Group</strong> in the list.</p>
+<p><img alt="The list of review rules, with the gate, the kind, the cash on delivery threshold and the approval group" src="../_images/vco_01_reguli.en.png" /></p>
+<p>A reason of the <strong>Temporary</strong> kind disappears by itself, together with the condition. A reason of the <strong>Manual Approval</strong> kind waits for a user, and the unfinished payment gets here after 120 minutes.</p>
+<p><strong>Warning:</strong> the threshold of 3,500 is an internal verification rule, not a legal limit. The approval in Odoo does not change the rules on cash collections. For the cash limit on cash on delivery, confirm with your accountant.</p>
 </section>
 <section id="marcati-metodele-si-produsele">
-<span id="2-marcați-metodele-și-produsele"></span><h2>2. Marcați metodele și produsele<a class="headerlink" href="#marcati-metodele-si-produsele" title="Link to this heading">¶</a></h2>
+<span id="2-marcați-metodele-și-produsele"></span><h2>2. Mark the methods and the products<a class="headerlink" href="#marcati-metodele-si-produsele" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Pentru ridicare personală, deschideți <strong>Vânzări → Configurare → Livrări</strong> și deschideți metoda.</p></li>
-<li><p>Bifați <strong>Ridicare de către client</strong>.</p></li>
+<li><p>For pickup by the customer, open <strong>Sales → Configuration → Deliveries</strong> and open the method.</p></li>
+<li><p>Select <strong>Pickup by Customer</strong>.</p></li>
 </ul>
-<p><img alt="Metoda de livrare Ridicare din magazin, cu bifa Ridicare de către client" src="../_images/vco_02_metoda_ridicare.png" /></p>
+<p><img alt="The Store Pickup delivery method, with Pickup by Customer selected" src="../_images/vco_02_metoda_ridicare.en.png" /></p>
 <ul class="simple">
-<li><p>Pentru un produs cu colet propriu, deschideți produsul.</p></li>
-<li><p>În pagina <strong>Informații generale</strong>, bifați <strong>Se expediază în colet separat</strong>.</p></li>
+<li><p>For a product with its own parcel, open the product.</p></li>
+<li><p>On the <strong>General Information</strong> tab, select <strong>Ships in a Separate Parcel</strong>.</p></li>
 </ul>
-<p><img alt="Fișa produsului Topper lână, cu bifa Se expediază în colet separat" src="../_images/vco_03_produs_colet_separat.png" /></p>
+<p><img alt="The Wool Topper product form, with Ships in a Separate Parcel selected" src="../_images/vco_03_produs_colet_separat.en.png" /></p>
 </section>
 <section id="cititi-motivele-pe-comanda">
-<span id="3-citiți-motivele-pe-comandă"></span><h2>3. Citiți motivele pe comandă<a class="headerlink" href="#cititi-motivele-pe-comanda" title="Link to this heading">¶</a></h2>
-<p>Odoo verifică regulile când creați sau modificați comanda și când se schimbă starea plății.</p>
+<span id="3-citiți-motivele-pe-comandă"></span><h2>3. Read the reasons on the order<a class="headerlink" href="#cititi-motivele-pe-comanda" title="Link to this heading">¶</a></h2>
+<p>Odoo checks the rules when you create or change the order and when the payment status changes.</p>
 <ul class="simple">
-<li><p>Deschideți comanda.</p></li>
-<li><p>Citiți banda <strong>Reținută pentru verificare</strong> sau <strong>În așteptare, se reverifică automat</strong>.</p></li>
+<li><p>Open the order.</p></li>
+<li><p>Read the <strong>Held for review</strong> or <strong>Waiting, re-checked automatically</strong> banner.</p></li>
 </ul>
-<p>Butonul <strong>Verificări</strong> arată toate motivele, cu starea <strong>Deschis</strong>, <strong>Rezolvat</strong> sau <strong>Aprobat</strong>.</p>
-<p><img alt="Comandă confirmată, reținută pentru ramburs mare" src="../_images/vco_04_comanda_retinuta.png" /></p>
+<p>The <strong>Reviews</strong> button shows all the reasons, with the <strong>Open</strong>, <strong>Resolved</strong> or <strong>Approved</strong> status.</p>
+<p><img alt="Confirmed order, held for high cash on delivery" src="../_images/vco_04_comanda_retinuta.en.png" /></p>
 </section>
 <section id="aprobati-motivele">
-<span id="4-aprobați-motivele"></span><h2>4. Aprobați motivele<a class="headerlink" href="#aprobati-motivele" title="Link to this heading">¶</a></h2>
-<p><strong>Cine face pasul:</strong> operatorul de comenzi sau responsabilul de vânzări.</p>
+<span id="4-aprobați-motivele"></span><h2>4. Approve the reasons<a class="headerlink" href="#aprobati-motivele" title="Link to this heading">¶</a></h2>
+<p><strong>Who does this step:</strong> the order operator or the sales manager.</p>
 <ul class="simple">
-<li><p>Verificați fiecare motiv, de exemplu sunați clientul.</p></li>
-<li><p>Apăsați <strong>Aprobă</strong> lângă motiv.</p></li>
+<li><p>Check each reason, for example call the customer.</p></li>
+<li><p>Click <strong>Approve</strong> next to the reason.</p></li>
 </ul>
-<p>Pentru toate motivele odată, apăsați <strong>Aprobă verificările</strong>, completați <strong>Notă</strong> și apăsați <strong>Aprobă</strong>.</p>
-<p><strong>Atenție:</strong> și un motiv temporar poate fi aprobat. La motivele de plată, verificați întâi că banii au ajuns.</p>
-<p>Odoo salvează cine a aprobat și când. Dacă suma verificată se schimbă, motivul se deschide din nou.</p>
-<p><img alt="Lista motivelor unei comenzi, cu un motiv aprobat și unul deschis" src="../_images/vco_06_istoric.png" /></p>
+<p>For all the reasons at once, click <strong>Approve Reviews</strong>, fill in <strong>Note</strong> and click <strong>Approve</strong>.</p>
+<p><strong>Warning:</strong> a temporary reason can also be approved. For the payment reasons, first check that the money has arrived.</p>
+<p>Odoo saves who approved and when. If the checked amount changes, the reason opens again.</p>
+<p><img alt="The list of reasons of an order, with one approved reason and one open reason" src="../_images/vco_06_istoric.en.png" /></p>
 </section>
 <section id="confirmati-o-oferta-retinuta">
-<span id="5-confirmați-o-ofertă-reținută"></span><h2>5. Confirmați o ofertă reținută<a class="headerlink" href="#confirmati-o-oferta-retinuta" title="Link to this heading">¶</a></h2>
+<span id="5-confirmați-o-ofertă-reținută"></span><h2>5. Confirm a held quotation<a class="headerlink" href="#confirmati-o-oferta-retinuta" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Pe ofertă, apăsați <strong>Confirmă</strong>.</p></li>
+<li><p>On the quotation, click <strong>Confirm</strong>.</p></li>
 </ul>
-<p>Dacă puteți aproba motivele, se deschide fereastra <strong>Confirmă comanda reținută</strong>. Apăsați <strong>Aprobă</strong>, iar Odoo confirmă oferta. Altfel, Odoo afișează lista motivelor și oferta rămâne neconfirmată.</p>
-<p><img alt="Fereastra Confirmă comanda reținută, cu motivul ferestrei de așteptare și butonul Aprobă" src="../_images/vco_13_confirmare_retinuta.png" /></p>
-<p><strong>Atenție:</strong> această oprire acționează numai la butonul <strong>Confirmă</strong> din formular. <strong>Acțiuni → Confirmă comenzile</strong> din listă, semnarea sau plata online confirmă oferta fără această verificare, iar motivul ferestrei de așteptare se închide. Regulile de dinaintea livrării se aplică și atunci.</p>
+<p>If you can approve the reasons, the <strong>Confirm Held Order</strong> window opens. Click <strong>Approve</strong>, and Odoo confirms the quotation. Otherwise, Odoo shows the list of reasons and the quotation stays unconfirmed.</p>
+<p><img alt="The Confirm Held Order window, with the waiting window reason and the Approve button" src="../_images/vco_13_confirmare_retinuta.en.png" /></p>
+<p><strong>Warning:</strong> this stop acts only on the <strong>Confirm</strong> button on the form. <strong>Actions → Confirm Orders</strong> from the list, the online signature or the online payment confirm the quotation without this check, and the waiting window reason closes. The rules before delivery apply in that case too.</p>
 </section>
 <section id="lucrati-coada-zilnica">
-<span id="6-lucrați-coada-zilnică"></span><h2>6. Lucrați coada zilnică<a class="headerlink" href="#lucrati-coada-zilnica" title="Link to this heading">¶</a></h2>
+<span id="6-lucrați-coada-zilnică"></span><h2>6. Work through the daily queue<a class="headerlink" href="#lucrati-coada-zilnica" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Comenzi → Comenzi</strong> sau <strong>Oferte</strong>.</p></li>
-<li><p>În căutare, selectați filtrul <strong>De verificat</strong>.</p></li>
+<li><p>Open <strong>Sales → Orders → Orders</strong> or <strong>Quotations</strong>.</p></li>
+<li><p>In the search, select the <strong>To Review</strong> filter.</p></li>
 </ul>
-<p>Coloana <strong>Stare verificare</strong> arată <strong>De verificat</strong> sau <strong>În așteptare</strong>. Pentru mai multe comenzi, selectați-le și alegeți <strong>Acțiuni → Aprobă verificările</strong>. Citiți întâi motivele, deoarece aprobarea le acoperă pe toate.</p>
-<p><img alt="Lista comenzilor de vânzare, cu marcajul De verificat" src="../_images/vco_05_lista_comenzi.png" /></p>
+<p>The <strong>Review State</strong> column shows <strong>To Review</strong> or <strong>Waiting</strong>. For several orders, select them and choose <strong>Actions → Approve Reviews</strong>. Read the reasons first, because the approval covers all of them.</p>
+<p><img alt="The list of sales orders, with the To Review mark" src="../_images/vco_05_lista_comenzi.en.png" /></p>
 </section>
 <section id="livrarea-retinuta">
-<span id="7-livrarea-reținută"></span><h2>7. Livrarea reținută<a class="headerlink" href="#livrarea-retinuta" title="Link to this heading">¶</a></h2>
-<p>Pașii 7 și 8 există doar cu modulul Terrabit pentru livrări reținute.</p>
-<p><strong>Cine face pasul:</strong> gestionarul de depozit.</p>
+<span id="7-livrarea-reținută"></span><h2>7. The held delivery<a class="headerlink" href="#livrarea-retinuta" title="Link to this heading">¶</a></h2>
+<p>Steps 7 and 8 exist only with the Terrabit module for held deliveries.</p>
+<p><strong>Who does this step:</strong> the warehouse keeper.</p>
 <ul class="simple">
-<li><p>În comandă, apăsați butonul <strong>Livrare</strong>.</p></li>
+<li><p>In the order, click the <strong>Delivery</strong> button.</p></li>
 </ul>
-<p>Livrarea are banda <strong>Amânată</strong> și lista <strong>Livrare reținută pentru verificare</strong>. <strong>Validează</strong> este refuzat, iar bifa <strong>Amânată</strong> nu poate fi scoasă. Cereți aprobarea de la vânzări.</p>
-<p><img alt="Mesajul care refuză validarea livrării și arată motivul de ramburs" src="../_images/vco_14_validare_refuzata.png" /></p>
-<p><img alt="Livrare amânată, cu motivul de ramburs și stocul disponibil" src="../_images/vco_07_livrare_retinuta.png" /></p>
-<p>Modulul adaugă trei reguli active: <strong>Livrare amânată de un operator</strong> (butonul <strong>Amână</strong>), <strong>Furnizorul de plată reține livrarea</strong> și <strong>Transfer bancar neprimit</strong>.</p>
-<p><img alt="Comandă amânată manual, cu numele utilizatorului în motiv" src="../_images/vco_09_amanare_manuala.png" /></p>
+<p>The delivery has the <strong>Postponed</strong> ribbon and the <strong>Delivery held for review</strong> list. <strong>Validate</strong> is refused, and the <strong>Postponed</strong> option cannot be cleared. Ask the sales team for approval.</p>
+<p><img alt="The message that refuses the validation of the delivery and shows the cash on delivery reason" src="../_images/vco_14_validare_refuzata.en.png" /></p>
+<p><img alt="Postponed delivery, with the cash on delivery reason and the available stock" src="../_images/vco_07_livrare_retinuta.en.png" /></p>
+<p>The module adds three active rules: <strong>Delivery postponed by an operator</strong> (the <strong>Postpone</strong> button), <strong>Payment provider holds the delivery</strong> and <strong>Wire transfer not received</strong>.</p>
+<p><img alt="Manually postponed order, with the user name in the reason" src="../_images/vco_09_amanare_manuala.en.png" /></p>
 </section>
 <section id="eliberati-livrarea">
-<span id="8-eliberați-livrarea"></span><h2>8. Eliberați livrarea<a class="headerlink" href="#eliberati-livrarea" title="Link to this heading">¶</a></h2>
-<p><strong>Cine face pasul:</strong> responsabilul de vânzări sau operatorul, cu drepturi în <strong>Vânzări</strong> și în <strong>Inventar</strong>.</p>
+<span id="8-eliberați-livrarea"></span><h2>8. Release the delivery<a class="headerlink" href="#eliberati-livrarea" title="Link to this heading">¶</a></h2>
+<p><strong>Who does this step:</strong> the sales manager or the operator, with rights in <strong>Sales</strong> and in <strong>Inventory</strong>.</p>
 <ul class="simple">
-<li><p>Pe comandă, apăsați <strong>Eliberează</strong>.</p></li>
-<li><p>Verificați motivele, completați <strong>Notă</strong> și apăsați <strong>Aprobă</strong>.</p></li>
+<li><p>On the order, click <strong>Release</strong>.</p></li>
+<li><p>Check the reasons, fill in <strong>Note</strong> and click <strong>Approve</strong>.</p></li>
 </ul>
-<p><img alt="Fereastra Eliberează livrarea reținută, cu motivul de ramburs" src="../_images/vco_08_eliberare.png" /></p>
-<p>Dacă nu aveți dreptul să aprobați toate motivele, Odoo nu eliberează nimic. Când nu mai există motive deschise, livrarea este eliberată și o puteți valida.</p>
-<p><img alt="Livrare în starea Pregătit, cu bifa Amânată scoasă" src="../_images/vco_10_livrare_eliberata.png" /></p>
-<p>O amânare pusă manual pe transfer sau de altă funcție rămâne după aprobare.</p>
+<p><img alt="The Release Held Delivery window, with the cash on delivery reason" src="../_images/vco_08_eliberare.en.png" /></p>
+<p>If you do not have the right to approve all the reasons, Odoo releases nothing. When there are no more open reasons, the delivery is released and you can validate it.</p>
+<p><img alt="Delivery in the Ready state, with the Postponed option cleared" src="../_images/vco_10_livrare_eliberata.en.png" /></p>
+<p>A postponement set manually on the transfer or by another function stays after the approval.</p>
 </section>
 <section id="expediati-in-lot">
-<span id="9-expediați-în-lot"></span><h2>9. Expediați în lot<a class="headerlink" href="#expediati-in-lot" title="Link to this heading">¶</a></h2>
-<p>Acest pas există cu modulele Terrabit pentru curierat, livrări reținute și verificarea la curierat.</p>
+<span id="9-expediați-în-lot"></span><h2>9. Ship in bulk<a class="headerlink" href="#expediati-in-lot" title="Link to this heading">¶</a></h2>
+<p>This step exists with the Terrabit modules for couriers, held deliveries and courier verification.</p>
 <ul class="simple">
-<li><p>În <strong>Vânzări → Comenzi → Comenzi</strong>, selectați comenzile.</p></li>
-<li><p>Alegeți <strong>Acțiuni → Trimite la curier</strong> sau <strong>Acțiuni → Validare Livrări</strong>.</p></li>
+<li><p>In <strong>Sales → Orders → Orders</strong>, select the orders.</p></li>
+<li><p>Choose <strong>Actions → Send to Carrier</strong> or <strong>Actions → Validate Deliveries</strong>.</p></li>
 </ul>
-<p>Comanda reținută nu este procesată, iar mesajul arată motivul. Aprobați motivul și reluați acțiunea.</p>
-<p><img alt="Fereastra Trimite la curier, cu comanda reținută și motivul" src="../_images/vco_11_trimite_la_curier.png" /></p>
-<p><img alt="Validare Livrări, cu notificarea care numește motivul reținerii" src="../_images/vco_12_validare_livrari.png" /></p>
-<p>La <strong>Ramburs mare</strong>, verificarea la curierat judecă suma rămasă de încasat. Ea scade plățile online efectuate sau autorizate. Comanda fără transportator nu este ramburs.</p>
-<p><strong>Atenție:</strong> orice comandă cu transportator și neîncasată este socotită ramburs, și când clientul plătește la termen. Astfel de comenzi le aprobați manual.</p>
-<p>Fără această funcție, rambursul este recunoscut doar dacă plata comenzii este de tip numerar la livrare.</p>
+<p>The held order is not processed, and the message shows the reason. Approve the reason and repeat the action.</p>
+<p><img alt="The Send to Carrier window, with the held order and the reason" src="../_images/vco_11_trimite_la_curier.en.png" /></p>
+<p><img alt="Validate Deliveries, with the notification that names the hold reason" src="../_images/vco_12_validare_livrari.en.png" /></p>
+<p>For <strong>High cash on delivery</strong>, the courier verification evaluates the amount still to collect. It subtracts the online payments that are done or authorized. An order without a carrier is not cash on delivery.</p>
+<p><strong>Warning:</strong> any order with a carrier that is not paid is counted as cash on delivery, even when the customer has credit terms. You approve such orders manually.</p>
+<p>Without this function, cash on delivery is recognized only if the payment of the order is of the cash on delivery type.</p>
 </section>
 <section id="cazuri-speciale">
-<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Situație</p></th>
-<th class="head"><p>Ce faceți</p></th>
+<tr class="row-odd"><th class="head"><p>Situation</p></th>
+<th class="head"><p>What to do</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Ați completat adresa pe contact, dar motivul este încă deschis.</p></td>
-<td><p>Așteptați reverificarea, care rulează la 5 minute.</p></td>
+<tr class="row-even"><td><p>You completed the address on the contact, but the reason is still open.</p></td>
+<td><p>Wait for the re-check, which runs every 5 minutes.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Ați activat o regulă, dar comenzile vechi nu au motive.</p></td>
-<td><p>Regula se aplică la crearea sau modificarea comenzii.</p></td>
+<tr class="row-odd"><td><p>You activated a rule, but the old orders have no reasons.</p></td>
+<td><p>The rule applies when the order is created or changed.</p></td>
 </tr>
-<tr class="row-even"><td><p>Comanda este în altă monedă.</p></td>
-<td><p>Pragul de ramburs se compară cu suma în moneda comenzii, fără conversie.</p></td>
+<tr class="row-even"><td><p>The order is in another currency.</p></td>
+<td><p>The cash on delivery threshold is compared with the amount in the order currency, without conversion.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Comanda are un produs cu colet separat și alte bunuri.</p></td>
-<td><p>Împărțiți livrarea, apoi aprobați motivul.</p></td>
+<tr class="row-odd"><td><p>The order has a product with a separate parcel and other goods.</p></td>
+<td><p>Split the delivery, then approve the reason.</p></td>
 </tr>
-<tr class="row-even"><td><p>Ora din motivul ferestrei de așteptare nu se potrivește.</p></td>
-<td><p>Ora poate fi în alt fus orar. Fereastra se încheie la 15 minute de la data comenzii.</p></td>
+<tr class="row-even"><td><p>The time in the waiting window reason does not match.</p></td>
+<td><p>The time can be in another time zone. The window ends 15 minutes after the order date.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Ați adăugat produse după ce ați aprobat coletul separat.</p></td>
-<td><p>Motivul rămâne aprobat. Verificați din nou cum se împarte livrarea.</p></td>
+<tr class="row-odd"><td><p>You added products after you approved the separate parcel.</p></td>
+<td><p>The reason stays approved. Check again how the delivery is split.</p></td>
 </tr>
-<tr class="row-even"><td><p>Mesajul unui motiv apare în engleză, de exemplu <strong>Cash on delivery</strong>.</p></td>
-<td><p>Este același motiv, rescris de reverificarea automată. Aprobați-l la fel.</p></td>
+<tr class="row-even"><td><p>The message of a reason appears in English in another interface language, for example <strong>Cash on delivery</strong>.</p></td>
+<td><p>It is the same reason, rewritten by the automatic re-check. Approve it in the same way.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Aveți livrare în doi sau trei pași.</p></td>
-<td><p>Reținerea se aplică tuturor pașilor deschiși.</p></td>
+<tr class="row-odd"><td><p>You deliver in two or three steps.</p></td>
+<td><p>The hold applies to all the open steps.</p></td>
 </tr>
-<tr class="row-even"><td><p>Livrările erau amânate înainte de instalare.</p></td>
-<td><p>Aprobați motivul manual primit de fiecare.</p></td>
+<tr class="row-even"><td><p>The deliveries were postponed before the installation.</p></td>
+<td><p>Approve the manual reason that each of them received.</p></td>
 </tr>
 </tbody>
 </table>
@@ -636,7 +636,7 @@
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Verificarea zilnică a comenzilor și livrărilor</div>
+                <div class="title">Daily verification of orders and deliveries</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
@@ -647,7 +647,7 @@
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Încasarea comenzilor de vânzare</div>
+                <div class="title">Collecting payment for sales orders</div>
                 
               </div>
             </a>
@@ -680,19 +680,19 @@
         <div class="toc-tree-container">
           <div class="toc-tree">
             <ul>
-<li><a class="reference internal" href="#">Verificarea comenzilor înainte de procesare</a><ul>
-<li><a class="reference internal" href="#ce-functii-aveti">Ce funcții aveți</a></li>
-<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
-<li><a class="reference internal" href="#activati-regulile">1. Activați regulile</a></li>
-<li><a class="reference internal" href="#marcati-metodele-si-produsele">2. Marcați metodele și produsele</a></li>
-<li><a class="reference internal" href="#cititi-motivele-pe-comanda">3. Citiți motivele pe comandă</a></li>
-<li><a class="reference internal" href="#aprobati-motivele">4. Aprobați motivele</a></li>
-<li><a class="reference internal" href="#confirmati-o-oferta-retinuta">5. Confirmați o ofertă reținută</a></li>
-<li><a class="reference internal" href="#lucrati-coada-zilnica">6. Lucrați coada zilnică</a></li>
-<li><a class="reference internal" href="#livrarea-retinuta">7. Livrarea reținută</a></li>
-<li><a class="reference internal" href="#eliberati-livrarea">8. Eliberați livrarea</a></li>
-<li><a class="reference internal" href="#expediati-in-lot">9. Expediați în lot</a></li>
-<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+<li><a class="reference internal" href="#">Order verification before processing</a><ul>
+<li><a class="reference internal" href="#ce-functii-aveti">Which functions you have</a></li>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a></li>
+<li><a class="reference internal" href="#activati-regulile">1. Activate the rules</a></li>
+<li><a class="reference internal" href="#marcati-metodele-si-produsele">2. Mark the methods and the products</a></li>
+<li><a class="reference internal" href="#cititi-motivele-pe-comanda">3. Read the reasons on the order</a></li>
+<li><a class="reference internal" href="#aprobati-motivele">4. Approve the reasons</a></li>
+<li><a class="reference internal" href="#confirmati-o-oferta-retinuta">5. Confirm a held quotation</a></li>
+<li><a class="reference internal" href="#lucrati-coada-zilnica">6. Work through the daily queue</a></li>
+<li><a class="reference internal" href="#livrarea-retinuta">7. The held delivery</a></li>
+<li><a class="reference internal" href="#eliberati-livrarea">8. Release the delivery</a></li>
+<li><a class="reference internal" href="#expediati-in-lot">9. Ship in bulk</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>
 </ul>

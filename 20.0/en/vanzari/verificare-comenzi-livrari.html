@@ -5,13 +5,13 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/vanzari/verificare-comenzi-livrari.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/verificare-comenzi-livrari.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Urmărirea comenzilor și a stadiului lor" href="urmarire-comenzi-in-lista.html"><link rel="prev" title="Verificarea comenzilor înainte de procesare" href="verificare-comenzi.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/verificare-comenzi-livrari.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Tracking orders and their stage" href="urmarire-comenzi-in-lista.html"><link rel="prev" title="Order verification before processing" href="verificare-comenzi.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/verificare-comenzi-livrari.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
 
     <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
-        <title>Verificarea zilnică a comenzilor și livrărilor - Odoo 20 Manual</title>
+        <title>Daily verification of orders and deliveries - Odoo 20 Manual</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -245,25 +245,25 @@
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Sales order - services</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Dropshipping from the vendor to the customer</a></li>
-<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
-<li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Amânarea livrării până la încasare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
-<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
+<li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Lines added automatically to a sale: deposits, packaging, pallets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Delaying a delivery until payment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Weight and volume on orders and invoices</a></li>
+<li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declaration of conformity per lot, delivery and invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Return of storable products</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Invoicing from deliveries and batches</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Direct sale with delivery from the invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-doar-din-comenzi.html">Invoicing storable products from orders</a></li>
-<li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Încasarea comenzilor de vânzare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Verificarea comenzilor înainte de procesare</a></li>
-<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Verificarea zilnică a comenzilor și livrărilor</a></li>
-<li class="toctree-l2"><a class="reference internal" href="urmarire-comenzi-in-lista.html">Urmărirea comenzilor și a stadiului lor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Collecting payment for sales orders</a></li>
+<li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Order verification before processing</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Daily verification of orders and deliveries</a></li>
+<li class="toctree-l2"><a class="reference internal" href="urmarire-comenzi-in-lista.html">Tracking orders and their stage</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/01-controlul-marjei-prezentare-si-configurare.html">Controlul costului, marjei și profitului pe vânzări</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/02-marja-pe-comanda-si-vanzarea-sub-cost.html">Marja pe comandă și vânzarea sub cost</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/03-costul-marfii-si-costul-kitului.html">Costul mărfii pe comandă și costul kitului</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/04-costul-pe-factura-si-raportul-de-profit.html">Costul pe factură și raportul de profit</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/05-vanzarile-din-magazin-in-raportul-de-profit.html">Vânzările din magazin în raportul de profit</a></li>
-<li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Tabloul de bord al vânzărilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Sales dashboard</a></li>
 <li class="toctree-l2"><a class="reference internal" href="analiza-vanzarilor-si-facturilor.html">Sales and invoice analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri.html">Generare AWB curieri</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
@@ -404,269 +404,269 @@
         </div>
         <article role="main" id="furo-main-content">
           <section id="verificarea-zilnica-a-comenzilor-si-livrarilor">
-<span id="verificarea-zilnică-a-comenzilor-și-livrărilor"></span><h1>Verificarea zilnică a comenzilor și livrărilor<a class="headerlink" href="#verificarea-zilnica-a-comenzilor-si-livrarilor" title="Link to this heading">¶</a></h1>
-<p>Odoo caută comenzile și livrările cu probleme și le adună într-o singură listă. Articolul este pentru administratorul vânzărilor, agentul de vânzări și responsabilul de depozit.</p>
-<p>Lucrează două mecanisme diferite:</p>
+<span id="verificarea-zilnică-a-comenzilor-și-livrărilor"></span><h1>Daily verification of orders and deliveries<a class="headerlink" href="#verificarea-zilnica-a-comenzilor-si-livrarilor" title="Link to this heading">¶</a></h1>
+<p>Odoo looks for the orders and deliveries with problems and gathers them in a single list. This article is for the sales administrator, the salesperson and the warehouse manager.</p>
+<p>Two different mechanisms work:</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Cine</p></th>
-<th class="head"><p>Ce face</p></th>
+<tr class="row-odd"><th class="head"><p>Who</p></th>
+<th class="head"><p>What it does</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Reguli fixe (11 verificări)</p></td>
-<td><p>Decid ce este anomalie, scriu mesajul și stabilesc severitatea</p></td>
+<tr class="row-even"><td><p>Fixed rules (11 checks)</p></td>
+<td><p>Decide what is an anomaly, write the message and set the severity</p></td>
 </tr>
-<tr class="row-odd"><td><p>Model AI, opțional</p></td>
-<td><p>Grupează anomaliile, le dă o prioritate și scrie explicații, acțiuni și un rezumat</p></td>
+<tr class="row-odd"><td><p>AI model, optional</p></td>
+<td><p>Groups the anomalies, gives them a priority and writes explanations, actions and a summary</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Modelul AI nu găsește anomalii și nu modifică, nu validează și nu anulează documente. Textul lui este o sugestie. Dacă textul AI contrazice documentul, urmați documentul.</p>
+<p>The AI model does not find anomalies and does not change, validate or cancel documents. Its text is a suggestion. If the AI text contradicts the document, follow the document.</p>
 <section id="inainte-de-a-incepe">
-<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Pentru setări aveți nevoie de rolul <strong>Administrator</strong> în <strong>Vânzări</strong> și de dreptul de administrare <strong>Setări</strong>.</p></li>
-<li><p>Pentru verificarea la cerere și istoric aveți nevoie de rolul <strong>Administrator</strong> în <strong>Vânzări</strong>.</p></li>
-<li><p>Pentru analiza AI aveți nevoie de credite pentru serviciul Odoo AI.</p></li>
+<li><p>For the settings, you need the <strong>Administrator</strong> role in <strong>Sales</strong> and the <strong>Settings</strong> administration right.</p></li>
+<li><p>For the check on demand and the history, you need the <strong>Administrator</strong> role in <strong>Sales</strong>.</p></li>
+<li><p>For the AI analysis, you need credits for the Odoo AI service.</p></li>
 </ul>
 <section id="ce-date-pleaca-la-serviciul-ai">
-<span id="ce-date-pleacă-la-serviciul-ai"></span><h3>Ce date pleacă la serviciul AI<a class="headerlink" href="#ce-date-pleaca-la-serviciul-ai" title="Link to this heading">¶</a></h3>
-<p>La fiecare rulare cu analiză AI, Odoo trimite datele la serviciul Odoo AI, împreună cu identificatorul bazei de date și al contului de credite:</p>
+<span id="ce-date-pleacă-la-serviciul-ai"></span><h3>What data goes to the AI service<a class="headerlink" href="#ce-date-pleaca-la-serviciul-ai" title="Link to this heading">¶</a></h3>
+<p>At each run with AI analysis, Odoo sends the data to the Odoo AI service, together with the identifier of the database and of the credit account:</p>
 <ul class="simple">
-<li><p>compania, moneda, perioada verificată și data zilei;</p></li>
-<li><p>pentru fiecare anomalie: verificarea, severitatea, comanda, transferul, clientul, agentul de vânzări, valoarea, vechimea și mesajul;</p></li>
-<li><p>mesajul conține nume de produse, de transportator sau de adresă de livrare;</p></li>
-<li><p>nota transferului și ultimele trei mesaje sau note din istoricul comenzii și al transferului, cel mult 300 de caractere fiecare;</p></li>
-<li><p>la livrările fără stoc: produsele, cantitățile necesare, stocul și data următoarei recepții.</p></li>
+<li><p>the company, the currency, the checked period and the current date;</p></li>
+<li><p>for each anomaly: the check, the severity, the order, the transfer, the customer, the salesperson, the value, the age and the message;</p></li>
+<li><p>the message contains names of products, of the carrier or of the delivery address;</p></li>
+<li><p>the note of the transfer and the last three messages or notes from the history of the order and of the transfer, at most 300 characters each;</p></li>
+<li><p>for deliveries without stock: the products, the required quantities, the stock and the date of the next receipt.</p></li>
 </ul>
-<p>Bifa <strong>Anonimizează clienții pentru AI</strong> trimite clientul ca „Customer #” urmat de un număr și înlocuiește numele lui în mesaj. Odoo nu mai trimite atunci nota transferului și mesajele din istoric.</p>
-<p><strong>Atenție:</strong> numele agenților de vânzări și numele companiei pleacă și cu anonimizarea bifată. Înainte de activare, decideți dacă firma poate trimite aceste date.</p>
-<p>Asigurați-vă, cu responsabilul cu protecția datelor, că există un temei GDPR pentru trimitere. Aflați ce furnizor de model folosește serviciul, unde prelucrează datele și cât le păstrează. Verificați și costul în credite.</p>
+<p>The <strong>Anonymize Customers for AI</strong> option sends the customer as “Customer #” followed by a number and replaces the customer’s name in the message. Odoo then no longer sends the note of the transfer and the messages from the history.</p>
+<p><strong>Warning:</strong> the names of the salespeople and the name of the company are sent even with anonymization selected. Before you activate it, decide whether your company may send this data.</p>
+<p>Make sure, with the data protection officer, that there is a GDPR basis for sending it. Find out which model provider the service uses, where it processes the data and how long it keeps it. Also check the cost in credits.</p>
 </section>
 </section>
 <section id="configurati-verificarea">
-<span id="1-configurați-verificarea"></span><h2>1. Configurați verificarea<a class="headerlink" href="#configurati-verificarea" title="Link to this heading">¶</a></h2>
-<p><strong>Cine face pasul:</strong> administratorul.</p>
+<span id="1-configurați-verificarea"></span><h2>1. Configure the check<a class="headerlink" href="#configurati-verificarea" title="Link to this heading">¶</a></h2>
+<p><strong>Who does this step:</strong> the administrator.</p>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Configurare → Setări</strong>, secțiunea <strong>Verificarea zilnică a livrărilor</strong>.</p></li>
-<li><p>Bifați <strong>Verificarea zilnică a comenzilor și livrărilor</strong> și completați setările de mai jos.</p></li>
+<li><p>Open <strong>Sales → Configuration → Settings</strong>, section <strong>Daily Delivery Check</strong>.</p></li>
+<li><p>Select <strong>Daily Check of Orders &amp; Deliveries</strong> and fill in the settings below.</p></li>
 </ul>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Setare</p></th>
-<th class="head"><p>Ce stabilește</p></th>
-<th class="head"><p>Implicit</p></th>
+<tr class="row-odd"><th class="head"><p>Setting</p></th>
+<th class="head"><p>What it sets</p></th>
+<th class="head"><p>Default</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Perioada verificării zilnice</strong></p></td>
-<td><p><strong>Ieri</strong>, <strong>Ultimele N zile</strong> sau <strong>De la ultima rulare</strong></p></td>
-<td><p><strong>Ieri</strong></p></td>
+<tr class="row-even"><td><p><strong>Daily Check Period</strong></p></td>
+<td><p><strong>Yesterday</strong>, <strong>Last N days</strong> or <strong>Since the last run</strong></p></td>
+<td><p><strong>Yesterday</strong></p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Zile de vechime</strong></p></td>
-<td><p>Cât de vechi sunt documentele verificate pentru starea curentă</p></td>
+<tr class="row-odd"><td><p><strong>Lookback Days</strong></p></td>
+<td><p>How old the documents checked for the current state are</p></td>
 <td><p>90</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Destinatari rezumat</strong></p></td>
-<td><p>Cine primește e-mailul; gol înseamnă administratorii vânzărilor</p></td>
-<td><p>gol</p></td>
+<tr class="row-even"><td><p><strong>Digest Recipients</strong></p></td>
+<td><p>Who receives the email; empty means the sales administrators</p></td>
+<td><p>empty</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Creează activități</strong> și <strong>Severitate minimă pentru activități</strong></p></td>
-<td><p>Activitățile agenților de vânzări</p></td>
-<td><p>bifat, <strong>Ridicată</strong></p></td>
+<tr class="row-odd"><td><p><strong>Create Activities</strong> and <strong>Activity Minimum Severity</strong></p></td>
+<td><p>The activities of the salespeople</p></td>
+<td><p>selected, <strong>High</strong></p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Agent verificare livrări</strong></p></td>
-<td><p>Agentul AI; dacă este gol, lucrează doar regulile</p></td>
-<td><p>completat</p></td>
+<tr class="row-even"><td><p><strong>Delivery Check Agent</strong></p></td>
+<td><p>The AI agent; if it is empty, only the rules work</p></td>
+<td><p>filled in</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Număr maxim de anomalii trimise la AI</strong></p></td>
-<td><p>Celelalte anomalii rămân fără explicație</p></td>
+<tr class="row-odd"><td><p><strong>Max Anomalies Sent to AI</strong></p></td>
+<td><p>The other anomalies stay without explanation</p></td>
 <td><p>100</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Limită zilnică de apeluri AI</strong></p></td>
-<td><p>Numără fiecare apel; 0 înseamnă fără limită</p></td>
+<tr class="row-even"><td><p><strong>AI Calls Daily Limit</strong></p></td>
+<td><p>Counts each call; 0 means no limit</p></td>
 <td><p>5</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Salvați. Setările sunt separate pe fiecare companie.</p>
-<p><strong>Atenție:</strong> un transfer creat de mai mult de <strong>Zile de vechime</strong> nu mai este verificat, chiar dacă marfa nu a plecat. La verificarea următoare, anomalia lui deschisă apare <strong>Rezolvată</strong>.</p>
-<p><img alt="Setările vânzărilor, secțiunea Verificarea zilnică a livrărilor, cu perioada, zilele de vechime, destinatarii și opțiunile de analiză AI" src="../_images/vzi_01_setari_verificare_zilnica.png" /></p>
+<p>Save. The settings are separate for each company.</p>
+<p><strong>Warning:</strong> a transfer created more than <strong>Lookback Days</strong> ago is no longer checked, even if the goods have not left. At the next check, its open anomaly appears as <strong>Resolved</strong>.</p>
+<p><img alt="The sales settings, section Daily Delivery Check, with the period, the lookback days, the recipients and the AI analysis options" src="../_images/vzi_01_setari_verificare_zilnica.en.png" /></p>
 </section>
 <section id="ajustati-regulile">
-<span id="2-ajustați-regulile"></span><h2>2. Ajustați regulile<a class="headerlink" href="#ajustati-regulile" title="Link to this heading">¶</a></h2>
-<p><strong>Cine face pasul:</strong> administratorul vânzărilor.</p>
+<span id="2-ajustați-regulile"></span><h2>2. Adjust the rules<a class="headerlink" href="#ajustati-regulile" title="Link to this heading">¶</a></h2>
+<p><strong>Who does this step:</strong> the sales administrator.</p>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Configurare → Verificări livrări</strong>.</p></li>
-<li><p>Modificați <strong>Severitate</strong> sau <strong>Prag (zile)</strong>. Debifați <strong>Activ</strong> la verificările care nu vi se potrivesc.</p></li>
+<li><p>Open <strong>Sales → Configuration → Delivery Checks</strong>.</p></li>
+<li><p>Change the <strong>Severity</strong> or the <strong>Threshold (days)</strong>. Clear <strong>Active</strong> for the checks that do not suit you.</p></li>
 </ul>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Cod</p></th>
-<th class="head"><p>Anomalie semnalată</p></th>
+<tr class="row-odd"><th class="head"><p>Code</p></th>
+<th class="head"><p>Reported anomaly</p></th>
 </tr>
 </thead>
 <tbody>
 <tr class="row-even"><td><p>C01</p></td>
-<td><p>Comandă confirmată cu produse și fără livrare activă</p></td>
+<td><p>Confirmed order with products and without an active delivery</p></td>
 </tr>
 <tr class="row-odd"><td><p>C02</p></td>
-<td><p>Livrare deschisă trecută de data promisă sau planificată</p></td>
+<td><p>Open delivery past the promised or scheduled date</p></td>
 </tr>
 <tr class="row-even"><td><p>C03</p></td>
-<td><p>Comandă în așteptare (restanță) deschisă de cel puțin 7 zile</p></td>
+<td><p>Backorder open for at least 7 days</p></td>
 </tr>
 <tr class="row-odd"><td><p>C04</p></td>
-<td><p>Linie cu cantitatea livrată peste cea comandată</p></td>
+<td><p>Line with the delivered quantity above the ordered quantity</p></td>
 </tr>
 <tr class="row-even"><td><p>C05</p></td>
-<td><p>Comandă de facturat, la cel puțin 3 zile după ultima livrare</p></td>
+<td><p>Order to invoice, at least 3 days after the last delivery</p></td>
 </tr>
 <tr class="row-odd"><td><p>C06</p></td>
-<td><p>Produse facturate de cel puțin 2 zile și nelivrate</p></td>
+<td><p>Products invoiced for at least 2 days and not delivered</p></td>
 </tr>
 <tr class="row-even"><td><p>C07</p></td>
-<td><p>Toate transferurile închise, dar produse încă nelivrate</p></td>
+<td><p>All transfers closed, but products still not delivered</p></td>
 </tr>
 <tr class="row-odd"><td><p>C08</p></td>
-<td><p>Livrare cu marfa rezervată de cel puțin 2 zile</p></td>
+<td><p>Delivery with the goods reserved for at least 2 days</p></td>
 </tr>
 <tr class="row-even"><td><p>C09</p></td>
-<td><p>Livrare fără stoc, cu termen în următoarele 2 zile</p></td>
+<td><p>Delivery without stock, due in the next 2 days</p></td>
 </tr>
 <tr class="row-odd"><td><p>C10</p></td>
-<td><p>Livrare efectuată cu transportator și fără referință de urmărire (AWB)</p></td>
+<td><p>Done delivery with a carrier and without a tracking reference (AWB)</p></td>
 </tr>
 <tr class="row-even"><td><p>C11</p></td>
-<td><p>Adresă fără stradă, oraș, țară, telefon sau cod poștal obligatoriu</p></td>
+<td><p>Address without street, city, country, phone or a required postal code</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>La C02, severitatea devine <strong>Ridicată</strong> de la 3 zile de întârziere și <strong>Critică</strong> de la 7 zile. Pragurile sunt operaționale. Legal, factura se emite cel târziu în ziua 15 a lunii următoare livrării sau încasării avansului. Factura emisă înainte de livrare datorează TVA de la data facturii.</p>
-<p><img alt="Lista Verificări livrări, cu referința, numele, severitatea, pragul în zile și comutatorul Activ" src="../_images/vzi_02_lista_verificari.png" /></p>
+<p>For C02, the severity becomes <strong>High</strong> from 3 days of delay and <strong>Critical</strong> from 7 days. The thresholds are operational. By law in Romania, the invoice is issued no later than day 15 of the month after the delivery or the receipt of the down payment. For an invoice issued before delivery, VAT is due from the invoice date.</p>
+<p><img alt="The Delivery Checks list, with the reference, the name, the severity, the threshold in days and the Active switch" src="../_images/vzi_02_lista_verificari.en.png" /></p>
 </section>
 <section id="verificati-o-perioada-la-cerere">
-<span id="3-verificați-o-perioadă-la-cerere"></span><h2>3. Verificați o perioadă la cerere<a class="headerlink" href="#verificati-o-perioada-la-cerere" title="Link to this heading">¶</a></h2>
-<p><strong>Cine face pasul:</strong> administratorul vânzărilor.</p>
+<span id="3-verificați-o-perioadă-la-cerere"></span><h2>3. Check a period on demand<a class="headerlink" href="#verificati-o-perioada-la-cerere" title="Link to this heading">¶</a></h2>
+<p><strong>Who does this step:</strong> the sales administrator.</p>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Raportare → Verifică comenzile și livrările</strong>.</p></li>
-<li><p>Alegeți <strong>Perioadă</strong> și, opțional, <strong>Depozite</strong> și <strong>Verificări</strong>. Debifați <strong>Analiză AI</strong> dacă vreți doar regulile.</p></li>
-<li><p>Apăsați <strong>Verificare</strong>.</p></li>
+<li><p>Open <strong>Sales → Reporting → Check Orders &amp; Deliveries</strong>.</p></li>
+<li><p>Choose the <strong>Period</strong> and, optionally, <strong>Warehouses</strong> and <strong>Checks</strong>. Clear <strong>AI Analysis</strong> if you want only the rules.</p></li>
+<li><p>Click <strong>Check</strong>.</p></li>
 </ul>
-<p>Odoo deschide rularea. Perioada contează doar pentru C01, C04 și C10. Celelalte verificări privesc starea de acum.</p>
-<p><img alt="Asistentul Verifică comenzile și livrările, cu perioada, bifa Analiză AI și butonul Verificare" src="../_images/vzi_04_asistent_verificare.png" /></p>
+<p>Odoo opens the run. The period matters only for C01, C04 and C10. The other checks look at the current state.</p>
+<p><img alt="The Check Orders &amp; Deliveries wizard, with the period, the AI Analysis option and the Check button" src="../_images/vzi_04_asistent_verificare.en.png" /></p>
 </section>
 <section id="cititi-rularea">
-<span id="4-citiți-rularea"></span><h2>4. Citiți rularea<a class="headerlink" href="#cititi-rularea" title="Link to this heading">¶</a></h2>
-<p><strong>Cine face pasul:</strong> administratorul vânzărilor.</p>
-<p>Pagina <strong>Rezumat AI</strong> arată rezumatul, grupurile de anomalii și <strong>Stare AI</strong>. Pagina <strong>Anomalii</strong> arată fiecare anomalie.</p>
-<p>Dacă <strong>Stare AI</strong> este <strong>Eșuat</strong>, citiți <strong>Eroare AI</strong>. Anomaliile regulilor rămân valabile și fără analiza AI.</p>
-<p>Deschideți câteva documente citate și verificați că explicația se potrivește cu ele. Textul din captură este un exemplu, nu o garanție despre ce scrie modelul.</p>
-<p><img alt="Rulare de verificare cu rezumatul AI, grupurile de anomalii, numărul pe severitate și Stare AI Finalizat" src="../_images/vzi_05_rulare_rezumat_ai.png" /></p>
+<span id="4-citiți-rularea"></span><h2>4. Read the run<a class="headerlink" href="#cititi-rularea" title="Link to this heading">¶</a></h2>
+<p><strong>Who does this step:</strong> the sales administrator.</p>
+<p>The <strong>AI Summary</strong> tab shows the summary, the anomaly groups and the <strong>AI Status</strong>. The <strong>Anomalies</strong> tab shows each anomaly.</p>
+<p>If the <strong>AI Status</strong> is <strong>Failed</strong>, read the <strong>AI Error</strong>. The anomalies of the rules remain valid even without the AI analysis.</p>
+<p>Open some of the cited documents and check that the explanation matches them. The text in the screenshot is an example, not a guarantee of what the model writes.</p>
+<p><img alt="Check run with the AI summary, the anomaly groups, the count by severity and the AI Status Done" src="../_images/vzi_05_rulare_rezumat_ai.en.png" /></p>
 </section>
 <section id="lucrati-anomaliile">
-<span id="5-lucrați-anomaliile"></span><h2>5. Lucrați anomaliile<a class="headerlink" href="#lucrati-anomaliile" title="Link to this heading">¶</a></h2>
-<p><strong>Cine face pasul:</strong> agentul de vânzări sau responsabilul de depozit.</p>
+<span id="5-lucrați-anomaliile"></span><h2>5. Work through the anomalies<a class="headerlink" href="#lucrati-anomaliile" title="Link to this heading">¶</a></h2>
+<p><strong>Who does this step:</strong> the salesperson or the warehouse manager.</p>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Comenzi → Anomalii livrări</strong> sau <strong>Inventar → Operații → Transferuri → Anomalii livrări</strong>.</p></li>
-<li><p>Deschideți anomalia și citiți mesajul regulii. Apoi apăsați <strong>Deschide documentul</strong>.</p></li>
-<li><p>Rezolvați problema în comandă, în livrare sau în factură.</p></li>
+<li><p>Open <strong>Sales → Orders → Delivery Anomalies</strong> or <strong>Inventory → Operations → Transfers → Delivery Anomalies</strong>.</p></li>
+<li><p>Open the anomaly and read the message of the rule. Then click <strong>Open Document</strong>.</p></li>
+<li><p>Solve the problem in the order, the delivery or the invoice.</p></li>
 </ul>
-<p><img alt="Lista Anomalii livrări, filtrată pe cele deschise și grupată pe verificare, cu severitatea, documentul și mesajul" src="../_images/vzi_07_lista_anomalii.png" /></p>
-<p>Butoanele anomaliei schimbă doar starea ei:</p>
+<p><img alt="The Delivery Anomalies list, filtered on the open ones and grouped by check, with the severity, the document and the message" src="../_images/vzi_07_lista_anomalii.en.png" /></p>
+<p>The buttons of the anomaly change only its state:</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Buton</p></th>
-<th class="head"><p>Efect</p></th>
+<tr class="row-odd"><th class="head"><p>Button</p></th>
+<th class="head"><p>Effect</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Văzută</strong></p></td>
-<td><p>Cineva a preluat anomalia</p></td>
+<tr class="row-even"><td><p><strong>Seen</strong></p></td>
+<td><p>Someone has taken over the anomaly</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Rezolvată</strong></p></td>
-<td><p>Închideți anomalia; dacă regula o găsește din nou, se redeschide</p></td>
+<tr class="row-odd"><td><p><strong>Resolved</strong></p></td>
+<td><p>You close the anomaly; if the rule finds it again, it reopens</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Ignoră</strong></p></td>
-<td><p>Verificările următoare nu o mai raportează; completați apoi <strong>Motivul ignorării</strong></p></td>
+<tr class="row-even"><td><p><strong>Ignore</strong></p></td>
+<td><p>The next checks no longer report it; then fill in the <strong>Ignore Reason</strong></p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Redeschide</strong></p></td>
-<td><p>Readuce o anomalie rezolvată sau ignorată</p></td>
+<tr class="row-odd"><td><p><strong>Reopen</strong></p></td>
+<td><p>Brings back a resolved or ignored anomaly</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>Cu rolul <strong>Utilizator: Numai documente proprii</strong> vedeți anomaliile dumneavoastră și pe cele fără agent. Utilizatorii din <strong>Inventar</strong> le văd pe toate.</p>
-<p><img alt="Formularul unei anomalii critice, cu mesajul regulii, analiza AI și butoanele Văzută, Rezolvată și Ignoră" src="../_images/vzi_08_anomalie_detaliu.png" /></p>
-<p>Comenzile și transferurile cu anomalii deschise au și butonul <strong>Anomalii</strong>.</p>
-<p><img alt="Comanda de vânzare cu butonul Anomalii lângă butonul Livrare" src="../_images/vzi_09_comanda_buton_anomalii.png" /></p>
+<p>With the <strong>User: Own Documents Only</strong> role, you see your anomalies and those without a salesperson. The <strong>Inventory</strong> users see all of them.</p>
+<p><img alt="The form of a critical anomaly, with the rule message, the AI analysis and the Seen, Resolved and Ignore buttons" src="../_images/vzi_08_anomalie_detaliu.en.png" /></p>
+<p>The orders and transfers with open anomalies also have the <strong>Anomalies</strong> button.</p>
+<p><img alt="The sales order with the Anomalies button next to the Delivery button" src="../_images/vzi_09_comanda_buton_anomalii.en.png" /></p>
 </section>
 <section id="primiti-verificarea-zilnica">
-<span id="6-primiți-verificarea-zilnică"></span><h2>6. Primiți verificarea zilnică<a class="headerlink" href="#primiti-verificarea-zilnica" title="Link to this heading">¶</a></h2>
-<p>Dacă verificarea zilnică este bifată, Odoo o rulează automat în fiecare zi. Ora implicită este 05:00 UTC.</p>
+<span id="6-primiți-verificarea-zilnică"></span><h2>6. Receive the daily check<a class="headerlink" href="#primiti-verificarea-zilnica" title="Link to this heading">¶</a></h2>
+<p>If the daily check is selected, Odoo runs it automatically every day. The default time is 05:00 UTC.</p>
 <ul class="simple">
-<li><p>Destinatarii primesc pe e-mail numerele pe severitate, rezumatul AI și cel mult 20 de anomalii.</p></li>
-<li><p>Agentul de vânzări primește activitatea <strong>Verificare livrări</strong> pentru anomaliile de la pragul ales în sus.</p></li>
+<li><p>The recipients receive by email the counts by severity, the AI summary and at most 20 anomalies.</p></li>
+<li><p>The salesperson receives the <strong>Delivery check</strong> activity for the anomalies from the chosen threshold up.</p></li>
 </ul>
-<p>E-mailul nu pleacă dacă rularea nu are anomalii deschise. Verificarea la cerere nu trimite e-mail și nu creează activități.</p>
-<p><img alt="Comanda de vânzare cu activitatea Verificare livrări atribuită agentului de vânzări" src="../_images/vzi_11_activitate_agent.png" /></p>
-<p>Istoricul este în <strong>Vânzări → Raportare → Rulări verificare livrări</strong>. În rulare aveți butoanele <strong>Rulează din nou</strong> și <strong>Trimite rezumatul</strong>.</p>
+<p>The email is not sent if the run has no open anomalies. The check on demand does not send an email and does not create activities.</p>
+<p><img alt="The sales order with the Delivery check activity assigned to the salesperson" src="../_images/vzi_11_activitate_agent.en.png" /></p>
+<p>The history is in <strong>Sales → Reporting → Delivery Check Runs</strong>. In the run you have the <strong>Run Again</strong> and <strong>Send Digest</strong> buttons.</p>
 </section>
 <section id="ce-este-automat-si-ce-decideti-dumneavoastra">
-<span id="ce-este-automat-și-ce-decideți-dumneavoastră"></span><h2>Ce este automat și ce decideți dumneavoastră<a class="headerlink" href="#ce-este-automat-si-ce-decideti-dumneavoastra" title="Link to this heading">¶</a></h2>
+<span id="ce-este-automat-și-ce-decideți-dumneavoastră"></span><h2>What is automatic and what you decide<a class="headerlink" href="#ce-este-automat-si-ce-decideti-dumneavoastra" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Automat</p></th>
-<th class="head"><p>Decizia dumneavoastră</p></th>
+<tr class="row-odd"><th class="head"><p>Automatic</p></th>
+<th class="head"><p>Your decision</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Căutarea anomaliilor și mesajul lor</p></td>
-<td><p>Ce verificări și praguri folosiți</p></td>
+<tr class="row-even"><td><p>Finding the anomalies and their message</p></td>
+<td><p>Which checks and thresholds you use</p></td>
 </tr>
-<tr class="row-odd"><td><p>Gruparea, prioritatea și textele AI</p></td>
-<td><p>Dacă explicația AI este corectă</p></td>
+<tr class="row-odd"><td><p>The grouping, the priority and the AI texts</p></td>
+<td><p>Whether the AI explanation is correct</p></td>
 </tr>
-<tr class="row-even"><td><p>Închiderea anomaliilor pe care regulile nu le mai găsesc</p></td>
-<td><p>Livrarea, facturarea, AWB-ul, adresa</p></td>
+<tr class="row-even"><td><p>Closing the anomalies that the rules no longer find</p></td>
+<td><p>The delivery, the invoicing, the AWB, the address</p></td>
 </tr>
-<tr class="row-odd"><td><p>E-mailul și activitățile zilnice</p></td>
-<td><p>Ce ignorați și ce date trimiteți la AI</p></td>
+<tr class="row-odd"><td><p>The daily email and activities</p></td>
+<td><p>What you ignore and what data you send to the AI</p></td>
 </tr>
 </tbody>
 </table>
 </div>
 </section>
 <section id="cazuri-speciale">
-<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Situație</p></th>
-<th class="head"><p>Ce faceți</p></th>
+<tr class="row-odd"><th class="head"><p>Situation</p></th>
+<th class="head"><p>What to do</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>O anomalie veche apare <strong>Rezolvată</strong>, deși documentul nu s-a schimbat</p></td>
-<td><p>Transferul a fost creat de mai mult de <strong>Zile de vechime</strong> și nu mai este verificat. Căutați separat în <strong>Inventar</strong> livrările vechi nevalidate sau măriți valoarea.</p></td>
+<tr class="row-even"><td><p>An old anomaly appears as <strong>Resolved</strong>, although the document has not changed</p></td>
+<td><p>The transfer was created more than <strong>Lookback Days</strong> ago and is no longer checked. Search separately in <strong>Inventory</strong> for the old deliveries that are not validated, or increase the value.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Prima rulare găsește prea multe anomalii</p></td>
-<td><p>Micșorați <strong>Zile de vechime</strong> și ajustați pragurile.</p></td>
+<tr class="row-odd"><td><p>The first run finds too many anomalies</p></td>
+<td><p>Decrease the <strong>Lookback Days</strong> and adjust the thresholds.</p></td>
 </tr>
-<tr class="row-even"><td><p>Nu sosește e-mailul</p></td>
-<td><p>Verificați bifa zilnică, destinatarii, existența anomaliilor și serverul de e-mail.</p></td>
+<tr class="row-even"><td><p>The email does not arrive</p></td>
+<td><p>Check the daily option, the recipients, whether there are anomalies and the email server.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Folosiți un asistent AI extern, conectat la Odoo</p></td>
-<td><p>Este o configurare separată. Datele ajung la furnizorul acelui asistent.</p></td>
+<tr class="row-odd"><td><p>You use an external AI assistant, connected to Odoo</p></td>
+<td><p>This is a separate configuration. The data goes to the provider of that assistant.</p></td>
 </tr>
 </tbody>
 </table>
@@ -684,7 +684,7 @@
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Urmărirea comenzilor și a stadiului lor</div>
+                <div class="title">Tracking orders and their stage</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
@@ -695,7 +695,7 @@
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Verificarea comenzilor înainte de procesare</div>
+                <div class="title">Order verification before processing</div>
                 
               </div>
             </a>
@@ -728,19 +728,19 @@
         <div class="toc-tree-container">
           <div class="toc-tree">
             <ul>
-<li><a class="reference internal" href="#">Verificarea zilnică a comenzilor și livrărilor</a><ul>
-<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a><ul>
-<li><a class="reference internal" href="#ce-date-pleaca-la-serviciul-ai">Ce date pleacă la serviciul AI</a></li>
+<li><a class="reference internal" href="#">Daily verification of orders and deliveries</a><ul>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a><ul>
+<li><a class="reference internal" href="#ce-date-pleaca-la-serviciul-ai">What data goes to the AI service</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#configurati-verificarea">1. Configurați verificarea</a></li>
-<li><a class="reference internal" href="#ajustati-regulile">2. Ajustați regulile</a></li>
-<li><a class="reference internal" href="#verificati-o-perioada-la-cerere">3. Verificați o perioadă la cerere</a></li>
-<li><a class="reference internal" href="#cititi-rularea">4. Citiți rularea</a></li>
-<li><a class="reference internal" href="#lucrati-anomaliile">5. Lucrați anomaliile</a></li>
-<li><a class="reference internal" href="#primiti-verificarea-zilnica">6. Primiți verificarea zilnică</a></li>
-<li><a class="reference internal" href="#ce-este-automat-si-ce-decideti-dumneavoastra">Ce este automat și ce decideți dumneavoastră</a></li>
-<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+<li><a class="reference internal" href="#configurati-verificarea">1. Configure the check</a></li>
+<li><a class="reference internal" href="#ajustati-regulile">2. Adjust the rules</a></li>
+<li><a class="reference internal" href="#verificati-o-perioada-la-cerere">3. Check a period on demand</a></li>
+<li><a class="reference internal" href="#cititi-rularea">4. Read the run</a></li>
+<li><a class="reference internal" href="#lucrati-anomaliile">5. Work through the anomalies</a></li>
+<li><a class="reference internal" href="#primiti-verificarea-zilnica">6. Receive the daily check</a></li>
+<li><a class="reference internal" href="#ce-este-automat-si-ce-decideti-dumneavoastra">What is automatic and what you decide</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>
 </ul>
