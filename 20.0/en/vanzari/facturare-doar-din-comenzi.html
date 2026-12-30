@@ -5,13 +5,13 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/vanzari/facturare-doar-din-comenzi.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/facturare-doar-din-comenzi.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Încasarea comenzilor de vânzare" href="incasarea-comenzilor.html"><link rel="prev" title="Vânzare directă cu livrare din factură" href="livrare-din-factura.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/facturare-doar-din-comenzi.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Încasarea comenzilor de vânzare" href="incasarea-comenzilor.html"><link rel="prev" title="Direct sale with delivery from the invoice" href="livrare-din-factura.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/facturare-doar-din-comenzi.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
 
     <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
-        <title>Facturarea produselor stocabile din comenzi - Odoo 20 Manual</title>
+        <title>Invoicing storable products from orders - Odoo 20 Manual</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -232,17 +232,17 @@
 <li class="toctree-l2"><a class="reference internal" href="../contacte/creare-cont-bancar-in-contact.html">Creare cont bancar în contact</a></li>
 </ul>
 </li>
-<li class="toctree-l1 current has-children"><a class="reference internal" href="../vanzari.html">Vânzări</a><input aria-label="Toggle navigation of Vânzări" checked="" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l1 current has-children"><a class="reference internal" href="../vanzari.html">Sales</a><input aria-label="Toggle navigation of Sales" checked="" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l2"><a class="reference internal" href="formular-de-oferta.html">Formular de ofertă</a></li>
 <li class="toctree-l2"><a class="reference internal" href="formular-de-oferta-tiparire.html">Formular de ofertă - tipărire și trimitere</a></li>
 <li class="toctree-l2"><a class="reference internal" href="configurare-liste-de-pret.html">Configurare liste de preț</a></li>
-<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-reducere.html">Comandă de vânzare cu reducere</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-reducere.html">Sales order with a discount</a></li>
 <li class="toctree-l2"><a class="reference internal" href="cantitate-minima-si-multiplu.html">Cantitate minimă și multiplu de vânzare</a></li>
 <li class="toctree-l2"><a class="reference internal" href="scanare-cotatie.html">Adăugarea produselor pe cotație prin scanare</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-in-valuta.html">Comandă de vânzare în valută</a></li>
-<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html">Comandă de vânzare - livrare integrală</a></li>
-<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-cu-restanta.html">Comandă de vânzare - livrare cu restanță</a></li>
-<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Comandă de vânzare - servicii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html">Sales order - full delivery</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-cu-restanta.html">Sales order - delivery with a backorder</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Sales order - services</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Vânzare de produse făcute la comandă (MTO)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Livrare directă de la furnizor la client</a></li>
 <li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
@@ -250,10 +250,10 @@
 <li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
 <li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
 <li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Retur produse stocabile</a></li>
-<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Comandă de vânzare cu factură de avans</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Facturarea din livrări și loturi</a></li>
-<li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Vânzare directă cu livrare din factură</a></li>
-<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Facturarea produselor stocabile din comenzi</a></li>
+<li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Direct sale with delivery from the invoice</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Invoicing storable products from orders</a></li>
 <li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Încasarea comenzilor de vânzare</a></li>
 <li class="toctree-l2"><a class="reference internal" href="verificare-comenzi.html">Verificarea comenzilor înainte de procesare</a></li>
 <li class="toctree-l2"><a class="reference internal" href="verificare-comenzi-livrari.html">Verificarea zilnică a comenzilor și livrărilor</a></li>
@@ -264,7 +264,7 @@
 <li class="toctree-l2"><a class="reference internal" href="marja/04-costul-pe-factura-si-raportul-de-profit.html">Costul pe factură și raportul de profit</a></li>
 <li class="toctree-l2"><a class="reference internal" href="marja/05-vanzarile-din-magazin-in-raportul-de-profit.html">Vânzările din magazin în raportul de profit</a></li>
 <li class="toctree-l2"><a class="reference internal" href="tablou-bord-vanzari.html">Tabloul de bord al vânzărilor</a></li>
-<li class="toctree-l2"><a class="reference internal" href="analiza-vanzarilor-si-facturilor.html">Analiza vânzărilor și a facturilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="analiza-vanzarilor-si-facturilor.html">Sales and invoice analysis</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri.html">Generare AWB curieri</a></li>
 <li class="toctree-l2"><a class="reference internal" href="generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
 <li class="toctree-l2"><a class="reference internal" href="retururi-si-garantii/01-retururi-si-garantii-rma.html">Retururi și garanții (RMA)</a></li>
@@ -400,112 +400,112 @@
         </div>
         <article role="main" id="furo-main-content">
           <section id="facturarea-produselor-stocabile-din-comenzi">
-<h1>Facturarea produselor stocabile din comenzi<a class="headerlink" href="#facturarea-produselor-stocabile-din-comenzi" title="Link to this heading">¶</a></h1>
-<p>În Odoo, cantitatea din stoc scade la livrare și crește la recepție, nu la factură. O factură cu marfă, emisă fără comandă, nu este legată de nicio mișcare de stoc.</p>
-<p>Puteți cere ca marfa să fie facturată doar din comenzi. Atunci Odoo nu confirmă o factură cu marfă care nu vine dintr-o comandă. Articolul este pentru cei care emit și înregistrează facturi și pentru administrator.</p>
-<p>Fluxul rămâne: comandă, livrare sau recepție, factură.</p>
+<h1>Invoicing storable products from orders<a class="headerlink" href="#facturarea-produselor-stocabile-din-comenzi" title="Link to this heading">¶</a></h1>
+<p>In Odoo, the stock quantity decreases at delivery and increases at receipt, not at invoice. An invoice for goods that is issued without an order is not linked to any stock move.</p>
+<p>You can require that goods are invoiced only from orders. Then Odoo does not confirm an invoice for goods that does not come from an order. This article is for the people who issue and record invoices, and for the administrator.</p>
+<p>The flow stays the same: order, delivery or receipt, invoice.</p>
 <section id="inainte-de-a-incepe">
-<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
-<p>Controlul privește doar produsele de tip <strong>Bunuri</strong> cu opțiunea <strong>Urmărește stocul</strong> bifată. Serviciile și celelalte bunuri nu sunt verificate.</p>
+<span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<p>The check applies only to products of type <strong>Goods</strong> with the <strong>Track Inventory</strong> option selected. Services and other goods are not checked.</p>
 <ul class="simple">
-<li><p>Hotărâți ce facturi trec prin comenzi: cele de client, cele de furnizor sau ambele.</p></li>
-<li><p>Pe produsele vândute, setați <strong>Politică de facturare</strong> pe <strong>Cantități livrate</strong>, în pagina <strong>Informații generale</strong>.</p></li>
-<li><p>Pe produsele cumpărate, setați <strong>Politică control</strong> pe <strong>Pe cantitățile primite</strong>, în pagina <strong>Achiziții</strong>. Câmpul este vizibil pentru administratorul de achiziții.</p></li>
+<li><p>Decide which invoices must go through orders: customer invoices, vendor bills or both.</p></li>
+<li><p>On the products that you sell, set <strong>Invoicing Policy</strong> to <strong>Delivered quantities</strong>, on the <strong>General Information</strong> tab.</p></li>
+<li><p>On the products that you buy, set <strong>Control Policy</strong> to <strong>On received quantities</strong>, on the <strong>Purchase</strong> tab. The field is visible to the purchase administrator.</p></li>
 </ul>
-<p>Fără aceste două setări, puteți confirma factura din comandă înainte de livrare sau de recepție.</p>
-<p>Opțiunile de mai jos le activează un administrator. Ele se salvează separat pentru fiecare companie. Dacă lucrați cu mai multe companii, alegeți întâi compania.</p>
+<p>Without these two settings, you can confirm the invoice from the order before the delivery or the receipt.</p>
+<p>An administrator enables the options below. They are saved separately for each company. If you work with more than one company, select the company first.</p>
 </section>
 <section id="activati-controlul-pentru-facturile-de-client">
-<span id="1-activați-controlul-pentru-facturile-de-client"></span><h2>1. Activați controlul pentru facturile de client<a class="headerlink" href="#activati-controlul-pentru-facturile-de-client" title="Link to this heading">¶</a></h2>
+<span id="1-activați-controlul-pentru-facturile-de-client"></span><h2>1. Enable the check for customer invoices<a class="headerlink" href="#activati-controlul-pentru-facturile-de-client" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți aplicația <strong>Contabilitate</strong> (sau <strong>Facturare</strong>), apoi <strong>Configurare → Setări</strong>.</p></li>
-<li><p>În secțiunea <strong>Facturi clienți</strong>, bifați <strong>Facturi clienți pentru produse stocabile doar din comenzi de vânzare</strong>.</p></li>
-<li><p>Apăsați <strong>Salvează</strong>.</p></li>
+<li><p>Open the <strong>Accounting</strong> app (or <strong>Invoicing</strong>), then <strong>Configuration → Settings</strong>.</p></li>
+<li><p>In the <strong>Customer Invoices</strong> section, select <strong>Customer invoices for storable products only from sale orders</strong>.</p></li>
+<li><p>Click <strong>Save</strong>.</p></li>
 </ul>
-<p><img alt="Setările de facturare, cu opțiunea pentru facturile de client bifată" src="../_images/fdc_01_setare_facturi_clienti.png" /></p>
+<p><img alt="Invoicing settings, with the option for customer invoices selected" src="../_images/fdc_01_setare_facturi_clienti.en.png" /></p>
 </section>
 <section id="activati-controlul-pentru-facturile-de-furnizor">
-<span id="2-activați-controlul-pentru-facturile-de-furnizor"></span><h2>2. Activați controlul pentru facturile de furnizor<a class="headerlink" href="#activati-controlul-pentru-facturile-de-furnizor" title="Link to this heading">¶</a></h2>
-<p>Activați această opțiune doar dacă toate cumpărările de marfă trec prin comenzi de achiziție.</p>
+<span id="2-activați-controlul-pentru-facturile-de-furnizor"></span><h2>2. Enable the check for vendor bills<a class="headerlink" href="#activati-controlul-pentru-facturile-de-furnizor" title="Link to this heading">¶</a></h2>
+<p>Enable this option only if all purchases of goods go through purchase orders.</p>
 <ul class="simple">
-<li><p>În aceeași pagină, în secțiunea <strong>Facturi furnizor</strong>, bifați <strong>Facturi furnizori pentru produse stocabile doar din comenzi de achiziție</strong>.</p></li>
-<li><p>Apăsați <strong>Salvează</strong>.</p></li>
+<li><p>On the same page, in the <strong>Vendor Bills</strong> section, select <strong>Vendor bills for storable products only from purchase orders</strong>.</p></li>
+<li><p>Click <strong>Save</strong>.</p></li>
 </ul>
-<p><img alt="Setările de facturare, cu opțiunea pentru facturile de furnizor bifată" src="../_images/fdc_02_setare_facturi_furnizori.png" /></p>
+<p><img alt="Invoicing settings, with the option for vendor bills selected" src="../_images/fdc_02_setare_facturi_furnizori.en.png" /></p>
 </section>
 <section id="vindeti-marfa-prin-comanda">
-<span id="3-vindeți-marfa-prin-comandă"></span><h2>3. Vindeți marfa prin comandă<a class="headerlink" href="#vindeti-marfa-prin-comanda" title="Link to this heading">¶</a></h2>
+<span id="3-vindeți-marfa-prin-comandă"></span><h2>3. Sell the goods through an order<a class="headerlink" href="#vindeti-marfa-prin-comanda" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Creați comanda în aplicația <strong>Vânzări</strong> și apăsați <strong>Confirmă</strong>.</p></li>
-<li><p>Deschideți livrarea din comandă și validați-o.</p></li>
-<li><p>Reveniți în comandă și apăsați <strong>Crează factura</strong>.</p></li>
-<li><p>Confirmați factura cu <strong>Confirmă</strong>.</p></li>
+<li><p>Create the order in the <strong>Sales</strong> app and click <strong>Confirm</strong>.</p></li>
+<li><p>Open the delivery from the order and validate it.</p></li>
+<li><p>Go back to the order and click <strong>Create Invoice</strong>.</p></li>
+<li><p>Confirm the invoice with <strong>Confirm</strong>.</p></li>
 </ul>
-<p>Factura se confirmă, deoarece liniile ei vin din comandă. Pașii în detaliu sunt în articolul <a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html"><span class="std std-doc">Comandă de vânzare - livrare integrală</span></a>.</p>
+<p>The invoice is confirmed, because its lines come from the order. For the detailed steps, see the article <a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html"><span class="std std-doc">Sales order - full delivery</span></a>.</p>
 </section>
 <section id="cumparati-marfa-prin-comanda">
-<span id="4-cumpărați-marfa-prin-comandă"></span><h2>4. Cumpărați marfa prin comandă<a class="headerlink" href="#cumparati-marfa-prin-comanda" title="Link to this heading">¶</a></h2>
+<span id="4-cumpărați-marfa-prin-comandă"></span><h2>4. Buy the goods through an order<a class="headerlink" href="#cumparati-marfa-prin-comanda" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Creați comanda în aplicația <strong>Achiziții</strong> și apăsați <strong>Confirmă comanda</strong>.</p></li>
-<li><p>Deschideți recepția din comandă și validați-o.</p></li>
-<li><p>Reveniți în comandă și apăsați <strong>Creați facturi</strong>.</p></li>
-<li><p>Completați data facturii și apăsați <strong>Confirmă</strong>.</p></li>
+<li><p>Create the order in the <strong>Purchase</strong> app and click <strong>Confirm Order</strong>.</p></li>
+<li><p>Open the receipt from the order and validate it.</p></li>
+<li><p>Go back to the order and click <strong>Create Bills</strong>.</p></li>
+<li><p>Fill in the bill date and click <strong>Confirm</strong>.</p></li>
 </ul>
-<p>Dacă ați început direct factura de furnizor, alegeți comanda în câmpul <strong>Completare automată</strong>.</p>
+<p>If you started directly with the vendor bill, select the order in the <strong>Auto-Complete</strong> field.</p>
 </section>
 <section id="ce-se-intampla-cu-o-factura-fara-comanda">
-<span id="5-ce-se-întâmplă-cu-o-factură-fără-comandă"></span><h2>5. Ce se întâmplă cu o factură fără comandă<a class="headerlink" href="#ce-se-intampla-cu-o-factura-fara-comanda" title="Link to this heading">¶</a></h2>
-<p>Creați o factură în <strong>Clienți → Facturi</strong>, fără comandă, cu un produs stocabil. La apăsarea butonului <strong>Confirmă</strong>, apare fereastra <strong>Operație invalidă</strong>. Mesajul enumeră produsele fără comandă, iar factura rămâne în ciornă.</p>
-<p><img alt="Factură de client fără comandă de vânzare, oprită cu mesajul Operație invalidă" src="../_images/fdc_03_factura_client_fara_comanda.png" /></p>
-<p>În <strong>Furnizori → Facturi</strong>, factura fără comandă de achiziție este oprită la fel.</p>
-<p><img alt="Factură de furnizor fără comandă de achiziție, oprită cu mesajul Operație invalidă" src="../_images/fdc_04_factura_furnizor_fara_comanda.png" /></p>
-<p>Pentru a continua, creați comanda, livrați sau recepționați marfa și facturați din comandă. Dacă linia a fost adăugată din greșeală, ștergeți-o.</p>
+<span id="5-ce-se-întâmplă-cu-o-factură-fără-comandă"></span><h2>5. What happens to an invoice without an order<a class="headerlink" href="#ce-se-intampla-cu-o-factura-fara-comanda" title="Link to this heading">¶</a></h2>
+<p>Create an invoice in <strong>Customers → Invoices</strong>, without an order, with a storable product. When you click <strong>Confirm</strong>, the <strong>Invalid Operation</strong> window appears. The message lists the products without an order, and the invoice stays in draft.</p>
+<p><img alt="Customer invoice without a sale order, stopped with the Invalid Operation message" src="../_images/fdc_03_factura_client_fara_comanda.en.png" /></p>
+<p>In <strong>Vendors → Bills</strong>, a bill without a purchase order is stopped in the same way.</p>
+<p><img alt="Vendor bill without a purchase order, stopped with the Invalid Operation message" src="../_images/fdc_04_factura_furnizor_fara_comanda.en.png" /></p>
+<p>To continue, create the order, deliver or receive the goods and invoice from the order. If the line was added by mistake, delete it.</p>
 </section>
 <section id="cazuri-speciale">
-<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Situație</p></th>
-<th class="head"><p>Ce se întâmplă și ce faceți</p></th>
+<tr class="row-odd"><th class="head"><p>Situation</p></th>
+<th class="head"><p>What happens and what to do</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Mesajul „produsele stocabile se pot factura doar dintr-o comandă de vânzare”</p></td>
-<td><p>Factura, nota de credit sau bonul are o linie cu marfă fără comandă de vânzare. Facturați din comandă.</p></td>
+<tr class="row-even"><td><p>The message “storable products can be invoiced only from a sale order”</p></td>
+<td><p>The invoice, credit note or receipt has a line with goods without a sale order. Invoice from the order.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Mesajul „produsele stocabile se pot factura doar dintr-o comandă de achiziție”</p></td>
-<td><p>Factura, rambursarea sau bonul de furnizor are o linie fără comandă de achiziție. Completați din comandă.</p></td>
+<tr class="row-odd"><td><p>The message “storable products can be billed only from a purchase order”</p></td>
+<td><p>The vendor bill, refund or receipt has a line without a purchase order. Fill it in from the order.</p></td>
 </tr>
-<tr class="row-even"><td><p>Adăugați manual o linie cu marfă pe o factură din comandă</p></td>
-<td><p>Linia nouă oprește confirmarea. Adăugați produsul în comandă sau ștergeți linia.</p></td>
+<tr class="row-even"><td><p>You manually add a line with goods to an invoice from an order</p></td>
+<td><p>The new line stops the confirmation. Add the product to the order or delete the line.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Duplicați o factură făcută din comandă</p></td>
-<td><p>Copia nu păstrează legătura cu comanda și nu se confirmă.</p></td>
+<tr class="row-odd"><td><p>You duplicate an invoice made from an order</p></td>
+<td><p>The copy does not keep the link to the order and is not confirmed.</p></td>
 </tr>
-<tr class="row-even"><td><p>Stornați o factură făcută din comandă</p></td>
-<td><p>Folosiți butonul <strong>Notă credit</strong> de pe factură. Legătura cu comanda se păstrează.</p></td>
+<tr class="row-even"><td><p>You reverse an invoice made from an order</p></td>
+<td><p>Use the <strong>Credit Note</strong> button on the invoice. The link to the order is kept.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Stornați o factură veche, emisă fără comandă</p></td>
-<td><p>Nota de credit este oprită. Cereți administratorului să debifeze temporar opțiunea, apoi să o bifeze la loc.</p></td>
+<tr class="row-odd"><td><p>You reverse an old invoice that was issued without an order</p></td>
+<td><p>The credit note is stopped. Ask the administrator to clear the option temporarily, then to select it again.</p></td>
 </tr>
-<tr class="row-even"><td><p>Confirmați din listă, cu <strong>Acțiuni → Confirmă înregistrările</strong></p></td>
-<td><p>Controlul se aplică la fel.</p></td>
+<tr class="row-even"><td><p>You confirm from the list, with <strong>Actions → Confirm Entries</strong></p></td>
+<td><p>The check applies in the same way.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Factura are <strong>Postare automată</strong></p></td>
-<td><p>La data programată, factura oprită rămâne în ciornă. Motivul apare în istoricul ei, iar <strong>Postare automată</strong> trece pe <strong>Nu</strong>.</p></td>
+<tr class="row-odd"><td><p>The invoice has <strong>Auto-post</strong></p></td>
+<td><p>On the scheduled date, the stopped invoice stays in draft. The reason appears in its history, and <strong>Auto-post</strong> changes to <strong>No</strong>.</p></td>
 </tr>
-<tr class="row-even"><td><p>Factura vine din punctul de vânzare</p></td>
-<td><p>Nu este verificată, deoarece marfa iese prin casa de marcat.</p></td>
+<tr class="row-even"><td><p>The invoice comes from the point of sale</p></td>
+<td><p>It is not checked, because the goods leave through the cash register.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Decont de cheltuieli cu un produs</p></td>
-<td><p>Pentru cheltuieli, folosiți un serviciu sau un bun fără <strong>Urmărește stocul</strong>. Altfel, după aprobare, chitanța de achiziție a decontului nu se confirmă. Marfa cumpărată pentru stoc se înregistrează prin comandă de achiziție și recepție.</p></td>
+<tr class="row-odd"><td><p>Expense report with a product</p></td>
+<td><p>For expenses, use a service or goods without <strong>Track Inventory</strong>. Otherwise, after approval, the purchase receipt of the expense report is not confirmed. Record goods bought for stock through a purchase order and a receipt.</p></td>
 </tr>
-<tr class="row-even"><td><p>Opțiunea este bifată, dar factura trece</p></td>
-<td><p>Verificați compania facturii și opțiunea <strong>Urmărește stocul</strong> de pe produs.</p></td>
+<tr class="row-even"><td><p>The option is selected, but the invoice passes</p></td>
+<td><p>Check the company of the invoice and the <strong>Track Inventory</strong> option on the product.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Folosiți și <a class="reference internal" href="livrare-din-factura.html"><span class="std std-doc">Vânzare directă cu livrare din factură</span></a></p></td>
-<td><p>Nu folosiți cele două împreună: controlul oprește factura fără comandă înainte de livrare.</p></td>
+<tr class="row-odd"><td><p>You also use <a class="reference internal" href="livrare-din-factura.html"><span class="std std-doc">Direct sale with delivery from the invoice</span></a></p></td>
+<td><p>Do not use the two together: the check stops the invoice without an order before the delivery.</p></td>
 </tr>
 </tbody>
 </table>
@@ -534,7 +534,7 @@
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Vânzare directă cu livrare din factură</div>
+                <div class="title">Direct sale with delivery from the invoice</div>
                 
               </div>
             </a>
@@ -567,14 +567,14 @@
         <div class="toc-tree-container">
           <div class="toc-tree">
             <ul>
-<li><a class="reference internal" href="#">Facturarea produselor stocabile din comenzi</a><ul>
-<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
-<li><a class="reference internal" href="#activati-controlul-pentru-facturile-de-client">1. Activați controlul pentru facturile de client</a></li>
-<li><a class="reference internal" href="#activati-controlul-pentru-facturile-de-furnizor">2. Activați controlul pentru facturile de furnizor</a></li>
-<li><a class="reference internal" href="#vindeti-marfa-prin-comanda">3. Vindeți marfa prin comandă</a></li>
-<li><a class="reference internal" href="#cumparati-marfa-prin-comanda">4. Cumpărați marfa prin comandă</a></li>
-<li><a class="reference internal" href="#ce-se-intampla-cu-o-factura-fara-comanda">5. Ce se întâmplă cu o factură fără comandă</a></li>
-<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+<li><a class="reference internal" href="#">Invoicing storable products from orders</a><ul>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a></li>
+<li><a class="reference internal" href="#activati-controlul-pentru-facturile-de-client">1. Enable the check for customer invoices</a></li>
+<li><a class="reference internal" href="#activati-controlul-pentru-facturile-de-furnizor">2. Enable the check for vendor bills</a></li>
+<li><a class="reference internal" href="#vindeti-marfa-prin-comanda">3. Sell the goods through an order</a></li>
+<li><a class="reference internal" href="#cumparati-marfa-prin-comanda">4. Buy the goods through an order</a></li>
+<li><a class="reference internal" href="#ce-se-intampla-cu-o-factura-fara-comanda">5. What happens to an invoice without an order</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>
 </ul>
