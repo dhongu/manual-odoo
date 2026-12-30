@@ -1,0 +1,430 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Facturarea din livrări și loturi"
+msgstr "Invoicing from deliveries and batches"
+
+msgid "Acest articol descrie facturarea direct din documentele de depozit. Factura conține cantitățile livrate sau recepționate prin transferul ales, nu toată comanda."
+msgstr "This article describes invoicing directly from warehouse documents. The invoice contains the quantities delivered or received through the selected transfer, not the whole order."
+
+msgid "Articolul se adresează celor care facturează și celor care lucrează în depozit. Facturarea se face manual, cu un buton, sau automat."
+msgstr "The article is for people who invoice and people who work in the warehouse. Invoicing is done manually, with a button, or automatically."
+
+msgid "Pentru vânzarea cu o singură livrare, vedeți articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "For a sale with a single delivery, see the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Pe produs, alegeți **Politică de facturare** = **Cantități livrate**."
+msgstr "On the product, set **Invoicing Policy** = **Delivered quantities**."
+
+msgid "Pentru achiziții, alegeți pe produs **Politică control** = **Pe cantitățile primite**."
+msgstr "For purchases, set on the product **Control Policy** = **On received quantities**."
+
+msgid "Pentru loturi, deschideți **Inventar → Configurare → Setări** și bifați **Transferuri batch, val și cluster**."
+msgstr "For batches, open **Inventory → Configuration → Settings** and select **Batch, Wave & Cluster Transfers**."
+
+msgid "Pentru facturarea automată, configurați tipurile de operații, ca mai jos."
+msgstr "For automatic invoicing, configure the operation types, as below."
+
+msgid "Configurarea facturării automate (opțional)"
+msgstr "Configuring automatic invoicing (optional)"
+
+msgid "Deschideți **Inventar → Configurare → Tipuri operații** și alegeți tipul, de exemplu **Livrări**."
+msgstr "Open **Inventory → Configuration → Operations Types** and select the type, for example **Delivery Orders**."
+
+msgid "Bifați **Creează automat factura**."
+msgstr "Select **Create Invoice Automatically**."
+
+msgid "La **Momentul facturării**, alegeți **La validare** sau **Programat**."
+msgstr "Under **Invoice Moment**, select **On validation** or **Scheduled**."
+
+msgid "Bifați **Postează automat factura**, dacă facturile clienților trebuie confirmate automat."
+msgstr "Select **Post Invoice Automatically**, if the customer invoices must be confirmed automatically."
+
+msgid "![Tipul de operație Livrări, cu facturarea automată configurată la validare](images/fdl_auto_01_tip_operatie_facturare_automata.png)"
+msgstr "![The Delivery Orders operation type, with automatic invoicing configured on validation](images/fdl_auto_01_tip_operatie_facturare_automata.png)"
+
+msgid "Tipul de operație Livrări, cu facturarea automată configurată la validare"
+msgstr "The Delivery Orders operation type, with automatic invoicing configured on validation"
+
+msgid "Cu **La validare**, factura se creează imediat ce apăsați **Validează** pe transfer. Cu **Programat**, Odoo facturează transferurile o dată pe zi, cel mult 100 la o rulare."
+msgstr "With **On validation**, the invoice is created as soon as you click **Validate** on the transfer. With **Scheduled**, Odoo invoices the transfers once a day, at most 100 in one run."
+
+msgid "**Atenție:** TVA se datorează în luna livrării, chiar dacă factura are data din luna următoare. La sfârșit de lună, facturați toate livrările înainte de închidere sau anunțați contabilul."
+msgstr "**Warning:** in Romania, VAT is due in the month of delivery, even if the invoice is dated in the following month. At the end of the month, invoice all deliveries before the closing or inform the accountant."
+
+msgid "Confirmarea nu înseamnă transmitere. Verificați separat transmiterea în RO e-Factura. Termenul legal este de 5 zile lucrătoare de la emitere, dar nu mai târziu de 5 zile lucrătoare de la termenul-limită de emitere a facturii."
+msgstr "Confirmation does not mean transmission. Check separately the transmission to RO e-Factura. The legal deadline is 5 working days from the date of issue, but no later than 5 working days from the legal deadline for issuing the invoice."
+
+msgid "Facturile și notele de credit ale furnizorilor rămân întotdeauna în ciornă. Un retur urmează setările tipului de retur, de regulă **Recepții**."
+msgstr "Vendor bills and vendor credit notes always stay in draft. A return follows the settings of the return operation type, usually **Receipts**."
+
+msgid "1. Găsiți livrările de facturat"
+msgstr "1\\. Find the deliveries to invoice"
+
+msgid "Deschideți **Inventar → Operații → Transferuri → Livrări**."
+msgstr "Open **Inventory → Operations → Transfers → Deliveries**."
+
+msgid "În căutare, alegeți filtrul **De facturat**."
+msgstr "In the search, select the **To invoice** filter."
+
+msgid "Emiteți factura cel târziu în ziua de 15 a lunii următoare livrării. Dacă marfa pleacă fără factură, tipăriți avizul de însoțire."
+msgstr "In Romania, issue the invoice no later than the 15th day of the month after the delivery. If the goods leave without an invoice, print the delivery note (aviz de însoțire)."
+
+msgid "![Lista Livrări cu filtrul De facturat](images/fdl_01_livrari_de_facturat.png)"
+msgstr "![The Deliveries list with the To invoice filter](images/fdl_01_livrari_de_facturat.png)"
+
+msgid "Lista Livrări cu filtrul De facturat"
+msgstr "The Deliveries list with the To invoice filter"
+
+msgid "Lista arată livrările validate care nu sunt facturate sau sunt facturate parțial."
+msgstr "The list shows the validated deliveries that are not invoiced or are partly invoiced."
+
+msgid "2. Facturați o livrare"
+msgstr "2\\. Invoice a delivery"
+
+msgid "Deschideți livrarea, în starea **Efectuat**."
+msgstr "Open the delivery, in the **Done** state."
+
+msgid "Verificați cantitățile din coloana **Cantitate**."
+msgstr "Check the quantities in the **Quantity** column."
+
+msgid "Apăsați **Facturează**."
+msgstr "Click **Invoice**."
+
+msgid "![Livrarea validată, cu butonul Facturează](images/fdl_02_livrare_buton_factura.png)"
+msgstr "![The validated delivery, with the Invoice button](images/fdl_02_livrare_buton_factura.png)"
+
+msgid "Livrarea validată, cu butonul Facturează"
+msgstr "The validated delivery, with the Invoice button"
+
+msgid "În fereastra **Creează factură/facturi**, lăsați **Factură normală**."
+msgstr "In the **Create invoice(s)** window, keep **Regular invoice**."
+
+msgid "Apăsați **Creează ciornă**."
+msgstr "Click **Create Draft**."
+
+msgid "![Fereastra de facturare deschisă din livrare](images/fdl_03_asistent_facturare.png)"
+msgstr "![The invoicing window opened from the delivery](images/fdl_03_asistent_facturare.png)"
+
+msgid "Fereastra de facturare deschisă din livrare"
+msgstr "The invoicing window opened from the delivery"
+
+msgid "Verificați factura și apăsați **Confirmă**."
+msgstr "Check the invoice and click **Confirm**."
+
+msgid "Nu alegeți aici **Plată în avans**: marfa este deja livrată, deci se facturează integral. Dacă ați ales-o din greșeală, livrarea rămâne **De facturat**. Ștergeți ciorna și facturați livrarea cu **Factură normală**."
+msgstr "Do not select a **Down payment** here: the goods are already delivered, so they are invoiced in full. If you selected it by mistake, the delivery stays **To invoice**. Delete the draft and invoice the delivery with **Regular invoice**."
+
+msgid "![Factura clientului creată din livrare, cu cantitățile livrate](images/fdl_04_factura_din_livrare.png)"
+msgstr "![The customer invoice created from the delivery, with the delivered quantities](images/fdl_04_factura_din_livrare.png)"
+
+msgid "Factura clientului creată din livrare, cu cantitățile livrate"
+msgstr "The customer invoice created from the delivery, with the delivered quantities"
+
+msgid "Factura conține doar produsele livrării, cu cantitățile livrate. Pe livrare, în pagina **Informații suplimentare**, câmpul **Factura** arată documentul emis. Bifa **De facturat** dispare."
+msgstr "The invoice contains only the products of the delivery, with the delivered quantities. On the delivery, on the **Additional Info** tab, the **Account Move** field shows the issued document. The **To invoice** checkbox is cleared."
+
+msgid "Pentru mai multe livrări, bifați-le în listă și alegeți **Acțiuni → Creează factură vânzare**. Când livrările vin din comenzi diferite, verificați opțiunea **Facturare consolidată**."
+msgstr "For several deliveries, select them in the list and choose **Actions → Create Sale Invoices**. When the deliveries come from different orders, check the **Consolidated Billing** option."
+
+msgid "3. Livrări parțiale și facturi parțiale"
+msgstr "3\\. Partial deliveries and partial invoices"
+
+msgid "La o livrare parțială, apăsați **Validează** și alegeți **Creați restanță**. Facturați livrarea validată doar cu ce a plecat. Livrarea restantă se facturează separat, după ce o validați."
+msgstr "For a partial delivery, click **Validate** and select **Create Backorder**. Invoice the validated delivery only with what left the warehouse. The backorder delivery is invoiced separately, after you validate it."
+
+msgid "La livrări parțiale, verificați **Data livrării** pe factură."
+msgstr "For partial deliveries, check the **Delivery Date** on the invoice."
+
+msgid "![Livrarea restantă, în starea Pregătit, fără bifa De facturat](images/fdl_13_comanda_restanta.png)"
+msgstr "![The backorder delivery, in the Ready state, without the To invoice checkbox selected](images/fdl_13_comanda_restanta.png)"
+
+msgid "Livrarea restantă, în starea Pregătit, fără bifa De facturat"
+msgstr "The backorder delivery, in the Ready state, without the To invoice checkbox selected"
+
+msgid "Vedeți și articolul [Comandă de vânzare - livrare cu restanță](comanda-de-vanzare-livrare-cu-restanta.md)."
+msgstr "See also the article [Sales order - delivery with a backorder](comanda-de-vanzare-livrare-cu-restanta.md)."
+
+msgid "O livrare acoperită doar în parte de o factură rămâne **De facturat**. Butonul **Facturează** rămâne disponibil pentru rest."
+msgstr "A delivery that an invoice covers only in part stays **To invoice**. The **Invoice** button stays available for the rest."
+
+msgid "![Livrare facturată parțial, cu factura legată și bifa De facturat](images/fdl_06_livrare_facturata_partial.png)"
+msgstr "![Partly invoiced delivery, with the linked invoice and the To invoice checkbox selected](images/fdl_06_livrare_facturata_partial.png)"
+
+msgid "Livrare facturată parțial, cu factura legată și bifa De facturat"
+msgstr "Partly invoiced delivery, with the linked invoice and the To invoice checkbox selected"
+
+msgid "4. Facturați un lot de transferuri"
+msgstr "4\\. Invoice a batch of transfers"
+
+msgid "Deschideți **Inventar → Operații → Locuri de munca → Transferuri în lot**."
+msgstr "Open **Inventory → Operations → Jobs → Batch Transfers**."
+
+msgid "Deschideți lotul, în starea **Efectuat**."
+msgstr "Open the batch, in the **Done** state."
+
+msgid "![Lotul efectuat, cu butonul Facturează](images/fdl_09_lot_buton_factura.png)"
+msgstr "![The done batch, with the Invoice button](images/fdl_09_lot_buton_factura.png)"
+
+msgid "Lotul efectuat, cu butonul Facturează"
+msgstr "The done batch, with the Invoice button"
+
+msgid "Odoo facturează împreună transferurile lotului care nu sunt facturate integral. La un lot de livrări, se deschide fereastra de facturare de la pasul 2."
+msgstr "Odoo invoices together the transfers of the batch that are not fully invoiced. For a batch of deliveries, the invoicing window from step 2 opens."
+
+msgid "La un lot de recepții, completați întâi **Nr. factură furnizor** pe fiecare recepție."
+msgstr "For a batch of receipts, first fill in **Supplier Invoice No** on each receipt."
+
+msgid "5. Facturați o recepție"
+msgstr "5\\. Invoice a receipt"
+
+msgid "Deschideți **Inventar → Operații → Transferuri → Recepții**."
+msgstr "Open **Inventory → Operations → Transfers → Receipts**."
+
+msgid "Deschideți recepția validată a comenzii de achiziție."
+msgstr "Open the validated receipt of the purchase order."
+
+msgid "La recepție, întocmiți NIR-ul când este obligatoriu. Factura nu îl înlocuiește."
+msgstr "In Romania, at receipt, draw up the goods receipt note (NIR) when it is mandatory. The invoice does not replace it."
+
+msgid "Completați **Nr. factură furnizor**."
+msgstr "Fill in **Supplier Invoice No**."
+
+msgid "Apăsați **Factură**."
+msgstr "Click **Bill**."
+
+msgid "![Recepția cu numărul facturii furnizorului și butonul Factură](images/fdl_07_receptie_numar_factura.png)"
+msgstr "![The receipt with the vendor invoice number and the Bill button](images/fdl_07_receptie_numar_factura.png)"
+
+msgid "Recepția cu numărul facturii furnizorului și butonul Factură"
+msgstr "The receipt with the vendor invoice number and the Bill button"
+
+msgid "Odoo creează factura furnizorului în ciornă, cu cantitățile recepționate. Numărul furnizorului ajunge pe comanda de achiziție, ca **Referință furnizor**."
+msgstr "Odoo creates the draft vendor bill, with the received quantities. The vendor's number goes to the purchase order, as **Vendor Reference**."
+
+msgid "Completați **Data facturii**."
+msgstr "Fill in the **Bill Date**."
+
+msgid "Verificați **Referință factură**. Odoo o completează cu numărul de pe recepție."
+msgstr "Check the **Bill Reference**. Odoo fills it in with the number from the receipt."
+
+msgid "![Factura furnizorului creată din recepție, cu Referință factură completată](images/fdl_08_factura_furnizor.png)"
+msgstr "![The vendor bill created from the receipt, with Bill Reference filled in](images/fdl_08_factura_furnizor.png)"
+
+msgid "Factura furnizorului creată din recepție, cu Referință factură completată"
+msgstr "The vendor bill created from the receipt, with Bill Reference filled in"
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Nu confirmați factura furnizorului înainte să primiți documentul. Dacă nu sosește până la închiderea lunii, anunțați contabilul."
+msgstr "Do not confirm the vendor bill before you receive the document. If it does not arrive before the month is closed, inform the accountant."
+
+msgid "Marfa se înregistrează atunci ca recepție cu factură nesosită."
+msgstr "The goods are then recorded as a receipt with the invoice not yet received."
+
+msgid "Pentru mai multe recepții, bifați-le în listă și alegeți **Acțiuni → Creează factură furnizor**."
+msgstr "For several receipts, select them in the list and choose **Actions → Create Purchase Invoices**."
+
+msgid "6. Urmăriți facturarea automată"
+msgstr "6\\. Follow automatic invoicing"
+
+msgid "Cu facturarea automată, nu apăsați niciun buton de facturare. La recepții, completați **Nr. factură furnizor** înainte de validare. Odoo îl preia în **Referință factură**."
+msgstr "With automatic invoicing, do not click any invoicing button. On receipts, fill in **Supplier Invoice No** before validation. Odoo copies it to **Bill Reference**."
+
+msgid "Pe transfer, câmpul **Facturare automată** arată **De facturat**, **Facturat** sau **Eșuat**."
+msgstr "On the transfer, the **Automatic Invoicing** field shows **To Invoice**, **Invoiced** or **Failed**."
+
+msgid "![Livrare facturată automat la validare](images/fdl_auto_02_livrare_facturata_la_validare.png)"
+msgstr "![Delivery invoiced automatically on validation](images/fdl_auto_02_livrare_facturata_la_validare.png)"
+
+msgid "Livrare facturată automat la validare"
+msgstr "Delivery invoiced automatically on validation"
+
+msgid "Dacă facturarea eșuează, transferul rămâne **Efectuat**, iar motivul apare sus, pe fond roșu."
+msgstr "If the invoicing fails, the transfer stays **Done**, and the reason appears at the top, on a red background."
+
+msgid "![Recepție cu facturarea automată eșuată](images/fdl_auto_05_receptie_facturare_esuata.png)"
+msgstr "![Receipt with failed automatic invoicing](images/fdl_auto_05_receptie_facturare_esuata.png)"
+
+msgid "Recepție cu facturarea automată eșuată"
+msgstr "Receipt with failed automatic invoicing"
+
+msgid "Remediați cauza indicată."
+msgstr "Fix the cause shown."
+
+msgid "Apăsați **Reîncearcă facturarea**."
+msgstr "Click **Retry Invoicing**."
+
+msgid "Transferurile eșuate nu se reîncearcă singure. Le găsiți în **Livrări** sau **Recepții**, cu filtrul **Facturare automată eșuată**."
+msgstr "Failed transfers are not retried by themselves. You find them in **Deliveries** or **Receipts**, with the **Automatic Invoicing Failed** filter."
+
+msgid "![Lista Recepții cu filtrul Facturare automată eșuată](images/fdl_auto_06_lista_facturare_esuata.png)"
+msgstr "![The Receipts list with the Automatic Invoicing Failed filter](images/fdl_auto_06_lista_facturare_esuata.png)"
+
+msgid "Lista Recepții cu filtrul Facturare automată eșuată"
+msgstr "The Receipts list with the Automatic Invoicing Failed filter"
+
+msgid "Filtrul **De facturat automat** arată transferurile care așteaptă rularea programată."
+msgstr "The **To Invoice Automatically** filter shows the transfers that wait for the scheduled run."
+
+msgid "7. Facturați un retur"
+msgstr "7\\. Invoice a return"
+
+msgid "Pe livrarea facturată, apăsați **Retur**. Odoo deschide returul în ciornă, cu cantitatea zero."
+msgstr "On the invoiced delivery, click **Return**. Odoo opens the return in draft, with zero quantity."
+
+msgid "Completați cantitățile returnate în coloana **Necesar**. Pentru toată livrarea, apăsați **Retur toate**."
+msgstr "Fill in the returned quantities in the **Demand** column. For the whole delivery, click **Return All**."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "Pe returul validat, apăsați **Facturează**."
+msgstr "On the validated return, click **Invoice**."
+
+msgid "Adăugați pe nota de credit numărul și data facturii inițiale, de exemplu în descrierea liniei. Odoo nu le completează singur."
+msgstr "Add to the credit note the number and the date of the original invoice, for example in the line description. Odoo does not fill them in by itself."
+
+msgid "![Returul validat, cu bifa De facturat și butonul Facturează](images/fdl_11_retur_de_facturat.png)"
+msgstr "![The validated return, with the To invoice checkbox selected and the Invoice button](images/fdl_11_retur_de_facturat.png)"
+
+msgid "Returul validat, cu bifa De facturat și butonul Facturează"
+msgstr "The validated return, with the To invoice checkbox selected and the Invoice button"
+
+msgid "Odoo creează o notă de credit cu cantitatea returnată. Returul validat îl găsiți în lista **Recepții**."
+msgstr "Odoo creates a credit note with the returned quantity. You find the validated return in the **Receipts** list."
+
+msgid "![Nota de credit creată din retur, cu cele 2 bucăți returnate](images/fdl_12_nota_credit_retur.png)"
+msgstr "![The credit note created from the return, with the 2 returned units](images/fdl_12_nota_credit_retur.png)"
+
+msgid "Nota de credit creată din retur, cu cele 2 bucăți returnate"
+msgstr "The credit note created from the return, with the 2 returned units"
+
+msgid "Folosiți butonul de pe retur, nu **Notă credit** din factură. Nota de credit făcută din factură nu actualizează returul."
+msgstr "Use the button on the return, not **Credit Note** on the invoice. A credit note made from the invoice does not update the return."
+
+msgid "Facturați după cantitatea comandată"
+msgstr "Invoice the ordered quantity"
+
+msgid "Pe comanda de vânzare, în pagina **Alte informații**, bifați **Facturează cantitatea comandată**. Facturile făcute din comandă folosesc atunci cantitatea comandată. Factura făcută dintr-un transfer păstrează cantitatea transferului."
+msgstr "On the sales order, on the **Other Info** tab, select **Force Invoice Order**. Invoices made from the order then use the ordered quantity. An invoice made from a transfer keeps the quantity of the transfer."
+
+msgid "Dacă facturați înainte de livrare, TVA se datorează de la data facturii. Venitul se înregistrează la livrare, deci anunțați contabilul."
+msgstr "If you invoice before delivery, VAT is due from the invoice date. The revenue is recorded at delivery, so inform the accountant."
+
+msgid "![Comanda de vânzare cu opțiunea Facturează cantitatea comandată](images/fdl_10_comanda_facturare_fortata.png)"
+msgstr "![The sales order with the Force Invoice Order option](images/fdl_10_comanda_facturare_fortata.png)"
+
+msgid "Comanda de vânzare cu opțiunea Facturează cantitatea comandată"
+msgstr "The sales order with the Force Invoice Order option"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația sau mesajul"
+msgstr "Situation or message"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Nu puteți factura transferuri neconfirmate”"
+msgstr "“You cannot invoice unconfirmed pickings”"
+
+msgid "Validați transferul, apoi facturați."
+msgstr "Validate the transfer, then invoice."
+
+msgid "„Completați nr. factură furnizor”"
+msgstr "“Please enter supplier invoice number”"
+
+msgid "Completați numărul pe recepție."
+msgstr "Fill in the number on the receipt."
+
+msgid "„Recepțiile selectate sunt deja facturate”"
+msgstr "“The selected receipts are already billed”"
+
+msgid "Verificați factura existentă. Nu creați alta."
+msgstr "Check the existing bill. Do not create another one."
+
+msgid "„Transferurile selectate nu mai au nimic de facturat”"
+msgstr "“The selected transfers have nothing left to invoice”"
+
+msgid "Verificați facturile comenzii. La un retur deja creditat, facturați doar livrarea de înlocuire."
+msgstr "Check the invoices of the order. For a return that is already credited, invoice only the replacement delivery."
+
+msgid "„Nu puteți factura loturi neconfirmate”"
+msgstr "“You cannot invoice unconfirmed batches”"
+
+msgid "Validați lotul."
+msgstr "Validate the batch."
+
+msgid "„Nu puteți factura împreună loturi de livrare și de recepție.”"
+msgstr "“You cannot invoice delivery and receipt batches together.”"
+
+msgid "Facturați loturile separat."
+msgstr "Invoice the batches separately."
+
+msgid "„Nu puteți modifica această linie” sau „Nu puteți șterge linii”"
+msgstr "“You cannot change this line” or “You cannot delete lines”"
+
+msgid "Anulați factura și refaceți-o din transferurile corecte. Doar dacă factura nu a fost transmisă clientului sau în RO e-Factura. Altfel, emiteți o notă de credit și o factură nouă."
+msgstr "Cancel the invoice and create it again from the correct transfers. Only if the invoice has not been sent to the customer or to RO e-Factura. Otherwise, issue a credit note and a new invoice."
+
+msgid "„Nu se poate crea o factură. Nu sunt articole disponibile pentru facturare”"
+msgstr "“Cannot create an invoice. No items are available to invoice”"
+
+msgid "Verificați facturile comenzii și **Politica de facturare** a produsului."
+msgstr "Check the invoices of the order and the **Invoicing Policy** of the product."
+
+msgid "Ați anulat sau ați șters factura"
+msgstr "You cancelled or deleted the invoice"
+
+msgid "Transferul redevine **De facturat**. Îl puteți factura din nou. Nu anulați și nu ștergeți o factură transmisă."
+msgstr "The transfer is **To invoice** again. You can invoice it again. Do not cancel or delete a sent invoice."
+
+msgid "Ați micșorat cantitatea pe o factură creată din comandă"
+msgstr "You decreased the quantity on an invoice created from the order"
+
+msgid "Aduceți factura în ciornă. Apăsați **Anulează**, **Resetare la Ciornă**, apoi **Confirmă**. Doar dacă factura nu a fost transmisă clientului sau în RO e-Factura. Altfel, emiteți o notă de credit și o factură nouă."
+msgstr "Bring the invoice to draft. Click **Cancel**, **Reset to Draft**, then **Confirm**. Only if the invoice has not been sent to the customer or to RO e-Factura. Otherwise, issue a credit note and a new invoice."
+
+msgid "Recepție facturată deja din comanda de achiziție, apoi eșec automat"
+msgstr "Receipt already billed from the purchase order, then automatic failure"
+
+msgid "Alegeți factura la **Factura**, debifați **De facturat**, apoi apăsați **Reîncearcă facturarea**."
+msgstr "Select the bill in **Account Move**, clear **To invoice**, then click **Retry Invoicing**."
+
+msgid "Retur și livrare de înlocuire"
+msgstr "Return and replacement delivery"
+
+msgid "Nu le facturați împreună. Facturați doar livrarea de înlocuire."
+msgstr "Do not invoice them together. Invoice only the replacement delivery."
+
+msgid "Retur făcut înainte de facturare"
+msgstr "Return made before invoicing"
+
+msgid "Cantitatea returnată se scade din factura livrării."
+msgstr "The returned quantity is deducted from the delivery invoice."
+
+msgid "Transfer intern"
+msgstr "Internal transfer"
+
+msgid "Nu se facturează."
+msgstr "It is not invoiced."
+

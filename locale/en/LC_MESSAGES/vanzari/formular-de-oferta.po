@@ -1,0 +1,253 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Formular de ofertă"
+msgstr "Quotation template"
+
+msgid "Un formular de ofertă este un șablon pentru ofertele care se repetă. Șablonul păstrează produsele, termenii, valabilitatea și paginile de antet și de subsol. În Odoo, formularul se numește șablon de ofertă."
+msgstr "A quotation template is a model for quotations that repeat. The template keeps the products, the terms, the validity and the header and footer pages. In Odoo, it is called a quotation template."
+
+msgid "Documentul tipărit și trimiterea lui sunt descrise în articolul [Formular de ofertă - tipărire și trimitere](formular-de-oferta-tiparire.md)."
+msgstr "The article [Quotation template - printing and sending](formular-de-oferta-tiparire.md) describes the printed document and how to send it."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți aplicația **Vânzări** instalată."
+msgstr "You have the **Sales** app installed."
+
+msgid "Pentru meniul **Configurare**, aveți drept de administrator în **Vânzări**."
+msgstr "For the **Configuration** menu, you have administrator rights in **Sales**."
+
+msgid "1. Creați șablonul"
+msgstr "1\\. Create the template"
+
+msgid "Deschideți **Vânzări → Configurare → Comenzi de vânzare → Șabloane**."
+msgstr "Open **Sales → Configuration → Sales Orders → Templates**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "Completați numele în câmpul **Șablon**."
+msgstr "Fill in the name in the **Template** field."
+
+msgid "La **Tip**, lăsați **Ofertă**. Tipul **Secțiune** este pentru blocuri de linii refolosite în interiorul unei oferte."
+msgstr "In **Type**, keep **Quotation**. The **Section** type is for blocks of lines that you reuse inside a quotation."
+
+msgid "![Lista Șabloane, cu butonul Nou(ă)](images/fo_01_lista_sabloane.png)"
+msgstr "![The Templates list, with the New button](images/fo_01_lista_sabloane.png)"
+
+msgid "Lista Șabloane, cu butonul Nou(ă)"
+msgstr "The Templates list, with the New button"
+
+msgid "Dacă bifați **Partajează**, puteți limita șablonul în câmpul **Echipa de vânzări**."
+msgstr "If you select **Share**, you can limit the template in the **Sales Team** field."
+
+msgid "2. Adăugați liniile"
+msgstr "2\\. Add the lines"
+
+msgid "Faceți acest pas dacă șablonul folosește aceleași produse sau servicii."
+msgstr "Do this step if the template uses the same products or services."
+
+msgid "În pagina **Linii**, apăsați **Adăugați un produs**."
+msgstr "On the **Lines** tab, click **Add a product**."
+
+msgid "Alegeți produsul și completați cantitatea."
+msgstr "Select the product and fill in the quantity."
+
+msgid "Pentru structură, apăsați **Adaugă o secțiune** sau **Adaugă o notă**."
+msgstr "To structure the lines, click **Add a section** or **Add a note**."
+
+msgid "![Șablonul de ofertă cu pagina Linii completată cu secțiuni, produse și o notă](images/fo_02_sablon_linii.png)"
+msgstr "![The quotation template with the Lines tab filled in with sections, products and a note](images/fo_02_sablon_linii.png)"
+
+msgid "Șablonul de ofertă cu pagina Linii completată cu secțiuni, produse și o notă"
+msgstr "The quotation template with the Lines tab filled in with sections, products and a note"
+
+msgid "3. Scrieți termenii și condițiile"
+msgstr "3\\. Write the terms and conditions"
+
+msgid "Deschideți pagina **Termeni & Condiții**."
+msgstr "Open the **Terms & Conditions** tab."
+
+msgid "Scrieți textul sau adăugați linkul către condițiile dumneavoastră."
+msgstr "Write the text or add the link to your terms."
+
+msgid "Textul din șablon înlocuiește termenii ofertei. Dacă pagina este goală, oferta își păstrează termenii."
+msgstr "The text from the template replaces the terms of the quotation. If the tab is empty, the quotation keeps its terms."
+
+msgid "![Pagina Termeni & Condiții a șablonului, cu textul completat](images/fo_03_sablon_termeni.png)"
+msgstr "![The Terms & Conditions tab of the template, with the text filled in](images/fo_03_sablon_termeni.png)"
+
+msgid "Pagina Termeni & Condiții a șablonului, cu textul completat"
+msgstr "The Terms & Conditions tab of the template, with the text filled in"
+
+msgid "4. Completați setările"
+msgstr "4\\. Fill in the settings"
+
+msgid "Deschideți pagina **Setări** și completați câmpurile de care aveți nevoie:"
+msgstr "Open the **Settings** tab and fill in the fields that you need:"
+
+msgid "Câmp"
+msgstr "Field"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "**Valabilitate ofertă**"
+msgstr "**Quotation Validity**"
+
+msgid "Numărul de zile din care Odoo calculează data de expirare. Cu 0, se aplică valabilitatea implicită a companiei."
+msgstr "The number of days from which Odoo calculates the expiration date. With 0, the default validity of the company applies."
+
+msgid "**Semnătură online**"
+msgstr "**Online Signature**"
+
+msgid "Cere clientului să semneze oferta online."
+msgstr "Asks the customer to sign the quotation online."
+
+msgid "**Plată în avans**"
+msgstr "**Prepayment**"
+
+msgid "Procentul pe care clientul îl plătește online ca să confirme oferta."
+msgstr "The percentage that the customer pays online to confirm the quotation."
+
+msgid "**Mail de confirmare**"
+msgstr "**Confirmation Mail**"
+
+msgid "Mesajul pe care Odoo îl trimite la confirmarea comenzii."
+msgstr "The message that Odoo sends when the order is confirmed."
+
+msgid "**Jurnal**"
+msgstr "**Journal**"
+
+msgid "Jurnalul de vânzări pentru facturile din aceste oferte. Completați-l doar dacă vreți un jurnal separat."
+msgstr "The sales journal for the invoices from these quotations. Fill it in only if you want a separate journal."
+
+msgid "Dacă **Mail de confirmare** este gol și confirmați comanda din Odoo, Odoo nu trimite niciun e-mail. La confirmarea online, clientul primește mesajul standard de confirmare."
+msgstr "If **Confirmation Mail** is empty and you confirm the order from Odoo, Odoo does not send any email. When the customer confirms online, the customer receives the standard confirmation message."
+
+msgid "Salvați șablonul."
+msgstr "Save the template."
+
+msgid "![Pagina Setări a șablonului, cu Valabilitate ofertă, Semnătură online și Plată în avans](images/fo_04_sablon_setari.png)"
+msgstr "![The Settings tab of the template, with Quotation Validity, Online Signature and Prepayment](images/fo_04_sablon_setari.png)"
+
+msgid "Pagina Setări a șablonului, cu Valabilitate ofertă, Semnătură online și Plată în avans"
+msgstr "The Settings tab of the template, with Quotation Validity, Online Signature and Prepayment"
+
+msgid "5. Adăugați antetele și subsolurile"
+msgstr "5\\. Add the headers and footers"
+
+msgid "Antetele și subsolurile sunt fișiere PDF pe care Odoo le adaugă înaintea și după ofertă."
+msgstr "Headers and footers are PDF files that Odoo adds before and after the quotation."
+
+msgid "Încărcați întâi fișierele:"
+msgstr "First upload the files:"
+
+msgid "Deschideți **Vânzări → Configurare → Comenzi de vânzare → Antete/Subsoluri**."
+msgstr "Open **Sales → Configuration → Sales Orders → Headers/Footers**."
+
+msgid "Apăsați **Încărcare** și alegeți un fișier PDF."
+msgstr "Click **Upload** and select a PDF file."
+
+msgid "Deschideți documentul și alegeți la **Tip document** valoarea **Antet** sau **Subsol**."
+msgstr "Open the document and, in **Document Type**, select **Header** or **Footer**."
+
+msgid "Dacă documentul intră singur în ofertele noi, bifați **Adăugat implicit**."
+msgstr "If the document must go into new quotations automatically, select **Add By Default**."
+
+msgid "![Lista Antete/Subsoluri, cu butonul Încărcare și un antet și un subsol](images/fo_05_antete_subsoluri.png)"
+msgstr "![The Headers/Footers list, with the Upload button, a header and a footer](images/fo_05_antete_subsoluri.png)"
+
+msgid "Lista Antete/Subsoluri, cu butonul Încărcare și un antet și un subsol"
+msgstr "The Headers/Footers list, with the Upload button, a header and a footer"
+
+msgid "Legați apoi documentele de șablon:"
+msgstr "Then link the documents to the template:"
+
+msgid "Deschideți șablonul salvat și pagina **Constructor de cotații**."
+msgstr "Open the saved template and the **Quote Builder** tab."
+
+msgid "Apăsați **Adaugăți Antete și subsoluri**, bifați documentele și apăsați **Selectează**."
+msgstr "Click **Add Headers and footers**, select the documents and click **Select**."
+
+msgid "Un document legat de un șablon apare doar în ofertele care folosesc acel șablon. Un document fără șablon apare în toate ofertele."
+msgstr "A document linked to a template appears only in the quotations that use that template. A document without a template appears in all quotations."
+
+msgid "![Pagina Constructor de cotații a șablonului, cu antetul și subsolul legate](images/fo_06_sablon_constructor.png)"
+msgstr "![The Quote Builder tab of the template, with the header and the footer linked](images/fo_06_sablon_constructor.png)"
+
+msgid "Pagina Constructor de cotații a șablonului, cu antetul și subsolul legate"
+msgstr "The Quote Builder tab of the template, with the header and the footer linked"
+
+msgid "6. Folosiți șablonul într-o ofertă"
+msgstr "6\\. Use the template in a quotation"
+
+msgid "Deschideți **Vânzări** și apăsați **Nou(ă)**."
+msgstr "Open **Sales** and click **New**."
+
+msgid "Alegeți clientul."
+msgstr "Select the customer."
+
+msgid "Deschideți pagina **Alte informații** și alegeți șablonul în câmpul **Șablon**."
+msgstr "Open the **Other Info** tab and select the template in the **Template** field."
+
+msgid "Odoo completează liniile, termenii, data de expirare și condițiile de confirmare din șablon."
+msgstr "Odoo fills in the lines, the terms, the expiration date and the confirmation conditions from the template."
+
+msgid "![Oferta cu câmpul Șablon completat în pagina Alte informații](images/fo_07_oferta_cu_sablon.png)"
+msgstr "![The quotation with the Template field filled in on the Other Info tab](images/fo_07_oferta_cu_sablon.png)"
+
+msgid "Oferta cu câmpul Șablon completat în pagina Alte informații"
+msgstr "The quotation with the Template field filled in on the Other Info tab"
+
+msgid "**Atenție:** alegerea șablonului înlocuiește liniile deja introduse în ofertă. Alegeți șablonul înainte de a adăuga linii."
+msgstr "**Warning:** when you select the template, it replaces the lines already entered in the quotation. Select the template before you add lines."
+
+msgid "7. Alegeți antetul și subsolul ofertei"
+msgstr "7\\. Select the header and the footer of the quotation"
+
+msgid "Deschideți pagina **Constructor de cotații** a ofertei."
+msgstr "Open the **Quote Builder** tab of the quotation."
+
+msgid "La **Antet** și **Subsol**, apăsați pe numele documentelor pe care le vreți."
+msgstr "Under **Header** and **Footer**, click the names of the documents that you want."
+
+msgid "Odoo selectează singur documentele bifate **Adăugat implicit**, dacă sunt legate de șablonul ales sau nu sunt legate de niciun șablon. Pagina apare doar după alegerea clientului și dacă există documente disponibile."
+msgstr "Odoo automatically selects the documents with **Add By Default** selected, if they are linked to the selected template or are not linked to any template. The tab appears only after you select the customer and if documents are available."
+
+msgid "![Pagina Constructor de cotații a ofertei, cu antetul și subsolul selectate](images/fo_08_oferta_constructor.png)"
+msgstr "![The Quote Builder tab of the quotation, with the header and the footer selected](images/fo_08_oferta_constructor.png)"
+
+msgid "Pagina Constructor de cotații a ofertei, cu antetul și subsolul selectate"
+msgstr "The Quote Builder tab of the quotation, with the header and the footer selected"
+
+msgid "Trimiteți oferta după pașii din articolul [Formular de ofertă - tipărire și trimitere](formular-de-oferta-tiparire.md)."
+msgstr "Send the quotation with the steps in the article [Quotation template - printing and sending](formular-de-oferta-tiparire.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "**Șablon dintr-o ofertă existentă.** Administratorul de vânzări poate deschide meniul ⋮ al ofertei și apăsa **Salvează ca șablon**."
+msgstr "**Template from an existing quotation.** The sales administrator can open the ⋮ menu of the quotation and click **Save as template**."
+
+msgid "**Șablonul nu se mai poate schimba.** După confirmarea sau anularea comenzii, câmpul **Șablon** este blocat."
+msgstr "**The template can no longer be changed.** After the order is confirmed or cancelled, the **Template** field is locked."
+
+msgid "**Fișier refuzat.** Antetele și subsolurile acceptă doar fișiere PDF."
+msgstr "**File refused.** Headers and footers accept only PDF files."
+

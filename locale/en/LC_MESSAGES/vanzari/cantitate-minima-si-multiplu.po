@@ -1,0 +1,205 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Cantitate minimă și multiplu de vânzare"
+msgstr "Minimum quantity and multiple"
+
+msgid "Unele produse se vând doar în ambalaje întregi sau doar de la o anumită cantitate. Acest articol arată cum stabiliți aceste reguli pe produs. Odoo corectează apoi singur cantitatea de pe liniile ofertelor și comenzilor de vânzare."
+msgstr "Some products are sold only in whole packages or only from a certain quantity. This article shows how to set these rules on the product. Odoo then automatically corrects the quantity on the lines of quotations and sales orders."
+
+msgid "Responsabilul de produse stabilește regulile, iar vânzătorul introduce comenzile."
+msgstr "The product manager sets the rules, and the salesperson enters the orders."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Funcția de cantitate minimă și multiplu este instalată în baza dumneavoastră."
+msgstr "The minimum quantity and multiple feature is installed in your database."
+
+msgid "Aveți dreptul de a modifica produsele."
+msgstr "You have the right to edit products."
+
+msgid "Pentru produsele cu variante, aveți variantele de produs activate."
+msgstr "For products with variants, you have product variants activated."
+
+msgid "Regula se poate aplica și în magazinul online, iar acolo bifa **Verifică cantitatea pe website** o poate limita la comenzile de pe site."
+msgstr "The rule can also apply in the online shop, where the **Website Check Quantity** checkbox can limit it to website orders."
+
+msgid "1. Stabiliți regulile pe produs"
+msgstr "1\\. Set the rules on the product"
+
+msgid "Deschideți **Vânzări → Produse → Produse** și apoi produsul."
+msgstr "Open **Sales → Products → Products** and then the product."
+
+msgid "Deschideți pagina **Vânzări**."
+msgstr "Open the **Sales** tab."
+
+msgid "În grupul **Cantitate**, completați **Cantitate multiplă**. Cantitatea de pe comandă se rotunjește în sus la un multiplu al acestei valori."
+msgstr "In the **Quantity** group, fill in **Qty Multiple**. The quantity on the order is rounded up to a multiple of this value."
+
+msgid "Completați **Cantitate minimă**, adică cea mai mică cantitate pe care o vindeți."
+msgstr "Fill in **Qty Minim**, which is the smallest quantity that you sell."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "Valoarea 0 sau 1 la **Cantitate multiplă** înseamnă fără multiplu. Valoarea 0 la **Cantitate minimă** înseamnă fără minim. Un produs nou are multiplul 1 și minimul 0, deci nu are restricții."
+msgstr "The value 0 or 1 in **Qty Multiple** means no multiple. The value 0 in **Qty Minim** means no minimum. A new product has the multiple 1 and the minimum 0, so it has no restrictions."
+
+msgid "Exprimați ambele valori în unitatea de măsură a produsului."
+msgstr "Enter both values in the unit of measure of the product."
+
+msgid "![Fișa produsului Cutie șuruburi M8, pagina Vânzări: Cantitate multiplă 5,00 și Cantitate minimă 10,00](images/cmm_01_produs_cantitati.png)"
+msgstr "![The M8 Screw Box product form, Sales tab: Qty Multiple 5.00 and Qty Minim 10.00](images/cmm_01_produs_cantitati.png)"
+
+msgid "Fișa produsului Cutie șuruburi M8, pagina Vânzări: Cantitate multiplă 5,00 și Cantitate minimă 10,00"
+msgstr "The M8 Screw Box product form, Sales tab: Qty Multiple 5.00 and Qty Minim 10.00"
+
+msgid "Produse cu mai multe variante"
+msgstr "Products with several variants"
+
+msgid "Dacă produsul are mai multe variante, grupul **Cantitate** nu apare pe fișa produsului. Stabiliți regulile pe fiecare variantă:"
+msgstr "If the product has several variants, the **Quantity** group does not appear on the product form. Set the rules on each variant:"
+
+msgid "Apăsați butonul **Variante** din fișa produsului."
+msgstr "Click the **Variants** button on the product form."
+
+msgid "Deschideți varianta și completați grupul **Cantitate**."
+msgstr "Open the variant and fill in the **Quantity** group."
+
+msgid "![Varianta unui produs, pagina Vânzări: Cantitate multiplă 6,00 și Cantitate minimă 12,00](images/cmm_03_varianta_cantitati.png)"
+msgstr "![A product variant, Sales tab: Qty Multiple 6.00 and Qty Minim 12.00](images/cmm_03_varianta_cantitati.png)"
+
+msgid "Varianta unui produs, pagina Vânzări: Cantitate multiplă 6,00 și Cantitate minimă 12,00"
+msgstr "A product variant, Sales tab: Qty Multiple 6.00 and Qty Minim 12.00"
+
+msgid "**Atenție:** valorile date la crearea unui produs cu mai multe variante nu ajung pe variante. Completați-le apoi pe fiecare variantă."
+msgstr "**Warning:** the values that you enter when you create a product with several variants are not copied to the variants. Fill them in afterwards on each variant."
+
+msgid "2. Introduceți oferta"
+msgstr "2\\. Enter the quotation"
+
+msgid "Deschideți **Vânzări → Comenzi → Oferte** și apăsați **Nou(ă)**."
+msgstr "Open **Sales → Orders → Quotations** and click **New**."
+
+msgid "Selectați clientul în câmpul **Client**."
+msgstr "Select the customer in the **Customer** field."
+
+msgid "Adăugați produsul și completați coloana **Cantitate**."
+msgstr "Add the product and fill in the **Quantity** column."
+
+msgid "Odoo corectează cantitatea când selectați produsul sau când modificați cantitatea:"
+msgstr "Odoo corrects the quantity when you select the product or when you change the quantity:"
+
+msgid "Dacă cantitatea este sub minim, Odoo o ridică la minim."
+msgstr "If the quantity is below the minimum, Odoo raises it to the minimum."
+
+msgid "Apoi Odoo rotunjește rezultatul în sus, la primul multiplu."
+msgstr "Then Odoo rounds the result up, to the first multiple."
+
+msgid "Exemple pentru minimul 10 și multiplul 5:"
+msgstr "Examples for minimum 10 and multiple 5:"
+
+msgid "Cantitate introdusă"
+msgstr "Quantity entered"
+
+msgid "Cantitate pe linie"
+msgstr "Quantity on the line"
+
+msgid "7"
+msgstr "7"
+
+msgid "10"
+msgstr "10"
+
+msgid "12"
+msgstr "12"
+
+msgid "15"
+msgstr "15"
+
+msgid "20"
+msgstr "20"
+
+msgid "Dacă minimul nu este multiplu, contează amândouă regulile. Cu minimul 12 și multiplul 5, cantitatea 7 devine 15."
+msgstr "If the minimum is not a multiple, both rules count. With minimum 12 and multiple 5, the quantity 7 becomes 15."
+
+msgid "Odoo nu afișează niciun mesaj la corectare. Verificați cantitatea de pe linie înainte de a trimite oferta."
+msgstr "Odoo does not show any message when it corrects the quantity. Check the quantity on the line before you send the quotation."
+
+msgid "![Oferta cu două linii Cutie șuruburi M8: cantitatea 7 a devenit 10,00, iar cantitatea 12 a devenit 15,00](images/cmm_02_comanda_cantitati_corectate.png)"
+msgstr "![The quotation with two M8 Screw Box lines: the quantity 7 became 10.00, and the quantity 12 became 15.00](images/cmm_02_comanda_cantitati_corectate.png)"
+
+msgid "Oferta cu două linii Cutie șuruburi M8: cantitatea 7 a devenit 10,00, iar cantitatea 12 a devenit 15,00"
+msgstr "The quotation with two M8 Screw Box lines: the quantity 7 became 10.00, and the quantity 12 became 15.00"
+
+msgid "Odoo aplică regulile și la modificarea ulterioară a liniei, chiar după confirmare. Le aplică și liniilor create prin import."
+msgstr "Odoo also applies the rules when you change the line later, even after confirmation. It also applies them to lines created by import."
+
+msgid "După confirmare, livrați și facturați cantitatea corectată. Pașii sunt în articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "After confirmation, deliver and invoice the corrected quantity. The steps are in the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce se întâmplă"
+msgstr "What happens"
+
+msgid "Cantitatea este 0 sau negativă"
+msgstr "The quantity is 0 or negative"
+
+msgid "Odoo nu o modifică."
+msgstr "Odoo does not change it."
+
+msgid "Linia are altă unitate de măsură decât produsul"
+msgstr "The line has a unit of measure different from the product"
+
+msgid "Odoo convertește minimul și multiplul în unitatea liniei, apoi le aplică."
+msgstr "Odoo converts the minimum and the multiple into the unit of the line, then applies them."
+
+msgid "Modificați doar unitatea de măsură a liniei"
+msgstr "You change only the unit of measure of the line"
+
+msgid "Cantitatea introdusă nu se convertește. Odoo o modifică doar dacă nu respectă regulile în noua unitate."
+msgstr "The entered quantity is not converted. Odoo changes it only if it does not follow the rules in the new unit."
+
+msgid "Mesajul „Multiplicatorul cantității de vânzare trebuie să fie mai mare sau egal cu zero.”"
+msgstr "The message “The sale quantity multiple must be greater than or equal to zero.”"
+
+msgid "Ați introdus un multiplu negativ. Introduceți 0 sau o valoare pozitivă."
+msgstr "You entered a negative multiple. Enter 0 or a positive value."
+
+msgid "Mesajul „Cantitatea minimă de vânzare trebuie să fie mai mare sau egală cu zero.”"
+msgstr "The message “The minimum sale quantity must be greater than or equal to zero.”"
+
+msgid "Ați introdus un minim negativ. Introduceți 0 sau o valoare pozitivă."
+msgstr "You entered a negative minimum. Enter 0 or a positive value."
+
+msgid "Exemplu pentru unități de măsură, la un produs cu minimul 12 și multiplul 6 unități:"
+msgstr "Example for units of measure, for a product with minimum 12 and multiple 6 units:"
+
+msgid "12 unități modificate în pachete de 6 devin 12 pachete, deoarece minimul este acum 2 pachete;"
+msgstr "12 units changed to packs of 6 become 12 packs, because the minimum is now 2 packs;"
+
+msgid "3 pachete modificate în unități devin 12 unități, deoarece 3 este sub minim."
+msgstr "3 packs changed to units become 12 units, because 3 is below the minimum."
+
+msgid "**Atenție:** după ce modificați unitatea de măsură, verificați cantitatea. Aceeași cifră înseamnă altă cantitate de marfă."
+msgstr "**Warning:** after you change the unit of measure, check the quantity. The same number means a different quantity of goods."
+
