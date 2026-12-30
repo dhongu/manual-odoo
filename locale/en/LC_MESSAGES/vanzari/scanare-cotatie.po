@@ -1,0 +1,235 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Adăugarea produselor pe cotație prin scanare"
+msgstr "Scanning products into a quotation"
+
+msgid "Cu un cititor de coduri de bare, adăugați produsele pe ofertă fără să le căutați în listă. Fiecare scanare adaugă produsul sau crește cantitatea lui cu 1. În interfață, cotația se numește **Ofertă**."
+msgstr "With a barcode scanner, you add products to a quotation without searching for them in the list. Each scan adds the product or increases its quantity by 1. In the interface, the quotation is called **Quotation**."
+
+msgid "Articolul este pentru agentul de vânzări și pentru operatorul de la tejghea sau din magazin."
+msgstr "This article is for the sales agent and for the operator at the counter or in the shop."
+
+msgid "Scanarea nu generează note contabile. Prețul și taxele se completează ca la adăugarea manuală a produsului."
+msgstr "Scanning does not generate journal entries. The price and the taxes are filled in as when you add the product manually."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de dreptul de utilizator în **Vânzări**, ca să creați și să modificați oferte."
+msgstr "You need user rights in **Sales**, to create and edit quotations."
+
+msgid "Conectați cititorul la calculator în modul tastatură. Tasta **Enter** după cod nu este obligatorie."
+msgstr "Connect the scanner to the computer in keyboard mode. The **Enter** key after the code is not required."
+
+msgid "Testați cititorul într-un câmp de text: codul citit apare acolo."
+msgstr "Test the scanner in a text field: the code that it reads appears there."
+
+msgid "Fiecare produs scanat are nevoie de un **Cod de bare** completat."
+msgstr "Each product that you scan needs a **Barcode** filled in."
+
+msgid "Nu există o setare de activat. Scanarea funcționează în formularul oricărei oferte."
+msgstr "There is no setting to activate. Scanning works on the form of any quotation."
+
+msgid "Dacă scanarea nu face nimic în baza dumneavoastră, funcția nu este activată. Această funcție există doar cu modulul Terrabit pentru scanarea produselor pe ofertă."
+msgstr "If scanning does nothing in your database, the feature is not activated. This feature exists only with the Terrabit module for scanning products into a quotation."
+
+msgid "1. Verificați codul de bare pe produs"
+msgstr "1\\. Check the barcode on the product"
+
+msgid "Deschideți **Vânzări → Produse → Produse** și deschideți produsul."
+msgstr "Open **Sales → Products → Products** and open the product."
+
+msgid "În pagina **Informații generale**, verificați câmpul **Cod de bare**."
+msgstr "On the **General Information** tab, check the **Barcode** field."
+
+msgid "La produsele cu variante, completați codul pe fiecare variantă. Odoo caută codul variantei scanate."
+msgstr "For products with variants, fill in the code on each variant. Odoo searches for the code of the scanned variant."
+
+msgid "![Fișa produsului Filtru ulei tractor, cu câmpul Cod de bare completat](images/scq_01_produs_cod_bare.png)"
+msgstr "![The Tractor Oil Filter product form, with the Barcode field filled in](images/scq_01_produs_cod_bare.png)"
+
+msgid "Fișa produsului Filtru ulei tractor, cu câmpul Cod de bare completat"
+msgstr "The Tractor Oil Filter product form, with the Barcode field filled in"
+
+msgid "2. Deschideți o ofertă"
+msgstr "2\\. Open a quotation"
+
+msgid "Deschideți **Vânzări → Comenzi → Oferte** și apăsați **Nou(ă)**."
+msgstr "Open **Sales → Orders → Quotations** and click **New**."
+
+msgid "Completați **Client**."
+msgstr "Fill in **Customer**."
+
+msgid "Lăsați formularul deschis și cursorul în afara câmpurilor. Dacă ați scris într-un câmp, apăsați pe o zonă goală a formularului înainte de scanare."
+msgstr "Keep the form open and the cursor outside the fields. If you typed in a field, click an empty area of the form before you scan."
+
+msgid "![Ofertă nouă, fără linii, pregătită pentru scanare](images/scq_02_cotatie_goala.png)"
+msgstr "![A new quotation, without lines, ready for scanning](images/scq_02_cotatie_goala.png)"
+
+msgid "Ofertă nouă, fără linii, pregătită pentru scanare"
+msgstr "A new quotation, without lines, ready for scanning"
+
+msgid "3. Scanați primul produs"
+msgstr "3\\. Scan the first product"
+
+msgid "Scanați codul de pe etichetă."
+msgstr "Scan the code on the label."
+
+msgid "Odoo adaugă o linie cu cantitatea 1, în unitatea de măsură a produsului. În colțul ecranului apare mesajul „Info. Produsul ... a fost adăugat”."
+msgstr "Odoo adds a line with quantity 1, in the unit of measure of the product. The message “Info. The ... product was added” appears in the corner of the screen."
+
+msgid "Verificați produsul, cantitatea și prețul de pe linie."
+msgstr "Check the product, the quantity and the price on the line."
+
+msgid "![Oferta cu linia adăugată prin scanare și mesajul de confirmare](images/scq_03_prima_scanare.png)"
+msgstr "![The quotation with the line added by scanning and the confirmation message](images/scq_03_prima_scanare.png)"
+
+msgid "Oferta cu linia adăugată prin scanare și mesajul de confirmare"
+msgstr "The quotation with the line added by scanning and the confirmation message"
+
+msgid "4. Scanați din nou același produs"
+msgstr "4\\. Scan the same product again"
+
+msgid "Scanați încă o dată același cod."
+msgstr "Scan the same code once more."
+
+msgid "Odoo nu creează o linie nouă. El crește cantitatea liniei cu 1 și afișează mesajul „Cantitatea produsului ... a fost setată la 2.0”."
+msgstr "Odoo does not create a new line. It increases the line quantity by 1 and shows the message “The ... product quantity was set to 2.0”."
+
+msgid "Dacă produsul este pe mai multe linii în aceeași unitate, Odoo crește doar prima linie."
+msgstr "If the product is on several lines in the same unit, Odoo increases only the first line."
+
+msgid "![Linia produsului cu cantitatea 2 după a doua scanare](images/scq_04_a_doua_scanare.png)"
+msgstr "![The product line with quantity 2 after the second scan](images/scq_04_a_doua_scanare.png)"
+
+msgid "Linia produsului cu cantitatea 2 după a doua scanare"
+msgstr "The product line with quantity 2 after the second scan"
+
+msgid "Produsul este deja pe ofertă în altă unitate"
+msgstr "The product is already on the quotation in another unit"
+
+msgid "Dacă linia existentă este în altă unitate, de exemplu duzină, Odoo nu o modifică. El adaugă o linie nouă, cu 1 în unitatea de bază a produsului."
+msgstr "If the existing line is in another unit, for example dozen, Odoo does not change it. It adds a new line, with 1 in the base unit of the product."
+
+msgid "![Aceeași ofertă cu o linie în duzini și o linie nouă în unități](images/scq_05_alta_unitate.png)"
+msgstr "![The same quotation with a line in dozens and a new line in units](images/scq_05_alta_unitate.png)"
+
+msgid "Aceeași ofertă cu o linie în duzini și o linie nouă în unități"
+msgstr "The same quotation with a line in dozens and a new line in units"
+
+msgid "5. Salvați oferta"
+msgstr "5\\. Save the quotation"
+
+msgid "După ultima scanare, apăsați pictograma de salvare de lângă numărul ofertei."
+msgstr "After the last scan, click the save icon next to the quotation number."
+
+msgid "Scanarea modifică formularul, dar salvarea rămâne pasul dumneavoastră. Apoi trimiteți sau confirmați oferta ca de obicei, ca în articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "Scanning changes the form, but saving remains your step. Then send or confirm the quotation as usual, as in the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "6. Rezolvați mesajele de eroare"
+msgstr "6\\. Solve the error messages"
+
+msgid "La aceste mesaje, Odoo nu modifică liniile."
+msgstr "With these messages, Odoo does not change the lines."
+
+msgid "**Cod necunoscut:** „Nu există un produs cu codul de bare ...”. Verificați codul de pe produs și verificați dacă produsul este arhivat."
+msgstr "**Unknown code:** “There is no product with barcode ...”. Check the code on the product and check if the product is archived."
+
+msgid "![Mesaj de eroare pentru un cod care nu există pe niciun produs](images/scq_06_cod_necunoscut.png)"
+msgstr "![Error message for a code that does not exist on any product](images/scq_06_cod_necunoscut.png)"
+
+msgid "Mesaj de eroare pentru un cod care nu există pe niciun produs"
+msgstr "Error message for a code that does not exist on any product"
+
+msgid "**Produs care nu se vinde:** „Produsul ... nu poate fi vândut”. Pe produs, bifa **Vânzări** de sub nume este debifată."
+msgstr "**Product that is not sold:** “The product ... cannot be sold”. On the product, the **Sales** checkbox below the name is not selected."
+
+msgid "![Mesaj de eroare pentru un produs care nu se vinde](images/scq_07_produs_nevandabil.png)"
+msgstr "![Error message for a product that is not sold](images/scq_07_produs_nevandabil.png)"
+
+msgid "Mesaj de eroare pentru un produs care nu se vinde"
+msgstr "Error message for a product that is not sold"
+
+msgid "**Cod de ambalaj:** „Codul de bare ... aparține unui ambalaj al produsului ...”. Adăugați produsul manual și selectați unitatea de măsură a ambalajului."
+msgstr "**Packaging code:** “The barcode ... belongs to a packaging of ...”. Add the product manually and select the unit of measure of the packaging."
+
+msgid "![Mesaj de eroare pentru codul de bare al unui ambalaj](images/scq_08_cod_ambalaj.png)"
+msgstr "![Error message for the barcode of a packaging](images/scq_08_cod_ambalaj.png)"
+
+msgid "Mesaj de eroare pentru codul de bare al unui ambalaj"
+msgstr "Error message for the barcode of a packaging"
+
+msgid "Mesajele de informare și cele de eroare pot arăta la fel. Citiți primul cuvânt din mesaj: **Info** sau **Eroare**."
+msgstr "Information messages and error messages can look the same. Read the first word of the message: **Info** or **Error**."
+
+msgid "Comenzile confirmate sau anulate"
+msgstr "Confirmed or cancelled orders"
+
+msgid "Scanarea funcționează doar în stările **Ofertă** și **Ofertă trimisă**. Pe o comandă confirmată sau anulată, Odoo afișează „Starea comenzii nu permite scanarea”."
+msgstr "Scanning works only in the **Quotation** and **Quotation Sent** states. On a confirmed or cancelled order, Odoo shows “Status does not allow scanning”."
+
+msgid "![Comandă de vânzare confirmată, cu mesajul care refuză scanarea](images/scq_09_comanda_confirmata.png)"
+msgstr "![A confirmed sales order, with the message that refuses the scan](images/scq_09_comanda_confirmata.png)"
+
+msgid "Comandă de vânzare confirmată, cu mesajul care refuză scanarea"
+msgstr "A confirmed sales order, with the message that refuses the scan"
+
+msgid "La o comandă confirmată, adăugați produsul manual pe o linie nouă."
+msgstr "On a confirmed order, add the product manually on a new line."
+
+msgid "**Atenție:** anularea unei comenzi afectează livrările și facturile ei. Nu anulați o comandă doar ca să puteți scana."
+msgstr "**Warning:** cancelling an order affects its deliveries and invoices. Do not cancel an order only so that you can scan."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "La scanare nu se întâmplă nimic."
+msgstr "Nothing happens when you scan."
+
+msgid "Apăsați în afara câmpurilor și scanați din nou. Verificați cititorul într-un câmp de text."
+msgstr "Click outside the fields and scan again. Check the scanner in a text field."
+
+msgid "Codul apare scris într-un câmp."
+msgstr "The code appears typed in a field."
+
+msgid "Ștergeți textul din câmp. Apăsați pe o zonă goală și scanați din nou."
+msgstr "Delete the text from the field. Click an empty area and scan again."
+
+msgid "Codul are mai puțin de 3 caractere."
+msgstr "The code has fewer than 3 characters."
+
+msgid "Odoo nu îl preia. Folosiți un cod mai lung."
+msgstr "Odoo does not take it. Use a longer code."
+
+msgid "Codul este al altei companii."
+msgstr "The code belongs to another company."
+
+msgid "Odoo caută doar produsele companiei din ofertă și produsele comune."
+msgstr "Odoo searches only the products of the company of the quotation and the shared products."
+
+msgid "Ați scanat un produs în plus."
+msgstr "You scanned one product too many."
+
+msgid "Corectați cantitatea sau ștergeți linia cu pictograma de coș."
+msgstr "Correct the quantity or delete the line with the trash icon."
+

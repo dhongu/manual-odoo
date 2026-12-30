@@ -1,0 +1,340 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Vânzare de produse făcute la comandă (MTO)"
+msgstr "Selling made-to-order products (MTO)"
+
+msgid "Acest articol descrie vânzarea unui produs pe care îl cumpărați de la furnizor doar după comanda clientului. Când confirmați comanda de vânzare, Odoo creează automat o cerere de ofertă către furnizor."
+msgstr "This article describes the sale of a product that you buy from the vendor only after the customer orders it. When you confirm the sales order, Odoo automatically creates a request for quotation to the vendor."
+
+msgid "Dacă fabricați produsul, Odoo creează o comandă de producție. Diferențele sunt în secțiunea **Dacă fabricați produsul**."
+msgstr "If you manufacture the product, Odoo creates a manufacturing order. The differences are in the section **If you manufacture the product**."
+
+msgid "Fluxul folosește aplicațiile **Vânzări**, **Achiziții**, **Inventar** și **Contabilitate**. Pașii de ofertă, livrare și facturare sunt cei din articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "The flow uses the **Sales**, **Purchase**, **Inventory** and **Accounting** apps. The quotation, delivery and invoicing steps are those in the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de drepturi în **Vânzări**, **Achiziții** și **Inventar**."
+msgstr "You need access rights in **Sales**, **Purchase** and **Inventory**."
+
+msgid "Activați ruta de reaprovizionare la comandă"
+msgstr "Activate the replenish on order route"
+
+msgid "Ruta este dezactivată implicit. Activați ruta o singură dată:"
+msgstr "The route is deactivated by default. Activate the route only once:"
+
+msgid "Deschideți **Inventar → Configurare → Setări**."
+msgstr "Open **Inventory → Configuration → Settings**."
+
+msgid "În secțiunea **Logistică**, bifați **Reaprovizionare la comandă (MTO)**."
+msgstr "In the **Logistics** section, select **Replenish on Order (MTO)**."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Setările aplicației Inventar, cu opțiunea Reaprovizionare la comandă (MTO) bifată în secțiunea Logistică](images/vz020_00_setare_reaprovizionare_la_comanda.png)"
+msgstr "![The Inventory app settings, with the Replenish on Order (MTO) option selected in the Logistics section](images/vz020_00_setare_reaprovizionare_la_comanda.png)"
+
+msgid "Setările aplicației Inventar, cu opțiunea Reaprovizionare la comandă (MTO) bifată în secțiunea Logistică"
+msgstr "The Inventory app settings, with the Replenish on Order (MTO) option selected in the Logistics section"
+
+msgid "Pregătiți produsul"
+msgstr "Prepare the product"
+
+msgid "Produsul are tipul **Bunuri** și opțiunea **Urmărește stocul** bifată."
+msgstr "The product has the type **Goods** and the **Track Inventory** option selected."
+
+msgid "Produsul are bifate opțiunile **Vânzări** și **Achiziții**, sub nume."
+msgstr "The product has the **Sales** and **Purchase** options selected, below the name."
+
+msgid "Deschideți pagina **Inventar** din fișa produsului. La **Rute**, bifați **Reaprovizionare la comandă (MTO)**."
+msgstr "Open the **Inventory** tab of the product form. Under **Routes**, select **Replenish on Order (MTO)**."
+
+msgid "![Pagina Inventar a produsului, cu ruta Reaprovizionare la comandă (MTO) bifată](images/vz020_02_rute_produs.png)"
+msgstr "![The Inventory tab of the product, with the Replenish on Order (MTO) route selected](images/vz020_02_rute_produs.png)"
+
+msgid "Pagina Inventar a produsului, cu ruta Reaprovizionare la comandă (MTO) bifată"
+msgstr "The Inventory tab of the product, with the Replenish on Order (MTO) route selected"
+
+msgid "Deschideți pagina **Achiziții** din fișa produsului."
+msgstr "Open the **Purchase** tab of the product form."
+
+msgid "Adăugați o linie cu furnizorul și completați **Preț unitar**."
+msgstr "Add a line with the vendor and fill in **Unit Price**."
+
+msgid "![Pagina Achiziții a produsului, cu furnizorul, prețul și termenul de livrare](images/vz020_02_furnizor_produs.png)"
+msgstr "![The Purchase tab of the product, with the vendor, the price and the lead time](images/vz020_02_furnizor_produs.png)"
+
+msgid "Pagina Achiziții a produsului, cu furnizorul, prețul și termenul de livrare"
+msgstr "The Purchase tab of the product, with the vendor, the price and the lead time"
+
+msgid "Nu aveți de bifat o rută de cumpărare pe produs. Odoo folosește cumpărarea deoarece produsul are un furnizor."
+msgstr "You do not need to select a buy route on the product. Odoo uses purchasing because the product has a vendor."
+
+msgid "1. Creați oferta"
+msgstr "1\\. Create the quotation"
+
+msgid "Deschideți aplicația **Vânzări** și apăsați **Nou(ă)**."
+msgstr "Open the **Sales** app and click **New**."
+
+msgid "Selectați clientul în câmpul **Client**."
+msgstr "Select the customer in the **Customer** field."
+
+msgid "![Oferta nouă, cu clientul selectat și fără linii](images/vz020_01_creare_comanda_de_vanzare.png)"
+msgstr "![New quotation, with the customer selected and no lines](images/vz020_01_creare_comanda_de_vanzare.png)"
+
+msgid "Oferta nouă, cu clientul selectat și fără linii"
+msgstr "New quotation, with the customer selected and no lines"
+
+msgid "2. Adăugați produsul"
+msgstr "2\\. Add the product"
+
+msgid "În pagina **Linii comandă**, apăsați **Adaugă linie**."
+msgstr "On the **Order Lines** tab, click **Add Line**."
+
+msgid "Scrieți codul sau numele produsului în coloana **Descriere** și selectați produsul."
+msgstr "Type the code or the name of the product in the **Description** column and select the product."
+
+msgid "Completați coloana **Cantitate**."
+msgstr "Fill in the **Quantity** column."
+
+msgid "![Oferta cu o linie pentru produsul făcut la comandă, în cantitate de 3 bucăți](images/vz020_02_adaugare_produs_mto.png)"
+msgstr "![Quotation with one line for the made-to-order product, with a quantity of 3 units](images/vz020_02_adaugare_produs_mto.png)"
+
+msgid "Oferta cu o linie pentru produsul făcut la comandă, în cantitate de 3 bucăți"
+msgstr "Quotation with one line for the made-to-order product, with a quantity of 3 units"
+
+msgid "Pentru a trimite oferta clientului, apăsați **Trimite**."
+msgstr "To send the quotation to the customer, click **Send**."
+
+msgid "3. Confirmați comanda"
+msgstr "3\\. Confirm the order"
+
+msgid "Apăsați **Confirmă** după ce clientul acceptă oferta."
+msgstr "Click **Confirm** after the customer accepts the quotation."
+
+msgid "Oferta trece în starea **Comandă de vânzare**. În partea de sus apar două butoane:"
+msgstr "The quotation changes to the **Sales Order** state. Two buttons appear at the top:"
+
+msgid "**Livrare**: livrarea către client, care așteaptă marfa de la furnizor;"
+msgstr "**Delivery**: the delivery to the customer, which waits for the goods from the vendor;"
+
+msgid "**Achiziții**: cererea de ofertă creată pentru această comandă."
+msgstr "**Purchase**: the request for quotation created for this order."
+
+msgid "![Comanda de vânzare confirmată, cu butoanele Livrare și Achiziții](images/vz020_03_confirmare_comanda_de_vanzare.png)"
+msgstr "![Confirmed sales order, with the Delivery and Purchase buttons](images/vz020_03_confirmare_comanda_de_vanzare.png)"
+
+msgid "Comanda de vânzare confirmată, cu butoanele Livrare și Achiziții"
+msgstr "Confirmed sales order, with the Delivery and Purchase buttons"
+
+msgid "4. Confirmați achiziția"
+msgstr "4\\. Confirm the purchase"
+
+msgid "Pe comanda de vânzare, apăsați butonul **Achiziții**. Odoo deschide cererea de ofertă."
+msgstr "On the sales order, click the **Purchase** button. Odoo opens the request for quotation."
+
+msgid "Verificați furnizorul, cantitatea și prețul. Odoo le completează din comandă și din fișa produsului."
+msgstr "Check the vendor, the quantity and the price. Odoo fills them in from the order and from the product form."
+
+msgid "Butonul **Vânzare** din partea de sus vă duce la comanda de vânzare de la care a pornit cererea."
+msgstr "The **Sale** button at the top takes you to the sales order that the request comes from."
+
+msgid "![Cererea de ofertă creată automat, cu furnizorul, produsul și butonul Vânzare](images/vz020_04_achizitie_generata.png)"
+msgstr "![The request for quotation created automatically, with the vendor, the product and the Sale button](images/vz020_04_achizitie_generata.png)"
+
+msgid "Cererea de ofertă creată automat, cu furnizorul, produsul și butonul Vânzare"
+msgstr "The request for quotation created automatically, with the vendor, the product and the Sale button"
+
+msgid "Pentru a trimite cererea furnizorului, apăsați **Trimiteți CdO**. Pasul este opțional."
+msgstr "To send the request to the vendor, click **Send RFQ**. This step is optional."
+
+msgid "Apăsați **Confirmă comanda**."
+msgstr "Click **Confirm Order**."
+
+msgid "Documentul trece în starea **Comandă de achiziție**. Odoo creează recepția și afișează butonul **Recepție**."
+msgstr "The document changes to the **Purchase Order** state. Odoo creates the receipt and shows the **Receipt** button."
+
+msgid "![Comanda de achiziție confirmată, cu butoanele Recepție și Vânzare](images/vz020_04_achizitie_confirmata.png)"
+msgstr "![Confirmed purchase order, with the Receipt and Sale buttons](images/vz020_04_achizitie_confirmata.png)"
+
+msgid "Comanda de achiziție confirmată, cu butoanele Recepție și Vânzare"
+msgstr "Confirmed purchase order, with the Receipt and Sale buttons"
+
+msgid "5. Recepționați marfa"
+msgstr "5\\. Receive the goods"
+
+msgid "Faceți acest pas după ce marfa ajunge în depozit."
+msgstr "Do this step after the goods arrive in the warehouse."
+
+msgid "Pe comanda de achiziție, apăsați **Primire**. Odoo deschide recepția."
+msgstr "On the purchase order, click **Receive**. Odoo opens the receipt."
+
+msgid "Verificați coloana **Cantitate**."
+msgstr "Check the **Quantity** column."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "![Recepția de la furnizor, în starea Pregătit, cu butonul Validează](images/vz020_04_realizare_aprovizionare.png)"
+msgstr "![The receipt from the vendor, in the Ready state, with the Validate button](images/vz020_04_realizare_aprovizionare.png)"
+
+msgid "Recepția de la furnizor, în starea Pregătit, cu butonul Validează"
+msgstr "The receipt from the vendor, in the Ready state, with the Validate button"
+
+msgid "Recepția trece în starea **Efectuat**. Livrarea către client trece în starea **Pregătit**."
+msgstr "The receipt changes to the **Done** state. The delivery to the customer changes to the **Ready** state."
+
+msgid "6. Livrați către client"
+msgstr "6\\. Deliver to the customer"
+
+msgid "Reveniți la comanda de vânzare și apăsați butonul **Livrare**."
+msgstr "Go back to the sales order and click the **Delivery** button."
+
+msgid "Verificați cantitățile și apăsați **Validează**."
+msgstr "Check the quantities and click **Validate**."
+
+msgid "![Livrarea către client, în starea Pregătit, după recepția mărfii](images/vz020_05_livrare_catre_client.png)"
+msgstr "![The delivery to the customer, in the Ready state, after the goods are received](images/vz020_05_livrare_catre_client.png)"
+
+msgid "Livrarea către client, în starea Pregătit, după recepția mărfii"
+msgstr "The delivery to the customer, in the Ready state, after the goods are received"
+
+msgid "Livrarea trece în starea **Efectuat**."
+msgstr "The delivery changes to the **Done** state."
+
+msgid "7. Creați și confirmați factura"
+msgstr "7\\. Create and confirm the invoice"
+
+msgid "Reveniți la comanda de vânzare și apăsați **Crează factura**."
+msgstr "Go back to the sales order and click **Create Invoice**."
+
+msgid "Selectați **Factură normală** și apăsați **Creează ciornă**."
+msgstr "Select **Regular invoice** and click **Create Draft**."
+
+msgid "Verificați factura și apăsați **Confirmă**."
+msgstr "Check the invoice and click **Confirm**."
+
+msgid "![Factura de client confirmată, în starea Postat](images/vz020_06_creare_si_confirmare_factura.png)"
+msgstr "![The confirmed customer invoice, in the Posted state](images/vz020_06_creare_si_confirmare_factura.png)"
+
+msgid "Factura de client confirmată, în starea Postat"
+msgstr "The confirmed customer invoice, in the Posted state"
+
+msgid "Factura trece în starea **Postat**."
+msgstr "The invoice changes to the **Posted** state."
+
+msgid "Dacă fabricați produsul"
+msgstr "If you manufacture the product"
+
+msgid "Această variantă folosește aplicația **Producție**. Înlocuiește furnizorul din pregătirea produsului și pașii 4 și 5."
+msgstr "This variant uses the **Manufacturing** app. It replaces the vendor in the product preparation and steps 4 and 5."
+
+msgid "Pregătiți lista de materiale"
+msgstr "Prepare the bill of materials"
+
+msgid "Pe produs, bifați ruta **Reaprovizionare la comandă (MTO)**, ca mai sus. Produsul nu are nevoie de furnizor."
+msgstr "On the product, select the **Replenish on Order (MTO)** route, as above. The product does not need a vendor."
+
+msgid "Deschideți **Producție → Produse → Liste de materiale** și apăsați **Nou(ă)**."
+msgstr "Open **Manufacturing → Products → Bills of Materials** and click **New**."
+
+msgid "Selectați produsul în câmpul **Produs**."
+msgstr "Select the product in the **Product** field."
+
+msgid "La **Tip LdM**, lăsați **Fabrică acest produs**."
+msgstr "Under **BoM Type**, keep **Manufacture this product**."
+
+msgid "În pagina **Componente**, adăugați materialele și cantitățile, apoi salvați."
+msgstr "On the **Components** tab, add the materials and the quantities, then save."
+
+msgid "![Lista de materiale a mesei, cu trei plăci de lemn în pagina Componente](images/vz020_07_lista_de_materiale.png)"
+msgstr "![The bill of materials of the table, with three wood boards in the Components tab](images/vz020_07_lista_de_materiale.png)"
+
+msgid "Lista de materiale a mesei, cu trei plăci de lemn în pagina Componente"
+msgstr "The bill of materials of the table, with three wood boards in the Components tab"
+
+msgid "Produceți pentru comandă"
+msgstr "Manufacture for the order"
+
+msgid "Confirmați comanda de vânzare. În partea de sus apar butoanele **Livrare** și **Producție**."
+msgstr "Confirm the sales order. The **Delivery** and **Manufacturing** buttons appear at the top."
+
+msgid "Apăsați **Producție**. Odoo deschide comanda de producție, în starea **Confirmat**."
+msgstr "Click **Manufacturing**. Odoo opens the manufacturing order, in the **Confirmed** state."
+
+msgid "Verificați cantitatea și câmpul **Stare componente**."
+msgstr "Check the quantity and the **Component Status** field."
+
+msgid "După ce ați fabricat produsele, apăsați **Produce**."
+msgstr "After you have manufactured the products, click **Produce**."
+
+msgid "![Comanda de producție pentru două mese, cu componentele disponibile și butonul Produce](images/vz020_08_comanda_de_productie.png)"
+msgstr "![Manufacturing order for two tables, with the components available and the Produce button](images/vz020_08_comanda_de_productie.png)"
+
+msgid "Comanda de producție pentru două mese, cu componentele disponibile și butonul Produce"
+msgstr "Manufacturing order for two tables, with the components available and the Produce button"
+
+msgid "Comanda de producție trece în starea **Efectuat**, iar livrarea către client trece în starea **Pregătit**. Continuați cu pasul 6."
+msgstr "The manufacturing order changes to the **Done** state, and the delivery to the customer changes to the **Ready** state. Continue with step 6."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Opțiunea **Reaprovizionare la comandă (MTO)** nu apare la **Rute**."
+msgstr "The **Replenish on Order (MTO)** option does not appear under **Routes**."
+
+msgid "Activați ruta din **Inventar → Configurare → Setări**."
+msgstr "Activate the route in **Inventory → Configuration → Settings**."
+
+msgid "La confirmare apare un mesaj care începe cu „Nu a fost găsită nicio regulă”."
+msgstr "At confirmation, a message appears that begins with “No rule has been found”."
+
+msgid "Adăugați un furnizor în pagina **Achiziții** a produsului sau o listă de materiale, dacă îl fabricați. Apoi confirmați din nou."
+msgstr "Add a vendor on the **Purchase** tab of the product, or a bill of materials if you manufacture it. Then confirm again."
+
+msgid "Produsul are stoc, dar Odoo creează totuși o cerere de ofertă."
+msgstr "The product is in stock, but Odoo still creates a request for quotation."
+
+msgid "Aceasta este regula rutei: Odoo cumpără pentru fiecare comandă, indiferent de stoc."
+msgstr "This is the rule of the route: Odoo buys for each order, regardless of the stock."
+
+msgid "Aveți mai multe comenzi de vânzare pentru același furnizor."
+msgstr "You have several sales orders for the same vendor."
+
+msgid "Odoo creează o cerere separată pentru fiecare comandă, dacă furnizorul are **Grupare RFQ** pe **La comandă**."
+msgstr "Odoo creates a separate request for each order, if the vendor has **Group RFQ** set to **On Order**."
+
+msgid "**Termenul limită al comenzii** apare cu roșu pe cererea de ofertă."
+msgstr "The **Order Deadline** appears in red on the request for quotation."
+
+msgid "Termenul a trecut deja. Verificați cu furnizorul data de sosire și anunțați clientul."
+msgstr "The deadline has already passed. Check the arrival date with the vendor and inform the customer."
+
+msgid "Anulați comanda de vânzare."
+msgstr "You cancel the sales order."
+
+msgid "Cererea de ofertă nu se anulează singură. Odoo adaugă pe ea o activitate de avertizare. Anulați cererea manual."
+msgstr "The request for quotation is not cancelled by itself. Odoo adds a warning activity on it. Cancel the request manually."
+

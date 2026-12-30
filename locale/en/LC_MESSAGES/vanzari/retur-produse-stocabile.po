@@ -1,0 +1,373 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Retur produse stocabile"
+msgstr "Return of storable products"
+
+msgid "Un retur are loc când clientul trimite înapoi produse cumpărate, de exemplu pentru că sunt deteriorate sau defecte. Primiți marfa în stoc și apoi corectați factura printr-o notă de credit."
+msgstr "A return happens when the customer sends back products that they bought, for example because they are damaged or faulty. You receive the goods into stock and then correct the invoice with a credit note."
+
+msgid "Fluxul folosește aplicațiile **Vânzări**, **Inventar** și **Contabilitate**. Dacă firma urmărește motivele retururilor, notați și motivul pe comandă."
+msgstr "The flow uses the **Sales**, **Inventory** and **Accounting** apps. If the company tracks the reasons for returns, also record the reason on the order."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Comanda de vânzare este confirmată, livrarea este în starea **Efectuat**, iar factura este în starea **Postat**."
+msgstr "The sales order is confirmed, the delivery is in the **Done** state, and the invoice is in the **Posted** state."
+
+msgid "Pașii comenzii, ai livrării și ai facturii sunt în articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "The steps for the order, the delivery and the invoice are in the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "Produsul din exemplu are **Politica de facturare** pe **Cantități livrate**."
+msgstr "The product in the example has the **Invoicing Policy** set to **Delivered quantities**."
+
+msgid "Pentru motivul returului, firma are funcția de motive de retur instalată în Odoo."
+msgstr "For the return reason, the company has the return reasons function installed in Odoo."
+
+msgid "În exemplu, clientul a primit 5 rafturi și returnează 2."
+msgstr "In the example, the customer received 5 shelves and returns 2."
+
+msgid "1. Deschideți aplicația Vânzări"
+msgstr "1\\. Open the Sales app"
+
+msgid "Deschideți aplicația **Vânzări**."
+msgstr "Open the **Sales** app."
+
+msgid "![Lista de oferte din aplicația Vânzări](images/vz004_01_accesare_modul_vanzari.png)"
+msgstr "![The list of quotations in the Sales app](images/vz004_01_accesare_modul_vanzari.png)"
+
+msgid "Lista de oferte din aplicația Vânzări"
+msgstr "The list of quotations in the Sales app"
+
+msgid "2. Găsiți comanda de vânzare"
+msgstr "2\\. Find the sales order"
+
+msgid "Deschideți **Comenzi → Comenzi**."
+msgstr "Open **Orders → Orders**."
+
+msgid "Căutați comanda după numărul ei sau după client."
+msgstr "Search for the order by its number or by customer."
+
+msgid "Deschideți comanda."
+msgstr "Open the order."
+
+msgid "![Lista de comenzi filtrată după numărul comenzii](images/vz004_02_identificare_si_accesare_comanda_de_vanzare.png)"
+msgstr "![The list of orders filtered by the order number](images/vz004_02_identificare_si_accesare_comanda_de_vanzare.png)"
+
+msgid "Lista de comenzi filtrată după numărul comenzii"
+msgstr "The list of orders filtered by the order number"
+
+msgid "3. Deschideți livrarea"
+msgstr "3\\. Open the delivery"
+
+msgid "Apăsați butonul **Livrare** din partea de sus a comenzii."
+msgstr "Click the **Delivery** button at the top of the order."
+
+msgid "![Comanda confirmată, livrată și facturată, cu butonul Livrare](images/vz004_03_accesare_livrare.png)"
+msgstr "![The confirmed, delivered and invoiced order, with the Delivery button](images/vz004_03_accesare_livrare.png)"
+
+msgid "Comanda confirmată, livrată și facturată, cu butonul Livrare"
+msgstr "The confirmed, delivered and invoiced order, with the Delivery button"
+
+msgid "Odoo deschide livrarea în starea **Efectuat**."
+msgstr "Odoo opens the delivery in the **Done** state."
+
+msgid "4. Porniți returul"
+msgstr "4\\. Start the return"
+
+msgid "Apăsați **Retur** pe livrare."
+msgstr "Click **Return** on the delivery."
+
+msgid "![Livrarea validată, cu butonul Retur](images/vz004_04_accesare_buton_retur.png)"
+msgstr "![The validated delivery, with the Return button](images/vz004_04_accesare_buton_retur.png)"
+
+msgid "Livrarea validată, cu butonul Retur"
+msgstr "The validated delivery, with the Return button"
+
+msgid "Odoo creează direct un transfer de retur în starea **Ciornă**. Returul este o recepție, iar **Document sursă** arată livrarea de la care a pornit."
+msgstr "Odoo directly creates a return transfer in the **Draft** state. The return is a receipt, and **Source Document** shows the delivery that it comes from."
+
+msgid "5. Completați cantitățile returnate"
+msgstr "5\\. Fill in the returned quantities"
+
+msgid "În coloana **Necesar**, introduceți cantitatea primită înapoi, pentru fiecare produs."
+msgstr "In the **Demand** column, enter the quantity received back, for each product."
+
+msgid "Ștergeți liniile produselor pe care clientul nu le returnează."
+msgstr "Delete the lines of the products that the customer does not return."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "Pentru a returna tot ce s-a livrat, apăsați **Retur toate**. Pentru a aduce toate cantitățile la zero, apăsați **Golește**."
+msgstr "To return everything that was delivered, click **Return All**. To set all quantities to zero, click **Clear**."
+
+msgid "![Transferul de retur în starea Ciornă, cu cantitatea 2 în coloana Necesar și butoanele Golește și Retur toate](images/vz004_05_actualizare_cantitate_de_retur.png)"
+msgstr "![The return transfer in the Draft state, with quantity 2 in the Demand column and the Clear and Return All buttons](images/vz004_05_actualizare_cantitate_de_retur.png)"
+
+msgid "Transferul de retur în starea Ciornă, cu cantitatea 2 în coloana Necesar și butoanele Golește și Retur toate"
+msgstr "The return transfer in the Draft state, with quantity 2 in the Demand column and the Clear and Return All buttons"
+
+msgid "Dacă folosiți locații de stocare, puteți alege în câmpul **Locația destinație** unde intră marfa."
+msgstr "If you use storage locations, you can select in the **Destination Location** field where the goods go."
+
+msgid "6. Validați returul"
+msgstr "6\\. Validate the return"
+
+msgid "Verificați produsele și cantitățile primite."
+msgstr "Check the products and the quantities received."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "Returul trece în starea **Efectuat**. Odoo adaugă produsele în stoc și scade cantitatea din coloana **Livrat** a comenzii."
+msgstr "The return changes to the **Done** state. Odoo adds the products to stock and decreases the quantity in the **Delivered** column of the order."
+
+msgid "Pentru marfa vândută în anul anterior, anunțați contabilul înainte de închiderea anului."
+msgstr "For goods sold in the previous year, inform the accountant before the year is closed."
+
+msgid "![Returul validat, în starea Efectuat, cu butonul Schimb](images/vz004_06_validare_retur.png)"
+msgstr "![The validated return, in the Done state, with the Exchange button](images/vz004_06_validare_retur.png)"
+
+msgid "Returul validat, în starea Efectuat, cu butonul Schimb"
+msgstr "The validated return, in the Done state, with the Exchange button"
+
+msgid "7. Alegeți motivul returului"
+msgstr "7\\. Select the return reason"
+
+msgid "Acest pas apare numai dacă firma folosește motivele de retur. Motivul nu creează documente și nu schimbă factura."
+msgstr "This step appears only if the company uses return reasons. The reason does not create documents and does not change the invoice."
+
+msgid "Deschideți comanda de vânzare."
+msgstr "Open the sales order."
+
+msgid "În pagina **Alte informații**, grupul **Vânzări**, selectați **Motiv retur**."
+msgstr "On the **Other Info** tab, in the **Sales** group, select **Return Cause**."
+
+msgid "La prima alegere, Odoo reține data în **Data motiv retur**. Dacă schimbați apoi motivul, data rămâne cea de la prima alegere."
+msgstr "The first time you select a reason, Odoo keeps the date in **Return Cause Date**. If you then change the reason, the date stays the one from the first selection."
+
+msgid "![Comanda, pagina Alte informații, cu lista câmpului Motiv retur](images/vz004_12_motiv_retur.png)"
+msgstr "![The order, Other Info tab, with the list of the Return Cause field](images/vz004_12_motiv_retur.png)"
+
+msgid "Comanda, pagina Alte informații, cu lista câmpului Motiv retur"
+msgstr "The order, Other Info tab, with the list of the Return Cause field"
+
+msgid "Lista motivelor este la **Vânzări → Configurare → Cauze de retur**, vizibilă pentru administratorul de vânzări. Acolo puteți adăuga motive, le puteți ordona sau le puteți dezactiva. Un motiv dezactivat rămâne pe comenzile vechi."
+msgstr "The list of reasons is in **Sales → Configuration → Return Causes**, visible to the sales administrator. There you can add reasons, order them or archive them. An archived reason stays on the old orders."
+
+msgid "![Lista Cauze de retur](images/vz004_11_cauze_de_retur.png)"
+msgstr "![The Return Causes list](images/vz004_11_cauze_de_retur.png)"
+
+msgid "Lista Cauze de retur"
+msgstr "The Return Causes list"
+
+msgid "8. Creați nota de credit"
+msgstr "8\\. Create the credit note"
+
+msgid "Apăsați **Crează factura**."
+msgstr "Click **Create Invoice**."
+
+msgid "Selectați **Factură normală**."
+msgstr "Select **Regular invoice**."
+
+msgid "![Fereastra de creare a facturii din comanda cu retur](images/vz004_07_creare_factura_nota_credit_client.png)"
+msgstr "![The invoice creation window from the order with a return](images/vz004_07_creare_factura_nota_credit_client.png)"
+
+msgid "Fereastra de creare a facturii din comanda cu retur"
+msgstr "The invoice creation window from the order with a return"
+
+msgid "Apăsați **Creează ciornă**."
+msgstr "Click **Create Draft**."
+
+msgid "Odoo calculează diferența dintre cantitatea livrată și cea facturată. Rezultatul este o **Notă credit client** în starea **Ciornă**, pentru cantitatea returnată."
+msgstr "Odoo calculates the difference between the delivered quantity and the invoiced quantity. The result is a **Customer Credit Note** in the **Draft** state, for the returned quantity."
+
+msgid "**Varianta din factură.** Puteți porni nota de credit și din factura clientului:"
+msgstr "**The variant from the invoice.** You can also start the credit note from the customer invoice:"
+
+msgid "Deschideți factura și apăsați **Notă credit**."
+msgstr "Open the invoice and click **Credit Note**."
+
+msgid "Completați **Motiv afișat pe nota de credit**, dacă este cazul."
+msgstr "Fill in **Reason displayed on Credit Note**, if applicable."
+
+msgid "Verificați **Jurnal**."
+msgstr "Check the **Journal**."
+
+msgid "În **Dată Inversare**, introduceți data curentă, nu data facturii inițiale."
+msgstr "In **Reversal date**, enter the current date, not the date of the original invoice."
+
+msgid "Apăsați **Inversare**."
+msgstr "Click **Reverse**."
+
+msgid "![Fereastra Notă credit deschisă din factura clientului](images/vz004_10_varianta_nota_credit_din_factura.png)"
+msgstr "![The Credit Note window opened from the customer invoice](images/vz004_10_varianta_nota_credit_din_factura.png)"
+
+msgid "Fereastra Notă credit deschisă din factura clientului"
+msgstr "The Credit Note window opened from the customer invoice"
+
+msgid "Nota de credit preia toate liniile facturii. La un retur parțial, modificați cantitățile în ciornă. Folosiți o singură variantă pentru același retur, ca să nu corectați de două ori."
+msgstr "The credit note takes all the lines of the invoice. For a partial return, change the quantities in the draft. Use only one variant for the same return, so that you do not correct twice."
+
+msgid "9. Confirmați nota de credit"
+msgstr "9\\. Confirm the credit note"
+
+msgid "Nota de credit este o factură cu valori negative. Ea păstrează cota de TVA de pe factura inițială."
+msgstr "The credit note is an invoice with negative values. It keeps the VAT rate of the original invoice."
+
+msgid "**Atenție:** emiteți nota în luna returului, cel târziu până în a 15-a zi a lunii următoare. Transmiteți nota în e-Factura în cel mult 5 zile lucrătoare de la emitere."
+msgstr "**Warning:** in Romania, issue the credit note in the month of the return, no later than the 15th day of the following month. Send the credit note to e-Factura within 5 working days from the date of issue."
+
+msgid "Verificați clientul, liniile, cantitățile și taxele."
+msgstr "Check the customer, the lines, the quantities and the taxes."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Nota de credit trece în starea **Postat** și primește numărul definitiv. Ea apare pe comandă, în butonul **Facturi**."
+msgstr "The credit note changes to the **Posted** state and receives its final number. It appears on the order, in the **Invoices** button."
+
+msgid "![Nota de credit în starea Postat, pentru 2 bucăți](images/vz004_08_confirmare_factura_nota_credit_client.png)"
+msgstr "![The credit note in the Posted state, for 2 units](images/vz004_08_confirmare_factura_nota_credit_client.png)"
+
+msgid "Nota de credit în starea Postat, pentru 2 bucăți"
+msgstr "The credit note in the Posted state, for 2 units"
+
+msgid "Dacă sub total apare **Debit nealocat**, apăsați **Adaugă** lângă factura comenzii, pentru a lega cele două documente."
+msgstr "If **Outstanding debits** appears below the total, click **Add** next to the order invoice, to link the two documents."
+
+msgid "Dacă firma folosește motivele de retur, câmpul **Valoare retur** de pe comandă arată totalul notelor de credit, cu TVA, în moneda firmei."
+msgstr "If the company uses return reasons, the **Return Amount** field on the order shows the total of the credit notes, VAT included, in the company currency."
+
+msgid "Valoarea se calculează o dată pe zi, nu în momentul confirmării."
+msgstr "The amount is calculated once a day, not at the moment of confirmation."
+
+msgid "Calculul include comenzile din ultimele 365 de zile care au motiv de retur."
+msgstr "The calculation includes the orders from the last 365 days that have a return reason."
+
+msgid "Dacă o notă de credit cuprinde mai multe comenzi, fiecare comandă primește doar valoarea liniilor ei."
+msgstr "If a credit note covers several orders, each order gets only the value of its own lines."
+
+msgid "Valoarea este informativă și nu creează documente."
+msgstr "The amount is for information and does not create documents."
+
+msgid "![Comanda, cu Valoare retur și butonul Facturi](images/vz004_13_valoare_retur.png)"
+msgstr "![The order, with Return Amount and the Invoices button](images/vz004_13_valoare_retur.png)"
+
+msgid "Comanda, cu Valoare retur și butonul Facturi"
+msgstr "The order, with Return Amount and the Invoices button"
+
+msgid "10. Verificați nota contabilă"
+msgstr "10\\. Check the journal entry"
+
+msgid "Deschideți pagina **Elemente jurnal** din nota de credit."
+msgstr "Open the **Journal Items** tab of the credit note."
+
+msgid "Verificați liniile împreună cu contabilul."
+msgstr "Check the lines together with the accountant."
+
+msgid "![Pagina Elemente jurnal a notei de credit](images/vz004_09_verificare_note_contabile.png)"
+msgstr "![The Journal Items tab of the credit note](images/vz004_09_verificare_note_contabile.png)"
+
+msgid "Pagina Elemente jurnal a notei de credit"
+msgstr "The Journal Items tab of the credit note"
+
+msgid "11. Urmăriți retururile pe motive"
+msgstr "11\\. Follow returns by reason"
+
+msgid "Acest pas apare numai dacă firma folosește motivele de retur."
+msgstr "This step appears only if the company uses return reasons."
+
+msgid "În lista de comenzi, citiți coloana **Motiv retur**."
+msgstr "In the list of orders, read the **Return Cause** column."
+
+msgid "![Lista de comenzi, cu coloana Motiv retur](images/vz004_14_lista_motiv_retur.png)"
+msgstr "![The list of orders, with the Return Cause column](images/vz004_14_lista_motiv_retur.png)"
+
+msgid "Lista de comenzi, cu coloana Motiv retur"
+msgstr "The list of orders, with the Return Cause column"
+
+msgid "Pentru totaluri pe motive, deschideți **Vânzări → Raportare → Vânzări**."
+msgstr "For totals by reason, open **Sales → Reporting → Sales**."
+
+msgid "Treceți pe vizualizarea pivot și grupați rândurile după **Motiv retur** sau după **Data motiv retur**."
+msgstr "Switch to the pivot view and group the rows by **Return Cause** or by **Return Cause Date**."
+
+msgid "![Analiza vânzărilor, grupată după Motiv retur](images/vz004_15_analiza_motiv_retur.png)"
+msgstr "![The sales analysis, grouped by Return Cause](images/vz004_15_analiza_motiv_retur.png)"
+
+msgid "Analiza vânzărilor, grupată după Motiv retur"
+msgstr "The sales analysis, grouped by Return Cause"
+
+msgid "Coloana **Total** arată valoarea comenzilor, nu valoarea returnată. Meniul **Raportare** este vizibil pentru administratorul de vânzări."
+msgstr "The **Total** column shows the value of the orders, not the returned value. The **Reporting** menu is visible to the sales administrator."
+
+msgid "Pentru reclamații în garanție, cu cerere de retur și urmărirea rezolvării, vedeți articolul [Retururi și garanții (RMA)](retururi-si-garantii/01-retururi-si-garantii-rma.md)."
+msgstr "For warranty claims, with a return request and follow-up of the resolution, see the article [Returns and warranties (RMA)](retururi-si-garantii/01-retururi-si-garantii-rma.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul **Crează factura** nu apare după retur, iar produsul se facturează pe **Cantități comandate**."
+msgstr "The **Create Invoice** button does not appear after the return, and the product is invoiced on **Ordered quantities**."
+
+msgid "Creați nota de credit din factură, cu butonul **Notă credit**."
+msgstr "Create the credit note from the invoice, with the **Credit Note** button."
+
+msgid "Clientul primește alte bucăți în locul celor returnate."
+msgstr "The customer receives other units instead of the returned ones."
+
+msgid "Apăsați **Schimb** pe retur. Odoo creează o nouă livrare cu aceleași produse și cantități."
+msgstr "Click **Exchange** on the return. Odoo creates a new delivery with the same products and quantities."
+
+msgid "Factura este deja încasată."
+msgstr "The invoice is already paid."
+
+msgid "Nota de credit rămâne ca sumă de restituit. Restituiți banii sau, cu acordul clientului, folosiți suma la factura următoare. În numerar puteți restitui cel mult 5.000 lei unei firme și 10.000 lei unei persoane fizice."
+msgstr "The credit note remains as an amount to refund. Refund the money or, with the customer's consent, use the amount for the next invoice. In Romania, you can refund in cash at most 5,000 lei to a company and 10,000 lei to an individual."
+
+msgid "Butonul **Retur** nu apare pe livrare."
+msgstr "The **Return** button does not appear on the delivery."
+
+msgid "Validați întâi livrarea. Pe un retur, Odoo afișează **Schimb** în locul butonului **Retur**."
+msgstr "Validate the delivery first. On a return, Odoo shows **Exchange** instead of the **Return** button."
+
+msgid "**Valoare retur** este 0 după confirmarea notei de credit."
+msgstr "**Return Amount** is 0 after the credit note is confirmed."
+
+msgid "Așteptați calculul zilnic. Verificați că există motivul și că nota de credit este în starea **Postat**."
+msgstr "Wait for the daily calculation. Check that the reason exists and that the credit note is in the **Posted** state."
+
+msgid "**Valoare retur** nu se poate modifica."
+msgstr "**Return Amount** cannot be changed."
+
+msgid "Odoo o calculează singur. Pentru completare manuală, cereți administratorului să schimbe setarea."
+msgstr "Odoo calculates it by itself. To fill it in manually, ask the administrator to change the setting."
+
+msgid "Motivul nu apare în lista de pe comandă."
+msgstr "The reason does not appear in the list on the order."
+
+msgid "Motivul este dezactivat. Reactivați-l în **Cauze de retur**."
+msgstr "The reason is archived. Unarchive it in **Return Causes**."
+

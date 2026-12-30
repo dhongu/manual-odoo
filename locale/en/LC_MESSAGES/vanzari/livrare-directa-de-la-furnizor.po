@@ -1,0 +1,322 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Livrare directă de la furnizor la client"
+msgstr "Dropshipping from the vendor to the customer"
+
+msgid "La livrarea directă, furnizorul trimite marfa direct clientului dumneavoastră. Marfa nu ajunge în depozitul dumneavoastră. Articolul este pentru cei care lucrează în vânzări, achiziții și gestiune."
+msgstr "With dropshipping, the vendor sends the goods directly to your customer. The goods do not arrive in your warehouse. The article is for people who work in sales, purchasing and inventory."
+
+msgid "Confirmați comanda de vânzare, iar Odoo creează cererea de ofertă către furnizor. Dacă marfa trebuie să treacă prin depozit, urmați articolul [Vânzare de produse făcute la comandă (MTO)](vanzare-de-produse-facute-la-comanda-mto.md)."
+msgstr "You confirm the sales order, and Odoo creates the request for quotation to the vendor. If the goods must pass through the warehouse, follow the article [Selling made-to-order products (MTO)](vanzare-de-produse-facute-la-comanda-mto.md)."
+
+msgid "Ce face Odoo standard și ce aveți în plus"
+msgstr "What standard Odoo does and what you have in addition"
+
+msgid "Funcție"
+msgstr "Function"
+
+msgid "De unde vine"
+msgstr "Where it comes from"
+
+msgid "Ruta **Livrare directă**, cererea de ofertă automată și transferul de la furnizor la client."
+msgstr "The **Dropship** route, the automatic request for quotation and the transfer from the vendor to the customer."
+
+msgid "Odoo standard"
+msgstr "Standard Odoo"
+
+msgid "Câmpul **Adresa de livrare** de pe comanda de achiziție."
+msgstr "The **Dropship Address** field on the purchase order."
+
+msgid "Câmpul **Livrare la** pe transferuri și coloana din lista de transferuri."
+msgstr "The **Shipping address** field on transfers and the column in the list of transfers."
+
+msgid "Extensia Terrabit"
+msgstr "Terrabit extension"
+
+msgid "Avertismentul când cumpărați mai scump decât vindeți."
+msgstr "The warning when you buy at a higher price than you sell."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de drepturi în **Vânzări**, **Achiziții** și **Inventar**."
+msgstr "You need access rights in **Sales**, **Purchase** and **Inventory**."
+
+msgid "Activați livrarea directă"
+msgstr "Activate dropshipping"
+
+msgid "Faceți această setare o singură dată:"
+msgstr "Make this setting only once:"
+
+msgid "Deschideți **Inventar → Configurare → Setări**."
+msgstr "Open **Inventory → Configuration → Settings**."
+
+msgid "În secțiunea **Logistică**, bifați **Livrare directă**."
+msgstr "In the **Logistics** section, select **Dropshipping**."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Setările Inventar, cu opțiunea Livrare directă bifată în secțiunea Logistică](images/ldd_05_setare_livrare_directa.png)"
+msgstr "![The Inventory settings, with the Dropshipping option selected in the Logistics section](images/ldd_05_setare_livrare_directa.png)"
+
+msgid "Setările Inventar, cu opțiunea Livrare directă bifată în secțiunea Logistică"
+msgstr "The Inventory settings, with the Dropshipping option selected in the Logistics section"
+
+msgid "Pregătiți produsul"
+msgstr "Prepare the product"
+
+msgid "Produsul are tipul **Bunuri**."
+msgstr "The product has the type **Goods**."
+
+msgid "Produsul are bifate opțiunile **Vânzări** și **Achiziții**, sub nume."
+msgstr "The product has the **Sales** and **Purchase** options selected, below the name."
+
+msgid "În pagina **Inventar** a produsului, la **Rute**, bifați **Livrare directă**."
+msgstr "On the **Inventory** tab of the product, under **Routes**, select **Dropship**."
+
+msgid "În pagina **Achiziții**, adăugați furnizorul și completați **Preț unitar**."
+msgstr "On the **Purchase** tab, add the vendor and fill in **Unit Price**."
+
+msgid "Nu bifați și **Reaprovizionare la comandă (MTO)**. Ruta **Livrare directă** creează singură cererea de ofertă."
+msgstr "Do not also select **Replenish on Order (MTO)**. The **Dropship** route creates the request for quotation by itself."
+
+msgid "![Pagina Inventar a produsului, cu ruta Livrare directă bifată](images/ldd_06_produs_ruta_livrare_directa.png)"
+msgstr "![The Inventory tab of the product, with the Dropship route selected](images/ldd_06_produs_ruta_livrare_directa.png)"
+
+msgid "Pagina Inventar a produsului, cu ruta Livrare directă bifată"
+msgstr "The Inventory tab of the product, with the Dropship route selected"
+
+msgid "Pregătiți adresa de livrare"
+msgstr "Prepare the delivery address"
+
+msgid "Dacă marfa merge la altă adresă decât cea a clientului, adăugați adresa în fișa clientului. Câmpul **Adresă livrare** apare pe comandă doar cu opțiunea **Adresele clientului** activă. Opțiunea se află în setările aplicației de facturare, în secțiunea **Facturi clienți**."
+msgstr "If the goods go to an address other than the customer's address, add the address on the customer form. The **Delivery Address** field appears on the order only with the **Customer Addresses** option active. The option is in the settings of the invoicing app, in the **Customer Invoices** section."
+
+msgid "1. Creați comanda de vânzare"
+msgstr "1\\. Create the sales order"
+
+msgid "Creați oferta ca în articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "Create the quotation as in the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "În câmpul **Adresă livrare**, alegeți adresa unde trebuie să ajungă marfa."
+msgstr "In the **Delivery Address** field, select the address where the goods must arrive."
+
+msgid "Adăugați produsul cu livrare directă."
+msgstr "Add the dropshipped product."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Odoo creează cererea de ofertă către furnizor și afișează butonul **Achiziții**. Butonul **Livrare directă** apare după ce confirmați achiziția."
+msgstr "Odoo creates the request for quotation to the vendor and shows the **Purchase** button. The **Dropship** button appears after you confirm the purchase."
+
+msgid "![Comanda de vânzare cu adresa de livrare și butoanele Livrare directă și Achiziții, după confirmarea achiziției](images/ldd_01_comanda_vanzare_adresa_livrare.png)"
+msgstr "![The sales order with the delivery address and the Dropship and Purchase buttons, after the purchase is confirmed](images/ldd_01_comanda_vanzare_adresa_livrare.png)"
+
+msgid "Comanda de vânzare cu adresa de livrare și butoanele Livrare directă și Achiziții, după confirmarea achiziției"
+msgstr "The sales order with the delivery address and the Dropship and Purchase buttons, after the purchase is confirmed"
+
+msgid "2. Verificați cererea de ofertă și prețul"
+msgstr "2\\. Check the request for quotation and the price"
+
+msgid "Pe comanda de vânzare, apăsați butonul **Achiziții**."
+msgstr "On the sales order, click the **Purchase** button."
+
+msgid "Verificați furnizorul, cantitatea și **Preț unitar**."
+msgstr "Check the vendor, the quantity and the **Unit Price**."
+
+msgid "Verificați **Adresa de livrare**. Odoo o preia din comanda de vânzare."
+msgstr "Check the **Dropship Address**. Odoo takes it from the sales order."
+
+msgid "Câmpul **Livrare la** de pe comanda de achiziție arată tipul de operațiune, **Dropship**. Nu arată adresa clientului."
+msgstr "The **Deliver To** field on the purchase order shows the operation type, **Dropship**. It does not show the customer's address."
+
+msgid "Dacă prețul de achiziție depășește prețul de vânzare, sub butoane apare un chenar galben. Comparația se face fără TVA, pentru fiecare linie. Textul chenarului începe cu „Următoarele produse au prețul de achiziție mai mare decât prețul de vânzare”."
+msgstr "If the purchase price is higher than the sale price, a yellow box appears below the buttons. The comparison is made without VAT, for each line. The text of the box begins with “The following products have a purchase price higher than the sale price”."
+
+msgid "Pe fiecare rând vedeți produsul, apoi:"
+msgstr "On each row you see the product, then:"
+
+msgid "**Achiziție**: prețul de achiziție;"
+msgstr "**Purchase**: the purchase price;"
+
+msgid "**Vânzare**: prețul de vânzare;"
+msgstr "**Sale**: the sale price;"
+
+msgid "**Diferență**: diferența dintre ele."
+msgstr "**Diff**: the difference between them."
+
+msgid "![Comanda de achiziție cu chenarul galben de avertizare și prețul unitar mai mare decât cel de vânzare](images/ldd_02_avertisment_pret_achizitie.png)"
+msgstr "![The purchase order with the yellow warning box and the unit price higher than the sale price](images/ldd_02_avertisment_pret_achizitie.png)"
+
+msgid "Comanda de achiziție cu chenarul galben de avertizare și prețul unitar mai mare decât cel de vânzare"
+msgstr "The purchase order with the yellow warning box and the unit price higher than the sale price"
+
+msgid "Verificați dacă diferența este reală. Negociați prețul cu furnizorul sau stabiliți alt preț de vânzare cu responsabilul de vânzări. Avertismentul nu blochează confirmarea. El dispare când prețul de achiziție nu mai depășește prețul de vânzare."
+msgstr "Check whether the difference is real. Negotiate the price with the vendor or set another sale price with the sales manager. The warning does not block the confirmation. It disappears when the purchase price is no longer higher than the sale price."
+
+msgid "3. Confirmați achiziția"
+msgstr "3\\. Confirm the purchase"
+
+msgid "Pentru a trimite cererea furnizorului, apăsați **Trimiteți CdO**. Pasul este opțional."
+msgstr "To send the request to the vendor, click **Send RFQ**. This step is optional."
+
+msgid "Apăsați **Confirmă comanda**."
+msgstr "Click **Confirm Order**."
+
+msgid "Odoo creează transferul de livrare directă și afișează butonul **Livrare directă**."
+msgstr "Odoo creates the dropship transfer and shows the **Dropship** button."
+
+msgid "4. Verificați unde ajunge marfa"
+msgstr "4\\. Check where the goods arrive"
+
+msgid "Pe comanda de achiziție, apăsați butonul **Livrare directă**."
+msgstr "On the purchase order, click the **Dropship** button."
+
+msgid "În câmpul **Contact** apare furnizorul. În câmpul **Livrare la** apare adresa de livrare din comanda de vânzare."
+msgstr "The **Contact** field shows the vendor. The **Shipping address** field shows the delivery address from the sales order."
+
+msgid "![Transferul de livrare directă în starea Pregătit, cu furnizorul în Contact și clientul în Livrare la](images/ldd_03_transfer_livrare_la.png)"
+msgstr "![The dropship transfer in the Ready state, with the vendor in Contact and the customer in Shipping address](images/ldd_03_transfer_livrare_la.png)"
+
+msgid "Transferul de livrare directă în starea Pregătit, cu furnizorul în Contact și clientul în Livrare la"
+msgstr "The dropship transfer in the Ready state, with the vendor in Contact and the customer in Shipping address"
+
+msgid "Pentru mai multe livrări, deschideți **Inventar → Operații → Transferuri → Livrări directe**. Coloana **Livrare la** arată destinația fiecărui transfer."
+msgstr "For several deliveries, open **Inventory → Operations → Transfers → Dropships**. The **Shipping address** column shows the destination of each transfer."
+
+msgid "![Lista Livrări directe cu coloana Livrare la](images/ldd_04_lista_transferuri_livrare_la.png)"
+msgstr "![The Dropships list with the Shipping address column](images/ldd_04_lista_transferuri_livrare_la.png)"
+
+msgid "Lista Livrări directe cu coloana Livrare la"
+msgstr "The Dropships list with the Shipping address column"
+
+msgid "5. Validați livrarea"
+msgstr "5\\. Validate the delivery"
+
+msgid "Faceți acest pas după ce furnizorul confirmă că a livrat marfa."
+msgstr "Do this step after the vendor confirms that they delivered the goods."
+
+msgid "Deschideți transferul."
+msgstr "Open the transfer."
+
+msgid "Verificați coloana **Cantitate**."
+msgstr "Check the **Quantity** column."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "Marfa circulă cu avizul sau factura furnizorului. Cumpărătorul este firma dumneavoastră, iar locul livrării este adresa clientului. Cereți furnizorului să nu lase prețul de achiziție la client."
+msgstr "In Romania, the goods travel with the vendor's delivery note (aviz) or invoice. Your company is the buyer, and the place of delivery is the customer's address. Ask the vendor not to leave the purchase price with the customer."
+
+msgid "Confirmați cu contabilul dacă transportul se declară în RO e-Transport și cine face declarația."
+msgstr "Confirm with the accountant whether the transport is declared in RO e-Transport and who makes the declaration."
+
+msgid "Transferul trece în starea **Efectuat**. Cantitatea apare ca livrată pe comanda de vânzare și ca primită pe comanda de achiziție."
+msgstr "The transfer changes to the **Done** state. The quantity appears as delivered on the sales order and as received on the purchase order."
+
+msgid "![Comanda de vânzare după validarea livrării directe, cu coloana Livrat completată](images/ldd_07_comanda_livrat.png)"
+msgstr "![The sales order after the dropship is validated, with the Delivered column filled in](images/ldd_07_comanda_livrat.png)"
+
+msgid "Comanda de vânzare după validarea livrării directe, cu coloana Livrat completată"
+msgstr "The sales order after the dropship is validated, with the Delivered column filled in"
+
+msgid "6. Înregistrați facturile"
+msgstr "6\\. Record the invoices"
+
+msgid "Pe comanda de vânzare, apăsați **Crează factura** și continuați ca la livrarea integrală."
+msgstr "On the sales order, click **Create Invoice** and continue as for a full delivery."
+
+msgid "Pe comanda de achiziție, apăsați **Încarcă factură** pentru factura furnizorului."
+msgstr "On the purchase order, click **Upload Bill** for the vendor's invoice."
+
+msgid "Înregistrați ambele facturi în luna livrării. Dacă factura furnizorului nu a sosit până la sfârșitul lunii, anunțați contabilul."
+msgstr "Record both invoices in the month of delivery. If the vendor's invoice has not arrived by the end of the month, inform the accountant."
+
+msgid "**Atenție:** dacă furnizorul sau clientul este din afara României, întrebați contabilul despre TVA înainte de facturare."
+msgstr "**Warning:** if the vendor or the customer is outside Romania, ask the accountant about VAT before invoicing."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Produsul nu are un furnizor valabil."
+msgstr "The product has no valid vendor."
+
+msgid "Comanda se confirmă, dar Odoo nu creează cererea de ofertă. În istoricul comenzii apare „Niciun furnizor nu a fost găsit pentru reaprovizionare”. Completați furnizorul pe produs. Apoi, pe comandă, apăsați **Anulează**, **Transformă în ofertă** și **Confirmă**. Faceți așa doar dacă nimic din comandă nu este încă livrat sau comandat la furnizor."
+msgstr "The order is confirmed, but Odoo does not create the request for quotation. The order history shows “No supplier has been found to replenish”. Fill in the vendor on the product. Then, on the order, click **Cancel**, **Set to Quotation** and **Confirm**. Do this only if nothing in the order has been delivered or ordered from the vendor yet."
+
+msgid "Aveți stoc, dar Odoo creează totuși o cerere de ofertă."
+msgstr "You have stock, but Odoo still creates a request for quotation."
+
+msgid "Aceasta este regula rutei: marfa vine de la furnizor, indiferent de stoc."
+msgstr "This is the rule of the route: the goods come from the vendor, regardless of the stock."
+
+msgid "Aveți mai multe comenzi pentru același furnizor."
+msgstr "You have several orders for the same vendor."
+
+msgid "Odoo creează o cerere de ofertă separată pentru fiecare comandă de vânzare."
+msgstr "Odoo creates a separate request for quotation for each sales order."
+
+msgid "Vreți livrare directă doar pentru o comandă."
+msgstr "You want dropshipping for one order only."
+
+msgid "Activați **Trasee în mai mulți pași** în setările aplicației Inventar. Alegeți **Livrare directă** în coloana **Rute** a liniei, înainte de confirmare."
+msgstr "Activate **Multi-Step Routes** in the Inventory app settings. Select **Dropship** in the **Routes** column of the line, before confirmation."
+
+msgid "Avertismentul apare, deși vânzarea nu este în pierdere."
+msgstr "The warning appears, although the sale does not make a loss."
+
+msgid "Comparația nu ține cont de unitatea de măsură, monedă și reducere. Verificați manual marja."
+msgstr "The comparison does not take the unit of measure, the currency and the discount into account. Check the margin manually."
+
+msgid "Avertismentul nu apare."
+msgstr "The warning does not appear."
+
+msgid "El apare doar pe cererile create din comenzi de vânzare, nu pe cele create manual."
+msgstr "It appears only on requests created from sales orders, not on those created manually."
+
+msgid "Clientul returnează marfa."
+msgstr "The customer returns the goods."
+
+msgid "Deschideți transferul validat și apăsați **Retur**. Completați cantitățile în coloana **Necesar** și apăsați **Validează**. După validarea returului, cantitatea livrată și cea primită scad. Emiteți nota de credit către client și cereți furnizorului factura de retur."
+msgstr "Open the validated transfer and click **Return**. Fill in the quantities in the **Demand** column and click **Validate**. After the return is validated, the delivered quantity and the received quantity decrease. Issue the credit note to the customer and ask the vendor for the return invoice."
+
+msgid "Anulați comanda de vânzare după confirmarea achiziției."
+msgstr "You cancel the sales order after the purchase is confirmed."
+
+msgid "Transferul de livrare directă nevalidat se anulează. Comanda de achiziție rămâne, cu o activitate de avertizare. Anunțați furnizorul și anulați-o manual."
+msgstr "The dropship transfer that is not validated is cancelled. The purchase order remains, with a warning activity. Inform the vendor and cancel it manually."
+
+msgid "Anulați comanda de vânzare înainte de confirmarea achiziției."
+msgstr "You cancel the sales order before the purchase is confirmed."
+
+msgid "Odoo nu vă avertizează pe cererea de ofertă. Anulați și cererea, manual."
+msgstr "Odoo does not warn you on the request for quotation. Cancel the request too, manually."
+
+msgid "Apare **Eroare acces** când deschideți comanda de achiziție."
+msgstr "**Access Error** appears when you open the purchase order."
+
+msgid "Cereți administratorului și drepturi de vânzări sau de inventar."
+msgstr "Ask the administrator for sales or inventory access rights as well."
+

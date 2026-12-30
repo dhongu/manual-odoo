@@ -1,0 +1,328 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Comandă de vânzare în valută"
+msgstr "Sales order in a foreign currency"
+
+msgid "Acest articol este pentru firmele care negociază prețurile în valută, de exemplu în euro, dar facturează în lei."
+msgstr "This article is for companies that negotiate prices in a foreign currency, for example in euros, but invoice in lei."
+
+msgid "Fără modulul Terrabit, factura preia moneda comenzii. Cu modulul, factura primește moneda jurnalului ales pe comandă. Dacă nu există o astfel de monedă, factura este în lei. Odoo convertește prețurile din comandă în moneda facturii."
+msgstr "Without the Terrabit module, the invoice takes the currency of the order. With the module, the invoice gets the currency of the journal selected on the order. If there is no such currency, the invoice is in lei. Odoo converts the order prices into the invoice currency."
+
+msgid "**Atenție:** regula se aplică tuturor facturilor create din comenzile de vânzare."
+msgstr "**Warning:** the rule applies to all invoices created from sales orders."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți modulul Terrabit pentru moneda facturii instalat."
+msgstr "The Terrabit module for the invoice currency is installed."
+
+msgid "Valuta este activă și are cursuri. Le găsiți în **Contabilitate → Configurare → Valute**, în pagina **Tarife** a valutei."
+msgstr "The foreign currency is active and has rates. You find them in **Accounting → Configuration → Currencies**, on the **Rates** tab of the currency."
+
+msgid "Un curs se aplică din ziua următoare datei lui. Cursul publicat de BNR astăzi se introduce cu data de astăzi."
+msgstr "A rate applies from the day after its date. Enter the rate published today by BNR (the National Bank of Romania) with today's date."
+
+msgid "Există o listă de prețuri în valută. Vedeți articolul [Configurare liste de preț](configurare-liste-de-pret.md)."
+msgstr "There is a pricelist in the foreign currency. See the article [Pricelist configuration](configurare-liste-de-pret.md)."
+
+msgid "Aveți dreptul de a crea facturi."
+msgstr "You have the right to create invoices."
+
+msgid "Pentru avansuri, câmpul **Cont plată în avans** este completat în **Contabilitate → Configurare → Setări**. Cereți contul de la contabil."
+msgstr "For down payments, the **Downpayment Account** field is filled in under **Accounting → Configuration → Settings**. Ask the accountant for the account."
+
+msgid "**Atenție:** la importul automat de la BNR, Odoo înregistrează cursul cu data zilei următoare publicării. Îl aplică deci cu o zi mai târziu decât la introducerea manuală. Verificați **Curs client** pe fiecare factură. Dacă diferă de cursul cerut, scrieți cursul corect."
+msgstr "**Warning:** with the automatic import from BNR, Odoo records the rate with the date of the day after publication. It therefore applies the rate one day later than with manual entry. Check the **Customer Rate** on each invoice. If it differs from the required rate, enter the correct rate."
+
+msgid "1. Creați comanda în valută"
+msgstr "1\\. Create the order in the foreign currency"
+
+msgid "Deschideți **Vânzări → Comenzi → Oferte** și apăsați **Nou(ă)**."
+msgstr "Open **Sales → Orders → Quotations** and click **New**."
+
+msgid "Selectați clientul în câmpul **Client**."
+msgstr "Select the customer in the **Customer** field."
+
+msgid "Selectați lista de prețuri în valută în câmpul **Listă de prețuri**."
+msgstr "Select the foreign currency pricelist in the **Pricelist** field."
+
+msgid "Adăugați produsele și verificați prețurile. Prețurile sunt în valuta listei."
+msgstr "Add the products and check the prices. The prices are in the currency of the pricelist."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Comanda rămâne în valută."
+msgstr "The order stays in the foreign currency."
+
+msgid "![Comandă confirmată, cu lista de prețuri în euro](images/cvv_01_comanda_eur.png)"
+msgstr "![Confirmed order, with the pricelist in euros](images/cvv_01_comanda_eur.png)"
+
+msgid "Comandă confirmată, cu lista de prețuri în euro"
+msgstr "Confirmed order, with the pricelist in euros"
+
+msgid "2. Creați factura"
+msgstr "2\\. Create the invoice"
+
+msgid "Dacă produsul se facturează după cantitățile livrate, validați întâi livrarea. Vedeți articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "If the product is invoiced on delivered quantities, validate the delivery first. See the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "Pe comanda confirmată, apăsați **Crează factura**."
+msgstr "On the confirmed order, click **Create Invoice**."
+
+msgid "Selectați **Factură normală**, apoi apăsați **Creează ciornă**."
+msgstr "Select **Regular invoice**, then click **Create Draft**."
+
+msgid "![Fereastra de creare a facturii](images/cvv_02_creare_factura.png)"
+msgstr "![The invoice creation window](images/cvv_02_creare_factura.png)"
+
+msgid "Fereastra de creare a facturii"
+msgstr "The invoice creation window"
+
+msgid "Verificați câmpul **Moneda** de pe factură."
+msgstr "Check the **Currency** field on the invoice."
+
+msgid "Verificați câmpul **Curs client**. El arată câți lei valorează o unitate de valută."
+msgstr "Check the **Customer Rate** field. It shows how many lei one unit of the foreign currency is worth."
+
+msgid "Verificați coloana **Preț** de pe fiecare linie."
+msgstr "Check the **Price** column on each line."
+
+msgid "Verificați banda **Total în moneda comenzii**, deasupra facturii. Ea arată și **Bază** și **TVA** în valută."
+msgstr "Check the **Total in the currency of the sales order** bar, above the invoice. It also shows the **Untaxed amount** and the **Tax** in the foreign currency."
+
+msgid "Pentru prețul fiecărei linii în valută, afișați coloana opțională **Preț în moneda comenzii**."
+msgstr "To see the price of each line in the foreign currency, show the optional column **Price in Order Currency**."
+
+msgid "![Factura ciornă în lei, cu Curs client și prețul convertit](images/cvv_03_factura_lei.png)"
+msgstr "![Draft invoice in lei, with the Customer Rate and the converted price](images/cvv_03_factura_lei.png)"
+
+msgid "Factura ciornă în lei, cu Curs client și prețul convertit"
+msgstr "Draft invoice in lei, with the Customer Rate and the converted price"
+
+msgid "Odoo folosește cursul valabil la data facturii, adică ultimul curs cu o dată anterioară. Dacă toată marfa a fost livrată într-o singură zi, înainte de factură, folosește cursul valabil în ziua livrării. La livrări în zile diferite, verificați cursul fiecărei livrări."
+msgstr "Odoo uses the rate valid on the invoice date, that is, the latest rate with an earlier date. If all the goods were delivered on a single day, before the invoice, it uses the rate valid on the delivery day. For deliveries on different days, check the rate of each delivery."
+
+msgid "La o livrare parțială, verificați **Curs client**. Sau facturați separat cantitatea livrată."
+msgstr "For a partial delivery, check the **Customer Rate**. Or invoice the delivered quantity separately."
+
+msgid "**Atenție:** comparați cursul folosit cu ultimul curs comunicat de BNR înainte de ziua livrării. Dacă factura este emisă înainte de livrare, comparați cu ultimul curs dinaintea datei facturii."
+msgstr "**Warning:** compare the rate used with the latest rate communicated by BNR before the delivery day. If the invoice is issued before delivery, compare with the latest rate before the invoice date."
+
+msgid "3. Completați data facturii"
+msgstr "3\\. Fill in the invoice date"
+
+msgid "Completați câmpul **Data facturii**."
+msgstr "Fill in the **Invoice Date** field."
+
+msgid "Verificați **Curs client** și prețurile."
+msgstr "Check the **Customer Rate** and the prices."
+
+msgid "Salvați factura. Banda cu totalurile în valută se actualizează după salvare."
+msgstr "Save the invoice. The bar with the totals in the foreign currency is updated after you save."
+
+msgid "Când modificați **Data facturii**, Odoo recalculează cursul și prețurile. Recalcularea pornește din prețul din comandă și ține cont de unitatea de măsură a liniei."
+msgstr "When you change the **Invoice Date**, Odoo recalculates the rate and the prices. The recalculation starts from the order price and takes the unit of measure of the line into account."
+
+msgid "![Factura cu data schimbată și prețul recalculat](images/cvv_04_data_facturii.png)"
+msgstr "![Invoice with the changed date and the recalculated price](images/cvv_04_data_facturii.png)"
+
+msgid "Factura cu data schimbată și prețul recalculat"
+msgstr "Invoice with the changed date and the recalculated price"
+
+msgid "După salvare poate apărea mesajul **Data la care devine exigibilă taxa s-a schimbat**, deși prețurile sunt deja recalculate. Verificați prețurile. Dacă aveți un curs convenit, nu apăsați **Convertește din nou la cursul curent**."
+msgstr "After you save, the message **The date the tax becomes due changed since the prices were converted** can appear, although the prices are already recalculated. Check the prices. If you have an agreed rate, do not click **Convert again at the current rate**."
+
+msgid "**Atenție:** la schimbarea datei se pierd prețurile modificate manual pe liniile venite din comandă. Completați întâi data, apoi modificați prețurile."
+msgstr "**Warning:** when you change the date, you lose the prices changed manually on the lines that come from the order. Fill in the date first, then change the prices."
+
+msgid "Liniile adăugate manual pe factură nu sunt recalculate de modul."
+msgstr "The module does not recalculate the lines added manually on the invoice."
+
+msgid "4. Introduceți cursul convenit cu clientul"
+msgstr "4\\. Enter the rate agreed with the customer"
+
+msgid "Faceți acest pas numai dacă prin contract se aplică alt curs. Întrebați contabilul dacă acest curs se poate folosi și pentru TVA."
+msgstr "Do this step only if the contract sets another rate. Ask the accountant whether this rate can also be used for VAT."
+
+msgid "Stabiliți întâi **Data facturii**."
+msgstr "First set the **Invoice Date**."
+
+msgid "Scrieți cursul în câmpul **Curs client**."
+msgstr "Enter the rate in the **Customer Rate** field."
+
+msgid "Verificați prețurile. Odoo le recalculează imediat."
+msgstr "Check the prices. Odoo recalculates them immediately."
+
+msgid "![Factura cu cursul convenit cu clientul](images/cvv_05_curs_convenit.png)"
+msgstr "![Invoice with the rate agreed with the customer](images/cvv_05_curs_convenit.png)"
+
+msgid "Factura cu cursul convenit cu clientul"
+msgstr "Invoice with the rate agreed with the customer"
+
+msgid "Dacă apoi schimbați data, Odoo înlocuiește cursul scris de dumneavoastră. Apare mesajul **Cursul clientului a fost înlocuit**. Scrieți din nou cursul convenit. Dacă goliți câmpul, revine cursul din Odoo."
+msgstr "If you then change the date, Odoo replaces the rate that you entered. The message **Customer rate replaced** appears. Enter the agreed rate again. If you empty the field, the Odoo rate comes back."
+
+msgid "Salvați factura, apoi verificați banda cu totalurile în valută."
+msgstr "Save the invoice, then check the bar with the totals in the foreign currency."
+
+msgid "5. Confirmați factura"
+msgstr "5\\. Confirm the invoice"
+
+msgid "Dacă data cursului s-a schimbat față de ciornă, Odoo convertește din nou prețurile. Cursul vechi și cel nou apar în istoricul facturii, în dreapta. Cursul scris de dumneavoastră și prețurile modificate manual se păstrează. O factură fără dată primește data de azi."
+msgstr "If the rate date has changed compared with the draft, Odoo converts the prices again. The old rate and the new rate appear in the invoice history, on the right. The rate that you entered and the prices changed manually are kept. An invoice without a date gets today's date."
+
+msgid "![Factura confirmată, cu mențiunea reconversiei în istoric](images/cvv_07_validare_reconversie.png)"
+msgstr "![Confirmed invoice, with the note about the new conversion in the history](images/cvv_07_validare_reconversie.png)"
+
+msgid "Factura confirmată, cu mențiunea reconversiei în istoric"
+msgstr "Confirmed invoice, with the note about the new conversion in the history"
+
+msgid "Pe o ciornă poate apărea mesajul **Data la care devine exigibilă taxa s-a schimbat**, de exemplu după o livrare cu altă dată. Pentru cursul Odoo, apăsați **Convertește din nou la cursul curent**. Butonul înlocuiește și cursul sau prețurile scrise manual."
+msgstr "On a draft, the message **The date the tax becomes due changed since the prices were converted** can appear, for example after a delivery with another date. For the Odoo rate, click **Convert again at the current rate**. The button also replaces the rate or the prices entered manually."
+
+msgid "![Ciornă cu avertismentul și butonul de reconversie](images/cvv_06_avertisment_data.png)"
+msgstr "![Draft with the warning and the button that converts again](images/cvv_06_avertisment_data.png)"
+
+msgid "Ciornă cu avertismentul și butonul de reconversie"
+msgstr "Draft with the warning and the button that converts again"
+
+msgid "6. Tipăriți cursul și totalurile în valută"
+msgstr "6\\. Print the rate and the totals in the foreign currency"
+
+msgid "Acest pas este opțional. Administratorul îl activează o singură dată, pentru fiecare companie."
+msgstr "This step is optional. The administrator activates it only once, for each company."
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea **Valute**."
+msgstr "Open **Accounting → Configuration → Settings**, section **Currencies**."
+
+msgid "Bifați **Tipărește cursul comenzii** sau **Tipărește totalurile în moneda comenzii**. Salvați."
+msgstr "Select **Print the Rate of the Sales Order** or **Print the Totals in the Sales Order Currency**. Save."
+
+msgid "Factura tipărită arată atunci, sub totaluri:"
+msgstr "The printed invoice then shows, below the totals:"
+
+msgid "**Curs valutar**, de exemplu 1 EUR = 5,0000 RON (28.12.2026);"
+msgstr "**Exchange rate**, for example 1 EUR = 5.0000 RON (12/28/2026);"
+
+msgid "**Bază în EUR**, **TVA în EUR** și **Total în EUR**."
+msgstr "**Untaxed amount in EUR**, **Tax in EUR** and **Total in EUR**."
+
+msgid "Data de lângă curs este ziua în care cursul se aplică, nu ziua publicării. Un curs scris de mână apare fără dată. Totalul în valută poate diferi cu câțiva bani din cauza rotunjirii."
+msgstr "The date next to the rate is the day on which the rate applies, not the day of publication. A rate entered by hand appears without a date. The total in the foreign currency can differ by a few cents because of rounding."
+
+msgid "Mențiunea este informativă. Pentru contabilitate și TVA contează sumele în lei."
+msgstr "The note is for information. The amounts in lei are the ones that count for accounting and VAT."
+
+msgid "Comanda cu avans"
+msgstr "Order with a down payment"
+
+msgid "Pașii pentru avans sunt în articolul [Comandă de vânzare cu factură de avans](comanda-de-vanzare-cu-factura-de-avans.md). La comanda în valută, factura de avans este și ea în moneda facturii."
+msgstr "The steps for the down payment are in the article [Sales order with a down payment invoice](comanda-de-vanzare-cu-factura-de-avans.md). For an order in a foreign currency, the down payment invoice is also in the invoice currency."
+
+msgid "În fereastra de facturare, selectați **Plată în avans (procent)** sau **Plată în avans (valoare fixă)**."
+msgstr "In the invoicing window, select **Down payment (percentage)** or **Down payment (fixed amount)**."
+
+msgid "Introduceți valoarea fixă în moneda comenzii, cu TVA inclus."
+msgstr "Enter the fixed amount in the order currency, VAT included."
+
+msgid "Stabiliți data și cursul pe factura de avans. Dacă ați încasat avansul înainte de factură, scrieți în **Curs client** cursul valabil la data încasării."
+msgstr "Set the date and the rate on the down payment invoice. If you received the down payment before the invoice, enter in **Customer Rate** the rate valid on the date of receipt."
+
+msgid "Confirmați factura de avans înainte de a crea factura finală."
+msgstr "Confirm the down payment invoice before you create the final invoice."
+
+msgid "![Factura de avans în lei](images/cvv_08_factura_avans.png)"
+msgstr "![Down payment invoice in lei](images/cvv_08_factura_avans.png)"
+
+msgid "Factura de avans în lei"
+msgstr "Down payment invoice in lei"
+
+msgid "Avansul se scade cu aceeași sumă în lei ca pe factura de avans, chiar dacă s-a schimbat cursul. Odoo adaugă o linie **Ajustare bază** pentru partea acoperită de avans. Dacă suma avansului diferă, nu confirmați factura."
+msgstr "The down payment is deducted with the same amount in lei as on the down payment invoice, even if the rate has changed. Odoo adds a **Base adjustment** line for the part covered by the down payment. If the down payment amount differs, do not confirm the invoice."
+
+msgid "![Factura finală, cu avansul scăzut și linia de ajustare](images/cvv_09_factura_finala.png)"
+msgstr "![Final invoice, with the deducted down payment and the adjustment line](images/cvv_09_factura_finala.png)"
+
+msgid "Factura finală, cu avansul scăzut și linia de ajustare"
+msgstr "Final invoice, with the deducted down payment and the adjustment line"
+
+msgid "Linia de ajustare nu se recalculează când schimbați data sau cursul în formular. Totalul final îl vedeți după **Confirmă**."
+msgstr "The adjustment line is not recalculated when you change the date or the rate in the form. You see the final total after **Confirm**."
+
+msgid "Dacă factura de avans a rămas ciornă, linia de ajustare nu apare. Ștergeți ciorna facturii finale. Confirmați avansul, apoi creați din nou factura finală."
+msgstr "If the down payment invoice is still a draft, the adjustment line does not appear. Delete the draft final invoice. Confirm the down payment, then create the final invoice again."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Factura rămâne în valută."
+msgstr "The invoice stays in the foreign currency."
+
+msgid "Verificați jurnalul comenzii: în pagina **Alte informații**, câmpul **Jurnal**, vizibil în modul dezvoltator. Un jurnal în valută dă factura în acea valută."
+msgstr "Check the journal of the order: on the **Other Info** tab, the **Journal** field, visible in developer mode. A journal in a foreign currency gives an invoice in that currency."
+
+msgid "Comanda folosește un șablon de ofertă."
+msgstr "The order uses a quotation template."
+
+msgid "Șablonul poate avea un **Jurnal** propriu. Moneda acelui jurnal devine moneda facturii."
+msgstr "The template can have its own **Journal**. The currency of that journal becomes the invoice currency."
+
+msgid "Un client cere factură în valută."
+msgstr "A customer asks for an invoice in the foreign currency."
+
+msgid "Pe factura ciornă, selectați valuta în câmpul **Moneda** și verificați prețurile. Rândul **Curs client** dispare. Pe factura tipărită, verificați tabelul **Taxe RON**, cu TVA în lei. Comparați și cursul folosit pentru TVA cu cel comunicat de BNR."
+msgstr "On the draft invoice, select the foreign currency in the **Currency** field and check the prices. The **Customer Rate** row disappears. On the printed invoice, check the **Taxes RON** table, with VAT in lei. Also compare the rate used for VAT with the rate communicated by BNR."
+
+msgid "Prețurile nu sunt convertite corect."
+msgstr "The prices are not converted correctly."
+
+msgid "Verificați cursurile valutei. Apoi modificați din nou **Data facturii**."
+msgstr "Check the rates of the currency. Then change the **Invoice Date** again."
+
+msgid "Apare mesajul **Nu există curs**."
+msgstr "The message **There is no EUR exchange rate** appears."
+
+msgid "Cursul lipsește sau este prea vechi. Încărcați cursul și confirmați din nou."
+msgstr "The rate is missing or too old. Load the rate and confirm again."
+
+msgid "Apare mesajul că factura de avans este în altă monedă."
+msgstr "A message says that the down payment invoice is in another currency."
+
+msgid "Emiteți avansul și factura finală în aceeași monedă."
+msgstr "Issue the down payment and the final invoice in the same currency."
+
+msgid "Faceți o notă de credit."
+msgstr "You make a credit note."
+
+msgid "Nota de credit păstrează prețurile facturii inițiale."
+msgstr "The credit note keeps the prices of the original invoice."
+
+msgid "Apare mesajul „Nu puteți avea mai multe monede pe aceeași linie de factură.”"
+msgstr "The message “You cannot have multiple currencies in the same invoice line.” appears."
+
+msgid "Linia provine din comenzi în monede diferite. Facturați comenzile separat."
+msgstr "The line comes from orders in different currencies. Invoice the orders separately."
+
