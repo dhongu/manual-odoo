@@ -9,14 +9,17 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „încasare�
 
 procese-esentiale
 contacte
+crm
 vanzari
 achizitii
 inventar
+productie
 contabilitate
 casierie
 resurse-umane
 prezente
 punct-de-vanzare
+website
 salarizare
 cheltuieli
 ```
