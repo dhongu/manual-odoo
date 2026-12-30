@@ -7,6 +7,7 @@ De la ofertă la încasare: oferte, prețuri, comenzi, livrări, facturi, marjă
 :caption: Oferte și prețuri
 
 vanzari/formular-de-oferta
+vanzari/formular-de-oferta-tiparire
 vanzari/configurare-liste-de-pret
 vanzari/comanda-de-vanzare-cu-reducere
 vanzari/cantitate-minima-si-multiplu

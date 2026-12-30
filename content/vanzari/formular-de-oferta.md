@@ -2,6 +2,8 @@
 
 Un formular de ofertă este un șablon pentru ofertele care se repetă. Șablonul păstrează produsele, termenii, valabilitatea și paginile de antet și de subsol. În Odoo, formularul se numește șablon de ofertă.
 
+Documentul tipărit și trimiterea lui sunt descrise în articolul [Formular de ofertă - tipărire și trimitere](formular-de-oferta-tiparire.md).
+
 ## Înainte de a începe
 
 - Aveți aplicația **Vânzări** instalată.
@@ -98,10 +100,10 @@ Odoo selectează singur documentele bifate **Adăugat implicit**, dacă sunt leg
 
 ![Pagina Constructor de cotații a ofertei, cu antetul și subsolul selectate](images/fo_08_oferta_constructor.png)
 
-Verificați oferta, apoi apăsați **Trimite**.
+Trimiteți oferta după pașii din articolul [Formular de ofertă - tipărire și trimitere](formular-de-oferta-tiparire.md).
 
 ## Cazuri speciale
 
-- **Șablon dintr-o ofertă existentă.** Administratorul de vânzări poate deschide meniul ⚙ al ofertei și apăsa **Salvează ca șablon**.
+- **Șablon dintr-o ofertă existentă.** Administratorul de vânzări poate deschide meniul ⋮ al ofertei și apăsa **Salvează ca șablon**.
 - **Șablonul nu se mai poate schimba.** După confirmarea sau anularea comenzii, câmpul **Șablon** este blocat.
 - **Fișier refuzat.** Antetele și subsolurile acceptă doar fișiere PDF.
