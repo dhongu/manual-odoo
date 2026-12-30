@@ -1,0 +1,301 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Amânarea livrării până la încasare"
+msgstr "Delaying a delivery until payment"
+
+msgid "La vânzările cu plata în avans, depozitul nu trebuie să expedieze marfa înainte de încasare. Pentru aceasta, puteți amâna livrarea unei comenzi. O livrare amânată nu se poate valida."
+msgstr "For sales with payment in advance, the warehouse must not ship the goods before the payment is received. For this, you can postpone the delivery of an order. A postponed delivery cannot be validated."
+
+msgid "Amânarea nu generează note contabile. Articolul este pentru operatorul de vânzări și pentru gestionarul de depozit."
+msgstr "Postponing does not generate journal entries. This article is for the sales operator and the warehouse keeper."
+
+msgid "Pentru clienții care cumpără pe credit, vedeți articolul [Control limită de credit pentru parteneri](limita-de-credit/01-control-limita-de-credit.md)."
+msgstr "For customers who buy on credit, see the article [Partner credit limit control](limita-de-credit/01-control-limita-de-credit.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Configurarea se face o singură dată, de un administrator."
+msgstr "An administrator does the configuration only once."
+
+msgid "**Plata online.** Folosiți această setare ca Odoo să amâne și să elibereze singur livrarea."
+msgstr "**Online payment.** Use this setting so that Odoo postpones and releases the delivery by itself."
+
+msgid "Deschideți **Vânzări → Configurare → Plăți** și deschideți furnizorul de plată."
+msgstr "Open **Sales → Configuration → Payments** and open the payment provider."
+
+msgid "Bifați **Livrare amânată**. Salvați."
+msgstr "Select **Postponed Delivery**. Save."
+
+msgid "![Furnizorul de plată cu bifa Livrare amânată](images/aml_01_furnizor_plata_livrare_amanata.png)"
+msgstr "![The payment provider with the Postponed Delivery checkbox](images/aml_01_furnizor_plata_livrare_amanata.png)"
+
+msgid "Furnizorul de plată cu bifa Livrare amânată"
+msgstr "The payment provider with the Postponed Delivery checkbox"
+
+msgid "**Plata prin transfer bancar.** Folosiți această setare pentru comenzile unei echipe de vânzări."
+msgstr "**Payment by bank transfer.** Use this setting for the orders of a sales team."
+
+msgid "Deschideți **Vânzări → Configurare → Echipe** și deschideți echipa."
+msgstr "Open **Sales → Configuration → Teams** and open the team."
+
+msgid "Bifați **Amână livrarea pentru plata prin transfer**. Salvați."
+msgstr "Select **Postpone delivery for transfer payment**. Save."
+
+msgid "![Echipa de vânzări cu bifa Amână livrarea pentru plata prin transfer](images/aml_02_echipa_vanzari_transfer.png)"
+msgstr "![The sales team with the Postpone delivery for transfer payment checkbox](images/aml_02_echipa_vanzari_transfer.png)"
+
+msgid "Echipa de vânzări cu bifa Amână livrarea pentru plata prin transfer"
+msgstr "The sales team with the Postpone delivery for transfer payment checkbox"
+
+msgid "Când amână Odoo singur livrarea"
+msgstr "When Odoo postpones the delivery by itself"
+
+msgid "Odoo verifică plata la confirmarea comenzii. Comanda trebuie să aibă o tranzacție de plată neîncasată. Apoi trebuie îndeplinită una dintre condiții:"
+msgstr "Odoo checks the payment when you confirm the order. The order must have a payment transaction that is not yet paid. Then one of these conditions must be met:"
+
+msgid "furnizorul de plată are bifa **Livrare amânată**;"
+msgstr "the payment provider has the **Postponed Delivery** checkbox selected;"
+
+msgid "plata este prin **Transfer bancar**, iar echipa comenzii are bifa pentru transfer."
+msgstr "the payment is by **Wire Transfer**, and the team of the order has the transfer checkbox selected."
+
+msgid "Odoo nu amână singur:"
+msgstr "Odoo does not postpone by itself:"
+
+msgid "o comandă fără tranzacție de plată, de exemplu una introdusă de un operator fără plată online;"
+msgstr "an order without a payment transaction, for example one entered by an operator without online payment;"
+
+msgid "o comandă confirmată după ce plata este deja încasată."
+msgstr "an order confirmed after the payment is already received."
+
+msgid "În aceste cazuri, amânați livrarea manual, dacă este nevoie."
+msgstr "In these cases, postpone the delivery manually, if necessary."
+
+msgid "1. Amânați livrarea din comandă"
+msgstr "1\\. Postpone the delivery from the order"
+
+msgid "**Cine face pasul:** operatorul de vânzări, cu dreptul **Inventar / Utilizator**."
+msgstr "**Who does this step:** the sales operator, with the **Inventory / User** right."
+
+msgid "Deschideți **Vânzări → Comenzi → Comenzi** și deschideți comanda confirmată."
+msgstr "Open **Sales → Orders → Orders** and open the confirmed order."
+
+msgid "Apăsați **Amână**."
+msgstr "Click **Postpone**."
+
+msgid "![Comanda confirmată cu butonul Amână și butonul Livrare](images/aml_04_comanda_buton_amana.png)"
+msgstr "![The confirmed order with the Postpone button and the Delivery button](images/aml_04_comanda_buton_amana.png)"
+
+msgid "Comanda confirmată cu butonul Amână și butonul Livrare"
+msgstr "The confirmed order with the Postpone button and the Delivery button"
+
+msgid "Odoo amână toate livrările comenzii care nu sunt efectuate sau anulate. În locul butonului **Amână** apare **Eliberează**."
+msgstr "Odoo postpones all the deliveries of the order that are not done or cancelled. In place of the **Postpone** button, **Release** appears."
+
+msgid "2. Verificați livrarea amânată"
+msgstr "2\\. Check the postponed delivery"
+
+msgid "**Cine face pasul:** gestionarul de depozit."
+msgstr "**Who does this step:** the warehouse keeper."
+
+msgid "În comandă, apăsați butonul **Livrare**."
+msgstr "In the order, click the **Delivery** button."
+
+msgid "Livrarea are banda **Amânată** și bifa **Amânată**. Dacă produsele sunt rezervate, starea este **În așteptarea altei operații**. Câmpul **Stare disponibilitate** arată în continuare dacă aveți marfa."
+msgstr "The delivery has the **Postponed** ribbon and the **Postponed** checkbox. If the products are reserved, the state is **Waiting Another Operation**. The **Available State** field still shows whether you have the goods."
+
+msgid "![Livrare amânată, cu banda Amânată și Stare disponibilitate](images/aml_05_livrare_amanata.png)"
+msgstr "![Postponed delivery, with the Postponed ribbon and Available State](images/aml_05_livrare_amanata.png)"
+
+msgid "Livrare amânată, cu banda Amânată și Stare disponibilitate"
+msgstr "Postponed delivery, with the Postponed ribbon and Available State"
+
+msgid "Dacă apăsați **Validează**, Odoo afișează mesajul „Transferul ... este amânat”. Marfa rămâne în stoc."
+msgstr "If you click **Validate**, Odoo shows the message “The transfer ... is postponed”. The goods stay in stock."
+
+msgid "![Mesajul afișat la validarea unei livrări amânate](images/aml_06_validare_refuzata.png)"
+msgstr "![The message shown when you validate a postponed delivery](images/aml_06_validare_refuzata.png)"
+
+msgid "Mesajul afișat la validarea unei livrări amânate"
+msgstr "The message shown when you validate a postponed delivery"
+
+msgid "3. Găsiți comenzile care așteaptă eliberarea"
+msgstr "3\\. Find the orders that wait for release"
+
+msgid "**Cine face pasul:** operatorul de vânzări."
+msgstr "**Who does this step:** the sales operator."
+
+msgid "Deschideți **Vânzări → Comenzi → Comenzi**."
+msgstr "Open **Sales → Orders → Orders**."
+
+msgid "În căutare, selectați filtrul **Livrare amânată**."
+msgstr "In the search, select the **Postponed delivery** filter."
+
+msgid "![Lista comenzilor cu filtrul Livrare amânată](images/aml_07_comenzi_filtru_amanate.png)"
+msgstr "![The list of orders with the Postponed delivery filter](images/aml_07_comenzi_filtru_amanate.png)"
+
+msgid "Lista comenzilor cu filtrul Livrare amânată"
+msgstr "The list of orders with the Postponed delivery filter"
+
+msgid "Lista arată comenzile cu cel puțin o livrare amânată. Pentru fiecare comandă, verificați dacă banii au ajuns."
+msgstr "The list shows the orders with at least one postponed delivery. For each order, check whether the money has arrived."
+
+msgid "În depozit, folosiți filtrul **Amânată** din **Inventar → Operații → Transferuri → Livrări**."
+msgstr "In the warehouse, use the **Postponed** filter in **Inventory → Operations → Transfers → Deliveries**."
+
+msgid "4. Eliberați livrarea după încasare"
+msgstr "4\\. Release the delivery after payment"
+
+msgid "La plata online cu un furnizor cu **Livrare amânată**, Odoo eliberează singur livrarea când plata este confirmată."
+msgstr "For an online payment with a provider with **Postponed Delivery**, Odoo releases the delivery by itself when the payment is confirmed."
+
+msgid "La plata prin transfer bancar, verificați încasarea în extrasul de cont. Apoi:"
+msgstr "For payment by bank transfer, check the payment in the bank statement. Then:"
+
+msgid "Deschideți comanda."
+msgstr "Open the order."
+
+msgid "Apăsați **Eliberează**."
+msgstr "Click **Release**."
+
+msgid "![Comanda cu livrarea amânată și butonul Eliberează](images/aml_08_comanda_buton_elibereaza.png)"
+msgstr "![The order with the postponed delivery and the Release button](images/aml_08_comanda_buton_elibereaza.png)"
+
+msgid "Comanda cu livrarea amânată și butonul Eliberează"
+msgstr "The order with the postponed delivery and the Release button"
+
+msgid "Odoo scoate amânarea de pe toate livrările comenzii. Aceasta include livrările amânate manual din depozit. O livrare cu produse rezervate revine în starea **Pregătit**, iar depozitul o poate valida."
+msgstr "Odoo removes the postponement from all the deliveries of the order. This includes the deliveries postponed manually from the warehouse. A delivery with reserved products goes back to the **Ready** state, and the warehouse can validate it."
+
+msgid "La transfer bancar, confirmarea încasării pe comandă nu eliberează singură livrarea, dacă furnizorul nu are bifa **Livrare amânată**."
+msgstr "For a bank transfer, confirming the payment on the order does not release the delivery by itself, if the provider does not have the **Postponed Delivery** checkbox selected."
+
+msgid "Continuați livrarea ca în articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "Continue the delivery as in the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "5. Vedeți ce puteți pregăti"
+msgstr "5\\. See what you can prepare"
+
+msgid "Deschideți **Inventar → Operații → Transferuri → Livrări**."
+msgstr "Open **Inventory → Operations → Transfers → Deliveries**."
+
+msgid "Consultați coloana **Stare disponibilitate**."
+msgstr "Look at the **Available State** column."
+
+msgid "![Lista livrărilor cu coloana Stare disponibilitate](images/aml_09_livrari_disponibilitate.png)"
+msgstr "![The list of deliveries with the Available State column](images/aml_09_livrari_disponibilitate.png)"
+
+msgid "Lista livrărilor cu coloana Stare disponibilitate"
+msgstr "The list of deliveries with the Available State column"
+
+msgid "Coloana arată **Disponibil**, **Disponibil parțial** sau **Indisponibil**. La livrările efectuate sau anulate, coloana este goală. Puteți filtra lista după aceleași trei valori."
+msgstr "The column shows **Available**, **Partially available** or **Unavailable**. For done or cancelled deliveries, the column is empty. You can filter the list by the same three values."
+
+msgid "La politica de livrare **Când toate produsele sunt pregătite**, o rezervare parțială apare **Indisponibil**."
+msgstr "With the **When all products are ready** shipping policy, a partial reservation appears as **Unavailable**."
+
+msgid "O livrare **Disponibil** poate fi totuși amânată. Verificați și coloana **Stare**."
+msgstr "An **Available** delivery can still be postponed. Also check the **Status** column."
+
+msgid "6. Urmăriți coletul după expediere"
+msgstr "6\\. Track the parcel after shipping"
+
+msgid "Deschideți livrarea efectuată."
+msgstr "Open the done delivery."
+
+msgid "Consultați câmpul **Stare livrare**."
+msgstr "Look at the **Delivery State** field."
+
+msgid "![Livrare efectuată cu câmpul Stare livrare](images/aml_10_livrare_stare_colet.png)"
+msgstr "![Done delivery with the Delivery State field](images/aml_10_livrare_stare_colet.png)"
+
+msgid "Livrare efectuată cu câmpul Stare livrare"
+msgstr "Done delivery with the Delivery State field"
+
+msgid "Câmpul poate avea una dintre aceste valori:"
+msgstr "The field can have one of these values:"
+
+msgid "**Ciornă** (valoarea de la început);"
+msgstr "**Draft** (the initial value);"
+
+msgid "**Pregătită în depozit**;"
+msgstr "**Ready in warehouse**;"
+
+msgid "**Avizat**;"
+msgstr "**Pre advice**;"
+
+msgid "**În tranzit**;"
+msgstr "**In Transit**;"
+
+msgid "**În depozit curier**;"
+msgstr "**In Carrier Warehouse**;"
+
+msgid "**În livrare**;"
+msgstr "**In delivery**;"
+
+msgid "**Livrat**;"
+msgstr "**Delivered**;"
+
+msgid "**Refuzat**."
+msgstr "**Refused**."
+
+msgid "Puteți alege valoarea manual. O integrare cu firma de curierat o poate actualiza automat. Validarea livrării nu schimbă singură valoarea în **Livrat**."
+msgstr "You can select the value manually. An integration with the courier company can update it automatically. Validating the delivery does not by itself change the value to **Delivered**."
+
+msgid "În lista livrărilor, grupați după **Stare livrare** pentru a vedea coletele pe stări."
+msgstr "In the list of deliveries, group by **Delivery Status** to see the parcels by state."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Transferul ... este amânat” la **Validează**"
+msgstr "“The transfer ... is postponed” on **Validate**"
+
+msgid "Verificați încasarea, apoi apăsați **Eliberează** pe comandă."
+msgstr "Check the payment, then click **Release** on the order."
+
+msgid "Nu vedeți butoanele **Amână** și **Eliberează**"
+msgstr "You do not see the **Postpone** and **Release** buttons"
+
+msgid "Comanda nu are livrări sau nu aveți dreptul **Inventar / Utilizator**. Fără acest drept, lipsesc și acțiunile din lista comenzilor."
+msgstr "The order has no deliveries or you do not have the **Inventory / User** right. Without this right, the actions in the order list are also missing."
+
+msgid "Vreți să amânați sau să eliberați mai multe comenzi"
+msgstr "You want to postpone or release several orders"
+
+msgid "Selectați comenzile în listă. În meniul **Acțiuni**, alegeți **Amână livrarea** sau **Eliberează livrarea**. Odoo o aplică pe toate."
+msgstr "Select the orders in the list. In the **Actions** menu, select **Postpone Delivery** or **Release Delivery**. Odoo applies it to all of them."
+
+msgid "Trebuie amânat doar un transfer"
+msgstr "Only one transfer must be postponed"
+
+msgid "Deschideți transferul și bifați **Amânată**."
+msgstr "Open the transfer and select **Postponed**."
+
+msgid "Livrarea parțială creează o restanță"
+msgstr "A partial delivery creates a backorder"
+
+msgid "Restanța nu este amânată automat. Amânați-o din comandă, dacă este nevoie."
+msgstr "The backorder is not postponed automatically. Postpone it from the order, if necessary."
+

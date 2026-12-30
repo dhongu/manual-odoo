@@ -1,0 +1,388 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Tabloul de bord al vânzărilor"
+msgstr "Sales dashboard"
+
+msgid "Tabloul arată într-un singur ecran ce aveți de făcut acum și cum a mers perioada aleasă. Este pentru agentul și managerul de vânzări."
+msgstr "The dashboard shows on a single screen what you have to do now and how the chosen period went. It is for the salesperson and the sales manager."
+
+msgid "Spre deosebire de rapoartele standard Odoo din **Vânzări → Raportare**, care analizează date, acest ecran numără lucrurile de urmărit și deschide lista lor. Pentru analiza pe ani, județ sau furnizor, vedeți articolul [Analiza vânzărilor și a facturilor](analiza-vanzarilor-si-facturilor.md)."
+msgstr "Unlike the standard Odoo reports in **Sales → Reporting**, which analyze data, this screen counts the things to follow up and opens their list. For the analysis by year, county or vendor, see the article [Sales and invoice analysis](analiza-vanzarilor-si-facturilor.md)."
+
+msgid "**Atenție:** cifrele sunt indicatori de lucru. Nu le folosiți ca cifre contabile."
+msgstr "**Warning:** the figures are working indicators. Do not use them as accounting figures."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de un rol în **Vânzări**."
+msgstr "You need a role in **Sales**."
+
+msgid "Pentru **Echipa mea**, fiți membru sau lider al unei echipe de vânzări."
+msgstr "For **My Team**, you must be a member or the leader of a sales team."
+
+msgid "Cardurile de colete apar doar dacă este instalată urmărirea stării livrărilor."
+msgstr "The parcel cards appear only if delivery status tracking is installed."
+
+msgid "Cardurile de retur apar doar dacă sunt instalate retururile și aveți drepturi în **Retururi și garanții**."
+msgstr "The return cards appear only if returns are installed and you have rights in **Returns and Warranty Claims**."
+
+msgid "Rol în **Vânzări**"
+msgstr "Role in **Sales**"
+
+msgid "Butoane disponibile"
+msgstr "Available buttons"
+
+msgid "Sume"
+msgstr "Amounts"
+
+msgid "**Utilizator: Numai documente proprii**"
+msgstr "**User: Own Documents Only**"
+
+msgid "**Vânzările mele**, **Echipa mea**"
+msgstr "**My Sales**, **My Team**"
+
+msgid "Nu"
+msgstr "No"
+
+msgid "**Utilizator: Toate documentele**"
+msgstr "**User: All Documents**"
+
+msgid "Plus **Toată firma**"
+msgstr "Plus **Whole Company**"
+
+msgid "**Administrator**"
+msgstr "**Administrator**"
+
+msgid "Toate trei"
+msgstr "All three"
+
+msgid "Da"
+msgstr "Yes"
+
+msgid "1. Deschideți tabloul"
+msgstr "1\\. Open the dashboard"
+
+msgid "Deschideți **Vânzări → Tablou de bord**."
+msgstr "Open **Sales → Dashboard**."
+
+msgid "Alegeți **Vânzările mele**, **Echipa mea** sau **Toată firma**."
+msgstr "Choose **My Sales**, **My Team** or **Whole Company**."
+
+msgid "La **Rezultate**, alegeți **7 zile**, **30 zile**, **90 zile** sau **365 zile**."
+msgstr "Under **Results**, choose **7 days**, **30 days**, **90 days** or **365 days**."
+
+msgid "Odoo pornește cu **Vânzările mele** și **30 zile**. „Firma” înseamnă companiile selectate în selectorul de companii, nu doar una."
+msgstr "Odoo starts with **My Sales** and **30 days**. “Company” means the companies selected in the company selector, not only one."
+
+msgid "![Tabloul de bord al vânzărilor, pe toată firma, cu cardurile De făcut acum și rezultatele pe 30 de zile](images/tbv_01_bord_vanzari.png)"
+msgstr "![The sales dashboard, for the whole company, with the To Do Now cards and the results for 30 days](images/tbv_01_bord_vanzari.png)"
+
+msgid "Tabloul de bord al vânzărilor, pe toată firma, cu cardurile De făcut acum și rezultatele pe 30 de zile"
+msgstr "The sales dashboard, for the whole company, with the To Do Now cards and the results for 30 days"
+
+msgid "2. Citiți „De făcut acum”"
+msgstr "2\\. Read “To Do Now”"
+
+msgid "Aceste carduri numără starea de acum. Butoanele de perioadă nu le schimbă."
+msgstr "These cards count the current state. The period buttons do not change them."
+
+msgid "Sub cifră, managerul vede la unele carduri valoarea fără TVA a comenzilor întregi, în moneda companiei curente. Odoo convertește alte monede la cursul de azi."
+msgstr "Under the figure, the manager sees on some cards the untaxed value of the whole orders, in the currency of the current company. Odoo converts other currencies at today's rate."
+
+msgid "Card"
+msgstr "Card"
+
+msgid "Ce numără"
+msgstr "What it counts"
+
+msgid "Valoare sub cifră"
+msgstr "Value under the figure"
+
+msgid "**Oferte deschise**"
+msgstr "**Open Quotations**"
+
+msgid "Oferte în ciornă sau trimise, de orice vechime"
+msgstr "Draft or sent quotations, of any age"
+
+msgid "**Oferte expirate**"
+msgstr "**Expired Quotations**"
+
+msgid "Oferte deschise cu data de expirare înainte de azi"
+msgstr "Open quotations with an expiration date before today"
+
+msgid "**Oferte de urmărit**"
+msgstr "**Quotations to Follow Up**"
+
+msgid "Oferte trimise, cu data ofertei mai veche de 7 zile, neexpirate"
+msgstr "Sent quotations, with a quotation date older than 7 days, not expired"
+
+msgid "**Comenzi de livrat**"
+msgstr "**Orders to Deliver**"
+
+msgid "Comenzi confirmate cu livrare începută sau neîncepută, încă incompletă"
+msgstr "Confirmed orders with a delivery started or not started, still incomplete"
+
+msgid "**Livrări întârziate**"
+msgstr "**Late Deliveries**"
+
+msgid "Comenzi de livrat cu o livrare neefectuată, planificată înainte de azi"
+msgstr "Orders to deliver with a delivery not done, scheduled before today"
+
+msgid "**Comenzi de facturat**"
+msgstr "**Orders to Invoice**"
+
+msgid "Comenzi confirmate cu cantități de facturat"
+msgstr "Confirmed orders with quantities to invoice"
+
+msgid "Da, toată comanda, nu doar restul de facturat"
+msgstr "Yes, the whole order, not only the rest to invoice"
+
+msgid "**Oferte de urmărit** numără de la data ofertei, nu de la data trimiterii. **Livrări întârziate** numără comenzi, nu transferuri."
+msgstr "**Quotations to Follow Up** counts from the quotation date, not from the date of sending. **Late Deliveries** counts orders, not transfers."
+
+msgid "Cardurile se suprapun, deci nu le adunați. O comandă întârziată apare și la **Comenzi de livrat**."
+msgstr "The cards overlap, so do not add them up. A late order also appears in **Orders to Deliver**."
+
+msgid "Carduri de colete"
+msgstr "Parcel cards"
+
+msgid "Apar doar cu funcțiile de livrare. Ele numără transferuri de ieșire ale comenzilor, create în ultimele 60 de zile, fără cele anulate. Nu au valori."
+msgstr "They appear only with the delivery functions. They count outgoing transfers of the orders, created in the last 60 days, without the cancelled ones. They have no values."
+
+msgid "**Colete de pregătit**"
+msgstr "**Parcels to Prepare**"
+
+msgid "Livrări pregătite în depozit, cu transportator și fără AWB"
+msgstr "Deliveries ready in the warehouse, with a carrier and without an AWB"
+
+msgid "**De ridicat de curier**"
+msgstr "**Awaiting Courier Pickup**"
+
+msgid "Colete în starea **Avizat** (AWB generat, nepreluate)"
+msgstr "Parcels in the **Pre advice** state (AWB generated, not picked up)"
+
+msgid "**Colete în curs de livrare**"
+msgstr "**Parcels on the Way**"
+
+msgid "Colete **În tranzit**, **În depozit curier** sau **În livrare**"
+msgstr "Parcels **In Transit**, **In Carrier Warehouse** or **In delivery**"
+
+msgid "Un transfer poate fi **Efectuat** în depozit, dar coletul să nu fie încă preluat de curier."
+msgstr "A transfer can be **Done** in the warehouse while the courier has not yet picked up the parcel."
+
+msgid "Carduri de retur"
+msgstr "Return cards"
+
+msgid "Apar doar cu funcțiile de retur. Ele numără cereri, de orice vechime, fără valori."
+msgstr "They appear only with the return functions. They count requests, of any age, without values."
+
+msgid "**Retururi de aprobat**"
+msgstr "**Returns to Approve**"
+
+msgid "Cereri de retur și de garanție în starea **Trimis**"
+msgstr "Return and warranty requests in the **Submitted** state"
+
+msgid "**Retururi în curs**"
+msgstr "**Returns in Progress**"
+
+msgid "Cereri **Aprobat**, **Așteptăm coletul**, **Primit** sau **Verificat**"
+msgstr "**Approved**, **Awaiting Parcel**, **Received** or **Inspected** requests"
+
+msgid "3. Citiți „Rezultate”"
+msgstr "3\\. Read “Results”"
+
+msgid "Perioada înseamnă ultimele 7, 30, 90 sau 365 de zile până acum. Fiecare card compară cu perioada anterioară de aceeași lungime și arată o linie de evoluție."
+msgstr "The period means the last 7, 30, 90 or 365 days up to now. Each card compares with the previous period of the same length and shows a trend line."
+
+msgid "După ce dată"
+msgstr "By which date"
+
+msgid "TVA"
+msgstr "VAT"
+
+msgid "**Oferte emise**"
+msgstr "**Quotations Issued**"
+
+msgid "Toate ofertele și comenzile create, inclusiv anulate"
+msgstr "All quotations and orders created, including cancelled ones"
+
+msgid "Data creării"
+msgstr "Creation date"
+
+msgid "Număr"
+msgstr "Count"
+
+msgid "**Comenzi confirmate**"
+msgstr "**Orders Confirmed**"
+
+msgid "Comenzi în starea confirmată"
+msgstr "Orders in the confirmed state"
+
+msgid "Data comenzii"
+msgstr "Order date"
+
+msgid "**Vânzări, fără TVA** (manager)"
+msgstr "**Sales, Untaxed** (manager)"
+
+msgid "Valoarea comenzilor confirmate, convertită la cursul de azi"
+msgstr "The value of the confirmed orders, converted at today's rate"
+
+msgid "Fără"
+msgstr "Without"
+
+msgid "**Rată de conversie**"
+msgstr "**Conversion Rate**"
+
+msgid "Ce pondere din ofertele create în perioadă sunt azi comenzi"
+msgstr "What share of the quotations created in the period are orders today"
+
+msgid "Procent"
+msgstr "Percent"
+
+msgid "**Facturat, fără TVA** (manager)"
+msgstr "**Invoiced, Untaxed** (manager)"
+
+msgid "Facturi client validate legate de comenzi, minus notele de credit"
+msgstr "Posted customer invoices linked to orders, minus the credit notes"
+
+msgid "Data facturii"
+msgstr "Invoice date"
+
+msgid "**Cereri de retur** (retururi)"
+msgstr "**Return Requests** (returns)"
+
+msgid "Cereri primite, fără **Ciornă** și **Anulat**"
+msgstr "Requests received, without **Draft** and **Cancelled**"
+
+msgid "Data cererii"
+msgstr "Request date"
+
+msgid "**Facturat, fără TVA** ia valoarea întreagă a unei facturi care are cel puțin o linie din comandă. Facturile fără comandă nu intră."
+msgstr "**Invoiced, Untaxed** takes the whole value of an invoice that has at least one line from the order. Invoices without an order are not included."
+
+msgid "Valoarea este în moneda companiei, la cursul din factură. Cu mai multe companii cu monede diferite, Odoo convertește la cursul de azi."
+msgstr "The value is in the company currency, at the rate on the invoice. With several companies with different currencies, Odoo converts at today's rate."
+
+msgid "La **Vânzările mele**, cardul ia facturile la care sunteți agentul de vânzări."
+msgstr "In **My Sales**, the card takes the invoices for which you are the salesperson."
+
+msgid "Schimbarea procentuală lipsește când perioada anterioară este zero. La **Rată de conversie**, diferența apare în puncte procentuale (pp)."
+msgstr "The percentage change is missing when the previous period is zero. For **Conversion Rate**, the difference appears in percentage points (pp)."
+
+msgid "4. Deschideți lista unui card"
+msgstr "4\\. Open the list of a card"
+
+msgid "Apăsați cardul."
+msgstr "Click the card."
+
+msgid "Deschideți documentul dorit din listă."
+msgstr "Open the document that you want from the list."
+
+msgid "Reveniți prin **Tablou de bord vânzări**, din bara de navigare."
+msgstr "Return through **Sales Dashboard**, in the navigation bar."
+
+msgid "Lista conține înregistrările numărate, cu aceeași vizibilitate și perioadă. Totalul din listă poate fi cu TVA, deci nu îl comparați direct cu cardul."
+msgstr "The list contains the counted records, with the same visibility and period. The total in the list can include VAT, so do not compare it directly with the card."
+
+msgid "![Lista deschisă din cardul Oferte de urmărit, cu trei oferte trimise](images/tbv_02_oferte_de_urmarit.png)"
+msgstr "![The list opened from the Quotations to Follow Up card, with three sent quotations](images/tbv_02_oferte_de_urmarit.png)"
+
+msgid "Lista deschisă din cardul Oferte de urmărit, cu trei oferte trimise"
+msgstr "The list opened from the Quotations to Follow Up card, with three sent quotations"
+
+msgid "![Lista deschisă din cardul Vânzări, fără TVA, cu comenzile perioadei și totalul cu TVA](images/tbv_05_vanzari_perioada.png)"
+msgstr "![The list opened from the Sales, Untaxed card, with the orders of the period and the total with VAT](images/tbv_05_vanzari_perioada.png)"
+
+msgid "Lista deschisă din cardul Vânzări, fără TVA, cu comenzile perioadei și totalul cu TVA"
+msgstr "The list opened from the Sales, Untaxed card, with the orders of the period and the total with VAT"
+
+msgid "![Lista deschisă din cardul De ridicat de curier, cu două livrări cu AWB generat](images/tbv_03_colete_de_ridicat.png)"
+msgstr "![The list opened from the Awaiting Courier Pickup card, with two deliveries with a generated AWB](images/tbv_03_colete_de_ridicat.png)"
+
+msgid "Lista deschisă din cardul De ridicat de curier, cu două livrări cu AWB generat"
+msgstr "The list opened from the Awaiting Courier Pickup card, with two deliveries with a generated AWB"
+
+msgid "![Lista deschisă din cardul Retururi de aprobat, cu două cereri în starea Trimis](images/tbv_04_retururi_de_aprobat.png)"
+msgstr "![The list opened from the Returns to Approve card, with two requests in the Submitted state](images/tbv_04_retururi_de_aprobat.png)"
+
+msgid "Lista deschisă din cardul Retururi de aprobat, cu două cereri în starea Trimis"
+msgstr "The list opened from the Returns to Approve card, with two requests in the Submitted state"
+
+msgid "5. Ce vede un agent de vânzări"
+msgstr "5\\. What a salesperson sees"
+
+msgid "Fără rolul **Administrator**, tabloul arată doar numere. Cardurile **Vânzări, fără TVA** și **Facturat, fără TVA** lipsesc."
+msgstr "Without the **Administrator** role, the dashboard shows only counts. The **Sales, Untaxed** and **Invoiced, Untaxed** cards are missing."
+
+msgid "Cu **Numai documente proprii**, **Echipa mea** nu arată documentele colegilor, ci doar pe cele pe care aveți voie să le vedeți. Un drept suplimentar, de exemplu în **Inventar**, poate lărgi ce vedeți."
+msgstr "With **Own Documents Only**, **My Team** does not show the documents of your colleagues, only those that you are allowed to see. An additional right, for example in **Inventory**, can widen what you see."
+
+msgid "![Tabloul de bord văzut de un agent: doar numere, cu Vânzările mele și Echipa mea](images/tbv_06_bord_agent.png)"
+msgstr "![The dashboard seen by a salesperson: only counts, with My Sales and My Team](images/tbv_06_bord_agent.png)"
+
+msgid "Tabloul de bord văzut de un agent: doar numere, cu Vânzările mele și Echipa mea"
+msgstr "The dashboard seen by a salesperson: only counts, with My Sales and My Team"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Lipsește **Echipa mea**"
+msgstr "**My Team** is missing"
+
+msgid "Adăugați utilizatorul într-o echipă de vânzări."
+msgstr "Add the user to a sales team."
+
+msgid "Lipsesc sumele"
+msgstr "The amounts are missing"
+
+msgid "Comportamentul este normal fără rolul **Administrator** în **Vânzări**."
+msgstr "This behavior is normal without the **Administrator** role in **Sales**."
+
+msgid "Lipsesc cardurile de colete sau de retur"
+msgstr "The parcel or return cards are missing"
+
+msgid "Cereți administratorului să verifice modulele instalate și drepturile."
+msgstr "Ask the administrator to check the installed modules and the rights."
+
+msgid "Un colet mai vechi de 60 de zile nu apare"
+msgstr "A parcel older than 60 days does not appear"
+
+msgid "Administratorul poate mări numărul de zile."
+msgstr "The administrator can increase the number of days."
+
+msgid "Vreți alt prag pentru **Oferte de urmărit**"
+msgstr "You want another threshold for **Quotations to Follow Up**"
+
+msgid "Administratorul poate schimba numărul de zile."
+msgstr "The administrator can change the number of days."
+
+msgid "Un card arată altă valoare decât raportul"
+msgstr "A card shows another value than the report"
+
+msgid "Verificați perioada, data folosită, TVA și companiile selectate."
+msgstr "Check the period, the date used, the VAT and the selected companies."
+
+msgid "Tabloul nu modifică documente și nu generează note contabile."
+msgstr "The dashboard does not change documents and creates no journal entries."
+

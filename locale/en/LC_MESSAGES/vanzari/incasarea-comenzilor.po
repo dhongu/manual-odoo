@@ -1,0 +1,346 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Încasarea comenzilor de vânzare"
+msgstr "Collecting payment for sales orders"
+
+msgid "Acest articol descrie cum urmăriți banii primiți pentru o comandă de vânzare. Este util când clientul plătește înainte de livrare, prin transfer bancar, card sau la livrare."
+msgstr "This article describes how to track the money received for a sales order. It is useful when the customer pays before delivery, by bank transfer, by card or on delivery."
+
+msgid "Pe fiecare comandă vedeți suma încasată, furnizorul de plată și starea încasării. În exemplu, o comandă de 1.210,00 lei se plătește prin transfer bancar."
+msgstr "On each order, you see the amount received, the payment provider and the payment status. In the example, an order of 1,210.00 lei is paid by bank transfer."
+
+msgid "**Atenție:** banii primiți înainte de livrare și de factură sunt un avans de la client. Factura pentru avans se emite cel târziu în a 15-a zi a lunii următoare încasării. Dacă marfa este deja livrată, termenul se socotește de la livrare. Dacă ați emis deja factura, nu mai este nevoie de alta."
+msgstr "**Warning:** in Romania, money received before delivery and before the invoice is a down payment from the customer. Issue the down payment invoice no later than the 15th day of the month after you receive the money. If the goods are already delivered, the deadline counts from the delivery. If you already issued the invoice, you do not need another one."
+
+msgid "Discutați cu contabilul despre factura de avans. Pașii sunt în articolul [Comandă de vânzare cu factură de avans](comanda-de-vanzare-cu-factura-de-avans.md)."
+msgstr "Talk to your accountant about the down payment invoice. The steps are in the article [Sales order with a down payment invoice](comanda-de-vanzare-cu-factura-de-avans.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de dreptul **Utilizator: Numai documente proprii** în Vânzări sau de un drept mai mare. Dreptul de facturare nu este necesar. Cu acest drept, confirmați încasarea doar pe comenzile dumneavoastră."
+msgstr "You need the **User: Own Documents Only** right in Sales or a higher right. The invoicing right is not necessary. With this right, you confirm payments only on your own orders."
+
+msgid "Administratorul face o singură dată configurarea:"
+msgstr "The administrator does the configuration only once:"
+
+msgid "În **Vânzări → Configurare → Plăți**, verificați că furnizorii de plată folosiți, de exemplu **Transfer bancar**, sunt activi."
+msgstr "In **Sales → Configuration → Payments**, check that the payment providers you use, for example **Wire Transfer**, are active."
+
+msgid "Un furnizor arhivat se găsește cu filtrul **Arhivat**. Dezarhivați-l înainte de utilizare."
+msgstr "You find an archived provider with the **Archived** filter. Unarchive it before use."
+
+msgid "Pentru furnizorii de plată cu cardul, verificați câmpul **Jurnal plată** de pe furnizor."
+msgstr "For card payment providers, check the **Payment Journal** field on the provider."
+
+msgid "![Lista furnizorilor de plată, cu furnizorul Transfer bancar evidențiat](images/icv_07_furnizor_transfer_bancar.png)"
+msgstr "![The list of payment providers, with the Wire Transfer provider highlighted](images/icv_07_furnizor_transfer_bancar.png)"
+
+msgid "Lista furnizorilor de plată, cu furnizorul Transfer bancar evidențiat"
+msgstr "The list of payment providers, with the Wire Transfer provider highlighted"
+
+msgid "Facturarea automată este opțională:"
+msgstr "Automatic invoicing is optional:"
+
+msgid "În **Vânzări → Configurare → Setări**, bifați **Facturare automată**."
+msgstr "In **Sales → Configuration → Settings**, select **Automatic Invoicing**."
+
+msgid "Opțiunea apare doar dacă **Politică de facturare** este **Cantități comandate** și **Plata online** este activată."
+msgstr "The option appears only if **Invoicing Policy** is **Ordered quantities** and **Online Payment** is activated."
+
+msgid "![Setările din Vânzări, cu opțiunile Plata online și Facturare automată bifate](images/icv_06_setari_plata_online.png)"
+msgstr "![The Sales settings, with the Online Payment and Automatic Invoicing options selected](images/icv_06_setari_plata_online.png)"
+
+msgid "Setările din Vânzări, cu opțiunile Plata online și Facturare automată bifate"
+msgstr "The Sales settings, with the Online Payment and Automatic Invoicing options selected"
+
+msgid "Cu facturarea automată, Odoo facturează comanda confirmată când se confirmă o plată. Dacă plata este parțială, Odoo creează o factură de avans."
+msgstr "With automatic invoicing, Odoo invoices the confirmed order when a payment is confirmed. If the payment is partial, Odoo creates a down payment invoice."
+
+msgid "**Atenție:** la plata integrală, Odoo emite factura întregii comenzi, chiar dacă marfa nu este livrată. Întrebați contabilul înainte de a activa opțiunea."
+msgstr "**Warning:** on full payment, Odoo issues the invoice for the whole order, even if the goods are not delivered. Ask your accountant before you activate the option."
+
+msgid "1. Verificați starea încasării pe comandă"
+msgstr "1\\. Check the payment status on the order"
+
+msgid "Deschideți **Vânzări → Comenzi → Oferte** sau **Vânzări → Comenzi → Comenzi**."
+msgstr "Open **Sales → Orders → Quotations** or **Sales → Orders → Orders**."
+
+msgid "Deschideți comanda."
+msgstr "Open the order."
+
+msgid "Sub **Termene plată** găsiți:"
+msgstr "Below **Payment Terms**, you find:"
+
+msgid "**Încasare**: suma încasată, în moneda comenzii, și furnizorul de plată;"
+msgstr "**Payment**: the amount received, in the currency of the order, and the payment provider;"
+
+msgid "**Stare încasare**: stadiul plății."
+msgstr "**Payment Status**: the stage of the payment."
+
+msgid "![Oferta cu Încasare 0,00 lei, furnizorul Transfer bancar și Stare încasare În așteptare](images/icv_01_comanda_plata_in_asteptare.png)"
+msgstr "![The quotation with Payment 0.00 lei, the Wire Transfer provider and Payment Status Pending](images/icv_01_comanda_plata_in_asteptare.png)"
+
+msgid "Oferta cu Încasare 0,00 lei, furnizorul Transfer bancar și Stare încasare În așteptare"
+msgstr "The quotation with Payment 0.00 lei, the Wire Transfer provider and Payment Status Pending"
+
+msgid "Stare încasare"
+msgstr "Payment Status"
+
+msgid "Ce înseamnă"
+msgstr "What it means"
+
+msgid "**Fără**"
+msgstr "**Without**"
+
+msgid "Comanda nu are nicio plată."
+msgstr "The order has no payment."
+
+msgid "**Inițiată**"
+msgstr "**Initiated**"
+
+msgid "Există o plată începută sau cu eroare."
+msgstr "There is a payment that is started or has an error."
+
+msgid "**În așteptare**"
+msgstr "**Pending**"
+
+msgid "Clientul a ales o plată, dar banii nu sunt confirmați."
+msgstr "The customer selected a payment, but the money is not confirmed."
+
+msgid "**Autorizată**"
+msgstr "**Authorized**"
+
+msgid "Plata cu cardul este autorizată, dar neîncasată."
+msgstr "The card payment is authorized, but not captured."
+
+msgid "**Parțială**"
+msgstr "**Partial**"
+
+msgid "S-a încasat mai puțin decât totalul comenzii."
+msgstr "The amount received is less than the order total."
+
+msgid "**Efectuată**"
+msgstr "**Done**"
+
+msgid "S-a încasat totalul comenzii."
+msgstr "The order total is received."
+
+msgid "**Anulată**"
+msgstr "**Cancelled**"
+
+msgid "Plata a fost anulată."
+msgstr "The payment was cancelled."
+
+msgid "Verdele arată **Efectuată**, roșul arată **Anulată**, iar portocaliul arată o plată începută sau incompletă."
+msgstr "Green shows **Done**, red shows **Cancelled**, and orange shows a started or incomplete payment."
+
+msgid "Odoo calculează **Încasare** din plățile facturilor confirmate și din tranzacțiile de plată confirmate. Odoo ia valoarea cea mai mare dintre ele. Astfel, aceiași bani nu se adună de două ori."
+msgstr "Odoo calculates **Payment** from the payments of the confirmed invoices and from the confirmed payment transactions. Odoo takes the larger of the two values. In this way, the same money is not added twice."
+
+msgid "2. Deschideți fereastra de confirmare"
+msgstr "2\\. Open the confirmation window"
+
+msgid "Folosiți acest pas când ați văzut banii în extras sau i-ați primit în afara unei plăți online."
+msgstr "Use this step when you saw the money in the bank statement or received it outside an online payment."
+
+msgid "În comandă, apăsați pictograma **⋮** și selectați **Confirmă încasarea**."
+msgstr "On the order, click the **⋮** icon and select **Confirm Payment**."
+
+msgid "![Meniul de acțiuni al comenzii, cu opțiunea Confirmă încasarea](images/icv_02_meniu_actiuni_confirma_incasarea.png)"
+msgstr "![The actions menu of the order, with the Confirm Payment option](images/icv_02_meniu_actiuni_confirma_incasarea.png)"
+
+msgid "Meniul de acțiuni al comenzii, cu opțiunea Confirmă încasarea"
+msgstr "The actions menu of the order, with the Confirm Payment option"
+
+msgid "3. Completați și confirmați încasarea"
+msgstr "3\\. Fill in and confirm the payment"
+
+msgid "Dacă există o plată neconfirmată, Odoo completează singur **Tranzacție**, **Procesator încasare**, **Metodă de plată** și **Valoare**. Altfel, **Valoare** propune restul de încasat."
+msgstr "If there is an unconfirmed payment, Odoo fills in **Transaction**, **Provider**, **Payment Method** and **Amount** by itself. Otherwise, **Amount** suggests the remaining amount to receive."
+
+msgid "Verificați **Procesator încasare**, adică furnizorul prin care au venit banii."
+msgstr "Check **Provider**, which is the provider through which the money came."
+
+msgid "În **Valoare**, introduceți suma primită efectiv."
+msgstr "In **Amount**, enter the amount actually received."
+
+msgid "În **Dată încasare**, introduceți data din extras."
+msgstr "In **Payment Date**, enter the date from the bank statement."
+
+msgid "![Fereastra Confirmă încasarea, completată cu Transfer bancar și 1.210,00 lei](images/icv_03_wizard_confirma_incasarea.png)"
+msgstr "![The Confirm Payment window, filled in with Wire Transfer and 1,210.00 lei](images/icv_03_wizard_confirma_incasarea.png)"
+
+msgid "Fereastra Confirmă încasarea, completată cu Transfer bancar și 1.210,00 lei"
+msgstr "The Confirm Payment window, filled in with Wire Transfer and 1,210.00 lei"
+
+msgid "**Atenție:** **Confirmă** înregistrează banii ca primiți. Odoo poate confirma oferta și poate trimite clientului un e-mail."
+msgstr "**Warning:** **Confirm** records the money as received. Odoo can confirm the quotation and can send the customer an email."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Celelalte butoane au alt efect:"
+msgstr "The other buttons have a different effect:"
+
+msgid "**Adaugă**: salvează plata în așteptare, de exemplu când clientul doar a anunțat plata. Mai târziu, Odoo poate marca oferta ca trimisă și poate trimite clientului un e-mail despre plata în așteptare;"
+msgstr "**Add**: saves the payment as pending, for example when the customer only announced the payment. Later, Odoo can mark the quotation as sent and can send the customer an email about the pending payment;"
+
+msgid "**Renunță**: închide fereastra fără modificări."
+msgstr "**Cancel**: closes the window without changes."
+
+msgid "4. Verificați rezultatul"
+msgstr "4\\. Check the result"
+
+msgid "Comanda arată suma încasată și starea **Efectuată**. O sumă mai mică dă starea **Parțială**. Odoo scrie încasarea și data ei în istoricul comenzii."
+msgstr "The order shows the amount received and the **Done** status. A smaller amount gives the **Partial** status. Odoo records the payment and its date in the history of the order."
+
+msgid "![Comanda cu Încasare 1.210,00 lei și Stare încasare Efectuată](images/icv_04_comanda_incasata.png)"
+msgstr "![The order with Payment 1,210.00 lei and Payment Status Done](images/icv_04_comanda_incasata.png)"
+
+msgid "Comanda cu Încasare 1.210,00 lei și Stare încasare Efectuată"
+msgstr "The order with Payment 1,210.00 lei and Payment Status Done"
+
+msgid "Dacă încasarea acoperă totalul sau avansul cerut pe ofertă, Odoo confirmă oferta. O confirmă și dacă oferta cere semnătură online și nu este semnată. Clientul primește atunci e-mailul de confirmare a comenzii. La o sumă mai mică, primește un e-mail despre plata confirmată și restul de plată."
+msgstr "If the payment covers the total or the down payment requested on the quotation, Odoo confirms the quotation. It confirms it even if the quotation requires an online signature and is not signed. The customer then receives the order confirmation email. For a smaller amount, the customer receives an email about the confirmed payment and the amount left to pay."
+
+msgid "Verificați starea din partea de sus a comenzii."
+msgstr "Check the state at the top of the order."
+
+msgid "Dacă a rămas **Ofertă**, apăsați **Confirmă**."
+msgstr "If it is still **Quotation**, click **Confirm**."
+
+msgid "La **Transfer bancar**, Odoo creează și plata în jurnalul de bancă, cu data din **Dată încasare**."
+msgstr "For **Wire Transfer**, Odoo also creates the payment in the bank journal, with the date from **Payment Date**."
+
+msgid "**Atenție:** nu înregistrați încă o plată pe factură. Altfel, aceeași încasare apare de două ori. Anunțați contabilul, care leagă plata de extras."
+msgstr "**Warning:** do not record another payment on the invoice. Otherwise, the same money appears twice. Tell your accountant, who matches the payment with the bank statement."
+
+msgid "Dacă există o linie de extras cu aceeași referință, același partener și aceeași sumă, Odoo poate confirma singur transferul."
+msgstr "If there is a bank statement line with the same reference, the same partner and the same amount, Odoo can confirm the transfer by itself."
+
+msgid "5. Urmăriți încasările în lista comenzilor"
+msgstr "5\\. Track the payments in the order list"
+
+msgid "Deschideți **Vânzări → Comenzi → Comenzi**."
+msgstr "Open **Sales → Orders → Orders**."
+
+msgid "Coloana **Stare încasare** este vizibilă implicit. Puteți adăuga coloana **Procesator încasare** din selectorul de coloane."
+msgstr "The **Payment Status** column is visible by default. You can add the **Provider** column from the column selector."
+
+msgid "Pentru o singură stare, apăsați unul dintre filtre: **Fără plată**, **Plată inițiată**, **Plată în așteptare** sau **Plată autorizată**."
+msgstr "For a single status, click one of the filters: **Without payment**, **Payment initiated**, **Payment pending** or **Payment authorized**."
+
+msgid "Alte filtre sunt **Plătită parțial**, **Plată efectuată** și **Plată anulată**."
+msgstr "The other filters are **Partially paid**, **Paid** and **Payment cancelled**."
+
+msgid "Pentru toate stările, selectați **Grupează după → Stare încasare**."
+msgstr "For all statuses, select **Group By → Payment Status**."
+
+msgid "![Lista comenzilor grupată după Stare încasare, cu grupurile Fără, Parțială, Efectuată și În așteptare](images/icv_05_lista_grupata_stare_incasare.png)"
+msgstr "![The order list grouped by Payment Status, with the Without, Partial, Done and Pending groups](images/icv_05_lista_grupata_stare_incasare.png)"
+
+msgid "Lista comenzilor grupată după Stare încasare, cu grupurile Fără, Parțială, Efectuată și În așteptare"
+msgstr "The order list grouped by Payment Status, with the Without, Partial, Done and Pending groups"
+
+msgid "**Sfat:** verificați zilnic filtrele **Plată în așteptare** și **Plătită parțial**. La plata în avans, livrați doar după starea **Efectuată**."
+msgstr "**Tip:** check the **Payment pending** and **Partially paid** filters every day. For payment in advance, deliver only after the **Done** status."
+
+msgid "Încasarea în numerar"
+msgstr "Cash payment"
+
+msgid "Fereastra **Confirmă încasarea** nu înregistrează bani în casă."
+msgstr "The **Confirm Payment** window does not record money in the cash register."
+
+msgid "**Atenție:** numerarul are plafon zilnic: 5.000 lei de la o firmă și 10.000 lei de la o persoană fizică. Nu împărțiți suma în tranșe ca să evitați plafonul."
+msgstr "**Warning:** in Romania, cash has a daily limit: 5,000 lei from a company and 10,000 lei from a natural person. Do not split the amount into instalments to avoid the limit."
+
+msgid "La vânzarea cu amănuntul către populație, încasarea în numerar sau cu cardul cere bon fiscal."
+msgstr "For retail sales to the public, a payment in cash or by card requires a fiscal receipt."
+
+msgid "La ramburs prin curier, confirmați cu contabilul cine emite documentul de încasare. Întrebați și dacă este nevoie de bon fiscal și dacă suma intră în plafonul de numerar."
+msgstr "For cash on delivery by courier, confirm with your accountant who issues the receipt document. Also ask whether a fiscal receipt is needed and whether the amount counts towards the cash limit."
+
+msgid "Dacă banii de la curier ajung în bancă, cu borderoul curierului, nu îi înregistrați în casă."
+msgstr "If the money from the courier reaches the bank, with the courier's payment statement, do not record it in the cash register."
+
+msgid "Nu confirmați numerarul cu **Transfer bancar**, deoarece Odoo creează o plată în jurnalul de bancă."
+msgstr "Do not confirm cash with **Wire Transfer**, because Odoo creates a payment in the bank journal."
+
+msgid "Înregistrați banii în casă, după articolul [Registrul de casă](../casierie/01-registrul-de-casa.md)."
+msgstr "Record the money in the cash register, as described in the article [Cash register](../casierie/01-registrul-de-casa.md)."
+
+msgid "După ce plata este legată de factură, suma apare în **Încasare**."
+msgstr "After the payment is linked to the invoice, the amount appears in **Payment**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Comanda este încasată parțial și primiți restul."
+msgstr "The order is partially paid and you receive the rest."
+
+msgid "Deschideți din nou **Confirmă încasarea**. Odoo propune restul și adaugă o tranzacție nouă."
+msgstr "Open **Confirm Payment** again. Odoo suggests the remaining amount and adds a new transaction."
+
+msgid "Comanda este deja **Efectuată**."
+msgstr "The order is already **Done**."
+
+msgid "**Valoare** propune 0. Închideți fereastra."
+msgstr "**Amount** suggests 0. Close the window."
+
+msgid "Apare „Introduceți suma încasată.”."
+msgstr "The message “Enter the amount received.” appears."
+
+msgid "Completați **Valoare** cu suma primită."
+msgstr "Fill in **Amount** with the amount received."
+
+msgid "Apare „Valoarea trebuie să fie pozitivă”."
+msgstr "The message “The amount must be positive” appears."
+
+msgid "Introduceți o sumă pozitivă. Returul de bani se face din factură."
+msgstr "Enter a positive amount. You refund money from the invoice."
+
+msgid "Apare „Comanda are o plată autorizată (…)”."
+msgstr "The message “The order has an authorized payment (…)” appears."
+
+msgid "Capturați sau anulați plata din contul furnizorului de plată."
+msgstr "Capture or void the payment from the account of the payment provider."
+
+msgid "Apare „Tranzacția … nu mai așteaptă plata.”."
+msgstr "The message “The transaction … is no longer waiting for the payment.” appears."
+
+msgid "Închideți fereastra și deschideți-o din nou."
+msgstr "Close the window and open it again."
+
+msgid "Nu vedeți comanda sau apare o eroare de acces."
+msgstr "You do not see the order or an access error appears."
+
+msgid "Comanda este a altui vânzător. Cereți-i lui sau unui utilizator cu **Utilizator: Toate documentele**."
+msgstr "The order belongs to another salesperson. Ask that salesperson or a user with **User: All Documents**."
+
+msgid "Comanda este **Efectuată**, dar nu are plată în contabilitate."
+msgstr "The order is **Done**, but has no payment in accounting."
+
+msgid "Furnizorul nu are metodă de plată pe jurnal. Cereți contabilului să înregistreze plata."
+msgstr "The provider has no payment method on the journal. Ask your accountant to record the payment."
+

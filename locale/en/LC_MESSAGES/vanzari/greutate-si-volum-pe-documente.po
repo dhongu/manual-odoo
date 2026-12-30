@@ -1,0 +1,337 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Greutatea și volumul pe comenzi și facturi"
+msgstr "Weight and volume on orders and invoices"
+
+msgid "Transportatorul, depozitul sau clientul cer adesea greutatea mărfii. Odoo o calculează din datele produselor: cantitatea de pe linie înmulțită cu valoarea de pe produs. Rezultatul este o estimare și nu înlocuiește cântărirea."
+msgstr "The carrier, the warehouse or the customer often ask for the weight of the goods. Odoo calculates it from the product data: the quantity on the line multiplied by the value on the product. The result is an estimate and does not replace weighing."
+
+msgid "Articolul descrie două funcții, care pot fi active separat:"
+msgstr "This article describes two functions, which can be active separately:"
+
+msgid "**Totalurile pe document**: greutatea brută și netă se salvează pe comenzi și facturi și se pot corecta."
+msgstr "**Totals on the document**: the gross and net weight are saved on orders and invoices and you can correct them."
+
+msgid "**Detaliile pe documentul tipărit**: oferta și factura arată greutatea și volumul pe fiecare linie și în total."
+msgstr "**Details on the printed document**: the quotation and the invoice show the weight and the volume on each line and in total."
+
+msgid "Dacă un ecran din articol lipsește din baza dumneavoastră, funcția respectivă nu este activată."
+msgstr "If a screen from this article is missing in your database, that function is not activated."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Setările de mai jos se fac o singură dată, de către administrator."
+msgstr "The administrator does the settings below only once."
+
+msgid "Verificați unitățile în **Setări → Configurări generale**, blocul **Unități de măsură**, câmpurile **Masă** și **Volum**."
+msgstr "Check the units in **Settings → General Settings**, the **Units of Measure** block, the **Weight** and **Volume** fields."
+
+msgid "Deschideți **Vânzări → Configurare → Setări** și găsiți blocul **Greutăți pe documente**."
+msgstr "Open **Sales → Configuration → Settings** and find the **Weights on documents** block."
+
+msgid "Bifați opțiunile de care aveți nevoie și salvați."
+msgstr "Select the options you need and save."
+
+msgid "![Setările Vânzări, blocul Greutăți pe documente](images/gvd_07_setari_greutati.png)"
+msgstr "![The Sales settings, the Weights on documents block](images/gvd_07_setari_greutati.png)"
+
+msgid "Setările Vânzări, blocul Greutăți pe documente"
+msgstr "The Sales settings, the Weights on documents block"
+
+msgid "Opțiune"
+msgstr "Option"
+
+msgid "Efect"
+msgstr "Effect"
+
+msgid "Implicit"
+msgstr "Default"
+
+msgid "**Greutăți pe oferte**"
+msgstr "**Weights on quotations**"
+
+msgid "Oferta și comanda tipărite arată greutățile și volumul."
+msgstr "The printed quotation and order show the weights and the volume."
+
+msgid "bifată"
+msgstr "selected"
+
+msgid "**Greutăți pe facturi**"
+msgstr "**Weights on invoices**"
+
+msgid "Factura către client arată greutățile și volumul."
+msgstr "The customer invoice shows the weights and the volume."
+
+msgid "nebifată"
+msgstr "not selected"
+
+msgid "**Doar greutatea brută**"
+msgstr "**Only the gross weight**"
+
+msgid "Documentul tipărit arată numai greutatea brută, pe linie și în total."
+msgstr "The printed document shows only the gross weight, per line and in total."
+
+msgid "**Copiază greutățile pe toate variantele**"
+msgstr "**Copy weights to all variants**"
+
+msgid "Valorile de pe produs ajung și la variante, inclusiv la cele create la cerere."
+msgstr "The values on the product also reach the variants, including those created on demand."
+
+msgid "Primele trei opțiuni se aplică pe compania activă. Ultima se aplică pentru toate companiile."
+msgstr "The first three options apply to the active company. The last one applies to all companies."
+
+msgid "1. Completați greutățile pe produse"
+msgstr "1\\. Fill in the weights on the products"
+
+msgid "În **Vânzări → Produse → Produse**, deschideți produsul."
+msgstr "In **Sales → Products → Products**, open the product."
+
+msgid "Deschideți pagina **Inventar**, grupul **Logistică**."
+msgstr "Open the **Inventory** tab, the **Logistics** group."
+
+msgid "Completați **Masă**, **Greutate netă** și **Volum**."
+msgstr "Fill in **Weight**, **Net Weight** and **Volume**."
+
+msgid "![Fișa produsului, pagina Inventar, grupul Logistică: Masă, Greutate netă și Volum](images/gvd_06_produs_logistica.png)"
+msgstr "![The product form, the Inventory tab, the Logistics group: Weight, Net Weight and Volume](images/gvd_06_produs_logistica.png)"
+
+msgid "Fișa produsului, pagina Inventar, grupul Logistică: Masă, Greutate netă și Volum"
+msgstr "The product form, the Inventory tab, the Logistics group: Weight, Net Weight and Volume"
+
+msgid "**Masă** este greutatea brută a unei unități de produs. Pe documentele tipărite apare cu numele **Greutate brută**. Scrieți **Greutate netă** în kilograme, fiindcă Odoo nu o convertește."
+msgstr "**Weight** is the gross weight of one unit of the product. On printed documents, it appears as **Gross weight**. Enter **Net Weight** in kilograms, because Odoo does not convert it."
+
+msgid "La produsele cu mai multe variante, completați **Greutate netă** pe fiecare variantă, din butonul **Variante**. **Masă** și **Volum** scrise pe produs se copiază pe toate variantele și le înlocuiesc valorile."
+msgstr "For products with several variants, fill in **Net Weight** on each variant, from the **Variants** button. **Weight** and **Volume** entered on the product are copied to all variants and replace their values."
+
+msgid "În exemplul de mai jos, adezivul are 25,5 kg brut și 25 kg net. Chitul are 5,2 kg brut și 5 kg net."
+msgstr "In the example below, the adhesive has 25.5 kg gross and 25 kg net. The grout has 5.2 kg gross and 5 kg net."
+
+msgid "2. Verificați greutatea pe comanda de vânzare"
+msgstr "2\\. Check the weight on the sales order"
+
+msgid "În **Vânzări → Comenzi → Oferte**, creați o ofertă și adăugați produsele."
+msgstr "In **Sales → Orders → Quotations**, create a quotation and add the products."
+
+msgid "Deschideți pagina **Weight**, din partea de jos a formularului."
+msgstr "Open the **Weight** tab, at the bottom of the form."
+
+msgid "Câmpurile **Greutate brută** și **Greutate netă** arată totalul tuturor liniilor cu produs. Secțiunile și notele nu intră în calcul. Greutatea brută este exprimată în kilograme. Numele paginii rămâne în engleză."
+msgstr "The **Gross Weight** and **Net Weight** fields show the total of all the lines with a product. Sections and notes are not included. The gross weight is expressed in kilograms. The tab name is in English in all interface languages."
+
+msgid "Pentru 10 saci de adeziv și 4 bucăți de chit, totalul este 275,80 kg brut și 270,00 kg net."
+msgstr "For 10 bags of adhesive and 4 units of grout, the total is 275.80 kg gross and 270.00 kg net."
+
+msgid "![Oferta cu pagina Weight deschisă: greutate brută 275,80 și greutate netă 270,00](images/gvd_01_comanda_vanzare_greutate.png)"
+msgstr "![The quotation with the Weight tab open: gross weight 275.80 and net weight 270.00](images/gvd_01_comanda_vanzare_greutate.png)"
+
+msgid "Oferta cu pagina Weight deschisă: greutate brută 275,80 și greutate netă 270,00"
+msgstr "The quotation with the Weight tab open: gross weight 275.80 and net weight 270.00"
+
+msgid "Totalurile se recalculează când schimbați produsul, cantitatea sau unitatea de măsură, și când adăugați sau ștergeți linii. Dacă linia are altă unitate, Odoo convertește întâi cantitatea în unitatea produsului."
+msgstr "The totals are recalculated when you change the product, the quantity or the unit of measure, and when you add or delete lines. If the line has another unit, Odoo first converts the quantity to the unit of the product."
+
+msgid "Pentru greutatea brută a fiecărei linii, afișați coloana opțională **Greutate brută**, din selectorul de coloane al liniilor."
+msgstr "For the gross weight of each line, show the optional **Gross weight** column, from the column selector of the lines."
+
+msgid "![Liniile ofertei, cu coloana Greutate brută](images/gvd_08_coloana_greutate.png)"
+msgstr "![The quotation lines, with the Gross weight column](images/gvd_08_coloana_greutate.png)"
+
+msgid "Liniile ofertei, cu coloana Greutate brută"
+msgstr "The quotation lines, with the Gross weight column"
+
+msgid "3. Corectați greutatea după cântărire"
+msgstr "3\\. Correct the weight after weighing"
+
+msgid "În pagina **Weight**, scrieți valoarea reală în **Greutate brută** sau **Greutate netă**."
+msgstr "On the **Weight** tab, enter the real value in **Gross Weight** or **Net Weight**."
+
+msgid "Salvați documentul."
+msgstr "Save the document."
+
+msgid "![Greutatea brută corectată manual la 340,00, iar greutatea netă rămasă la 270,00](images/gvd_03_corectie_manuala.png)"
+msgstr "![Gross weight corrected manually to 340.00, and net weight left at 270.00](images/gvd_03_corectie_manuala.png)"
+
+msgid "Greutatea brută corectată manual la 340,00, iar greutatea netă rămasă la 270,00"
+msgstr "Gross weight corrected manually to 340.00, and net weight left at 270.00"
+
+msgid "Corecția se pierde la următoarea modificare a liniilor. Faceți corecția după ce liniile sunt definitive."
+msgstr "The correction is lost at the next change of the lines. Make the correction after the lines are final."
+
+msgid "Corecția rămâne doar pe comandă. Ea nu se copiază pe factură și nu schimbă oferta tipărită."
+msgstr "The correction stays only on the order. It is not copied to the invoice and does not change the printed quotation."
+
+msgid "4. Trimiteți sau tipăriți oferta"
+msgstr "4\\. Send or print the quotation"
+
+msgid "La o ofertă, apăsați **Trimite** sau **Descarcă**."
+msgstr "On a quotation, click **Send** or **Download**."
+
+msgid "La o comandă confirmată, deschideți meniul **⋮** de lângă număr și alegeți **Cotație / Comandă**, sub **Tipăriți**."
+msgstr "On a confirmed order, open the **⋮** menu next to the number and select **Quotation / Order**, under **Print**."
+
+msgid "Cu opțiunea **Greutăți pe oferte** bifată, sub fiecare produs apar **Greutate netă**, **Greutate brută** și **Volum**. Sub sume apar **Greutate netă totală**, **Greutate brută totală** și **Volum total**. Valorile sunt marcate **(valori estimate)**."
+msgstr "With the **Weights on quotations** option selected, **Net weight**, **Gross weight** and **Volume** appear below each product. **Total net weight**, **Total gross weight** and **Total volume** appear below the amounts. The values are marked **(estimated values)**."
+
+msgid "![Oferta tipărită, cu greutățile sub linii și totalurile](images/gvd_09_oferta_tiparita.png)"
+msgstr "![The printed quotation, with the weights below the lines and the totals](images/gvd_09_oferta_tiparita.png)"
+
+msgid "Oferta tipărită, cu greutățile sub linii și totalurile"
+msgstr "The printed quotation, with the weights below the lines and the totals"
+
+msgid "Greutățile apar în documentul PDF, nu și pe pagina ofertei din portal. Pașii vânzării sunt descriși în articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "The weights appear in the PDF document, but not on the quotation page in the portal. The steps of the sale are described in the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "5. Verificați greutatea pe comanda de achiziție"
+msgstr "5\\. Check the weight on the purchase order"
+
+msgid "În aplicația **Achiziții**, deschideți cererea de ofertă sau comanda."
+msgstr "In the **Purchase** app, open the request for quotation or the order."
+
+msgid "Deschideți pagina **Weight**."
+msgstr "Open the **Weight** tab."
+
+msgid "Câmpurile se calculează și se corectează la fel ca la vânzare."
+msgstr "The fields are calculated and corrected in the same way as for sales."
+
+msgid "![Cerere de ofertă cu pagina Weight: greutate brută 1.124,00 și greutate netă 1.100,00](images/gvd_04_comanda_achizitie_greutate.png)"
+msgstr "![Request for quotation with the Weight tab: gross weight 1,124.00 and net weight 1,100.00](images/gvd_04_comanda_achizitie_greutate.png)"
+
+msgid "Cerere de ofertă cu pagina Weight: greutate brută 1.124,00 și greutate netă 1.100,00"
+msgstr "Request for quotation with the Weight tab: gross weight 1,124.00 and net weight 1,100.00"
+
+msgid "6. Verificați greutatea pe factură"
+msgstr "6\\. Check the weight on the invoice"
+
+msgid "Deschideți factura de client sau de furnizor."
+msgstr "Open the customer invoice or the vendor bill."
+
+msgid "Deschideți pagina **Alte informații**."
+msgstr "Open the **Other Info** tab."
+
+msgid "Sub **Poziție fiscală** apar **Greutate brută**, **Greutate netă** și **Greutatea ambalajului**. Primele două se calculează din liniile facturii. **Greutatea ambalajului** se completează manual, nu intră în total și nu se tipărește."
+msgstr "Below **Fiscal Position**, **Gross Weight**, **Net Weight** and **Package Weight** appear. The first two are calculated from the invoice lines. You fill in **Package Weight** manually; it is not included in the total and it is not printed."
+
+msgid "Puteți corecta valorile manual, după ce ați terminat de modificat factura."
+msgstr "You can correct the values manually, after you finish changing the invoice."
+
+msgid "![Pagina Alte informații a facturii, cu cele trei câmpuri de greutate](images/gvd_05_factura_alte_informatii.png)"
+msgstr "![The Other Info tab of the invoice, with the three weight fields](images/gvd_05_factura_alte_informatii.png)"
+
+msgid "Pagina Alte informații a facturii, cu cele trei câmpuri de greutate"
+msgstr "The Other Info tab of the invoice, with the three weight fields"
+
+msgid "7. Tipăriți factura"
+msgstr "7\\. Print the invoice"
+
+msgid "Deschideți factura de client confirmată."
+msgstr "Open the confirmed customer invoice."
+
+msgid "Apăsați **Tipăriți**."
+msgstr "Click **Print**."
+
+msgid "Ce apare pe factura tipărită depinde de funcțiile active."
+msgstr "What appears on the printed invoice depends on the active functions."
+
+msgid "**Totalurile pe document** se tipăresc sub comunicarea de plată, cu textele în engleză **Gross weight** și **New weight**. **New weight** este greutatea netă. Valorile nu au unitate de măsură."
+msgstr "**Totals on the document** are printed below the payment communication, with the English texts **Gross weight** and **New weight**. **New weight** is the net weight. The values have no unit of measure."
+
+msgid "Acest bloc apare pe factura de client care are comunicare de plată și greutate brută diferită de zero. Nu apare pe nota de credit către client."
+msgstr "This block appears on a customer invoice that has a payment communication and a gross weight other than zero. It does not appear on a customer credit note."
+
+msgid "![Factura tipărită, cu Gross weight 275,80 și New weight 270,00](images/gvd_02_factura_totaluri.png)"
+msgstr "![The printed invoice, with Gross weight 275.80 and New weight 270.00](images/gvd_02_factura_totaluri.png)"
+
+msgid "Factura tipărită, cu Gross weight 275,80 și New weight 270,00"
+msgstr "The printed invoice, with Gross weight 275.80 and New weight 270.00"
+
+msgid "**Detaliile pe linie** apar cu opțiunea **Greutăți pe facturi** bifată, ca la ofertă. Se aplică și notelor de credit către clienți. Ele folosesc datele produsului, nu valorile corectate din **Alte informații**."
+msgstr "**Details per line** appear with the **Weights on invoices** option selected, as for the quotation. They also apply to customer credit notes. They use the product data, not the values corrected in **Other Info**."
+
+msgid "![Factura tipărită, cu greutăți pe linii și totaluri](images/gvd_10_factura_detalii_linii.png)"
+msgstr "![The printed invoice, with weights on the lines and totals](images/gvd_10_factura_detalii_linii.png)"
+
+msgid "Factura tipărită, cu greutăți pe linii și totaluri"
+msgstr "The printed invoice, with weights on the lines and totals"
+
+msgid "Dacă ambele funcții sunt active, factura arată greutatea de două ori: o dată sub comunicarea de plată și o dată sub sume. Pentru a evita asta, lăsați nebifată opțiunea **Greutăți pe facturi**. Păstrați-o bifată doar dacă aveți nevoie de detaliile pe linie și de volum."
+msgstr "If both functions are active, the invoice shows the weight twice: once below the payment communication and once below the amounts. To avoid this, leave the **Weights on invoices** option not selected. Keep it selected only if you need the details per line and the volume."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Greutățile sunt zero."
+msgstr "The weights are zero."
+
+msgid "Completați produsul. Apoi schimbați cantitatea unei linii și reveniți la valoarea inițială."
+msgstr "Fill in the product. Then change the quantity of a line and go back to the initial value."
+
+msgid "Ați schimbat greutatea pe produs, iar totalul documentului este cel vechi."
+msgstr "You changed the weight on the product, and the total of the document is the old one."
+
+msgid "Totalul salvat se recalculează doar la modificarea liniilor. Modificați o linie sau corectați manual."
+msgstr "The saved total is recalculated only when the lines change. Change a line or correct it manually."
+
+msgid "Factura este confirmată și totalul este greșit."
+msgstr "The invoice is confirmed and the total is wrong."
+
+msgid "Corectați valorile manual, în **Alte informații**."
+msgstr "Correct the values manually, in **Other Info**."
+
+msgid "Documentul tipărit din nou arată alte valori pe linii."
+msgstr "The document printed again shows other values on the lines."
+
+msgid "Detaliile pe linie folosesc greutatea actuală a produsului, nu pe cea de la data documentului."
+msgstr "The details per line use the current weight of the product, not the weight on the date of the document."
+
+msgid "O factură deja trimisă nu se schimbă după modificarea opțiunilor."
+msgstr "An invoice that was already sent does not change after you change the options."
+
+msgid "Odoo păstrează documentul salvat la prima trimitere."
+msgstr "Odoo keeps the document saved at the first sending."
+
+msgid "O linie tipărită nu are greutăți."
+msgstr "A printed line has no weights."
+
+msgid "Produsul nu are masă, greutate netă sau volum. Cu **Doar greutatea brută**, contează numai **Masă**."
+msgstr "The product has no weight, net weight or volume. With **Only the gross weight**, only **Weight** counts."
+
+msgid "Nu vedeți greutățile pe factura tipărită detaliat."
+msgstr "You do not see the weights on the detailed printed invoice."
+
+msgid "Verificați **Greutăți pe facturi** pe compania facturii. Facturile cu linii grupate nu arată detaliile."
+msgstr "Check **Weights on invoices** on the company of the invoice. Invoices with grouped lines do not show the details."
+
+msgid "Nu vedeți pagina **Inventar** pe produs."
+msgstr "You do not see the **Inventory** tab on the product."
+
+msgid "Produsul nu trebuie să fie serviciu sau combo. Cereți dreptul **Operator** în Inventar."
+msgstr "The product must not be a service or a combo. Ask for the **User** right in Inventory."
+
+msgid "O variantă creată la cerere nu are greutate."
+msgstr "A variant created on demand has no weight."
+
+msgid "Bifați **Copiază greutățile pe toate variantele** înainte de a crea variante noi."
+msgstr "Select **Copy weights to all variants** before you create new variants."
+

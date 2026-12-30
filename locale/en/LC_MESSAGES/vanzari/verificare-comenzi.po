@@ -1,0 +1,433 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Verificarea comenzilor înainte de procesare"
+msgstr "Order verification before processing"
+
+msgid "Unele comenzi nu trebuie procesate fără o verificare, de exemplu la un ramburs mare. Odoo reține comanda și arată motivul, iar un utilizator aprobă."
+msgstr "Some orders must not be processed without a check, for example when the cash on delivery amount is high. Odoo holds the order and shows the reason, and a user approves it."
+
+msgid "Articolul este pentru operatorul de comenzi, pentru responsabilul de vânzări și pentru gestionarul de depozit. Verificarea nu generează note contabile."
+msgstr "This article is for the order operator, the sales manager and the warehouse keeper. The verification creates no journal entries."
+
+msgid "Ce funcții aveți"
+msgstr "Which functions you have"
+
+msgid "Funcție"
+msgstr "Function"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Cu ce există"
+msgstr "Available with"
+
+msgid "Verificarea comenzii"
+msgstr "Order verification"
+
+msgid "Arată motivele și le aprobați. Poate opri butonul **Confirmă** din formular."
+msgstr "Shows the reasons and you approve them. It can stop the **Confirm** button on the form."
+
+msgid "Doar cu modulul Terrabit pentru verificarea comenzilor."
+msgstr "Only with the Terrabit module for order verification."
+
+msgid "Reținerea livrării"
+msgstr "Delivery hold"
+
+msgid "Blochează livrarea cât timp un motiv este deschis."
+msgstr "Blocks the delivery while a reason is open."
+
+msgid "Doar cu modulul Terrabit pentru livrări reținute."
+msgstr "Only with the Terrabit module for held deliveries."
+
+msgid "Verificarea la curierat"
+msgstr "Courier verification"
+
+msgid "Judecă rambursul după suma de încasat și arată motivul la expediere."
+msgstr "Evaluates the cash on delivery by the amount to collect and shows the reason at shipping."
+
+msgid "Doar cu modulul Terrabit pentru verificarea la curierat."
+msgstr "Only with the Terrabit module for courier verification."
+
+msgid "**Atenție:** fără reținerea livrării, motivele de dinaintea livrării sunt doar un semnal. Livrarea poate fi validată."
+msgstr "**Warning:** without the delivery hold, the reasons before delivery are only a signal. The delivery can be validated."
+
+msgid "Butoanele **Amână** și **Eliberează** sunt descrise în articolul [Amânarea livrării până la încasare](amanare-livrare.md)."
+msgstr "The **Postpone** and **Release** buttons are described in the article [Delaying a delivery until payment](amanare-livrare.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Pentru reguli, aveți nevoie de drepturi de administrator în **Vânzări**."
+msgstr "For the rules, you need administrator rights in **Sales**."
+
+msgid "Pentru aprobare, aveți nevoie de drepturi de utilizator în **Vânzări**."
+msgstr "For approval, you need user rights in **Sales**."
+
+msgid "Unele reguli cer și grupul **Aprobă comenzile reținute**. Administratorii de vânzări îl au automat."
+msgstr "Some rules also require the **Approve held sale orders** group. Sales administrators have it automatically."
+
+msgid "1. Activați regulile"
+msgstr "1\\. Activate the rules"
+
+msgid "Deschideți **Vânzări → Configurare → Reguli de verificare comenzi**."
+msgstr "Open **Sales → Configuration → Order Review Rules**."
+
+msgid "La fiecare regulă dorită, porniți comutatorul **Activ**."
+msgstr "For each rule that you want, turn on the **Active** switch."
+
+msgid "Regulă"
+msgstr "Rule"
+
+msgid "Reține comanda când"
+msgstr "Holds the order when"
+
+msgid "Oprește"
+msgstr "Stops"
+
+msgid "**Fereastră de așteptare după plasarea comenzii**"
+msgstr "**Waiting window after the order is placed**"
+
+msgid "Nu au trecut cele 15 minute."
+msgstr "The 15 minutes have not passed."
+
+msgid "confirmarea"
+msgstr "the confirmation"
+
+msgid "**Ramburs mare**"
+msgstr "**High cash on delivery**"
+
+msgid "Rambursul depășește 3.500."
+msgstr "The cash on delivery exceeds 3,500."
+
+msgid "livrarea"
+msgstr "the delivery"
+
+msgid "**Plată online nefinalizată**"
+msgstr "**Online payment not completed**"
+
+msgid "Plata începută nu este încheiată."
+msgstr "The started payment is not finished."
+
+msgid "**Adresă de livrare incompletă**"
+msgstr "**Delivery address incomplete**"
+
+msgid "Lipsește localitatea, codul poștal sau telefonul."
+msgstr "The city, the postal code or the phone is missing."
+
+msgid "**Ridicare la comandă online**"
+msgstr "**Pickup on an online order**"
+
+msgid "O comandă online cere ridicare personală."
+msgstr "An online order asks for pickup by the customer."
+
+msgid "**Produs de expediat separat, comandat cu alte produse**"
+msgstr "**Product shipped separately, ordered with other goods**"
+
+msgid "Produsul marcat apare lângă alte bunuri."
+msgstr "The marked product appears next to other goods."
+
+msgid "Aceste șase reguli sunt oprite la instalare. Pragul, minutele și **Grup de aprobare** se modifică în listă."
+msgstr "These six rules are off at installation. You change the threshold, the minutes and the **Approval Group** in the list."
+
+msgid "![Lista regulilor de verificare, cu poarta, tipul, pragul de ramburs și grupul de aprobare](images/vco_01_reguli.png)"
+msgstr "![The list of review rules, with the gate, the kind, the cash on delivery threshold and the approval group](images/vco_01_reguli.png)"
+
+msgid "Lista regulilor de verificare, cu poarta, tipul, pragul de ramburs și grupul de aprobare"
+msgstr "The list of review rules, with the gate, the kind, the cash on delivery threshold and the approval group"
+
+msgid "Un motiv de tip **Temporar** dispare singur, odată cu condiția. Un motiv de tip **Aprobare manuală** așteaptă un utilizator, iar plata nefinalizată ajunge aici după 120 de minute."
+msgstr "A reason of the **Temporary** kind disappears by itself, together with the condition. A reason of the **Manual Approval** kind waits for a user, and the unfinished payment gets here after 120 minutes."
+
+msgid "**Atenție:** pragul de 3.500 este o regulă internă de verificare, nu un plafon legal. Aprobarea în Odoo nu schimbă regulile privind încasările în numerar. Pentru plafonul de numerar la ramburs, confirmați cu contabilul."
+msgstr "**Warning:** the threshold of 3,500 is an internal verification rule, not a legal limit. The approval in Odoo does not change the rules on cash collections. For the cash limit on cash on delivery, confirm with your accountant."
+
+msgid "2. Marcați metodele și produsele"
+msgstr "2\\. Mark the methods and the products"
+
+msgid "Pentru ridicare personală, deschideți **Vânzări → Configurare → Livrări** și deschideți metoda."
+msgstr "For pickup by the customer, open **Sales → Configuration → Deliveries** and open the method."
+
+msgid "Bifați **Ridicare de către client**."
+msgstr "Select **Pickup by Customer**."
+
+msgid "![Metoda de livrare Ridicare din magazin, cu bifa Ridicare de către client](images/vco_02_metoda_ridicare.png)"
+msgstr "![The Store Pickup delivery method, with Pickup by Customer selected](images/vco_02_metoda_ridicare.png)"
+
+msgid "Metoda de livrare Ridicare din magazin, cu bifa Ridicare de către client"
+msgstr "The Store Pickup delivery method, with Pickup by Customer selected"
+
+msgid "Pentru un produs cu colet propriu, deschideți produsul."
+msgstr "For a product with its own parcel, open the product."
+
+msgid "În pagina **Informații generale**, bifați **Se expediază în colet separat**."
+msgstr "On the **General Information** tab, select **Ships in a Separate Parcel**."
+
+msgid "![Fișa produsului Topper lână, cu bifa Se expediază în colet separat](images/vco_03_produs_colet_separat.png)"
+msgstr "![The Wool Topper product form, with Ships in a Separate Parcel selected](images/vco_03_produs_colet_separat.png)"
+
+msgid "Fișa produsului Topper lână, cu bifa Se expediază în colet separat"
+msgstr "The Wool Topper product form, with Ships in a Separate Parcel selected"
+
+msgid "3. Citiți motivele pe comandă"
+msgstr "3\\. Read the reasons on the order"
+
+msgid "Odoo verifică regulile când creați sau modificați comanda și când se schimbă starea plății."
+msgstr "Odoo checks the rules when you create or change the order and when the payment status changes."
+
+msgid "Deschideți comanda."
+msgstr "Open the order."
+
+msgid "Citiți banda **Reținută pentru verificare** sau **În așteptare, se reverifică automat**."
+msgstr "Read the **Held for review** or **Waiting, re-checked automatically** banner."
+
+msgid "Butonul **Verificări** arată toate motivele, cu starea **Deschis**, **Rezolvat** sau **Aprobat**."
+msgstr "The **Reviews** button shows all the reasons, with the **Open**, **Resolved** or **Approved** status."
+
+msgid "![Comandă confirmată, reținută pentru ramburs mare](images/vco_04_comanda_retinuta.png)"
+msgstr "![Confirmed order, held for high cash on delivery](images/vco_04_comanda_retinuta.png)"
+
+msgid "Comandă confirmată, reținută pentru ramburs mare"
+msgstr "Confirmed order, held for high cash on delivery"
+
+msgid "4. Aprobați motivele"
+msgstr "4\\. Approve the reasons"
+
+msgid "**Cine face pasul:** operatorul de comenzi sau responsabilul de vânzări."
+msgstr "**Who does this step:** the order operator or the sales manager."
+
+msgid "Verificați fiecare motiv, de exemplu sunați clientul."
+msgstr "Check each reason, for example call the customer."
+
+msgid "Apăsați **Aprobă** lângă motiv."
+msgstr "Click **Approve** next to the reason."
+
+msgid "Pentru toate motivele odată, apăsați **Aprobă verificările**, completați **Notă** și apăsați **Aprobă**."
+msgstr "For all the reasons at once, click **Approve Reviews**, fill in **Note** and click **Approve**."
+
+msgid "**Atenție:** și un motiv temporar poate fi aprobat. La motivele de plată, verificați întâi că banii au ajuns."
+msgstr "**Warning:** a temporary reason can also be approved. For the payment reasons, first check that the money has arrived."
+
+msgid "Odoo salvează cine a aprobat și când. Dacă suma verificată se schimbă, motivul se deschide din nou."
+msgstr "Odoo saves who approved and when. If the checked amount changes, the reason opens again."
+
+msgid "![Lista motivelor unei comenzi, cu un motiv aprobat și unul deschis](images/vco_06_istoric.png)"
+msgstr "![The list of reasons of an order, with one approved reason and one open reason](images/vco_06_istoric.png)"
+
+msgid "Lista motivelor unei comenzi, cu un motiv aprobat și unul deschis"
+msgstr "The list of reasons of an order, with one approved reason and one open reason"
+
+msgid "5. Confirmați o ofertă reținută"
+msgstr "5\\. Confirm a held quotation"
+
+msgid "Pe ofertă, apăsați **Confirmă**."
+msgstr "On the quotation, click **Confirm**."
+
+msgid "Dacă puteți aproba motivele, se deschide fereastra **Confirmă comanda reținută**. Apăsați **Aprobă**, iar Odoo confirmă oferta. Altfel, Odoo afișează lista motivelor și oferta rămâne neconfirmată."
+msgstr "If you can approve the reasons, the **Confirm Held Order** window opens. Click **Approve**, and Odoo confirms the quotation. Otherwise, Odoo shows the list of reasons and the quotation stays unconfirmed."
+
+msgid "![Fereastra Confirmă comanda reținută, cu motivul ferestrei de așteptare și butonul Aprobă](images/vco_13_confirmare_retinuta.png)"
+msgstr "![The Confirm Held Order window, with the waiting window reason and the Approve button](images/vco_13_confirmare_retinuta.png)"
+
+msgid "Fereastra Confirmă comanda reținută, cu motivul ferestrei de așteptare și butonul Aprobă"
+msgstr "The Confirm Held Order window, with the waiting window reason and the Approve button"
+
+msgid "**Atenție:** această oprire acționează numai la butonul **Confirmă** din formular. **Acțiuni → Confirmă comenzile** din listă, semnarea sau plata online confirmă oferta fără această verificare, iar motivul ferestrei de așteptare se închide. Regulile de dinaintea livrării se aplică și atunci."
+msgstr "**Warning:** this stop acts only on the **Confirm** button on the form. **Actions → Confirm Orders** from the list, the online signature or the online payment confirm the quotation without this check, and the waiting window reason closes. The rules before delivery apply in that case too."
+
+msgid "6. Lucrați coada zilnică"
+msgstr "6\\. Work through the daily queue"
+
+msgid "Deschideți **Vânzări → Comenzi → Comenzi** sau **Oferte**."
+msgstr "Open **Sales → Orders → Orders** or **Quotations**."
+
+msgid "În căutare, selectați filtrul **De verificat**."
+msgstr "In the search, select the **To Review** filter."
+
+msgid "Coloana **Stare verificare** arată **De verificat** sau **În așteptare**. Pentru mai multe comenzi, selectați-le și alegeți **Acțiuni → Aprobă verificările**. Citiți întâi motivele, deoarece aprobarea le acoperă pe toate."
+msgstr "The **Review State** column shows **To Review** or **Waiting**. For several orders, select them and choose **Actions → Approve Reviews**. Read the reasons first, because the approval covers all of them."
+
+msgid "![Lista comenzilor de vânzare, cu marcajul De verificat](images/vco_05_lista_comenzi.png)"
+msgstr "![The list of sales orders, with the To Review mark](images/vco_05_lista_comenzi.png)"
+
+msgid "Lista comenzilor de vânzare, cu marcajul De verificat"
+msgstr "The list of sales orders, with the To Review mark"
+
+msgid "7. Livrarea reținută"
+msgstr "7\\. The held delivery"
+
+msgid "Pașii 7 și 8 există doar cu modulul Terrabit pentru livrări reținute."
+msgstr "Steps 7 and 8 exist only with the Terrabit module for held deliveries."
+
+msgid "**Cine face pasul:** gestionarul de depozit."
+msgstr "**Who does this step:** the warehouse keeper."
+
+msgid "În comandă, apăsați butonul **Livrare**."
+msgstr "In the order, click the **Delivery** button."
+
+msgid "Livrarea are banda **Amânată** și lista **Livrare reținută pentru verificare**. **Validează** este refuzat, iar bifa **Amânată** nu poate fi scoasă. Cereți aprobarea de la vânzări."
+msgstr "The delivery has the **Postponed** ribbon and the **Delivery held for review** list. **Validate** is refused, and the **Postponed** option cannot be cleared. Ask the sales team for approval."
+
+msgid "![Mesajul care refuză validarea livrării și arată motivul de ramburs](images/vco_14_validare_refuzata.png)"
+msgstr "![The message that refuses the validation of the delivery and shows the cash on delivery reason](images/vco_14_validare_refuzata.png)"
+
+msgid "Mesajul care refuză validarea livrării și arată motivul de ramburs"
+msgstr "The message that refuses the validation of the delivery and shows the cash on delivery reason"
+
+msgid "![Livrare amânată, cu motivul de ramburs și stocul disponibil](images/vco_07_livrare_retinuta.png)"
+msgstr "![Postponed delivery, with the cash on delivery reason and the available stock](images/vco_07_livrare_retinuta.png)"
+
+msgid "Livrare amânată, cu motivul de ramburs și stocul disponibil"
+msgstr "Postponed delivery, with the cash on delivery reason and the available stock"
+
+msgid "Modulul adaugă trei reguli active: **Livrare amânată de un operator** (butonul **Amână**), **Furnizorul de plată reține livrarea** și **Transfer bancar neprimit**."
+msgstr "The module adds three active rules: **Delivery postponed by an operator** (the **Postpone** button), **Payment provider holds the delivery** and **Wire transfer not received**."
+
+msgid "![Comandă amânată manual, cu numele utilizatorului în motiv](images/vco_09_amanare_manuala.png)"
+msgstr "![Manually postponed order, with the user name in the reason](images/vco_09_amanare_manuala.png)"
+
+msgid "Comandă amânată manual, cu numele utilizatorului în motiv"
+msgstr "Manually postponed order, with the user name in the reason"
+
+msgid "8. Eliberați livrarea"
+msgstr "8\\. Release the delivery"
+
+msgid "**Cine face pasul:** responsabilul de vânzări sau operatorul, cu drepturi în **Vânzări** și în **Inventar**."
+msgstr "**Who does this step:** the sales manager or the operator, with rights in **Sales** and in **Inventory**."
+
+msgid "Pe comandă, apăsați **Eliberează**."
+msgstr "On the order, click **Release**."
+
+msgid "Verificați motivele, completați **Notă** și apăsați **Aprobă**."
+msgstr "Check the reasons, fill in **Note** and click **Approve**."
+
+msgid "![Fereastra Eliberează livrarea reținută, cu motivul de ramburs](images/vco_08_eliberare.png)"
+msgstr "![The Release Held Delivery window, with the cash on delivery reason](images/vco_08_eliberare.png)"
+
+msgid "Fereastra Eliberează livrarea reținută, cu motivul de ramburs"
+msgstr "The Release Held Delivery window, with the cash on delivery reason"
+
+msgid "Dacă nu aveți dreptul să aprobați toate motivele, Odoo nu eliberează nimic. Când nu mai există motive deschise, livrarea este eliberată și o puteți valida."
+msgstr "If you do not have the right to approve all the reasons, Odoo releases nothing. When there are no more open reasons, the delivery is released and you can validate it."
+
+msgid "![Livrare în starea Pregătit, cu bifa Amânată scoasă](images/vco_10_livrare_eliberata.png)"
+msgstr "![Delivery in the Ready state, with the Postponed option cleared](images/vco_10_livrare_eliberata.png)"
+
+msgid "Livrare în starea Pregătit, cu bifa Amânată scoasă"
+msgstr "Delivery in the Ready state, with the Postponed option cleared"
+
+msgid "O amânare pusă manual pe transfer sau de altă funcție rămâne după aprobare."
+msgstr "A postponement set manually on the transfer or by another function stays after the approval."
+
+msgid "9. Expediați în lot"
+msgstr "9\\. Ship in bulk"
+
+msgid "Acest pas există cu modulele Terrabit pentru curierat, livrări reținute și verificarea la curierat."
+msgstr "This step exists with the Terrabit modules for couriers, held deliveries and courier verification."
+
+msgid "În **Vânzări → Comenzi → Comenzi**, selectați comenzile."
+msgstr "In **Sales → Orders → Orders**, select the orders."
+
+msgid "Alegeți **Acțiuni → Trimite la curier** sau **Acțiuni → Validare Livrări**."
+msgstr "Choose **Actions → Send to Carrier** or **Actions → Validate Deliveries**."
+
+msgid "Comanda reținută nu este procesată, iar mesajul arată motivul. Aprobați motivul și reluați acțiunea."
+msgstr "The held order is not processed, and the message shows the reason. Approve the reason and repeat the action."
+
+msgid "![Fereastra Trimite la curier, cu comanda reținută și motivul](images/vco_11_trimite_la_curier.png)"
+msgstr "![The Send to Carrier window, with the held order and the reason](images/vco_11_trimite_la_curier.png)"
+
+msgid "Fereastra Trimite la curier, cu comanda reținută și motivul"
+msgstr "The Send to Carrier window, with the held order and the reason"
+
+msgid "![Validare Livrări, cu notificarea care numește motivul reținerii](images/vco_12_validare_livrari.png)"
+msgstr "![Validate Deliveries, with the notification that names the hold reason](images/vco_12_validare_livrari.png)"
+
+msgid "Validare Livrări, cu notificarea care numește motivul reținerii"
+msgstr "Validate Deliveries, with the notification that names the hold reason"
+
+msgid "La **Ramburs mare**, verificarea la curierat judecă suma rămasă de încasat. Ea scade plățile online efectuate sau autorizate. Comanda fără transportator nu este ramburs."
+msgstr "For **High cash on delivery**, the courier verification evaluates the amount still to collect. It subtracts the online payments that are done or authorized. An order without a carrier is not cash on delivery."
+
+msgid "**Atenție:** orice comandă cu transportator și neîncasată este socotită ramburs, și când clientul plătește la termen. Astfel de comenzi le aprobați manual."
+msgstr "**Warning:** any order with a carrier that is not paid is counted as cash on delivery, even when the customer has credit terms. You approve such orders manually."
+
+msgid "Fără această funcție, rambursul este recunoscut doar dacă plata comenzii este de tip numerar la livrare."
+msgstr "Without this function, cash on delivery is recognized only if the payment of the order is of the cash on delivery type."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați completat adresa pe contact, dar motivul este încă deschis."
+msgstr "You completed the address on the contact, but the reason is still open."
+
+msgid "Așteptați reverificarea, care rulează la 5 minute."
+msgstr "Wait for the re-check, which runs every 5 minutes."
+
+msgid "Ați activat o regulă, dar comenzile vechi nu au motive."
+msgstr "You activated a rule, but the old orders have no reasons."
+
+msgid "Regula se aplică la crearea sau modificarea comenzii."
+msgstr "The rule applies when the order is created or changed."
+
+msgid "Comanda este în altă monedă."
+msgstr "The order is in another currency."
+
+msgid "Pragul de ramburs se compară cu suma în moneda comenzii, fără conversie."
+msgstr "The cash on delivery threshold is compared with the amount in the order currency, without conversion."
+
+msgid "Comanda are un produs cu colet separat și alte bunuri."
+msgstr "The order has a product with a separate parcel and other goods."
+
+msgid "Împărțiți livrarea, apoi aprobați motivul."
+msgstr "Split the delivery, then approve the reason."
+
+msgid "Ora din motivul ferestrei de așteptare nu se potrivește."
+msgstr "The time in the waiting window reason does not match."
+
+msgid "Ora poate fi în alt fus orar. Fereastra se încheie la 15 minute de la data comenzii."
+msgstr "The time can be in another time zone. The window ends 15 minutes after the order date."
+
+msgid "Ați adăugat produse după ce ați aprobat coletul separat."
+msgstr "You added products after you approved the separate parcel."
+
+msgid "Motivul rămâne aprobat. Verificați din nou cum se împarte livrarea."
+msgstr "The reason stays approved. Check again how the delivery is split."
+
+msgid "Mesajul unui motiv apare în engleză, de exemplu **Cash on delivery**."
+msgstr "The message of a reason appears in English in another interface language, for example **Cash on delivery**."
+
+msgid "Este același motiv, rescris de reverificarea automată. Aprobați-l la fel."
+msgstr "It is the same reason, rewritten by the automatic re-check. Approve it in the same way."
+
+msgid "Aveți livrare în doi sau trei pași."
+msgstr "You deliver in two or three steps."
+
+msgid "Reținerea se aplică tuturor pașilor deschiși."
+msgstr "The hold applies to all the open steps."
+
+msgid "Livrările erau amânate înainte de instalare."
+msgstr "The deliveries were postponed before the installation."
+
+msgid "Aprobați motivul manual primit de fiecare."
+msgstr "Approve the manual reason that each of them received."
+
