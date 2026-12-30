@@ -1,0 +1,620 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/contabilitate/mesaje-spv.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/mesaje-spv.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Gestionare facturi furnizori prin Mesaje SPV" href="gestionare-facturi-furnizori-prin-mesaje-spv.html"><link rel="prev" title="E-factura clienți: corectare și trimitere automată" href="e-factura-clienti-corectare-si-trimitere-automata.html">
+        <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/mesaje-spv.html">
+        <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
+        <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
+
+    <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
+        <title>Mesaje SPV - Odoo 20 Manual</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/terrabit.css?v=6ecda574" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #006F42;
+  --color-brand-content: #006F42;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #9CCB8E;
+  --color-brand-content: #9CCB8E;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #9CCB8E;
+  --color-brand-content: #9CCB8E;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">Odoo 20 Manual</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  <div class="sidebar-logo-container">
+    <img class="sidebar-logo only-light" src="../_static/terrabit_logo.svg" alt="Light Logo"/>
+    <img class="sidebar-logo only-dark" src="../_static/terrabit_logo_dark.svg" alt="Dark Logo"/>
+  </div>
+  
+  <span class="sidebar-brand-text">Odoo 20 Manual</span>
+  
+</a><div class="tb-versiuni">
+  <span class="tb-versiune-activa" aria-current="true">Odoo 20</span>
+  <a href="https://www.terrabit.ro/manuale">Odoo 19</a>
+</div><div class="tb-versiuni tb-limbi">
+  <a href="../../contabilitate/mesaje-spv.html" hreflang="ro" lang="ro">Română</a>
+  <span class="tb-versiune-activa" aria-current="true" lang="en">English</span>
+</div><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul class="current">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../procese-esentiale.html">Procese esențiale</a><input aria-label="Toggle navigation of Procese esențiale" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../procese-esentiale/cautare-filtrare-grupare-inregistrari.html">Căutare, filtrare, grupare înregistrări</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../procese-esentiale/creare-to-do.html">Creare To-Do</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../contacte.html">Contacte</a><input aria-label="Toggle navigation of Contacte" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/gestionare-contacte.html">Gestionare contacte</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/date-comerciale-contact.html">Datele comerciale și de facturare ale contactului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/date-personale-si-partener-generic.html">Datele personale și partenerul generic</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/imbinare-contacte.html">Îmbinare contacte</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/etichetare-contacte.html">Etichetare contacte</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/arhivare-contacte.html">Arhivare contacte</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/creare-cont-bancar-in-contact.html">Creare cont bancar în contact</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../vanzari.html">Vânzări</a><input aria-label="Toggle navigation of Vânzări" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/formular-de-oferta.html">Formular de ofertă</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/configurare-liste-de-pret.html">Configurare liste de preț</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-de-vanzare-cu-reducere.html">Comandă de vânzare cu reducere</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/cantitate-minima-si-multiplu.html">Cantitate minimă și multiplu de vânzare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/scanare-cotatie.html">Adăugarea produselor pe cotație prin scanare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-in-valuta.html">Comandă de vânzare în valută</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-de-vanzare-livrare-integrala.html">Comandă de vânzare - livrare integrală</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-de-vanzare-livrare-cu-restanta.html">Comandă de vânzare - livrare cu restanță</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-de-vanzare-servicii.html">Comandă de vânzare - servicii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/vanzare-de-produse-facute-la-comanda-mto.html">Vânzare de produse făcute la comandă (MTO)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/livrare-directa-de-la-furnizor.html">Livrare directă de la furnizor la client</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/amanare-livrare.html">Amânarea livrării până la încasare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retur-produse-stocabile.html">Retur produse stocabile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-de-vanzare-cu-factura-de-avans.html">Comandă de vânzare cu factură de avans</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/facturare-din-livrari.html">Facturarea din livrări și loturi</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/livrare-din-factura.html">Vânzare directă cu livrare din factură</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/facturare-doar-din-comenzi.html">Facturarea produselor stocabile din comenzi</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/incasarea-comenzilor.html">Încasarea comenzilor de vânzare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/verificare-comenzi.html">Verificarea comenzilor înainte de procesare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/verificare-comenzi-livrari.html">Verificarea zilnică a comenzilor și livrărilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/urmarire-comenzi-in-lista.html">Urmărirea comenzilor și a stadiului lor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/marja/01-controlul-marjei-prezentare-si-configurare.html">Controlul costului, marjei și profitului pe vânzări</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/marja/02-marja-pe-comanda-si-vanzarea-sub-cost.html">Marja pe comandă și vânzarea sub cost</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/marja/03-costul-marfii-si-costul-kitului.html">Costul mărfii pe comandă și costul kitului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/marja/04-costul-pe-factura-si-raportul-de-profit.html">Costul pe factură și raportul de profit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/marja/05-vanzarile-din-magazin-in-raportul-de-profit.html">Vânzările din magazin în raportul de profit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/tablou-bord-vanzari.html">Tabloul de bord al vânzărilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/analiza-vanzarilor-si-facturilor.html">Analiza vânzărilor și a facturilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/generare-awb-curieri.html">Generare AWB curieri</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retururi-si-garantii/01-retururi-si-garantii-rma.html">Retururi și garanții (RMA)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retururi-si-garantii/02-cererea-de-retur-din-portal.html">Cererea de retur din contul clientului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retururi-si-garantii/03-aprobarea-si-trimiterea-coletului.html">Aprobarea cererii și trimiterea coletului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retururi-si-garantii/04-receptia-si-verificarea.html">Recepția coletului și verificarea produselor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retururi-si-garantii/05-rezolvarea-si-inchiderea.html">Rezolvarea și închiderea cererii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retururi-si-garantii/06-extensii-loturi-retragere-asistenta.html">Extensii: loturi, retragerea din contract și asistența</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/limita-de-credit/01-control-limita-de-credit.html">Control limită de credit pentru parteneri</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/limita-de-credit/02-setarile-verificarii.html">Setările verificării limitei de credit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/limita-de-credit/03-confirmarea-comenzilor-peste-limita.html">Confirmarea comenzilor peste limita de credit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/limita-de-credit/04-aprobarea-comenzilor-peste-limita.html">Aprobarea comenzilor peste limita de credit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/limita-de-credit/05-derogarea-temporara.html">Derogarea temporară de la limita de credit</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../achizitii.html">Achiziții</a><input aria-label="Toggle navigation of Achiziții" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/achizitie-integrala-produse-stocabile.html">Achiziție integrală produse stocabile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.html">Achiziție produse stocabile cu recepție pe bază de aviz</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/achizitie-de-servicii.html">Achiziție de servicii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/retur-de-produse-stocabile.html">Retur de produse stocabile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/cerere-de-oferta-comparativa-oferte-alternative.html">Cerere de ofertă comparativă (oferte alternative)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/aprovizionare-la-comanda-mto.html">Aprovizionare la comandă (MTO)</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../inventar.html">Inventar</a><input aria-label="Toggle navigation of Inventar" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/gestionare-produse.html">Gestionare produse</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/gestionare-produse-functii-suplimentare.html">Gestionare produse: funcții suplimentare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/variante-si-atribute.html">Variante și atribute</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/variante-si-atribute-reguli-si-cautare.html">Variante și atribute: reguli și căutare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/configurare-produs-de-tip-set.html">Configurare produs de tip set</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/transferuri-interne-de-stoc.html">Transferuri interne de stoc</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/definire-reguli-de-comandare.html">Definire reguli de comandare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/instrumente-de-reaprovizionare.html">Instrumente de reaprovizionare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/inventariere-fizica.html">Inventariere fizică</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/inventariere-fizica-pe-document.html">Inventariere pe document</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current has-children"><a class="reference internal" href="../contabilitate.html">Contabilitate</a><input aria-label="Toggle navigation of Contabilitate" checked="" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="e-factura-clienti.html">E-factura clienți</a></li>
+<li class="toctree-l2"><a class="reference internal" href="e-factura-clienti-corectare-si-trimitere-automata.html">E-factura clienți: corectare și trimitere automată</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Mesaje SPV</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gestionare-facturi-furnizori-prin-mesaje-spv.html">Gestionare facturi furnizori prin Mesaje SPV</a></li>
+<li class="toctree-l2"><a class="reference internal" href="facturi-furnizori-spv-comanda-de-achizitie.html">Facturi din SPV și comanda de achiziție</a></li>
+<li class="toctree-l2"><a class="reference internal" href="importul-facturii-pe-comanda-de-achizitie.html">Importul facturii pe comanda de achiziție</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reconcilieri-extrase-standard-odoo.html">Reconcilieri extrase standard Odoo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="modele-de-reconciliere.html">Modele de reconciliere</a></li>
+<li class="toctree-l2"><a class="reference internal" href="urmarire-plati-facturi-scadente.html">Urmărire plăți facturi scadente</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../casierie.html">Cash management</a><input aria-label="Toggle navigation of Cash management" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/01-registrul-de-casa.html">Cash register</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/02-plafoane-de-numerar.html">Cash limits</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/03-tabloul-casa-si-banca.html">The Cash and Bank dashboard and the treasury alerts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/04-dispozitia-de-casa.html">Cash payment or receipt order</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/05-monetarul-si-inchiderea-zilei.html">Cash count and day closing</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../resurse-umane.html">Resurse umane</a><input aria-label="Toggle navigation of Resurse umane" class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" role="switch" type="checkbox"/><label for="toctree-checkbox-8"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/creare-departamente.html">Creare departamente</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/creare-fisa-angajat.html">Creare fișă angajat</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/creare-fisa-angajat-cv-certificari.html">Creare fișă angajat: CV, competențe și certificări</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/creare-fisa-angajat-date-personale-salarizare.html">Creare fișă angajat: date personale și salarizare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/configurare-tipuri-de-concediu.html">Configurare tipuri de concediu</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/cerere-de-concediu.html">Cerere de concediu</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/aprobare-cerere-de-concediu.html">Aprobare cerere de concediu</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/configurare-plan-de-acumulare.html">Configurare plan de acumulare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/export-foaie-colectiva-de-prezenta.html">Export Foaie Colectivă de prezență</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/export-foaie-colectiva-de-prezenta-din-pontaj.html">Foaia colectivă de prezență din Pontaj</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../prezente.html">Prezențe</a><input aria-label="Toggle navigation of Prezențe" class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../prezente/creare-prezenta-intrare-si-iesire.html">Creare prezență intrare și ieșire</a></li>
+</ul>
+</li>
+</ul>
+
+</div></div>
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="mesaje-spv">
+<h1>Mesaje SPV<a class="headerlink" href="#mesaje-spv" title="Link to this heading">¶</a></h1>
+<p>În <strong>Mesaje SPV</strong> vedeți ce primește și ce trimite firma prin SPV. De aici descărcați fișierele și legați mesajele de facturile din Odoo.</p>
+<section id="inainte-de-a-incepe">
+<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Administratorul a configurat tokenul ANAF.</p></li>
+<li><p>Aveți dreptul <strong>Meniuri</strong> al localizării românești, ca să vedeți meniul <strong>SPV</strong>.</p></li>
+<li><p>Butoanele de lucru cer drepturi de contabil.</p></li>
+</ul>
+</section>
+<section id="deschideti-mesajele">
+<span id="1-deschideți-mesajele"></span><h2>1. Deschideți mesajele<a class="headerlink" href="#deschideti-mesajele" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Deschideți <strong>Facturare → Contabilitate → SPV → Mesaje SPV</strong>.</p></li>
+</ul>
+<p>Dacă firma folosește vederea împărțită, mesajele apar ca niște carduri.</p>
+<ul class="simple">
+<li><p>Apăsați pe un card. În dreapta apar partenerul, totalul, butoanele și factura citită din XML.</p></li>
+<li><p>Ca să deschideți formularul complet, apăsați săgeata spre exterior din panou.</p></li>
+</ul>
+<p><img alt="Carduri de mesaje SPV în stânga și factura mesajului selectat în dreapta" src="../_images/spv_01_vedere_impartita.png" /></p>
+<p>Pe ecrane înguste, un click deschide direct formularul.</p>
+</section>
+<section id="aduceti-mesajele-noi">
+<span id="2-aduceți-mesajele-noi"></span><h2>2. Aduceți mesajele noi<a class="headerlink" href="#aduceti-mesajele-noi" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>În listă, apăsați <strong>Actualizare</strong>.</p></li>
+</ul>
+<p>Odoo aduce lista mesajelor din ultimele zile, cel mult 60. Un mesaj nou are starea <strong>Ciornă</strong>. Odoo face această actualizare și automat, o dată pe zi.</p>
+<p>Ultima sincronizare reușită apare în setările <strong>E-Factura românească</strong>, la <strong>Ultima sincronizare a mesajelor SPV</strong>. Acolo administratorul modifică și numărul de zile. Dacă sincronizarea automată eșuează, contabilii-șefi și administratorii primesc o notificare.</p>
+<p><strong>Atenție:</strong> mesajele se pot descărca timp de 60 de zile. După aceea, ANAF le arhivează și le eliberează numai la cerere. Verificați data ultimei sincronizări.</p>
+</section>
+<section id="cititi-lista">
+<span id="3-citiți-lista"></span><h2>3. Citiți lista<a class="headerlink" href="#cititi-lista" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Apăsați pictograma de listă din dreapta sus.</p></li>
+</ul>
+<p><img alt="Lista mesajelor SPV cu referință, tip, date, sume, factură și stare" src="../_images/spv_02_lista.png" /></p>
+<ul class="simple">
+<li><p><strong>Referință</strong> este numărul facturii.</p></li>
+<li><p><strong>Tip</strong> arată dacă este factură de achiziție, de vânzare, cu bon, mesaj sau eroare.</p></li>
+<li><p><strong>Denumire partener</strong> vine din XML. Se vede și când partenerul nu există în Odoo.</p></li>
+<li><p><strong>Factură</strong> se completează după ce mesajul este legat de o factură.</p></li>
+</ul>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Stare</p></th>
+<th class="head"><p>Ce înseamnă</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Ciornă</strong></p></td>
+<td><p>Arhiva nu este descărcată.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Descărcat</strong></p></td>
+<td><p>Aveți arhiva și datele facturii.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Factură</strong></p></td>
+<td><p>Mesajul este legat de o factură în ciornă.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Efectuat</strong></p></td>
+<td><p>Factura legată este confirmată.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Eroare</strong></p></td>
+<td><p>Descărcarea a eșuat.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="descarcati-arhiva">
+<span id="4-descărcați-arhiva"></span><h2>4. Descărcați arhiva<a class="headerlink" href="#descarcati-arhiva" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Deschideți un mesaj în starea <strong>Ciornă</strong>.</p></li>
+<li><p>Apăsați <strong>Descarcă</strong>.</p></li>
+</ul>
+<p><img alt="Formularul unui mesaj în starea Ciornă, cu butonul Descarcă" src="../_images/spv_03_descarca.png" /></p>
+<p>Odoo completează referința, datele și sumele, iar starea devine <strong>Descărcat</strong>. Odoo descarcă arhivele și automat. După 3 încercări eșuate într-o zi, mesajul trece în <strong>Eroare</strong>, iar Odoo reîncearcă a doua zi.</p>
+</section>
+<section id="gasiti-factura">
+<span id="5-găsiți-factura"></span><h2>5. Găsiți factura<a class="headerlink" href="#gasiti-factura" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Apăsați <strong>Găsește factură</strong>.</p></li>
+</ul>
+<p><img alt="Mesaj legat de factura de furnizor, cu starea Efectuat și butonul Factură" src="../_images/spv_04_factura_gasita.png" /></p>
+<p>Odoo caută factura firmei după datele SPV sau după referință. Dacă o găsește, o leagă de mesaj și completează <strong>Factură</strong>. Dacă nu o găsește, mesajul rămâne neschimbat.</p>
+<p>Ca să creați factura de furnizor, vedeți <a class="reference internal" href="gestionare-facturi-furnizori-prin-mesaje-spv.html"><span class="std std-doc">Gestionare facturi furnizori prin Mesaje SPV</span></a>.</p>
+</section>
+<section id="descarcati-fisierele">
+<span id="6-descărcați-fișierele"></span><h2>6. Descărcați fișierele<a class="headerlink" href="#descarcati-fisierele" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Buton</p></th>
+<th class="head"><p>Ce primiți</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>ZIP</strong></p></td>
+<td><p>Arhiva cu XML-ul și sigiliul electronic al Ministerului Finanțelor. Aceasta este factura originală.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>XML</strong></p></td>
+<td><p>Fișierul XML al facturii.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>PDF ANAF</strong></p></td>
+<td><p>PDF generat de serviciul ANAF.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>PDF</strong></p></td>
+<td><p>PDF-ul pus de furnizor în XML.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>În formular, <strong>PDF</strong> afișează un mesaj dacă XML-ul nu conține PDF. În panou și în listă, pictograma PDF cere atunci PDF-ul de la ANAF.</p>
+</section>
+<section id="lucrati-cu-mai-multe-mesaje">
+<span id="7-lucrați-cu-mai-multe-mesaje"></span><h2>7. Lucrați cu mai multe mesaje<a class="headerlink" href="#lucrati-cu-mai-multe-mesaje" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Filtrați lista, de exemplu cu <strong>Ciornă</strong>, <strong>Facturi achiziție</strong> sau <strong>Necontabilizate</strong>.</p></li>
+<li><p>Selectați mesajele.</p></li>
+<li><p>Apăsați <strong>Descarcă</strong>, <strong>Găsește factură</strong> sau <strong>Arată factură</strong>.</p></li>
+</ul>
+<p><img alt="Șase mesaje selectate, cu butoanele de grup deasupra listei" src="../_images/spv_05_lucru_in_grup.png" /></p>
+<p>Dacă firma folosește exportul arhivelor, deschideți <strong>Acțiuni → Exporta atasamente</strong>. Selectați ce descărcați și gruparea după codul fiscal, apoi apăsați <strong>Aplica</strong>. Un utilizator fără drepturi de administrator apasă întâi <strong>Găsește factură</strong>.</p>
+<p><img alt="Meniul Acțiuni cu opțiunea Exporta atasamente" src="../_images/spv_06_exporta_atasamente.png" /></p>
+</section>
+<section id="tratati-mesajele-de-eroare">
+<span id="8-tratați-mesajele-de-eroare"></span><h2>8. Tratați mesajele de eroare<a class="headerlink" href="#tratati-mesajele-de-eroare" title="Link to this heading">¶</a></h2>
+<p>Un mesaj de tip <strong>Eroare</strong> arată că ANAF a respins o factură trimisă de firmă.</p>
+<ul class="simple">
+<li><p>Selectați filtrul <strong>Erori</strong>.</p></li>
+<li><p>Deschideți mesajul și citiți câmpul <strong>Eroare</strong>. Dacă este gol, apăsați întâi <strong>Descarcă</strong>.</p></li>
+<li><p>Apăsați <strong>Găsește factură</strong>.</p></li>
+</ul>
+<p>Pentru mai multe erori, selectați mesajele, apăsați <strong>Găsește factură</strong>, apoi <strong>Arată factură</strong>. Corectați facturile și trimiteți-le în lot.</p>
+<p><img alt="Mesaj de eroare legat de factura respinsă, cu textul erorii ANAF" src="../_images/spv_07_eroare.png" /></p>
+<p><strong>Atenție:</strong> pe factura găsită, Odoo șterge fișierele XML și PDF și golește starea de e-Factura. Corectați factura imediat, deoarece trimiterea automată o poate trimite din nou.</p>
+<p>Apoi trimiteți factura, ca în articolul <a class="reference internal" href="e-factura-clienti.html"><span class="std std-doc">E-factura clienți</span></a>. La fiecare <strong>Actualizare</strong>, Odoo șterge mesajele de eroare și le aduce din nou în <strong>Ciornă</strong>.</p>
+</section>
+<section id="cazuri-speciale">
+<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Situație</p></th>
+<th class="head"><p>Ce faceți</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Furnizorul nu există în Odoo.</p></td>
+<td><p>Nu creați nimic acum. Odoo îl creează odată cu factura.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Găsește factură</strong> nu găsește factura.</p></td>
+<td><p>Verificați numărul de pe factura din Odoo.</p></td>
+</tr>
+<tr class="row-even"><td><p>Firma verifică facturile primite înainte de înregistrare.</p></td>
+<td><p>Folosiți butoanele <strong>Acceptă</strong> și <strong>Respinge</strong> pe mesajele de achiziție.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="gestionare-facturi-furnizori-prin-mesaje-spv.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">Gestionare facturi furnizori prin Mesaje SPV</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="e-factura-clienti-corectare-si-trimitere-automata.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">E-factura clienți: corectare și trimitere automată</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2026, Terrabit Solutions
+            </div>
+            Made with 
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Mesaje SPV</a><ul>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
+<li><a class="reference internal" href="#deschideti-mesajele">1. Deschideți mesajele</a></li>
+<li><a class="reference internal" href="#aduceti-mesajele-noi">2. Aduceți mesajele noi</a></li>
+<li><a class="reference internal" href="#cititi-lista">3. Citiți lista</a></li>
+<li><a class="reference internal" href="#descarcati-arhiva">4. Descărcați arhiva</a></li>
+<li><a class="reference internal" href="#gasiti-factura">5. Găsiți factura</a></li>
+<li><a class="reference internal" href="#descarcati-fisierele">6. Descărcați fișierele</a></li>
+<li><a class="reference internal" href="#lucrati-cu-mai-multe-mesaje">7. Lucrați cu mai multe mesaje</a></li>
+<li><a class="reference internal" href="#tratati-mesajele-de-eroare">8. Tratați mesajele de eroare</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=f0cc672a"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    </body>
+</html>
