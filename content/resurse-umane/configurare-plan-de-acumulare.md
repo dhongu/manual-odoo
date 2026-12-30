@@ -66,6 +66,8 @@ Opțiunile sunt **Imediat** și **După această perioadă de acumulare**. Valor
 - Completați **Dată început**. Lăsați **Rulează până la** necompletat pentru o alocare fără sfârșit.
 - Salvați și apăsați **Validează**.
 
+![Alocare în starea De aprobat, cu butonul Validează încadrat](images/acu_validare.png)
+
 Odoo actualizează zilele acumulate printr-o sarcină automată, o dată pe zi. Numărul poate fi zero imediat după validare.
 
 ![Alocare aprobată cu plan de acumulare și 19,02 zile acumulate](images/acu_alocare.png)

@@ -32,6 +32,8 @@ Salarizarea și declarația D112 citesc CNP-ul din **Nr de identificare**.
 
 ![Prezentarea contractului, cu data de început și salariul](images/ang_13_contract.png)
 
+![Grupul Programare din pagina Stat de plată, cu câmpul Program de lucru](images/ang_16_program.png)
+
 Fără **Categorie de plată**, angajatul nu intră în calculul salariilor. Cu **Încarcă un șablon** preluați valorile dintr-un model de contract.
 
 ## 3. Completați datele pentru România
