@@ -11,7 +11,7 @@
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
 
     <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
-        <title>Retur produse stocabile - Odoo 20 Manual</title>
+        <title>Return of storable products - Odoo 20 Manual</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -233,25 +233,25 @@
 </ul>
 </li>
 <li class="toctree-l1 current has-children"><a class="reference internal" href="../vanzari.html">Sales</a><input aria-label="Toggle navigation of Sales" checked="" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta.html">Formular de ofertă</a></li>
-<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta-tiparire.html">Formular de ofertă - tipărire și trimitere</a></li>
-<li class="toctree-l2"><a class="reference internal" href="configurare-liste-de-pret.html">Configurare liste de preț</a></li>
+<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta.html">Quotation template</a></li>
+<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta-tiparire.html">Quotation template - printing and sending</a></li>
+<li class="toctree-l2"><a class="reference internal" href="configurare-liste-de-pret.html">Pricelist configuration</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-reducere.html">Sales order with a discount</a></li>
-<li class="toctree-l2"><a class="reference internal" href="cantitate-minima-si-multiplu.html">Cantitate minimă și multiplu de vânzare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="scanare-cotatie.html">Adăugarea produselor pe cotație prin scanare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="comanda-in-valuta.html">Comandă de vânzare în valută</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cantitate-minima-si-multiplu.html">Minimum quantity and multiple</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scanare-cotatie.html">Scanning products into a quotation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-in-valuta.html">Sales order in a foreign currency</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html">Sales order - full delivery</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-cu-restanta.html">Sales order - delivery with a backorder</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Sales order - services</a></li>
-<li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Vânzare de produse făcute la comandă (MTO)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Livrare directă de la furnizor la client</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Dropshipping from the vendor to the customer</a></li>
 <li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
 <li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Amânarea livrării până la încasare</a></li>
 <li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
 <li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
-<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Retur produse stocabile</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Return of storable products</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
-<li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Facturarea din livrări și loturi</a></li>
+<li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Invoicing from deliveries and batches</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Direct sale with delivery from the invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-doar-din-comenzi.html">Invoicing storable products from orders</a></li>
 <li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Încasarea comenzilor de vânzare</a></li>
@@ -404,181 +404,181 @@
         </div>
         <article role="main" id="furo-main-content">
           <section id="retur-produse-stocabile">
-<h1>Retur produse stocabile<a class="headerlink" href="#retur-produse-stocabile" title="Link to this heading">¶</a></h1>
-<p>Un retur are loc când clientul trimite înapoi produse cumpărate, de exemplu pentru că sunt deteriorate sau defecte. Primiți marfa în stoc și apoi corectați factura printr-o notă de credit.</p>
-<p>Fluxul folosește aplicațiile <strong>Vânzări</strong>, <strong>Inventar</strong> și <strong>Contabilitate</strong>. Dacă firma urmărește motivele retururilor, notați și motivul pe comandă.</p>
+<h1>Return of storable products<a class="headerlink" href="#retur-produse-stocabile" title="Link to this heading">¶</a></h1>
+<p>A return happens when the customer sends back products that they bought, for example because they are damaged or faulty. You receive the goods into stock and then correct the invoice with a credit note.</p>
+<p>The flow uses the <strong>Sales</strong>, <strong>Inventory</strong> and <strong>Accounting</strong> apps. If the company tracks the reasons for returns, also record the reason on the order.</p>
 <section id="inainte-de-a-incepe">
-<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Comanda de vânzare este confirmată, livrarea este în starea <strong>Efectuat</strong>, iar factura este în starea <strong>Postat</strong>.</p></li>
-<li><p>Pașii comenzii, ai livrării și ai facturii sunt în articolul <a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html"><span class="std std-doc">Comandă de vânzare - livrare integrală</span></a>.</p></li>
-<li><p>Produsul din exemplu are <strong>Politica de facturare</strong> pe <strong>Cantități livrate</strong>.</p></li>
-<li><p>Pentru motivul returului, firma are funcția de motive de retur instalată în Odoo.</p></li>
+<li><p>The sales order is confirmed, the delivery is in the <strong>Done</strong> state, and the invoice is in the <strong>Posted</strong> state.</p></li>
+<li><p>The steps for the order, the delivery and the invoice are in the article <a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html"><span class="std std-doc">Sales order - full delivery</span></a>.</p></li>
+<li><p>The product in the example has the <strong>Invoicing Policy</strong> set to <strong>Delivered quantities</strong>.</p></li>
+<li><p>For the return reason, the company has the return reasons function installed in Odoo.</p></li>
 </ul>
-<p>În exemplu, clientul a primit 5 rafturi și returnează 2.</p>
+<p>In the example, the customer received 5 shelves and returns 2.</p>
 </section>
 <section id="deschideti-aplicatia-vanzari">
-<span id="1-deschideți-aplicația-vânzări"></span><h2>1. Deschideți aplicația Vânzări<a class="headerlink" href="#deschideti-aplicatia-vanzari" title="Link to this heading">¶</a></h2>
+<span id="1-deschideți-aplicația-vânzări"></span><h2>1. Open the Sales app<a class="headerlink" href="#deschideti-aplicatia-vanzari" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți aplicația <strong>Vânzări</strong>.</p></li>
+<li><p>Open the <strong>Sales</strong> app.</p></li>
 </ul>
-<p><img alt="Lista de oferte din aplicația Vânzări" src="../_images/vz004_01_accesare_modul_vanzari.png" /></p>
+<p><img alt="The list of quotations in the Sales app" src="../_images/vz004_01_accesare_modul_vanzari.en.png" /></p>
 </section>
 <section id="gasiti-comanda-de-vanzare">
-<span id="2-găsiți-comanda-de-vânzare"></span><h2>2. Găsiți comanda de vânzare<a class="headerlink" href="#gasiti-comanda-de-vanzare" title="Link to this heading">¶</a></h2>
+<span id="2-găsiți-comanda-de-vânzare"></span><h2>2. Find the sales order<a class="headerlink" href="#gasiti-comanda-de-vanzare" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Comenzi → Comenzi</strong>.</p></li>
-<li><p>Căutați comanda după numărul ei sau după client.</p></li>
-<li><p>Deschideți comanda.</p></li>
+<li><p>Open <strong>Orders → Orders</strong>.</p></li>
+<li><p>Search for the order by its number or by customer.</p></li>
+<li><p>Open the order.</p></li>
 </ul>
-<p><img alt="Lista de comenzi filtrată după numărul comenzii" src="../_images/vz004_02_identificare_si_accesare_comanda_de_vanzare.png" /></p>
+<p><img alt="The list of orders filtered by the order number" src="../_images/vz004_02_identificare_si_accesare_comanda_de_vanzare.en.png" /></p>
 </section>
 <section id="deschideti-livrarea">
-<span id="3-deschideți-livrarea"></span><h2>3. Deschideți livrarea<a class="headerlink" href="#deschideti-livrarea" title="Link to this heading">¶</a></h2>
+<span id="3-deschideți-livrarea"></span><h2>3. Open the delivery<a class="headerlink" href="#deschideti-livrarea" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Apăsați butonul <strong>Livrare</strong> din partea de sus a comenzii.</p></li>
+<li><p>Click the <strong>Delivery</strong> button at the top of the order.</p></li>
 </ul>
-<p><img alt="Comanda confirmată, livrată și facturată, cu butonul Livrare" src="../_images/vz004_03_accesare_livrare.png" /></p>
-<p>Odoo deschide livrarea în starea <strong>Efectuat</strong>.</p>
+<p><img alt="The confirmed, delivered and invoiced order, with the Delivery button" src="../_images/vz004_03_accesare_livrare.en.png" /></p>
+<p>Odoo opens the delivery in the <strong>Done</strong> state.</p>
 </section>
 <section id="porniti-returul">
-<span id="4-porniți-returul"></span><h2>4. Porniți returul<a class="headerlink" href="#porniti-returul" title="Link to this heading">¶</a></h2>
+<span id="4-porniți-returul"></span><h2>4. Start the return<a class="headerlink" href="#porniti-returul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Apăsați <strong>Retur</strong> pe livrare.</p></li>
+<li><p>Click <strong>Return</strong> on the delivery.</p></li>
 </ul>
-<p><img alt="Livrarea validată, cu butonul Retur" src="../_images/vz004_04_accesare_buton_retur.png" /></p>
-<p>Odoo creează direct un transfer de retur în starea <strong>Ciornă</strong>. Returul este o recepție, iar <strong>Document sursă</strong> arată livrarea de la care a pornit.</p>
+<p><img alt="The validated delivery, with the Return button" src="../_images/vz004_04_accesare_buton_retur.en.png" /></p>
+<p>Odoo directly creates a return transfer in the <strong>Draft</strong> state. The return is a receipt, and <strong>Source Document</strong> shows the delivery that it comes from.</p>
 </section>
 <section id="completati-cantitatile-returnate">
-<span id="5-completați-cantitățile-returnate"></span><h2>5. Completați cantitățile returnate<a class="headerlink" href="#completati-cantitatile-returnate" title="Link to this heading">¶</a></h2>
+<span id="5-completați-cantitățile-returnate"></span><h2>5. Fill in the returned quantities<a class="headerlink" href="#completati-cantitatile-returnate" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>În coloana <strong>Necesar</strong>, introduceți cantitatea primită înapoi, pentru fiecare produs.</p></li>
-<li><p>Ștergeți liniile produselor pe care clientul nu le returnează.</p></li>
-<li><p>Salvați.</p></li>
+<li><p>In the <strong>Demand</strong> column, enter the quantity received back, for each product.</p></li>
+<li><p>Delete the lines of the products that the customer does not return.</p></li>
+<li><p>Save.</p></li>
 </ul>
-<p>Pentru a returna tot ce s-a livrat, apăsați <strong>Retur toate</strong>. Pentru a aduce toate cantitățile la zero, apăsați <strong>Golește</strong>.</p>
-<p><img alt="Transferul de retur în starea Ciornă, cu cantitatea 2 în coloana Necesar și butoanele Golește și Retur toate" src="../_images/vz004_05_actualizare_cantitate_de_retur.png" /></p>
-<p>Dacă folosiți locații de stocare, puteți alege în câmpul <strong>Locația destinație</strong> unde intră marfa.</p>
+<p>To return everything that was delivered, click <strong>Return All</strong>. To set all quantities to zero, click <strong>Clear</strong>.</p>
+<p><img alt="The return transfer in the Draft state, with quantity 2 in the Demand column and the Clear and Return All buttons" src="../_images/vz004_05_actualizare_cantitate_de_retur.en.png" /></p>
+<p>If you use storage locations, you can select in the <strong>Destination Location</strong> field where the goods go.</p>
 </section>
 <section id="validati-returul">
-<span id="6-validați-returul"></span><h2>6. Validați returul<a class="headerlink" href="#validati-returul" title="Link to this heading">¶</a></h2>
+<span id="6-validați-returul"></span><h2>6. Validate the return<a class="headerlink" href="#validati-returul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Verificați produsele și cantitățile primite.</p></li>
-<li><p>Apăsați <strong>Validează</strong>.</p></li>
+<li><p>Check the products and the quantities received.</p></li>
+<li><p>Click <strong>Validate</strong>.</p></li>
 </ul>
-<p>Returul trece în starea <strong>Efectuat</strong>. Odoo adaugă produsele în stoc și scade cantitatea din coloana <strong>Livrat</strong> a comenzii.</p>
-<p>Pentru marfa vândută în anul anterior, anunțați contabilul înainte de închiderea anului.</p>
-<p><img alt="Returul validat, în starea Efectuat, cu butonul Schimb" src="../_images/vz004_06_validare_retur.png" /></p>
+<p>The return changes to the <strong>Done</strong> state. Odoo adds the products to stock and decreases the quantity in the <strong>Delivered</strong> column of the order.</p>
+<p>For goods sold in the previous year, inform the accountant before the year is closed.</p>
+<p><img alt="The validated return, in the Done state, with the Exchange button" src="../_images/vz004_06_validare_retur.en.png" /></p>
 </section>
 <section id="alegeti-motivul-returului">
-<span id="7-alegeți-motivul-returului"></span><h2>7. Alegeți motivul returului<a class="headerlink" href="#alegeti-motivul-returului" title="Link to this heading">¶</a></h2>
-<p>Acest pas apare numai dacă firma folosește motivele de retur. Motivul nu creează documente și nu schimbă factura.</p>
+<span id="7-alegeți-motivul-returului"></span><h2>7. Select the return reason<a class="headerlink" href="#alegeti-motivul-returului" title="Link to this heading">¶</a></h2>
+<p>This step appears only if the company uses return reasons. The reason does not create documents and does not change the invoice.</p>
 <ul class="simple">
-<li><p>Deschideți comanda de vânzare.</p></li>
-<li><p>În pagina <strong>Alte informații</strong>, grupul <strong>Vânzări</strong>, selectați <strong>Motiv retur</strong>.</p></li>
-<li><p>Salvați.</p></li>
+<li><p>Open the sales order.</p></li>
+<li><p>On the <strong>Other Info</strong> tab, in the <strong>Sales</strong> group, select <strong>Return Cause</strong>.</p></li>
+<li><p>Save.</p></li>
 </ul>
-<p>La prima alegere, Odoo reține data în <strong>Data motiv retur</strong>. Dacă schimbați apoi motivul, data rămâne cea de la prima alegere.</p>
-<p><img alt="Comanda, pagina Alte informații, cu lista câmpului Motiv retur" src="../_images/vz004_12_motiv_retur.png" /></p>
-<p>Lista motivelor este la <strong>Vânzări → Configurare → Cauze de retur</strong>, vizibilă pentru administratorul de vânzări. Acolo puteți adăuga motive, le puteți ordona sau le puteți dezactiva. Un motiv dezactivat rămâne pe comenzile vechi.</p>
-<p><img alt="Lista Cauze de retur" src="../_images/vz004_11_cauze_de_retur.png" /></p>
+<p>The first time you select a reason, Odoo keeps the date in <strong>Return Cause Date</strong>. If you then change the reason, the date stays the one from the first selection.</p>
+<p><img alt="The order, Other Info tab, with the list of the Return Cause field" src="../_images/vz004_12_motiv_retur.en.png" /></p>
+<p>The list of reasons is in <strong>Sales → Configuration → Return Causes</strong>, visible to the sales administrator. There you can add reasons, order them or archive them. An archived reason stays on the old orders.</p>
+<p><img alt="The Return Causes list" src="../_images/vz004_11_cauze_de_retur.en.png" /></p>
 </section>
 <section id="creati-nota-de-credit">
-<span id="8-creați-nota-de-credit"></span><h2>8. Creați nota de credit<a class="headerlink" href="#creati-nota-de-credit" title="Link to this heading">¶</a></h2>
+<span id="8-creați-nota-de-credit"></span><h2>8. Create the credit note<a class="headerlink" href="#creati-nota-de-credit" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți comanda de vânzare.</p></li>
-<li><p>Apăsați <strong>Crează factura</strong>.</p></li>
-<li><p>Selectați <strong>Factură normală</strong>.</p></li>
+<li><p>Open the sales order.</p></li>
+<li><p>Click <strong>Create Invoice</strong>.</p></li>
+<li><p>Select <strong>Regular invoice</strong>.</p></li>
 </ul>
-<p><img alt="Fereastra de creare a facturii din comanda cu retur" src="../_images/vz004_07_creare_factura_nota_credit_client.png" /></p>
+<p><img alt="The invoice creation window from the order with a return" src="../_images/vz004_07_creare_factura_nota_credit_client.en.png" /></p>
 <ul class="simple">
-<li><p>Apăsați <strong>Creează ciornă</strong>.</p></li>
+<li><p>Click <strong>Create Draft</strong>.</p></li>
 </ul>
-<p>Odoo calculează diferența dintre cantitatea livrată și cea facturată. Rezultatul este o <strong>Notă credit client</strong> în starea <strong>Ciornă</strong>, pentru cantitatea returnată.</p>
-<p><strong>Varianta din factură.</strong> Puteți porni nota de credit și din factura clientului:</p>
+<p>Odoo calculates the difference between the delivered quantity and the invoiced quantity. The result is a <strong>Customer Credit Note</strong> in the <strong>Draft</strong> state, for the returned quantity.</p>
+<p><strong>The variant from the invoice.</strong> You can also start the credit note from the customer invoice:</p>
 <ul class="simple">
-<li><p>Deschideți factura și apăsați <strong>Notă credit</strong>.</p></li>
-<li><p>Completați <strong>Motiv afișat pe nota de credit</strong>, dacă este cazul.</p></li>
-<li><p>Verificați <strong>Jurnal</strong>.</p></li>
-<li><p>În <strong>Dată Inversare</strong>, introduceți data curentă, nu data facturii inițiale.</p></li>
-<li><p>Apăsați <strong>Inversare</strong>.</p></li>
+<li><p>Open the invoice and click <strong>Credit Note</strong>.</p></li>
+<li><p>Fill in <strong>Reason displayed on Credit Note</strong>, if applicable.</p></li>
+<li><p>Check the <strong>Journal</strong>.</p></li>
+<li><p>In <strong>Reversal date</strong>, enter the current date, not the date of the original invoice.</p></li>
+<li><p>Click <strong>Reverse</strong>.</p></li>
 </ul>
-<p><img alt="Fereastra Notă credit deschisă din factura clientului" src="../_images/vz004_10_varianta_nota_credit_din_factura.png" /></p>
-<p>Nota de credit preia toate liniile facturii. La un retur parțial, modificați cantitățile în ciornă. Folosiți o singură variantă pentru același retur, ca să nu corectați de două ori.</p>
+<p><img alt="The Credit Note window opened from the customer invoice" src="../_images/vz004_10_varianta_nota_credit_din_factura.en.png" /></p>
+<p>The credit note takes all the lines of the invoice. For a partial return, change the quantities in the draft. Use only one variant for the same return, so that you do not correct twice.</p>
 </section>
 <section id="confirmati-nota-de-credit">
-<span id="9-confirmați-nota-de-credit"></span><h2>9. Confirmați nota de credit<a class="headerlink" href="#confirmati-nota-de-credit" title="Link to this heading">¶</a></h2>
-<p>Nota de credit este o factură cu valori negative. Ea păstrează cota de TVA de pe factura inițială.</p>
-<p><strong>Atenție:</strong> emiteți nota în luna returului, cel târziu până în a 15-a zi a lunii următoare. Transmiteți nota în e-Factura în cel mult 5 zile lucrătoare de la emitere.</p>
+<span id="9-confirmați-nota-de-credit"></span><h2>9. Confirm the credit note<a class="headerlink" href="#confirmati-nota-de-credit" title="Link to this heading">¶</a></h2>
+<p>The credit note is an invoice with negative values. It keeps the VAT rate of the original invoice.</p>
+<p><strong>Warning:</strong> in Romania, issue the credit note in the month of the return, no later than the 15th day of the following month. Send the credit note to e-Factura within 5 working days from the date of issue.</p>
 <ul class="simple">
-<li><p>Verificați clientul, liniile, cantitățile și taxele.</p></li>
-<li><p>Apăsați <strong>Confirmă</strong>.</p></li>
+<li><p>Check the customer, the lines, the quantities and the taxes.</p></li>
+<li><p>Click <strong>Confirm</strong>.</p></li>
 </ul>
-<p>Nota de credit trece în starea <strong>Postat</strong> și primește numărul definitiv. Ea apare pe comandă, în butonul <strong>Facturi</strong>.</p>
-<p><img alt="Nota de credit în starea Postat, pentru 2 bucăți" src="../_images/vz004_08_confirmare_factura_nota_credit_client.png" /></p>
-<p>Dacă sub total apare <strong>Debit nealocat</strong>, apăsați <strong>Adaugă</strong> lângă factura comenzii, pentru a lega cele două documente.</p>
-<p>Dacă firma folosește motivele de retur, câmpul <strong>Valoare retur</strong> de pe comandă arată totalul notelor de credit, cu TVA, în moneda firmei.</p>
+<p>The credit note changes to the <strong>Posted</strong> state and receives its final number. It appears on the order, in the <strong>Invoices</strong> button.</p>
+<p><img alt="The credit note in the Posted state, for 2 units" src="../_images/vz004_08_confirmare_factura_nota_credit_client.en.png" /></p>
+<p>If <strong>Outstanding debits</strong> appears below the total, click <strong>Add</strong> next to the order invoice, to link the two documents.</p>
+<p>If the company uses return reasons, the <strong>Return Amount</strong> field on the order shows the total of the credit notes, VAT included, in the company currency.</p>
 <ul class="simple">
-<li><p>Valoarea se calculează o dată pe zi, nu în momentul confirmării.</p></li>
-<li><p>Calculul include comenzile din ultimele 365 de zile care au motiv de retur.</p></li>
-<li><p>Dacă o notă de credit cuprinde mai multe comenzi, fiecare comandă primește doar valoarea liniilor ei.</p></li>
-<li><p>Valoarea este informativă și nu creează documente.</p></li>
+<li><p>The amount is calculated once a day, not at the moment of confirmation.</p></li>
+<li><p>The calculation includes the orders from the last 365 days that have a return reason.</p></li>
+<li><p>If a credit note covers several orders, each order gets only the value of its own lines.</p></li>
+<li><p>The amount is for information and does not create documents.</p></li>
 </ul>
-<p><img alt="Comanda, cu Valoare retur și butonul Facturi" src="../_images/vz004_13_valoare_retur.png" /></p>
+<p><img alt="The order, with Return Amount and the Invoices button" src="../_images/vz004_13_valoare_retur.en.png" /></p>
 </section>
 <section id="verificati-nota-contabila">
-<span id="10-verificați-nota-contabilă"></span><h2>10. Verificați nota contabilă<a class="headerlink" href="#verificati-nota-contabila" title="Link to this heading">¶</a></h2>
+<span id="10-verificați-nota-contabilă"></span><h2>10. Check the journal entry<a class="headerlink" href="#verificati-nota-contabila" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți pagina <strong>Elemente jurnal</strong> din nota de credit.</p></li>
-<li><p>Verificați liniile împreună cu contabilul.</p></li>
+<li><p>Open the <strong>Journal Items</strong> tab of the credit note.</p></li>
+<li><p>Check the lines together with the accountant.</p></li>
 </ul>
-<p><img alt="Pagina Elemente jurnal a notei de credit" src="../_images/vz004_09_verificare_note_contabile.png" /></p>
+<p><img alt="The Journal Items tab of the credit note" src="../_images/vz004_09_verificare_note_contabile.en.png" /></p>
 </section>
 <section id="urmariti-retururile-pe-motive">
-<span id="11-urmăriți-retururile-pe-motive"></span><h2>11. Urmăriți retururile pe motive<a class="headerlink" href="#urmariti-retururile-pe-motive" title="Link to this heading">¶</a></h2>
-<p>Acest pas apare numai dacă firma folosește motivele de retur.</p>
+<span id="11-urmăriți-retururile-pe-motive"></span><h2>11. Follow returns by reason<a class="headerlink" href="#urmariti-retururile-pe-motive" title="Link to this heading">¶</a></h2>
+<p>This step appears only if the company uses return reasons.</p>
 <ul class="simple">
-<li><p>În lista de comenzi, citiți coloana <strong>Motiv retur</strong>.</p></li>
+<li><p>In the list of orders, read the <strong>Return Cause</strong> column.</p></li>
 </ul>
-<p><img alt="Lista de comenzi, cu coloana Motiv retur" src="../_images/vz004_14_lista_motiv_retur.png" /></p>
+<p><img alt="The list of orders, with the Return Cause column" src="../_images/vz004_14_lista_motiv_retur.en.png" /></p>
 <ul class="simple">
-<li><p>Pentru totaluri pe motive, deschideți <strong>Vânzări → Raportare → Vânzări</strong>.</p></li>
-<li><p>Treceți pe vizualizarea pivot și grupați rândurile după <strong>Motiv retur</strong> sau după <strong>Data motiv retur</strong>.</p></li>
+<li><p>For totals by reason, open <strong>Sales → Reporting → Sales</strong>.</p></li>
+<li><p>Switch to the pivot view and group the rows by <strong>Return Cause</strong> or by <strong>Return Cause Date</strong>.</p></li>
 </ul>
-<p><img alt="Analiza vânzărilor, grupată după Motiv retur" src="../_images/vz004_15_analiza_motiv_retur.png" /></p>
-<p>Coloana <strong>Total</strong> arată valoarea comenzilor, nu valoarea returnată. Meniul <strong>Raportare</strong> este vizibil pentru administratorul de vânzări.</p>
-<p>Pentru reclamații în garanție, cu cerere de retur și urmărirea rezolvării, vedeți articolul <a class="reference internal" href="retururi-si-garantii/01-retururi-si-garantii-rma.html"><span class="std std-doc">Retururi și garanții (RMA)</span></a>.</p>
+<p><img alt="The sales analysis, grouped by Return Cause" src="../_images/vz004_15_analiza_motiv_retur.en.png" /></p>
+<p>The <strong>Total</strong> column shows the value of the orders, not the returned value. The <strong>Reporting</strong> menu is visible to the sales administrator.</p>
+<p>For warranty claims, with a return request and follow-up of the resolution, see the article <a class="reference internal" href="retururi-si-garantii/01-retururi-si-garantii-rma.html"><span class="std std-doc">Returns and warranties (RMA)</span></a>.</p>
 </section>
 <section id="cazuri-speciale">
-<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Situație</p></th>
-<th class="head"><p>Ce faceți</p></th>
+<tr class="row-odd"><th class="head"><p>Situation</p></th>
+<th class="head"><p>What to do</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Butonul <strong>Crează factura</strong> nu apare după retur, iar produsul se facturează pe <strong>Cantități comandate</strong>.</p></td>
-<td><p>Creați nota de credit din factură, cu butonul <strong>Notă credit</strong>.</p></td>
+<tr class="row-even"><td><p>The <strong>Create Invoice</strong> button does not appear after the return, and the product is invoiced on <strong>Ordered quantities</strong>.</p></td>
+<td><p>Create the credit note from the invoice, with the <strong>Credit Note</strong> button.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Clientul primește alte bucăți în locul celor returnate.</p></td>
-<td><p>Apăsați <strong>Schimb</strong> pe retur. Odoo creează o nouă livrare cu aceleași produse și cantități.</p></td>
+<tr class="row-odd"><td><p>The customer receives other units instead of the returned ones.</p></td>
+<td><p>Click <strong>Exchange</strong> on the return. Odoo creates a new delivery with the same products and quantities.</p></td>
 </tr>
-<tr class="row-even"><td><p>Factura este deja încasată.</p></td>
-<td><p>Nota de credit rămâne ca sumă de restituit. Restituiți banii sau, cu acordul clientului, folosiți suma la factura următoare. În numerar puteți restitui cel mult 5.000 lei unei firme și 10.000 lei unei persoane fizice.</p></td>
+<tr class="row-even"><td><p>The invoice is already paid.</p></td>
+<td><p>The credit note remains as an amount to refund. Refund the money or, with the customer’s consent, use the amount for the next invoice. In Romania, you can refund in cash at most 5,000 lei to a company and 10,000 lei to an individual.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Butonul <strong>Retur</strong> nu apare pe livrare.</p></td>
-<td><p>Validați întâi livrarea. Pe un retur, Odoo afișează <strong>Schimb</strong> în locul butonului <strong>Retur</strong>.</p></td>
+<tr class="row-odd"><td><p>The <strong>Return</strong> button does not appear on the delivery.</p></td>
+<td><p>Validate the delivery first. On a return, Odoo shows <strong>Exchange</strong> instead of the <strong>Return</strong> button.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Valoare retur</strong> este 0 după confirmarea notei de credit.</p></td>
-<td><p>Așteptați calculul zilnic. Verificați că există motivul și că nota de credit este în starea <strong>Postat</strong>.</p></td>
+<tr class="row-even"><td><p><strong>Return Amount</strong> is 0 after the credit note is confirmed.</p></td>
+<td><p>Wait for the daily calculation. Check that the reason exists and that the credit note is in the <strong>Posted</strong> state.</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Valoare retur</strong> nu se poate modifica.</p></td>
-<td><p>Odoo o calculează singur. Pentru completare manuală, cereți administratorului să schimbe setarea.</p></td>
+<tr class="row-odd"><td><p><strong>Return Amount</strong> cannot be changed.</p></td>
+<td><p>Odoo calculates it by itself. To fill it in manually, ask the administrator to change the setting.</p></td>
 </tr>
-<tr class="row-even"><td><p>Motivul nu apare în lista de pe comandă.</p></td>
-<td><p>Motivul este dezactivat. Reactivați-l în <strong>Cauze de retur</strong>.</p></td>
+<tr class="row-even"><td><p>The reason does not appear in the list on the order.</p></td>
+<td><p>The reason is archived. Unarchive it in <strong>Return Causes</strong>.</p></td>
 </tr>
 </tbody>
 </table>
@@ -640,20 +640,20 @@
         <div class="toc-tree-container">
           <div class="toc-tree">
             <ul>
-<li><a class="reference internal" href="#">Retur produse stocabile</a><ul>
-<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
-<li><a class="reference internal" href="#deschideti-aplicatia-vanzari">1. Deschideți aplicația Vânzări</a></li>
-<li><a class="reference internal" href="#gasiti-comanda-de-vanzare">2. Găsiți comanda de vânzare</a></li>
-<li><a class="reference internal" href="#deschideti-livrarea">3. Deschideți livrarea</a></li>
-<li><a class="reference internal" href="#porniti-returul">4. Porniți returul</a></li>
-<li><a class="reference internal" href="#completati-cantitatile-returnate">5. Completați cantitățile returnate</a></li>
-<li><a class="reference internal" href="#validati-returul">6. Validați returul</a></li>
-<li><a class="reference internal" href="#alegeti-motivul-returului">7. Alegeți motivul returului</a></li>
-<li><a class="reference internal" href="#creati-nota-de-credit">8. Creați nota de credit</a></li>
-<li><a class="reference internal" href="#confirmati-nota-de-credit">9. Confirmați nota de credit</a></li>
-<li><a class="reference internal" href="#verificati-nota-contabila">10. Verificați nota contabilă</a></li>
-<li><a class="reference internal" href="#urmariti-retururile-pe-motive">11. Urmăriți retururile pe motive</a></li>
-<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+<li><a class="reference internal" href="#">Return of storable products</a><ul>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a></li>
+<li><a class="reference internal" href="#deschideti-aplicatia-vanzari">1. Open the Sales app</a></li>
+<li><a class="reference internal" href="#gasiti-comanda-de-vanzare">2. Find the sales order</a></li>
+<li><a class="reference internal" href="#deschideti-livrarea">3. Open the delivery</a></li>
+<li><a class="reference internal" href="#porniti-returul">4. Start the return</a></li>
+<li><a class="reference internal" href="#completati-cantitatile-returnate">5. Fill in the returned quantities</a></li>
+<li><a class="reference internal" href="#validati-returul">6. Validate the return</a></li>
+<li><a class="reference internal" href="#alegeti-motivul-returului">7. Select the return reason</a></li>
+<li><a class="reference internal" href="#creati-nota-de-credit">8. Create the credit note</a></li>
+<li><a class="reference internal" href="#confirmati-nota-de-credit">9. Confirm the credit note</a></li>
+<li><a class="reference internal" href="#verificati-nota-contabila">10. Check the journal entry</a></li>
+<li><a class="reference internal" href="#urmariti-retururile-pe-motive">11. Follow returns by reason</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>
 </ul>

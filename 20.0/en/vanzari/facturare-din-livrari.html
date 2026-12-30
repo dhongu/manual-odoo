@@ -11,7 +11,7 @@
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
 
     <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
-        <title>Facturarea din livrări și loturi - Odoo 20 Manual</title>
+        <title>Invoicing from deliveries and batches - Odoo 20 Manual</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -233,25 +233,25 @@
 </ul>
 </li>
 <li class="toctree-l1 current has-children"><a class="reference internal" href="../vanzari.html">Sales</a><input aria-label="Toggle navigation of Sales" checked="" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta.html">Formular de ofertă</a></li>
-<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta-tiparire.html">Formular de ofertă - tipărire și trimitere</a></li>
-<li class="toctree-l2"><a class="reference internal" href="configurare-liste-de-pret.html">Configurare liste de preț</a></li>
+<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta.html">Quotation template</a></li>
+<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta-tiparire.html">Quotation template - printing and sending</a></li>
+<li class="toctree-l2"><a class="reference internal" href="configurare-liste-de-pret.html">Pricelist configuration</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-reducere.html">Sales order with a discount</a></li>
-<li class="toctree-l2"><a class="reference internal" href="cantitate-minima-si-multiplu.html">Cantitate minimă și multiplu de vânzare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="scanare-cotatie.html">Adăugarea produselor pe cotație prin scanare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="comanda-in-valuta.html">Comandă de vânzare în valută</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cantitate-minima-si-multiplu.html">Minimum quantity and multiple</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scanare-cotatie.html">Scanning products into a quotation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-in-valuta.html">Sales order in a foreign currency</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html">Sales order - full delivery</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-cu-restanta.html">Sales order - delivery with a backorder</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Sales order - services</a></li>
-<li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Vânzare de produse făcute la comandă (MTO)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Livrare directă de la furnizor la client</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Dropshipping from the vendor to the customer</a></li>
 <li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
 <li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Amânarea livrării până la încasare</a></li>
 <li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
 <li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
-<li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Retur produse stocabile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Return of storable products</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
-<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Facturarea din livrări și loturi</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Invoicing from deliveries and batches</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Direct sale with delivery from the invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-doar-din-comenzi.html">Invoicing storable products from orders</a></li>
 <li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Încasarea comenzilor de vânzare</a></li>
@@ -404,195 +404,195 @@
         </div>
         <article role="main" id="furo-main-content">
           <section id="facturarea-din-livrari-si-loturi">
-<span id="facturarea-din-livrări-și-loturi"></span><h1>Facturarea din livrări și loturi<a class="headerlink" href="#facturarea-din-livrari-si-loturi" title="Link to this heading">¶</a></h1>
-<p>Acest articol descrie facturarea direct din documentele de depozit. Factura conține cantitățile livrate sau recepționate prin transferul ales, nu toată comanda.</p>
-<p>Articolul se adresează celor care facturează și celor care lucrează în depozit. Facturarea se face manual, cu un buton, sau automat.</p>
-<p>Pentru vânzarea cu o singură livrare, vedeți articolul <a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html"><span class="std std-doc">Comandă de vânzare - livrare integrală</span></a>.</p>
+<span id="facturarea-din-livrări-și-loturi"></span><h1>Invoicing from deliveries and batches<a class="headerlink" href="#facturarea-din-livrari-si-loturi" title="Link to this heading">¶</a></h1>
+<p>This article describes invoicing directly from warehouse documents. The invoice contains the quantities delivered or received through the selected transfer, not the whole order.</p>
+<p>The article is for people who invoice and people who work in the warehouse. Invoicing is done manually, with a button, or automatically.</p>
+<p>For a sale with a single delivery, see the article <a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html"><span class="std std-doc">Sales order - full delivery</span></a>.</p>
 <section id="inainte-de-a-incepe">
-<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Pe produs, alegeți <strong>Politică de facturare</strong> = <strong>Cantități livrate</strong>.</p></li>
-<li><p>Pentru achiziții, alegeți pe produs <strong>Politică control</strong> = <strong>Pe cantitățile primite</strong>.</p></li>
-<li><p>Pentru loturi, deschideți <strong>Inventar → Configurare → Setări</strong> și bifați <strong>Transferuri batch, val și cluster</strong>.</p></li>
-<li><p>Pentru facturarea automată, configurați tipurile de operații, ca mai jos.</p></li>
+<li><p>On the product, set <strong>Invoicing Policy</strong> = <strong>Delivered quantities</strong>.</p></li>
+<li><p>For purchases, set on the product <strong>Control Policy</strong> = <strong>On received quantities</strong>.</p></li>
+<li><p>For batches, open <strong>Inventory → Configuration → Settings</strong> and select <strong>Batch, Wave &amp; Cluster Transfers</strong>.</p></li>
+<li><p>For automatic invoicing, configure the operation types, as below.</p></li>
 </ul>
 <section id="configurarea-facturarii-automate-optional">
-<span id="configurarea-facturării-automate-opțional"></span><h3>Configurarea facturării automate (opțional)<a class="headerlink" href="#configurarea-facturarii-automate-optional" title="Link to this heading">¶</a></h3>
+<span id="configurarea-facturării-automate-opțional"></span><h3>Configuring automatic invoicing (optional)<a class="headerlink" href="#configurarea-facturarii-automate-optional" title="Link to this heading">¶</a></h3>
 <ul class="simple">
-<li><p>Deschideți <strong>Inventar → Configurare → Tipuri operații</strong> și alegeți tipul, de exemplu <strong>Livrări</strong>.</p></li>
-<li><p>Bifați <strong>Creează automat factura</strong>.</p></li>
-<li><p>La <strong>Momentul facturării</strong>, alegeți <strong>La validare</strong> sau <strong>Programat</strong>.</p></li>
-<li><p>Bifați <strong>Postează automat factura</strong>, dacă facturile clienților trebuie confirmate automat.</p></li>
+<li><p>Open <strong>Inventory → Configuration → Operations Types</strong> and select the type, for example <strong>Delivery Orders</strong>.</p></li>
+<li><p>Select <strong>Create Invoice Automatically</strong>.</p></li>
+<li><p>Under <strong>Invoice Moment</strong>, select <strong>On validation</strong> or <strong>Scheduled</strong>.</p></li>
+<li><p>Select <strong>Post Invoice Automatically</strong>, if the customer invoices must be confirmed automatically.</p></li>
 </ul>
-<p><img alt="Tipul de operație Livrări, cu facturarea automată configurată la validare" src="../_images/fdl_auto_01_tip_operatie_facturare_automata.png" /></p>
-<p>Cu <strong>La validare</strong>, factura se creează imediat ce apăsați <strong>Validează</strong> pe transfer. Cu <strong>Programat</strong>, Odoo facturează transferurile o dată pe zi, cel mult 100 la o rulare.</p>
-<p><strong>Atenție:</strong> TVA se datorează în luna livrării, chiar dacă factura are data din luna următoare. La sfârșit de lună, facturați toate livrările înainte de închidere sau anunțați contabilul.</p>
-<p>Confirmarea nu înseamnă transmitere. Verificați separat transmiterea în RO e-Factura. Termenul legal este de 5 zile lucrătoare de la emitere, dar nu mai târziu de 5 zile lucrătoare de la termenul-limită de emitere a facturii.</p>
-<p>Facturile și notele de credit ale furnizorilor rămân întotdeauna în ciornă. Un retur urmează setările tipului de retur, de regulă <strong>Recepții</strong>.</p>
+<p><img alt="The Delivery Orders operation type, with automatic invoicing configured on validation" src="../_images/fdl_auto_01_tip_operatie_facturare_automata.en.png" /></p>
+<p>With <strong>On validation</strong>, the invoice is created as soon as you click <strong>Validate</strong> on the transfer. With <strong>Scheduled</strong>, Odoo invoices the transfers once a day, at most 100 in one run.</p>
+<p><strong>Warning:</strong> in Romania, VAT is due in the month of delivery, even if the invoice is dated in the following month. At the end of the month, invoice all deliveries before the closing or inform the accountant.</p>
+<p>Confirmation does not mean transmission. Check separately the transmission to RO e-Factura. The legal deadline is 5 working days from the date of issue, but no later than 5 working days from the legal deadline for issuing the invoice.</p>
+<p>Vendor bills and vendor credit notes always stay in draft. A return follows the settings of the return operation type, usually <strong>Receipts</strong>.</p>
 </section>
 </section>
 <section id="gasiti-livrarile-de-facturat">
-<span id="1-găsiți-livrările-de-facturat"></span><h2>1. Găsiți livrările de facturat<a class="headerlink" href="#gasiti-livrarile-de-facturat" title="Link to this heading">¶</a></h2>
+<span id="1-găsiți-livrările-de-facturat"></span><h2>1. Find the deliveries to invoice<a class="headerlink" href="#gasiti-livrarile-de-facturat" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Inventar → Operații → Transferuri → Livrări</strong>.</p></li>
-<li><p>În căutare, alegeți filtrul <strong>De facturat</strong>.</p></li>
+<li><p>Open <strong>Inventory → Operations → Transfers → Deliveries</strong>.</p></li>
+<li><p>In the search, select the <strong>To invoice</strong> filter.</p></li>
 </ul>
-<p>Emiteți factura cel târziu în ziua de 15 a lunii următoare livrării. Dacă marfa pleacă fără factură, tipăriți avizul de însoțire.</p>
-<p><img alt="Lista Livrări cu filtrul De facturat" src="../_images/fdl_01_livrari_de_facturat.png" /></p>
-<p>Lista arată livrările validate care nu sunt facturate sau sunt facturate parțial.</p>
+<p>In Romania, issue the invoice no later than the 15th day of the month after the delivery. If the goods leave without an invoice, print the delivery note (aviz de însoțire).</p>
+<p><img alt="The Deliveries list with the To invoice filter" src="../_images/fdl_01_livrari_de_facturat.en.png" /></p>
+<p>The list shows the validated deliveries that are not invoiced or are partly invoiced.</p>
 </section>
 <section id="facturati-o-livrare">
-<span id="2-facturați-o-livrare"></span><h2>2. Facturați o livrare<a class="headerlink" href="#facturati-o-livrare" title="Link to this heading">¶</a></h2>
+<span id="2-facturați-o-livrare"></span><h2>2. Invoice a delivery<a class="headerlink" href="#facturati-o-livrare" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți livrarea, în starea <strong>Efectuat</strong>.</p></li>
-<li><p>Verificați cantitățile din coloana <strong>Cantitate</strong>.</p></li>
-<li><p>Apăsați <strong>Facturează</strong>.</p></li>
+<li><p>Open the delivery, in the <strong>Done</strong> state.</p></li>
+<li><p>Check the quantities in the <strong>Quantity</strong> column.</p></li>
+<li><p>Click <strong>Invoice</strong>.</p></li>
 </ul>
-<p><img alt="Livrarea validată, cu butonul Facturează" src="../_images/fdl_02_livrare_buton_factura.png" /></p>
+<p><img alt="The validated delivery, with the Invoice button" src="../_images/fdl_02_livrare_buton_factura.en.png" /></p>
 <ul class="simple">
-<li><p>În fereastra <strong>Creează factură/facturi</strong>, lăsați <strong>Factură normală</strong>.</p></li>
-<li><p>Apăsați <strong>Creează ciornă</strong>.</p></li>
+<li><p>In the <strong>Create invoice(s)</strong> window, keep <strong>Regular invoice</strong>.</p></li>
+<li><p>Click <strong>Create Draft</strong>.</p></li>
 </ul>
-<p><img alt="Fereastra de facturare deschisă din livrare" src="../_images/fdl_03_asistent_facturare.png" /></p>
+<p><img alt="The invoicing window opened from the delivery" src="../_images/fdl_03_asistent_facturare.en.png" /></p>
 <ul class="simple">
-<li><p>Verificați factura și apăsați <strong>Confirmă</strong>.</p></li>
+<li><p>Check the invoice and click <strong>Confirm</strong>.</p></li>
 </ul>
-<p>Nu alegeți aici <strong>Plată în avans</strong>: marfa este deja livrată, deci se facturează integral. Dacă ați ales-o din greșeală, livrarea rămâne <strong>De facturat</strong>. Ștergeți ciorna și facturați livrarea cu <strong>Factură normală</strong>.</p>
-<p><img alt="Factura clientului creată din livrare, cu cantitățile livrate" src="../_images/fdl_04_factura_din_livrare.png" /></p>
-<p>Factura conține doar produsele livrării, cu cantitățile livrate. Pe livrare, în pagina <strong>Informații suplimentare</strong>, câmpul <strong>Factura</strong> arată documentul emis. Bifa <strong>De facturat</strong> dispare.</p>
-<p>Pentru mai multe livrări, bifați-le în listă și alegeți <strong>Acțiuni → Creează factură vânzare</strong>. Când livrările vin din comenzi diferite, verificați opțiunea <strong>Facturare consolidată</strong>.</p>
+<p>Do not select a <strong>Down payment</strong> here: the goods are already delivered, so they are invoiced in full. If you selected it by mistake, the delivery stays <strong>To invoice</strong>. Delete the draft and invoice the delivery with <strong>Regular invoice</strong>.</p>
+<p><img alt="The customer invoice created from the delivery, with the delivered quantities" src="../_images/fdl_04_factura_din_livrare.en.png" /></p>
+<p>The invoice contains only the products of the delivery, with the delivered quantities. On the delivery, on the <strong>Additional Info</strong> tab, the <strong>Account Move</strong> field shows the issued document. The <strong>To invoice</strong> checkbox is cleared.</p>
+<p>For several deliveries, select them in the list and choose <strong>Actions → Create Sale Invoices</strong>. When the deliveries come from different orders, check the <strong>Consolidated Billing</strong> option.</p>
 </section>
 <section id="livrari-partiale-si-facturi-partiale">
-<span id="3-livrări-parțiale-și-facturi-parțiale"></span><h2>3. Livrări parțiale și facturi parțiale<a class="headerlink" href="#livrari-partiale-si-facturi-partiale" title="Link to this heading">¶</a></h2>
-<p>La o livrare parțială, apăsați <strong>Validează</strong> și alegeți <strong>Creați restanță</strong>. Facturați livrarea validată doar cu ce a plecat. Livrarea restantă se facturează separat, după ce o validați.</p>
-<p>La livrări parțiale, verificați <strong>Data livrării</strong> pe factură.</p>
-<p><img alt="Livrarea restantă, în starea Pregătit, fără bifa De facturat" src="../_images/fdl_13_comanda_restanta.png" /></p>
-<p>Vedeți și articolul <a class="reference internal" href="comanda-de-vanzare-livrare-cu-restanta.html"><span class="std std-doc">Comandă de vânzare - livrare cu restanță</span></a>.</p>
-<p>O livrare acoperită doar în parte de o factură rămâne <strong>De facturat</strong>. Butonul <strong>Facturează</strong> rămâne disponibil pentru rest.</p>
-<p><img alt="Livrare facturată parțial, cu factura legată și bifa De facturat" src="../_images/fdl_06_livrare_facturata_partial.png" /></p>
+<span id="3-livrări-parțiale-și-facturi-parțiale"></span><h2>3. Partial deliveries and partial invoices<a class="headerlink" href="#livrari-partiale-si-facturi-partiale" title="Link to this heading">¶</a></h2>
+<p>For a partial delivery, click <strong>Validate</strong> and select <strong>Create Backorder</strong>. Invoice the validated delivery only with what left the warehouse. The backorder delivery is invoiced separately, after you validate it.</p>
+<p>For partial deliveries, check the <strong>Delivery Date</strong> on the invoice.</p>
+<p><img alt="The backorder delivery, in the Ready state, without the To invoice checkbox selected" src="../_images/fdl_13_comanda_restanta.en.png" /></p>
+<p>See also the article <a class="reference internal" href="comanda-de-vanzare-livrare-cu-restanta.html"><span class="std std-doc">Sales order - delivery with a backorder</span></a>.</p>
+<p>A delivery that an invoice covers only in part stays <strong>To invoice</strong>. The <strong>Invoice</strong> button stays available for the rest.</p>
+<p><img alt="Partly invoiced delivery, with the linked invoice and the To invoice checkbox selected" src="../_images/fdl_06_livrare_facturata_partial.en.png" /></p>
 </section>
 <section id="facturati-un-lot-de-transferuri">
-<span id="4-facturați-un-lot-de-transferuri"></span><h2>4. Facturați un lot de transferuri<a class="headerlink" href="#facturati-un-lot-de-transferuri" title="Link to this heading">¶</a></h2>
+<span id="4-facturați-un-lot-de-transferuri"></span><h2>4. Invoice a batch of transfers<a class="headerlink" href="#facturati-un-lot-de-transferuri" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Inventar → Operații → Locuri de munca → Transferuri în lot</strong>.</p></li>
-<li><p>Deschideți lotul, în starea <strong>Efectuat</strong>.</p></li>
-<li><p>Apăsați <strong>Facturează</strong>.</p></li>
+<li><p>Open <strong>Inventory → Operations → Jobs → Batch Transfers</strong>.</p></li>
+<li><p>Open the batch, in the <strong>Done</strong> state.</p></li>
+<li><p>Click <strong>Invoice</strong>.</p></li>
 </ul>
-<p><img alt="Lotul efectuat, cu butonul Facturează" src="../_images/fdl_09_lot_buton_factura.png" /></p>
-<p>Odoo facturează împreună transferurile lotului care nu sunt facturate integral. La un lot de livrări, se deschide fereastra de facturare de la pasul 2.</p>
-<p>La un lot de recepții, completați întâi <strong>Nr. factură furnizor</strong> pe fiecare recepție.</p>
+<p><img alt="The done batch, with the Invoice button" src="../_images/fdl_09_lot_buton_factura.en.png" /></p>
+<p>Odoo invoices together the transfers of the batch that are not fully invoiced. For a batch of deliveries, the invoicing window from step 2 opens.</p>
+<p>For a batch of receipts, first fill in <strong>Supplier Invoice No</strong> on each receipt.</p>
 </section>
 <section id="facturati-o-receptie">
-<span id="5-facturați-o-recepție"></span><h2>5. Facturați o recepție<a class="headerlink" href="#facturati-o-receptie" title="Link to this heading">¶</a></h2>
+<span id="5-facturați-o-recepție"></span><h2>5. Invoice a receipt<a class="headerlink" href="#facturati-o-receptie" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Inventar → Operații → Transferuri → Recepții</strong>.</p></li>
-<li><p>Deschideți recepția validată a comenzii de achiziție.</p></li>
-<li><p>La recepție, întocmiți NIR-ul când este obligatoriu. Factura nu îl înlocuiește.</p></li>
-<li><p>Completați <strong>Nr. factură furnizor</strong>.</p></li>
-<li><p>Apăsați <strong>Factură</strong>.</p></li>
+<li><p>Open <strong>Inventory → Operations → Transfers → Receipts</strong>.</p></li>
+<li><p>Open the validated receipt of the purchase order.</p></li>
+<li><p>In Romania, at receipt, draw up the goods receipt note (NIR) when it is mandatory. The invoice does not replace it.</p></li>
+<li><p>Fill in <strong>Supplier Invoice No</strong>.</p></li>
+<li><p>Click <strong>Bill</strong>.</p></li>
 </ul>
-<p><img alt="Recepția cu numărul facturii furnizorului și butonul Factură" src="../_images/fdl_07_receptie_numar_factura.png" /></p>
-<p>Odoo creează factura furnizorului în ciornă, cu cantitățile recepționate. Numărul furnizorului ajunge pe comanda de achiziție, ca <strong>Referință furnizor</strong>.</p>
+<p><img alt="The receipt with the vendor invoice number and the Bill button" src="../_images/fdl_07_receptie_numar_factura.en.png" /></p>
+<p>Odoo creates the draft vendor bill, with the received quantities. The vendor’s number goes to the purchase order, as <strong>Vendor Reference</strong>.</p>
 <ul class="simple">
-<li><p>Completați <strong>Data facturii</strong>.</p></li>
-<li><p>Verificați <strong>Referință factură</strong>. Odoo o completează cu numărul de pe recepție.</p></li>
+<li><p>Fill in the <strong>Bill Date</strong>.</p></li>
+<li><p>Check the <strong>Bill Reference</strong>. Odoo fills it in with the number from the receipt.</p></li>
 </ul>
-<p><img alt="Factura furnizorului creată din recepție, cu Referință factură completată" src="../_images/fdl_08_factura_furnizor.png" /></p>
+<p><img alt="The vendor bill created from the receipt, with Bill Reference filled in" src="../_images/fdl_08_factura_furnizor.en.png" /></p>
 <ul class="simple">
-<li><p>Apăsați <strong>Confirmă</strong>.</p></li>
+<li><p>Click <strong>Confirm</strong>.</p></li>
 </ul>
-<p>Nu confirmați factura furnizorului înainte să primiți documentul. Dacă nu sosește până la închiderea lunii, anunțați contabilul.</p>
-<p>Marfa se înregistrează atunci ca recepție cu factură nesosită.</p>
-<p>Pentru mai multe recepții, bifați-le în listă și alegeți <strong>Acțiuni → Creează factură furnizor</strong>.</p>
+<p>Do not confirm the vendor bill before you receive the document. If it does not arrive before the month is closed, inform the accountant.</p>
+<p>The goods are then recorded as a receipt with the invoice not yet received.</p>
+<p>For several receipts, select them in the list and choose <strong>Actions → Create Purchase Invoices</strong>.</p>
 </section>
 <section id="urmariti-facturarea-automata">
-<span id="6-urmăriți-facturarea-automată"></span><h2>6. Urmăriți facturarea automată<a class="headerlink" href="#urmariti-facturarea-automata" title="Link to this heading">¶</a></h2>
-<p>Cu facturarea automată, nu apăsați niciun buton de facturare. La recepții, completați <strong>Nr. factură furnizor</strong> înainte de validare. Odoo îl preia în <strong>Referință factură</strong>.</p>
-<p>Pe transfer, câmpul <strong>Facturare automată</strong> arată <strong>De facturat</strong>, <strong>Facturat</strong> sau <strong>Eșuat</strong>.</p>
-<p><img alt="Livrare facturată automat la validare" src="../_images/fdl_auto_02_livrare_facturata_la_validare.png" /></p>
-<p>Dacă facturarea eșuează, transferul rămâne <strong>Efectuat</strong>, iar motivul apare sus, pe fond roșu.</p>
-<p><img alt="Recepție cu facturarea automată eșuată" src="../_images/fdl_auto_05_receptie_facturare_esuata.png" /></p>
+<span id="6-urmăriți-facturarea-automată"></span><h2>6. Follow automatic invoicing<a class="headerlink" href="#urmariti-facturarea-automata" title="Link to this heading">¶</a></h2>
+<p>With automatic invoicing, do not click any invoicing button. On receipts, fill in <strong>Supplier Invoice No</strong> before validation. Odoo copies it to <strong>Bill Reference</strong>.</p>
+<p>On the transfer, the <strong>Automatic Invoicing</strong> field shows <strong>To Invoice</strong>, <strong>Invoiced</strong> or <strong>Failed</strong>.</p>
+<p><img alt="Delivery invoiced automatically on validation" src="../_images/fdl_auto_02_livrare_facturata_la_validare.en.png" /></p>
+<p>If the invoicing fails, the transfer stays <strong>Done</strong>, and the reason appears at the top, on a red background.</p>
+<p><img alt="Receipt with failed automatic invoicing" src="../_images/fdl_auto_05_receptie_facturare_esuata.en.png" /></p>
 <ul class="simple">
-<li><p>Remediați cauza indicată.</p></li>
-<li><p>Apăsați <strong>Reîncearcă facturarea</strong>.</p></li>
+<li><p>Fix the cause shown.</p></li>
+<li><p>Click <strong>Retry Invoicing</strong>.</p></li>
 </ul>
-<p>Transferurile eșuate nu se reîncearcă singure. Le găsiți în <strong>Livrări</strong> sau <strong>Recepții</strong>, cu filtrul <strong>Facturare automată eșuată</strong>.</p>
-<p><img alt="Lista Recepții cu filtrul Facturare automată eșuată" src="../_images/fdl_auto_06_lista_facturare_esuata.png" /></p>
-<p>Filtrul <strong>De facturat automat</strong> arată transferurile care așteaptă rularea programată.</p>
+<p>Failed transfers are not retried by themselves. You find them in <strong>Deliveries</strong> or <strong>Receipts</strong>, with the <strong>Automatic Invoicing Failed</strong> filter.</p>
+<p><img alt="The Receipts list with the Automatic Invoicing Failed filter" src="../_images/fdl_auto_06_lista_facturare_esuata.en.png" /></p>
+<p>The <strong>To Invoice Automatically</strong> filter shows the transfers that wait for the scheduled run.</p>
 </section>
 <section id="facturati-un-retur">
-<span id="7-facturați-un-retur"></span><h2>7. Facturați un retur<a class="headerlink" href="#facturati-un-retur" title="Link to this heading">¶</a></h2>
+<span id="7-facturați-un-retur"></span><h2>7. Invoice a return<a class="headerlink" href="#facturati-un-retur" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Pe livrarea facturată, apăsați <strong>Retur</strong>. Odoo deschide returul în ciornă, cu cantitatea zero.</p></li>
-<li><p>Completați cantitățile returnate în coloana <strong>Necesar</strong>. Pentru toată livrarea, apăsați <strong>Retur toate</strong>.</p></li>
-<li><p>Apăsați <strong>Validează</strong>.</p></li>
-<li><p>Pe returul validat, apăsați <strong>Facturează</strong>.</p></li>
-<li><p>Apăsați <strong>Creează ciornă</strong>.</p></li>
-<li><p>Adăugați pe nota de credit numărul și data facturii inițiale, de exemplu în descrierea liniei. Odoo nu le completează singur.</p></li>
-<li><p>Apăsați <strong>Confirmă</strong>.</p></li>
+<li><p>On the invoiced delivery, click <strong>Return</strong>. Odoo opens the return in draft, with zero quantity.</p></li>
+<li><p>Fill in the returned quantities in the <strong>Demand</strong> column. For the whole delivery, click <strong>Return All</strong>.</p></li>
+<li><p>Click <strong>Validate</strong>.</p></li>
+<li><p>On the validated return, click <strong>Invoice</strong>.</p></li>
+<li><p>Click <strong>Create Draft</strong>.</p></li>
+<li><p>Add to the credit note the number and the date of the original invoice, for example in the line description. Odoo does not fill them in by itself.</p></li>
+<li><p>Click <strong>Confirm</strong>.</p></li>
 </ul>
-<p><img alt="Returul validat, cu bifa De facturat și butonul Facturează" src="../_images/fdl_11_retur_de_facturat.png" /></p>
-<p>Odoo creează o notă de credit cu cantitatea returnată. Returul validat îl găsiți în lista <strong>Recepții</strong>.</p>
-<p><img alt="Nota de credit creată din retur, cu cele 2 bucăți returnate" src="../_images/fdl_12_nota_credit_retur.png" /></p>
-<p>Folosiți butonul de pe retur, nu <strong>Notă credit</strong> din factură. Nota de credit făcută din factură nu actualizează returul.</p>
+<p><img alt="The validated return, with the To invoice checkbox selected and the Invoice button" src="../_images/fdl_11_retur_de_facturat.en.png" /></p>
+<p>Odoo creates a credit note with the returned quantity. You find the validated return in the <strong>Receipts</strong> list.</p>
+<p><img alt="The credit note created from the return, with the 2 returned units" src="../_images/fdl_12_nota_credit_retur.en.png" /></p>
+<p>Use the button on the return, not <strong>Credit Note</strong> on the invoice. A credit note made from the invoice does not update the return.</p>
 </section>
 <section id="facturati-dupa-cantitatea-comandata">
-<span id="facturați-după-cantitatea-comandată"></span><h2>Facturați după cantitatea comandată<a class="headerlink" href="#facturati-dupa-cantitatea-comandata" title="Link to this heading">¶</a></h2>
-<p>Pe comanda de vânzare, în pagina <strong>Alte informații</strong>, bifați <strong>Facturează cantitatea comandată</strong>. Facturile făcute din comandă folosesc atunci cantitatea comandată. Factura făcută dintr-un transfer păstrează cantitatea transferului.</p>
-<p>Dacă facturați înainte de livrare, TVA se datorează de la data facturii. Venitul se înregistrează la livrare, deci anunțați contabilul.</p>
-<p><img alt="Comanda de vânzare cu opțiunea Facturează cantitatea comandată" src="../_images/fdl_10_comanda_facturare_fortata.png" /></p>
+<span id="facturați-după-cantitatea-comandată"></span><h2>Invoice the ordered quantity<a class="headerlink" href="#facturati-dupa-cantitatea-comandata" title="Link to this heading">¶</a></h2>
+<p>On the sales order, on the <strong>Other Info</strong> tab, select <strong>Force Invoice Order</strong>. Invoices made from the order then use the ordered quantity. An invoice made from a transfer keeps the quantity of the transfer.</p>
+<p>If you invoice before delivery, VAT is due from the invoice date. The revenue is recorded at delivery, so inform the accountant.</p>
+<p><img alt="The sales order with the Force Invoice Order option" src="../_images/fdl_10_comanda_facturare_fortata.en.png" /></p>
 </section>
 <section id="cazuri-speciale">
-<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Situația sau mesajul</p></th>
-<th class="head"><p>Ce faceți</p></th>
+<tr class="row-odd"><th class="head"><p>Situation or message</p></th>
+<th class="head"><p>What to do</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>„Nu puteți factura transferuri neconfirmate”</p></td>
-<td><p>Validați transferul, apoi facturați.</p></td>
+<tr class="row-even"><td><p>“You cannot invoice unconfirmed pickings”</p></td>
+<td><p>Validate the transfer, then invoice.</p></td>
 </tr>
-<tr class="row-odd"><td><p>„Completați nr. factură furnizor”</p></td>
-<td><p>Completați numărul pe recepție.</p></td>
+<tr class="row-odd"><td><p>“Please enter supplier invoice number”</p></td>
+<td><p>Fill in the number on the receipt.</p></td>
 </tr>
-<tr class="row-even"><td><p>„Recepțiile selectate sunt deja facturate”</p></td>
-<td><p>Verificați factura existentă. Nu creați alta.</p></td>
+<tr class="row-even"><td><p>“The selected receipts are already billed”</p></td>
+<td><p>Check the existing bill. Do not create another one.</p></td>
 </tr>
-<tr class="row-odd"><td><p>„Transferurile selectate nu mai au nimic de facturat”</p></td>
-<td><p>Verificați facturile comenzii. La un retur deja creditat, facturați doar livrarea de înlocuire.</p></td>
+<tr class="row-odd"><td><p>“The selected transfers have nothing left to invoice”</p></td>
+<td><p>Check the invoices of the order. For a return that is already credited, invoice only the replacement delivery.</p></td>
 </tr>
-<tr class="row-even"><td><p>„Nu puteți factura loturi neconfirmate”</p></td>
-<td><p>Validați lotul.</p></td>
+<tr class="row-even"><td><p>“You cannot invoice unconfirmed batches”</p></td>
+<td><p>Validate the batch.</p></td>
 </tr>
-<tr class="row-odd"><td><p>„Nu puteți factura împreună loturi de livrare și de recepție.”</p></td>
-<td><p>Facturați loturile separat.</p></td>
+<tr class="row-odd"><td><p>“You cannot invoice delivery and receipt batches together.”</p></td>
+<td><p>Invoice the batches separately.</p></td>
 </tr>
-<tr class="row-even"><td><p>„Nu puteți modifica această linie” sau „Nu puteți șterge linii”</p></td>
-<td><p>Anulați factura și refaceți-o din transferurile corecte. Doar dacă factura nu a fost transmisă clientului sau în RO e-Factura. Altfel, emiteți o notă de credit și o factură nouă.</p></td>
+<tr class="row-even"><td><p>“You cannot change this line” or “You cannot delete lines”</p></td>
+<td><p>Cancel the invoice and create it again from the correct transfers. Only if the invoice has not been sent to the customer or to RO e-Factura. Otherwise, issue a credit note and a new invoice.</p></td>
 </tr>
-<tr class="row-odd"><td><p>„Nu se poate crea o factură. Nu sunt articole disponibile pentru facturare”</p></td>
-<td><p>Verificați facturile comenzii și <strong>Politica de facturare</strong> a produsului.</p></td>
+<tr class="row-odd"><td><p>“Cannot create an invoice. No items are available to invoice”</p></td>
+<td><p>Check the invoices of the order and the <strong>Invoicing Policy</strong> of the product.</p></td>
 </tr>
-<tr class="row-even"><td><p>Ați anulat sau ați șters factura</p></td>
-<td><p>Transferul redevine <strong>De facturat</strong>. Îl puteți factura din nou. Nu anulați și nu ștergeți o factură transmisă.</p></td>
+<tr class="row-even"><td><p>You cancelled or deleted the invoice</p></td>
+<td><p>The transfer is <strong>To invoice</strong> again. You can invoice it again. Do not cancel or delete a sent invoice.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Ați micșorat cantitatea pe o factură creată din comandă</p></td>
-<td><p>Aduceți factura în ciornă. Apăsați <strong>Anulează</strong>, <strong>Resetare la Ciornă</strong>, apoi <strong>Confirmă</strong>. Doar dacă factura nu a fost transmisă clientului sau în RO e-Factura. Altfel, emiteți o notă de credit și o factură nouă.</p></td>
+<tr class="row-odd"><td><p>You decreased the quantity on an invoice created from the order</p></td>
+<td><p>Bring the invoice to draft. Click <strong>Cancel</strong>, <strong>Reset to Draft</strong>, then <strong>Confirm</strong>. Only if the invoice has not been sent to the customer or to RO e-Factura. Otherwise, issue a credit note and a new invoice.</p></td>
 </tr>
-<tr class="row-even"><td><p>Recepție facturată deja din comanda de achiziție, apoi eșec automat</p></td>
-<td><p>Alegeți factura la <strong>Factura</strong>, debifați <strong>De facturat</strong>, apoi apăsați <strong>Reîncearcă facturarea</strong>.</p></td>
+<tr class="row-even"><td><p>Receipt already billed from the purchase order, then automatic failure</p></td>
+<td><p>Select the bill in <strong>Account Move</strong>, clear <strong>To invoice</strong>, then click <strong>Retry Invoicing</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Retur și livrare de înlocuire</p></td>
-<td><p>Nu le facturați împreună. Facturați doar livrarea de înlocuire.</p></td>
+<tr class="row-odd"><td><p>Return and replacement delivery</p></td>
+<td><p>Do not invoice them together. Invoice only the replacement delivery.</p></td>
 </tr>
-<tr class="row-even"><td><p>Retur făcut înainte de facturare</p></td>
-<td><p>Cantitatea returnată se scade din factura livrării.</p></td>
+<tr class="row-even"><td><p>Return made before invoicing</p></td>
+<td><p>The returned quantity is deducted from the delivery invoice.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Transfer intern</p></td>
-<td><p>Nu se facturează.</p></td>
+<tr class="row-odd"><td><p>Internal transfer</p></td>
+<td><p>It is not invoiced.</p></td>
 </tr>
 </tbody>
 </table>
@@ -654,20 +654,20 @@
         <div class="toc-tree-container">
           <div class="toc-tree">
             <ul>
-<li><a class="reference internal" href="#">Facturarea din livrări și loturi</a><ul>
-<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a><ul>
-<li><a class="reference internal" href="#configurarea-facturarii-automate-optional">Configurarea facturării automate (opțional)</a></li>
+<li><a class="reference internal" href="#">Invoicing from deliveries and batches</a><ul>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a><ul>
+<li><a class="reference internal" href="#configurarea-facturarii-automate-optional">Configuring automatic invoicing (optional)</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#gasiti-livrarile-de-facturat">1. Găsiți livrările de facturat</a></li>
-<li><a class="reference internal" href="#facturati-o-livrare">2. Facturați o livrare</a></li>
-<li><a class="reference internal" href="#livrari-partiale-si-facturi-partiale">3. Livrări parțiale și facturi parțiale</a></li>
-<li><a class="reference internal" href="#facturati-un-lot-de-transferuri">4. Facturați un lot de transferuri</a></li>
-<li><a class="reference internal" href="#facturati-o-receptie">5. Facturați o recepție</a></li>
-<li><a class="reference internal" href="#urmariti-facturarea-automata">6. Urmăriți facturarea automată</a></li>
-<li><a class="reference internal" href="#facturati-un-retur">7. Facturați un retur</a></li>
-<li><a class="reference internal" href="#facturati-dupa-cantitatea-comandata">Facturați după cantitatea comandată</a></li>
-<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+<li><a class="reference internal" href="#gasiti-livrarile-de-facturat">1. Find the deliveries to invoice</a></li>
+<li><a class="reference internal" href="#facturati-o-livrare">2. Invoice a delivery</a></li>
+<li><a class="reference internal" href="#livrari-partiale-si-facturi-partiale">3. Partial deliveries and partial invoices</a></li>
+<li><a class="reference internal" href="#facturati-un-lot-de-transferuri">4. Invoice a batch of transfers</a></li>
+<li><a class="reference internal" href="#facturati-o-receptie">5. Invoice a receipt</a></li>
+<li><a class="reference internal" href="#urmariti-facturarea-automata">6. Follow automatic invoicing</a></li>
+<li><a class="reference internal" href="#facturati-un-retur">7. Invoice a return</a></li>
+<li><a class="reference internal" href="#facturati-dupa-cantitatea-comandata">Invoice the ordered quantity</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>
 </ul>

@@ -5,13 +5,13 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/vanzari/configurare-liste-de-pret.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/configurare-liste-de-pret.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Sales order with a discount" href="comanda-de-vanzare-cu-reducere.html"><link rel="prev" title="Formular de ofertă - tipărire și trimitere" href="formular-de-oferta-tiparire.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/configurare-liste-de-pret.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Sales order with a discount" href="comanda-de-vanzare-cu-reducere.html"><link rel="prev" title="Quotation template - printing and sending" href="formular-de-oferta-tiparire.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari/configurare-liste-de-pret.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
 
     <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
-        <title>Configurare liste de preț - Odoo 20 Manual</title>
+        <title>Pricelist configuration - Odoo 20 Manual</title>
       <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
     <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
@@ -233,25 +233,25 @@
 </ul>
 </li>
 <li class="toctree-l1 current has-children"><a class="reference internal" href="../vanzari.html">Sales</a><input aria-label="Toggle navigation of Sales" checked="" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta.html">Formular de ofertă</a></li>
-<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta-tiparire.html">Formular de ofertă - tipărire și trimitere</a></li>
-<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Configurare liste de preț</a></li>
+<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta.html">Quotation template</a></li>
+<li class="toctree-l2"><a class="reference internal" href="formular-de-oferta-tiparire.html">Quotation template - printing and sending</a></li>
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Pricelist configuration</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-reducere.html">Sales order with a discount</a></li>
-<li class="toctree-l2"><a class="reference internal" href="cantitate-minima-si-multiplu.html">Cantitate minimă și multiplu de vânzare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="scanare-cotatie.html">Adăugarea produselor pe cotație prin scanare</a></li>
-<li class="toctree-l2"><a class="reference internal" href="comanda-in-valuta.html">Comandă de vânzare în valută</a></li>
+<li class="toctree-l2"><a class="reference internal" href="cantitate-minima-si-multiplu.html">Minimum quantity and multiple</a></li>
+<li class="toctree-l2"><a class="reference internal" href="scanare-cotatie.html">Scanning products into a quotation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="comanda-in-valuta.html">Sales order in a foreign currency</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html">Sales order - full delivery</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-livrare-cu-restanta.html">Sales order - delivery with a backorder</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Sales order - services</a></li>
-<li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Vânzare de produse făcute la comandă (MTO)</a></li>
-<li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Livrare directă de la furnizor la client</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="livrare-directa-de-la-furnizor.html">Dropshipping from the vendor to the customer</a></li>
 <li class="toctree-l2"><a class="reference internal" href="linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
 <li class="toctree-l2"><a class="reference internal" href="amanare-livrare.html">Amânarea livrării până la încasare</a></li>
 <li class="toctree-l2"><a class="reference internal" href="greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
 <li class="toctree-l2"><a class="reference internal" href="declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
-<li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Retur produse stocabile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="retur-produse-stocabile.html">Return of storable products</a></li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
-<li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Facturarea din livrări și loturi</a></li>
+<li class="toctree-l2"><a class="reference internal" href="facturare-din-livrari.html">Invoicing from deliveries and batches</a></li>
 <li class="toctree-l2"><a class="reference internal" href="livrare-din-factura.html">Direct sale with delivery from the invoice</a></li>
 <li class="toctree-l2"><a class="reference internal" href="facturare-doar-din-comenzi.html">Invoicing storable products from orders</a></li>
 <li class="toctree-l2"><a class="reference internal" href="incasarea-comenzilor.html">Încasarea comenzilor de vânzare</a></li>
@@ -404,228 +404,228 @@
         </div>
         <article role="main" id="furo-main-content">
           <section id="configurare-liste-de-pret">
-<span id="configurare-liste-de-preț"></span><h1>Configurare liste de preț<a class="headerlink" href="#configurare-liste-de-pret" title="Link to this heading">¶</a></h1>
-<p>O listă de prețuri conține reguli care schimbă prețul de vânzare. Regulile depind de produs, categorie, cantitate sau perioadă. Atribuiți lista unui client, iar Odoo calculează prețul pe ofertele lui.</p>
-<p>Prețul calculat este o propunere. Îl puteți modifica pe linia ofertei.</p>
+<span id="configurare-liste-de-preț"></span><h1>Pricelist configuration<a class="headerlink" href="#configurare-liste-de-pret" title="Link to this heading">¶</a></h1>
+<p>A pricelist contains rules that change the sales price. The rules depend on the product, category, quantity or period. Assign the pricelist to a customer, and Odoo calculates the price on the customer’s quotations.</p>
+<p>The calculated price is a suggestion. You can change it on the quotation line.</p>
 <section id="inainte-de-a-incepe">
-<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Aveți nevoie de drepturi de administrator în <strong>Vânzări</strong>.</p></li>
-<li><p>Produsele au completat câmpul <strong>Preț vânzare</strong>.</p></li>
-<li><p>Pentru o listă în altă monedă, moneda este activă și are un curs.</p></li>
+<li><p>You need administrator rights in <strong>Sales</strong>.</p></li>
+<li><p>The products have the <strong>Sales Price</strong> field filled in.</p></li>
+<li><p>For a pricelist in another currency, the currency is active and has a rate.</p></li>
 </ul>
 </section>
 <section id="activati-listele-de-preturi">
-<span id="1-activați-listele-de-prețuri"></span><h2>1. Activați listele de prețuri<a class="headerlink" href="#activati-listele-de-preturi" title="Link to this heading">¶</a></h2>
+<span id="1-activați-listele-de-prețuri"></span><h2>1. Activate pricelists<a class="headerlink" href="#activati-listele-de-preturi" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Configurare → Setări</strong>.</p></li>
-<li><p>În secțiunea <strong>Prețuri</strong>, bifați <strong>Liste de prețuri</strong>.</p></li>
-<li><p>Apăsați <strong>Salvează</strong>.</p></li>
+<li><p>Open <strong>Sales → Configuration → Settings</strong>.</p></li>
+<li><p>In the <strong>Pricing</strong> section, select <strong>Pricelists</strong>.</p></li>
+<li><p>Click <strong>Save</strong>.</p></li>
 </ul>
-<p><img alt="Setările aplicației Vânzări, cu opțiunea Liste de prețuri bifată" src="../_images/vz006_00_activare_liste_de_preturi.png" /></p>
-<p>Apare meniul <strong>Liste de prețuri</strong>. Odoo creează lista <strong>Implicit</strong>, în moneda companiei.</p>
-<p><strong>Atenție:</strong> dacă debifați opțiunea, Odoo arhivează toate listele de prețuri active.</p>
+<p><img alt="The Sales app settings, with the Pricelists option selected" src="../_images/vz006_00_activare_liste_de_preturi.en.png" /></p>
+<p>The <strong>Pricelists</strong> menu appears. Odoo creates the <strong>Default</strong> pricelist, in the company currency.</p>
+<p><strong>Warning:</strong> if you clear the option, Odoo archives all active pricelists.</p>
 </section>
 <section id="deschideti-listele-de-preturi">
-<span id="2-deschideți-listele-de-prețuri"></span><h2>2. Deschideți listele de prețuri<a class="headerlink" href="#deschideti-listele-de-preturi" title="Link to this heading">¶</a></h2>
+<span id="2-deschideți-listele-de-prețuri"></span><h2>2. Open the pricelists<a class="headerlink" href="#deschideti-listele-de-preturi" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Vânzări → Produse → Liste de prețuri</strong>.</p></li>
+<li><p>Open <strong>Sales → Products → Pricelists</strong>.</p></li>
 </ul>
-<p><img alt="Meniul Produse din aplicația Vânzări, cu opțiunea Liste de prețuri" src="../_images/vz006_02_accesare_meniu_produse.png" /></p>
-<p><img alt="Lista de liste de prețuri, cu lista Implicit în RON" src="../_images/vz006_03_selectare_liste_de_preturi.png" /></p>
+<p><img alt="The Products menu in the Sales app, with the Pricelists option" src="../_images/vz006_02_accesare_meniu_produse.en.png" /></p>
+<p><img alt="The list of pricelists, with the Default pricelist in RON" src="../_images/vz006_03_selectare_liste_de_preturi.en.png" /></p>
 </section>
 <section id="creati-lista">
-<span id="3-creați-lista"></span><h2>3. Creați lista<a class="headerlink" href="#creati-lista" title="Link to this heading">¶</a></h2>
+<span id="3-creați-lista"></span><h2>3. Create the pricelist<a class="headerlink" href="#creati-lista" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Apăsați <strong>Nou(ă)</strong>.</p></li>
-<li><p>Completați numele listei, de exemplu „Listă En-gros”.</p></li>
-<li><p>Verificați câmpul <strong>Moneda</strong> și selectați altă monedă, dacă este cazul.</p></li>
+<li><p>Click <strong>New</strong>.</p></li>
+<li><p>Fill in the name of the pricelist, for example “Wholesale List”.</p></li>
+<li><p>Check the <strong>Currency</strong> field and select another currency, if needed.</p></li>
 </ul>
-<p>Câmpul <strong>Moneda</strong> apare când folosiți mai multe monede.</p>
-<p><img alt="Lista nouă Listă En-gros, cu moneda RON și pagina Reguli goală" src="../_images/vz006_05_denumire_lista_si_alegere_moneda.png" /></p>
-<p>Opțional, completați <strong>Groupuri țări</strong>. Lista se aplică atunci clienților din acele țări, care nu au altă listă atribuită.</p>
+<p>The <strong>Currency</strong> field appears when you use several currencies.</p>
+<p><img alt="The new Wholesale List, with the RON currency and an empty Rules tab" src="../_images/vz006_05_denumire_lista_si_alegere_moneda.en.png" /></p>
+<p>Optionally, fill in <strong>Country Groups</strong>. The pricelist then applies to the customers from those countries who do not have another pricelist assigned.</p>
 </section>
 <section id="adaugati-o-regula">
-<span id="4-adăugați-o-regulă"></span><h2>4. Adăugați o regulă<a class="headerlink" href="#adaugati-o-regula" title="Link to this heading">¶</a></h2>
+<span id="4-adăugați-o-regulă"></span><h2>4. Add a rule<a class="headerlink" href="#adaugati-o-regula" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>În pagina <strong>Reguli</strong>, apăsați <strong>Adăugă o linie</strong>.</p></li>
+<li><p>On the <strong>Rules</strong> tab, click <strong>Add a line</strong>.</p></li>
 </ul>
-<p><img alt="Fereastra de creare a regulii, cu cele trei tipuri de preț" src="../_images/vz006_06_creare_reguli_lista_de_pret.png" /></p>
+<p><img alt="The rule creation window, with the three price types" src="../_images/vz006_06_creare_reguli_lista_de_pret.en.png" /></p>
 </section>
 <section id="alegeti-produsele-si-calculul-pretului">
-<span id="5-alegeți-produsele-și-calculul-prețului"></span><h2>5. Alegeți produsele și calculul prețului<a class="headerlink" href="#alegeti-produsele-si-calculul-pretului" title="Link to this heading">¶</a></h2>
+<span id="5-alegeți-produsele-și-calculul-prețului"></span><h2>5. Select the products and the price computation<a class="headerlink" href="#alegeti-produsele-si-calculul-pretului" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Pentru un singur produs, selectați-l în câmpul <strong>Produs</strong>.</p></li>
-<li><p>Pentru o categorie de produse, selectați-o în câmpul <strong>Categorie</strong>.</p></li>
-<li><p>Dacă lăsați ambele câmpuri goale, regula se aplică tuturor produselor.</p></li>
+<li><p>For a single product, select it in the <strong>Product</strong> field.</p></li>
+<li><p>For a product category, select it in the <strong>Category</strong> field.</p></li>
+<li><p>If you leave both fields empty, the rule applies to all products.</p></li>
 </ul>
-<p>Dacă produsul are mai multe variante, puteți selecta și varianta.</p>
-<p>Selectați apoi tipul prețului, în câmpul <strong>Aplică</strong>:</p>
+<p>If the product has several variants, you can also select the variant.</p>
+<p>Then select the price type, in the <strong>Apply</strong> field:</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Tip</p></th>
-<th class="head"><p>Ce completați</p></th>
+<tr class="row-odd"><th class="head"><p>Type</p></th>
+<th class="head"><p>What to fill in</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>Reducere</strong></p></td>
-<td><p>Procentul din câmpul <strong>Reducere</strong>. Odoo îl scade din prețul de vânzare sau din altă listă, aleasă după <strong>% din</strong>.</p></td>
+<tr class="row-even"><td><p><strong>Discount</strong></p></td>
+<td><p>The percentage in the <strong>Discount</strong> field. Odoo subtracts it from the sales price or from another pricelist, selected after <strong>% on</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Majorare</strong></p></td>
-<td><p>Procentul adăugat și baza lui: <strong>Preț vânzare</strong>, <strong>Cost</strong> sau <strong>Altă listă de preț</strong>.</p></td>
+<tr class="row-odd"><td><p><strong>Surcharge</strong></p></td>
+<td><p>The added percentage and its base: <strong>Sales Price</strong>, <strong>Cost</strong> or <strong>Other Pricelist</strong>.</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Preț fixat</strong></p></td>
-<td><p>Suma din câmpul <strong>Preț fixat</strong>, în moneda listei.</p></td>
+<tr class="row-even"><td><p><strong>Fixed Price</strong></p></td>
+<td><p>The amount in the <strong>Fixed Price</strong> field, in the pricelist currency.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p>La <strong>Reducere</strong> și <strong>Majorare</strong> aveți și două câmpuri opționale:</p>
+<p>For <strong>Discount</strong> and <strong>Surcharge</strong> you also have two optional fields:</p>
 <ul class="simple">
-<li><p><strong>Rotunjește la</strong>: Odoo rotunjește prețul la un multiplu al acestei valori.</p></li>
-<li><p><strong>Adaugă</strong>: o sumă fixă, adăugată după rotunjire. O valoare negativă se scade.</p></li>
+<li><p><strong>Round off to</strong>: Odoo rounds the price to a multiple of this value.</p></li>
+<li><p><strong>Add</strong>: a fixed amount, added after rounding. A negative value is subtracted.</p></li>
 </ul>
-<p><strong>Sfat:</strong> pentru prețuri terminate în 9,99, completați <strong>Rotunjește la</strong> cu 10 și <strong>Adaugă</strong> cu -0,01.</p>
-<p>Jos în fereastră, Odoo arată un exemplu de calcul pentru un preț de 100 de lei.</p>
+<p><strong>Tip:</strong> for prices that end in 9.99, fill in <strong>Round off to</strong> with 10 and <strong>Add</strong> with -0.01.</p>
+<p>At the bottom of the window, Odoo shows a calculation example for a price of 100 lei.</p>
 </section>
 <section id="limitati-regula-la-o-cantitate-si-o-perioada">
-<span id="6-limitați-regula-la-o-cantitate-și-o-perioadă"></span><h2>6. Limitați regula la o cantitate și o perioadă<a class="headerlink" href="#limitati-regula-la-o-cantitate-si-o-perioada" title="Link to this heading">¶</a></h2>
+<span id="6-limitați-regula-la-o-cantitate-și-o-perioadă"></span><h2>6. Limit the rule to a quantity and a period<a class="headerlink" href="#limitati-regula-la-o-cantitate-si-o-perioada" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Completați <strong>Cantitate minimă</strong>, dacă prețul se aplică doar de la o anumită cantitate.</p></li>
-<li><p>Apăsați câmpul <strong>Dată validare</strong>, dacă regula are perioadă.</p></li>
-<li><p>În calendar, apăsați <strong>Limita</strong> pentru a trece de la o singură dată la un interval. Selectați data de început și data de sfârșit.</p></li>
-<li><p>Apăsați <strong>Aplică</strong>.</p></li>
+<li><p>Fill in <strong>Minimum Quantity</strong>, if the price applies only from a certain quantity.</p></li>
+<li><p>Click the <strong>Validity</strong> field, if the rule has a period.</p></li>
+<li><p>In the calendar, click <strong>Range</strong> to change from a single date to a range. Select the start date and the end date.</p></li>
+<li><p>Click <strong>Apply</strong>.</p></li>
 </ul>
-<p><strong>Atenție:</strong> datele au și oră. Pentru a include ultima zi, puneți ora de sfârșit 23:59.</p>
-<p><img alt="Regula completă: reducere de 10% pentru fotoliu, de la 10 bucăți, cu perioadă de valabilitate" src="../_images/vz006_10_introducere_cantitate_minima.png" /></p>
+<p><strong>Warning:</strong> the dates also have a time. To include the last day, set the end time to 23:59.</p>
+<p><img alt="The complete rule: 10% discount for the office armchair, from 10 units, with a validity period" src="../_images/vz006_10_introducere_cantitate_minima.en.png" /></p>
 </section>
 <section id="salvati-regula-si-lista">
-<span id="7-salvați-regula-și-lista"></span><h2>7. Salvați regula și lista<a class="headerlink" href="#salvati-regula-si-lista" title="Link to this heading">¶</a></h2>
+<span id="7-salvați-regula-și-lista"></span><h2>7. Save the rule and the pricelist<a class="headerlink" href="#salvati-regula-si-lista" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>În fereastra regulii, apăsați <strong>Salvează &amp; Închide</strong>, apoi salvați lista.</p></li>
+<li><p>In the rule window, click <strong>Save &amp; Close</strong>, then save the pricelist.</p></li>
 </ul>
-<p>Regula apare în pagina <strong>Reguli</strong>, cu produsul, cantitatea, perioada și calculul prețului.</p>
-<p><img alt="Lista salvată, cu regula de 10% reducere pe preț vânzare" src="../_images/vz006_11_salvare_lista_de_pret.png" /></p>
-<p>Butonul <strong>Tipăriți</strong> pregătește un raport cu prețurile listei. Butonul <strong>Cursuri zilnice</strong> arată într-un calendar regulile care au perioadă.</p>
+<p>The rule appears on the <strong>Rules</strong> tab, with the product, the quantity, the period and the price computation.</p>
+<p><img alt="The saved pricelist, with the rule of 10% discount on the sales price" src="../_images/vz006_11_salvare_lista_de_pret.en.png" /></p>
+<p>The <strong>Print</strong> button prepares a report with the prices of the pricelist. The <strong>Daily Rates</strong> button shows in a calendar the rules that have a period.</p>
 </section>
 <section id="atribuiti-lista-clientului">
-<span id="8-atribuiți-lista-clientului"></span><h2>8. Atribuiți lista clientului<a class="headerlink" href="#atribuiti-lista-clientului" title="Link to this heading">¶</a></h2>
+<span id="8-atribuiți-lista-clientului"></span><h2>8. Assign the pricelist to the customer<a class="headerlink" href="#atribuiti-lista-clientului" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți fișa clientului.</p></li>
-<li><p>În pagina <strong>Vânzări &amp; Achiziții</strong>, selectați lista în câmpul <strong>Listă de prețuri</strong>.</p></li>
-<li><p>Salvați.</p></li>
+<li><p>Open the customer form.</p></li>
+<li><p>On the <strong>Sales &amp; Purchase</strong> tab, select the pricelist in the <strong>Pricelist</strong> field.</p></li>
+<li><p>Save.</p></li>
 </ul>
-<p><img alt="Fișa clientului, cu lista Listă En-gros în câmpul Listă de prețuri" src="../_images/vz006_12_lista_de_pret_pe_client.png" /></p>
+<p><img alt="The customer form, with Wholesale List in the Pricelist field" src="../_images/vz006_12_lista_de_pret_pe_client.en.png" /></p>
 </section>
 <section id="verificati-pretul-pe-oferta">
-<span id="9-verificați-prețul-pe-ofertă"></span><h2>9. Verificați prețul pe ofertă<a class="headerlink" href="#verificati-pretul-pe-oferta" title="Link to this heading">¶</a></h2>
+<span id="9-verificați-prețul-pe-ofertă"></span><h2>9. Check the price on the quotation<a class="headerlink" href="#verificati-pretul-pe-oferta" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>În <strong>Vânzări</strong>, apăsați <strong>Nou(ă)</strong> și selectați clientul.</p></li>
-<li><p>Verificați câmpul <strong>Listă de prețuri</strong>. Odoo îl completează din fișa clientului.</p></li>
-<li><p>Apăsați <strong>Adaugă linie</strong>, apoi adăugați produsul și cantitatea.</p></li>
+<li><p>In <strong>Sales</strong>, click <strong>New</strong> and select the customer.</p></li>
+<li><p>Check the <strong>Pricelist</strong> field. Odoo fills it in from the customer form.</p></li>
+<li><p>Click <strong>Add Line</strong>, then add the product and the quantity.</p></li>
 </ul>
-<p>În exemplu, fotoliul costă 1.000 de lei. La 10 bucăți, <strong>Preț unitar</strong> devine 900 de lei.</p>
-<p><img alt="Oferta cu lista Listă En-gros și prețul unitar de 900 de lei" src="../_images/vz006_13_pret_aplicat_pe_oferta.png" /></p>
-<p>Dacă opțiunea <strong>Reduceri</strong> este activă în setări, Odoo arată separat reducerea unei reguli simple de tip <strong>Reducere</strong>. În exemplu, <strong>Preț unitar</strong> rămâne 1.000 de lei, iar <strong>Disc.%</strong> devine 10. O regulă cu <strong>Rotunjește la</strong> sau <strong>Adaugă</strong> arată direct prețul redus.</p>
-<p>Puteți selecta altă listă direct pe ofertă. Odoo recalculează atunci prețurile liniilor și reducerile.</p>
-<p><strong>Atenție:</strong> la schimbarea listei, prețurile și reducerile introduse manual se pot pierde. După confirmarea comenzii, lista nu se mai poate schimba.</p>
+<p>In the example, the office armchair costs 1,000 lei. For 10 units, <strong>Unit Price</strong> becomes 900 lei.</p>
+<p><img alt="The quotation with Wholesale List and the unit price of 900 lei" src="../_images/vz006_13_pret_aplicat_pe_oferta.en.png" /></p>
+<p>If the <strong>Discounts</strong> option is active in the settings, Odoo shows separately the discount of a simple rule of the <strong>Discount</strong> type. In the example, <strong>Unit Price</strong> stays 1,000 lei, and <strong>Disc.%</strong> becomes 10. A rule with <strong>Round off to</strong> or <strong>Add</strong> shows the reduced price directly.</p>
+<p>You can select another pricelist directly on the quotation. Odoo then recalculates the line prices and the discounts.</p>
+<p><strong>Warning:</strong> when you change the pricelist, you can lose the prices and discounts entered manually. After the order is confirmed, you can no longer change the pricelist.</p>
 </section>
 <section id="adaugati-sau-modificati-mai-multe-reguli-deodata">
-<span id="10-adăugați-sau-modificați-mai-multe-reguli-deodată"></span><h2>10. Adăugați sau modificați mai multe reguli deodată<a class="headerlink" href="#adaugati-sau-modificati-mai-multe-reguli-deodata" title="Link to this heading">¶</a></h2>
-<p>Această funcție există doar cu modulul Terrabit pentru reguli de preț în masă.</p>
+<span id="10-adăugați-sau-modificați-mai-multe-reguli-deodată"></span><h2>10. Add or change several rules at once<a class="headerlink" href="#adaugati-sau-modificati-mai-multe-reguli-deodata" title="Link to this heading">¶</a></h2>
+<p>This feature exists only with the Terrabit module for bulk price rules.</p>
 <section id="adaugati-reguli-pentru-mai-multe-produse">
-<span id="adăugați-reguli-pentru-mai-multe-produse"></span><h3>Adăugați reguli pentru mai multe produse<a class="headerlink" href="#adaugati-reguli-pentru-mai-multe-produse" title="Link to this heading">¶</a></h3>
+<span id="adăugați-reguli-pentru-mai-multe-produse"></span><h3>Add rules for several products<a class="headerlink" href="#adaugati-reguli-pentru-mai-multe-produse" title="Link to this heading">¶</a></h3>
 <ul class="simple">
-<li><p>Deschideți lista de prețuri și apăsați <strong>Adaugă reguli</strong>.</p></li>
+<li><p>Open the pricelist and click <strong>Add Rules</strong>.</p></li>
 </ul>
-<p><img alt="Lista de prețuri, cu butoanele Adaugă reguli și Aplică formula" src="../_images/lp_10_butoane_reguli.png" /></p>
+<p><img alt="The pricelist, with the Add Rules and Apply Formula buttons" src="../_images/lp_10_butoane_reguli.en.png" /></p>
 <ul class="simple">
-<li><p>În câmpul <strong>Aplică pe</strong>, selectați <strong>Produse</strong>, <strong>Variante produs</strong> sau <strong>Categorii de produse</strong>.</p></li>
-<li><p>Adăugați în listă produsele, variantele sau categoriile.</p></li>
-<li><p>Pentru toate produsele unei categorii, selectați-o în <strong>Adaugă produsele categoriilor</strong>.</p></li>
-<li><p>Completați <strong>Cant. min.</strong>, <strong>Perioadă de valabilitate</strong> și câmpul <strong>Tip preț</strong>.</p></li>
-<li><p>În <strong>Dacă regula există</strong>, selectați ce face Odoo cu regulile existente.</p></li>
-<li><p>Apăsați <strong>Adaugă reguli</strong>.</p></li>
+<li><p>In the <strong>Apply On</strong> field, select <strong>Products</strong>, <strong>Product Variants</strong> or <strong>Product Categories</strong>.</p></li>
+<li><p>Add the products, variants or categories to the list.</p></li>
+<li><p>For all the products of a category, select it in <strong>Add Products of Categories</strong>.</p></li>
+<li><p>Fill in <strong>Min. Quantity</strong>, <strong>Validity Period</strong> and the <strong>Price Type</strong> field.</p></li>
+<li><p>In <strong>If a Rule Exists</strong>, select what Odoo does with the existing rules.</p></li>
+<li><p>Click <strong>Add Rules</strong>.</p></li>
 </ul>
-<p><img alt="Fereastra Adaugă reguli în lista de prețuri, completată" src="../_images/lp_11_fereastra_adauga_reguli.png" /></p>
-<p>În <strong>Tip preț</strong>, majorarea se numește <strong>Adaos</strong>, iar opțiunile pentru regulile existente sunt:</p>
+<p><img alt="The Add Rules window of the pricelist, filled in" src="../_images/lp_11_fereastra_adauga_reguli.en.png" /></p>
+<p>In <strong>Price Type</strong>, the increase is also called <strong>Surcharge</strong>. The options for existing rules are:</p>
 <ul class="simple">
-<li><p><strong>Păstrează regula existentă</strong>, propusă implicit;</p></li>
-<li><p><strong>Actualizează regula existentă</strong>;</p></li>
-<li><p><strong>Adaugă o regulă nouă</strong>.</p></li>
+<li><p><strong>Keep the existing rule</strong>, suggested by default;</p></li>
+<li><p><strong>Update the existing rule</strong>;</p></li>
+<li><p><strong>Add a new rule</strong>.</p></li>
 </ul>
-<p>O regulă există dacă are același produs, aceeași cantitate minimă și aceeași perioadă. Odoo afișează câte reguli a adăugat, actualizat și păstrat.</p>
-<p>Puteți porni și din lista de produse. Bifați produsele și alegeți <strong>Acțiuni → Adaugă în lista de prețuri</strong>.</p>
-<p><img alt="Lista de produse, cu acțiunea Adaugă în lista de prețuri" src="../_images/lp_12_actiune_produse.png" /></p>
+<p>A rule exists if it has the same product, the same minimum quantity and the same period. Odoo shows how many rules it added, updated and kept.</p>
+<p>You can also start from the product list. Select the products and choose <strong>Actions → Add to Pricelist</strong>.</p>
+<p><img alt="The product list, with the Add to Pricelist action" src="../_images/lp_12_actiune_produse.en.png" /></p>
 </section>
 <section id="aplicati-aceeasi-formula-pe-mai-multe-reguli">
-<span id="aplicați-aceeași-formulă-pe-mai-multe-reguli"></span><h3>Aplicați aceeași formulă pe mai multe reguli<a class="headerlink" href="#aplicati-aceeasi-formula-pe-mai-multe-reguli" title="Link to this heading">¶</a></h3>
+<span id="aplicați-aceeași-formulă-pe-mai-multe-reguli"></span><h3>Apply the same formula to several rules<a class="headerlink" href="#aplicati-aceeasi-formula-pe-mai-multe-reguli" title="Link to this heading">¶</a></h3>
 <ul class="simple">
-<li><p>Deschideți lista de prețuri și apăsați <strong>Aplică formula</strong>.</p></li>
-<li><p>Scoateți din fereastră regulile pe care nu le schimbați.</p></li>
-<li><p>Bifați <strong>Schimbă calculul prețului</strong>, <strong>Schimbă cantitatea minimă</strong> sau <strong>Schimbă perioada de valabilitate</strong>.</p></li>
-<li><p>Completați valorile noi și apăsați <strong>Aplică</strong>.</p></li>
+<li><p>Open the pricelist and click <strong>Apply Formula</strong>.</p></li>
+<li><p>Remove from the window the rules that you do not change.</p></li>
+<li><p>Select <strong>Change the Price Computation</strong>, <strong>Change the Min. Quantity</strong> or <strong>Change the Validity Period</strong>.</p></li>
+<li><p>Fill in the new values and click <strong>Apply</strong>.</p></li>
 </ul>
-<p><img alt="Fereastra Aplică formula" src="../_images/lp_13_fereastra_aplica_formula.png" /></p>
-<p>Butonul <strong>Aplică formula</strong> apare doar dacă lista are reguli. Câmpurile nebifate rămân neschimbate pe fiecare regulă.</p>
-<p><strong>Atenție:</strong> un calcul nou îl înlocuiește pe cel vechi. De exemplu, prețul fix vechi se pierde.</p>
+<p><img alt="The Apply Formula window" src="../_images/lp_13_fereastra_aplica_formula.en.png" /></p>
+<p>The <strong>Apply Formula</strong> button appears only if the pricelist has rules. The fields that are not selected stay unchanged on each rule.</p>
+<p><strong>Warning:</strong> a new computation replaces the old one. For example, the old fixed price is lost.</p>
 </section>
 </section>
 <section id="cautati-regulile-intr-o-lista-separata">
-<span id="11-căutați-regulile-într-o-listă-separată"></span><h2>11. Căutați regulile într-o listă separată<a class="headerlink" href="#cautati-regulile-intr-o-lista-separata" title="Link to this heading">¶</a></h2>
-<p>Această funcție există doar cu modulul Terrabit pentru liniile listei de prețuri. Este utilă la liste cu multe reguli.</p>
+<span id="11-căutați-regulile-într-o-listă-separată"></span><h2>11. Search the rules in a separate list<a class="headerlink" href="#cautati-regulile-intr-o-lista-separata" title="Link to this heading">¶</a></h2>
+<p>This feature exists only with the Terrabit module for pricelist lines. It is useful for pricelists with many rules.</p>
 <ul class="simple">
-<li><p>Deschideți lista de prețuri.</p></li>
-<li><p>Apăsați butonul <strong>Linii Listă de Prețuri</strong>.</p></li>
-<li><p>Scrieți în bara de căutare numele sau codul produsului.</p></li>
+<li><p>Open the pricelist.</p></li>
+<li><p>Click the <strong>Pricelist Lines</strong> button.</p></li>
+<li><p>Type the product name or code in the search bar.</p></li>
 </ul>
-<p><img alt="Regulile listei de prețuri, căutate după produs" src="../_images/lp_14_linii_lista.png" /></p>
-<p>Odoo afișează doar regulile listei din care ați pornit. Coloana <strong>Preț</strong> descrie calculul, nu prețul final. Faceți clic pe un rând pentru a deschide regula.</p>
-<p>Modulul adaugă și grupul <strong>Permite editarea listei de prețuri</strong>. Membrii lui pot crea, modifica și șterge liste și reguli. La instalare, administratorul primește grupul.</p>
-<p><img alt="Grupul Permite editarea listei de prețuri" src="../_images/lp_15_grup_editare.png" /></p>
+<p><img alt="The pricelist rules, searched by product" src="../_images/lp_14_linii_lista.en.png" /></p>
+<p>Odoo shows only the rules of the pricelist that you started from. The <strong>Price</strong> column describes the computation, not the final price. Click a row to open the rule.</p>
+<p>The module also adds the <strong>Permit pricelist editing</strong> group. Its members can create, change and delete pricelists and rules. At installation, the administrator gets the group.</p>
+<p><img alt="The Permit pricelist editing group" src="../_images/lp_15_grup_editare.en.png" /></p>
 </section>
 <section id="pastrati-preturile-de-vanzare-in-alta-moneda">
-<span id="12-păstrați-prețurile-de-vânzare-în-altă-monedă"></span><h2>12. Păstrați prețurile de vânzare în altă monedă<a class="headerlink" href="#pastrati-preturile-de-vanzare-in-alta-moneda" title="Link to this heading">¶</a></h2>
-<p>Această funcție există doar cu modulul Terrabit pentru moneda prețurilor. De exemplu, țineți contabilitatea în lei și prețurile în euro.</p>
+<span id="12-păstrați-prețurile-de-vânzare-în-altă-monedă"></span><h2>12. Keep the sales prices in another currency<a class="headerlink" href="#pastrati-preturile-de-vanzare-in-alta-moneda" title="Link to this heading">¶</a></h2>
+<p>This feature exists only with the Terrabit module for the price currency. For example, you keep the accounting in lei and the prices in euros.</p>
 <ul class="simple">
-<li><p>Deschideți <strong>Setări → Utilizatori &amp; Companii → Companii</strong> și alegeți compania.</p></li>
-<li><p>Selectați moneda în câmpul <strong>Price List Currency</strong>, apoi salvați.</p></li>
+<li><p>Open <strong>Settings → Users &amp; Companies → Companies</strong> and select the company.</p></li>
+<li><p>Select the currency in the <strong>Price List Currency</strong> field, then save.</p></li>
 </ul>
-<p><img alt="Compania, cu moneda RON și câmpul Price List Currency pe EUR" src="../_images/lp_16_companie_moneda_preturi.png" /></p>
-<p><strong>Preț vânzare</strong> se citește apoi în această monedă, iar <strong>Cost</strong> rămâne în moneda companiei.</p>
-<p>Pe o ofertă în lei, Odoo convertește prețul la cursul din data ofertei. Cursul facturii poate fi altul. O regulă cu <strong>Preț fixat</strong> rămâne în moneda listei, fără conversie.</p>
-<p><img alt="Oferta în lei: prețul de 300 de euro apare convertit la 1.500 de lei" src="../_images/lp_17_oferta_pret_convertit.png" /></p>
-<p><strong>Atenție:</strong> schimbarea monedei nu convertește prețurile existente. De exemplu, 600 de lei devin 600 de euro. Actualizați prețurile produselor după schimbare.</p>
-<p>La instalare, fiecare companie primește moneda ei. Pe o bază cu o versiune mai veche a modulului, verificați dacă a rămas euro.</p>
+<p><img alt="The company, with the RON currency and the Price List Currency field set to EUR" src="../_images/lp_16_companie_moneda_preturi.en.png" /></p>
+<p><strong>Sales Price</strong> is then read in this currency, and <strong>Cost</strong> stays in the company currency.</p>
+<p>On a quotation in lei, Odoo converts the price at the rate on the quotation date. The invoice rate can be different. A rule with <strong>Fixed Price</strong> stays in the pricelist currency, without conversion.</p>
+<p><img alt="The quotation in lei: the price of 300 euros appears converted to 1,500 lei" src="../_images/lp_17_oferta_pret_convertit.en.png" /></p>
+<p><strong>Warning:</strong> changing the currency does not convert the existing prices. For example, 600 lei become 600 euros. Update the product prices after the change.</p>
+<p>At installation, each company gets its own currency. On a database with an older version of the module, check whether the euro remained.</p>
 </section>
 <section id="cazuri-speciale">
-<h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
+<h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Situație</p></th>
-<th class="head"><p>Ce faceți</p></th>
+<tr class="row-odd"><th class="head"><p>Situation</p></th>
+<th class="head"><p>What to do</p></th>
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Meniul <strong>Liste de prețuri</strong> nu apare.</p></td>
-<td><p>Activați opțiunea de la pasul 1.</p></td>
+<tr class="row-even"><td><p>The <strong>Pricelists</strong> menu does not appear.</p></td>
+<td><p>Activate the option from step 1.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Oferta păstrează prețul de vânzare.</p></td>
-<td><p>Verificați lista de pe ofertă, cantitatea minimă și perioada regulii față de data ofertei.</p></td>
+<tr class="row-odd"><td><p>The quotation keeps the sales price.</p></td>
+<td><p>Check the pricelist on the quotation, the minimum quantity and the period of the rule against the quotation date.</p></td>
 </tr>
-<tr class="row-even"><td><p>Mai multe reguli se potrivesc.</p></td>
-<td><p>Odoo preferă regula pe variantă, apoi pe produs, pe categorie și pe toate produsele. La același nivel, preferă cantitatea minimă mai mare.</p></td>
+<tr class="row-even"><td><p>Several rules match.</p></td>
+<td><p>Odoo prefers the rule on the variant, then on the product, on the category and on all products. At the same level, it prefers the higher minimum quantity.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Clientul nu are o listă atribuită.</p></td>
-<td><p>Odoo alege lista după țara clientului sau o listă generală.</p></td>
+<tr class="row-odd"><td><p>The customer does not have a pricelist assigned.</p></td>
+<td><p>Odoo selects the pricelist by the customer’s country or a general pricelist.</p></td>
 </tr>
-<tr class="row-even"><td><p>Nu puteți modifica regulile.</p></td>
-<td><p>Cereți drepturi de administrator în <strong>Vânzări</strong> sau grupul de la pasul 11.</p></td>
+<tr class="row-even"><td><p>You cannot change the rules.</p></td>
+<td><p>Ask for administrator rights in <strong>Sales</strong> or for the group from step 11.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Prețul în lei este egal cu cel în euro.</p></td>
-<td><p>Verificați cursul valutei și moneda listei de pe ofertă.</p></td>
+<tr class="row-odd"><td><p>The price in lei is equal to the price in euros.</p></td>
+<td><p>Check the currency rate and the currency of the pricelist on the quotation.</p></td>
 </tr>
 </tbody>
 </table>
@@ -654,7 +654,7 @@
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Formular de ofertă - tipărire și trimitere</div>
+                <div class="title">Quotation template - printing and sending</div>
                 
               </div>
             </a>
@@ -687,25 +687,25 @@
         <div class="toc-tree-container">
           <div class="toc-tree">
             <ul>
-<li><a class="reference internal" href="#">Configurare liste de preț</a><ul>
-<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
-<li><a class="reference internal" href="#activati-listele-de-preturi">1. Activați listele de prețuri</a></li>
-<li><a class="reference internal" href="#deschideti-listele-de-preturi">2. Deschideți listele de prețuri</a></li>
-<li><a class="reference internal" href="#creati-lista">3. Creați lista</a></li>
-<li><a class="reference internal" href="#adaugati-o-regula">4. Adăugați o regulă</a></li>
-<li><a class="reference internal" href="#alegeti-produsele-si-calculul-pretului">5. Alegeți produsele și calculul prețului</a></li>
-<li><a class="reference internal" href="#limitati-regula-la-o-cantitate-si-o-perioada">6. Limitați regula la o cantitate și o perioadă</a></li>
-<li><a class="reference internal" href="#salvati-regula-si-lista">7. Salvați regula și lista</a></li>
-<li><a class="reference internal" href="#atribuiti-lista-clientului">8. Atribuiți lista clientului</a></li>
-<li><a class="reference internal" href="#verificati-pretul-pe-oferta">9. Verificați prețul pe ofertă</a></li>
-<li><a class="reference internal" href="#adaugati-sau-modificati-mai-multe-reguli-deodata">10. Adăugați sau modificați mai multe reguli deodată</a><ul>
-<li><a class="reference internal" href="#adaugati-reguli-pentru-mai-multe-produse">Adăugați reguli pentru mai multe produse</a></li>
-<li><a class="reference internal" href="#aplicati-aceeasi-formula-pe-mai-multe-reguli">Aplicați aceeași formulă pe mai multe reguli</a></li>
+<li><a class="reference internal" href="#">Pricelist configuration</a><ul>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a></li>
+<li><a class="reference internal" href="#activati-listele-de-preturi">1. Activate pricelists</a></li>
+<li><a class="reference internal" href="#deschideti-listele-de-preturi">2. Open the pricelists</a></li>
+<li><a class="reference internal" href="#creati-lista">3. Create the pricelist</a></li>
+<li><a class="reference internal" href="#adaugati-o-regula">4. Add a rule</a></li>
+<li><a class="reference internal" href="#alegeti-produsele-si-calculul-pretului">5. Select the products and the price computation</a></li>
+<li><a class="reference internal" href="#limitati-regula-la-o-cantitate-si-o-perioada">6. Limit the rule to a quantity and a period</a></li>
+<li><a class="reference internal" href="#salvati-regula-si-lista">7. Save the rule and the pricelist</a></li>
+<li><a class="reference internal" href="#atribuiti-lista-clientului">8. Assign the pricelist to the customer</a></li>
+<li><a class="reference internal" href="#verificati-pretul-pe-oferta">9. Check the price on the quotation</a></li>
+<li><a class="reference internal" href="#adaugati-sau-modificati-mai-multe-reguli-deodata">10. Add or change several rules at once</a><ul>
+<li><a class="reference internal" href="#adaugati-reguli-pentru-mai-multe-produse">Add rules for several products</a></li>
+<li><a class="reference internal" href="#aplicati-aceeasi-formula-pe-mai-multe-reguli">Apply the same formula to several rules</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#cautati-regulile-intr-o-lista-separata">11. Căutați regulile într-o listă separată</a></li>
-<li><a class="reference internal" href="#pastrati-preturile-de-vanzare-in-alta-moneda">12. Păstrați prețurile de vânzare în altă monedă</a></li>
-<li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+<li><a class="reference internal" href="#cautati-regulile-intr-o-lista-separata">11. Search the rules in a separate list</a></li>
+<li><a class="reference internal" href="#pastrati-preturile-de-vanzare-in-alta-moneda">12. Keep the sales prices in another currency</a></li>
+<li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>
 </ul>
