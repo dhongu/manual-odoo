@@ -64,7 +64,7 @@ Variantele de creare sunt descrise în articolul [Achiziție integrală produse 
 | Factura nu se poate crea din comandă. | Politica este **Pe cantitățile primite**. Completați coloana **Primit**. |
 | Factura propune taxa pentru bunuri. | Corectați **Taxe de achiziție** în fișa serviciului și în comenzile deschise. |
 | Contul de pe factură este greșit. | Corectați categoria serviciului sau cereți contabilului contul potrivit. |
-| Transportul face parte din costul mărfii. | Vedeți articolul **Adăugare cost adițional**. |
+| Transportul face parte din costul mărfii. | Vedeți articolul [Adăugare cost adițional](adaugare-cost-aditional.md). |
 | Serviciul este din altă țară. | De regulă, factura vine fără TVA și firma aplică taxare inversă. Cereți contabilului taxa potrivită. Nu folosiți taxa obișnuită de 21%. |
 | Firma nu este plătitoare de TVA și cumpără servicii din altă țară. | Întrebați contabilul înainte de comandă. Poate fi nevoie de înregistrare specială de TVA și de plata taxei. |
 | Serviciul este prestat, dar factura nu a sosit până la sfârșitul lunii. | Anunțați contabilul. Coloana **Primit** nu generează notă contabilă. |
