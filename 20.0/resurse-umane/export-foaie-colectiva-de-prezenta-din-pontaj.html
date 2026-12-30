@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/resurse-umane/export-foaie-colectiva-de-prezenta-din-pontaj.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/resurse-umane/export-foaie-colectiva-de-prezenta-din-pontaj.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Prezențe" href="../prezente.html"><link rel="prev" title="Export Foaie Colectivă de prezență" href="export-foaie-colectiva-de-prezenta.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/resurse-umane/export-foaie-colectiva-de-prezenta-din-pontaj.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Documente de personal" href="documente-personal.html"><link rel="prev" title="Export Foaie Colectivă de prezență" href="export-foaie-colectiva-de-prezenta.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/resurse-umane/export-foaie-colectiva-de-prezenta-din-pontaj.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -330,8 +330,13 @@
 <li class="toctree-l2"><a class="reference internal" href="cerere-de-concediu.html">Cerere de concediu</a></li>
 <li class="toctree-l2"><a class="reference internal" href="aprobare-cerere-de-concediu.html">Aprobare cerere de concediu</a></li>
 <li class="toctree-l2"><a class="reference internal" href="configurare-plan-de-acumulare.html">Configurare plan de acumulare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="concedii-echipa.html">Tabloul de bord al concediilor echipei</a></li>
 <li class="toctree-l2"><a class="reference internal" href="export-foaie-colectiva-de-prezenta.html">Export Foaie Colectivă de prezență</a></li>
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Foaia colectivă de prezență din Pontaj</a></li>
+<li class="toctree-l2"><a class="reference internal" href="documente-personal.html">Documente de personal</a></li>
+<li class="toctree-l2"><a class="reference internal" href="documente-personal-decizii.html">Acte adiționale, decizii și adeverințe</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reges.html">Raportarea salariaților în REGES-Online</a></li>
+<li class="toctree-l2"><a class="reference internal" href="reges-contracte.html">Contracte în REGES-Online</a></li>
 </ul>
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../prezente.html">Prezențe</a><input aria-label="Afișează sau ascunde capitolul Prezențe" class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -427,6 +432,8 @@
 <li><p>Pe ecranul <strong>Pontaj</strong>, apăsați <strong>Verificări</strong>.</p></li>
 <li><p>Alegeți luna și apăsați <strong>Verifică</strong>.</p></li>
 </ul>
+<p><img alt="Ecranul Pontaj, cu butonul Verificări încadrat" src="../_images/fcp_butoane_verificari.png" /></p>
+<p><img alt="Fereastra Verificări pontaj, cu luna, anul și butonul Verifică" src="../_images/fcp_verificare_fereastra.png" /></p>
 <p>Verificările caută, de exemplu, concedii neaprobate, sărbători negenerate și absențe repetate. Ele nu modifică foaia. Dacă Odoo nu găsește nimic, fereastra rămâne neschimbată.</p>
 </section>
 <section id="tipariti-sau-exportati-foaia">
@@ -435,6 +442,7 @@
 <li><p>Pentru foaia de semnat, apăsați <strong>Tipărește</strong>. Odoo generează un PDF cu legenda și rubricile <strong>Întocmit</strong> și <strong>Aprobat</strong>.</p></li>
 <li><p>Pentru Excel, apăsați <strong>Excel</strong>. Fișierul are numele <strong>pontaj_</strong>, urmat de an și lună.</p></li>
 </ul>
+<p><img alt="Ecranul Pontaj, cu butoanele Tipărește și Excel încadrate" src="../_images/fcp_butoane_tiparire.png" /></p>
 <p><img alt="Foaia tipărită în PDF, cu totaluri, legendă și rubrici de semnătură" src="../_images/fcp_pdf.png" /></p>
 </section>
 <section id="inchideti-luna">
@@ -443,6 +451,7 @@
 <li><p>Apăsați <strong>Închide luna</strong>.</p></li>
 <li><p>Dacă apare o întrebare despre erori sau avertismente, apăsați <strong>Vezi verificările</strong> sau <strong>Închide oricum</strong>.</p></li>
 </ul>
+<p><img alt="Ecranul Pontaj, cu butonul Închide luna încadrat" src="../_images/fcp_buton_inchide.png" /></p>
 <p>Pe foaie apare <strong>Lună închisă</strong>, iar corecțiile nu se mai pot modifica. Un concediu aprobat mai târziu apare totuși pe foaie, deci aprobați toate cererile înainte de închidere.</p>
 <p><img alt="Foaia unei luni închise, cu eticheta Lună închisă și butonul Redeschide" src="../_images/fcp_luna_inchisa.png" /></p>
 <p>Doar un utilizator cu dreptul <strong>Administrator</strong> în <strong>Concediu</strong> vede butonul <strong>Redeschide</strong>. Starea fiecărei luni se vede în <strong>Concediu → Management → Luni pontaj</strong>.</p>
@@ -490,12 +499,12 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="../prezente.html">
+          <a class="next-page" href="documente-personal.html">
               <div class="page-info">
                 <div class="context">
                   <span>Următorul</span>
                 </div>
-                <div class="title">Prezențe</div>
+                <div class="title">Documente de personal</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
