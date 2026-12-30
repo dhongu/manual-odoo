@@ -8,6 +8,7 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „încasare�
 :maxdepth: 2
 
 vanzari
+achizitii
 inventar
 casierie
 ```
