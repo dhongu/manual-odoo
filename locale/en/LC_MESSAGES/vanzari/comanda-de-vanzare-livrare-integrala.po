@@ -1,0 +1,256 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Comandă de vânzare - livrare integrală"
+msgstr "Sales order - full delivery"
+
+msgid "Acest articol descrie vânzarea unor produse care sunt toate în stoc. Clientul primește întreaga comandă într-o singură livrare, fără restanță."
+msgstr "This article describes the sale of products that are all in stock. The customer receives the whole order in one delivery, without a backorder."
+
+msgid "Fluxul folosește aplicațiile **Vânzări**, **Inventar** și **Contabilitate**."
+msgstr "The flow uses the **Sales**, **Inventory** and **Accounting** apps."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsul are tipul **Bunuri** și opțiunea **Urmărește stocul** bifată."
+msgstr "The product has the type **Goods** and the **Track Inventory** option selected."
+
+msgid "Produsul are stoc suficient în depozit."
+msgstr "The product has enough stock in the warehouse."
+
+msgid "Produsul are o **Politică de facturare**:"
+msgstr "The product has an **Invoicing Policy**:"
+
+msgid "**Cantități comandate**: puteți factura imediat după confirmarea comenzii."
+msgstr "**Ordered quantities**: you can invoice immediately after you confirm the order."
+
+msgid "**Cantități livrate**: puteți factura doar după livrare."
+msgstr "**Delivered quantities**: you can invoice only after delivery."
+
+msgid "1. Creați oferta"
+msgstr "1\\. Create the quotation"
+
+msgid "Deschideți aplicația **Vânzări**. Odoo afișează lista de oferte."
+msgstr "Open the **Sales** app. Odoo shows the list of quotations."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista de oferte din aplicația Vânzări, cu butonul Nou(ă)](images/vz001_01_accesare_modul_vanzari.png)"
+msgstr "![The list of quotations in the Sales app, with the New button](images/vz001_01_accesare_modul_vanzari.png)"
+
+msgid "Lista de oferte din aplicația Vânzări, cu butonul Nou(ă)"
+msgstr "The list of quotations in the Sales app, with the New button"
+
+msgid "Odoo deschide o ofertă goală, în starea **Ofertă**."
+msgstr "Odoo opens an empty quotation, in the **Quotation** state."
+
+msgid "2. Completați oferta"
+msgstr "2\\. Fill in the quotation"
+
+msgid "Selectați clientul în câmpul **Client**. Câmpul este obligatoriu."
+msgstr "Select the customer in the **Customer** field. The field is required."
+
+msgid "Verificați adresa afișată sub client. Odoo o completează din fișa clientului."
+msgstr "Check the address shown below the customer. Odoo fills it in from the customer form."
+
+msgid "Verificați câmpul **Expirare**. Odoo propune o dată până la care oferta este valabilă."
+msgstr "Check the **Expiration** field. Odoo suggests a date until which the quotation is valid."
+
+msgid "În pagina **Linii comandă**, apăsați **Adaugă linie**."
+msgstr "On the **Order Lines** tab, click **Add Line**."
+
+msgid "Scrieți codul sau numele produsului în coloana **Descriere** și selectați produsul din listă."
+msgstr "Type the product code or name in the **Description** column and select the product from the list."
+
+msgid "Completați coloana **Cantitate**."
+msgstr "Fill in the **Quantity** column."
+
+msgid "Pentru a alege produsele dintr-o listă cu imagini, apăsați **Catalog**."
+msgstr "To choose products from a list with images, click **Catalog**."
+
+msgid "Odoo completează prețul și taxele din fișa produsului."
+msgstr "Odoo fills in the price and the taxes from the product form."
+
+msgid "![Oferta completată, cu clientul, data de expirare și o linie de produs](images/vz001_03_introducere_detalii_oferta.png)"
+msgstr "![The completed quotation, with the customer, the expiration date and one product line](images/vz001_03_introducere_detalii_oferta.png)"
+
+msgid "Oferta completată, cu clientul, data de expirare și o linie de produs"
+msgstr "The completed quotation, with the customer, the expiration date and one product line"
+
+msgid "3. Trimiteți oferta clientului"
+msgstr "3\\. Send the quotation to the customer"
+
+msgid "Apăsați **Trimite**. Odoo deschide un mesaj cu oferta atașată ca PDF."
+msgstr "Click **Send**. Odoo opens a message with the quotation attached as a PDF."
+
+msgid "Verificați destinatarul și textul."
+msgstr "Check the recipient and the text."
+
+msgid "Apăsați **Trimite**."
+msgstr "Click **Send**."
+
+msgid "![Fereastra de trimitere a ofertei prin e-mail, cu oferta atașată ca PDF](images/vz001_04_trimitere_oferta_la_client.png)"
+msgstr "![The window that sends the quotation by email, with the quotation attached as a PDF](images/vz001_04_trimitere_oferta_la_client.png)"
+
+msgid "Fereastra de trimitere a ofertei prin e-mail, cu oferta atașată ca PDF"
+msgstr "The window that sends the quotation by email, with the quotation attached as a PDF"
+
+msgid "Oferta trece în starea **Ofertă trimisă**."
+msgstr "The quotation changes to the **Quotation Sent** state."
+
+msgid "Acest pas este opțional. Puteți confirma oferta fără să o trimiteți."
+msgstr "This step is optional. You can confirm the quotation without sending it."
+
+msgid "4. Confirmați comanda"
+msgstr "4\\. Confirm the order"
+
+msgid "Apăsați **Confirmă** după ce clientul acceptă oferta."
+msgstr "Click **Confirm** after the customer accepts the quotation."
+
+msgid "Oferta trece în starea **Comandă de vânzare**. Odoo creează automat livrarea și afișează butonul **Livrare** în partea de sus a comenzii."
+msgstr "The quotation changes to the **Sales Order** state. Odoo creates the delivery automatically and shows the **Delivery** button at the top of the order."
+
+msgid "![Comanda de vânzare confirmată, cu butonul Livrare](images/vz001_05_confirmare_comanda_de_vanzare.png)"
+msgstr "![The confirmed sales order, with the Delivery button](images/vz001_05_confirmare_comanda_de_vanzare.png)"
+
+msgid "Comanda de vânzare confirmată, cu butonul Livrare"
+msgstr "The confirmed sales order, with the Delivery button"
+
+msgid "5. Validați livrarea"
+msgstr "5\\. Validate the delivery"
+
+msgid "Apăsați butonul **Livrare**. Odoo deschide livrarea, cu produsele comenzii."
+msgstr "Click the **Delivery** button. Odoo opens the delivery, with the products of the order."
+
+msgid "Verificați cantitățile."
+msgstr "Check the quantities."
+
+msgid "![Livrarea creată din comandă, în starea Pregătit, cu butonul Validează](images/vz001_06_accesare_livrare.png)"
+msgstr "![The delivery created from the order, in the Ready state, with the Validate button](images/vz001_06_accesare_livrare.png)"
+
+msgid "Livrarea creată din comandă, în starea Pregătit, cu butonul Validează"
+msgstr "The delivery created from the order, in the Ready state, with the Validate button"
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "Livrarea trece în starea **Efectuat**. Odoo scade produsele din stoc."
+msgstr "The delivery changes to the **Done** state. Odoo removes the products from stock."
+
+msgid "![Livrarea validată, în starea Efectuat, cu butonul Tipărește](images/vz001_07_validare_livrare.png)"
+msgstr "![The validated delivery, in the Done state, with the Print button](images/vz001_07_validare_livrare.png)"
+
+msgid "Livrarea validată, în starea Efectuat, cu butonul Tipărește"
+msgstr "The validated delivery, in the Done state, with the Print button"
+
+msgid "Pentru a tipări avizul, apăsați **Tipărește** pe livrarea validată."
+msgstr "To print the delivery note, click **Print** on the validated delivery."
+
+msgid "Pentru a vedea din ce locație a plecat produsul, apăsați butonul **Mișcări**."
+msgstr "To see the location that the product left from, click the **Moves** button."
+
+msgid "6. Creați factura"
+msgstr "6\\. Create the invoice"
+
+msgid "Reveniți la comanda de vânzare."
+msgstr "Go back to the sales order."
+
+msgid "Apăsați **Crează factura**."
+msgstr "Click **Create Invoice**."
+
+msgid "Selectați **Factură normală**."
+msgstr "Select **Regular invoice**."
+
+msgid "![Fereastra de creare a facturii, cu opțiunea Factură normală selectată](images/vz001_09_creare_factura_client.png)"
+msgstr "![The invoice creation window, with the Regular invoice option selected](images/vz001_09_creare_factura_client.png)"
+
+msgid "Fereastra de creare a facturii, cu opțiunea Factură normală selectată"
+msgstr "The invoice creation window, with the Regular invoice option selected"
+
+msgid "Apăsați **Creează ciornă**."
+msgstr "Click **Create Draft**."
+
+msgid "Odoo creează factura în starea **Ciornă**, cu liniile preluate din comandă."
+msgstr "Odoo creates the invoice in the **Draft** state, with the lines taken from the order."
+
+msgid "7. Confirmați factura"
+msgstr "7\\. Confirm the invoice"
+
+msgid "Verificați clientul, liniile și taxele."
+msgstr "Check the customer, the lines and the taxes."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Factura trece în starea **Postat** și primește numărul definitiv."
+msgstr "The invoice changes to the **Posted** state and receives its final number."
+
+msgid "![Factura de client confirmată, în starea Postat](images/vz001_10_confirmare_factura_client.png)"
+msgstr "![The confirmed customer invoice, in the Posted state](images/vz001_10_confirmare_factura_client.png)"
+
+msgid "Factura de client confirmată, în starea Postat"
+msgstr "The confirmed customer invoice, in the Posted state"
+
+msgid "Pentru a vedea nota contabilă, deschideți pagina **Elemente jurnal** din factură."
+msgstr "To see the journal entry, open the **Journal Items** tab of the invoice."
+
+msgid "![Pagina Elemente jurnal a facturii, cu liniile notei contabile](images/vz001_11_verificare_note_contabile.png)"
+msgstr "![The Journal Items tab of the invoice, with the lines of the journal entry](images/vz001_11_verificare_note_contabile.png)"
+
+msgid "Pagina Elemente jurnal a facturii, cu liniile notei contabile"
+msgstr "The Journal Items tab of the invoice, with the lines of the journal entry"
+
+msgid "După confirmare"
+msgstr "After confirmation"
+
+msgid "**Trimite**: trimite factura clientului prin e-mail."
+msgstr "**Send**: sends the invoice to the customer by email."
+
+msgid "**Tipăriți**: descarcă factura ca PDF."
+msgstr "**Print**: downloads the invoice as a PDF."
+
+msgid "**Previzualizare**: arată factura așa cum o vede clientul."
+msgstr "**Preview**: shows the invoice as the customer sees it."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul **Crează factura** nu este evidențiat după confirmarea comenzii."
+msgstr "The **Create Invoice** button is not highlighted after you confirm the order."
+
+msgid "Produsul se facturează pe **Cantități livrate**. Validați întâi livrarea."
+msgstr "The product is invoiced on **Delivered quantities**. Validate the delivery first."
+
+msgid "Stocul nu ajunge pentru toată comanda."
+msgstr "There is not enough stock for the whole order."
+
+msgid "Urmați articolul [Comandă de vânzare - livrare cu restanță](comanda-de-vanzare-livrare-cu-restanta.md)."
+msgstr "Follow the article [Sales order - delivery with a backorder](comanda-de-vanzare-livrare-cu-restanta.md)."
+
+msgid "Pagina **Elemente jurnal** nu apare în factură."
+msgstr "The **Journal Items** tab does not appear on the invoice."
+
+msgid "Cereți administratorului drepturi de contabilitate."
+msgstr "Ask the administrator for accounting access rights."
+

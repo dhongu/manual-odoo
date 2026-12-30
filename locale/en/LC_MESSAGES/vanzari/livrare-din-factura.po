@@ -1,0 +1,274 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Vânzare directă cu livrare din factură"
+msgstr "Direct sale with delivery from the invoice"
+
+msgid "Acest articol descrie vânzarea în care clientul primește marfa odată cu factura, de exemplu la ghișeu sau în magazin. Emiteți direct factura. La confirmare, Odoo creează comanda de vânzare, o confirmă și livrează produsele din stoc."
+msgstr "This article describes the sale where the customer receives the goods together with the invoice, for example at the counter or in a shop. You issue the invoice directly. At confirmation, Odoo creates the sales order, confirms it and delivers the products from stock."
+
+msgid "Folosiți acest flux numai când marfa pleacă la data facturii. Marfa predată mai devreme se înregistrează la data livrării și se facturează din livrare. Pentru vânzarea cu ofertă și livrare separată, vedeți [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "Use this flow only when the goods leave on the invoice date. Goods handed over earlier are recorded on the delivery date and invoiced from the delivery. For a sale with a quotation and a separate delivery, see [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Configurarea se face o singură dată."
+msgstr "You do the configuration only once."
+
+msgid "Deschideți **Facturare → Configurare → Contabilitate → Jurnale**. În unele baze, aplicația se numește **Contabilitate**."
+msgstr "Open **Invoicing → Configuration → Accounting → Journals**. In some databases, the app is named **Accounting**."
+
+msgid "Deschideți jurnalul de vânzări folosit pentru aceste facturi."
+msgstr "Open the sales journal that you use for these invoices."
+
+msgid "În pagina **Note contabile**, bifați **Livrare din factură**. Opțiunea apare numai la jurnalele de tip **Vânzări**."
+msgstr "On the **Journal Entries** tab, select **Delivery from invoice**. The option appears only on journals of type **Sales**."
+
+msgid "![Jurnalul de vânzări Facturi magazin, cu opțiunea Livrare din factură bifată](images/ldf_01_jurnal_livrare_din_factura.png)"
+msgstr "![The Store invoices sales journal, with the Delivery from invoice option selected](images/ldf_01_jurnal_livrare_din_factura.png)"
+
+msgid "Jurnalul de vânzări Facturi magazin, cu opțiunea Livrare din factură bifată"
+msgstr "The Store invoices sales journal, with the Delivery from invoice option selected"
+
+msgid "Folosiți un jurnal separat, de exemplu **Facturi magazin**. Astfel, facturile din comenzi rămân pe fluxul obișnuit."
+msgstr "Use a separate journal, for example **Store invoices**. In this way, invoices from orders stay on the usual flow."
+
+msgid "Verificați și următoarele:"
+msgstr "Also check the following:"
+
+msgid "Depozitul are la **Livrare** opțiunea **Livrare (1 pas)**."
+msgstr "The warehouse has the **Deliver (1 step)** option in **Outgoing Shipments**."
+
+msgid "Produsele au tipul **Bunuri**, opțiunea **Urmărește stocul** bifată și stoc disponibil."
+msgstr "The products have the type **Goods**, the **Track Inventory** option selected and available stock."
+
+msgid "Utilizatorul care confirmă factura are drepturi de **Facturare** și de **Vânzări**. Drepturi separate de inventar nu sunt necesare."
+msgstr "The user who confirms the invoice has **Invoicing** and **Sales** rights. Separate inventory rights are not necessary."
+
+msgid "Cu dreptul **Utilizator: Numai documente proprii**, utilizatorul trebuie să fie **Agent de vânzări** pe factură. Pentru facturile altui agent, dați-i **Utilizator: Toate documentele**."
+msgstr "With the **User: Own Documents Only** right, the user must be the **Salesperson** on the invoice. For the invoices of another salesperson, give the user **User: All Documents**."
+
+msgid "1. Creați factura"
+msgstr "1\\. Create the invoice"
+
+msgid "Deschideți **Facturare → Clienți → Facturi** și apăsați **Nou(ă)**."
+msgstr "Open **Invoicing → Customers → Invoices** and click **New**."
+
+msgid "Selectați jurnalul cu opțiunea activă și clientul."
+msgstr "Select the journal with the option enabled, and the customer."
+
+msgid "Adăugați produsele, cu cantitatea, prețul, reducerea și taxele."
+msgstr "Add the products, with the quantity, price, discount and taxes."
+
+msgid "Factura rămâne în starea **Ciornă**. Stocul nu se modifică încă."
+msgstr "The invoice stays in the **Draft** state. The stock does not change yet."
+
+msgid "![Factura de client în ciornă, cu butonul Confirmă evidențiat](images/ldf_02_factura_ciorna.png)"
+msgstr "![Draft customer invoice, with the Confirm button highlighted](images/ldf_02_factura_ciorna.png)"
+
+msgid "Factura de client în ciornă, cu butonul Confirmă evidențiat"
+msgstr "Draft customer invoice, with the Confirm button highlighted"
+
+msgid "2. Confirmați factura"
+msgstr "2\\. Confirm the invoice"
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Factura trece în starea **Postat**. În istoricul facturii apare mesajul că s-a generat comanda de vânzare, cu legătura către ea."
+msgstr "The invoice moves to the **Posted** state. The invoice history shows the message that the sales order was generated, with a link to it."
+
+msgid "Odoo face automat următoarele:"
+msgstr "Odoo does the following automatically:"
+
+msgid "creează o comandă de vânzare numai cu produsele stocabile de pe factură;"
+msgstr "creates a sales order only with the storable products on the invoice;"
+
+msgid "confirmă comanda;"
+msgstr "confirms the order;"
+
+msgid "validează livrarea din stoc."
+msgstr "validates the delivery from stock."
+
+msgid "Costul mărfii se înregistrează contabil doar la produsele cu evaluare automată a stocului. La celelalte, descărcarea o face contabilul."
+msgstr "The cost of the goods is recorded in accounting only for products with automated inventory valuation. For the other products, the accountant records the stock expense."
+
+msgid "Serviciile, de exemplu transportul, rămân numai pe factură. Liniile preluate deja dintr-o comandă de vânzare nu se livrează a doua oară."
+msgstr "Services, for example transport, stay only on the invoice. Lines already taken from a sales order are not delivered a second time."
+
+msgid "![Factura postată, cu butonul Comenzi de vânzare și mesajul din istoric](images/ldf_03_factura_confirmata.png)"
+msgstr "![Posted invoice, with the Sale Orders button and the message in the history](images/ldf_03_factura_confirmata.png)"
+
+msgid "Factura postată, cu butonul Comenzi de vânzare și mesajul din istoric"
+msgstr "Posted invoice, with the Sale Orders button and the message in the history"
+
+msgid "3. Verificați comanda generată"
+msgstr "3\\. Check the generated order"
+
+msgid "Pe factură, apăsați butonul **Comenzi de vânzare**."
+msgstr "On the invoice, click the **Sale Orders** button."
+
+msgid "Comanda este în starea **Comandă de vânzare**. Liniile apar livrate și facturate, cu cantitățile, prețurile, reducerile și taxele din factură."
+msgstr "The order is in the **Sales Order** state. The lines appear as delivered and invoiced, with the quantities, prices, discounts and taxes from the invoice."
+
+msgid "![Comanda de vânzare generată, cu liniile livrate și facturate](images/ldf_04_comanda_generata.png)"
+msgstr "![Generated sales order, with the lines delivered and invoiced](images/ldf_04_comanda_generata.png)"
+
+msgid "Comanda de vânzare generată, cu liniile livrate și facturate"
+msgstr "Generated sales order, with the lines delivered and invoiced"
+
+msgid "4. Verificați livrarea"
+msgstr "4\\. Check the delivery"
+
+msgid "Pe comandă, apăsați butonul **Livrare**."
+msgstr "On the order, click the **Delivery** button."
+
+msgid "Livrarea este în starea **Efectuat**. Coloana **Cantitate** este egală cu coloana **Necesar**."
+msgstr "The delivery is in the **Done** state. The **Quantity** column is equal to the **Demand** column."
+
+msgid "![Livrarea validată, în starea Efectuat](images/ldf_05_livrare_validata.png)"
+msgstr "![Validated delivery, in the Done state](images/ldf_05_livrare_validata.png)"
+
+msgid "Livrarea validată, în starea Efectuat"
+msgstr "Validated delivery, in the Done state"
+
+msgid "Retur pe aceeași factură"
+msgstr "Return on the same invoice"
+
+msgid "Dacă un client aduce înapoi marfă dintr-o vânzare anterioară și cumpără altceva, puteți pune returul pe factura nouă. Dacă returul depășește vânzarea, emiteți o notă de credit."
+msgstr "If a customer brings back goods from an earlier sale and buys something else, you can put the return on the new invoice. If the return is greater than the sale, issue a credit note."
+
+msgid "**Atenție:** marfa returnată așa intră în stoc la costul curent, nu la costul livrării inițiale. Pentru costul exact, faceți returul din livrarea inițială și emiteți o notă de credit."
+msgstr "**Warning:** goods returned in this way enter stock at the current cost, not at the cost of the initial delivery. For the exact cost, make the return from the initial delivery and issue a credit note."
+
+msgid "Adăugați produsul returnat cu cantitate negativă."
+msgstr "Add the returned product with a negative quantity."
+
+msgid "Scrieți în descrierea liniei numărul și data facturii inițiale."
+msgstr "In the line description, write the number and date of the initial invoice."
+
+msgid "Folosiți prețul și taxele de pe factura inițială."
+msgstr "Use the price and taxes from the initial invoice."
+
+msgid "![Factură în ciornă cu o linie de retur, cu valoare negativă](images/ldf_07_linie_cu_retur.png)"
+msgstr "![Draft invoice with a return line, with a negative amount](images/ldf_07_linie_cu_retur.png)"
+
+msgid "Factură în ciornă cu o linie de retur, cu valoare negativă"
+msgstr "Draft invoice with a return line, with a negative amount"
+
+msgid "Odoo validează livrarea produselor vândute și un retur în stoc pentru cantitatea negativă. Pe comandă, butonul **Livrare** arată ambele transferuri."
+msgstr "Odoo validates the delivery of the sold products and a return to stock for the negative quantity. On the order, the **Delivery** button shows both transfers."
+
+msgid "![Comanda generată pentru factura cu retur, cu două transferuri](images/ldf_08_comanda_cu_retur.png)"
+msgstr "![Order generated for the invoice with the return, with two transfers](images/ldf_08_comanda_cu_retur.png)"
+
+msgid "Comanda generată pentru factura cu retur, cu două transferuri"
+msgstr "Order generated for the invoice with the return, with two transfers"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți sau ce se întâmplă"
+msgstr "What to do or what happens"
+
+msgid "Stocul nu ajunge."
+msgstr "There is not enough stock."
+
+msgid "Factura rămâne în ciornă. Alimentați stocul sau reduceți cantitatea, apoi confirmați din nou."
+msgstr "The invoice stays in draft. Replenish the stock or reduce the quantity, then confirm again."
+
+msgid "Mesajul „Livrarea din factură funcționează doar cu depozite care livrează într-un singur pas”"
+msgstr "The message “Delivery from invoice works only with warehouses that deliver in one step”"
+
+msgid "La depozit, alegeți **Livrare (1 pas)** sau folosiți fluxul obișnuit cu comandă."
+msgstr "On the warehouse, select **Deliver (1 step)** or use the usual flow with an order."
+
+msgid "Lotul sau numărul de serie nu se poate rezerva."
+msgstr "The lot or serial number cannot be reserved."
+
+msgid "Verificați că există în stoc un lot sau un număr de serie disponibil."
+msgstr "Make sure that an available lot or serial number is in stock."
+
+msgid "Apare o eroare de acces la comanda de vânzare."
+msgstr "An access error for the sales order appears."
+
+msgid "Verificați **Agent de vânzări** pe factură. Cereți administratorului drepturile de vânzări."
+msgstr "Check the **Salesperson** on the invoice. Ask the administrator for sales rights."
+
+msgid "Confirmați mai multe facturi din listă."
+msgstr "You confirm several invoices from the list."
+
+msgid "Odoo livrează fiecare factură, ca la confirmarea din formular."
+msgstr "Odoo delivers each invoice, as with confirmation from the form."
+
+msgid "Factura este programată pentru o dată viitoare."
+msgstr "The invoice is scheduled for a future date."
+
+msgid "Odoo livrează când factura este postată."
+msgstr "Odoo delivers when the invoice is posted."
+
+msgid "Apăsați **Confirmă** pe o factură cu dată viitoare."
+msgstr "You click **Confirm** on an invoice with a future date."
+
+msgid "Nu confirmați. Factura s-ar posta imediat, iar marfa ar ieși din stoc înainte de data facturii. Așteptați data sau corectați-o."
+msgstr "Do not confirm. The invoice would be posted immediately, and the goods would leave stock before the invoice date. Wait for the date or correct it."
+
+msgid "Trebuie să corectați o factură postată."
+msgstr "You must correct a posted invoice."
+
+msgid "Emiteți o notă de credit. Faceți și returul din livrare doar dacă marfa se întoarce."
+msgstr "Issue a credit note. Also make the return from the delivery only if the goods come back."
+
+msgid "Readuceți factura în ciornă."
+msgstr "You reset the invoice to draft."
+
+msgid "Comanda și livrarea rămân. La o nouă confirmare, livrarea nu se reface."
+msgstr "The order and the delivery remain. At a new confirmation, the delivery is not made again."
+
+msgid "Emiteți o notă de credit."
+msgstr "You issue a credit note."
+
+msgid "Nota de credit nu readuce marfa în stoc."
+msgstr "The credit note does not return the goods to stock."
+
+msgid "Factura vine din Punctul de vânzare."
+msgstr "The invoice comes from the Point of Sale."
+
+msgid "Acest flux nu se aplică."
+msgstr "This flow does not apply."
+
+msgid "Moneda facturii nu are listă de prețuri."
+msgstr "The invoice currency has no pricelist."
+
+msgid "Comanda este în moneda companiei, cu prețurile convertite la cursul din data facturii."
+msgstr "The order is in the company currency, with the prices converted at the exchange rate of the invoice date."
+
+msgid "Stocul insuficient afișează mesajul de mai jos, cu cantitatea disponibilă și cea cerută."
+msgstr "Insufficient stock shows the message below, with the available quantity and the requested quantity."
+
+msgid "![Mesajul Operație invalidă pentru stoc insuficient](images/ldf_10_stoc_insuficient.png)"
+msgstr "![The Invalid Operation message for insufficient stock](images/ldf_10_stoc_insuficient.png)"
+
+msgid "Mesajul Operație invalidă pentru stoc insuficient"
+msgstr "The Invalid Operation message for insufficient stock"
+
+msgid "Nu folosiți acest flux împreună cu verificarea din articolul [Facturarea produselor stocabile din comenzi](facturare-doar-din-comenzi.md), deoarece verificarea refuză factura directă."
+msgstr "Do not use this flow together with the check in the article [Invoicing storable products from orders](facturare-doar-din-comenzi.md), because the check refuses the direct invoice."
+
