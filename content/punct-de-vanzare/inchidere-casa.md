@@ -29,7 +29,7 @@ Cu transportul prin fișier, browserul descarcă un fișier cu numerarul de desc
 
 ![Meniul punctului de vânzare al casierului, cu opțiunea Închide casa](images/z_02_meniu_casier.png)
 
-- Numărați sertarul și completați **Faptic** la **Numerar**, direct sau cu **Numărare numerar**.
+- Numărați sertarul și completați suma la **Numărare numerar**.
 - Verificați **Diferență**, scrieți explicația în **Notă închidere** și anunțați contabilul pentru orice diferență.
 - Pentru numerarul introdus sau scos din casă, întocmiți dispoziție de încasare sau de plată.
 - Apăsați **Închide casa**.
