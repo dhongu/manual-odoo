@@ -152,6 +152,8 @@ Acest pas apare numai dacă firma folosește motivele de retur.
 
 Coloana **Total** arată valoarea comenzilor, nu valoarea returnată. Meniul **Raportare** este vizibil pentru administratorul de vânzări.
 
+Pentru reclamații în garanție, cu cerere de retur și urmărirea rezolvării, vedeți articolul [Retururi și garanții (RMA)](retururi-si-garantii/01-retururi-si-garantii-rma.md).
+
 ## Cazuri speciale
 
 | Situație | Ce faceți |
