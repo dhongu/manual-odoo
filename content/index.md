@@ -12,7 +12,10 @@ contacte
 vanzari
 achizitii
 inventar
+contabilitate
 casierie
+resurse-umane
+prezente
 punct-de-vanzare
 cheltuieli
 ```
