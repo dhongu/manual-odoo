@@ -17,5 +17,6 @@ casierie
 resurse-umane
 prezente
 punct-de-vanzare
+salarizare
 cheltuieli
 ```
