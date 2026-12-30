@@ -63,6 +63,8 @@ Pentru o cerere aprobată, în a doua aprobare sau refuzată, care nu a început
 
 ![Cererea aprobată, cu butonul Anulează](images/cer_aprobata.png)
 
+![Fereastra Anulați timpul liber, cu câmpul Motiv și butonul de confirmare](images/cer_anulare.png)
+
 Pentru o cerere în așteptare:
 
 - Deschideți cererea.

@@ -56,6 +56,8 @@ Un angajat nu trebuie să fie utilizator. Pentru efectul asupra abonamentului, v
 - Completați **Email serviciu** și salvați fișa.
 - Apăsați **Invită**.
 
+![Fișa angajatului, cu câmpul pentru e-mailul de serviciu și butonul Invită încadrate](images/ang_15_invita.png)
+
 Odoo creează un utilizator cu acces limitat și trimite pe e-mail linkul de înregistrare. Dacă există deja un utilizator potrivit, Odoo îl folosește.
 
 **Atenție:** butonul **Invită** trimite un e-mail. Verificați adresa înainte. Butonul este vizibil numai cu dreptul de administrare **Drepturi de acces**.

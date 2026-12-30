@@ -51,6 +51,10 @@ Celula primește un colț marcat, iar totalurile se recalculează. Pentru a renu
 - Pe ecranul **Pontaj**, apăsați **Verificări**.
 - Alegeți luna și apăsați **Verifică**.
 
+![Ecranul Pontaj, cu butonul Verificări încadrat](images/fcp_butoane_verificari.png)
+
+![Fereastra Verificări pontaj, cu luna, anul și butonul Verifică](images/fcp_verificare_fereastra.png)
+
 Verificările caută, de exemplu, concedii neaprobate, sărbători negenerate și absențe repetate. Ele nu modifică foaia. Dacă Odoo nu găsește nimic, fereastra rămâne neschimbată.
 
 ## 6. Tipăriți sau exportați foaia
@@ -58,12 +62,16 @@ Verificările caută, de exemplu, concedii neaprobate, sărbători negenerate ș
 - Pentru foaia de semnat, apăsați **Tipărește**. Odoo generează un PDF cu legenda și rubricile **Întocmit** și **Aprobat**.
 - Pentru Excel, apăsați **Excel**. Fișierul are numele **pontaj_**, urmat de an și lună.
 
+![Ecranul Pontaj, cu butoanele Tipărește și Excel încadrate](images/fcp_butoane_tiparire.png)
+
 ![Foaia tipărită în PDF, cu totaluri, legendă și rubrici de semnătură](images/fcp_pdf.png)
 
 ## 7. Închideți luna
 
 - Apăsați **Închide luna**.
 - Dacă apare o întrebare despre erori sau avertismente, apăsați **Vezi verificările** sau **Închide oricum**.
+
+![Ecranul Pontaj, cu butonul Închide luna încadrat](images/fcp_buton_inchide.png)
 
 Pe foaie apare **Lună închisă**, iar corecțiile nu se mai pot modifica. Un concediu aprobat mai târziu apare totuși pe foaie, deci aprobați toate cererile înainte de închidere.
 
