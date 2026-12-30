@@ -1,0 +1,352 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Linii adăugate automat la vânzare: garanții, ambalaje, paleți"
+msgstr "Lines added automatically to a sale: deposits, packaging, pallets"
+
+msgid "Unele produse se vând mereu cu o garanție, un ambalaj, un montaj sau un palet, iar Odoo adaugă singur această linie."
+msgstr "Some products are always sold with a deposit, packaging, an installation or a pallet, and Odoo adds this line by itself."
+
+msgid "Articolul este pentru cel care administrează produsele, pentru vânzător, pentru casier și pentru operatorul de facturare."
+msgstr "This article is for the product administrator, the salesperson, the cashier and the invoicing operator."
+
+msgid "Există două reguli diferite:"
+msgstr "There are two different rules:"
+
+msgid "**Linie suplimentară:** un produs cere un al doilea produs (pașii 1-4);"
+msgstr "**Extra Line:** a product requires a second product (steps 1-4);"
+
+msgid "**Paletizare:** o cantitate umple un palet (pașii 5-8)."
+msgstr "**Palletizing:** a quantity fills a pallet (steps 5-8)."
+
+msgid "**Atenție:** Odoo ia taxa și contul de pe produsul adăugat. Stabiliți-le cu contabilul înainte de prima vânzare:"
+msgstr "**Warning:** Odoo takes the tax and the account from the added product. Set them with your accountant before the first sale:"
+
+msgid "Garanția SGR nu intră în sfera TVA. Puneți-o pe linie separată, fără TVA și în afara conturilor de venituri."
+msgstr "In Romania, the SGR packaging deposit is outside the scope of VAT. Put it on a separate line, without VAT and outside the revenue accounts."
+
+msgid "Paleții și ambalajele facturate au TVA. Cele date cu garanție bănească, fără facturare, au alt regim."
+msgstr "Invoiced pallets and packaging have VAT. Those given against a money deposit, without invoicing, have different rules."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de dreptul de a modifica produse și de dreptul de utilizator în **Vânzări**, necesar și pentru raportul paleților."
+msgstr "You need the right to change products and the user right in **Sales**, which is also required for the pallet report."
+
+msgid "Creați produsul care se adaugă: garanția, ambalajul, serviciul sau paletul. Completați prețul și taxa lui."
+msgstr "Create the product that is added: the deposit, the packaging, the service or the pallet. Fill in its price and tax."
+
+msgid "Alegeți tipul **Serviciu** dacă linia suplimentară se livrează și se facturează odată cu produsul principal."
+msgstr "Select the **Service** type if the extra line is delivered and invoiced together with the main product."
+
+msgid "1. Legați produsul suplimentar de produsul principal"
+msgstr "1\\. Link the extra product to the main product"
+
+msgid "Deschideți **Vânzări → Produse → Produse** și deschideți produsul principal."
+msgstr "Open **Sales → Products → Products** and open the main product."
+
+msgid "Deschideți pagina **Vânzări**, grupul **Linie suplimentară**."
+msgstr "Open the **Sales** tab, the **Extra Line** group."
+
+msgid "Selectați **Produs suplimentar**."
+msgstr "Select **Extra Product**."
+
+msgid "Completați **Procent suplimentar** și **Cantitate suplimentară**. Salvați."
+msgstr "Fill in **Extra Percent** and **Extra Qty**. Save."
+
+msgid "**Cantitate suplimentară** spune câte bucăți se adaugă pe unitate vândută, de exemplu 6 la un bax de sticle. Valoarea 0 se consideră 1."
+msgstr "**Extra Qty** tells how many units are added for each unit sold, for example 6 for a pack of bottles. The value 0 counts as 1."
+
+msgid "**Procent suplimentar** calculează prețul din prețul produsului principal. Cu 0, linia ia prețul produsului suplimentar, din lista de prețuri a clientului."
+msgstr "**Extra Percent** calculates the price from the price of the main product. With 0, the line takes the price of the extra product, from the customer's pricelist."
+
+msgid "![Pagina Vânzări a unei centrale termice: produsul suplimentar este serviciul de montaj, cu procentul 10 și cantitatea 1](images/lin_01_produs_linie_suplimentara.png)"
+msgstr "![The Sales tab of a heating boiler: the extra product is the installation service, with percent 10 and quantity 1](images/lin_01_produs_linie_suplimentara.png)"
+
+msgid "Pagina Vânzări a unei centrale termice: produsul suplimentar este serviciul de montaj, cu procentul 10 și cantitatea 1"
+msgstr "The Sales tab of a heating boiler: the extra product is the installation service, with percent 10 and quantity 1"
+
+msgid "2. Vindeți produsul într-o ofertă"
+msgstr "2\\. Sell the product on a quotation"
+
+msgid "Deschideți **Vânzări → Comenzi → Oferte** și apăsați **Nou(ă)**."
+msgstr "Open **Sales → Orders → Quotations** and click **New**."
+
+msgid "Selectați clientul și adăugați produsul principal cu cantitatea dorită."
+msgstr "Select the customer and add the main product with the quantity you want."
+
+msgid "Odoo adaugă sub produs linia suplimentară, cu cantitatea și prețul calculate. Dacă ștergeți linia principală, Odoo șterge și linia suplimentară."
+msgstr "Odoo adds the extra line below the product, with the calculated quantity and price. If you delete the main line, Odoo also deletes the extra line."
+
+msgid "Linia apare și când adăugați produsul din **Catalog** sau când alegeți un șablon de ofertă care conține produsul. Comenzile importate sau create prin integrare nu primesc linia."
+msgstr "The line also appears when you add the product from the **Catalog** or when you select a quotation template that contains the product. Orders that are imported or created by an integration do not get the line."
+
+msgid "Odoo convertește unitatea produsului principal: 20 de baxuri de 12 dau 240 de bucăți."
+msgstr "Odoo converts the unit of the main product: 20 packs of 12 give 240 units."
+
+msgid "![Ofertă cu două centrale termice și linia de montaj adăugată dedesubt: 2 bucăți la 450,00 lei](images/lin_02_oferta_linie_adaugata.png)"
+msgstr "![Quotation with two heating boilers and the installation line added below: 2 units at 450.00 lei](images/lin_02_oferta_linie_adaugata.png)"
+
+msgid "Ofertă cu două centrale termice și linia de montaj adăugată dedesubt: 2 bucăți la 450,00 lei"
+msgstr "Quotation with two heating boilers and the installation line added below: 2 units at 450.00 lei"
+
+msgid "3. Schimbați prețul liniei suplimentare"
+msgstr "3\\. Change the price of the extra line"
+
+msgid "Modificați **Preț unitar** direct pe linia suplimentară. Salvați."
+msgstr "Change the **Unit Price** directly on the extra line. Save."
+
+msgid "Prețul introdus rămâne, iar cantitatea urmează produsul principal. Dacă vreți din nou prețul calculat, ștergeți linia suplimentară. Odoo o creează din nou imediat, cu prețul calculat."
+msgstr "The price you enter stays, and the quantity follows the main product. If you want the calculated price again, delete the extra line. Odoo creates it again immediately, with the calculated price."
+
+msgid "![Ofertă cu linia de montaj la prețul modificat manual, 300,00 lei, pentru 3 bucăți](images/lin_03_pret_modificat.png)"
+msgstr "![Quotation with the installation line at the manually changed price, 300.00 lei, for 3 units](images/lin_03_pret_modificat.png)"
+
+msgid "Ofertă cu linia de montaj la prețul modificat manual, 300,00 lei, pentru 3 bucăți"
+msgstr "Quotation with the installation line at the manually changed price, 300.00 lei, for 3 units"
+
+msgid "După confirmarea comenzii"
+msgstr "After you confirm the order"
+
+msgid "Comanda confirmată păstrează produsul suplimentar și cantitatea pe unitate de la confirmare, chiar dacă le schimbați apoi pe produs. Un **Procent suplimentar** nou se aplică însă la următoarea modificare a comenzii, cu excepția prețului introdus manual."
+msgstr "The confirmed order keeps the extra product and the quantity per unit from the confirmation, even if you change them on the product later. A new **Extra Percent**, however, applies at the next change of the order, except for a manually entered price."
+
+msgid "Dacă schimbați produsul liniei principale, linia suplimentară veche rămâne pe comandă cu cantitatea 0."
+msgstr "If you change the product of the main line, the old extra line stays on the order with quantity 0."
+
+msgid "4. Livrați și facturați"
+msgstr "4\\. Deliver and invoice"
+
+msgid "Linia suplimentară de tip **Serviciu** se livrează și se facturează în același raport cu linia principală."
+msgstr "An extra line of type **Service** is delivered and invoiced in the same ratio as the main line."
+
+msgid "După un retur al mărfii facturate, nota de credit conține și linia suplimentară pentru cantitatea returnată."
+msgstr "After a return of invoiced goods, the credit note also contains the extra line for the returned quantity."
+
+msgid "La garanția SGR, păstrați în nota de credit doar garanția ambalajelor întoarse odată cu marfa. Returnarea ambalajelor goale este altă operațiune."
+msgstr "For the SGR packaging deposit, keep in the credit note only the deposit of the packaging returned together with the goods. The return of empty packaging is another operation."
+
+msgid "Un produs suplimentar de tip bun își păstrează propria livrare și propria regulă de facturare."
+msgstr "An extra product of type goods keeps its own delivery and its own invoicing rule."
+
+msgid "![Comandă confirmată cu 20 de baxuri, din care 5 livrate: linia de garanție, fără taxă în acest exemplu, are 60 de bucăți livrate și facturate](images/lin_04_livrare_partiala.png)"
+msgstr "![Confirmed order with 20 packs, of which 5 are delivered: the deposit line, without tax in this example, has 60 units delivered and invoiced](images/lin_04_livrare_partiala.png)"
+
+msgid "Comandă confirmată cu 20 de baxuri, din care 5 livrate: linia de garanție, fără taxă în acest exemplu, are 60 de bucăți livrate și facturate"
+msgstr "Confirmed order with 20 packs, of which 5 are delivered: the deposit line, without tax in this example, has 60 units delivered and invoiced"
+
+msgid "În magazinul online"
+msgstr "In the online store"
+
+msgid "Coșul adaugă și actualizează linia suplimentară, iar dacă clientul o șterge, linia apare din nou."
+msgstr "The cart adds and updates the extra line, and if the customer deletes it, the line appears again."
+
+msgid "La casă (Punct de vânzare)"
+msgstr "At the cash register (Point of Sale)"
+
+msgid "Pentru casă aveți nevoie de extensia pentru Punct de vânzare. Pe produsul suplimentar, bifați **Punct de vânzare** și verificați că este vandabil. Dacă o casă este limitată la anumite categorii, puneți produsul într-una dintre ele. Reîncărcați casa deschisă."
+msgstr "For the cash register, you need the Point of Sale extension. On the extra product, select **Point of Sale** and make sure that the product can be sold. If a register is limited to certain categories, put the product in one of them. Reload the open register."
+
+msgid "La casă **Procent suplimentar** nu se aplică, deci setați prețul dorit pe produsul suplimentar."
+msgstr "At the cash register, **Extra Percent** does not apply, so set the price you want on the extra product."
+
+msgid "Casierul adaugă doar produsul principal. Dacă mai multe produse cer același articol, apare o singură linie cu totalul."
+msgstr "The cashier adds only the main product. If several products require the same item, a single line with the total appears."
+
+msgid "După adăugare, linia produsului principal rămâne selectată. Cantitatea tastată se aplică produsului principal, iar linia suplimentară se recalculează."
+msgstr "After the addition, the line of the main product stays selected. The quantity you type applies to the main product, and the extra line is recalculated."
+
+msgid "![Casa cu 3 sticle de apă și o sticlă de suc: o singură linie de garanție, cu cantitatea 4](images/lin_05_casa_cantitate.png)"
+msgstr "![Cash register with 3 bottles of water and one bottle of juice: a single deposit line, with quantity 4](images/lin_05_casa_cantitate.png)"
+
+msgid "Casa cu 3 sticle de apă și o sticlă de suc: o singură linie de garanție, cu cantitatea 4"
+msgstr "Cash register with 3 bottles of water and one bottle of juice: a single deposit line, with quantity 4"
+
+msgid "Pentru retur:"
+msgstr "For a return:"
+
+msgid "Apăsați **Comenzi**, selectați filtrul **Plătit** și deschideți bonul."
+msgstr "Click **Orders**, select the **Paid** filter and open the receipt."
+
+msgid "Selectați produsul și introduceți cantitatea returnată. Apăsați **Retur**."
+msgstr "Select the product and enter the returned quantity. Click **Refund**."
+
+msgid "Casa completează cantitatea liniei suplimentare, dar un retur neîncasat cu aceeași linie trebuie finalizat întâi."
+msgstr "The register fills in the quantity of the extra line, but you must first complete an unpaid refund that has the same line."
+
+msgid "**Atenție:** returul nu se înregistrează pe casa de marcat fiscală. Întocmiți documentele de retur stabilite cu contabilul."
+msgstr "**Warning:** the return is not recorded on the fiscal cash register. Prepare the return documents agreed with your accountant."
+
+msgid "![Retur de pe un bon plătit: o sticlă de apă de returnat și o garanție completată automat](images/lin_06_casa_retur.png)"
+msgstr "![Refund from a paid receipt: one bottle of water to return and a deposit filled in automatically](images/lin_06_casa_retur.png)"
+
+msgid "Retur de pe un bon plătit: o sticlă de apă de returnat și o garanție completată automat"
+msgstr "Refund from a paid receipt: one bottle of water to return and a deposit filled in automatically"
+
+msgid "5. Marcați categoria paleților"
+msgstr "5\\. Mark the pallet category"
+
+msgid "Deschideți **Inventar → Configurare → Produse → Categorii de produse**."
+msgstr "Open **Inventory → Configuration → Products → Product Categories**."
+
+msgid "Deschideți categoria paleților și bifați **Palet**. Salvați."
+msgstr "Open the pallet category and select **Pallet**. Save."
+
+msgid "Bifa spune raportului de pe factură care produse sunt paleți, dar nu adaugă paleți pe comenzi."
+msgstr "The checkbox tells the report on the invoice which products are pallets, but it does not add pallets to orders."
+
+msgid "![Categoria de produse Paleți, cu bifa Palet activă](images/lin_07_categorie_palet.png)"
+msgstr "![The Pallets product category, with the Pallet checkbox selected](images/lin_07_categorie_palet.png)"
+
+msgid "Categoria de produse Paleți, cu bifa Palet activă"
+msgstr "The Pallets product category, with the Pallet checkbox selected"
+
+msgid "6. Completați paletizarea pe produs"
+msgstr "6\\. Fill in the palletizing data on the product"
+
+msgid "Deschideți produsul vândut pe palet, pagina **Inventar**, secțiunea **Paletizare**."
+msgstr "Open the product that is sold on pallets, the **Inventory** tab, the **Palletizing** section."
+
+msgid "Selectați **Produs palet**."
+msgstr "Select **Pallet Product**."
+
+msgid "Completați **Cantitate minimă palet**, adică bucățile de pe un palet. Salvați."
+msgstr "Fill in **Pallet Qty Min**, which is the number of units on a pallet. Save."
+
+msgid "**Preț palet** este orientativ: bucățile de pe palet plus paletul, la prețul de vânzare, fără taxe și fără lista de prețuri."
+msgstr "**Pallet Price** is for guidance only: the units on the pallet plus the pallet, at the sales price, without taxes and without the pricelist."
+
+msgid "![Produsul cărămidă plină: produsul palet, 100 de bucăți pe palet și prețul paletului complet, 295,00](images/lin_08_produs_paletizare.png)"
+msgstr "![The Solid Brick product: the pallet product, 100 units per pallet and the price of the full pallet, 295.00](images/lin_08_produs_paletizare.png)"
+
+msgid "Produsul cărămidă plină: produsul palet, 100 de bucăți pe palet și prețul paletului complet, 295,00"
+msgstr "The Solid Brick product: the pallet product, 100 units per pallet and the price of the full pallet, 295.00"
+
+msgid "7. Faceți oferta cu paleți"
+msgstr "7\\. Make the quotation with pallets"
+
+msgid "Creați o ofertă și adăugați produsul cu cantitatea dorită, de exemplu 250."
+msgstr "Create a quotation and add the product with the quantity you want, for example 250."
+
+msgid "Odoo adaugă linia de palet doar pentru paleții plini: 250 la 100 pe palet dau 2 paleți."
+msgstr "Odoo adds the pallet line only for full pallets: 250 at 100 per pallet give 2 pallets."
+
+msgid "Produsele care folosesc același palet se adună. De exemplu, 60 și 60, la 100 pe palet, dau un palet."
+msgstr "Products that use the same pallet are added together. For example, 60 and 60, at 100 per pallet, give one pallet."
+
+msgid "Paleții se adaugă în formularul comenzii. La adăugarea din **Catalog**, linia de palet nu apare; modificați apoi o linie în formular și verificați paleții."
+msgstr "Pallets are added in the order form. When you add products from the **Catalog**, the pallet line does not appear; then change a line in the form and check the pallets."
+
+msgid "**Atenție:** introduceți cantitatea în unitatea de măsură a produsului. Odoo nu convertește baxurile sau duzinele la calculul paleților."
+msgstr "**Warning:** enter the quantity in the unit of measure of the product. Odoo does not convert packs or dozens when it calculates the pallets."
+
+msgid "Odoo rescrie cantitatea de pe linia de palet la fiecare modificare a liniilor. Deci păstrați o singură linie pentru fiecare palet."
+msgstr "Odoo overwrites the quantity on the pallet line at every change of the lines. So keep a single line for each pallet."
+
+msgid "![Ofertă cu 250 de cărămizi și linia Palet EURO cu cantitatea 2](images/lin_09_oferta_paleti.png)"
+msgstr "![Quotation with 250 bricks and the EURO Pallet line with quantity 2](images/lin_09_oferta_paleti.png)"
+
+msgid "Ofertă cu 250 de cărămizi și linia Palet EURO cu cantitatea 2"
+msgstr "Quotation with 250 bricks and the EURO Pallet line with quantity 2"
+
+msgid "8. Verificați paleții clientului"
+msgstr "8\\. Check the customer's pallets"
+
+msgid "Deschideți **Facturare → Clienți → Facturi** și deschideți o factură a clientului."
+msgstr "Open **Invoicing → Customers → Invoices** and open an invoice of the customer."
+
+msgid "Apăsați butonul **Afișează starea paleților**."
+msgstr "Click the **Show pallets status** button."
+
+msgid "![Factură de client cu butonul Afișează starea paleților în partea de sus](images/lin_10_factura_buton_paleti.png)"
+msgstr "![Customer invoice with the Show pallets status button at the top](images/lin_10_factura_buton_paleti.png)"
+
+msgid "Factură de client cu butonul Afișează starea paleților în partea de sus"
+msgstr "Customer invoice with the Show pallets status button at the top"
+
+msgid "Odoo deschide **Analiza vânzări**, cu paleții din toate comenzile confirmate ale clientului. Coloanele sunt **Cant. livrată**, **Cant. facturată** și **Preț unitar**."
+msgstr "Odoo opens **Sales Analysis**, with the pallets from all the confirmed orders of the customer. The columns are **Qty Delivered**, **Qty Invoiced** and **Unit Price**."
+
+msgid "![Tabel pivot cu Palet EURO: 3 livrați, 1 facturat, preț unitar 45,00 lei](images/lin_11_situatie_paleti.png)"
+msgstr "![Pivot table with EURO Pallet: 3 delivered, 1 invoiced, unit price 45.00 lei](images/lin_11_situatie_paleti.png)"
+
+msgid "Tabel pivot cu Palet EURO: 3 livrați, 1 facturat, preț unitar 45,00 lei"
+msgstr "Pivot table with EURO Pallet: 3 delivered, 1 invoiced, unit price 45.00 lei"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Linia suplimentară nu apare în ofertă"
+msgstr "The extra line does not appear in the quotation"
+
+msgid "Verificați **Produs suplimentar** pe produsul principal."
+msgstr "Check **Extra Product** on the main product."
+
+msgid "Comanda importată nu are linia suplimentară sau paleții, ori comanda din **Catalog** nu are paleții"
+msgstr "The imported order does not have the extra line or the pallets, or the order from the **Catalog** does not have the pallets"
+
+msgid "Deschideți comanda, modificați o linie și verificați rezultatul."
+msgstr "Open the order, change a line and check the result."
+
+msgid "O reducere sau pragul de livrare gratuită include și garanția"
+msgstr "A discount or the free delivery threshold also includes the deposit"
+
+msgid "Linia suplimentară este o linie obișnuită. Verificați prețul și reducerea ei înainte de trimitere."
+msgstr "The extra line is an ordinary line. Check its price and discount before you send."
+
+msgid "Linia suplimentară are preț 0"
+msgstr "The extra line has price 0"
+
+msgid "Completați prețul produsului suplimentar sau un procent."
+msgstr "Fill in the price of the extra product or a percent."
+
+msgid "Linia suplimentară nu apare la casă"
+msgstr "The extra line does not appear at the cash register"
+
+msgid "Verificați bifa **Punct de vânzare** și categoria produsului. Apoi reîncărcați casa."
+msgstr "Check the **Point of Sale** checkbox and the category of the product. Then reload the register."
+
+msgid "Cantitatea scade sub un palet"
+msgstr "The quantity drops below one pallet"
+
+msgid "Ștergeți din ofertă linia de palet, rămasă cu cantitatea 0."
+msgstr "Delete from the quotation the pallet line, left with quantity 0."
+
+msgid "Ștergeți ultimul produs paletizat"
+msgstr "You delete the last palletized product"
+
+msgid "Linia automată de palet dispare sau, pe o comandă confirmată, rămâne cu 0."
+msgstr "The automatic pallet line disappears or, on a confirmed order, stays with 0."
+
+msgid "Factura are altă adresă de facturare și raportul este gol"
+msgstr "The invoice has a different invoice address and the report is empty"
+
+msgid "Deschideți **Vânzări → Raportare → Vânzări** și filtrați pe client."
+msgstr "Open **Sales → Reporting → Sales** and filter by customer."
+
+msgid "Magazinul online trebuie să adauge paleți"
+msgstr "The online store must add pallets"
+
+msgid "Cereți extensia de paleți pentru magazinul online."
+msgstr "Request the pallet extension for the online store."
+

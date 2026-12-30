@@ -1,0 +1,343 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Declarația de conformitate pe lot, livrare și factură"
+msgstr "Declaration of conformity per lot, delivery and invoice"
+
+msgid "Mulți clienți cer, odată cu marfa, o declarație că produsele respectă standardele și specificațiile producătorului. Odoo tipărește această declarație din lot, din livrare sau din factură, cu număr și dată."
+msgstr "Many customers ask, together with the goods, for a declaration that the products comply with the standards and specifications of the manufacturer. Odoo prints this declaration from the lot, from the delivery or from the invoice, with a number and a date."
+
+msgid "Articolul este pentru responsabilul de calitate, gestionar și operatorul de facturare."
+msgstr "This article is for the quality manager, the warehouse keeper and the invoicing operator."
+
+msgid "La prima tipărire, Odoo creează declarația și îi dă un număr de forma DC/00001. La tipăririle următoare, Odoo folosește din nou aceeași declarație."
+msgstr "At the first printing, Odoo creates the declaration and gives it a number in the form DC/00001. At later printings, Odoo uses the same declaration again."
+
+msgid "**Atenție:** textul declarației este fix. Această declarație nu înlocuiește declarația UE de conformitate pentru produsele cu marcaj CE. Dacă un client cere alt formular, aveți nevoie de un raport separat."
+msgstr "**Warning:** the text of the declaration is fixed. This declaration does not replace the EU declaration of conformity for products with CE marking. If a customer asks for another form, you need a separate report."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Configurarea se face o singură dată. Aveți nevoie de:"
+msgstr "You do the configuration only once. You need:"
+
+msgid "adresa și CUI-ul companiei, completate, deoarece apar pe declarație;"
+msgstr "the address and the tax ID of the company, filled in, because they appear on the declaration;"
+
+msgid "numărul de la Registrul Comerțului, care apare dacă este completat în localizarea românească;"
+msgstr "the Trade Register number, which appears if it is filled in in the Romanian localization;"
+
+msgid "dreptul de utilizator în **Vânzări**, pentru meniul declarațiilor, și în **Inventar**, pentru loturi și livrări."
+msgstr "the user right in **Sales**, for the declarations menu, and in **Inventory**, for lots and deliveries."
+
+msgid "Dacă lucrați cu loturi:"
+msgstr "If you work with lots:"
+
+msgid "Deschideți **Inventar → Configurare → Setări** și bifați **Loturi & Numere seriale**. Salvați."
+msgstr "Open **Inventory → Configuration → Settings** and select **Lots & Serial Numbers**. Save."
+
+msgid "Pe fiecare produs urmărit pe loturi, deschideți pagina **Inventar**."
+msgstr "On each product tracked by lots, open the **Inventory** tab."
+
+msgid "Dacă declarația trebuie să arate data expirării, bifați **Data expirării**."
+msgstr "If the declaration must show the expiration date, select **Expiration Date**."
+
+msgid "1. Completați referințele de calitate pe produs"
+msgstr "1\\. Fill in the quality references on the product"
+
+msgid "**Cine face pasul:** responsabilul de calitate."
+msgstr "**Who does this step:** the quality manager."
+
+msgid "Deschideți **Vânzări → Produse → Produse** și deschideți produsul."
+msgstr "Open **Sales → Products → Products** and open the product."
+
+msgid "Deschideți pagina **Control calitate**."
+msgstr "Open the **Quality Control** tab."
+
+msgid "Completați **Standardul de firmă**, **Fișa tehnică**, **Specificație tehnică** și **Standarde**."
+msgstr "Fill in **Standard of Company**, **Data Sheet**, **Technical Specification** and **Standards**."
+
+msgid "**Fișa tehnică** și **Specificație tehnică** sunt texte, de exemplu „FT-14/2025”. În **Standarde** scrieți standardele aplicabile și, dacă este nevoie, condițiile de păstrare."
+msgstr "**Data Sheet** and **Technical Specification** are texts, for example “FT-14/2025”. In **Standards**, enter the applicable standards and, if necessary, the storage conditions."
+
+msgid "Declarația tipărește doar referințele completate."
+msgstr "The declaration prints only the references that are filled in."
+
+msgid "![Pagina Control calitate a unui produs, cu standardul de firmă, fișa tehnică, specificația tehnică și standardele completate](images/dcf_01_produs_control_calitate.png)"
+msgstr "![The Quality Control tab of a product, with the standard of company, data sheet, technical specification and standards filled in](images/dcf_01_produs_control_calitate.png)"
+
+msgid "Pagina Control calitate a unui produs, cu standardul de firmă, fișa tehnică, specificația tehnică și standardele completate"
+msgstr "The Quality Control tab of a product, with the standard of company, data sheet, technical specification and standards filled in"
+
+msgid "2. Completați data producerii pe lot"
+msgstr "2\\. Fill in the production date on the lot"
+
+msgid "**Cine face pasul:** responsabilul de calitate sau gestionarul."
+msgstr "**Who does this step:** the quality manager or the warehouse keeper."
+
+msgid "Deschideți **Inventar → Produse → Loturi / Numere seriale** și deschideți lotul."
+msgstr "Open **Inventory → Products → Lots / Serial Numbers** and open the lot."
+
+msgid "În secțiunea **Informații**, completați **Data producere**. Salvați."
+msgstr "In the **Information** section, fill in **Production Date**. Save."
+
+msgid "Data producerii devine data declarației lotului. La loturile cu dată de expirare, ea este și data planului de control al calității. **Data producere** nu modifică data expirării."
+msgstr "The production date becomes the date of the lot declaration. For lots with an expiration date, it is also the date of the quality control plan. **Production Date** does not change the expiration date."
+
+msgid "**Atenție:** completați data înainte de prima tipărire. Declarația păstrează data pe care o are la creare. Dacă ștergeți data, Odoo pune la loc data creării lotului."
+msgstr "**Warning:** fill in the date before the first printing. The declaration keeps the date it has when it is created. If you delete the date, Odoo puts back the creation date of the lot."
+
+msgid "![Formularul unui lot, cu câmpul Data producere în secțiunea Informații](images/dcf_02_lot_data_producere.png)"
+msgstr "![The form of a lot, with the Production Date field in the Information section](images/dcf_02_lot_data_producere.png)"
+
+msgid "Formularul unui lot, cu câmpul Data producere în secțiunea Informații"
+msgstr "The form of a lot, with the Production Date field in the Information section"
+
+msgid "3. Tipăriți declarația din lot"
+msgstr "3\\. Print the declaration from the lot"
+
+msgid "**Cine face pasul:** gestionarul sau responsabilul de calitate."
+msgstr "**Who does this step:** the warehouse keeper or the quality manager."
+
+msgid "În formularul lotului, apăsați meniul **⋮**."
+msgstr "In the lot form, click the **⋮** menu."
+
+msgid "Selectați **Tipăriți → Declarație de conformitate**."
+msgstr "Select **Print → Declaration of Conformity**."
+
+msgid "Odoo creează declarația lotului, dacă nu există, și generează PDF-ul. Dacă lotul nu are dată de producere, declarația primește data zilei."
+msgstr "Odoo creates the declaration of the lot, if it does not exist, and generates the PDF. If the lot has no production date, the declaration gets today's date."
+
+msgid "Înainte de a trimite documentul, verificați:"
+msgstr "Before you send the document, check:"
+
+msgid "compania care emite declarația: nume, CUI, număr de registru și adresă;"
+msgstr "the company that issues the declaration: name, tax ID, registration number and address;"
+
+msgid "numele produsului, numărul lotului și data expirării, dacă lotul are expirare;"
+msgstr "the product name, the lot number and the expiration date, if the lot has an expiration;"
+
+msgid "lista de sub „este realizat în conformitate cu”;"
+msgstr "the list below “is made in accordance with”;"
+
+msgid "data planului de control al calității."
+msgstr "the date of the quality control plan."
+
+msgid "![Declarația de conformitate DC/00001 pentru o vopsea lavabilă, cu lotul, data expirării, standardele și rândul de semnătură](images/dcf_03_declaratie_din_lot.png)"
+msgstr "![Declaration of conformity DC/00001 for a washable paint, with the lot, the expiration date, the standards and the signature line](images/dcf_03_declaratie_din_lot.png)"
+
+msgid "Declarația de conformitate DC/00001 pentru o vopsea lavabilă, cu lotul, data expirării, standardele și rândul de semnătură"
+msgstr "Declaration of conformity DC/00001 for a washable paint, with the lot, the expiration date, the standards and the signature line"
+
+msgid "Odoo nu tipărește semnătura. Semnați documentul după tipărire. Capturile arată o companie demonstrativă fără CUI și număr de registru."
+msgstr "Odoo does not print the signature. Sign the document after printing. The screenshots show a demo company without a tax ID and a registration number."
+
+msgid "4. Tipăriți declarațiile din livrare"
+msgstr "4\\. Print the declarations from the delivery"
+
+msgid "**Cine face pasul:** gestionarul."
+msgstr "**Who does this step:** the warehouse keeper."
+
+msgid "Declarațiile se tipăresc doar pentru livrările către clienți. Pe o recepție, un retur sau un transfer intern, Odoo afișează un mesaj și nu creează declarații. Regula este aceeași pentru formularul 2."
+msgstr "Declarations are printed only for deliveries to customers. On a receipt, a return or an internal transfer, Odoo shows a message and does not create declarations. The same rule applies to form 2."
+
+msgid "Deschideți **Inventar → Operații → Transferuri → Livrări** și deschideți livrarea."
+msgstr "Open **Inventory → Operations → Transfers → Deliveries** and open the delivery."
+
+msgid "Apăsați meniul **⋮** și selectați **Tipăriți**."
+msgstr "Click the **⋮** menu and select **Print**."
+
+msgid "Selectați **Declarație de conformitate**."
+msgstr "Select **Declaration of Conformity**."
+
+msgid "![Livrare în starea Efectuat, cu meniul Tipăriți și cele două declarații de conformitate](images/dcf_04_livrare_meniu_tiparire.png)"
+msgstr "![Delivery in the Done state, with the Print menu and the two declarations of conformity](images/dcf_04_livrare_meniu_tiparire.png)"
+
+msgid "Livrare în starea Efectuat, cu meniul Tipăriți și cele două declarații de conformitate"
+msgstr "Delivery in the Done state, with the Print menu and the two declarations of conformity"
+
+msgid "Odoo tipărește câte o declarație pentru fiecare lot livrat. Pentru fiecare produs fără lot tipărește o declarație pe produs, cu data efectivă a livrării. Serviciile nu primesc declarație."
+msgstr "Odoo prints one declaration for each delivered lot. For each product without a lot, it prints one declaration per product, with the effective date of the delivery. Services do not get a declaration."
+
+msgid "Verificați că apar toate loturile și toate produsele fără lot din livrare. Pentru pașii de livrare, vedeți articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "Check that all the lots and all the products without a lot from the delivery appear. For the delivery steps, see the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "![Două declarații de conformitate tipărite dintr-o livrare: una pentru un produs cu lot și una pentru un produs fără lot](images/dcf_05_declaratie_din_livrare.png)"
+msgstr "![Two declarations of conformity printed from a delivery: one for a product with a lot and one for a product without a lot](images/dcf_05_declaratie_din_livrare.png)"
+
+msgid "Două declarații de conformitate tipărite dintr-o livrare: una pentru un produs cu lot și una pentru un produs fără lot"
+msgstr "Two declarations of conformity printed from a delivery: one for a product with a lot and one for a product without a lot"
+
+msgid "5. Tipăriți declarația pe livrare (formularul 2)"
+msgstr "5\\. Print the declaration for the delivery (form 2)"
+
+msgid "Folosiți acest formular dacă clientul vrea un singur document pentru toată livrarea. El conține un angajament privind siguranța consumatorilor, siguranța alimentelor și condițiile de păstrare."
+msgstr "Use this form if the customer wants a single document for the whole delivery. It contains a commitment about consumer safety, food safety and storage conditions."
+
+msgid "În livrare, apăsați meniul **⋮** și selectați **Tipăriți**."
+msgstr "In the delivery, click the **⋮** menu and select **Print**."
+
+msgid "Selectați **Declarație de conformitate 2**."
+msgstr "Select **Declaration of Conformity 2**."
+
+msgid "Folosiți formularul doar pentru produsele la care firma poate susține acest angajament. Responsabilul de calitate aprobă folosirea lui."
+msgstr "Use the form only for products for which the company can support this commitment. The quality manager approves its use."
+
+msgid "**Atenție:** nu folosiți formularul la produsele cu dată limită de consum. Păstrați o copie a documentului semnat."
+msgstr "**Warning:** do not use the form for products with a use-by date. Keep a copy of the signed document."
+
+msgid "Documentul arată compania, punctul de lucru al depozitului, comanda clientului și un tabel cu produsele. Coloana **Condiții de păstrare și transport** preia textul din **Standarde** de pe produs."
+msgstr "The document shows the company, the work point of the warehouse, the customer's order and a table with the products. The **Storage Conditions** column takes the text from **Standards** on the product."
+
+msgid "Coloana **Data expirării** arată data din câmpul **Expirare** al lotului."
+msgstr "The **Expiration Date** column shows the date from the **Expiration** field of the lot."
+
+msgid "La comandă apare referința clientului, deci completați **Referință Client** în comandă. Formularul 2 nu are număr și nu apare în lista declarațiilor."
+msgstr "The customer's reference appears next to the order, so fill in **Customer Reference** on the order. Form 2 has no number and does not appear in the list of declarations."
+
+msgid "![Declarația de conformitate 2, cu tabelul produselor, cantitățile, loturile și condițiile de păstrare](images/dcf_06_declaratie_formular_2.png)"
+msgstr "![Declaration of Conformity 2, with the table of products, quantities, lots and storage conditions](images/dcf_06_declaratie_formular_2.png)"
+
+msgid "Declarația de conformitate 2, cu tabelul produselor, cantitățile, loturile și condițiile de păstrare"
+msgstr "Declaration of Conformity 2, with the table of products, quantities, lots and storage conditions"
+
+msgid "6. Tipăriți declarațiile din factură"
+msgstr "6\\. Print the declarations from the invoice"
+
+msgid "**Cine face pasul:** operatorul de facturare."
+msgstr "**Who does this step:** the invoicing operator."
+
+msgid "Deschideți **Facturare → Clienți → Facturi** și deschideți factura client postată."
+msgstr "Open **Invoicing → Customers → Invoices** and open the posted customer invoice."
+
+msgid "Apăsați meniul **⋮** și selectați **Tipăriți → Declarație de conformitate**."
+msgstr "Click the **⋮** menu and select **Print → Declaration of Conformity**."
+
+msgid "Raportul funcționează pentru facturile de client și chitanțele de vânzare postate. Pe o factură de furnizor, o notă de credit sau o factură în ciornă ori anulată, Odoo afișează un mesaj și nu creează declarații."
+msgstr "The report works for posted customer invoices and sales receipts. On a vendor bill, a credit note or a draft or cancelled invoice, Odoo shows a message and does not create declarations."
+
+msgid "Odoo tipărește o declarație pentru fiecare lot livrat pe comanda facturată. Celelalte produse primesc o declarație pe produs, cu data facturii. Serviciile, secțiunile, notele și liniile fără produs sunt ignorate."
+msgstr "Odoo prints one declaration for each lot delivered on the invoiced order. The other products get one declaration per product, with the invoice date. Services, sections, notes and lines without a product are ignored."
+
+msgid "Un lot folosește mereu aceeași declarație. Un produs fără lot o folosește din nou doar dacă data facturii este data livrării. Altfel, Odoo creează o declarație cu alt număr, deci comparați numerele cu cele din livrare."
+msgstr "A lot always uses the same declaration. A product without a lot uses it again only if the invoice date is the delivery date. Otherwise, Odoo creates a declaration with another number, so compare the numbers with those from the delivery."
+
+msgid "Pentru facturare, vedeți articolul [Facturarea din livrări și loturi](facturare-din-livrari.md)."
+msgstr "For invoicing, see the article [Invoicing from deliveries and batches](facturare-din-livrari.md)."
+
+msgid "7. Găsiți și corectați declarațiile"
+msgstr "7\\. Find and correct the declarations"
+
+msgid "Deschideți **Vânzări → Produse → Declarație de conformitate**."
+msgstr "Open **Sales → Products → Declaration of Conformity**."
+
+msgid "Lista arată **Număr**, **Data Declarație**, **Produs**, **Lot** și referințele de calitate."
+msgstr "The list shows **Number**, **Date of Declaration**, **Product**, **Lot** and the quality references."
+
+msgid "![Lista declarațiilor de conformitate, cu număr, dată, produs și lot](images/dcf_08_lista_declaratii.png)"
+msgstr "![The list of declarations of conformity, with number, date, product and lot](images/dcf_08_lista_declaratii.png)"
+
+msgid "Lista declarațiilor de conformitate, cu număr, dată, produs și lot"
+msgstr "The list of declarations of conformity, with number, date, product and lot"
+
+msgid "Declarațiile create anterior din recepții sau din facturi de furnizor rămân în listă. Verificați-le și decideți ce faceți cu ele."
+msgstr "Declarations created earlier from receipts or from vendor bills stay in the list. Check them and decide what to do with them."
+
+msgid "În formularul unei declarații puteți corecta **Produs**, **Lot** și **Data Declarație**. Referințele de calitate doar se afișează. Le modificați pe produs."
+msgstr "In the form of a declaration, you can correct **Product**, **Lot** and **Date of Declaration**. The quality references are only displayed. You change them on the product."
+
+msgid "**Atenție:** o declarație retipărită arată referințele actuale ale produsului, nu cele de la prima tipărire."
+msgstr "**Warning:** a reprinted declaration shows the current references of the product, not those from the first printing."
+
+msgid "Pentru a retipări, apăsați meniul **⋮** și selectați **Tipăriți → Declarație de conformitate**."
+msgstr "To reprint, click the **⋮** menu and select **Print → Declaration of Conformity**."
+
+msgid "![Formularul declarației DC/00001, cu produsul, lotul, data și referințele de calitate](images/dcf_09_declaratie_formular.png)"
+msgstr "![The form of declaration DC/00001, with the product, the lot, the date and the quality references](images/dcf_09_declaratie_formular.png)"
+
+msgid "Formularul declarației DC/00001, cu produsul, lotul, data și referințele de calitate"
+msgstr "The form of declaration DC/00001, with the product, the lot, the date and the quality references"
+
+msgid "Pentru o declarație pe care o faceți fără tipărire, apăsați **Nou(ă)** în listă. Introduceți numărul manual, deoarece Odoo numerotează doar declarațiile create la tipărire."
+msgstr "For a declaration that you make without printing, click **New** in the list. Enter the number manually, because Odoo numbers only the declarations created at printing."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Data declarației este veche după ce ați schimbat **Data producere**"
+msgstr "The date of the declaration is old after you changed **Production Date**"
+
+msgid "Corectați **Data Declarație** în formularul declarației."
+msgstr "Correct **Date of Declaration** in the declaration form."
+
+msgid "Mesajul „Declarația de conformitate se emite doar pentru facturile de client postate. ...”"
+msgstr "The message “A declaration of conformity is issued only for posted customer invoices. ...”"
+
+msgid "Tipăriți din factura de client postată."
+msgstr "Print from the posted customer invoice."
+
+msgid "Mesajul „Declarația de conformitate se emite doar pentru livrările către clienți. ...”"
+msgstr "The message “A declaration of conformity is issued only for deliveries to customers. ...”"
+
+msgid "Tipăriți din livrarea către client."
+msgstr "Print from the delivery to the customer."
+
+msgid "O referință de calitate nu apare pe declarație"
+msgstr "A quality reference does not appear on the declaration"
+
+msgid "Completați pagina **Control calitate** a produsului."
+msgstr "Fill in the **Quality Control** tab of the product."
+
+msgid "Livrarea nu este încă validată"
+msgstr "The delivery is not yet validated"
+
+msgid "Validați livrarea înainte de tipărire. Altfel, produsul fără lot primește data zilei."
+msgstr "Validate the delivery before printing. Otherwise, a product without a lot gets today's date."
+
+msgid "Lucrați cu mai multe companii"
+msgstr "You work with several companies"
+
+msgid "Declarația se emite de compania documentului. Un lot comun primește o declarație în fiecare companie care îl tipărește."
+msgstr "The declaration is issued by the company of the document. A shared lot gets one declaration in each company that prints it."
+
+msgid "Selectați în listă mai multe transferuri"
+msgstr "You select several transfers in the list"
+
+msgid "Odoo tipărește declarațiile doar pentru livrările din selecție."
+msgstr "Odoo prints declarations only for the deliveries in the selection."
+
+msgid "Declarația în română sau în engleză"
+msgstr "The declaration in Romanian or in English"
+
+msgid "Textul de răspundere are alt conținut în fiecare limbă. Cele două variante nu sunt echivalente. Responsabilul de calitate aprobă textul înainte de trimitere."
+msgstr "The liability text has different content in each language. The two versions are not equivalent. The quality manager approves the text before sending."
+
+msgid "Formularul 2 arată „Registration Nr.”"
+msgstr "Form 2 shows “Registration Nr.”"
+
+msgid "Rubrica este în engleză și rămâne goală."
+msgstr "The heading is in English and stays empty."
+
+msgid "Declarația nu generează note contabile."
+msgstr "The declaration does not generate journal entries."
+

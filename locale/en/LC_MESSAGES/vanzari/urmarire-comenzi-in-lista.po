@@ -1,0 +1,352 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Urmărirea comenzilor și a stadiului lor"
+msgstr "Tracking orders and their stage"
+
+msgid "Articolul arată unde vedeți dacă o comandă se poate livra, cât s-a livrat și unde a ajuns coletul. Este pentru vânzător, pentru responsabilul magazinului online și pentru cel care dă acces clienților în portal."
+msgstr "This article shows where you see whether an order can be delivered, how much was delivered and where the parcel is. It is for the salesperson, for the person responsible for the online store and for the person who gives customers access to the portal."
+
+msgid "Funcțiile de mai jos vin din module separate, deci le vedeți doar pe cele instalate."
+msgstr "The functions below come from separate modules, so you see only the installed ones."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de dreptul de utilizator în **Vânzări**."
+msgstr "You need user rights in **Sales**."
+
+msgid "Pentru coloana de stoc de pe linii, aveți nevoie și de drept în **Inventar**."
+msgstr "For the stock column on the lines, you also need rights in **Inventory**."
+
+msgid "Clientul are nevoie de acces la portal: pe contact, **Acțiuni → Permite acces portal**."
+msgstr "The customer needs portal access: on the contact, **Actions → Grant portal access**."
+
+msgid "1. Urmăriți livrarea din listă"
+msgstr "1\\. Track the delivery from the list"
+
+msgid "Deschideți **Vânzări → Comenzi → Comenzi** sau **Vânzări → Comenzi → Oferte**."
+msgstr "Open **Sales → Orders → Orders** or **Sales → Orders → Quotations**."
+
+msgid "Citiți coloana **Stare livrare**."
+msgstr "Read the **Delivery Status** column."
+
+msgid "Albastru înseamnă nelivrat sau început, portocaliu livrat parțial, verde livrat în întregime. Roșu înseamnă că toate livrările sunt anulate. Această stare poate apărea în engleză, **Cancelled**. O ofertă neconfirmată nu are stare de livrare."
+msgstr "Blue means not delivered or started, orange partially delivered, green fully delivered. Red means that all the deliveries are cancelled. In other interface languages, this status can appear in English: **Cancelled**. An unconfirmed quotation has no delivery status."
+
+msgid "![Lista de oferte cu coloana Stare livrare: livrat în întregime, anulat, livrat parțial, nelivrat și o ofertă fără stare](images/urm_01_lista_stare_livrare.png)"
+msgstr "![The quotation list with the Delivery Status column: fully delivered, cancelled, partially delivered, not delivered and a quotation without status](images/urm_01_lista_stare_livrare.png)"
+
+msgid "Lista de oferte cu coloana Stare livrare: livrat în întregime, anulat, livrat parțial, nelivrat și o ofertă fără stare"
+msgstr "The quotation list with the Delivery Status column: fully delivered, cancelled, partially delivered, not delivered and a quotation without status"
+
+msgid "În căutare, apăsați **Livrare în curs**, **Livrat parțial** sau **Livrat în întregime**."
+msgstr "In the search, click **Delivery in Progress**, **Partially Delivered** or **Fully Delivered**."
+
+msgid "Pentru totaluri, grupați după **Stare livrare**."
+msgstr "For totals, group by **Delivery Status**."
+
+msgid "**Livrare în curs** cuprinde și comenzile livrate parțial. Comenzile anulate la livrare nu intră în niciun filtru, dar apar la grupare."
+msgstr "**Delivery in Progress** also includes the partially delivered orders. The orders with a cancelled delivery are not in any filter, but they appear when you group."
+
+msgid "Fiecare schimbare a stării apare în discuția comenzii, cu data și utilizatorul."
+msgstr "Each change of the status appears in the chatter of the order, with the date and the user."
+
+msgid "![Comandă de vânzare cu istoricul stării livrării în discuție: nelivrat, parțial, apoi livrat în întregime](images/urm_02_istoric_livrare.png)"
+msgstr "![Sales order with the history of the delivery status in the chatter: not delivered, partially, then fully delivered](images/urm_02_istoric_livrare.png)"
+
+msgid "Comandă de vânzare cu istoricul stării livrării în discuție: nelivrat, parțial, apoi livrat în întregime"
+msgstr "Sales order with the history of the delivery status in the chatter: not delivered, partially, then fully delivered"
+
+msgid "2. Vedeți ce se poate livra"
+msgstr "2\\. See what can be delivered"
+
+msgid "Rândurile verzi sunt ofertele și comenzile pregătite. În căutare, filtrul **Este gata** le arată doar pe acestea."
+msgstr "The green rows are the quotations and orders that are ready. In the search, the **Is Ready** filter shows only these."
+
+msgid "Comanda"
+msgstr "Order"
+
+msgid "Când devine verde, după **Politică de livrare**"
+msgstr "When it turns green, by **Shipping Policy**"
+
+msgid "Ofertă, **Cât mai curând posibil, cu restanțe**"
+msgstr "Quotation, **As soon as possible, with back orders**"
+
+msgid "Cel puțin o linie are stoc disponibil."
+msgstr "At least one line has available stock."
+
+msgid "Ofertă, **Când toate produsele sunt pregătite**"
+msgstr "Quotation, **When all products are ready**"
+
+msgid "Toate liniile au stoc disponibil."
+msgstr "All lines have available stock."
+
+msgid "Comandă confirmată, prima politică"
+msgstr "Confirmed order, first policy"
+
+msgid "Cel puțin o mișcare are cantitate rezervată."
+msgstr "At least one move has a reserved quantity."
+
+msgid "Comandă confirmată, a doua politică"
+msgstr "Confirmed order, second policy"
+
+msgid "Toate cantitățile de livrat sunt rezervate."
+msgstr "All the quantities to deliver are reserved."
+
+msgid "La oferte, stocul disponibil este cel din gestiune, minus ce aveți deja de livrat. Indicatorul se actualizează și la recepția mărfii, dar nu o rezervă. Comenzile facturate integral și cele anulate nu sunt verzi."
+msgstr "For quotations, the available stock is the stock on hand, minus what you already have to deliver. The indicator also updates when the goods are received, but it does not reserve them. Fully invoiced and cancelled orders are not green."
+
+msgid "**Atenție:** o linie de serviciu nu are stoc. La a doua politică, o ofertă cu transport nu devine verde. La prima politică, o secțiune sau o notă poate face oferta verde fără stoc."
+msgstr "**Warning:** a service line has no stock. With the second policy, a quotation with transport does not turn green. With the first policy, a section or a note can turn the quotation green without stock."
+
+msgid "![Lista ofertelor filtrată după Este gata, cu rândurile afișate în verde](images/urm_09_lista_este_gata.png)"
+msgstr "![The quotation list filtered by Is Ready, with the rows shown in green](images/urm_09_lista_este_gata.png)"
+
+msgid "Lista ofertelor filtrată după Este gata, cu rândurile afișate în verde"
+msgstr "The quotation list filtered by Is Ready, with the rows shown in green"
+
+msgid "Stocul pe linia comenzii"
+msgstr "Stock on the order line"
+
+msgid "În liniile comenzii, deschideți selectorul de coloane și bifați **Disponibil**."
+msgstr "In the order lines, open the column selector and select **Available**."
+
+msgid "Coloana arată prognoza, apoi stocul, livrările și recepțiile în așteptare. De exemplu, **9.0 = 10.0 -3.0 +2.0**. **N/A** înseamnă că toate valorile sunt zero."
+msgstr "The column shows the forecast, then the stock, the pending deliveries and receipts. For example, **9.0 = 10.0 -3.0 +2.0**. **N/A** means that all the values are zero."
+
+msgid "![Linie de comandă cu coloana Disponibil: prognoza 9, din 10 în stoc, minus 3 de livrat, plus 2 de primit](images/urm_10_disponibil_pe_linie.png)"
+msgstr "![Order line with the Available column: forecast 9, from 10 in stock, minus 3 to deliver, plus 2 to receive](images/urm_10_disponibil_pe_linie.png)"
+
+msgid "Linie de comandă cu coloana Disponibil: prognoza 9, din 10 în stoc, minus 3 de livrat, plus 2 de primit"
+msgstr "Order line with the Available column: forecast 9, from 10 in stock, minus 3 to deliver, plus 2 to receive"
+
+msgid "3. Găsiți comanda după e-mail sau telefon"
+msgstr "3\\. Find the order by email or phone"
+
+msgid "Scrieți în căutare adresa de e-mail sau numărul, chiar parțial."
+msgstr "Type the email address or the number in the search, even partially."
+
+msgid "Selectați **Caută E-mail pentru** sau **Caută Telefon pentru**."
+msgstr "Select **Search E-mail for** or **Search Phone for**."
+
+msgid "![Meniul de căutare cu opțiunile Caută E-mail pentru și Caută Telefon pentru](images/urm_11_cautare_email.png)"
+msgstr "![The search menu with the Search E-mail for and Search Phone for options](images/urm_11_cautare_email.png)"
+
+msgid "Meniul de căutare cu opțiunile Caută E-mail pentru și Caută Telefon pentru"
+msgstr "The search menu with the Search E-mail for and Search Phone for options"
+
+msgid "Odoo caută în datele clientului de pe comandă. Telefonul trebuie scris cu aceleași spații ca pe fișă, deci folosiți un singur grup de cifre."
+msgstr "Odoo searches in the data of the customer on the order. The phone must be typed with the same spaces as on the form, so use a single group of digits."
+
+msgid "![Lista comenzilor găsite după telefonul 0264, toate ale aceluiași client](images/urm_12_rezultat_telefon.png)"
+msgstr "![The list of orders found by the phone 0264, all of the same customer](images/urm_12_rezultat_telefon.png)"
+
+msgid "Lista comenzilor găsite după telefonul 0264, toate ale aceluiași client"
+msgstr "The list of orders found by the phone 0264, all of the same customer"
+
+msgid "4. Ce vede clientul în portal"
+msgstr "4\\. What the customer sees in the portal"
+
+msgid "Clientul deschide **Contul meu → Comenzi de vânzare** sau **Oferte**."
+msgstr "The customer opens **My account → Sales Orders** or **Quotations**."
+
+msgid "Coloana **Referință** arată **Referință Client** de pe comandă. O completați pe comandă, în pagina **Alte informații**."
+msgstr "The **Reference** column shows the **Customer Reference** of the order. You fill it in on the order, on the **Other Info** tab."
+
+msgid "![Lista comenzilor din portal, cu coloana Referință și caseta de căutare](images/urm_03_portal_referinta.png)"
+msgstr "![The list of orders in the portal, with the Reference column and the search box](images/urm_03_portal_referinta.png)"
+
+msgid "Lista comenzilor din portal, cu coloana Referință și caseta de căutare"
+msgstr "The list of orders in the portal, with the Reference column and the search box"
+
+msgid "Clientul caută după **Caută în referința clientului**, **Caută în Nume** sau **Caută în toate**. Poate sorta după **Nume comandă** sau **Referință client**."
+msgstr "The customer searches with **Search in Client Reference**, **Search in Name** or **Search in All**. The customer can sort by **Order Name** or **Client Reference**."
+
+msgid "![Portal filtrat după textul PO-2026: trei comenzi care au textul în referință](images/urm_04_portal_cautare.png)"
+msgstr "![Portal filtered by the text PO-2026: three orders that have the text in the reference](images/urm_04_portal_cautare.png)"
+
+msgid "Portal filtrat după textul PO-2026: trei comenzi care au textul în referință"
+msgstr "Portal filtered by the text PO-2026: three orders that have the text in the reference"
+
+msgid "Cu etapa comenzii instalată, portalul are și coloana **Status**. Clientul filtrează după etapă sau după comenzi deschise și închise. Opțiunile **All**, **Open Orders** și **Closed Orders** apar în engleză."
+msgstr "With the order stage installed, the portal also has the **Status** column. The customer filters by stage or by open and closed orders. The **All**, **Open Orders** and **Closed Orders** options appear in English in all interface languages."
+
+msgid "![Lista comenzilor din portal cu coloana Status: așteaptă disponibilitatea, în livrare, livrată și de livrat](images/urm_05_portal_etapa.png)"
+msgstr "![The list of orders in the portal with the Status column: waiting availability, in delivery, delivered and to be delivered](images/urm_05_portal_etapa.png)"
+
+msgid "Lista comenzilor din portal cu coloana Status: așteaptă disponibilitatea, în livrare, livrată și de livrat"
+msgstr "The list of orders in the portal with the Status column: waiting availability, in delivery, delivered and to be delivered"
+
+msgid "5. Urmăriți etapa comenzilor din magazinul online"
+msgstr "5\\. Track the stage of the online store orders"
+
+msgid "Coloana **Etapă** apare în listele **Oferte** și **Comenzi** și pe formularul comenzii. Odoo o calculează singur, deci nu o completați."
+msgstr "The **Stage** column appears in the **Quotations** and **Orders** lists and on the order form. Odoo calculates it by itself, so you do not fill it in."
+
+msgid "Etapă"
+msgstr "Stage"
+
+msgid "Ce înseamnă"
+msgstr "What it means"
+
+msgid "**Plasată**"
+msgstr "**Placed**"
+
+msgid "Ofertă de pe site trimisă clientului, cu etapa detaliată activă."
+msgstr "Website quotation sent to the customer, with the detailed stage active."
+
+msgid "**În procesare**"
+msgstr "**In Process**"
+
+msgid "Ofertă sau comandă în lucru."
+msgstr "Quotation or order being worked on."
+
+msgid "**Așteaptă disponibilitate**"
+msgstr "**Waiting availability**"
+
+msgid "Marfa nu este rezervată."
+msgstr "The goods are not reserved."
+
+msgid "**Amânată**"
+msgstr "**Postponed**"
+
+msgid "Livrarea este amânată."
+msgstr "The delivery is postponed."
+
+msgid "**De livrat**"
+msgstr "**To Be Delivery**"
+
+msgid "Mai aveți produse de livrat."
+msgstr "You still have products to deliver."
+
+msgid "**Pre advice**"
+msgstr "**Pre advice**"
+
+msgid "Există AWB, dar curierul nu a preluat coletul. Doar cu etapa detaliată."
+msgstr "There is an AWB, but the courier has not picked up the parcel. Only with the detailed stage."
+
+msgid "**În livrare**"
+msgstr "**In Delivery**"
+
+msgid "Coletul este la curier."
+msgstr "The parcel is with the courier."
+
+msgid "**Livrată**"
+msgstr "**Delivered**"
+
+msgid "Transferurile sunt validate sau curierul a predat coletul."
+msgstr "The transfers are validated or the courier has delivered the parcel."
+
+msgid "**Anulată**"
+msgstr "**Canceled**"
+
+msgid "Comanda este anulată."
+msgstr "The order is cancelled."
+
+msgid "Un coș netrimis nu are etapă."
+msgstr "A cart that was not sent has no stage."
+
+msgid "![Lista comenzilor cu coloana Etapă: de livrat, livrată, în livrare și așteaptă disponibilitatea](images/urm_06_lista_etapa.png)"
+msgstr "![The list of orders with the Stage column: to be delivered, delivered, in delivery and waiting availability](images/urm_06_lista_etapa.png)"
+
+msgid "Lista comenzilor cu coloana Etapă: de livrat, livrată, în livrare și așteaptă disponibilitatea"
+msgstr "The list of orders with the Stage column: to be delivered, delivered, in delivery and waiting availability"
+
+msgid "În căutare, folosiți filtrele **Plasată**, **În procesare** sau **De livrat**."
+msgstr "In the search, use the **Placed**, **In process** or **To Be Delivery** filters."
+
+msgid "![Meniul de filtre cu Plasată, În procesare și De livrat](images/urm_07_filtre_etapa.png)"
+msgstr "![The filter menu with Placed, In process and To Be Delivery](images/urm_07_filtre_etapa.png)"
+
+msgid "Meniul de filtre cu Plasată, În procesare și De livrat"
+msgstr "The filter menu with Placed, In process and To Be Delivery"
+
+msgid "Urmărirea coletului"
+msgstr "Tracking the parcel"
+
+msgid "Deschideți **Vânzări → Configurare → Setări**, secțiunea **Facturare**."
+msgstr "Open **Sales → Configuration → Settings**, section **Invoicing**."
+
+msgid "Bifați **Etapă detaliată a comenzii** și apăsați **Salvează**."
+msgstr "Select **Detailed order stage** and click **Save**."
+
+msgid "Atunci etapa urmează starea de la curier: AWB generat, apoi **În livrare** și **Livrată**. Aveți nevoie de integrarea cu curierul. Odoo urmărește doar transferurile validate în ultimele 30 de zile."
+msgstr "The stage then follows the status from the courier: AWB generated, then **In Delivery** and **Delivered**. You need the courier integration. Odoo tracks only the transfers validated in the last 30 days."
+
+msgid "![Setările Vânzări cu opțiunea Etapă detaliată a comenzii bifată](images/urm_08_setare_etapa.png)"
+msgstr "![The Sales settings with the Detailed order stage option selected](images/urm_08_setare_etapa.png)"
+
+msgid "Setările Vânzări cu opțiunea Etapă detaliată a comenzii bifată"
+msgstr "The Sales settings with the Detailed order stage option selected"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Coloana **Este gata** este goală"
+msgstr "The **Is ready** column is empty"
+
+msgid "Citiți culoarea rândului sau folosiți filtrul **Este gata**. Coloana nu afișează valori."
+msgstr "Read the color of the row or use the **Is Ready** filter. The column does not show values."
+
+msgid "Coloana **Stare livrare** lipsește"
+msgstr "The **Delivery Status** column is missing"
+
+msgid "Afișați-o din selectorul de coloane."
+msgstr "Show it from the column selector."
+
+msgid "Stare **Nu a fost livrat**, dar marfa a plecat"
+msgstr "The status is **Not Delivered**, but the goods have left"
+
+msgid "Validați livrarea în **Inventar**."
+msgstr "Validate the delivery in **Inventory**."
+
+msgid "Comanda nu se găsește după e-mail"
+msgstr "The order is not found by email"
+
+msgid "Folosiți criteriul **Client**, care caută și e-mailul contactelor."
+msgstr "Use the **Customer** criterion, which also searches the email of the contacts."
+
+msgid "Căutarea arată de două ori criteriul **Telefon**"
+msgstr "The search shows the **Phone** criterion twice"
+
+msgid "Alegeți oricare. Ambele caută în telefonul clientului."
+msgstr "Choose either one. Both search in the phone of the customer."
+
+msgid "Clientul nu vede comanda în portal"
+msgstr "The customer does not see the order in the portal"
+
+msgid "Verificați clientul comenzii. Ofertele apar doar după trimitere."
+msgstr "Check the customer of the order. Quotations appear only after they are sent."
+
+msgid "Etapa nu s-a schimbat după activarea opțiunii"
+msgstr "The stage has not changed after you activated the option"
+
+msgid "Se recalculează la următoarea modificare a comenzii."
+msgstr "It is recalculated at the next change of the order."
+
+msgid "Produsele au fost returnate"
+msgstr "The products were returned"
+
+msgid "Etapa **Returnată** nu se setează automat."
+msgstr "The **Returned** stage is not set automatically."
+
