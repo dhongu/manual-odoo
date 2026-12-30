@@ -13,4 +13,6 @@ vanzari
 achizitii
 inventar
 casierie
+resurse-umane
+prezente
 ```
