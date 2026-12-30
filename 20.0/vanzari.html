@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/vanzari.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari.html"><link rel="index" title="Index" href="genindex.html"><link rel="search" title="Căutare" href="search.html"><link rel="next" title="Comandă de vânzare - livrare integrală" href="vanzari/comanda-de-vanzare-livrare-integrala.html"><link rel="prev" title="Manual Odoo 20" href="index.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/vanzari.html"><link rel="index" title="Index" href="genindex.html"><link rel="search" title="Căutare" href="search.html"><link rel="next" title="Formular de ofertă" href="vanzari/formular-de-oferta.html"><link rel="prev" title="Manual Odoo 20" href="index.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/vanzari.html">
         <link rel="prefetch" href="_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="_static/terrabit_logo_dark.svg" as="image">
@@ -218,10 +218,23 @@
 <div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
   <ul class="current">
 <li class="toctree-l1 current has-children current-page"><a class="current reference internal" href="#">Vânzări</a><input aria-label="Afișează sau ascunde capitolul Vânzări" checked="" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/formular-de-oferta.html">Formular de ofertă</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/configurare-liste-de-pret.html">Configurare liste de preț</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/comanda-de-vanzare-cu-reducere.html">Comandă de vânzare cu reducere</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzari/comanda-de-vanzare-livrare-integrala.html">Comandă de vânzare - livrare integrală</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzari/comanda-de-vanzare-livrare-cu-restanta.html">Comandă de vânzare - livrare cu restanță</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzari/comanda-de-vanzare-cu-factura-de-avans.html">Comandă de vânzare cu factură de avans</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/comanda-de-vanzare-servicii.html">Comandă de vânzare - servicii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/vanzare-de-produse-facute-la-comanda-mto.html">Vânzare de produse făcute la comandă (MTO)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzari/retur-produse-stocabile.html">Retur produse stocabile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/generare-awb-curieri.html">Generare AWB curieri</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/retururi-si-garantii/01-retururi-si-garantii-rma.html">Retururi și garanții (RMA)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/retururi-si-garantii/02-cererea-de-retur-din-portal.html">Cererea de retur din contul clientului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/retururi-si-garantii/03-aprobarea-si-trimiterea-coletului.html">Aprobarea cererii și trimiterea coletului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/retururi-si-garantii/04-receptia-si-verificarea.html">Recepția coletului și verificarea produselor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/retururi-si-garantii/05-rezolvarea-si-inchiderea.html">Rezolvarea și închiderea cererii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="vanzari/retururi-si-garantii/06-extensii-loturi-retragere-asistenta.html">Extensii: loturi, retragerea din contract și asistența</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzari/limita-de-credit/01-control-limita-de-credit.html">Control limită de credit pentru parteneri</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzari/limita-de-credit/02-setarile-verificarii.html">Setările verificării limitei de credit</a></li>
 <li class="toctree-l2"><a class="reference internal" href="vanzari/limita-de-credit/03-confirmarea-comenzilor-peste-limita.html">Confirmarea comenzilor peste limita de credit</a></li>
@@ -274,14 +287,42 @@
         <article role="main" id="furo-main-content">
           <section id="vanzari">
 <span id="vânzări"></span><h1>Vânzări<a class="headerlink" href="#vanzari" title="Link to this heading">¶</a></h1>
-<p>De la ofertă la factură: comenzi, livrări, avansuri, retururi și limita de credit a clienților.</p>
+<p>De la ofertă la factură: oferte, prețuri, comenzi, livrări prin curier, avansuri, retururi, garanții și limita de credit a clienților.</p>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">Oferte și prețuri</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/formular-de-oferta.html">Formular de ofertă</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/configurare-liste-de-pret.html">Configurare liste de preț</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/comanda-de-vanzare-cu-reducere.html">Comandă de vânzare cu reducere</a></li>
+</ul>
+</div>
 <div class="toctree-wrapper compound">
 <p class="caption" role="heading"><span class="caption-text">Comenzi, livrări și facturi</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="vanzari/comanda-de-vanzare-livrare-integrala.html">Comandă de vânzare - livrare integrală</a></li>
 <li class="toctree-l1"><a class="reference internal" href="vanzari/comanda-de-vanzare-livrare-cu-restanta.html">Comandă de vânzare - livrare cu restanță</a></li>
 <li class="toctree-l1"><a class="reference internal" href="vanzari/comanda-de-vanzare-cu-factura-de-avans.html">Comandă de vânzare cu factură de avans</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/comanda-de-vanzare-servicii.html">Comandă de vânzare - servicii</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/vanzare-de-produse-facute-la-comanda-mto.html">Vânzare de produse făcute la comandă (MTO)</a></li>
 <li class="toctree-l1"><a class="reference internal" href="vanzari/retur-produse-stocabile.html">Retur produse stocabile</a></li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">Livrarea prin curier</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/generare-awb-curieri.html">Generare AWB curieri</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
+</ul>
+</div>
+<div class="toctree-wrapper compound">
+<p class="caption" role="heading"><span class="caption-text">Retururi și garanții (RMA)</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/retururi-si-garantii/01-retururi-si-garantii-rma.html">Retururi și garanții (RMA)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/retururi-si-garantii/02-cererea-de-retur-din-portal.html">Cererea de retur din contul clientului</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/retururi-si-garantii/03-aprobarea-si-trimiterea-coletului.html">Aprobarea cererii și trimiterea coletului</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/retururi-si-garantii/04-receptia-si-verificarea.html">Recepția coletului și verificarea produselor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/retururi-si-garantii/05-rezolvarea-si-inchiderea.html">Rezolvarea și închiderea cererii</a></li>
+<li class="toctree-l1"><a class="reference internal" href="vanzari/retururi-si-garantii/06-extensii-loturi-retragere-asistenta.html">Extensii: loturi, retragerea din contract și asistența</a></li>
 </ul>
 </div>
 <div class="toctree-wrapper compound">
@@ -301,12 +342,12 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="vanzari/comanda-de-vanzare-livrare-integrala.html">
+          <a class="next-page" href="vanzari/formular-de-oferta.html">
               <div class="page-info">
                 <div class="context">
                   <span>Următorul</span>
                 </div>
-                <div class="title">Comandă de vânzare - livrare integrală</div>
+                <div class="title">Formular de ofertă</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
