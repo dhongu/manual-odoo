@@ -12,6 +12,7 @@ contacte
 vanzari
 achizitii
 inventar
+contabilitate
 casierie
 resurse-umane
 prezente
