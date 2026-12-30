@@ -11,5 +11,6 @@ procese-esentiale
 contacte
 vanzari
 achizitii
+inventar
 casierie
 ```
