@@ -16,4 +16,6 @@ contabilitate
 casierie
 resurse-umane
 prezente
+punct-de-vanzare
+cheltuieli
 ```
