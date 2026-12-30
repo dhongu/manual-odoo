@@ -1,0 +1,349 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Analiza vânzărilor și a facturilor"
+msgstr "Sales and invoice analysis"
+
+msgid "Acest articol arată cum răspundeți din rapoarte la întrebări despre vânzări și achiziții. Se adresează managerului de vânzări, agentului de vânzări și achizitorului."
+msgstr "This article shows how to answer questions about sales and purchases from reports. It is for the sales manager, the salesperson and the buyer."
+
+msgid "Odoo are două analize diferite:"
+msgstr "Odoo has two different analyses:"
+
+msgid "**Analiza vânzări** pornește de la comenzile de vânzare și de la oferte;"
+msgstr "**Sales Analysis** starts from sales orders and quotations;"
+
+msgid "**Analiza Facturilor** pornește de la facturi și de la notele de credit."
+msgstr "**Invoices Analysis** starts from invoices and credit notes."
+
+msgid "Raport"
+msgstr "Report"
+
+msgid "Unde îl deschideți"
+msgstr "Where you open it"
+
+msgid "Ce se adaugă față de Odoo standard"
+msgstr "What is added to standard Odoo"
+
+msgid "Pagina **Istoric**"
+msgstr "The **History** tab"
+
+msgid "Fișa produsului"
+msgstr "Product form"
+
+msgid "Pagina întreagă: cantități facturate pe ani"
+msgstr "The whole tab: invoiced quantities by year"
+
+msgid "**Analiza Facturilor** pe un produs"
+msgstr "**Invoices Analysis** for one product"
+
+msgid "Butonul **Facturat** de pe fișa produsului"
+msgstr "The **Invoiced** button on the product form"
+
+msgid "Butonul, care deschide analiza deja filtrată"
+msgstr "The button, which opens the analysis already filtered"
+
+msgid "**Analiza Facturilor**"
+msgstr "**Invoices Analysis**"
+
+msgid "**Facturare → Raportare → Management → Analize facturi**"
+msgstr "**Invoicing → Reporting → Management → Invoice Analysis**"
+
+msgid "Grupările **Județ** și **Produs** și câmpul **Furnizor implicit**"
+msgstr "The **Region** and **Product** groupings and the **Default Supplier** field"
+
+msgid "**Analiza vânzări**"
+msgstr "**Sales Analysis**"
+
+msgid "**Vânzări → Raportare → Vânzări**"
+msgstr "**Sales → Reporting → Sales**"
+
+msgid "Câmpul **E-mail partener**"
+msgstr "The **Partner Email** field"
+
+msgid "Indicatorii (cantități și valori) sunt cei standard din Odoo. Dacă aveți aplicația de contabilitate completă, meniul **Facturare** se numește **Contabilitate**."
+msgstr "The measures (quantities and amounts) are the standard Odoo measures. If you have the full accounting app, the **Invoicing** menu is named **Accounting**."
+
+msgid "**Atenție:** **Marjă** și **Valoare stocuri** folosesc costul actual al produsului, nu costul de la data facturii. Nu le folosiți ca rezultat contabil."
+msgstr "**Warning:** **Margin** and **Inventory Value** use the current cost of the product, not the cost on the invoice date. Do not use them as an accounting result."
+
+msgid "Analiza nu se compară direct cu balanța. Ea nu cuprinde veniturile înregistrate fără factură și notele manuale, dar cuprinde facturile de avans."
+msgstr "You cannot compare the analysis directly with the trial balance. It does not include income recorded without an invoice and manual entries, but it includes down payment invoices."
+
+msgid "Analiza și pagina **Istoric** nu înlocuiesc jurnalele de TVA și nu sunt bază pentru declarații."
+msgstr "The analysis and the **History** tab do not replace the VAT journals and are not a basis for tax returns."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Faceți aceste setări o singură dată:"
+msgstr "Do these settings only once:"
+
+msgid "Completați județul pe fișa firmei client, nu doar pe adresele ei de livrare."
+msgstr "Fill in the county on the form of the customer company, not only on its delivery addresses."
+
+msgid "Completați furnizorii pe fiecare produs, în pagina **Achiziții**."
+msgstr "Fill in the vendors on each product, on the **Purchase** tab."
+
+msgid "Completați câmpul **E-mail** pe fișele clienților."
+msgstr "Fill in the **Email** field on the customer forms."
+
+msgid "Acordați rolul **Administrator** în **Vânzări** doar utilizatorilor care pot vedea e-mailurile clienților."
+msgstr "Give the **Administrator** role in **Sales** only to users who are allowed to see customer email addresses."
+
+msgid "Pentru meniul **Analize facturi**, utilizatorul are nevoie de acces la facturare."
+msgstr "For the **Invoice Analysis** menu, the user needs access to invoicing."
+
+msgid "Pentru butonul **Facturat**, utilizatorul are nevoie de drepturi de vânzări sau de facturare."
+msgstr "For the **Invoiced** button, the user needs sales or invoicing rights."
+
+msgid "Odoo reface istoricul produselor o dată pe zi. Dacă doriți istoricul imediat după instalare, administratorul îl construiește manual:"
+msgstr "Odoo rebuilds the product history once a day. If you want the history immediately after installation, the administrator builds it manually:"
+
+msgid "Activați modul dezvoltator."
+msgstr "Activate the developer mode."
+
+msgid "Deschideți **Setări → Tehnic → Automatizare → Acțiuni planificate**."
+msgstr "Open **Settings → Technical → Automation → Scheduled Actions**."
+
+msgid "Deschideți **Actualizare istoric facturat pe produs, pe ani** și apăsați **Rulează manual**."
+msgstr "Open **Update Product Invoice History by Year** and click **Run Manually**."
+
+msgid "![Acțiunea planificată Actualizare istoric facturat pe produs, pe ani: se execută la 1 zi, este activă și are butonul Rulează manual](images/avf_05_actiune_programata.png)"
+msgstr "![The Update Product Invoice History by Year scheduled action: it runs every 1 day, is active and has the Run Manually button](images/avf_05_actiune_programata.png)"
+
+msgid "Acțiunea planificată Actualizare istoric facturat pe produs, pe ani: se execută la 1 zi, este activă și are butonul Rulează manual"
+msgstr "The Update Product Invoice History by Year scheduled action: it runs every 1 day, is active and has the Run Manually button"
+
+msgid "1. Cât am cumpărat și cât am vândut dintr-un produs, pe ani?"
+msgstr "1\\. How much of a product did we buy and sell, by year?"
+
+msgid "Deschideți fișa produsului din **Vânzări**, **Achiziții** sau **Inventar**."
+msgstr "Open the product form from **Sales**, **Purchase** or **Inventory**."
+
+msgid "Deschideți pagina **Istoric**."
+msgstr "Open the **History** tab."
+
+msgid "Tabelul are câte un rând pe an, cu anul cel mai recent sus:"
+msgstr "The table has one row per year, with the most recent year at the top:"
+
+msgid "**Cantitate intrare**: cantitatea de pe facturile furnizorilor, minus notele de credit ale furnizorilor;"
+msgstr "**Qty In**: the quantity on vendor bills, minus vendor credit notes;"
+
+msgid "**Cantitate ieșire**: cantitatea de pe facturile către clienți, minus notele de credit către clienți."
+msgstr "**Qty Out**: the quantity on customer invoices, minus customer credit notes."
+
+msgid "Cantitățile sunt în unitatea de măsură a produsului și includ toate variantele. Facturile în ciornă sau anulate nu intră. Rândurile nu se pot modifica."
+msgstr "The quantities are in the unit of measure of the product and include all variants. Draft and cancelled invoices are not included. You cannot change the rows."
+
+msgid "Dacă tocmai ați validat facturi, apăsați **Reîmprospătare** sub tabel."
+msgstr "If you have just validated invoices, click **Refresh** under the table."
+
+msgid "![Fișa unui produs, pagina Istoric: anii 2026, 2025 și 2024 cu Cantitate intrare și Cantitate ieșire, butonul Facturat sus și butonul Reîmprospătare sub tabel](images/avf_01_produs_istoric.png)"
+msgstr "![Product form, History tab: the years 2026, 2025 and 2024 with Qty In and Qty Out, the Invoiced button at the top and the Refresh button under the table](images/avf_01_produs_istoric.png)"
+
+msgid "Fișa unui produs, pagina Istoric: anii 2026, 2025 și 2024 cu Cantitate intrare și Cantitate ieșire, butonul Facturat sus și butonul Reîmprospătare sub tabel"
+msgstr "Product form, History tab: the years 2026, 2025 and 2024 with Qty In and Qty Out, the Invoiced button at the top and the Refresh button under the table"
+
+msgid "Acestea sunt cantități facturate, nu cantități de stoc. Ele pot diferi de recepții și de livrări. Pentru stoc, folosiți rapoartele din **Inventar**."
+msgstr "These are invoiced quantities, not stock quantities. They can differ from receipts and deliveries. For stock, use the reports in **Inventory**."
+
+msgid "**Atenție:** o notă de credit doar pentru preț, cu cantitate pe linia produsului, scade și cantitatea din istoric."
+msgstr "**Warning:** a credit note only for the price, with a quantity on the product line, also decreases the quantity in the history."
+
+msgid "2. Ce cantitate și ce valoare am facturat dintr-un produs, pe ani?"
+msgstr "2\\. What quantity and what amount of a product did we invoice, by year?"
+
+msgid "Pe fișa produsului, apăsați butonul **Facturat**."
+msgstr "On the product form, click the **Invoiced** button."
+
+msgid "Selectați vizualizarea pivot, din dreapta sus."
+msgstr "Select the pivot view, at the top right."
+
+msgid "Odoo deschide **Analiza Facturilor** cu filtrul **Facturat**, adică doar documentele validate. Raportul cuprinde facturile și notele de credit către clienți, grupate pe ani."
+msgstr "Odoo opens **Invoices Analysis** with the **Invoiced** filter, which means only validated documents. The report includes customer invoices and credit notes, grouped by year."
+
+msgid "Un agent care vede în Vânzări doar documentele proprii vede aici doar o parte din facturi. Totalurile lui nu sunt totalurile firmei."
+msgstr "A salesperson who sees only their own documents in Sales sees only a part of the invoices here. Their totals are not the company totals."
+
+msgid "Citiți **Cantitatea produsului** și **Valoare fără taxe** pe rândul anului."
+msgstr "Read **Product Quantity** and **Untaxed Amount** on the row of the year."
+
+msgid "Folosiți ultimele două coloane pentru totalul net, după notele de credit."
+msgstr "Use the last two columns for the net total, after credit notes."
+
+msgid "![Analiza Facturilor deschisă din produs: anii pe rânduri, coloanele Factură client și Notă credit client, cu cantitatea și valoarea fără taxe](images/avf_02_analiza_produs.png)"
+msgstr "![Invoices Analysis opened from the product: the years in rows, the Customer Invoice and Customer Credit Note columns, with the quantity and the untaxed amount](images/avf_02_analiza_produs.png)"
+
+msgid "Analiza Facturilor deschisă din produs: anii pe rânduri, coloanele Factură client și Notă credit client, cu cantitatea și valoarea fără taxe"
+msgstr "Invoices Analysis opened from the product: the years in rows, the Customer Invoice and Customer Credit Note columns, with the quantity and the untaxed amount"
+
+msgid "Pentru o variantă, butonul **Facturat** de pe fișa variantei arată doar facturile ei. Pentru achiziții, folosiți pagina **Istoric** sau filtrul **Furnizori** din analiza facturilor."
+msgstr "For a variant, the **Invoiced** button on the variant form shows only its invoices. For purchases, use the **History** tab or the **Vendors** filter in the invoice analysis."
+
+msgid "3. Cât vindem în fiecare județ?"
+msgstr "3\\. How much do we sell in each county?"
+
+msgid "Deschideți **Facturare → Raportare → Management → Analize facturi**."
+msgstr "Open **Invoicing → Reporting → Management → Invoice Analysis**."
+
+msgid "Selectați vizualizarea pivot."
+msgstr "Select the pivot view."
+
+msgid "Raportul se deschide cu filtrele **Facturat** și **Clienți** și este grupat pe luni."
+msgstr "The report opens with the **Invoiced** and **Customers** filters and is grouped by month."
+
+msgid "În bara de căutare, ștergeți doar gruparea pe luni."
+msgstr "In the search bar, remove only the grouping by month."
+
+msgid "La **Grupează după**, selectați **Județ**."
+msgstr "Under **Group By**, select **Region**."
+
+msgid "**Atenție:** dacă ștergeți filtrul **Clienți**, apar și facturile furnizorilor, cu minus."
+msgstr "**Warning:** if you remove the **Customers** filter, vendor bills also appear, with a minus sign."
+
+msgid "![Analiza Facturilor cu filtrele Facturat și Clienți, grupată după Județ: trei județe pe rânduri și categoriile de produse pe coloane](images/avf_03_analiza_judet.png)"
+msgstr "![Invoices Analysis with the Invoiced and Customers filters, grouped by Region: three counties in rows and the product categories in columns](images/avf_03_analiza_judet.png)"
+
+msgid "Analiza Facturilor cu filtrele Facturat și Clienți, grupată după Județ: trei județe pe rânduri și categoriile de produse pe coloane"
+msgstr "Invoices Analysis with the Invoiced and Customers filters, grouped by Region: three counties in rows and the product categories in columns"
+
+msgid "Județul este cel de pe fișa firmei client, așa cum este completată astăzi. Dacă modificați adresa, se schimbă și repartiția facturilor vechi."
+msgstr "The county is the one on the form of the customer company, as it is filled in today. If you change the address, the distribution of old invoices also changes."
+
+msgid "Cu gruparea **Produs** vedeți vânzările pe produse, în același raport."
+msgstr "With the **Product** grouping, you see the sales by product, in the same report."
+
+msgid "4. Cât vindem din marfa fiecărui furnizor?"
+msgstr "4\\. How much do we sell of the goods of each vendor?"
+
+msgid "În același raport, păstrați filtrele **Facturat** și **Clienți**."
+msgstr "In the same report, keep the **Invoiced** and **Customers** filters."
+
+msgid "Ștergeți gruparea **Județ**."
+msgstr "Remove the **Region** grouping."
+
+msgid "La **Grupează după**, deschideți **Grup personalizat** și selectați **Furnizor implicit**."
+msgstr "Under **Group By**, open **Custom Group** and select **Default Supplier**."
+
+msgid "![Analiza Facturilor grupată după Furnizor implicit: doi furnizori pe rânduri, cu valoarea fără taxe](images/avf_04_analiza_furnizor.png)"
+msgstr "![Invoices Analysis grouped by Default Supplier: two vendors in rows, with the untaxed amount](images/avf_04_analiza_furnizor.png)"
+
+msgid "Analiza Facturilor grupată după Furnizor implicit: doi furnizori pe rânduri, cu valoarea fără taxe"
+msgstr "Invoices Analysis grouped by Default Supplier: two vendors in rows, with the untaxed amount"
+
+msgid "**Furnizor implicit** este un furnizor trecut pe produs, nu furnizorul de la care ați cumpărat efectiv marfa. Dacă produsul are mai mulți furnizori, Odoo îl ia pe cel al cărui contact a fost creat primul."
+msgstr "**Default Supplier** is a vendor entered on the product, not the vendor from which you actually bought the goods. If the product has more than one vendor, Odoo takes the one whose contact was created first."
+
+msgid "5. Ce e-mailuri au clienții cu comenzi și cât au comandat?"
+msgstr "5\\. What email addresses do the customers with orders have, and how much did they order?"
+
+msgid "Acest pas cere rolul **Administrator** în **Vânzări**."
+msgstr "This step requires the **Administrator** role in **Sales**."
+
+msgid "Deschideți **Vânzări → Raportare → Vânzări** și selectați vizualizarea pivot."
+msgstr "Open **Sales → Reporting → Sales** and select the pivot view."
+
+msgid "Deschideți meniul barei de căutare, din săgeata din dreapta ei."
+msgstr "Open the search bar menu, with the arrow on the right side of the bar."
+
+msgid "La **Grupează după**, deschideți **Grup personalizat** și selectați **E-mail partener**."
+msgstr "Under **Group By**, open **Custom Group** and select **Partner Email**."
+
+msgid "Raportul pornește cu filtrele **Comenzi de vânzare** și **Data comenzii: Ultimele 365 de zile**. Fiecare rând este o adresă de e-mail, cu totalurile comenzilor ei."
+msgstr "The report starts with the **Sales Orders** and **Order Date: Last 365 Days** filters. Each row is an email address, with the totals of its orders."
+
+msgid "![Analiza vânzări în vizualizarea pivot, grupată după E-mail partener: câte un rând pentru fiecare adresă, cu cantitatea comandată](images/avf_02_grupare_email.png)"
+msgstr "![Sales Analysis in the pivot view, grouped by Partner Email: one row for each address, with the ordered quantity](images/avf_02_grupare_email.png)"
+
+msgid "Analiza vânzări în vizualizarea pivot, grupată după E-mail partener: câte un rând pentru fiecare adresă, cu cantitatea comandată"
+msgstr "Sales Analysis in the pivot view, grouped by Partner Email: one row for each address, with the ordered quantity"
+
+msgid "Pentru o anumită adresă, selectați **Filtru personalizat...** și câmpul **E-mail partener**."
+msgstr "For a specific address, select **Custom Filter...** and the **Partner Email** field."
+
+msgid "Raportul arată e-mailul de astăzi de pe fișa clientului comenzii, și pentru comenzile vechi. E-mailul este o dată personală, deci folosiți-l doar conform regulilor companiei. Înainte de a-l folosi în marketing, confirmați temeiul cu responsabilul cu protecția datelor."
+msgstr "The report shows the email address that is on the form of the order customer today, also for old orders. The email address is personal data, so use it only according to the company rules. Before you use it in marketing, confirm the legal basis with the data protection officer."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Pagina **Istoric** este goală"
+msgstr "The **History** tab is empty"
+
+msgid "Verificați că produsul are facturi validate. Apoi apăsați **Reîmprospătare**."
+msgstr "Make sure that the product has validated invoices. Then click **Refresh**."
+
+msgid "O factură validată azi lipsește din **Istoric**"
+msgstr "An invoice validated today is missing from **History**"
+
+msgid "Apăsați **Reîmprospătare** pe produs."
+msgstr "Click **Refresh** on the product."
+
+msgid "Anul din **Istoric** diferă de anul din analiză"
+msgstr "The year in **History** differs from the year in the analysis"
+
+msgid "**Istoric** folosește data contabilă, iar analiza folosește data facturii."
+msgstr "**History** uses the accounting date, and the analysis uses the invoice date."
+
+msgid "Butonul **Facturat** dă o eroare de acces"
+msgstr "The **Invoiced** button gives an access error"
+
+msgid "Cereți drepturi de vânzări sau de facturare."
+msgstr "Ask for sales or invoicing rights."
+
+msgid "Aveți mai multe companii"
+msgstr "You have more than one company"
+
+msgid "**Istoric** adună toate companiile. Analiza arată doar companiile selectate."
+msgstr "**History** adds up all companies. The analysis shows only the selected companies."
+
+msgid "Vânzările apar pe județul **Fără**"
+msgstr "Sales appear under the county **None**"
+
+msgid "Completați județul pe fișa firmei client."
+msgstr "Fill in the county on the form of the customer company."
+
+msgid "Produse pe furnizorul **Fără**"
+msgstr "Products under the vendor **None**"
+
+msgid "Completați furnizorul pe produs, în pagina **Achiziții**."
+msgstr "Fill in the vendor on the product, on the **Purchase** tab."
+
+msgid "Un rând fără e-mail în analiza vânzărilor"
+msgstr "A row without an email address in the sales analysis"
+
+msgid "Completați **E-mail** pe fișa clientului."
+msgstr "Fill in **Email** on the customer form."
+
+msgid "Nu găsiți **E-mail partener** sau meniul **Raportare** din **Vânzări**"
+msgstr "You cannot find **Partner Email** or the **Reporting** menu in **Sales**"
+
+msgid "Verificați rolul: ambele cer **Administrator** în **Vânzări**."
+msgstr "Check the role: both require **Administrator** in **Sales**."
+
+msgid "Vreți comenzile pe județe, nu facturile"
+msgstr "You want the orders by county, not the invoices"
+
+msgid "În **Analiza vânzări**, grupați după **Statul clientului**, din **Grup personalizat**."
+msgstr "In **Sales Analysis**, group by **Customer State**, from **Custom Group**."
+

@@ -1,0 +1,223 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Facturarea produselor stocabile din comenzi"
+msgstr "Invoicing storable products from orders"
+
+msgid "În Odoo, cantitatea din stoc scade la livrare și crește la recepție, nu la factură. O factură cu marfă, emisă fără comandă, nu este legată de nicio mișcare de stoc."
+msgstr "In Odoo, the stock quantity decreases at delivery and increases at receipt, not at invoice. An invoice for goods that is issued without an order is not linked to any stock move."
+
+msgid "Puteți cere ca marfa să fie facturată doar din comenzi. Atunci Odoo nu confirmă o factură cu marfă care nu vine dintr-o comandă. Articolul este pentru cei care emit și înregistrează facturi și pentru administrator."
+msgstr "You can require that goods are invoiced only from orders. Then Odoo does not confirm an invoice for goods that does not come from an order. This article is for the people who issue and record invoices, and for the administrator."
+
+msgid "Fluxul rămâne: comandă, livrare sau recepție, factură."
+msgstr "The flow stays the same: order, delivery or receipt, invoice."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Controlul privește doar produsele de tip **Bunuri** cu opțiunea **Urmărește stocul** bifată. Serviciile și celelalte bunuri nu sunt verificate."
+msgstr "The check applies only to products of type **Goods** with the **Track Inventory** option selected. Services and other goods are not checked."
+
+msgid "Hotărâți ce facturi trec prin comenzi: cele de client, cele de furnizor sau ambele."
+msgstr "Decide which invoices must go through orders: customer invoices, vendor bills or both."
+
+msgid "Pe produsele vândute, setați **Politică de facturare** pe **Cantități livrate**, în pagina **Informații generale**."
+msgstr "On the products that you sell, set **Invoicing Policy** to **Delivered quantities**, on the **General Information** tab."
+
+msgid "Pe produsele cumpărate, setați **Politică control** pe **Pe cantitățile primite**, în pagina **Achiziții**. Câmpul este vizibil pentru administratorul de achiziții."
+msgstr "On the products that you buy, set **Control Policy** to **On received quantities**, on the **Purchase** tab. The field is visible to the purchase administrator."
+
+msgid "Fără aceste două setări, puteți confirma factura din comandă înainte de livrare sau de recepție."
+msgstr "Without these two settings, you can confirm the invoice from the order before the delivery or the receipt."
+
+msgid "Opțiunile de mai jos le activează un administrator. Ele se salvează separat pentru fiecare companie. Dacă lucrați cu mai multe companii, alegeți întâi compania."
+msgstr "An administrator enables the options below. They are saved separately for each company. If you work with more than one company, select the company first."
+
+msgid "1. Activați controlul pentru facturile de client"
+msgstr "1\\. Enable the check for customer invoices"
+
+msgid "Deschideți aplicația **Contabilitate** (sau **Facturare**), apoi **Configurare → Setări**."
+msgstr "Open the **Accounting** app (or **Invoicing**), then **Configuration → Settings**."
+
+msgid "În secțiunea **Facturi clienți**, bifați **Facturi clienți pentru produse stocabile doar din comenzi de vânzare**."
+msgstr "In the **Customer Invoices** section, select **Customer invoices for storable products only from sale orders**."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Setările de facturare, cu opțiunea pentru facturile de client bifată](images/fdc_01_setare_facturi_clienti.png)"
+msgstr "![Invoicing settings, with the option for customer invoices selected](images/fdc_01_setare_facturi_clienti.png)"
+
+msgid "Setările de facturare, cu opțiunea pentru facturile de client bifată"
+msgstr "Invoicing settings, with the option for customer invoices selected"
+
+msgid "2. Activați controlul pentru facturile de furnizor"
+msgstr "2\\. Enable the check for vendor bills"
+
+msgid "Activați această opțiune doar dacă toate cumpărările de marfă trec prin comenzi de achiziție."
+msgstr "Enable this option only if all purchases of goods go through purchase orders."
+
+msgid "În aceeași pagină, în secțiunea **Facturi furnizor**, bifați **Facturi furnizori pentru produse stocabile doar din comenzi de achiziție**."
+msgstr "On the same page, in the **Vendor Bills** section, select **Vendor bills for storable products only from purchase orders**."
+
+msgid "![Setările de facturare, cu opțiunea pentru facturile de furnizor bifată](images/fdc_02_setare_facturi_furnizori.png)"
+msgstr "![Invoicing settings, with the option for vendor bills selected](images/fdc_02_setare_facturi_furnizori.png)"
+
+msgid "Setările de facturare, cu opțiunea pentru facturile de furnizor bifată"
+msgstr "Invoicing settings, with the option for vendor bills selected"
+
+msgid "3. Vindeți marfa prin comandă"
+msgstr "3\\. Sell the goods through an order"
+
+msgid "Creați comanda în aplicația **Vânzări** și apăsați **Confirmă**."
+msgstr "Create the order in the **Sales** app and click **Confirm**."
+
+msgid "Deschideți livrarea din comandă și validați-o."
+msgstr "Open the delivery from the order and validate it."
+
+msgid "Reveniți în comandă și apăsați **Crează factura**."
+msgstr "Go back to the order and click **Create Invoice**."
+
+msgid "Confirmați factura cu **Confirmă**."
+msgstr "Confirm the invoice with **Confirm**."
+
+msgid "Factura se confirmă, deoarece liniile ei vin din comandă. Pașii în detaliu sunt în articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "The invoice is confirmed, because its lines come from the order. For the detailed steps, see the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "4. Cumpărați marfa prin comandă"
+msgstr "4\\. Buy the goods through an order"
+
+msgid "Creați comanda în aplicația **Achiziții** și apăsați **Confirmă comanda**."
+msgstr "Create the order in the **Purchase** app and click **Confirm Order**."
+
+msgid "Deschideți recepția din comandă și validați-o."
+msgstr "Open the receipt from the order and validate it."
+
+msgid "Reveniți în comandă și apăsați **Creați facturi**."
+msgstr "Go back to the order and click **Create Bills**."
+
+msgid "Completați data facturii și apăsați **Confirmă**."
+msgstr "Fill in the bill date and click **Confirm**."
+
+msgid "Dacă ați început direct factura de furnizor, alegeți comanda în câmpul **Completare automată**."
+msgstr "If you started directly with the vendor bill, select the order in the **Auto-Complete** field."
+
+msgid "5. Ce se întâmplă cu o factură fără comandă"
+msgstr "5\\. What happens to an invoice without an order"
+
+msgid "Creați o factură în **Clienți → Facturi**, fără comandă, cu un produs stocabil. La apăsarea butonului **Confirmă**, apare fereastra **Operație invalidă**. Mesajul enumeră produsele fără comandă, iar factura rămâne în ciornă."
+msgstr "Create an invoice in **Customers → Invoices**, without an order, with a storable product. When you click **Confirm**, the **Invalid Operation** window appears. The message lists the products without an order, and the invoice stays in draft."
+
+msgid "![Factură de client fără comandă de vânzare, oprită cu mesajul Operație invalidă](images/fdc_03_factura_client_fara_comanda.png)"
+msgstr "![Customer invoice without a sale order, stopped with the Invalid Operation message](images/fdc_03_factura_client_fara_comanda.png)"
+
+msgid "Factură de client fără comandă de vânzare, oprită cu mesajul Operație invalidă"
+msgstr "Customer invoice without a sale order, stopped with the Invalid Operation message"
+
+msgid "În **Furnizori → Facturi**, factura fără comandă de achiziție este oprită la fel."
+msgstr "In **Vendors → Bills**, a bill without a purchase order is stopped in the same way."
+
+msgid "![Factură de furnizor fără comandă de achiziție, oprită cu mesajul Operație invalidă](images/fdc_04_factura_furnizor_fara_comanda.png)"
+msgstr "![Vendor bill without a purchase order, stopped with the Invalid Operation message](images/fdc_04_factura_furnizor_fara_comanda.png)"
+
+msgid "Factură de furnizor fără comandă de achiziție, oprită cu mesajul Operație invalidă"
+msgstr "Vendor bill without a purchase order, stopped with the Invalid Operation message"
+
+msgid "Pentru a continua, creați comanda, livrați sau recepționați marfa și facturați din comandă. Dacă linia a fost adăugată din greșeală, ștergeți-o."
+msgstr "To continue, create the order, deliver or receive the goods and invoice from the order. If the line was added by mistake, delete it."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce se întâmplă și ce faceți"
+msgstr "What happens and what to do"
+
+msgid "Mesajul „produsele stocabile se pot factura doar dintr-o comandă de vânzare”"
+msgstr "The message “storable products can be invoiced only from a sale order”"
+
+msgid "Factura, nota de credit sau bonul are o linie cu marfă fără comandă de vânzare. Facturați din comandă."
+msgstr "The invoice, credit note or receipt has a line with goods without a sale order. Invoice from the order."
+
+msgid "Mesajul „produsele stocabile se pot factura doar dintr-o comandă de achiziție”"
+msgstr "The message “storable products can be billed only from a purchase order”"
+
+msgid "Factura, rambursarea sau bonul de furnizor are o linie fără comandă de achiziție. Completați din comandă."
+msgstr "The vendor bill, refund or receipt has a line without a purchase order. Fill it in from the order."
+
+msgid "Adăugați manual o linie cu marfă pe o factură din comandă"
+msgstr "You manually add a line with goods to an invoice from an order"
+
+msgid "Linia nouă oprește confirmarea. Adăugați produsul în comandă sau ștergeți linia."
+msgstr "The new line stops the confirmation. Add the product to the order or delete the line."
+
+msgid "Duplicați o factură făcută din comandă"
+msgstr "You duplicate an invoice made from an order"
+
+msgid "Copia nu păstrează legătura cu comanda și nu se confirmă."
+msgstr "The copy does not keep the link to the order and is not confirmed."
+
+msgid "Stornați o factură făcută din comandă"
+msgstr "You reverse an invoice made from an order"
+
+msgid "Folosiți butonul **Notă credit** de pe factură. Legătura cu comanda se păstrează."
+msgstr "Use the **Credit Note** button on the invoice. The link to the order is kept."
+
+msgid "Stornați o factură veche, emisă fără comandă"
+msgstr "You reverse an old invoice that was issued without an order"
+
+msgid "Nota de credit este oprită. Cereți administratorului să debifeze temporar opțiunea, apoi să o bifeze la loc."
+msgstr "The credit note is stopped. Ask the administrator to clear the option temporarily, then to select it again."
+
+msgid "Confirmați din listă, cu **Acțiuni → Confirmă înregistrările**"
+msgstr "You confirm from the list, with **Actions → Confirm Entries**"
+
+msgid "Controlul se aplică la fel."
+msgstr "The check applies in the same way."
+
+msgid "Factura are **Postare automată**"
+msgstr "The invoice has **Auto-post**"
+
+msgid "La data programată, factura oprită rămâne în ciornă. Motivul apare în istoricul ei, iar **Postare automată** trece pe **Nu**."
+msgstr "On the scheduled date, the stopped invoice stays in draft. The reason appears in its history, and **Auto-post** changes to **No**."
+
+msgid "Factura vine din punctul de vânzare"
+msgstr "The invoice comes from the point of sale"
+
+msgid "Nu este verificată, deoarece marfa iese prin casa de marcat."
+msgstr "It is not checked, because the goods leave through the cash register."
+
+msgid "Decont de cheltuieli cu un produs"
+msgstr "Expense report with a product"
+
+msgid "Pentru cheltuieli, folosiți un serviciu sau un bun fără **Urmărește stocul**. Altfel, după aprobare, chitanța de achiziție a decontului nu se confirmă. Marfa cumpărată pentru stoc se înregistrează prin comandă de achiziție și recepție."
+msgstr "For expenses, use a service or goods without **Track Inventory**. Otherwise, after approval, the purchase receipt of the expense report is not confirmed. Record goods bought for stock through a purchase order and a receipt."
+
+msgid "Opțiunea este bifată, dar factura trece"
+msgstr "The option is selected, but the invoice passes"
+
+msgid "Verificați compania facturii și opțiunea **Urmărește stocul** de pe produs."
+msgstr "Check the company of the invoice and the **Track Inventory** option on the product."
+
+msgid "Folosiți și [Vânzare directă cu livrare din factură](livrare-din-factura.md)"
+msgstr "You also use [Direct sale with delivery from the invoice](livrare-din-factura.md)"
+
+msgid "Nu folosiți cele două împreună: controlul oprește factura fără comandă înainte de livrare."
+msgstr "Do not use the two together: the check stops the invoice without an order before the delivery."
+
