@@ -7,6 +7,11 @@ E-Factura și declarațiile de TVA.
 :caption: E-Factura și SPV
 
 contabilitate/e-factura-clienti
+contabilitate/e-factura-clienti-corectare-si-trimitere-automata
+contabilitate/mesaje-spv
+contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv
+contabilitate/facturi-furnizori-spv-comanda-de-achizitie
+contabilitate/importul-facturii-pe-comanda-de-achizitie
 ```
 
 ```{toctree}
