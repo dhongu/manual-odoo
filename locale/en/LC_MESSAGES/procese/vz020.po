@@ -1,0 +1,295 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "VZ020 – Vânzare de produse făcute la comandă (MTO)"
+msgstr "VZ020 – Selling made-to-order products (MTO)"
+
+msgid "Firma cumpără sau fabrică produsul abia după comanda clientului. Odoo creează automat cererea către furnizor sau comanda de producție."
+msgstr "The company purchases or manufactures the product only after the customer's order. Odoo automatically creates the request to the vendor or the manufacturing order."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Clientul comandă un produs care nu se ține în stoc."
+msgstr "The customer orders a product that is not kept in stock."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Produsul este livrat clientului și facturat."
+msgstr "The product is delivered to the customer and invoiced."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare comandă pentru astfel de produse."
+msgstr "At each order for such products."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Comanda clientului](../vanzari/vanzare-de-produse-facute-la-comanda-mto.md#3-confirmați-comanda)**"
+msgstr "**[Customer order](../vanzari/vanzare-de-produse-facute-la-comanda-mto.md#3-confirmați-comanda)**"
+
+msgid "*Vânzător*"
+msgstr "*Salesperson*"
+
+msgid "Confirmați comanda. Odoo creează livrarea și cererea către furnizor."
+msgstr "Confirm the order. Odoo creates the delivery and the request to the vendor."
+
+msgid "Rezultă: Comandă de vânzare"
+msgstr "Result: Sales order"
+
+msgid "**[Comanda la furnizor](../vanzari/vanzare-de-produse-facute-la-comanda-mto.md#4-confirmați-achiziția)**"
+msgstr "**[Order to the vendor](../vanzari/vanzare-de-produse-facute-la-comanda-mto.md#4-confirmați-achiziția)**"
+
+msgid "*Achizitor*"
+msgstr "*Buyer*"
+
+msgid "Verificați furnizorul, prețul și data, apoi confirmați."
+msgstr "Check the vendor, the price and the date, then confirm."
+
+msgid "Rezultă: Comandă de achiziție"
+msgstr "Result: Purchase order"
+
+msgid "**[Recepția mărfii](../vanzari/vanzare-de-produse-facute-la-comanda-mto.md#5-recepționați-marfa)**"
+msgstr "**[Goods receipt](../vanzari/vanzare-de-produse-facute-la-comanda-mto.md#5-recepționați-marfa)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Validați recepția. Marfa se rezervă pentru client."
+msgstr "Validate the receipt. The goods are reserved for the customer."
+
+msgid "Rezultă: Recepție efectuată"
+msgstr "Result: Receipt done"
+
+msgid "**[Livrarea la client](../vanzari/vanzare-de-produse-facute-la-comanda-mto.md#6-livrați-către-client)**"
+msgstr "**[Delivery to the customer](../vanzari/vanzare-de-produse-facute-la-comanda-mto.md#6-livrați-către-client)**"
+
+msgid "Verificați cantitățile și validați livrarea."
+msgstr "Check the quantities and validate the delivery."
+
+msgid "Rezultă: Livrare efectuată"
+msgstr "Result: Delivery done"
+
+msgid "**[Factura](../vanzari/vanzare-de-produse-facute-la-comanda-mto.md#7-creați-și-confirmați-factura)**"
+msgstr "**[Invoice](../vanzari/vanzare-de-produse-facute-la-comanda-mto.md#7-creați-și-confirmați-factura)**"
+
+msgid "*Facturare*"
+msgstr "*Invoicing*"
+
+msgid "Creați factura din comanda de vânzare și confirmați-o."
+msgstr "Create the invoice from the sales order and confirm it."
+
+msgid "Rezultă: Factură postată"
+msgstr "Result: Posted bill"
+
+msgid "**[Transmiterea în e-Factura](../contabilitate/e-factura-clienti.md)**"
+msgstr "**[Sending to e-Factura](../contabilitate/e-factura-clienti.md)**"
+
+msgid "Trimiteți factura și urmăriți răspunsul ANAF."
+msgstr "Send the invoice and follow the ANAF response."
+
+msgid "Rezultă: Factură validată de ANAF"
+msgstr "Result: Invoice validated by ANAF"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Vânzător"
+msgstr "Salesperson"
+
+msgid "Confirmă comanda și termenul de livrare."
+msgstr "Confirms the order and the delivery date."
+
+msgid "Achizitor"
+msgstr "Buyer"
+
+msgid "Verifică și confirmă comanda la furnizor."
+msgstr "Checks and confirms the order to the vendor."
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Primește marfa și o livrează clientului."
+msgstr "Receives the goods and delivers them to the customer."
+
+msgid "Facturare"
+msgstr "Invoicing"
+
+msgid "Facturează clientul."
+msgstr "Invoices the customer."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Ruta de reaprovizionare la comandă este activată de administrator."
+msgstr "The replenish on order route is enabled by the administrator."
+
+msgid "Ruta este pusă pe produs sau pe linia comenzii. Vedeți [Aprovizionare la comandă (MTO)](../achizitii/aprovizionare-la-comanda-mto.md#1-alegeți-unde-puneți-ruta)."
+msgstr "The route is set on the product or on the order line. See [Make to order (MTO)](../achizitii/aprovizionare-la-comanda-mto.md#1-alegeți-unde-puneți-ruta)."
+
+msgid "Produsul cumpărat are un furnizor cu preț și termen de livrare."
+msgstr "The purchased product has a vendor with a price and a lead time."
+
+msgid "Produsul fabricat are o listă de materiale. Vedeți [Gestionare liste de materiale](../productie/gestionare-liste-de-materiale.md)."
+msgstr "The manufactured product has a bill of materials. See [Manage bills of materials](../productie/gestionare-liste-de-materiale.md)."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Factura furnizorului, valoarea fără TVA"
+msgstr "Vendor bill, amount without VAT"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "401 Furnizori"
+msgstr "401 Vendors"
+
+msgid "Factura furnizorului, TVA"
+msgstr "Vendor bill, VAT"
+
+msgid "4426 TVA deductibilă"
+msgstr "4426 Input VAT"
+
+msgid "Livrarea mărfii, la cost"
+msgstr "Delivery of the goods, at cost"
+
+msgid "607 Cheltuieli privind mărfurile"
+msgstr "607 Cost of goods sold"
+
+msgid "Factura, valoarea fără TVA"
+msgstr "Bill, amount without VAT"
+
+msgid "4111 Clienți"
+msgstr "4111 Customers"
+
+msgid "707 Venituri din vânzarea mărfurilor"
+msgstr "707 Revenue from the sale of goods"
+
+msgid "Factura, TVA"
+msgstr "Bill, VAT"
+
+msgid "4427 TVA colectată"
+msgstr "4427 Output VAT"
+
+msgid "Tabelul este pentru marfă cumpărată. La produsele fabricate, notele sunt cele din PD004, iar vânzarea folosește 7015 și 711 = 345. Recepțiile și livrările nefacturate la sfârșitul lunii se înregistrează pe 408 și pe 418. Nota de la livrare apare numai dacă firma folosește contabilitatea de stoc românească."
+msgstr "The table is for purchased goods. For manufactured products, the entries are those in PD004, and the sale uses 7015 and 711 = 345. The receipts and deliveries without an invoice at the end of the month are recorded on 408 and on 418. The entry at delivery appears only if the company uses Romanian stock accounting."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Comanda de achiziție este legată de comanda clientului."
+msgstr "The purchase order is linked to the customer order."
+
+msgid "Cantitatea cumpărată sau fabricată este egală cu cea comandată de client."
+msgstr "The purchased or manufactured quantity is equal to the one ordered by the customer."
+
+msgid "Livrarea devine pregătită numai după recepție sau după producție."
+msgstr "The delivery becomes ready only after the receipt or after production."
+
+msgid "Data promisă clientului acoperă termenul furnizorului."
+msgstr "The date promised to the customer covers the vendor's lead time."
+
+msgid "La anularea vânzării, comanda la furnizor este anulată separat."
+msgstr "If the sale is canceled, the order to the vendor is canceled separately."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Produsul se fabrică."
+msgstr "The product is manufactured."
+
+msgid "[PD004 – Comenzi de producție](pd004.md)"
+msgstr "[PD004 – Manufacturing orders](pd004.md)"
+
+msgid "Furnizorul trimite marfa direct clientului."
+msgstr "The vendor sends the goods directly to the customer."
+
+msgid "[VZ017 – Livrare directă (dropshipping)](vz017.md)"
+msgstr "[VZ017 – Dropshipping](vz017.md)"
+
+msgid "Clientul plătește un avans."
+msgstr "The customer pays an advance."
+
+msgid "[VZ007 – Vânzare cu factură de avans](vz007.md)"
+msgstr "[VZ007 – Sale with an advance invoice](vz007.md)"
+
+msgid "Produsul este în stoc."
+msgstr "The product is in stock."
+
+msgid "[VZ001 – Comenzi de vânzare - livrare integrală](vz001.md)"
+msgstr "[VZ001 – Sales orders - full delivery](vz001.md)"
+
+msgid "Factura furnizorului trebuie înregistrată."
+msgstr "The vendor bill must be recorded."
+
+msgid "[AC001 – Achiziție integrală produse stocabile](ac001.md)"
+msgstr "[AC001 – Full purchase of storable products](ac001.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 281 și 282 – faptul generator și exigibilitatea TVA."
+msgstr "Law 227/2015 (Fiscal Code), art. 281 and 282 – the chargeable event and the chargeability of VAT."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 319 – conținutul facturii și termenul de emitere: cel târziu în a 15-a zi a lunii următoare celei în care are loc livrarea."
+msgstr "Law 227/2015 (Fiscal Code), art. 319 – the content of the invoice and the deadline for issuing it: no later than the 15th day of the month following the one in which the delivery takes place."
+
+msgid "OUG 120/2021 – transmiterea facturilor în sistemul RO e-Factura."
+msgstr "OUG 120/2021 (emergency ordinance) – sending invoices to the RO e-Factura system."
+
+msgid "OMFP 1802/2014 – înregistrarea veniturilor și a costului mărfurilor vândute."
+msgstr "OMFP 1802/2014 – recording the revenue and the cost of goods sold."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Vânzare de produse făcute la comandă (MTO)](../vanzari/vanzare-de-produse-facute-la-comanda-mto.md)"
+msgstr "[Selling made-to-order products (MTO)](../vanzari/vanzare-de-produse-facute-la-comanda-mto.md)"
+
+msgid "[Aprovizionare la comandă (MTO)](../achizitii/aprovizionare-la-comanda-mto.md)"
+msgstr "[Make to order (MTO)](../achizitii/aprovizionare-la-comanda-mto.md)"
+

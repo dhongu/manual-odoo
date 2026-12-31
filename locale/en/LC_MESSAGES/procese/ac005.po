@@ -1,0 +1,232 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "AC005 – Achiziție de servicii"
+msgstr "AC005 – Purchase of services"
+
+msgid "Firma cumpără un serviciu, de exemplu transport, montaj sau consultanță. Serviciul nu are recepție în stoc."
+msgstr "The company purchases a service, for example transport, installation or consulting. The service has no stock receipt."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Un departament are nevoie de un serviciu."
+msgstr "A department needs a service."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Serviciul este prestat, iar factura este confirmată."
+msgstr "The service is performed and the bill is confirmed."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare serviciu sau la fiecare etapă de prestare."
+msgstr "At each service or at each stage of the service."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Comanda](../achizitii/achizitie-de-servicii.md#1-creați-și-confirmați-comanda)**"
+msgstr "**[Order](../achizitii/achizitie-de-servicii.md#1-creați-și-confirmați-comanda)**"
+
+msgid "*Achizitor*"
+msgstr "*Buyer*"
+
+msgid "Alegeți furnizorul și serviciul, apoi confirmați comanda."
+msgstr "Select the vendor and the service, then confirm the order."
+
+msgid "Rezultă: Comandă de achiziție"
+msgstr "Result: Purchase order"
+
+msgid "**[Confirmarea prestării](../achizitii/achizitie-de-servicii.md#2-marcați-serviciul-prestat)**"
+msgstr "**[Confirming the service](../achizitii/achizitie-de-servicii.md#2-marcați-serviciul-prestat)**"
+
+msgid "*Beneficiar*"
+msgstr "*Beneficiary*"
+
+msgid "Confirmați prestarea. La plata după prestare, completați cantitatea primită pe comandă."
+msgstr "Confirm that the service is performed. If you pay after performance, fill in the received quantity on the order."
+
+msgid "Rezultă: Serviciu confirmat"
+msgstr "Result: Service confirmed"
+
+msgid "**[Factura furnizorului](../achizitii/achizitie-de-servicii.md#3-creați-factura)**"
+msgstr "**[Vendor bill](../achizitii/achizitie-de-servicii.md#3-creați-factura)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Lucrați pe factura primită prin e-Factura sau creați factura din comandă. Verificați contul de cheltuială și taxa."
+msgstr "Work on the bill received through e-Factura or create the bill from the order. Check the expense account and the tax."
+
+msgid "Rezultă: Factură în ciornă"
+msgstr "Result: Draft bill"
+
+msgid "**[Confirmarea facturii](../achizitii/achizitie-de-servicii.md#4-confirmați-factura-și-verificați-nota)**"
+msgstr "**[Bill confirmation](../achizitii/achizitie-de-servicii.md#4-confirmați-factura-și-verificați-nota)**"
+
+msgid "Confirmați factura și verificați nota contabilă."
+msgstr "Confirm the bill and check the journal entry."
+
+msgid "Rezultă: Factură postată"
+msgstr "Result: Posted bill"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Achizitor"
+msgstr "Buyer"
+
+msgid "Confirmă comanda la furnizor."
+msgstr "Confirms the order to the vendor."
+
+msgid "Beneficiar"
+msgstr "Beneficiary"
+
+msgid "Confirmă că serviciul este prestat."
+msgstr "Confirms that the service is performed."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Înregistrează factura și verifică taxa și contul."
+msgstr "Records the bill and checks the tax and the account."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Serviciul are tipul, taxa și categoria potrivite."
+msgstr "The service has the correct type, tax and category."
+
+msgid "Politica de control este stabilită: factură la comandă sau după prestare."
+msgstr "The control policy is set: bill at order or after performance."
+
+msgid "Categoria serviciului are contul de cheltuială stabilit cu contabilul."
+msgstr "The service category has the expense account agreed with the accountant."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Factura, valoarea fără TVA"
+msgstr "Bill, amount without VAT"
+
+msgid "Contul de cheltuială al serviciului, de exemplu 624 pentru transport, 618 pentru consultanță sau 628 pentru alte servicii"
+msgstr "The expense account of the service, for example 624 for transport, 618 for consulting or 628 for other services"
+
+msgid "401 Furnizori"
+msgstr "401 Vendors"
+
+msgid "Factura, TVA"
+msgstr "Bill, VAT"
+
+msgid "4426 TVA deductibilă"
+msgstr "4426 Input VAT"
+
+msgid "Tabelul este pentru un furnizor din România, plătitor de TVA. Dacă serviciul este prestat și factura nu sosește până la sfârșitul lunii, contabilul înregistrează cheltuiala pe 408. O factură pentru mai multe luni se repartizează pe luni."
+msgstr "The table is for a Romanian vendor registered for VAT. If the service is performed and the bill does not arrive by the end of the month, the accountant records the expense on 408. A bill for several months is spread over those months."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Beneficiarul a confirmat prestarea."
+msgstr "The beneficiary confirmed that the service is performed."
+
+msgid "Cantitatea facturată este egală cu cantitatea prestată sau cu cea din contract."
+msgstr "The billed quantity is equal to the performed quantity or to the one in the contract."
+
+msgid "Cheltuiala este pe contul serviciului, nu pe cel de mărfuri."
+msgstr "The expense is on the account of the service, not on the one for goods."
+
+msgid "Taxa este cea pentru servicii și corespunde țării furnizorului."
+msgstr "The tax is the one for services and matches the vendor's country."
+
+msgid "Serviciile prestate și nefacturate sunt anunțate contabilului la sfârșitul lunii."
+msgstr "The services performed and not billed are reported to the accountant at the end of the month."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Transportul face parte din costul mărfii."
+msgstr "The transport is part of the cost of the goods."
+
+msgid "[AC006 – Adăugare cost adițional](ac006.md)"
+msgstr "[AC006 – Add a landed cost](ac006.md)"
+
+msgid "Factura acoperă mai multe luni."
+msgstr "The bill covers several months."
+
+msgid "[CB023 – Cheltuieli și venituri înregistrate în avans (4711/4721)](../contabilitate/cheltuieli-si-venituri-inregistrate-in-avans-4711-4721.md)"
+msgstr "[CB023 – Prepaid expenses and deferred income (4711/4721)](../contabilitate/cheltuieli-si-venituri-inregistrate-in-avans-4711-4721.md)"
+
+msgid "Factura a sosit prin SPV, cum este regula între firmele din România."
+msgstr "The bill arrived through SPV, as is the rule between Romanian companies."
+
+msgid "[CB003 – Gestionare facturi furnizori prin Mesaje SPV](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md)"
+msgstr "[CB003 – Manage vendor bills with SPV messages](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md)"
+
+msgid "Comanda are și produse de stoc."
+msgstr "The order also has storable products."
+
+msgid "[AC001 – Achiziție integrală produse stocabile](ac001.md)"
+msgstr "[AC001 – Full purchase of storable products](ac001.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 278, 307 și 326 alin. (2) – locul prestării și taxarea inversă la serviciile din altă țară."
+msgstr "Law 227/2015 (Fiscal Code), art. 278, 307 and 326 para. (2) – the place of supply and the reverse charge for services from another country."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 297 și 299 – dreptul de deducere a TVA."
+msgstr "Law 227/2015 (Fiscal Code), art. 297 and 299 – the right to deduct VAT."
+
+msgid "OMFP 1802/2014 – înregistrarea cheltuielilor în perioada în care serviciul este prestat."
+msgstr "OMFP 1802/2014 – recording expenses in the period in which the service is performed."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Achiziție de servicii](../achizitii/achizitie-de-servicii.md)"
+msgstr "[Purchase of services](../achizitii/achizitie-de-servicii.md)"
+

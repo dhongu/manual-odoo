@@ -1,0 +1,289 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "VZ001 – Comenzi de vânzare - livrare integrală"
+msgstr "VZ001 – Sales orders - full delivery"
+
+msgid "Clientul comandă produse care sunt toate în stoc. Firma le livrează o singură dată și le facturează integral."
+msgstr "The customer orders products that are all in stock. The company delivers them once and invoices them in full."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Clientul cere o ofertă sau trimite o comandă."
+msgstr "The customer asks for a quotation or sends an order."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Factura este confirmată și transmisă, iar marfa este scăzută din stoc."
+msgstr "The invoice is confirmed and sent, and the goods are deducted from the stock."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare comandă."
+msgstr "At each order."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Oferta](../vanzari/comanda-de-vanzare-livrare-integrala.md#1-creați-oferta)**"
+msgstr "**[Quotation](../vanzari/comanda-de-vanzare-livrare-integrala.md#1-creați-oferta)**"
+
+msgid "*Vânzător*"
+msgstr "*Salesperson*"
+
+msgid "Alegeți clientul, produsele și cantitățile."
+msgstr "Select the customer, the products and the quantities."
+
+msgid "Rezultă: Ofertă"
+msgstr "Result: Quotation"
+
+msgid "**[Trimiterea ofertei](../vanzari/comanda-de-vanzare-livrare-integrala.md#3-trimiteți-oferta-clientului)**"
+msgstr "**[Sending the quotation](../vanzari/comanda-de-vanzare-livrare-integrala.md#3-trimiteți-oferta-clientului)**"
+
+msgid "Trimiteți oferta prin e-mail. Etapa este opțională."
+msgstr "Send the quotation by email. This stage is optional."
+
+msgid "Rezultă: Ofertă trimisă"
+msgstr "Result: Quotation sent"
+
+msgid "**[Confirmarea comenzii](../vanzari/comanda-de-vanzare-livrare-integrala.md#4-confirmați-comanda)**"
+msgstr "**[Order confirmation](../vanzari/comanda-de-vanzare-livrare-integrala.md#4-confirmați-comanda)**"
+
+msgid "Confirmați după acceptul clientului. Odoo creează livrarea."
+msgstr "Confirm after the customer accepts. Odoo creates the delivery."
+
+msgid "Rezultă: Comandă de vânzare"
+msgstr "Result: Sales order"
+
+msgid "**[Livrarea](../vanzari/comanda-de-vanzare-livrare-integrala.md#5-validați-livrarea)**"
+msgstr "**[Delivery](../vanzari/comanda-de-vanzare-livrare-integrala.md#5-validați-livrarea)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Verificați cantitățile și validați livrarea. Tipăriți avizul."
+msgstr "Check the quantities and validate the delivery. Print the delivery note."
+
+msgid "Rezultă: Livrare efectuată, aviz"
+msgstr "Result: Delivery done, delivery note"
+
+msgid "**[Factura](../vanzari/comanda-de-vanzare-livrare-integrala.md#6-creați-factura)**"
+msgstr "**[Invoice](../vanzari/comanda-de-vanzare-livrare-integrala.md#6-creați-factura)**"
+
+msgid "*Facturare*"
+msgstr "*Invoicing*"
+
+msgid "Creați factura din comandă și confirmați-o."
+msgstr "Create the invoice from the order and confirm it."
+
+msgid "Rezultă: Factură postată"
+msgstr "Result: Posted bill"
+
+msgid "**[Transmiterea în e-Factura](../contabilitate/e-factura-clienti.md)**"
+msgstr "**[Sending to e-Factura](../contabilitate/e-factura-clienti.md)**"
+
+msgid "Trimiteți factura și urmăriți răspunsul ANAF."
+msgstr "Send the invoice and follow the ANAF response."
+
+msgid "Rezultă: Factură validată de ANAF"
+msgstr "Result: Invoice validated by ANAF"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Vânzător"
+msgstr "Salesperson"
+
+msgid "Întocmește oferta, o trimite și confirmă comanda."
+msgstr "Prepares the quotation, sends it and confirms the order."
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Pregătește marfa, validează livrarea și tipărește avizul."
+msgstr "Prepares the goods, validates the delivery and prints the delivery note."
+
+msgid "Facturare"
+msgstr "Invoicing"
+
+msgid "Creează, confirmă și trimite factura."
+msgstr "Creates, confirms and sends the invoice."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Verifică notele contabile."
+msgstr "Checks the journal entries."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsele sunt urmărite în stoc și au politica de facturare stabilită. Vedeți [Gestionare produse](../inventar/gestionare-produse.md)."
+msgstr "The products are tracked in stock and have the invoicing policy set. See [Product management](../inventar/gestionare-produse.md)."
+
+msgid "Prețurile sunt în fișa produsului sau în listele de prețuri. Vedeți [Configurare liste de preț](../vanzari/configurare-liste-de-pret.md)."
+msgstr "The prices are on the product form or in the pricelists. See [Pricelist configuration](../vanzari/configurare-liste-de-pret.md)."
+
+msgid "Clientul are datele fiscale complete și termenul de plată."
+msgstr "The customer has complete tax data and the payment term."
+
+msgid "Categoriile de produse au conturile de stoc, de cheltuială și de venit stabilite cu contabilul."
+msgstr "The product categories have the stock, expense and income accounts agreed with the accountant."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Livrarea mărfii, la cost"
+msgstr "Delivery of the goods, at cost"
+
+msgid "607 Cheltuieli privind mărfurile"
+msgstr "607 Cost of goods sold"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "Factura, valoarea fără TVA"
+msgstr "Bill, amount without VAT"
+
+msgid "4111 Clienți"
+msgstr "4111 Customers"
+
+msgid "707 Venituri din vânzarea mărfurilor"
+msgstr "707 Revenue from the sale of goods"
+
+msgid "Factura, TVA"
+msgstr "Bill, VAT"
+
+msgid "4427 TVA colectată"
+msgstr "4427 Output VAT"
+
+msgid "Conturile din tabel sunt pentru mărfuri. Nota de la livrare apare numai dacă firma folosește contabilitatea de stoc românească. Dacă factura nu este emisă până la sfârșitul lunii, contabilul înregistrează livrarea pe 418."
+msgstr "The accounts in the table are for goods for resale. The entry at delivery appears only if the company uses Romanian stock accounting. If the invoice is not issued by the end of the month, the accountant records the delivery on 418."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Cantitatea livrată este egală cu cantitatea comandată."
+msgstr "The delivered quantity is equal to the ordered quantity."
+
+msgid "Comanda nu are livrări în așteptare."
+msgstr "The order has no pending deliveries."
+
+msgid "Stocul produsului a scăzut cu cantitatea livrată."
+msgstr "The product stock decreased by the delivered quantity."
+
+msgid "Factura are aceleași produse, cantități și prețuri ca pe comandă."
+msgstr "The invoice has the same products, quantities and prices as the order."
+
+msgid "Factura este validată în e-Factura."
+msgstr "The invoice is validated in e-Factura."
+
+msgid "Notele contabile folosesc conturile stabilite cu contabilul."
+msgstr "The journal entries use the accounts agreed with the accountant."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Stocul nu ajunge pentru toată comanda."
+msgstr "There is not enough stock for the whole order."
+
+msgid "[VZ002 – Comandă de vânzare - livrare cu restanță](vz002.md)"
+msgstr "[VZ002 – Sales order - delivery with a backorder](vz002.md)"
+
+msgid "Clientul plătește un avans."
+msgstr "The customer pays an advance."
+
+msgid "[VZ007 – Vânzare cu factură de avans](vz007.md)"
+msgstr "[VZ007 – Sale with an advance invoice](vz007.md)"
+
+msgid "Clientul primește o reducere."
+msgstr "The customer receives a discount."
+
+msgid "[VZ005 – Comandă de vânzare cu reducere](vz005.md)"
+msgstr "[VZ005 – Sales order with a discount](vz005.md)"
+
+msgid "Produsul se fabrică sau se cumpără la comandă."
+msgstr "The product is manufactured or purchased on order."
+
+msgid "[VZ020 – Vânzare de produse făcute la comandă (MTO)](vz020.md)"
+msgstr "[VZ020 – Selling made-to-order products (MTO)](vz020.md)"
+
+msgid "Marfa pleacă prin curier."
+msgstr "The goods are sent by courier."
+
+msgid "[VZ008 – Generare AWB curieri](vz008.md)"
+msgstr "[VZ008 – Courier AWB generation](vz008.md)"
+
+msgid "Clientul returnează produse."
+msgstr "The customer returns products."
+
+msgid "[VZ004 – Retur produse stocabile](vz004.md)"
+msgstr "[VZ004 – Return of storable products](vz004.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 281 și 282 – faptul generator și exigibilitatea TVA."
+msgstr "Law 227/2015 (Fiscal Code), art. 281 and 282 – the chargeable event and the chargeability of VAT."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 319 – conținutul facturii și termenul de emitere: cel târziu în a 15-a zi a lunii următoare celei în care are loc livrarea."
+msgstr "Law 227/2015 (Fiscal Code), art. 319 – the content of the invoice and the deadline for issuing it: no later than the 15th day of the month following the one in which the delivery takes place."
+
+msgid "OUG 120/2021 – transmiterea facturilor în sistemul RO e-Factura."
+msgstr "OUG 120/2021 (emergency ordinance) – sending invoices to the RO e-Factura system."
+
+msgid "OMFP 1802/2014 – înregistrarea veniturilor și a costului mărfurilor vândute."
+msgstr "OMFP 1802/2014 – recording the revenue and the cost of goods sold."
+
+msgid "OMFP 2634/2015 – avizul de însoțire a mărfii și celelalte documente financiar-contabile."
+msgstr "OMFP 2634/2015 – the delivery note and the other financial and accounting documents."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Comandă de vânzare - livrare integrală](../vanzari/comanda-de-vanzare-livrare-integrala.md)"
+msgstr "[Sales order - full delivery](../vanzari/comanda-de-vanzare-livrare-integrala.md)"
+

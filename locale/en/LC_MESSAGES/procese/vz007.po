@@ -1,0 +1,292 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "VZ007 – Vânzare cu factură de avans"
+msgstr "VZ007 – Sale with an advance invoice"
+
+msgid "Clientul plătește o parte din comandă înainte de livrare. Firma emite o factură de avans, iar factura finală scade avansul."
+msgstr "The customer pays a part of the order before the delivery. The company issues an advance invoice, and the final invoice deducts the advance."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Contractul sau comanda cere plata unui avans."
+msgstr "The contract or the order requires an advance payment."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Marfa este livrată, factura finală este confirmată, iar avansul este închis."
+msgstr "The goods are delivered, the final invoice is confirmed and the advance is closed."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare comandă cu avans."
+msgstr "At each order with an advance."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Confirmarea comenzii](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md#1-creați-și-confirmați-comanda)**"
+msgstr "**[Order confirmation](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md#1-creați-și-confirmați-comanda)**"
+
+msgid "*Vânzător*"
+msgstr "*Salesperson*"
+
+msgid "Creați și confirmați comanda."
+msgstr "Create and confirm the order."
+
+msgid "Rezultă: Comandă de vânzare"
+msgstr "Result: Sales order"
+
+msgid "**[Factura de avans](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md#3-completați-avansul)**"
+msgstr "**[The advance invoice](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md#3-completați-avansul)**"
+
+msgid "*Facturare*"
+msgstr "*Invoicing*"
+
+msgid "Completați procentul sau suma și confirmați factura."
+msgstr "Fill in the percentage or the amount and confirm the invoice."
+
+msgid "Rezultă: Factură de avans"
+msgstr "Result: Advance invoice"
+
+msgid "**[Încasarea avansului](../vanzari/incasarea-comenzilor.md)**"
+msgstr "**[The receipt of the advance](../vanzari/incasarea-comenzilor.md)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Înregistrați încasarea și anunțați că se poate livra."
+msgstr "Record the payment and announce that the delivery can be made."
+
+msgid "Rezultă: Avans încasat"
+msgstr "Result: Advance received"
+
+msgid "**[Livrarea](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md#5-livrați-produsele)**"
+msgstr "**[Delivery](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md#5-livrați-produsele)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Verificați cantitățile și validați livrarea."
+msgstr "Check the quantities and validate the delivery."
+
+msgid "Rezultă: Livrare efectuată"
+msgstr "Result: Delivery done"
+
+msgid "**[Factura finală](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md#6-creați-factura-finală)**"
+msgstr "**[Final invoice](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md#6-creați-factura-finală)**"
+
+msgid "Creați factura după livrare. Verificați linia de avans cu minus."
+msgstr "Create the invoice after the delivery. Check the advance line with a minus sign."
+
+msgid "Rezultă: Factură finală"
+msgstr "Result: Final invoice"
+
+msgid "**[Transmiterea în e-Factura](../contabilitate/e-factura-clienti.md)**"
+msgstr "**[Sending to e-Factura](../contabilitate/e-factura-clienti.md)**"
+
+msgid "Transmiteți ambele facturi, fiecare la emiterea ei."
+msgstr "Send both invoices, each one when it is issued."
+
+msgid "Rezultă: Facturi validate de ANAF"
+msgstr "Result: Invoices validated by ANAF"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Vânzător"
+msgstr "Salesperson"
+
+msgid "Stabilește avansul cu clientul și confirmă comanda."
+msgstr "Agrees the advance with the customer and confirms the order."
+
+msgid "Facturare"
+msgstr "Invoicing"
+
+msgid "Emite factura de avans și factura finală."
+msgstr "Issues the advance invoice and the final invoice."
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Livrează după acordul pentru livrare."
+msgstr "Delivers after the approval for delivery."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Urmărește încasarea și închiderea contului de avansuri."
+msgstr "Follows the payment and the closing of the advances account."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Contul pentru avansurile de la clienți este completat în setări, împreună cu contabilul."
+msgstr "The account for customer advances is filled in in the settings, together with the accountant."
+
+msgid "Produsele se facturează pe cantitățile livrate. Vedeți [Gestionare produse](../inventar/gestionare-produse.md)."
+msgstr "The products are invoiced on delivered quantities. See [Product management](../inventar/gestionare-produse.md)."
+
+msgid "Firma a stabilit dacă livrează numai după încasarea avansului."
+msgstr "The company decided whether it delivers only after the advance is received."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Factura de avans, valoarea fără TVA"
+msgstr "Advance invoice, amount without VAT"
+
+msgid "4111 Clienți"
+msgstr "4111 Customers"
+
+msgid "419 Clienți - creditori"
+msgstr "419 Customers - advances received"
+
+msgid "Factura de avans, TVA"
+msgstr "The advance invoice, VAT"
+
+msgid "4427 TVA colectată"
+msgstr "4427 Output VAT"
+
+msgid "Livrarea mărfii, la cost"
+msgstr "Delivery of the goods, at cost"
+
+msgid "607 Cheltuieli privind mărfurile"
+msgstr "607 Cost of goods sold"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "Factura finală, valoarea fără TVA"
+msgstr "Final invoice, amount without VAT"
+
+msgid "707 Venituri din vânzarea mărfurilor"
+msgstr "707 Revenue from the sale of goods"
+
+msgid "Factura finală, TVA"
+msgstr "Final invoice, VAT"
+
+msgid "Factura finală, scăderea avansului (în roșu)"
+msgstr "Final invoice, deduction of the advance (in red)"
+
+msgid "Factura finală, TVA aferent avansului (în roșu)"
+msgstr "Final invoice, VAT on the advance (in red)"
+
+msgid "„În roșu” înseamnă cu semnul minus. Conturile sunt pentru mărfuri. Nota de la livrare apare numai dacă firma folosește contabilitatea de stoc românească. Dacă firma aplică TVA la încasare, contabilul stabilește contul de TVA."
+msgstr "“In red” means with a minus sign. The accounts are for goods for resale. The entry at delivery appears only if the company uses Romanian stock accounting. If the company applies VAT on collection, the accountant decides the VAT account."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Factura de avans are suma convenită cu clientul."
+msgstr "The advance invoice has the amount agreed with the customer."
+
+msgid "Avansul este pe contul 419, nu pe un cont de venituri."
+msgstr "The advance is on account 419, not on an income account."
+
+msgid "Factura finală este emisă după livrare și scade tot avansul."
+msgstr "The final invoice is issued after the delivery and deducts the whole advance."
+
+msgid "Totalul celor două facturi este egal cu valoarea comenzii."
+msgstr "The total of the two invoices is equal to the value of the order."
+
+msgid "Contul 419 nu mai are sold pentru această comandă."
+msgstr "Account 419 has no balance left for this order."
+
+msgid "Ambele facturi sunt validate în e-Factura."
+msgstr "Both invoices are validated in e-Factura."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Avansul se cere printr-o pro-formă."
+msgstr "The advance is requested with a pro forma."
+
+msgid "[CB008 – Înregistrare avans client pe pro-forma](../contabilitate/inregistrare-avans-client-pe-pro-forma.md)"
+msgstr "[CB008 – Record a customer advance on a pro forma](../contabilitate/inregistrare-avans-client-pe-pro-forma.md)"
+
+msgid "Vreți tratamentul contabil complet al avansurilor."
+msgstr "You want the complete accounting treatment of advances."
+
+msgid "[CB029 – Facturi de avans cu TVA – Clienți (419) și Furnizori (4091)](../contabilitate/facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md)"
+msgstr "[CB029 – Advance invoices with VAT – Customers (419) and Vendors (4091)](../contabilitate/facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md)"
+
+msgid "Stocul nu ajunge pentru toată comanda."
+msgstr "There is not enough stock for the whole order."
+
+msgid "[VZ002 – Comandă de vânzare - livrare cu restanță](vz002.md)"
+msgstr "[VZ002 – Sales order - delivery with a backorder](vz002.md)"
+
+msgid "Clientul nu plătește avans."
+msgstr "The customer does not pay an advance."
+
+msgid "[VZ001 – Comenzi de vânzare - livrare integrală](vz001.md)"
+msgstr "[VZ001 – Sales orders - full delivery](vz001.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 282 alin. (2) – exigibilitatea TVA la emiterea facturii sau la încasarea avansului, înainte de livrare."
+msgstr "Law 227/2015 (Fiscal Code), art. 282 para. (2) – VAT becomes chargeable when the invoice is issued or the advance is received, before the delivery."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 319 – factura de avans se emite cel târziu în a 15-a zi a lunii următoare celei în care a fost încasat avansul."
+msgstr "Law 227/2015 (Fiscal Code), art. 319 – the advance invoice is issued no later than the 15th day of the month following the one in which the advance was received."
+
+msgid "HG 1/2016 (Normele Codului fiscal), Titlul VII, pct. 95 alin. (2) – stornarea avansului la emiterea facturii finale."
+msgstr "HG 1/2016 (Rules for applying the Fiscal Code), Title VII, point 95 para. (2) – reversal of the advance when the final invoice is issued."
+
+msgid "OUG 120/2021 – transmiterea facturilor în sistemul RO e-Factura."
+msgstr "OUG 120/2021 (emergency ordinance) – sending invoices to the RO e-Factura system."
+
+msgid "OMFP 1802/2014 – evidența avansurilor primite de la clienți."
+msgstr "OMFP 1802/2014 – keeping records of advances received from customers."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Comandă de vânzare cu factură de avans](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md)"
+msgstr "[Sales order with a down payment invoice](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md)"
+

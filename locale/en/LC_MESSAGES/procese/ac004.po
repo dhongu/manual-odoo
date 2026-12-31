@@ -1,0 +1,265 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "AC004 – Achiziție produse în altă monedă"
+msgstr "AC004 – Purchase of products in another currency"
+
+msgid "Firma cumpără marfă într-o altă monedă decât leul. Odoo transformă valorile în lei, iar la plată înregistrează diferența de curs."
+msgstr "The company purchases goods in a currency other than the leu. Odoo converts the amounts to lei and records the exchange difference at payment."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Furnizorul oferă prețul într-o altă monedă."
+msgstr "The vendor offers the price in another currency."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Factura este plătită, iar diferența de curs este înregistrată."
+msgstr "The bill is paid and the exchange difference is recorded."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare achiziție în altă monedă."
+msgstr "At each purchase in another currency."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Comanda](../achizitii/achizitie-produse-in-alta-moneda.md#1-creați-cererea-de-ofertă-în-eur)**"
+msgstr "**[Order](../achizitii/achizitie-produse-in-alta-moneda.md#1-creați-cererea-de-ofertă-în-eur)**"
+
+msgid "*Achizitor*"
+msgstr "*Buyer*"
+
+msgid "Alegeți moneda, completați prețurile și confirmați comanda."
+msgstr "Select the currency, fill in the prices and confirm the order."
+
+msgid "Rezultă: Comandă de achiziție"
+msgstr "Result: Purchase order"
+
+msgid "**[Recepția mărfii](../achizitii/achizitie-produse-in-alta-moneda.md#2-primiți-produsele)**"
+msgstr "**[Goods receipt](../achizitii/achizitie-produse-in-alta-moneda.md#2-primiți-produsele)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Verificați cantitățile și validați recepția."
+msgstr "Check the quantities and validate the receipt."
+
+msgid "Rezultă: Recepție efectuată"
+msgstr "Result: Receipt done"
+
+msgid "**[Factura furnizorului](../achizitii/achizitie-produse-in-alta-moneda.md#3-creați-și-confirmați-factura)**"
+msgstr "**[Vendor bill](../achizitii/achizitie-produse-in-alta-moneda.md#3-creați-și-confirmați-factura)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Completați data facturii și verificați moneda și cursul."
+msgstr "Fill in the bill date and check the currency and the rate."
+
+msgid "Rezultă: Factură în ciornă"
+msgstr "Result: Draft bill"
+
+msgid "**[Regimul de TVA](../achizitii/achizitie-produse-in-alta-moneda.md#4-verificați-poziția-fiscală)**"
+msgstr "**[VAT treatment](../achizitii/achizitie-produse-in-alta-moneda.md#4-verificați-poziția-fiscală)**"
+
+msgid "Verificați poziția fiscală, apoi confirmați factura."
+msgstr "Check the fiscal position, then confirm the bill."
+
+msgid "Rezultă: Factură postată"
+msgstr "Result: Posted bill"
+
+msgid "**[Verificarea notei contabile](../achizitii/achizitie-produse-in-alta-moneda.md#5-verificați-nota-contabilă)**"
+msgstr "**[Checking the journal entry](../achizitii/achizitie-produse-in-alta-moneda.md#5-verificați-nota-contabilă)**"
+
+msgid "Verificați valoarea în lei a mărfii și TVA-ul."
+msgstr "Check the value of the goods in lei and the VAT."
+
+msgid "Rezultă: Notă verificată"
+msgstr "Result: Checked entry"
+
+msgid "**[Plata și diferența de curs](../achizitii/achizitie-produse-in-alta-moneda.md#6-diferențele-de-curs-la-plată)**"
+msgstr "**[Payment and exchange difference](../achizitii/achizitie-produse-in-alta-moneda.md#6-diferențele-de-curs-la-plată)**"
+
+msgid "Înregistrați plata. Odoo calculează diferența de curs."
+msgstr "Record the payment. Odoo calculates the exchange difference."
+
+msgid "Rezultă: Factură plătită"
+msgstr "Result: Paid bill"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Achizitor"
+msgstr "Buyer"
+
+msgid "Creează comanda în moneda furnizorului."
+msgstr "Creates the order in the vendor's currency."
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Primește marfa."
+msgstr "Receives the goods."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Verifică cursul, regimul de TVA și diferențele de curs."
+msgstr "Checks the rate, the VAT treatment and the exchange differences."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Moneda este activă și are cursurile BNR la zi."
+msgstr "The currency is active and has up-to-date BNR rates."
+
+msgid "Furnizorul are moneda și poziția fiscală completate, împreună cu contabilul."
+msgstr "The vendor has the currency and the fiscal position filled in, together with the accountant."
+
+msgid "Conturile pentru diferențe de curs sunt stabilite cu contabilul."
+msgstr "The accounts for exchange differences are agreed with the accountant."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Factura, valoarea mărfii în lei"
+msgstr "Bill, value of the goods in lei"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "401 Furnizori"
+msgstr "401 Vendors"
+
+msgid "TVA prin taxare inversă, la achiziția din UE"
+msgstr "Reverse charge VAT, for a purchase from the EU"
+
+msgid "4426 TVA deductibilă"
+msgstr "4426 Input VAT"
+
+msgid "4427 TVA colectată"
+msgstr "4427 Output VAT"
+
+msgid "Diferență nefavorabilă de curs, la plată"
+msgstr "Unfavorable exchange difference, at payment"
+
+msgid "665 Cheltuieli din diferențe de curs valutar"
+msgstr "665 Foreign exchange losses"
+
+msgid "Diferență favorabilă de curs, la plată"
+msgstr "Favorable exchange difference, at payment"
+
+msgid "765 Venituri din diferențe de curs valutar"
+msgstr "765 Foreign exchange gains"
+
+msgid "Tabelul este pentru o achiziție de mărfuri din UE. Marfa se înregistrează la cursul BNR de la recepție, iar TVA la cursul de la data exigibilității. Odoo folosește cursul de la data facturii. Dacă diferă, anunțați contabilul înainte de confirmare. La sfârșitul lunii, contabilul reevaluează facturile neplătite."
+msgstr "The table is for a purchase of goods for resale from the EU. The goods are recorded at the BNR rate of the receipt, and the VAT at the rate of the date when it becomes chargeable. Odoo uses the rate of the bill date. If they differ, tell the accountant before you confirm. At the end of the month, the accountant revalues the unpaid bills."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Factura are moneda și totalul din documentul furnizorului."
+msgstr "The bill has the currency and the total from the vendor's document."
+
+msgid "Cursul folosit este cel stabilit de contabil."
+msgstr "The rate used is the one set by the accountant."
+
+msgid "Regimul de TVA corespunde țării furnizorului și codului lui de TVA."
+msgstr "The VAT treatment matches the vendor's country and VAT number."
+
+msgid "Valoarea mărfii în stoc este egală cu valoarea din contabilitate."
+msgstr "The value of the goods in stock is equal to the value in accounting."
+
+msgid "Diferența de curs de la plată este pe 665 sau pe 765."
+msgstr "The exchange difference at payment is on 665 or on 765."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Prețul este în EUR, dar factura este în lei."
+msgstr "The price is in EUR, but the bill is in lei."
+
+msgid "[Comandă în EUR, factură în lei](../achizitii/comanda-in-eur-factura-in-lei.md)"
+msgstr "[Order in EUR, bill in lei](../achizitii/comanda-in-eur-factura-in-lei.md)"
+
+msgid "Marfa vine din afara UE, cu declarație vamală."
+msgstr "The goods come from outside the EU, with a customs declaration."
+
+msgid "[CB027 – Declarația vamală de import (DVI) în Odoo](../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.md)"
+msgstr "[CB027 – The import customs declaration (DVI) in Odoo](../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.md)"
+
+msgid "Achiziția din UE se declară în D390."
+msgstr "The purchase from the EU is declared in D390."
+
+msgid "[CB031 – D390 — Declarație recapitulativă UE](../contabilitate/d390-declaratie-recapitulativa-ue.md)"
+msgstr "[CB031 – D390 — EU recapitulative statement](../contabilitate/d390-declaratie-recapitulativa-ue.md)"
+
+msgid "Facturile neplătite se reevaluează la sfârșitul lunii."
+msgstr "The unpaid bills are revalued at the end of the month."
+
+msgid "[CB024 – Reevaluare valutară lunară (OMFP 1802, fără stornare)](../contabilitate/reevaluare-valutara-lunara-omfp-1802-fara-stornare.md)"
+msgstr "[CB024 – Monthly currency revaluation (OMFP 1802, without reversal)](../contabilitate/reevaluare-valutara-lunara-omfp-1802-fara-stornare.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 290 – cursul de schimb pentru TVA."
+msgstr "Law 227/2015 (Fiscal Code), art. 290 – the exchange rate for VAT."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 284, 308 și 326 alin. (2) – exigibilitatea, persoana obligată la plata TVA și taxarea inversă la achizițiile intracomunitare."
+msgstr "Law 227/2015 (Fiscal Code), art. 284, 308 and 326 para. (2) – chargeability, the person liable for VAT and the reverse charge for intra-Community acquisitions."
+
+msgid "OMFP 1802/2014 – înregistrarea operațiunilor în valută și a diferențelor de curs."
+msgstr "OMFP 1802/2014 – recording foreign currency operations and exchange differences."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Achiziție produse în altă monedă](../achizitii/achizitie-produse-in-alta-moneda.md)"
+msgstr "[Purchase of products in another currency](../achizitii/achizitie-produse-in-alta-moneda.md)"
+

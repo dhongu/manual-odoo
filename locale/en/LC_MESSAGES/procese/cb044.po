@@ -1,0 +1,265 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "CB044 – Decontul de TVA (D300) – generare, verificare și depunere"
+msgstr "CB044 – The VAT return (D300) – generation, checking and submission"
+
+msgid "Contabilul verifică TVA-ul perioadei, generează decontul, îl depune la ANAF și închide conturile de TVA."
+msgstr "The accountant checks the VAT of the period, generates the VAT return, submits it to ANAF and closes the VAT accounts."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Luna sau trimestrul s-a încheiat și documentele sunt înregistrate."
+msgstr "The month or quarter ended and the documents are recorded."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Decontul este depus, nota de închidere a TVA este postată, iar perioada este blocată."
+msgstr "The VAT return is submitted, the VAT closing entry is posted and the period is locked."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "Lunar sau trimestrial, după perioada de TVA a firmei."
+msgstr "Monthly or quarterly, depending on the company's VAT period."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Verificarea jurnalelor de TVA](../contabilitate/jurnale-de-tva-vanzari-si-cumparari.md)**"
+msgstr "**[Checking the VAT journals](../contabilitate/jurnale-de-tva-vanzari-si-cumparari.md)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Confirmați documentele perioadei și verificați jurnalele."
+msgstr "Confirm the documents of the period and check the journals."
+
+msgid "Rezultă: Jurnale verificate"
+msgstr "Result: Checked journals"
+
+msgid "**[Verificarea rândurilor](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md#1-deschideți-raportul)**"
+msgstr "**[Checking the rows](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md#1-deschideți-raportul)**"
+
+msgid "Deschideți raportul și comparați taxa colectată și deductibilă cu jurnalele."
+msgstr "Open the report and compare the output and input tax with the journals."
+
+msgid "Rezultă: Raport D300 verificat"
+msgstr "Result: Checked D300 report"
+
+msgid "**[Verificările perioadei](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md#6-parcurgeți-verificările)**"
+msgstr "**[Period checks](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md#6-parcurgeți-verificările)**"
+
+msgid "Verificați documentele fără taxe. Completați opțiunile de rambursare, dacă este cazul."
+msgstr "Check the documents without taxes. Fill in the refund options, if applicable."
+
+msgid "Rezultă: Verificări revizuite"
+msgstr "Result: Reviewed checks"
+
+msgid "**[Fișierul ANAF](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md#4-generați-fișierul-anaf)**"
+msgstr "**[ANAF file](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md#4-generați-fișierul-anaf)**"
+
+msgid "Generați fișierul și validați-l în programul ANAF."
+msgstr "Generate the file and validate it in the ANAF program."
+
+msgid "Rezultă: Fișier validat"
+msgstr "Result: Validated file"
+
+msgid "**[Depunerea și plata](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md#4-generați-fișierul-anaf)**"
+msgstr "**[Submission and payment](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md#4-generați-fișierul-anaf)**"
+
+msgid "*Reprezentant*"
+msgstr "*Representative*"
+
+msgid "Semnați și depuneți decontul în portalul ANAF. Plătiți TVA până la același termen."
+msgstr "Sign and submit the VAT return in the ANAF portal. Pay the VAT by the same deadline."
+
+msgid "Rezultă: Recipisă ANAF"
+msgstr "Result: ANAF receipt"
+
+msgid "**[Închiderea TVA](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md#7-închideți-tva)**"
+msgstr "**[VAT closing](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md#7-închideți-tva)**"
+
+msgid "Atașați fișierul depus și validați declarația în Odoo. Odoo postează nota de închidere și blochează perioada pentru taxe. Apoi marcați declarația ca depusă."
+msgstr "Attach the submitted file and validate the declaration in Odoo. Odoo posts the closing entry and locks the period for taxes. Then mark the declaration as submitted."
+
+msgid "Rezultă: Notă de închidere"
+msgstr "Result: Closing entry"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Verifică documentele și rândurile, generează fișierul și închide perioada."
+msgstr "Checks the documents and the rows, generates the file and closes the period."
+
+msgid "Reprezentant"
+msgstr "Representative"
+
+msgid "Semnează decontul cu certificatul digital și îl depune."
+msgstr "Signs the VAT return with the digital certificate and submits it."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Firma are completate CUI-ul, adresa, județul și codul CAEN."
+msgstr "The company has the tax ID (CUI), the address, the county and the CAEN code filled in."
+
+msgid "Persoana care întocmește și reprezentantul legal sunt completați în setări."
+msgstr "The preparer and the legal representative are filled in in the settings."
+
+msgid "Taxele de pe documente sunt cele potrivite operațiunii: cotă, taxare inversă, scutire, regularizare."
+msgstr "The taxes on the documents match the operation: rate, reverse charge, exemption, adjustment."
+
+msgid "Soldurile de TVA de la trecerea în Odoo sunt preluate."
+msgstr "The VAT balances from the switch to Odoo are entered."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Închiderea TVA deductibile"
+msgstr "Closing the input VAT"
+
+msgid "4427 TVA colectată"
+msgstr "4427 Output VAT"
+
+msgid "4426 TVA deductibilă"
+msgstr "4426 Input VAT"
+
+msgid "TVA de plată, dacă taxa colectată este mai mare"
+msgstr "VAT payable, if the output tax is higher"
+
+msgid "4423 TVA de plată"
+msgstr "4423 VAT payable"
+
+msgid "TVA de recuperat, dacă taxa deductibilă este mai mare"
+msgstr "VAT to recover, if the input tax is higher"
+
+msgid "4424 TVA de recuperat"
+msgstr "4424 VAT to recover"
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Toate documentele cu TVA din perioadă sunt confirmate."
+msgstr "All documents with VAT in the period are confirmed."
+
+msgid "Rândurile decontului sunt egale cu totalurile din jurnalele de TVA."
+msgstr "The rows of the VAT return are equal to the totals in the VAT journals."
+
+msgid "Documentele fără taxă sunt verificate."
+msgstr "The documents without tax are checked."
+
+msgid "Soldurile din decontul precedent, rd. 38 și rd. 41, sunt corecte în fișier."
+msgstr "The balances from the previous VAT return, rows 38 and 41, are correct in the file."
+
+msgid "Fișierul trece fără erori de validarea ANAF."
+msgstr "The file passes the ANAF validation without errors."
+
+msgid "Recipisa ANAF este salvată și nu are erori."
+msgstr "The ANAF receipt is saved and has no errors."
+
+msgid "Nota de închidere este egală cu taxa perioadei din decont."
+msgstr "The closing entry is equal to the tax of the period in the VAT return."
+
+msgid "Soldul contului 4423 sau 4424 corespunde cu soldul final al decontului."
+msgstr "The balance of account 4423 or 4424 matches the final balance of the VAT return."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Firma are operațiuni intracomunitare."
+msgstr "The company has intra-Community operations."
+
+msgid "[CB031 – D390 — Declarație recapitulativă UE](../contabilitate/d390-declaratie-recapitulativa-ue.md)"
+msgstr "[CB031 – D390 — EU recapitulative statement](../contabilitate/d390-declaratie-recapitulativa-ue.md)"
+
+msgid "Trebuie depusă și declarația 394."
+msgstr "Declaration 394 must also be submitted."
+
+msgid "[CB046 – Declarația 394 (D394) – generare, verificare și depunere](../contabilitate/declaratia-394-d394-generare-verificare-si-depunere.md)"
+msgstr "[CB046 – Declaration 394 (D394) – generation, checking and submission](../contabilitate/declaratia-394-d394-generare-verificare-si-depunere.md)"
+
+msgid "Un document a fost omis dintr-un decont depus."
+msgstr "A document was left out of a submitted VAT return."
+
+msgid "[Decontul de TVA (D300) – generare, verificare și depunere](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md#cazuri-speciale)"
+msgstr "[The VAT return (D300) – generation, checking and submission](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md#cazuri-speciale)"
+
+msgid "Continuați cu închiderea lunii."
+msgstr "Continue with the month-end closing."
+
+msgid "[CB047 – Închiderea de lună – checklist de închidere a perioadei](../contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)"
+msgstr "[CB047 – Month-end closing – period closing checklist](../contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 322 – perioada fiscală."
+msgstr "Law 227/2015 (Fiscal Code), art. 322 – the tax period."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 323 – decontul de TVA, termenul de 25 inclusiv a lunii următoare și corectarea erorilor în decontul unei perioade ulterioare."
+msgstr "Law 227/2015 (Fiscal Code), art. 323 – the VAT return, the deadline of the 25th (inclusive) of the following month and the correction of errors in the return of a later period."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 326 – plata TVA până la termenul de depunere a decontului."
+msgstr "Law 227/2015 (Fiscal Code), art. 326 – payment of VAT by the deadline for submitting the return."
+
+msgid "Legea 207/2015 (Codul de procedură fiscală) – decontul pe noiembrie se depune până la 21 decembrie sau, dacă ziua este nelucrătoare, în ultima zi lucrătoare dinainte."
+msgstr "Law 207/2015 (Fiscal Procedure Code) – the VAT return for November is submitted by December 21 or, if that is not a working day, on the last working day before it."
+
+msgid "OPANAF 174/2026 – modelul și instrucțiunile formularului 300."
+msgstr "OPANAF 174/2026 – the template and instructions of form 300."
+
+msgid "OMFP 1802/2014 – închiderea conturilor de TVA."
+msgstr "OMFP 1802/2014 – closing the VAT accounts."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Decontul de TVA (D300) – generare, verificare și depunere](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+msgstr "[The VAT return (D300) – generation, checking and submission](../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+
