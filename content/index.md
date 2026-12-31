@@ -9,6 +9,9 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „decont” 
 
 crm
 contabilitate
+resurse-umane
+prezente
+cheltuieli
 proiecte
 fise-de-pontaj
 ```
