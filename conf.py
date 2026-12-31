@@ -68,6 +68,7 @@ html_sidebars = {
 # Căutarea găsește cuvintele și când sunt scrise fără diacritice („inchidere” → „închidere”).
 import unicodedata  # noqa: E402
 
+from docutils import nodes  # noqa: E402
 from sphinx.search import languages  # noqa: E402
 from sphinx.search.ro import SearchRomanian  # noqa: E402
 
@@ -123,6 +124,17 @@ def adauga_limbile(app, pagename, templatename, context, doctree):
         )
 
 
+def documentatia_odoo(app, doctree, docname):
+    """Linkurile spre documentația Odoo în română duc, pe paginile în engleză, la aceeași pagină în engleză."""
+    if LIMBA != "en":
+        return
+    for link in doctree.findall(nodes.reference):
+        adresa = link.get("refuri", "")
+        if adresa.startswith("https://www.odoo.com/documentation/"):
+            link["refuri"] = adresa.replace("/ro/", "/", 1)
+
+
 def setup(app):
+    app.connect("doctree-resolved", documentatia_odoo)
     app.connect("html-page-context", adauga_limbile)
     app.connect("build-finished", traduce_etichetele)
