@@ -1,0 +1,670 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/flota/adaugarea-unui-producator.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/flota/adaugarea-unui-producator.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Crearea unui model" href="crearea-unui-model.html"><link rel="prev" title="Flotă" href="../flota.html">
+        <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/flota/adaugarea-unui-producator.html">
+        <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
+        <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
+
+    <!-- Generated with Sphinx 8.2.3 and Furo 2025.12.19 -->
+        <title>Adăugarea unui producător - Odoo 20 Manual</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/terrabit.css?v=6ecda574" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #006F42;
+  --color-brand-content: #006F42;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #9CCB8E;
+  --color-brand-content: #9CCB8E;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #9CCB8E;
+  --color-brand-content: #9CCB8E;
+  --font-stack: Arial, Helvetica, sans-serif;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">Odoo 20 Manual</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  <div class="sidebar-logo-container">
+    <img class="sidebar-logo only-light" src="../_static/terrabit_logo.svg" alt="Light Logo"/>
+    <img class="sidebar-logo only-dark" src="../_static/terrabit_logo_dark.svg" alt="Dark Logo"/>
+  </div>
+  
+  <span class="sidebar-brand-text">Odoo 20 Manual</span>
+  
+</a><div class="tb-versiuni">
+  <span class="tb-versiune-activa" aria-current="true">Odoo 20</span>
+  <a href="https://www.terrabit.ro/manuale">Odoo 19</a>
+</div><div class="tb-versiuni tb-limbi">
+  <a href="../../flota/adaugarea-unui-producator.html" hreflang="ro" lang="ro">Română</a>
+  <span class="tb-versiune-activa" aria-current="true" lang="en">English</span>
+</div><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul class="current">
+<li class="toctree-l1 has-children"><a class="reference internal" href="../procese-esentiale.html">Procese esențiale</a><input aria-label="Toggle navigation of Procese esențiale" class="toctree-checkbox" id="toctree-checkbox-1" name="toctree-checkbox-1" role="switch" type="checkbox"/><label for="toctree-checkbox-1"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../procese-esentiale/cautare-filtrare-grupare-inregistrari.html">Căutare, filtrare, grupare înregistrări</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../procese-esentiale/creare-to-do.html">Creare To-Do</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../contacte.html">Contacte</a><input aria-label="Toggle navigation of Contacte" class="toctree-checkbox" id="toctree-checkbox-2" name="toctree-checkbox-2" role="switch" type="checkbox"/><label for="toctree-checkbox-2"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/gestionare-contacte.html">Gestionare contacte</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/date-comerciale-contact.html">Datele comerciale și de facturare ale contactului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/date-personale-si-partener-generic.html">Datele personale și partenerul generic</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/imbinare-contacte.html">Îmbinare contacte</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/etichetare-contacte.html">Etichetare contacte</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/arhivare-contacte.html">Arhivare contacte</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/creare-cont-bancar-in-contact.html">Creare cont bancar în contact</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../crm.html">CRM</a><input aria-label="Toggle navigation of CRM" class="toctree-checkbox" id="toctree-checkbox-3" name="toctree-checkbox-3" role="switch" type="checkbox"/><label for="toctree-checkbox-3"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../crm/gestionare-echipe-de-vanzari.html">Gestionare echipe de vânzări</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../crm/configurare-tipuri-de-activitate.html">Configurare tipuri de activitate</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../crm/creare-oportunitate-trimitere-oferte.html">Creare oportunitate și trimitere oferte</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../crm/gestionare-oportunitati-pierdute.html">Gestionare oportunități pierdute</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../vanzari.html">Sales</a><input aria-label="Toggle navigation of Sales" class="toctree-checkbox" id="toctree-checkbox-4" name="toctree-checkbox-4" role="switch" type="checkbox"/><label for="toctree-checkbox-4"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/formular-de-oferta.html">Quotation template</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/formular-de-oferta-tiparire.html">Quotation template - printing and sending</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/configurare-liste-de-pret.html">Pricelist configuration</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-de-vanzare-cu-reducere.html">Sales order with a discount</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/cantitate-minima-si-multiplu.html">Minimum quantity and multiple</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/scanare-cotatie.html">Scanning products into a quotation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-in-valuta.html">Sales order in a foreign currency</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-de-vanzare-livrare-integrala.html">Sales order - full delivery</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-de-vanzare-livrare-cu-restanta.html">Sales order - delivery with a backorder</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-de-vanzare-servicii.html">Sales order - services</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/livrare-directa-de-la-furnizor.html">Dropshipping from the vendor to the customer</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/linii-automate.html">Lines added automatically to a sale: deposits, packaging, pallets</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/amanare-livrare.html">Delaying a delivery until payment</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/greutate-si-volum-pe-documente.html">Weight and volume on orders and invoices</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/declaratia-de-conformitate.html">Declaration of conformity per lot, delivery and invoice</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retur-produse-stocabile.html">Return of storable products</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/facturare-din-livrari.html">Invoicing from deliveries and batches</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/livrare-din-factura.html">Direct sale with delivery from the invoice</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/facturare-doar-din-comenzi.html">Invoicing storable products from orders</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/incasarea-comenzilor.html">Collecting payment for sales orders</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/verificare-comenzi.html">Order verification before processing</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/verificare-comenzi-livrari.html">Daily verification of orders and deliveries</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/urmarire-comenzi-in-lista.html">Tracking orders and their stage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/marja/01-controlul-marjei-prezentare-si-configurare.html">Controlul costului, marjei și profitului pe vânzări</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/marja/02-marja-pe-comanda-si-vanzarea-sub-cost.html">Marja pe comandă și vânzarea sub cost</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/marja/03-costul-marfii-si-costul-kitului.html">Costul mărfii pe comandă și costul kitului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/marja/04-costul-pe-factura-si-raportul-de-profit.html">Costul pe factură și raportul de profit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/marja/05-vanzarile-din-magazin-in-raportul-de-profit.html">Vânzările din magazin în raportul de profit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/tablou-bord-vanzari.html">Sales dashboard</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/analiza-vanzarilor-si-facturilor.html">Sales and invoice analysis</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/generare-awb-curieri.html">Generare AWB curieri</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/generare-awb-curieri-configurare.html">Generare AWB curieri: configurare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retururi-si-garantii/01-retururi-si-garantii-rma.html">Retururi și garanții (RMA)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retururi-si-garantii/02-cererea-de-retur-din-portal.html">Cererea de retur din contul clientului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retururi-si-garantii/03-aprobarea-si-trimiterea-coletului.html">Aprobarea cererii și trimiterea coletului</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retururi-si-garantii/04-receptia-si-verificarea.html">Recepția coletului și verificarea produselor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retururi-si-garantii/05-rezolvarea-si-inchiderea.html">Rezolvarea și închiderea cererii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/retururi-si-garantii/06-extensii-loturi-retragere-asistenta.html">Extensii: loturi, retragerea din contract și asistența</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/limita-de-credit/01-control-limita-de-credit.html">Control limită de credit pentru parteneri</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/limita-de-credit/02-setarile-verificarii.html">Setările verificării limitei de credit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/limita-de-credit/03-confirmarea-comenzilor-peste-limita.html">Confirmarea comenzilor peste limita de credit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/limita-de-credit/04-aprobarea-comenzilor-peste-limita.html">Aprobarea comenzilor peste limita de credit</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../vanzari/limita-de-credit/05-derogarea-temporara.html">Derogarea temporară de la limita de credit</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../achizitii.html">Achiziții</a><input aria-label="Toggle navigation of Achiziții" class="toctree-checkbox" id="toctree-checkbox-5" name="toctree-checkbox-5" role="switch" type="checkbox"/><label for="toctree-checkbox-5"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/achizitie-integrala-produse-stocabile.html">Achiziție integrală produse stocabile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.html">Achiziție produse stocabile cu recepție pe bază de aviz</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/achizitie-de-servicii.html">Achiziție de servicii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/achizitie-produse-in-alta-moneda.html">Achiziție produse în altă monedă</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/comanda-in-eur-factura-in-lei.html">Comandă în EUR, factură în lei</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/adaugare-cost-aditional.html">Adăugare cost adițional</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/receptie-produse-cu-terminal-mobil-scanare.html">Recepție produse cu terminal mobil (scanare)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/retur-de-produse-stocabile.html">Retur de produse stocabile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/cerere-de-oferta-comparativa-oferte-alternative.html">Cerere de ofertă comparativă (oferte alternative)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/import-preturi-de-furnizor-pe-produse.html">Import prețuri de furnizor pe produse</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../achizitii/aprovizionare-la-comanda-mto.html">Aprovizionare la comandă (MTO)</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../inventar.html">Inventar</a><input aria-label="Toggle navigation of Inventar" class="toctree-checkbox" id="toctree-checkbox-6" name="toctree-checkbox-6" role="switch" type="checkbox"/><label for="toctree-checkbox-6"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/gestionare-produse.html">Gestionare produse</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/gestionare-produse-functii-suplimentare.html">Gestionare produse: funcții suplimentare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/variante-si-atribute.html">Variante și atribute</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/variante-si-atribute-reguli-si-cautare.html">Variante și atribute: reguli și căutare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/configurare-produs-de-tip-set.html">Configurare produs de tip set</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/configurare-produs-pret-aditional.html">Configurare produs preț adițional</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/transferuri-interne-de-stoc.html">Transferuri interne de stoc</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/transfer-intre-depozite-in-doi-pasi.html">Transfer între depozite în doi pași</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/transfer-intre-depozite-in-doi-pasi-flux.html">Transfer între depozite în doi pași: fluxul de lucru</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/bon-de-consum.html">Bon de consum</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/definire-reguli-de-comandare.html">Definire reguli de comandare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/instrumente-de-reaprovizionare.html">Instrumente de reaprovizionare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/inventariere-fizica.html">Inventariere fizică</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/inventariere-fizica-pe-document.html">Inventariere pe document</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/obiecte-de-inventar-303-603-8035.html">Obiecte de Inventar (303/603/8035)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/obiecte-de-inventar-scoatere-si-reconciliere.html">Obiecte de inventar: scoatere din gestiune și reconciliere</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../inventar/fisa-de-magazie-si-balanta-analitica-a-stocurilor.html">Fișa de magazie și balanța analitică a stocurilor</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../productie.html">Producție</a><input aria-label="Toggle navigation of Producție" class="toctree-checkbox" id="toctree-checkbox-7" name="toctree-checkbox-7" role="switch" type="checkbox"/><label for="toctree-checkbox-7"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../productie/gestionare-liste-de-materiale.html">Gestionare liste de materiale</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../productie/produs-de-tip-set.html">Produs de tip set</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../productie/definire-centre-de-lucru.html">Definire centre de lucru</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../productie/gestionare-operatii-productie.html">Gestionare operații producție</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../productie/comenzi-de-productie.html">Comenzi de producție</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../productie/gestionare-comenzi-de-lucru.html">Gestionare comenzi de lucru</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../productie/gestionare-comenzi-de-dezmembrare.html">Gestionare comenzi de dezmembrare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../productie/rapoarte-de-productie-standard.html">Rapoarte de producție standard</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../contabilitate.html">Contabilitate</a><input aria-label="Toggle navigation of Contabilitate" class="toctree-checkbox" id="toctree-checkbox-8" name="toctree-checkbox-8" role="switch" type="checkbox"/><label for="toctree-checkbox-8"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/e-factura-clienti.html">E-factura clienți</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/e-factura-clienti-corectare-si-trimitere-automata.html">E-factura clienți: corectare și trimitere automată</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/mesaje-spv.html">Mesaje SPV</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.html">Gestionare facturi furnizori prin Mesaje SPV</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.html">Facturi din SPV și comanda de achiziție</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/importul-facturii-pe-comanda-de-achizitie.html">Importul facturii pe comanda de achiziție</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/reconcilieri-extrase-standard-odoo.html">Reconcilieri extrase standard Odoo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/modele-de-reconciliere.html">Modele de reconciliere</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/urmarire-plati-facturi-scadente.html">Urmărire plăți facturi scadente</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/inregistrare-avans-client-pe-pro-forma.html">Înregistrare avans client pe pro-formă</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.html">Facturi de avans cu TVA – Clienți (419) și Furnizori (4091)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/inregistrare-plata-bon-fiscal-cu-cui.html">Înregistrare plată bon fiscal cu CUI</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/instrumente-de-plata-cecuri-bilete-la-ordin-si-cambii.html">Instrumente de plată: cecuri, bilete la ordin și cambii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/instrumente-de-plata-emise-scadentar-si-corectare.html">Instrumente de plată: cecuri și bilete la ordin emise, scadențar și corectare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.html">Decont de cheltuieli din avans de trezorerie (542) și diurnă</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/decont-de-cheltuieli-card-de-firma-si-sold-542.html">Decont cu card de firmă și sold 542</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/rapoarte-standard-odoo.html">Rapoarte standard Odoo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/fisa-de-cont.html">Fișa de Cont</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/fisa-partenerului-in-valuta.html">Fișa partenerului în valută</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/confirmarea-soldurilor-cu-partenerii-extras-de-cont.html">Confirmarea soldurilor cu partenerii (Extras de cont)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.html">Confirmări de sold: trimitere și răspunsuri</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.html">Decontul de TVA (D300) – generare, verificare și depunere</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/d390-declaratie-recapitulativa-ue.html">D390 — Declarație recapitulativă UE</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generare raport Intrastat</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">Declarația vamală de import (DVI) în Odoo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: onorariul comisionarului vamal și urmărirea declarațiilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/mijloace-fixe.html">Mijloace Fixe</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/mijloace-fixe-operatiuni.html">Mijloace Fixe: operațiuni și rapoarte</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/leasing-financiar-si-operational.html">Leasing financiar și operațional</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/leasing-operational.html">Leasing operațional</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/leasing-operatiuni.html">Leasing: dobândă, valută, închidere și preluare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/subventii-si-fonduri-nerambursabile.html">Subvenții și fonduri nerambursabile</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/subventii-cereri-de-rambursare.html">Subvenții: cererea de rambursare și finalizarea</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/import-note-salarii.html">Import note salarii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/cheltuieli-si-venituri-inregistrate-in-avans-4711-4721.html">Cheltuieli și venituri înregistrate în avans (4711/4721)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/reevaluare-valutara-lunara-omfp-1802-fara-stornare.html">Reevaluare valutară lunară (OMFP 1802, fără stornare)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.html">Închiderea de lună – checklist de închidere a perioadei</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/situatii-lunare-validare-si-blocarea-perioadei.html">Situații lunare, validare și blocarea perioadei</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.html">Închiderea veniturilor și cheltuielilor prin contul 121</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.html">Impozitul pe profit: calcul, D101 și registrul de evidență fiscală</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/declaratia-101-si-registrul-de-evidenta-fiscala.html">Declarația 101 și registrul de evidență fiscală</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contabilitate/export-date-contabile-catre-saga.html">Export date contabile către SAGA</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../casierie.html">Cash management</a><input aria-label="Toggle navigation of Cash management" class="toctree-checkbox" id="toctree-checkbox-9" name="toctree-checkbox-9" role="switch" type="checkbox"/><label for="toctree-checkbox-9"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/01-registrul-de-casa.html">Cash register</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/02-plafoane-de-numerar.html">Cash limits</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/03-tabloul-casa-si-banca.html">The Cash and Bank dashboard and the treasury alerts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/04-dispozitia-de-casa.html">Cash payment or receipt order</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../casierie/05-monetarul-si-inchiderea-zilei.html">Cash count and day closing</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../resurse-umane.html">Resurse umane</a><input aria-label="Toggle navigation of Resurse umane" class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" role="switch" type="checkbox"/><label for="toctree-checkbox-10"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/creare-departamente.html">Creare departamente</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/creare-fisa-angajat.html">Creare fișă angajat</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/creare-fisa-angajat-cv-certificari.html">Creare fișă angajat: CV, competențe și certificări</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/creare-fisa-angajat-date-personale-salarizare.html">Creare fișă angajat: date personale și salarizare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/configurare-tipuri-de-concediu.html">Configurare tipuri de concediu</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/cerere-de-concediu.html">Cerere de concediu</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/aprobare-cerere-de-concediu.html">Aprobare cerere de concediu</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/configurare-plan-de-acumulare.html">Configurare plan de acumulare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/concedii-echipa.html">Tabloul de bord al concediilor echipei</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/export-foaie-colectiva-de-prezenta.html">Export Foaie Colectivă de prezență</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/export-foaie-colectiva-de-prezenta-din-pontaj.html">Foaia colectivă de prezență din Pontaj</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/documente-personal.html">Documente de personal</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/documente-personal-decizii.html">Acte adiționale, decizii și adeverințe</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/reges.html">Raportarea salariaților în REGES-Online</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../resurse-umane/reges-contracte.html">Contracte în REGES-Online</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../prezente.html">Prezențe</a><input aria-label="Toggle navigation of Prezențe" class="toctree-checkbox" id="toctree-checkbox-11" name="toctree-checkbox-11" role="switch" type="checkbox"/><label for="toctree-checkbox-11"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../prezente/creare-prezenta-intrare-si-iesire.html">Creare prezență intrare și ieșire</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../punct-de-vanzare.html">Vânzare din magazin</a><input aria-label="Toggle navigation of Vânzare din magazin" class="toctree-checkbox" id="toctree-checkbox-12" name="toctree-checkbox-12" role="switch" type="checkbox"/><label for="toctree-checkbox-12"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../punct-de-vanzare/vanzarea-din-magazin-cu-factura-si-bon-fiscal.html">Vânzarea din magazin cu factură și bon fiscal</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../punct-de-vanzare/vanzarea-din-magazin-catre-persoane-fizice-cu-bon-fiscal-generic.html">Vânzarea din magazin către persoane fizice cu bon fiscal (Generic)</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../punct-de-vanzare/bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../punct-de-vanzare/bon-pos-configurare.html">Bon fiscal din punctul de vânzare: configurare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../punct-de-vanzare/inchidere-casa.html">Închiderea casei și raportul Z</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../punct-de-vanzare/inchidere-casa-raport-z.html">Închiderea casei: raportul Z în Odoo</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../punct-de-vanzare/inchidere-casa-vanzari-magazin.html">Închiderea casei: vânzările din magazin</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../punct-de-vanzare/retururi-pos.html">Retururi în magazin</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../website.html">Website și magazin online</a><input aria-label="Toggle navigation of Website și magazin online" class="toctree-checkbox" id="toctree-checkbox-13" name="toctree-checkbox-13" role="switch" type="checkbox"/><label for="toctree-checkbox-13"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../website/creare-si-gestionare-website.html">Creare și gestionare website</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../website/adaugare-si-publicare-produse.html">Adăugare și publicare produse</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../website/comanda-online-in-calitate-de-client.html">Comandă online în calitate de client</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../salarizare.html">Salarizare</a><input aria-label="Toggle navigation of Salarizare" class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" role="switch" type="checkbox"/><label for="toctree-checkbox-14"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../salarizare/calcul-salarii.html">Calculul salariilor și sporurilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../salarizare/contabilizare-salarii.html">Contabilizarea salariilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../salarizare/stat-si-plata.html">Statul de plată și plata salariilor prin bancă</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../salarizare/popriri.html">Popriri pe salarii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../salarizare/declaratia-112.html">Declarația 112: generare și verificare</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../salarizare/declaratia-112-depunere.html">Depunerea și plata declarației 112</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../salarizare/majorare-salarii.html">Majorarea colectivă a salariilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../salarizare/avans-chenzinal.html">Avansul chenzinal</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../salarizare/adeverinte.html">Adeverințe salariale</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../salarizare/redirectionare.html">Redirecționarea a 3,5% din impozit</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../cheltuieli.html">Cheltuieli</a><input aria-label="Toggle navigation of Cheltuieli" class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" role="switch" type="checkbox"/><label for="toctree-checkbox-15"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../cheltuieli/inregistrare-cheltuiala-noua.html">Înregistrare cheltuială nouă</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../cheltuieli/aprobare-si-rambursare-cheltuieli.html">Aprobarea și rambursarea cheltuielilor</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../abonamente.html">Abonamente</a><input aria-label="Toggle navigation of Abonamente" class="toctree-checkbox" id="toctree-checkbox-16" name="toctree-checkbox-16" role="switch" type="checkbox"/><label for="toctree-checkbox-16"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../abonamente/configurare-plan-recurent.html">Configurare plan recurent</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../abonamente/configurare-produse.html">Configurare produse</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../abonamente/comanda-de-vanzare-abonament.html">Comandă de vânzare abonament</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../proiecte.html">Proiecte</a><input aria-label="Toggle navigation of Proiecte" class="toctree-checkbox" id="toctree-checkbox-17" name="toctree-checkbox-17" role="switch" type="checkbox"/><label for="toctree-checkbox-17"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../proiecte/crearea-unui-proiect.html">Crearea unui proiect</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../proiecte/tablou-de-bord-proiect.html">Tablou de bord proiect</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../proiecte/creare-proiect-sablon.html">Creare proiect șablon</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../proiecte/crearea-si-editarea-etapelor-sarcinii.html">Crearea și editarea etapelor sarcinii</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../proiecte/crearea-si-configurarea-unei-sarcini.html">Crearea și configurarea unei sarcini</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../proiecte/crearea-subsarcinilor.html">Crearea subsarcinilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../proiecte/generare-sarcini-recurente.html">Generare sarcini recurente</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../fise-de-pontaj.html">Fișe de pontaj</a><input aria-label="Toggle navigation of Fișe de pontaj" class="toctree-checkbox" id="toctree-checkbox-18" name="toctree-checkbox-18" role="switch" type="checkbox"/><label for="toctree-checkbox-18"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../fise-de-pontaj/inregistrare-fisa-de-pontaj.html">Înregistrare fișă de pontaj</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../planificare.html">Planificare</a><input aria-label="Toggle navigation of Planificare" class="toctree-checkbox" id="toctree-checkbox-19" name="toctree-checkbox-19" role="switch" type="checkbox"/><label for="toctree-checkbox-19"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../planificare/definirea-rolurilor.html">Definirea rolurilor</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../planificare/planificarea-turelor.html">Planificarea turelor</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../helpdesk.html">Helpdesk</a><input aria-label="Toggle navigation of Helpdesk" class="toctree-checkbox" id="toctree-checkbox-20" name="toctree-checkbox-20" role="switch" type="checkbox"/><label for="toctree-checkbox-20"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../helpdesk/creare-echipe-helpdesk.html">Creare echipe helpdesk</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../helpdesk/configurare-etape-helpdesk.html">Configurare etape helpdesk</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../helpdesk/configurare-politici-sla.html">Configurare politici SLA</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../helpdesk/creare-tichet-manual.html">Creare tichet manual</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../helpdesk/operare-tichete-receptionate.html">Operare tichete recepționate</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../munca-de-teren.html">Muncă de teren</a><input aria-label="Toggle navigation of Muncă de teren" class="toctree-checkbox" id="toctree-checkbox-21" name="toctree-checkbox-21" role="switch" type="checkbox"/><label for="toctree-checkbox-21"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../munca-de-teren/creare-sarcini-de-service-pe-teren.html">Creare sarcini de service pe teren</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../munca-de-teren/gestionare-produse-tehnicieni.html">Gestionare produse tehnicieni</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../munca-de-teren/executie-lucrare-in-teren.html">Execuție lucrare în teren</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../marketing-e-mail.html">Marketing prin e-mail</a><input aria-label="Toggle navigation of Marketing prin e-mail" class="toctree-checkbox" id="toctree-checkbox-22" name="toctree-checkbox-22" role="switch" type="checkbox"/><label for="toctree-checkbox-22"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../marketing-e-mail/creare-liste-e-mail.html">Creare liste e-mail</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../marketing-e-mail/crearea-unui-e-mail.html">Crearea unui e-mail</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../marketing-social.html">Marketing social</a><input aria-label="Toggle navigation of Marketing social" class="toctree-checkbox" id="toctree-checkbox-23" name="toctree-checkbox-23" role="switch" type="checkbox"/><label for="toctree-checkbox-23"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../marketing-social/creare-si-postare-continut-pe-retelele-sociale.html">Creare și postare conținut pe rețelele sociale</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../marketing-social/creare-campanie-de-marketing-social.html">Creare campanie de marketing social</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../sondaje.html">Sondaje</a><input aria-label="Toggle navigation of Sondaje" class="toctree-checkbox" id="toctree-checkbox-24" name="toctree-checkbox-24" role="switch" type="checkbox"/><label for="toctree-checkbox-24"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../sondaje/creare-si-partajare-sondaj.html">Creare și partajare sondaj</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../documente.html">Documente</a><input aria-label="Toggle navigation of Documente" class="toctree-checkbox" id="toctree-checkbox-25" name="toctree-checkbox-25" role="switch" type="checkbox"/><label for="toctree-checkbox-25"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../documente/gestionare-documente.html">Gestionare documente</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../documente/creare-etichete.html">Creare etichete</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../documente/partajare-si-drepturi-de-acces.html">Partajare și drepturi de acces</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current has-children"><a class="reference internal" href="../flota.html">Flotă</a><input aria-label="Toggle navigation of Flotă" checked="" class="toctree-checkbox" id="toctree-checkbox-26" name="toctree-checkbox-26" role="switch" type="checkbox"/><label for="toctree-checkbox-26"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Adăugarea unui producător</a></li>
+<li class="toctree-l2"><a class="reference internal" href="crearea-unui-model.html">Crearea unui model</a></li>
+<li class="toctree-l2"><a class="reference internal" href="crearea-unui-nou-vehicul.html">Crearea unui nou vehicul</a></li>
+<li class="toctree-l2"><a class="reference internal" href="creare-formular-de-service.html">Creare formular de service</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../mesagerie.html">Mesagerie</a><input aria-label="Toggle navigation of Mesagerie" class="toctree-checkbox" id="toctree-checkbox-27" name="toctree-checkbox-27" role="switch" type="checkbox"/><label for="toctree-checkbox-27"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../mesagerie/creare-canal-de-comunicare.html">Creare canal de comunicare</a></li>
+</ul>
+</li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="../proces-afaceri.html">Proces afaceri</a><input aria-label="Toggle navigation of Proces afaceri" class="toctree-checkbox" id="toctree-checkbox-28" name="toctree-checkbox-28" role="switch" type="checkbox"/><label for="toctree-checkbox-28"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l2"><a class="reference internal" href="../proces-afaceri/inregistrarea-unui-test-acceptanta-utilizatorului.html">Înregistrarea unui Test Acceptanța Utilizatorului (UAT)</a></li>
+</ul>
+</li>
+</ul>
+
+</div></div>
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="adaugarea-unui-producator">
+<span id="adăugarea-unui-producător"></span><h1>Adăugarea unui producător<a class="headerlink" href="#adaugarea-unui-producator" title="Link to this heading">¶</a></h1>
+<p>În <strong>Flotă</strong>, fiecare vehicul are un model, iar fiecare model are un producător. Creați producătorul înainte de model.</p>
+<p>Documentația standard Odoo: <a class="reference external" href="https://www.odoo.com/documentation/20.0/ro/applications/hr/fleet/models.html">https://www.odoo.com/documentation/20.0/ro/applications/hr/fleet/models.html</a></p>
+<section id="inainte-de-a-incepe">
+<span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Aplicația <strong>Flotă</strong> este instalată.</p></li>
+<li><p>Aveți drept de administrator de flotă.</p></li>
+</ul>
+</section>
+<section id="deschideti-lista-de-producatori">
+<span id="1-deschideți-lista-de-producători"></span><h2>1. Deschideți lista de producători<a class="headerlink" href="#deschideti-lista-de-producatori" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Deschideți <strong>Flotă → Configurare → Producători</strong>.</p></li>
+</ul>
+<p><img alt="Meniul Configurare din Flotă, cu opțiunea Producători" src="../_images/fpr_01_meniu.png" /></p>
+<p>Lista are implicit filtrul <strong>Cu modele</strong>, deci arată doar producătorii care au modele. Mulți producători sunt deja definiți.</p>
+<ul class="simple">
+<li><p>Ca să îi vedeți pe toți, scoateți filtrul din caseta de căutare.</p></li>
+<li><p>Verificați dacă producătorul există deja.</p></li>
+</ul>
+</section>
+<section id="creati-producatorul">
+<span id="2-creați-producătorul"></span><h2>2. Creați producătorul<a class="headerlink" href="#creati-producatorul" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Apăsați <strong>Nou(ă)</strong>.</p></li>
+</ul>
+<p><img alt="Lista de producători cu filtrul Cu modele și butonul Nou(ă)" src="../_images/fpr_02_lista.png" /></p>
+<ul class="simple">
+<li><p>Completați <strong>Nume</strong>.</p></li>
+<li><p>La <strong>Sigla</strong>, încărcați o imagine.</p></li>
+<li><p>Salvați cu pictograma în formă de nor, de lângă titlu.</p></li>
+</ul>
+<p><img alt="Formularul de producător cu numele, sigla și pictograma de salvare" src="../_images/fpr_03_formular.png" /></p>
+</section>
+<section id="rezultatul">
+<h2>Rezultatul<a class="headerlink" href="#rezultatul" title="Link to this heading">¶</a></h2>
+<p>Producătorul apare în listă cu numărul lui de modele, la început zero.</p>
+<p><img alt="Cardul producătorului Demo Motors, cu zero modele" src="../_images/fpr_04_card.png" /></p>
+<p>Continuați cu <a class="reference internal" href="crearea-unui-model.html"><span class="std std-doc">Crearea unui model</span></a>.</p>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="crearea-unui-model.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">Crearea unui model</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="../flota.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">Flotă</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2026, Terrabit Solutions
+            </div>
+            Made with 
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Adăugarea unui producător</a><ul>
+<li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
+<li><a class="reference internal" href="#deschideti-lista-de-producatori">1. Deschideți lista de producători</a></li>
+<li><a class="reference internal" href="#creati-producatorul">2. Creați producătorul</a></li>
+<li><a class="reference internal" href="#rezultatul">Rezultatul</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=f0cc672a"></script>
+    <script src="../_static/doctools.js?v=9bcbadda"></script>
+    <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    </body>
+</html>
