@@ -6,6 +6,8 @@ O depun persoanele înregistrate în scopuri de TVA, normal (art. 316) sau speci
 
 Termenul este 25 inclusiv a lunii următoare. Dacă 25 este zi nelucrătoare, termenul este prima zi lucrătoare de după.
 
+**Excepție:** pentru declarația pe noiembrie, calendarul ANAF pe 2026 indică 21 decembrie. Depuneți declarația până la această dată. Dacă 21 decembrie este zi nelucrătoare, depuneți în ultima zi lucrătoare dinainte.
+
 ## Înainte de a începe
 
 - Partenerii din UE au țara și codul de TVA cu prefixul țării.
