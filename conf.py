@@ -29,6 +29,7 @@ html_title = {"ro": "Manual Odoo 20", "en": "Odoo 20 Manual"}[LIMBA]
 html_baseurl = ADRESA + LIMBI[LIMBA][1]
 html_static_path = ["static"]
 html_css_files = ["terrabit.css"]
+html_js_files = [("versiuni.js", {"defer": "defer"})]
 templates_path = ["templates"]
 html_copy_source = False
 html_show_sourcelink = False
@@ -114,6 +115,7 @@ def adauga_limbile(app, pagename, templatename, context, doctree):
         {"cod": cod, "nume": nume, "activa": cod == LIMBA, "url": f"{radacina}{folder}{pagename}.html"}
         for cod, (nume, folder) in LIMBI.items()
     ]
+    context["folder_limba"] = LIMBI[LIMBA][1]
     if doctree is not None:
         context["metatags"] = context.get("metatags", "") + "".join(
             f'\n<link rel="alternate" hreflang="{cod}" href="{ADRESA}{folder}{pagename}.html">'
