@@ -44,6 +44,24 @@ msgstr "the Trade Register number, which appears if it is filled in in the Roman
 msgid "dreptul de utilizator în **Vânzări**, pentru meniul declarațiilor, și în **Inventar**, pentru loturi și livrări."
 msgstr "the user right in **Sales**, for the declarations menu, and in **Inventory**, for lots and deliveries."
 
+msgid "Dacă firma are un cod de formular în sistemul de management al calității, administratorul îl completează o singură dată:"
+msgstr "If the company has a form code in its quality management system, the administrator fills it in only once:"
+
+msgid "Deschideți **Setări → Utilizatori și companii → Companii** și deschideți compania."
+msgstr "Open **Settings → Users & Companies → Companies** and open the company."
+
+msgid "Completați **Cod formular declarație de conformitate**, de exemplu „FC-01”. Salvați."
+msgstr "Fill in **Declaration of Conformity Form Code**, for example \"FC-01\". Save."
+
+msgid "Codul apare la finalul declarației, după semnătură. Dacă lăsați câmpul gol, nu apare nimic."
+msgstr "The code appears at the end of the declaration, after the signature. If you leave the field empty, nothing appears."
+
+msgid "![Formularul companiei, cu câmpul Cod formular declarație de conformitate completat](images/dcf_10_companie_cod_formular.png)"
+msgstr "![The company form, with the Declaration of Conformity Form Code field filled in](images/dcf_10_companie_cod_formular.png)"
+
+msgid "Formularul companiei, cu câmpul Cod formular declarație de conformitate completat"
+msgstr "The company form, with the Declaration of Conformity Form Code field filled in"
+
 msgid "Dacă lucrați cu loturi:"
 msgstr "If you work with lots:"
 
@@ -134,8 +152,11 @@ msgstr "the product name, the lot number and the expiration date, if the lot has
 msgid "lista de sub „este realizat în conformitate cu”;"
 msgstr "the list below “is made in accordance with”;"
 
-msgid "data planului de control al calității."
-msgstr "the date of the quality control plan."
+msgid "data planului de control al calității;"
+msgstr "the date of the quality control plan;"
+
+msgid "codul formularului, dacă este completat pe companie."
+msgstr "the form code, if it is filled in on the company."
 
 msgid "![Declarația de conformitate DC/00001 pentru o vopsea lavabilă, cu lotul, data expirării, standardele și rândul de semnătură](images/dcf_03_declaratie_din_lot.png)"
 msgstr "![Declaration of conformity DC/00001 for a washable paint, with the lot, the expiration date, the standards and the signature line](images/dcf_03_declaratie_din_lot.png)"
@@ -206,8 +227,8 @@ msgstr "The document shows the company, the work point of the warehouse, the cus
 msgid "Coloana **Data expirării** arată data din câmpul **Expirare** al lotului."
 msgstr "The **Expiration Date** column shows the date from the **Expiration** field of the lot."
 
-msgid "La comandă apare referința clientului, deci completați **Referință Client** în comandă. Formularul 2 nu are număr și nu apare în lista declarațiilor."
-msgstr "The customer's reference appears next to the order, so fill in **Customer Reference** on the order. Form 2 has no number and does not appear in the list of declarations."
+msgid "La comandă apare referința clientului, deci completați **Referință Client** în comandă. Formularul 2 nu are număr sau cod de formular și nu apare în lista declarațiilor."
+msgstr "The customer's reference appears next to the order, so fill in **Customer Reference** on the order. Form 2 has no number or form code and does not appear in the list of declarations."
 
 msgid "![Declarația de conformitate 2, cu tabelul produselor, cantitățile, loturile și condițiile de păstrare](images/dcf_06_declaratie_formular_2.png)"
 msgstr "![Declaration of Conformity 2, with the table of products, quantities, lots and storage conditions](images/dcf_06_declaratie_formular_2.png)"
@@ -260,8 +281,8 @@ msgstr "Declarations created earlier from receipts or from vendor bills stay in 
 msgid "În formularul unei declarații puteți corecta **Produs**, **Lot** și **Data Declarație**. Referințele de calitate doar se afișează. Le modificați pe produs."
 msgstr "In the form of a declaration, you can correct **Product**, **Lot** and **Date of Declaration**. The quality references are only displayed. You change them on the product."
 
-msgid "**Atenție:** o declarație retipărită arată referințele actuale ale produsului, nu cele de la prima tipărire."
-msgstr "**Warning:** a reprinted declaration shows the current references of the product, not those from the first printing."
+msgid "**Atenție:** o declarație retipărită arată referințele actuale ale produsului și codul actual al companiei, nu cele de la prima tipărire."
+msgstr "**Warning:** a reprinted declaration shows the current references of the product and the current code of the company, not those from the first printing."
 
 msgid "Pentru a retipări, apăsați meniul **⋮** și selectați **Tipăriți → Declarație de conformitate**."
 msgstr "To reprint, click the **⋮** menu and select **Print → Declaration of Conformity**."
@@ -331,6 +352,12 @@ msgstr "The declaration in Romanian or in English"
 
 msgid "Textul de răspundere are alt conținut în fiecare limbă. Cele două variante nu sunt echivalente. Responsabilul de calitate aprobă textul înainte de trimitere."
 msgstr "The liability text has different content in each language. The two versions are not equivalent. The quality manager approves the text before sending."
+
+msgid "La finalul declarației apare un cod pe care firma nu îl folosește"
+msgstr "At the end of the declaration there is a code that the company does not use"
+
+msgid "Cereți administratorului să corecteze sau să șteargă codul de pe companie."
+msgstr "Ask the administrator to correct or delete the code on the company."
 
 msgid "Formularul 2 arată „Registration Nr.”"
 msgstr "Form 2 shows “Registration Nr.”"

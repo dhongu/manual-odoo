@@ -30,10 +30,9 @@ Odoo creează un transfer de retur în starea **Ciornă**. Returul este o livrar
 
 - În coloana **Necesar**, introduceți cantitatea returnată, de exemplu 3.
 - Ștergeți liniile produselor pe care nu le returnați.
-- Dacă ați primit marfa pe aviz, bifați **Recepție pe aviz** și pe retur.
 - Salvați.
 
-**Atenție:** Odoo nu preia bifa de aviz pe retur. Fără bifă, conturile **408** și de stoc rămân cu solduri greșite.
+Dacă ați primit marfa pe aviz, nu bifați nimic în plus pe retur. La validarea returului, Odoo stornează nota pe **408** a recepției.
 
 Pentru a returna toată marfa, apăsați **Retur toate**. Pentru a aduce toate cantitățile la zero, apăsați **Golește**.
 
@@ -46,7 +45,9 @@ Pentru a returna toată marfa, apăsați **Retur toate**. Pentru a aduce toate c
 
 Returul trece în starea **Efectuat**. Odoo scade marfa din stoc și din coloana **Primit** a comenzii.
 
-**Atenție:** la recepția obișnuită, returul nu generează notă contabilă. Până la nota de credit, contul de stoc include și marfa returnată. Dacă nota nu sosește până la sfârșitul lunii, anunțați contabilul.
+De regulă, marfa primită pe aviz iese la prețul recepției. În unele cazuri, Odoo folosește costul curent: la cost standard, la evaluare pe lot sau dacă marfa recepției a fost deja consumată.
+
+**Atenție:** la recepția fără notă pe **408**, returul nu generează notă contabilă. Până la nota de credit, contul de stoc include și marfa returnată. Dacă nota nu sosește până la sfârșitul lunii, anunțați contabilul.
 
 ![Returul validat, cu butonul Schimb](images/ac002_04_retur_validat.png)
 
@@ -102,4 +103,4 @@ Soldul de plată al facturii scade cu valoarea notei.
 | Furnizorul trimite alte bucăți în locul celor returnate. | Apăsați **Schimb** pe retur. Odoo creează o recepție nouă. |
 | Butonul **Retur** nu apare. | Validați întâi recepția. Pe un retur, Odoo afișează **Schimb** în locul butonului **Retur**. |
 | Factura inițială este deja plătită. | Nota rămâne ca sumă de recuperat. Cereți banii sau folosiți suma la o factură următoare. |
-| Returnați marfă primită pe aviz, cu preț diferit de costul mediu din stoc. | Cereți contabilului să verifice soldul contului **408**. |
+| Contul **408** are sold pentru recepția returnată. | După factură și înainte de nota de credit, soldul este normal. Dacă rămâne sold și după nota de credit, anunțați contabilul. |

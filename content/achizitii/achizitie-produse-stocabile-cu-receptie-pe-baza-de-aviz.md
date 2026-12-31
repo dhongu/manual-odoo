@@ -61,4 +61,4 @@ Contul **408** se închide pentru marfa facturată, TVA-ul intră pe **TVA deduc
 | Ați validat recepția fără bifă. | Nu apare nota pe 408. Dacă factura nu vine în aceeași lună, contabilul înregistrează marfa pe 408. Spuneți-i numărul recepției și valoarea. |
 | Toate recepțiile vin pe aviz. | Cereți administratorului să activeze recepția fără factură pe companie sau pe tipul de operație. |
 | Factura vine după închiderea lunii recepției. | Nu modificați recepția. TVA-ul se deduce pe baza facturii, nu a avizului. Contabilul stabilește luna deducerii. |
-| Returnați marfa primită pe aviz. | Bifați **Recepție pe aviz** și pe retur. Vedeți articolul [Retur de produse stocabile](retur-de-produse-stocabile.md). |
+| Returnați marfa primită pe aviz. | Porniți returul din recepție, cu butonul **Retur**. Odoo stornează singur nota pe **408**, fără bifă pe retur. Vedeți articolul [Retur de produse stocabile](retur-de-produse-stocabile.md). |

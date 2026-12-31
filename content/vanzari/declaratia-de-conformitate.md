@@ -16,6 +16,15 @@ Configurarea se face o singură dată. Aveți nevoie de:
 - numărul de la Registrul Comerțului, care apare dacă este completat în localizarea românească;
 - dreptul de utilizator în **Vânzări**, pentru meniul declarațiilor, și în **Inventar**, pentru loturi și livrări.
 
+Dacă firma are un cod de formular în sistemul de management al calității, administratorul îl completează o singură dată:
+
+- Deschideți **Setări → Utilizatori și companii → Companii** și deschideți compania.
+- Completați **Cod formular declarație de conformitate**, de exemplu „FC-01”. Salvați.
+
+Codul apare la finalul declarației, după semnătură. Dacă lăsați câmpul gol, nu apare nimic.
+
+![Formularul companiei, cu câmpul Cod formular declarație de conformitate completat](images/dcf_10_companie_cod_formular.png)
+
 Dacă lucrați cu loturi:
 
 - Deschideți **Inventar → Configurare → Setări** și bifați **Loturi & Numere seriale**. Salvați.
@@ -63,7 +72,8 @@ Odoo creează declarația lotului, dacă nu există, și generează PDF-ul. Dac�
 1. compania care emite declarația: nume, CUI, număr de registru și adresă;
 2. numele produsului, numărul lotului și data expirării, dacă lotul are expirare;
 3. lista de sub „este realizat în conformitate cu”;
-4. data planului de control al calității.
+4. data planului de control al calității;
+5. codul formularului, dacă este completat pe companie.
 
 ![Declarația de conformitate DC/00001 pentru o vopsea lavabilă, cu lotul, data expirării, standardele și rândul de semnătură](images/dcf_03_declaratie_din_lot.png)
 
@@ -104,7 +114,7 @@ Documentul arată compania, punctul de lucru al depozitului, comanda clientului 
 
 Coloana **Data expirării** arată data din câmpul **Expirare** al lotului.
 
-La comandă apare referința clientului, deci completați **Referință Client** în comandă. Formularul 2 nu are număr și nu apare în lista declarațiilor.
+La comandă apare referința clientului, deci completați **Referință Client** în comandă. Formularul 2 nu are număr sau cod de formular și nu apare în lista declarațiilor.
 
 ![Declarația de conformitate 2, cu tabelul produselor, cantitățile, loturile și condițiile de păstrare](images/dcf_06_declaratie_formular_2.png)
 
@@ -137,7 +147,7 @@ Declarațiile create anterior din recepții sau din facturi de furnizor rămân 
 
 În formularul unei declarații puteți corecta **Produs**, **Lot** și **Data Declarație**. Referințele de calitate doar se afișează. Le modificați pe produs.
 
-**Atenție:** o declarație retipărită arată referințele actuale ale produsului, nu cele de la prima tipărire.
+**Atenție:** o declarație retipărită arată referințele actuale ale produsului și codul actual al companiei, nu cele de la prima tipărire.
 
 Pentru a retipări, apăsați meniul **⋮** și selectați **Tipăriți → Declarație de conformitate**.
 
@@ -157,6 +167,7 @@ Pentru o declarație pe care o faceți fără tipărire, apăsați **Nou(ă)** �
 | Lucrați cu mai multe companii | Declarația se emite de compania documentului. Un lot comun primește o declarație în fiecare companie care îl tipărește. |
 | Selectați în listă mai multe transferuri | Odoo tipărește declarațiile doar pentru livrările din selecție. |
 | Declarația în română sau în engleză | Textul de răspundere are alt conținut în fiecare limbă. Cele două variante nu sunt echivalente. Responsabilul de calitate aprobă textul înainte de trimitere. |
+| La finalul declarației apare un cod pe care firma nu îl folosește | Cereți administratorului să corecteze sau să șteargă codul de pe companie. |
 | Formularul 2 arată „Registration Nr.” | Rubrica este în engleză și rămâne goală. |
 
 Declarația nu generează note contabile.

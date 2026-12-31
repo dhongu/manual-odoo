@@ -52,6 +52,10 @@ Clientul primește pe e-mail fișa de retur, cu un mesaj care nu vorbește despr
 
 ![E-mailul cu fișa de retur pentru o retragere](../images/rma_ret_04_mail_fisa_retragere.png)
 
+Clientul fără cont deschide pagina returului din linkul **Retururile mele** al mesajului. Acolo poate scrie mesaje, de exemplu numărul de expediere. Butoanele din pagină cer autentificare.
+
+**Atenție:** oricine are linkul poate vedea returul și poate scrie pe pagina lui.
+
 Continuați cu recepția, verificarea și **Notă credit**, ca la orice retur.
 
 **Atenție:** returnați banii în cel mult 14 zile de la data la care ați primit declarația de retragere. Folosiți aceeași metodă de plată, dacă nu ați convenit alta cu clientul. Puteți aștepta până primiți produsele sau dovada că au fost trimise, dacă nu v-ați oferit să le ridicați dumneavoastră.
