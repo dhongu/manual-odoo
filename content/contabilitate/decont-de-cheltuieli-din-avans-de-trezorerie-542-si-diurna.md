@@ -4,6 +4,8 @@ Decontul arată cum a cheltuit angajatul banii primiți pentru o deplasare sau o
 
 Ecranele apar numai dacă funcția de decont este instalată. Calculul plafonului de diurnă este o funcție separată.
 
+Dacă angajatul a plătit din banii lui, fără avans, puteți folosi aplicația **Cheltuieli**. Vedeți [Înregistrare cheltuială nouă](../cheltuieli/inregistrare-cheltuiala-noua.md).
+
 ## Moduri de decontare
 
 | Mod | Cum primește angajatul banii |
