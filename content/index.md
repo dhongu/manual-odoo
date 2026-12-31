@@ -7,8 +7,11 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „decont” 
 ```{toctree}
 :maxdepth: 3
 
+vanzari
 productie
 contabilitate
+punct-de-vanzare
+abonamente
 planificare
 helpdesk
 munca-de-teren
