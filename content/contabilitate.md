@@ -1,6 +1,6 @@
 # Contabilitate
 
-E-Factura și mesajele din SPV, extrasele bancare, urmărirea încasărilor, avansurile și declarațiile de TVA.
+E-Factura și mesajele din SPV, extrasele bancare, urmărirea încasărilor, avansurile, rapoartele, confirmarea soldurilor și declarațiile de TVA.
 
 ```{toctree}
 :maxdepth: 1
@@ -29,6 +29,17 @@ contabilitate/urmarire-plati-facturi-scadente
 
 contabilitate/inregistrare-avans-client-pe-pro-forma
 contabilitate/facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091
+```
+
+```{toctree}
+:maxdepth: 1
+:caption: Rapoarte și solduri
+
+contabilitate/rapoarte-standard-odoo
+contabilitate/fisa-de-cont
+contabilitate/fisa-partenerului-in-valuta
+contabilitate/confirmarea-soldurilor-cu-partenerii-extras-de-cont
+contabilitate/confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri
 ```
 
 ```{toctree}
