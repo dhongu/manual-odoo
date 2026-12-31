@@ -1,0 +1,220 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Înregistrarea unui Test Acceptanța Utilizatorului (UAT)"
+msgstr "Record a User Acceptance Test (UAT)"
+
+msgid "Testul de acceptanță arată că un proces funcționează așa cum aveți nevoie. Parcurgeți pașii procesului și notați rezultatul fiecăruia în aplicația **Proces afaceri**."
+msgstr "The acceptance test shows that a process works the way that you need. Go through the steps of the process and record the result of each step in the **Business process** app."
+
+msgid "Aplicația apare numai dacă funcția de procese de implementare este instalată."
+msgstr "The app appears only if the implementation processes feature is installed."
+
+msgid "**Atenție:** porniți testul și notați rezultatele în baza de lucru. Executați operațiunile descrise de pași numai în **baza de test**."
+msgstr "**Warning:** start the test and record the results in the work database. Do the operations described by the steps only in the **test database**."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți un drept de acces la **Proces afaceri**, cel puțin **Utilizator final**."
+msgstr "You have an access right to **Business process**, at least **End User**."
+
+msgid "Procesul are pașii definiți."
+msgstr "The process has its steps defined."
+
+msgid "Implementatorul și-a încheiat testul: **Stadiu test implementator** este **Efectuat**."
+msgstr "The implementer finished their test: **Status internal test** is **Done**."
+
+msgid "1. Alegeți procesul"
+msgstr "1\\. Choose the process"
+
+msgid "Deschideți **Proces afaceri → Proces afaceri → Proces afaceri**."
+msgstr "Open **Business process → Business process → Business Process**."
+
+msgid "În stânga, selectați o arie dacă doriți doar un domeniu."
+msgstr "On the left, select an area if you want only one domain."
+
+msgid "Verificați coloana **Stadiu test implementator**."
+msgstr "Check the **Status internal test** column."
+
+msgid "Apăsați pe procesul de testat."
+msgstr "Click the process to test."
+
+msgid "Dacă nu vedeți coloana, activați-o din pictograma coloanelor din dreapta tabelului."
+msgstr "If you do not see the column, enable it from the columns icon on the right of the table."
+
+msgid "![Lista proceselor, cu stadiul testului implementatorului și procesul VZ01](images/uat1_lista.png)"
+msgstr "![The list of processes, with the status of the implementer test and process VZ01](images/uat1_lista.png)"
+
+msgid "Lista proceselor, cu stadiul testului implementatorului și procesul VZ01"
+msgstr "The list of processes, with the status of the implementer test and process VZ01"
+
+msgid "2. Citiți documentația procesului"
+msgstr "2\\. Read the process documentation"
+
+msgid "Apăsați butonul **Documente**."
+msgstr "Click the **Documents** button."
+
+msgid "Deschideți linkul sau fișierul atașat."
+msgstr "Open the link or the attached file."
+
+msgid "3. Porniți testul"
+msgstr "3\\. Start the test"
+
+msgid "Reveniți la proces și apăsați butonul **Pornire test** din dreapta sus."
+msgstr "Return to the process and click the **Start Test** button at the top right."
+
+msgid "![Formularul procesului, cu butoanele Documente și Pornire test](images/uat2_proces.png)"
+msgstr "![The process form, with the Documents and Start Test buttons](images/uat2_proces.png)"
+
+msgid "Formularul procesului, cu butoanele Documente și Pornire test"
+msgstr "The process form, with the Documents and Start Test buttons"
+
+msgid "**Atenție:** apăsați butonul o singură dată. Fiecare apăsare creează un test nou, cu pașii procesului."
+msgstr "**Warning:** click the button only once. Each click creates a new test, with the steps of the process."
+
+msgid "Un proces aflat în **Proiectare** are și un buton **Pornire test** în stânga. Acela trece procesul în starea **Test** și nu creează un test."
+msgstr "A process in the **Design** state also has a **Start Test** button on the left. That button moves the process to the **Test** state and does not create a test."
+
+msgid "4. Începeți testarea"
+msgstr "4\\. Begin testing"
+
+msgid "Pe testul nou, verificați că **Scop** este **Acceptanță utilizator**."
+msgstr "On the new test, check that **Scope** is **User Acceptance**."
+
+msgid "Apăsați **Pornire**."
+msgstr "Click **Run**."
+
+msgid "![Testul nou, cu butonul Pornire](images/uat3_test_nou.png)"
+msgstr "![The new test, with the Run button](images/uat3_test_nou.png)"
+
+msgid "Testul nou, cu butonul Pornire"
+msgstr "The new test, with the Run button"
+
+msgid "Testul trece în starea **Pornire**. Dacă **Tester** era gol, Odoo vă trece pe dumneavoastră."
+msgstr "The test moves to the **Run** state. If **Tester** was empty, Odoo sets you as the tester."
+
+msgid "5. Parcurgeți pașii și notați rezultatele"
+msgstr "5\\. Go through the steps and record the results"
+
+msgid "Pentru fiecare pas:"
+msgstr "For each step:"
+
+msgid "Executați pasul în baza de test."
+msgstr "Do the step in the test database."
+
+msgid "Completați **Date utilizate** și **Date rezultate**."
+msgstr "Fill in **Data used** and **Data result**."
+
+msgid "La **Rezultat**, selectați **Trecut** sau **Eșuat**."
+msgstr "In **Result**, select **Passed** or **Failed**."
+
+msgid "![Pașii testului, cu două rânduri verzi, unul roșu și progresul de testare](images/uat4_rezultate.png)"
+msgstr "![The test steps, with two green rows, one red row, and the test progress](images/uat4_rezultate.png)"
+
+msgid "Pașii testului, cu două rânduri verzi, unul roșu și progresul de testare"
+msgstr "The test steps, with two green rows, one red row, and the test progress"
+
+msgid "Rândurile trecute apar cu verde, iar cele eșuate cu roșu. **Progres testare** arată procentul de pași trecuți."
+msgstr "Passed rows appear in green and failed rows in red. **Completion Test** shows the percentage of passed steps."
+
+msgid "Dacă aveți nevoie de lămuriri, folosiți **Trimiteți un mesaj**, din partea de mesaje a testului. Mesajul ajunge la persoanele care urmăresc testul."
+msgstr "If you need clarifications, use **Send message**, in the message area of the test. The message reaches the followers of the test."
+
+msgid "6. Deschideți o problemă pe pasul eșuat"
+msgstr "6\\. Open an issue on the failed step"
+
+msgid "Pe rândul eșuat, apăsați pictograma triunghi."
+msgstr "On the failed row, click the triangle icon."
+
+msgid "![Butonul cu triunghi de pe rândul pasului eșuat](images/uat5_pas_esuat.png)"
+msgstr "![The triangle button on the row of the failed step](images/uat5_pas_esuat.png)"
+
+msgid "Butonul cu triunghi de pe rândul pasului eșuat"
+msgstr "The triangle button on the row of the failed step"
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "Completați titlul problemei."
+msgstr "Fill in the title of the issue."
+
+msgid "Descrieți problema în câmpul **Descriere**."
+msgstr "Describe the issue in the **Description** field."
+
+msgid "Apăsați **Trimite**."
+msgstr "Click **Send**."
+
+msgid "**Atenție:** la salvarea unei probleme noi, Odoo trimite un e-mail, dacă serverul de e-mail este configurat."
+msgstr "**Warning:** when you save a new issue, Odoo sends an email, if the email server is configured."
+
+msgid "![Problema nouă, cu descrierea completată și butonul Trimite](images/uat6_problema.png)"
+msgstr "![The new issue, with the description filled in and the Send button](images/uat6_problema.png)"
+
+msgid "Problema nouă, cu descrierea completată și butonul Trimite"
+msgstr "The new issue, with the description filled in and the Send button"
+
+msgid "Problema trece în starea **Deschis**, iar pasul rămâne **Eșuat**. Echipa internă o rezolvă. Când problema este închisă și pasul nu mai are alte probleme deschise, Odoo îl trece pe **Trecut**."
+msgstr "The issue moves to the **Open** state, and the step remains **Failed**. The internal team solves it. When the issue is closed and the step has no other open issues, Odoo moves the step to **Passed**."
+
+msgid "7. Închideți testul"
+msgstr "7\\. Close the test"
+
+msgid "Verificați că toți pașii sunt **Trecut** și că **Progres testare** este 100 %."
+msgstr "Check that all steps are **Passed** and that **Completion Test** is 100%."
+
+msgid "Apăsați **Efectuat**."
+msgstr "Click **Done**."
+
+msgid "![Testul cu toți pașii trecuți, progres 100 % și butonul Efectuat](images/uat7_efectuat.png)"
+msgstr "![The test with all steps passed, 100% progress, and the Done button](images/uat7_efectuat.png)"
+
+msgid "Testul cu toți pașii trecuți, progres 100 % și butonul Efectuat"
+msgstr "The test with all steps passed, 100% progress, and the Done button"
+
+msgid "**Atenție:** la 100 % testul nu se închide singur. Trebuie apăsat **Efectuat**."
+msgstr "**Warning:** at 100% the test does not close by itself. You must click **Done**."
+
+msgid "**Atenție:** **Efectuat** închide testul și când există pași eșuați. Pașii neevaluați devin **Trecut**, iar procesul poate trece în **Gata**. Închideți testul numai după rezolvarea problemelor."
+msgstr "**Warning:** **Done** closes the test even when there are failed steps. The steps that were not evaluated become **Passed**, and the process can move to **Ready**. Close the test only after the issues are solved."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Așteptați date pentru test."
+msgstr "You wait for test data."
+
+msgid "Apăsați **Așteaptă**. Din starea de așteptare, reluați testul cu **Reia**."
+msgstr "Click **Wait**. From the waiting state, continue the test with **Resume**."
+
+msgid "Ați creat din greșeală mai multe teste."
+msgstr "You created several tests by mistake."
+
+msgid "Lucrați într-unul singur și anunțați administratorul de procese."
+msgstr "Work in only one and inform the process administrator."
+
+msgid "Vreți să redeschideți un test închis."
+msgstr "You want to reopen a closed test."
+
+msgid "Apăsați **Ciornă** pe test."
+msgstr "Click **Draft** on the test."
+

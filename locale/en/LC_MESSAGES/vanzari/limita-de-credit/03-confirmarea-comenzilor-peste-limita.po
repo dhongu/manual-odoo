@@ -1,0 +1,94 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Confirmarea comenzilor peste limita de credit"
+msgstr "Confirming orders over the credit limit"
+
+msgid "Vânzătorul confirmă oferta. Dacă Odoo blochează comanda, aprobatorul decide dacă o permite."
+msgstr "The salesperson confirms the quotation. If Odoo blocks the order, the approver decides whether to allow it."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Administratorul a configurat verificarea, după [Setările verificării](02-setarile-verificarii.md)."
+msgstr "The administrator has configured the check, according to [The check settings](02-setarile-verificarii.md)."
+
+msgid "Clientul are o limită de credit sau facturi care intră în verificare."
+msgstr "The customer has a credit limit or invoices that are included in the check."
+
+msgid "1. Creați oferta"
+msgstr "1\\. Create the quotation"
+
+msgid "În **Vânzări**, apăsați **Nou(ă)** și selectați clientul."
+msgstr "In **Sales**, click **New** and select the customer."
+
+msgid "Verificați **Termene plată**, deoarece influențează verificarea."
+msgstr "Check **Payment Terms**, because it influences the check."
+
+msgid "Adăugați produsele și salvați."
+msgstr "Add the products and save."
+
+msgid "2. Urmăriți avertismentele"
+msgstr "2\\. Watch the warnings"
+
+msgid "Pe ofertă pot apărea avertismente orientative, de exemplu că firma a atins limita de credit. Semnul sigur al blocării este butonul **Cere confirmare**."
+msgstr "Guidance warnings can appear on the quotation, for example that the company has reached the credit limit. The sure sign of blocking is the **Req. confirm** button."
+
+msgid "![Oferta cu avertismentul de limită, butoanele Confirmă și Cere confirmare](../images/cr03_01_oferta.png)"
+msgstr "![The quotation with the limit warning, the Confirm and Req. confirm buttons](../images/cr03_01_oferta.png)"
+
+msgid "Oferta cu avertismentul de limită, butoanele Confirmă și Cere confirmare"
+msgstr "The quotation with the limit warning, the Confirm and Req. confirm buttons"
+
+msgid "Avertismentele folosesc datele firmei, și pentru comenzile făcute pe o persoană de contact."
+msgstr "The warnings use the data of the company, also for orders made on a contact person."
+
+msgid "3. Confirmați comanda"
+msgstr "3\\. Confirm the order"
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Dacă verificarea trece, oferta devine **Comandă de vânzare**. Dacă nu trece, Odoo afișează fereastra **Operație invalidă** și nu începe livrarea."
+msgstr "If the check passes, the quotation becomes a **Sales Order**. If it does not pass, Odoo shows the **Invalid Operation** window and does not start the delivery."
+
+msgid "![Fereastra Operație invalidă, cu datoria, comanda curentă și limita](../images/cr03_02_blocat.png)"
+msgstr "![The Invalid Operation window, with the debt, the current order and the limit](../images/cr03_02_blocat.png)"
+
+msgid "Fereastra Operație invalidă, cu datoria, comanda curentă și limita"
+msgstr "The Invalid Operation window, with the debt, the current order and the limit"
+
+msgid "Mesajul este: **„Limita credit atinsă. De încasat: … Comanda curentă: … Limita credit: …”**."
+msgstr "The message is: **“Cannot confirm order. To receive: … Current order: … Credit limit: …”**."
+
+msgid "**Exemplu:** limita este 500 lei, datoria este 320 lei, iar toleranța este 1."
+msgstr "**Example:** the limit is 500 lei, the debt is 320 lei, and the tolerance is 1."
+
+msgid "O comandă de 181 lei se confirmă, deoarece depășirea este de 1 leu."
+msgstr "An order of 181 lei is confirmed, because the excess is 1 leu."
+
+msgid "O comandă de 181,50 lei este blocată."
+msgstr "An order of 181.50 lei is blocked."
+
+msgid "Dacă clientul are facturi restante, comanda este blocată și sub limită: **„Există facturi restante: …”**. Restanța se calculează pe fiecare scadență."
+msgstr "If the customer has overdue invoices, the order is blocked also below the limit: **“There are overdue invoices: …”**. The overdue amount is calculated for each due date."
+
+msgid "Dacă firma este blocată la credit, mesajul spune motivul blocării."
+msgstr "If the company is on credit hold, the message states the hold reason."
+
+msgid "Pentru aprobare, continuați cu [Aprobarea comenzilor peste limită](04-aprobarea-comenzilor-peste-limita.md)."
+msgstr "For approval, continue with [Approving orders over the limit](04-aprobarea-comenzilor-peste-limita.md)."
+

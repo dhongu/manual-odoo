@@ -1,0 +1,181 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Setările verificării limitei de credit"
+msgstr "The credit limit check settings"
+
+msgid "Administratorul stabilește aici ce verifică Odoo la confirmarea unei comenzi de vânzare. Setările se fac o singură dată."
+msgstr "The administrator sets here what Odoo checks when a sales order is confirmed. The settings are made only once."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de un administrator."
+msgstr "You need an administrator."
+
+msgid "Drepturile și limitele sunt în articolul [Control limită de credit](01-control-limita-de-credit.md)."
+msgstr "The access rights and the limits are in the article [Credit limit control](01-control-limita-de-credit.md)."
+
+msgid "1. Activați limita standard"
+msgstr "1\\. Activate the standard limit"
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**."
+msgstr "Open **Accounting → Configuration → Settings**."
+
+msgid "Bifați **Limită de credit pentru vânzări**. Opțiunea este oprită implicit."
+msgstr "Select **Sales Credit Limit**. The option is off by default."
+
+msgid "Opțional, completați **Limită de credit implicită** pentru clienții fără limită proprie."
+msgstr "Optionally, fill in **Default Credit Limit** for customers without their own limit."
+
+msgid "Cu o limită implicită completată, „limita 0” nu mai înseamnă „fără limită” pentru acei clienți."
+msgstr "With a default limit filled in, “limit 0” no longer means “no limit” for those customers."
+
+msgid "2. Setați parametrii de verificare"
+msgstr "2\\. Set the check parameters"
+
+msgid "Deschideți **Vânzări → Configurare → Setări**, secțiunea **Limită de credit**."
+msgstr "Open **Sales → Configuration → Settings**, **Credit Limit** section."
+
+msgid "Modificați setările și apăsați **Salvează**."
+msgstr "Change the settings and click **Save**."
+
+msgid "![Setările limitei de credit, cu Toleranța încadrată](../images/cr02_01_setari.png)"
+msgstr "![The credit limit settings, with the Tolerance highlighted](../images/cr02_01_setari.png)"
+
+msgid "Setările limitei de credit, cu Toleranța încadrată"
+msgstr "The credit limit settings, with the Tolerance highlighted"
+
+msgid "Setare"
+msgstr "Setting"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Valoare inițială"
+msgstr "Initial value"
+
+msgid "**Toleranță limită de credit**"
+msgstr "**Credit Limit Tolerance**"
+
+msgid "Acceptă o depășire mică, de exemplu din rotunjiri."
+msgstr "Accepts a small excess, for example from rounding."
+
+msgid "1"
+msgstr "1"
+
+msgid "**Telefon contabilitate**"
+msgstr "**Accounting Phone**"
+
+msgid "Păstrează numărul contabilității."
+msgstr "Keeps the accounting phone number."
+
+msgid "n/a"
+msgstr "n/a"
+
+msgid "**Comenzi cu termen de plată imediat**"
+msgstr "**Orders with Immediate Payment Terms**"
+
+msgid "Stabilește ce se verifică la plata imediată."
+msgstr "Sets what is checked for immediate payment."
+
+msgid "**Scutită de orice verificare de credit**"
+msgstr "**Exempt from all credit checks**"
+
+msgid "**Ore până la expirarea permisiunii de vânzare peste credit**"
+msgstr "**Hours Before Allow Over Credit Expires**"
+
+msgid "Durata unei excepții temporare."
+msgstr "The duration of a temporary exception."
+
+msgid "24"
+msgstr "24"
+
+msgid "**Calculează creditul din facturi**"
+msgstr "**Calculate Credit from Invoices**"
+
+msgid "Datoria se calculează din facturile neplătite."
+msgstr "The debt is calculated from the unpaid invoices."
+
+msgid "oprit"
+msgstr "off"
+
+msgid "**Comenzi cu o tranzacție de plată**"
+msgstr "**Orders with a Payment Transaction**"
+
+msgid "Ce plată scutește comanda."
+msgstr "Which payment exempts the order."
+
+msgid "**Orice tranzacție**"
+msgstr "**Any transaction**"
+
+msgid "**Conturi suplimentare incluse în datorie**"
+msgstr "**Extra Accounts Counted as Debt**"
+
+msgid "Adaugă soldul altor conturi, de exemplu 4118, 413, 418."
+msgstr "Adds the balance of other accounts, for example 4118, 413, 418."
+
+msgid "gol"
+msgstr "empty"
+
+msgid "**Include comenzile confirmate nefacturate**"
+msgstr "**Count Confirmed Orders Not Yet Invoiced**"
+
+msgid "Adaugă partea nefacturată a comenzilor."
+msgstr "Adds the uninvoiced part of the orders."
+
+msgid "**Clienți fără limită de credit**"
+msgstr "**Customers Without Credit Limit**"
+
+msgid "Ce se verifică la limita 0."
+msgstr "What is checked for a limit of 0."
+
+msgid "**Nimic**"
+msgstr "**Nothing**"
+
+msgid "**Motiv obligatoriu la modificarea limitei de credit**"
+msgstr "**Reason Required to Change a Credit Limit**"
+
+msgid "Cere un motiv la schimbarea limitei pe client."
+msgstr "Requires a reason when the limit on the customer changes."
+
+msgid "**Comenzi cu termen de plată imediat** are trei valori:"
+msgstr "**Orders with Immediate Payment Terms** has three values:"
+
+msgid "**Scutită de orice verificare de credit**: comanda se confirmă fără verificare;"
+msgstr "**Exempt from all credit checks**: the order is confirmed without a check;"
+
+msgid "**Scutită doar de limită**: Odoo verifică restanțele;"
+msgstr "**Exempt from the limit only**: Odoo checks the overdue amounts;"
+
+msgid "**Verificată ca oricare alta**: Odoo verifică limita și restanțele."
+msgstr "**Checked like any other order**: Odoo checks the limit and the overdue amounts."
+
+msgid "**Clienți fără limită de credit** are valorile **Nimic**, **Doar facturile restante** și **Tot ce e deschis**. Ultima refuză comanda dacă există ciorne, facturi neplătite, comenzi nefacturate sau restanțe."
+msgstr "**Customers Without Credit Limit** has the values **Nothing**, **Overdue invoices only** and **Everything open**. The last one refuses the order if there are drafts, unpaid invoices, uninvoiced orders or overdue amounts."
+
+msgid "**Comenzi cu o tranzacție de plată** are și variante care scutesc doar plățile reușite sau pe cele care acoperă totalul."
+msgstr "**Orders with a Payment Transaction** also has options that exempt only successful payments or those that cover the total."
+
+msgid "Cu **Calculează creditul din facturi**, încasările nealocate și soldurile inițiale din note contabile nu intră în calcul."
+msgstr "With **Calculate Credit from Invoices**, unallocated payments and opening balances from journal entries are not included."
+
+msgid "Nu treceți la conturi suplimentare conturile 411, 4111, 461 sau 419. Primele sunt deja în sold, iar 419 este o datorie a firmei."
+msgstr "Do not enter accounts 411, 4111, 461 or 419 as extra accounts. The first ones are already in the balance, and 419 is a debt of the company."
+
+msgid "**Atenție:** alegeți fie contul 418, fie comenzile nefacturate. Împreună, livrările nefacturate se numără de două ori."
+msgstr "**Warning:** choose either account 418 or the uninvoiced orders. Together, the uninvoiced deliveries are counted twice."
+

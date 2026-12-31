@@ -1,0 +1,130 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Aprobarea cererii și trimiterea coletului"
+msgstr "Approving the request and sending the parcel"
+
+msgid "Echipa decide fiecare cerere. După aprobare, clientul primește fișa de retur și trimite coletul."
+msgstr "The team decides each request. After approval, the customer receives the return slip and sends the parcel."
+
+msgid "1. Deschideți cererile de aprobat"
+msgstr "1\\. Open the requests to approve"
+
+msgid "Deschideți **Retururi → Retururi → De aprobat**. Aici sunt cererile în ciornă și cele trimise de clienți."
+msgstr "Open **Returns → Returns → To Approve**. Here are the draft requests and those submitted by customers."
+
+msgid "![Lista Cereri de aprobat, cu o cerere în starea Trimis](../images/rm_10a_aprobat.png)"
+msgstr "![The list of requests to approve, with a request in the Submitted state](../images/rm_10a_aprobat.png)"
+
+msgid "Lista Cereri de aprobat, cu o cerere în starea Trimis"
+msgstr "The list of requests to approve, with a request in the Submitted state"
+
+msgid "Cererile aprobate apar în **Retururi → Retururi → Retururi și garanții**, cu filtrul **În lucru**. **Toate cererile** le arată și pe cele închise."
+msgstr "The approved requests appear in **Returns → Returns → Returns and Warranty Claims**, with the **Open** filter. **All Requests** also shows the closed ones."
+
+msgid "![Registrul Retururi și garanții, cu cererile în lucru și starea fiecăreia](../images/rm_10_registru.png)"
+msgstr "![The Returns and Warranty Claims register, with the open requests and the state of each](../images/rm_10_registru.png)"
+
+msgid "Registrul Retururi și garanții, cu cererile în lucru și starea fiecăreia"
+msgstr "The Returns and Warranty Claims register, with the open requests and the state of each"
+
+msgid "2. Creați o cerere în numele clientului"
+msgstr "2\\. Create a request on behalf of the customer"
+
+msgid "Pe comanda de vânzare confirmată, apăsați **Retur / garanție**. Odoo pregătește cererea cu produsele comenzii."
+msgstr "On the confirmed sales order, click **Return / Warranty**. Odoo prepares the request with the products of the order."
+
+msgid "![Comanda de vânzare, cu butonul Retur / garanție](../images/rm_23_comanda.png)"
+msgstr "![The sales order, with the Return / Warranty button](../images/rm_23_comanda.png)"
+
+msgid "Comanda de vânzare, cu butonul Retur / garanție"
+msgstr "The sales order, with the Return / Warranty button"
+
+msgid "Alegeți **Tip** și motivul de pe fiecare linie, apoi salvați."
+msgstr "Select the **Type** and the reason on each line, then save."
+
+msgid "Apăsați **Trimite** sau direct **Aprobă și trimite fișa**."
+msgstr "Click **Send** or directly **Approve and Send the Slip**."
+
+msgid "Puteți crea cererea și din registru, cu **Nou(ă)**. Cererea primește ca **Responsabil** agentul comenzii."
+msgstr "You can also create the request from the register, with **New**. The request gets the salesperson of the order as **Responsible**."
+
+msgid "3. Analizați cererea"
+msgstr "3\\. Analyze the request"
+
+msgid "Verificați **Tip**, **Responsabil** și **Termen limită**."
+msgstr "Check **Type**, **Responsible** and **Deadline**."
+
+msgid "Comparați **Total**, **Taxă de manipulare** și **De returnat clientului**. Sumele sunt cu TVA."
+msgstr "Compare **Total**, **Handling Fee** and **Refundable To The Customer**. The amounts include VAT."
+
+msgid "Pe fiecare linie, verificați **Motiv**, **Taxă %** și **Ce s-a întâmplat**."
+msgstr "On each line, check **Reason**, **Fee %** and **What Happened**."
+
+msgid "![Cererea trimisă, cu butoanele Aprobă și trimite fișa și Refuză](../images/rm_12_decizie.png)"
+msgstr "![The submitted request, with the Approve and Send the Slip and Decline buttons](../images/rm_12_decizie.png)"
+
+msgid "Cererea trimisă, cu butoanele Aprobă și trimite fișa și Refuză"
+msgstr "The submitted request, with the Approve and Send the Slip and Decline buttons"
+
+msgid "Dacă motivul cere poze și clientul nu a trimis niciuna, Odoo afișează un avertisment. Cereți pozele înainte de aprobare."
+msgstr "If the reason requires photos and the customer did not send any, Odoo shows a warning. Ask for the photos before approval."
+
+msgid "**Termen limită** este data până la care ați promis un răspuns. Câmpul nu se completează singur din setarea **Răspundem în**; îl scrieți manual. La aprobare, Odoo programează o activitate cu această dată."
+msgstr "**Deadline** is the date by which you promised an answer. The field is not filled in automatically from the **Answer Within** setting; you write it manually. On approval, Odoo schedules an activity with this date."
+
+msgid "4. Aprobați sau refuzați cererea"
+msgstr "4\\. Approve or decline the request"
+
+msgid "Pentru aprobare, apăsați **Aprobă și trimite fișa**. Cererea trece în **Aprobat**, iar clientul primește pe e-mail fișa de retur."
+msgstr "To approve, click **Approve and Send the Slip**. The request moves to **Approved**, and the customer receives the return slip by email."
+
+msgid "Pentru refuz, scrieți explicația în pagina **Ce îi spunem clientului**. Apoi apăsați **Refuză** și confirmați."
+msgstr "To decline, write the explanation on the **What We Tell The Customer** tab. Then click **Decline** and confirm."
+
+msgid "La refuz, cererea trece în **Refuzat**, iar clientul primește un e-mail cu explicația."
+msgstr "On refusal, the request moves to **Refused**, and the customer receives an email with the explanation."
+
+msgid "5. Clientul trimite coletul"
+msgstr "5\\. The customer sends the parcel"
+
+msgid "Clientul descarcă fișa cu **Descarcă fișa de retur (PDF)** și o pune în colet."
+msgstr "The customer downloads the slip with **Download the return slip (PDF)** and puts it in the parcel."
+
+msgid "Trimite coletul la adresa de pe fișă."
+msgstr "The customer sends the parcel to the address on the slip."
+
+msgid "Opțional, completează **Numărul AWB cu care ai trimis coletul** și apasă **Am trimis coletul**."
+msgstr "Optionally, the customer fills in **The tracking number you sent the parcel with** and clicks **I have sent the parcel**."
+
+msgid "![Fișa de retur cu codul de bare, adresele și produsele](../images/rm_09_fisa.png)"
+msgstr "![The return slip with the barcode, addresses and products](../images/rm_09_fisa.png)"
+
+msgid "Fișa de retur cu codul de bare, adresele și produsele"
+msgstr "The return slip with the barcode, addresses and products"
+
+msgid "![Pagina cererii aprobate în portal, cu descărcarea fișei și câmpul AWB](../images/rm_07_aprobat.png)"
+msgstr "![The page of the approved request in the portal, with the slip download and the tracking number field](../images/rm_07_aprobat.png)"
+
+msgid "Pagina cererii aprobate în portal, cu descărcarea fișei și câmpul AWB"
+msgstr "The page of the approved request in the portal, with the slip download and the tracking number field"
+
+msgid "Când clientul scrie numărul AWB, cererea trece în **Așteptăm coletul**. Echipa poate face același lucru cu butonul **Coletul e pe drum**."
+msgstr "When the customer writes the tracking number, the request moves to **Awaiting Parcel**. The team can do the same with the **Parcel On Its Way** button."
+
+msgid "Următorul articol: [Recepția coletului și verificarea produselor](04-receptia-si-verificarea.md)."
+msgstr "Next article: [Receiving the parcel and checking the products](04-receptia-si-verificarea.md)."
+

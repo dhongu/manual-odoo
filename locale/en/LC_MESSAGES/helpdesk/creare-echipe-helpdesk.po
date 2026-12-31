@@ -1,0 +1,208 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Creare echipe helpdesk"
+msgstr "Create helpdesk teams"
+
+msgid "O echipă helpdesk grupează tichetele unui domeniu de asistență. Fiecare echipă are propriile etape, membri și reguli."
+msgstr "A helpdesk team groups the tickets of one support area. Each team has its own stages, members and rules."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicația **Serviciu de asistență tehnică** este instalată."
+msgstr "The **Helpdesk** app is installed."
+
+msgid "Aveți drepturi de administrator în această aplicație."
+msgstr "You have administrator rights in this app."
+
+msgid "În exemplu, creați echipa „Asistență IT”."
+msgstr "In the example, you create the \"IT Support\" team."
+
+msgid "1. Creați echipa"
+msgstr "1\\. Create the team"
+
+msgid "Deschideți **Serviciu de asistență tehnică → Configurare → Echipe HelpDesk**."
+msgstr "Open **Helpdesk → Configuration → Helpdesk Teams**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista de echipe, cu butonul Nou(ă) încadrat](images/hec_01_echipe.png)"
+msgstr "![List of teams, with the New button highlighted](images/hec_01_echipe.png)"
+
+msgid "Lista de echipe, cu butonul Nou(ă) încadrat"
+msgstr "List of teams, with the New button highlighted"
+
+msgid "Completați **Nume**."
+msgstr "Fill in **Name**."
+
+msgid "Scrieți o descriere a echipei sub nume."
+msgstr "Write a description of the team under the name."
+
+msgid "Dacă activați **Formular web**, clienții văd descrierea pe pagina de asistență a site-ului."
+msgstr "If you enable **Website Form**, customers see the description on the support page of the website."
+
+msgid "![Numele și descrierea echipei](images/hec_02_nume_descriere.png)"
+msgstr "![Name and description of the team](images/hec_02_nume_descriere.png)"
+
+msgid "Numele și descrierea echipei"
+msgstr "Name and description of the team"
+
+msgid "2. Stabiliți vizibilitatea și atribuirea"
+msgstr "2\\. Set the visibility and the assignment"
+
+msgid "La **Vizibilitate**, alegeți cine vede echipa și tichetele ei:"
+msgstr "In **Visibility**, select who sees the team and its tickets:"
+
+msgid "Opțiune"
+msgstr "Option"
+
+msgid "Cine are acces"
+msgstr "Who has access"
+
+msgid "**Utilizatori interni invitați (privat)**"
+msgstr "**Invited internal users (private)**"
+
+msgid "Utilizatorii interni adăugați ca urmăritori"
+msgstr "Internal users added as followers"
+
+msgid "**Toți utilizatorii interni (companie)**"
+msgstr "**All internal users (company)**"
+
+msgid "Toți utilizatorii interni"
+msgstr "All internal users"
+
+msgid "**Utilizatori portal invitați și toți utilizatorii interni (public)**"
+msgstr "**Invited portal users and all internal users (public)**"
+
+msgid "Toți utilizatorii interni; clienții din portal văd tichetele lor"
+msgstr "All internal users; portal customers see their tickets"
+
+msgid "La **Urmăritori**, adăugați persoanele care primesc notificări despre toate tichetele echipei."
+msgstr "In **Followers**, add the persons who receive notifications about all tickets of the team."
+
+msgid "Pentru atribuire automată, bifați **Alocare automată**. Alegeți metoda și completați **Membrii echipei**."
+msgstr "For automatic assignment, select **Automatic Assignment**. Select the method and fill in **Team Members**."
+
+msgid "![Vizibilitate, urmăritori, alocare automată și membri](images/hec_03_vizibilitate_atribuire.png)"
+msgstr "![Visibility, followers, automatic assignment and members](images/hec_03_vizibilitate_atribuire.png)"
+
+msgid "Vizibilitate, urmăritori, alocare automată și membri"
+msgstr "Visibility, followers, automatic assignment and members"
+
+msgid "Cu **Distribuie tichetele pe baza etichetelor**, fiecare membru primește tichetele cu etichetele lui. Creați etichetele înainte. Un tichet fără etichetă potrivită poate rămâne neatribuit."
+msgstr "With **Dispatch tickets based on tags**, each member receives the tickets with their tags. Create the tags first. A ticket without a matching tag can stay unassigned."
+
+msgid "3. Configurați primirea prin e-mail"
+msgstr "3\\. Configure receiving by email"
+
+msgid "În secțiunea **Canale**, bifați **Email Alias**."
+msgstr "In the **Channels** section, select **Email Alias**."
+
+msgid "Completați **Alias** și domeniul."
+msgstr "Fill in **Alias** and the domain."
+
+msgid "La **Acceptă emailuri de la**, alegeți cine poate trimite la alias."
+msgstr "In **Accept Emails From**, select who can send to the alias."
+
+msgid "Dacă domeniul de alias lipsește, apăsați **Setați un alias de domeniu**. Primirea e-mailurilor cere și un server de e-mail configurat."
+msgstr "If the alias domain is missing, click **Set an Alias Domain**. Receiving emails also requires a configured email server."
+
+msgid "![Aliasul de e-mail al echipei](images/hec_04_canale.png)"
+msgstr "![Email alias of the team](images/hec_04_canale.png)"
+
+msgid "Aliasul de e-mail al echipei"
+msgstr "Email alias of the team"
+
+msgid "4. Activați pontajul și politicile SLA"
+msgstr "4\\. Enable timesheets and SLA policies"
+
+msgid "**Fișe de pontaj**: echipa înregistrează timpul lucrat pe tichete."
+msgstr "**Timesheets**: the team records the time worked on tickets."
+
+msgid "**Facturare timp**: facturați clientului timpul lucrat."
+msgstr "**Time Billing**: you invoice the worked time to the customer."
+
+msgid "**Politici SLA**: echipa urmărește termenele de rezolvare. Regulile le creați separat, în [Configurare politici SLA](configurare-politici-sla.md)."
+msgstr "**SLA Policies**: the team tracks the resolution deadlines. You create the rules separately, in [Configure SLA policies](configurare-politici-sla.md)."
+
+msgid "![Fișe de pontaj, facturare timp și politici SLA](images/hec_05_timp_sla.png)"
+msgstr "![Timesheets, time billing and SLA policies](images/hec_05_timp_sla.png)"
+
+msgid "Fișe de pontaj, facturare timp și politici SLA"
+msgstr "Timesheets, time billing and SLA policies"
+
+msgid "Cu **Evaluări client**, Odoo cere clienților o evaluare prin e-mail."
+msgstr "With **Customer Ratings**, Odoo asks customers for a rating by email."
+
+msgid "5. Configurați închiderea tichetelor"
+msgstr "5\\. Configure ticket closing"
+
+msgid "**Închidere de către clienți**: clientul își poate închide singur tichetul."
+msgstr "**Closure by Customers**: customers can close their own tickets."
+
+msgid "**Închidere automată**: Odoo închide tichetele fără activitate."
+msgstr "**Automatic Closing**: Odoo closes the tickets without activity."
+
+msgid "La **Mută la etapa**, alegeți etapa de închidere."
+msgstr "In **Move to Stage**, select the closing stage."
+
+msgid "La **După**, completați numărul de zile de inactivitate."
+msgstr "In **After**, fill in the number of days without activity."
+
+msgid "![Închiderea de către client și închiderea automată](images/hec_06_autoservire.png)"
+msgstr "![Closure by the customer and automatic closing](images/hec_06_autoservire.png)"
+
+msgid "Închiderea de către client și închiderea automată"
+msgstr "Closure by the customer and automatic closing"
+
+msgid "6. Activați serviciile după vânzare"
+msgstr "6\\. Enable the after-sales services"
+
+msgid "În secțiunea **După Vânzare**, bifați numai opțiunile de care aveți nevoie:"
+msgstr "In the **After-Sales** section, select only the options that you need:"
+
+msgid "**Returnări**: emiteți note de credit."
+msgstr "**Refunds**: you issue credit notes."
+
+msgid "**Carduri cadou** și **Cupoane**: oferiți vouchere sau reduceri."
+msgstr "**Gift Cards** and **Coupons**: you offer vouchers or discounts."
+
+msgid "**Retururi** și **Înlocuiri**: primiți produsul înapoi sau trimiteți altul."
+msgstr "**Returns** and **Replacements**: you receive the product back or send another one."
+
+msgid "**Reparații**: creați comenzi de reparație."
+msgstr "**Repairs**: you create repair orders."
+
+msgid "**Munca de teren**: planificați intervenții la client."
+msgstr "**Field Service**: you plan visits at the customer."
+
+msgid "**Atenție:** la salvare, Odoo poate instala aplicații suplimentare pentru opțiunea bifată. Discutați înainte cu administratorul."
+msgstr "**Warning:** when you save, Odoo can install additional apps for the selected option. Discuss this with your administrator first."
+
+msgid "![Opțiunile din secțiunea După Vânzare](images/hec_07_dupa_vanzare.png)"
+msgstr "![Options in the After-Sales section](images/hec_07_dupa_vanzare.png)"
+
+msgid "Opțiunile din secțiunea După Vânzare"
+msgstr "Options in the After-Sales section"
+
+msgid "Salvați echipa. O echipă nouă primește etapele **Nou(ă)**, **În desfășurare**, **Rezolvat** și **Anulat**. Pentru alte etape, urmați [Configurare etape helpdesk](configurare-etape-helpdesk.md)."
+msgstr "Save the team. A new team gets the stages **New**, **In Progress**, **Solved** and **Cancelled**. For other stages, follow [Configure helpdesk stages](configurare-etape-helpdesk.md)."
+
+msgid "**Proces:** HP001"
+msgstr "**Process:** HP001"
+

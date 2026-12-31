@@ -1,0 +1,388 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Leasing financiar și operațional"
+msgstr "Financial and operational leasing"
+
+msgid "Contractele de leasing se țin în **Împrumuturi și leasing**. Odoo calculează graficul de rate, face notele de la activare și pregătește factura fiecărei rate. Acest articol arată leasingul financiar."
+msgstr "You keep the leasing contracts in **Loans and Leasing**. Odoo calculates the instalment schedule, creates the entries at activation and prepares the bill of each instalment. This article shows financial leasing."
+
+msgid "Fel de leasing"
+msgstr "Kind of leasing"
+
+msgid "Ce se înregistrează"
+msgstr "What is recorded"
+
+msgid "Financiar"
+msgstr "Financial"
+
+msgid "Bunul intră în patrimoniu (21x), datoria pe 1671 / 1672, rata se împarte în principal, dobândă (666) și comision (628)."
+msgstr "The asset is recorded in the company assets (21x), the debt on 1671 / 1672, and the instalment is split into principal, interest (666) and commission (628)."
+
+msgid "Operațional"
+msgstr "Operational"
+
+msgid "Rata este chirie (612), fără bun și fără datorie de leasing în bilanț."
+msgstr "The instalment is rent (612), without an asset and without a leasing debt in the balance sheet."
+
+msgid "Pentru leasingul operațional vedeți articolul [Leasing operațional](leasing-operational.md). Pentru dobândă, valută, închidere și contracte preluate vedeți [Leasing: dobândă, valută, închidere și preluare](leasing-operatiuni.md)."
+msgstr "For operational leasing, see the article [Operational leasing](leasing-operational.md). For interest, currency, closing and contracts taken over, see [Leasing: interest, currency, closing and takeover](leasing-operatiuni.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Ecranele apar numai dacă funcția de leasing este instalată."
+msgstr "The screens appear only if the leasing function is installed."
+
+msgid "Aveți contractul, graficul societății de leasing și firma de leasing creată ca partener."
+msgstr "You have the contract, the schedule from the leasing company and the leasing company created as a partner."
+
+msgid "Verificați tipul **Leasing financiar** în **Contabilitate → Configurare → Contabilitate → Tipuri de împrumut / leasing**."
+msgstr "Check the **Financial Leasing** type in **Accounting → Configuration → Accounting → Loan / Leasing Types**."
+
+msgid "Tipul folosește conturile 1672, 1671, 666, 628, 4426 și furnizorul 404100."
+msgstr "The type uses accounts 1672, 1671, 666, 628, 4426 and the vendor account 404100."
+
+msgid "Conturile 1671 și 1672 sunt analitice din Odoo. Contul legal este 167."
+msgstr "Accounts 1671 and 1672 are sub-accounts in Odoo. The legal account is 167."
+
+msgid "În planul de conturi, verificați că 167200 are tipul **Pasivele Imobilizate**. Planul standard îl creează ca **Datorii Curente**."
+msgstr "In the chart of accounts, check that 167200 has the type **Non-current Liabilities**. The standard chart creates it as **Current Liabilities**."
+
+msgid "Contul de imobilizare (21x) depinde de bun: 2133 pentru mijloace de transport, 2131 pentru echipamente."
+msgstr "The fixed asset account (21x) depends on the asset: 2133 for means of transport, 2131 for equipment."
+
+msgid "1. Creați contractul"
+msgstr "1\\. Create the contract"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Împrumuturi și leasing** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Accounting → Loans and Leasing** and click **New**."
+
+msgid "Completați numărul contractului."
+msgstr "Fill in the contract number."
+
+msgid "La **Tip contract** ①, selectați **Leasing financiar**. Odoo completează felul contractului și conturile din tip."
+msgstr "In **Contract Type** ①, select **Financial Leasing**. Odoo fills in the kind of contract and the accounts from the type."
+
+msgid "La **Finanțator / societate de leasing** ②, selectați firma de pe facturi. Alt partener blochează legarea facturii."
+msgstr "In **Lender / Leasing Company** ②, select the company on the bills. A different partner blocks the link to the bill."
+
+msgid "Lăsați la **Înregistrare rate** ③ varianta **Factura de furnizor a locatorului**."
+msgstr "In **Instalment Posting** ③, keep the option **Lessor's Vendor Bill**."
+
+msgid "Completați **Denumire bun** ④ și **Monedă**."
+msgstr "Fill in **Asset Name** ④ and **Currency**."
+
+msgid "În **Parametri financiari**:"
+msgstr "In **Financial Parameters**:"
+
+msgid "**Dată start** ⑤: data de la care curg ratele și la care Odoo înregistrează bunul. Dacă bunul se predă la altă dată, stabiliți data prin politica contabilă;"
+msgstr "**Start Date** ⑤: the date from which the instalments run and on which Odoo records the asset. If the asset is handed over on a different date, set the date according to the accounting policy;"
+
+msgid "**Număr rate lunare** ⑥;"
+msgstr "**Number of Monthly Instalments** ⑥;"
+
+msgid "**Sumă finanțată (fără TVA)** ⑦, care include valoarea reziduală, și **Avans (fără TVA)** ⑧;"
+msgstr "**Financed Amount (excl. VAT)** ⑦, which includes the residual value, and **Down Payment (excl. VAT)** ⑧;"
+
+msgid "**Tip valoare reziduală**: sumă sau **Procent din valoarea bunului**, apoi valoarea;"
+msgstr "**Residual Type**: amount or **Percent of asset value**, then the value;"
+
+msgid "**Dobândă anuală (%)** ⑨, **Metodă de rambursare** și **Calcul zile**;"
+msgstr "**Annual Interest Rate (%)** ⑨, **Amortization Method** and **Day Count**;"
+
+msgid "**Regim TVA** ⑩ și **Cotă TVA (%)**."
+msgstr "**VAT Regime** ⑩ and **VAT Rate (%)**."
+
+msgid "![Contract de leasing financiar în ciornă, cu parametrii completați](images/lef_01_contract.png)"
+msgstr "![A draft financial leasing contract, with the parameters filled in](images/lef_01_contract.png)"
+
+msgid "Contract de leasing financiar în ciornă, cu parametrii completați"
+msgstr "A draft financial leasing contract, with the parameters filled in"
+
+msgid "Exemplu: autoutilitară, finanțat 120.000 lei, avans 20.000 lei, reziduală 10%, 36 de rate, dobândă 8%. Autoutilitara este folosită exclusiv în scop economic."
+msgstr "Example: a van, financed amount 120,000 lei, down payment 20,000 lei, residual value 10%, 36 instalments, interest 8%. The van is used only for business purposes."
+
+msgid "În pagina **Contabilitate** a contractului, completați **Cont imobilizare (21x)**, de exemplu 213300. Odoo nu îl completează singur."
+msgstr "On the **Accounting** tab of the contract, fill in **Fixed Asset Account (21x)**, for example 213300. Odoo does not fill it in automatically."
+
+msgid "Verificați **Cont comision** și **Cont furnizor**."
+msgstr "Check **Commission Account** and **Payable Account**."
+
+msgid "2. Adăugați comisionul lunar"
+msgstr "2\\. Add the monthly commission"
+
+msgid "Facturile de leasing au de obicei principal, dobândă și comision. Completați comisionul înainte de grafic, ca rata din grafic să fie egală cu factura."
+msgstr "Leasing bills usually have principal, interest and commission. Fill in the commission before the schedule, so that the instalment in the schedule is equal to the bill."
+
+msgid "Deschideți pagina **Preluare și comisioane** ①."
+msgstr "Open the **Takeover and Commissions** tab ①."
+
+msgid "La **Comision lunar** ②, introduceți suma fără TVA."
+msgstr "In **Monthly Commission** ②, enter the amount without VAT."
+
+msgid "![Comisionul lunar de 50 lei în pagina Preluare și comisioane](images/lef_02_comision.png)"
+msgstr "![The monthly commission of 50 lei on the Takeover and Commissions tab](images/lef_02_comision.png)"
+
+msgid "Comisionul lunar de 50 lei în pagina Preluare și comisioane"
+msgstr "The monthly commission of 50 lei on the Takeover and Commissions tab"
+
+msgid "La vehicule de cel mult 3.500 kg și 9 scaune, folosite și personal, TVA se deduce 50%. Alegeți **Taxă achiziție** potrivită, în pagina **Contabilitate**."
+msgstr "For vehicles of at most 3,500 kg and 9 seats, also used for personal purposes, 50% of the VAT is deducted. Select the appropriate **Purchase Tax** on the **Accounting** tab."
+
+msgid "3. Generați graficul și activați contractul"
+msgstr "3\\. Generate the schedule and activate the contract"
+
+msgid "Apăsați **Generează grafic**."
+msgstr "Click **Generate Schedule**."
+
+msgid "Comparați ratele și totalurile cu graficul societății de leasing."
+msgstr "Compare the instalments and the totals with the schedule from the leasing company."
+
+msgid "Dacă diferă, corectați datele și apăsați din nou **Generează grafic**."
+msgstr "If they are different, correct the data and click **Generate Schedule** again."
+
+msgid "În exemplu, rata 1 are principal 2.614,99, dobândă 800,00, comision 50,00 și TVA 727,65: total 4.192,64 lei."
+msgstr "In the example, instalment 1 has principal 2,614.99, interest 800.00, commission 50.00 and VAT 727.65: total 4,192.64 lei."
+
+msgid "**Atenție:** după activare, parametrii financiari și ratele nu se mai pot modifica. Verificați graficul înainte."
+msgstr "**Warning:** after activation, the financial parameters and the instalments can no longer be changed. Check the schedule first."
+
+msgid "Apăsați **Activează contractul**."
+msgstr "Click **Activate Contract**."
+
+msgid "Odoo trece contractul în **Activ** și postează două note, la data de start:"
+msgstr "Odoo moves the contract to **Active** and posts two entries, on the start date:"
+
+msgid "Notă"
+msgstr "Entry"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Suma"
+msgstr "Amount"
+
+msgid "Activare leasing"
+msgstr "Leasing activation"
+
+msgid "213300 Mijloace de transport"
+msgstr "213300 Means of transport"
+
+msgid "167200 (peste un an)"
+msgstr "167200 (over one year)"
+
+msgid "140.000,00"
+msgstr "140,000.00"
+
+msgid "Reclasificare sub un an"
+msgstr "Reclassification within one year"
+
+msgid "167200"
+msgstr "167200"
+
+msgid "167100 (sub un an)"
+msgstr "167100 (within one year)"
+
+msgid "52.556,43"
+msgstr "52,556.43"
+
+msgid "Activarea nu creează mijlocul fix pentru amortizare."
+msgstr "The activation does not create the fixed asset for depreciation."
+
+msgid "Creați bunul din lista **Active**, cu valoarea din nota de activare (140.000 lei)."
+msgstr "Create the asset from the **Assets** list, with the value in the activation entry (140,000 lei)."
+
+msgid "Completați-l și confirmați-l după articolul [Mijloace fixe](mijloace-fixe.md), de la pasul 5."
+msgstr "Fill it in and confirm it according to the article [Fixed assets](mijloace-fixe.md), from step 5."
+
+msgid "**Atenție:** nu faceți altă factură sau notă pe 213300. Valoarea este deja înregistrată la activare."
+msgstr "**Warning:** do not create another bill or entry on 213300. The value is already recorded at activation."
+
+msgid "4. Înregistrați facturile ratelor"
+msgstr "4\\. Record the instalment bills"
+
+msgid "Fiecare rată se înregistrează prin factura societății de leasing. Nu faceți o notă separată."
+msgstr "Each instalment is recorded with the bill of the leasing company. Do not create a separate entry."
+
+msgid "Factura nu a venit din SPV"
+msgstr "The bill did not come from SPV (the ANAF virtual private space)"
+
+msgid "Deschideți pagina **Grafic de rambursare**."
+msgstr "Open the **Repayment Schedule** tab."
+
+msgid "Începeți cu avansul ①. Avansul are numai linia de principal."
+msgstr "Start with the down payment ①. The down payment has only the principal line."
+
+msgid "Pe rândul ratei, apăsați **Creează factură furnizor** ②. Pe un ecran îngust, butonul apare scurtat."
+msgstr "On the instalment row, click **Create Vendor Bill** ②. On a narrow screen, the button appears shortened."
+
+msgid "![Graficul contractului activ, cu butonul Creează factură furnizor pe fiecare rată](images/lef_03_grafic.png)"
+msgstr "![The schedule of the active contract, with the Create Vendor Bill button on each instalment](images/lef_03_grafic.png)"
+
+msgid "Graficul contractului activ, cu butonul Creează factură furnizor pe fiecare rată"
+msgstr "The schedule of the active contract, with the Create Vendor Bill button on each instalment"
+
+msgid "Completați **Referință factură** ① și **Data scadenței** ② de pe factura primită."
+msgstr "Fill in the **Bill Reference** ① and the **Due Date** ② from the received bill."
+
+msgid "Verificați **Rate leasing** ③."
+msgstr "Check **Leasing Instalments** ③."
+
+msgid "Verificați liniile ④: principal pe 167100, dobândă pe 666000, comision pe 628000."
+msgstr "Check the lines ④: principal on 167100, interest on 666000, commission on 628000."
+
+msgid "Apăsați **Confirmă** ⑤."
+msgstr "Click **Confirm** ⑤."
+
+msgid "![Factura ratei 1 în ciornă, cu rata legată și liniile de principal, dobândă și comision](images/lef_04_factura.png)"
+msgstr "![The draft bill of instalment 1, with the linked instalment and the lines for principal, interest and commission](images/lef_04_factura.png)"
+
+msgid "Factura ratei 1 în ciornă, cu rata legată și liniile de principal, dobândă și comision"
+msgstr "The draft bill of instalment 1, with the linked instalment and the lines for principal, interest and commission"
+
+msgid "Nota facturii de rata 1:"
+msgstr "The journal entry of the bill for instalment 1:"
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "167100 Datoria de leasing, sub un an"
+msgstr "167100 Leasing debt, within one year"
+
+msgid "2.614,99"
+msgstr "2,614.99"
+
+msgid "666000 Cheltuieli cu dobânzile"
+msgstr "666000 Interest expenses"
+
+msgid "800,00"
+msgstr "800.00"
+
+msgid "628000 Comision de administrare"
+msgstr "628000 Administration commission"
+
+msgid "50,00"
+msgstr "50.00"
+
+msgid "442600 TVA deductibilă"
+msgstr "442600 Deductible VAT"
+
+msgid "727,65"
+msgstr "727.65"
+
+msgid "404100 Furnizori de imobilizări"
+msgstr "404100 Suppliers of fixed assets"
+
+msgid "4.192,64"
+msgstr "4,192.64"
+
+msgid "Factura de avans din exemplu are 20.000 lei pe 167100, plus TVA 4.200 lei. După confirmare, rata devine **Înregistrată**."
+msgstr "The down payment bill in the example has 20,000 lei on 167100, plus VAT 4,200 lei. After you confirm, the instalment becomes **Posted**."
+
+msgid "Factura a venit din SPV"
+msgstr "The bill came from SPV"
+
+msgid "Deschideți factura ciornă din **Contabilitate → Furnizori → Facturi**."
+msgstr "Open the draft bill from **Accounting → Vendors → Bills**."
+
+msgid "La **Rate leasing**, selectați rata. Lista arată ratele în așteptare ale aceluiași furnizor."
+msgstr "In **Leasing Instalments**, select the instalment. The list shows the pending instalments of the same vendor."
+
+msgid "Modificați conturile liniilor: principal 167100, dobândă 666000, comision 628000."
+msgstr "Change the accounts of the lines: principal 167100, interest 666000, commission 628000."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Odoo compară principalul, dobânda și comisionul de pe factură cu rata aleasă. Dacă diferă, blochează confirmarea și arată diferența."
+msgstr "Odoo compares the principal, the interest and the commission on the bill with the selected instalment. If they are different, it blocks the confirmation and shows the difference."
+
+msgid "Corectați factura. Dacă diferența este reală, bifați **Acceptă diferențele față de grafic** și completați motivul."
+msgstr "Correct the bill. If the difference is real, select **Accept Differences from Schedule** and fill in the reason."
+
+msgid "**Atenție:** o diferență acceptată la principal rămâne pe contul de datorie. Stabiliți nota de corecție prin politica contabilă, altfel contractul nu se poate finaliza."
+msgstr "**Warning:** an accepted difference in the principal stays on the debt account. Set the correction entry according to the accounting policy, otherwise the contract cannot be closed."
+
+msgid "5. Rulați notele de sfârșit de lună"
+msgstr "5\\. Run the month-end entries"
+
+msgid "O parte din datoria pe termen lung trece lunar pe termen scurt."
+msgstr "Each month, part of the long-term debt moves to short-term debt."
+
+msgid "Deschideți contractul și apăsați **Note de sfârșit de lună** ①."
+msgstr "Open the contract and click **Month-end Entries** ①."
+
+msgid "Deschideți pagina **Note de sfârșit de lună** ② și verificați notele ③."
+msgstr "Open the **Month-end Entries** tab ② and check the entries ③."
+
+msgid "![Notele de reclasificare sub un an, cu nota de la 31 octombrie](images/lef_05_note_luna.png)"
+msgstr "![The entries for reclassification within one year, with the entry of October 31](images/lef_05_note_luna.png)"
+
+msgid "Notele de reclasificare sub un an, cu nota de la 31 octombrie"
+msgstr "The entries for reclassification within one year, with the entry of October 31"
+
+msgid "**Atenție:** notele se postează direct. În exemplu, la 31 octombrie: 167200 debit 2.832,03 lei, 167100 credit 2.832,03 lei."
+msgstr "**Warning:** the entries are posted directly. In the example, on October 31: 167200 debit 2,832.03 lei, 167100 credit 2,832.03 lei."
+
+msgid "Odoo face notele numai pentru lunile încheiate. Dobânda dintre ultima scadență și sfârșitul perioadei nu se calculează automat. Înregistrați-o manual (666000 = 168710) și stornați nota la începutul lunii următoare."
+msgstr "Odoo creates the entries only for the finished months. The interest between the last due date and the end of the period is not calculated automatically. Record it manually (666000 = 168710) and reverse the entry at the start of the following month."
+
+msgid "Dobânda viitoare se ține în afara bilanțului, în contul 8051. Odoo nu face această notă."
+msgstr "The future interest is kept off the balance sheet, in account 8051. Odoo does not create this entry."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Activarea afișează că graficul nu corespunde parametrilor."
+msgstr "The activation shows that the schedule does not match the parameters."
+
+msgid "Ați schimbat un parametru. Apăsați din nou **Generează grafic**."
+msgstr "You changed a parameter. Click **Generate Schedule** again."
+
+msgid "Ați greșit o dată la un contract fără facturi."
+msgstr "You entered wrong data on a contract without bills."
+
+msgid "Anulați notele contractului, apăsați **Resetează la ciornă** și regenerați graficul."
+msgstr "Cancel the entries of the contract, click **Reset to Draft** and generate the schedule again."
+
+msgid "Rata nu apare în **Rate leasing**."
+msgstr "The instalment does not appear in **Leasing Instalments**."
+
+msgid "Verificați starea ratei, furnizorul și dacă rata este pe altă factură ciornă."
+msgstr "Check the state of the instalment, the vendor and whether the instalment is on another draft bill."
+
+msgid "Factura cuprinde asigurarea bunului."
+msgstr "The bill includes the insurance of the asset."
+
+msgid "Asigurarea refacturată la costul exact este fără TVA. Treceți-o pe 613000, separat de rată și de comision."
+msgstr "Insurance that is re-invoiced at the exact cost is without VAT. Enter it on 613000, separately from the instalment and the commission."
+
+msgid "Un bun în leasing se recepționează."
+msgstr "A leased asset is received in the warehouse."
+
+msgid "Stabiliți prin politica contabilă fluxul recepției, ca bunul să nu intre de două ori."
+msgstr "Set the receipt flow in the accounting policy, so that the asset is not recorded twice."
+

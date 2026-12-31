@@ -1,0 +1,172 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Gestionare produse tehnicieni"
+msgstr "Manage technician products"
+
+msgid "Tehnicienii adaugă produsele folosite direct din sarcină. Odoo le ia din depozitul tehnicianului și le adaugă pe comanda de vânzare."
+msgstr "Technicians add the used products directly from the task. Odoo takes them from the warehouse of the technician and adds them to the sales order."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicațiile **Munca de teren**, **Inventar** și **Vânzări** sunt instalate."
+msgstr "The **Field Service**, **Inventory** and **Sales** apps are installed."
+
+msgid "Produsele sunt de tip **Bunuri**, cu urmărirea stocului activată."
+msgstr "The products are of type **Goods**, with inventory tracking enabled."
+
+msgid "Fiecare vehicul are un depozit propriu, creat în **Inventar → Configurare → Depozite**."
+msgstr "Each vehicle has its own warehouse, created in **Inventory → Configuration → Warehouses**."
+
+msgid "Depozitul vehiculului are stoc, adus prin transfer din depozitul central. Pentru transport, întocmiți avizul de însoțire a mărfii, cu mențiunea „Fără factură”."
+msgstr "The warehouse of the vehicle has stock, brought by transfer from the central warehouse. For the transport, issue the delivery notice for the goods, with the mention \"Fără factură\" (Without invoice)."
+
+msgid "1. Activați produsele în sarcini"
+msgstr "1\\. Enable products on tasks"
+
+msgid "Deschideți **Munca de teren → Configurare → Setări**."
+msgstr "Open **Field Service → Configuration → Settings**."
+
+msgid "Bifați **Facturare timp și materiale** și salvați."
+msgstr "Select **Time and Material Invoicing** and save."
+
+msgid "![Setările Munca de teren, cu opțiunea Facturare timp și materiale încadrată](images/tpr_01_setari.png)"
+msgstr "![Field Service settings, with the Time and Material Invoicing option highlighted](images/tpr_01_setari.png)"
+
+msgid "Setările Munca de teren, cu opțiunea Facturare timp și materiale încadrată"
+msgstr "Field Service settings, with the Time and Material Invoicing option highlighted"
+
+msgid "2. Stabiliți depozitul tehnicianului"
+msgstr "2\\. Set the warehouse of the technician"
+
+msgid "Tehnicianul face acest pas din contul lui."
+msgstr "The technician does this step from their own account."
+
+msgid "Apăsați pe inițiala numelui, din dreapta sus, și selectați **Preferințele mele**."
+msgstr "Click the initial of your name, at the top right, and select **My Preferences**."
+
+msgid "La **Depozit implicit**, alegeți depozitul vehiculului."
+msgstr "In **Default Warehouse**, select the warehouse of the vehicle."
+
+msgid "Apăsați **Actualizați preferințele**."
+msgstr "Click **Update Preferences**."
+
+msgid "![Fereastra de preferințe, cu depozitul implicit și butonul de actualizare încadrate](images/tpr_02_preferinte_depozit.png)"
+msgstr "![Preferences window, with the default warehouse and the update button highlighted](images/tpr_02_preferinte_depozit.png)"
+
+msgid "Fereastra de preferințe, cu depozitul implicit și butonul de actualizare încadrate"
+msgstr "Preferences window, with the default warehouse and the update button highlighted"
+
+msgid "Câmpul apare numai dacă există cel puțin două depozite."
+msgstr "The field appears only if there are at least two warehouses."
+
+msgid "3. Adăugați produsele în sarcină"
+msgstr "3\\. Add the products on the task"
+
+msgid "Deschideți sarcina și apăsați **Produse**."
+msgstr "Open the task and click **Products**."
+
+msgid "![Sarcina de teren, cu butonul Produse încadrat](images/tpr_03_buton_produse.png)"
+msgstr "![Field task, with the Products button highlighted](images/tpr_03_buton_produse.png)"
+
+msgid "Sarcina de teren, cu butonul Produse încadrat"
+msgstr "Field task, with the Products button highlighted"
+
+msgid "La **În stoc**, catalogul arată cantitatea din depozit."
+msgstr "Under **In Stock**, the catalog shows the quantity in the warehouse."
+
+msgid "Căutați produsul și apăsați **Adăugare**."
+msgstr "Search for the product and click **Add**."
+
+msgid "![Catalogul de produse, cu stocul și butonul Adăugare încadrat](images/tpr_04_catalog.png)"
+msgstr "![Product catalog, with the stock and the Add button highlighted](images/tpr_04_catalog.png)"
+
+msgid "Catalogul de produse, cu stocul și butonul Adăugare încadrat"
+msgstr "Product catalog, with the stock and the Add button highlighted"
+
+msgid "Stabiliți cantitatea cu **-**, **+** sau scrieți numărul."
+msgstr "Set the quantity with **-**, **+** or type the number."
+
+msgid "Apăsați **Înapoi la sarcină**."
+msgstr "Click **Back to Task**."
+
+msgid "![Produs cu cantitatea 2 și butonul Înapoi la sarcină încadrate](images/tpr_05_cantitate.png)"
+msgstr "![Product with quantity 2 and the Back to Task button highlighted](images/tpr_05_cantitate.png)"
+
+msgid "Produs cu cantitatea 2 și butonul Înapoi la sarcină încadrate"
+msgstr "Product with quantity 2 and the Back to Task button highlighted"
+
+msgid "**Atenție:** produsele le adaugă tehnicianul, din contul lui. Altfel Odoo poate lua stocul din alt depozit."
+msgstr "**Warning:** the technician adds the products, from their own account. Otherwise, Odoo can take the stock from another warehouse."
+
+msgid "4. Verificați scăderea stocului"
+msgstr "4\\. Check the stock decrease"
+
+msgid "La **Marchează ca efectuat**, Odoo validează livrarea din depozit. Până atunci, produsul nu este scăzut din stoc."
+msgstr "On **Mark as done**, Odoo validates the delivery from the warehouse. Until then, the product is not removed from stock."
+
+msgid "Pe comanda de vânzare, apăsați **Livrare**."
+msgstr "On the sales order, click **Delivery**."
+
+msgid "![Comanda de vânzare, cu butonul Livrare încadrat](images/tpr_06_comanda_livrare.png)"
+msgstr "![Sales order, with the Delivery button highlighted](images/tpr_06_comanda_livrare.png)"
+
+msgid "Comanda de vânzare, cu butonul Livrare încadrat"
+msgstr "Sales order, with the Delivery button highlighted"
+
+msgid "Verificați **Locația sursă** și starea **Efectuat**."
+msgstr "Check the **Source Location** and the **Done** state."
+
+msgid "![Livrarea efectuată, cu locația sursă și starea încadrate](images/tpr_07_livrare_efectuata.png)"
+msgstr "![Done delivery, with the source location and state highlighted](images/tpr_07_livrare_efectuata.png)"
+
+msgid "Livrarea efectuată, cu locația sursă și starea încadrate"
+msgstr "Done delivery, with the source location and state highlighted"
+
+msgid "La descărcarea mărfurilor, Odoo generează nota contabilă **607 = 371**, la cost. Nota apare și când piesa nu se facturează. Dacă piesa este ținută la materiale (302), nota este **602 = 302**. Stabiliți conturile cu contabilul."
+msgstr "When the goods are issued from stock, Odoo generates the journal entry **607 = 371**, at cost. The entry also appears when the part is not invoiced. If the part is kept as materials (302), the entry is **602 = 302**. Agree the accounts with your accountant."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Tehnicianul nu are depozit implicit."
+msgstr "The technician has no default warehouse."
+
+msgid "Stabiliți-l înainte de a adăuga produse."
+msgstr "Set it before you add products."
+
+msgid "Produsul nu trebuie livrat."
+msgstr "The product must not be delivered."
+
+msgid "Reduceți cantitatea la 0 înainte de **Marchează ca efectuat**."
+msgstr "Reduce the quantity to 0 before **Mark as done**."
+
+msgid "Ați finalizat cu o cantitate greșită."
+msgstr "You completed with a wrong quantity."
+
+msgid "Faceți un retur din livrare. Dacă factura este deja emisă, este necesară și o factură de corecție."
+msgstr "Make a return from the delivery. If the invoice is already issued, a correction invoice is also needed."
+
+msgid "**Proces:** FS002"
+msgstr "**Process:** FS002"
+

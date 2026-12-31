@@ -1,0 +1,202 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Crearea și editarea etapelor sarcinii"
+msgstr "Create and edit task stages"
+
+msgid "Etapele sunt coloanele tablei unui proiect și arată în ce fază este o sarcină. Un proiect nou nu are etape, deci le creați dumneavoastră, după fluxul de lucru al firmei."
+msgstr "Stages are the columns of a project board and show the phase of a task. A new project has no stages, so you create them according to the work flow of the company."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Proiectul există. Vedeți articolul [Crearea unui proiect](crearea-unui-proiect.md)."
+msgstr "The project exists. See the article [Create a project](crearea-unui-proiect.md)."
+
+msgid "Aveți drept să administrați proiecte."
+msgstr "You have the access right to manage projects."
+
+msgid "În exemplu, proiectul „Amenajare sediu Demo” primește etapele **De făcut**, **În lucru**, **De verificat** și **Finalizat**."
+msgstr "In the example, the project \"Demo office fit-out\" gets the stages **To Do**, **In Progress**, **To Review**, and **Done**."
+
+msgid "1. Creați prima etapă"
+msgstr "1\\. Create the first stage"
+
+msgid "Deschideți **Proiect → Proiecte**."
+msgstr "Open **Project → Projects**."
+
+msgid "Apăsați pe cardul proiectului."
+msgstr "Click the project card."
+
+msgid "În câmpul **Etapă...**, completați numele etapei."
+msgstr "In the **Stage...** field, fill in the name of the stage."
+
+msgid "Apăsați bifa de lângă câmp sau tasta **Enter**."
+msgstr "Click the check mark next to the field or press **Enter**."
+
+msgid "![Tabla proiectului nou, cu numele primei etape și butonul de confirmare încadrate](images/eta_01_prima_etapa.png)"
+msgstr "![The board of the new project, with the name of the first stage and the confirm button highlighted](images/eta_01_prima_etapa.png)"
+
+msgid "Tabla proiectului nou, cu numele primei etape și butonul de confirmare încadrate"
+msgstr "The board of the new project, with the name of the first stage and the confirm button highlighted"
+
+msgid "2. Adăugați celelalte etape"
+msgstr "2\\. Add the other stages"
+
+msgid "Repetați pentru fiecare etapă, în ordinea în care se desfășoară lucrul."
+msgstr "Repeat for each stage, in the order in which the work happens."
+
+msgid "Dacă câmpul este închis, apăsați săgețile **»** din dreapta ultimei coloane."
+msgstr "If the field is closed, click the **»** arrows to the right of the last column."
+
+msgid "Schimbați ordinea etapelor trăgând coloana de titlu în altă poziție."
+msgstr "To change the order of the stages, drag the column by its title to another position."
+
+msgid "![Tabla cu cele patru etape și butonul pentru o etapă nouă](images/eta_02_tabla_etape.png)"
+msgstr "![The board with the four stages and the button for a new stage](images/eta_02_tabla_etape.png)"
+
+msgid "Tabla cu cele patru etape și butonul pentru o etapă nouă"
+msgstr "The board with the four stages and the button for a new stage"
+
+msgid "3. Deschideți meniul etapei"
+msgstr "3\\. Open the stage menu"
+
+msgid "Treceți cu mouse-ul peste titlul coloanei și apăsați pictograma ⚙."
+msgstr "Move the mouse over the column title and click the ⚙ icon."
+
+msgid "Apăsați **Editare**."
+msgstr "Click **Edit**."
+
+msgid "Meniul mai conține:"
+msgstr "The menu also contains:"
+
+msgid "**Pliază**: ascunde sarcinile etapei într-o bandă îngustă;"
+msgstr "**Fold**: hides the tasks of the stage in a narrow band;"
+
+msgid "**Automatizări**: reguli care execută acțiuni automat. Opțiunea apare doar pentru administrator;"
+msgstr "**Automations**: rules that run actions automatically. The option appears only for the administrator;"
+
+msgid "**Șterge**: șterge etapa."
+msgstr "**Delete**: deletes the stage."
+
+msgid "Dacă apăsați **Automatizări** și funcția nu este disponibilă, Odoo poate propune instalarea Odoo Studio. Instalarea poate modifica abonamentul."
+msgstr "If you click **Automations** and the feature is not available, Odoo can offer to install Odoo Studio. The installation can change the subscription."
+
+msgid "![Meniul etapei În lucru, cu pictograma și opțiunea Editare încadrate](images/eta_03_meniu_etapa.png)"
+msgstr "![The menu of the In Progress stage, with the icon and the Edit option highlighted](images/eta_03_meniu_etapa.png)"
+
+msgid "Meniul etapei În lucru, cu pictograma și opțiunea Editare încadrate"
+msgstr "The menu of the In Progress stage, with the icon and the Edit option highlighted"
+
+msgid "4. Modificați etapa"
+msgstr "4\\. Edit the stage"
+
+msgid "Modificați **Nume**."
+msgstr "Change **Name**."
+
+msgid "La **Proiecte**, adăugați și alte proiecte care folosesc aceeași etapă."
+msgstr "In **Projects**, add other projects that use the same stage."
+
+msgid "Dacă etapa trebuie să apară strânsă, bifați **Pliat**."
+msgstr "If the stage must appear collapsed, select **Folded**."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Fereastra Editare a etapei, cu numele, proiectele, Pliat și butonul Salvează](images/eta_04_editare_etapa.png)"
+msgstr "![The stage Edit window, with the name, the projects, Folded, and the Save button](images/eta_04_editare_etapa.png)"
+
+msgid "Fereastra Editare a etapei, cu numele, proiectele, Pliat și butonul Salvează"
+msgstr "The stage Edit window, with the name, the projects, Folded, and the Save button"
+
+msgid "Fereastra are și aceste câmpuri:"
+msgstr "The window also has these fields:"
+
+msgid "Câmp"
+msgstr "Field"
+
+msgid "Efect"
+msgstr "Effect"
+
+msgid "**Șablon email**, **Șablon SMS**"
+msgstr "**Email Template**, **SMS Template**"
+
+msgid "Mesaj automat către client când sarcina ajunge în etapă"
+msgstr "Automatic message to the customer when the task reaches the stage"
+
+msgid "**Zile până la învechire**"
+msgstr "**Days to rot**"
+
+msgid "Numărul de zile după care sarcina rămasă în etapă este considerată învechită"
+msgstr "The number of days after which a task that stays in the stage is considered rotten"
+
+msgid "**Trimite o solicitare de evaluare a clientului**"
+msgstr "**Send a customer rating request**"
+
+msgid "Cere clientului o evaluare în această etapă"
+msgstr "Asks the customer for a rating at this stage"
+
+msgid "**Atenție:** un șablon de e-mail sau de SMS trimite mesaje clientului. Verificați șablonul înainte de a-l alege."
+msgstr "**Warning:** an email or SMS template sends messages to the customer. Check the template before you choose it."
+
+msgid "5. Pliați o etapă"
+msgstr "5\\. Fold a stage"
+
+msgid "Deschideți meniul ⚙ al etapei și apăsați **Pliază**."
+msgstr "Open the ⚙ menu of the stage and click **Fold**."
+
+msgid "Coloana devine o bandă îngustă. Apăsați pe bandă pentru a o deschide din nou."
+msgstr "The column becomes a narrow band. Click the band to open it again."
+
+msgid "![Etapa Finalizat pliată într-o bandă îngustă](images/eta_05_etapa_pliata.png)"
+msgstr "![The Done stage folded into a narrow band](images/eta_05_etapa_pliata.png)"
+
+msgid "Etapa Finalizat pliată într-o bandă îngustă"
+msgstr "The Done stage folded into a narrow band"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Scoateți un proiect dintr-o etapă comună"
+msgstr "You remove a project from a shared stage"
+
+msgid "Deschideți etapa și ștergeți proiectul din **Proiecte**."
+msgstr "Open the stage and delete the project from **Projects**."
+
+msgid "Ștergeți o etapă cu sarcini"
+msgstr "You delete a stage with tasks"
+
+msgid "Odoo refuză ștergerea. Apăsați **Etape de arhivă** sau ștergeți mai întâi sarcinile."
+msgstr "Odoo refuses the deletion. Click **Archive Stages** or delete the tasks first."
+
+msgid "Aveți nevoie de aceleași etape pe mai multe proiecte"
+msgstr "You need the same stages on several projects"
+
+msgid "Adăugați proiectele la **Proiecte** în fereastra fiecărei etape."
+msgstr "Add the projects to **Projects** in the window of each stage."
+
+msgid "Documentația Odoo: [Etape și stări ale sarcinilor](https://www.odoo.com/documentation/19.0/ro/applications/services/project/tasks/task_stages_statuses.html)."
+msgstr "Odoo documentation: [Task stages and statuses](https://www.odoo.com/documentation/19.0/ro/applications/services/project/tasks/task_stages_statuses.html)."
+
+msgid "**Proces:** PT002"
+msgstr "**Process:** PT002"
+

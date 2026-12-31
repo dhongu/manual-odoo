@@ -1,0 +1,350 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Facturi de avans cu TVA – Clienți (419) și Furnizori (4091)"
+msgstr "Advance invoices with VAT – Customers (419) and Vendors (4091)"
+
+msgid "Pentru avansul de la client, emiteți o factură de avans. Pentru avansul plătit unui furnizor, înregistrați factura de avans primită de la el. Fără factura lui nu deduceți TVA. Pe factura finală, Odoo scade avansul cu aceeași taxă, iar partenerul plătește diferența."
+msgstr "For an advance from a customer, you issue an advance invoice. For an advance paid to a vendor, you record the advance invoice received from the vendor. Without the invoice of the vendor, you do not deduct VAT. On the final invoice, Odoo deducts the advance with the same tax, and the partner pays the difference."
+
+msgid "TVA pentru avans devine exigibilă la încasare sau la data facturii, dacă factura este anterioară. Factura se emite cel târziu în ziua de 15 a lunii următoare încasării."
+msgstr "In Romania, the VAT for an advance becomes chargeable at the receipt of the money or at the invoice date, if the invoice is earlier. The invoice is issued not later than the 15th day of the month after the receipt."
+
+msgid "Ecranele apar numai dacă funcția este instalată la firma dumneavoastră."
+msgstr "The screens are available only if the feature is installed in your company."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Planul de conturi românesc are conturile 419 și 4091."
+msgstr "The Romanian chart of accounts has accounts 419 and 4091."
+
+msgid "În setări sunt alese taxele implicite de vânzare și de cumpărare, cu 21%."
+msgstr "In the settings, the default sales and purchase taxes are selected, with 21%."
+
+msgid "Aveți un drept de facturare."
+msgstr "You have an invoicing access right."
+
+msgid "**Atenție:** dacă avansul ține de o comandă de vânzare, emiteți factura din comandă. Vedeți [Înregistrare avans client pe pro-formă](inregistrare-avans-client-pe-pro-forma.md). Acele facturi nu apar în ecranele de mai jos. Nu emiteți avansul de două ori."
+msgstr "**Warning:** if the advance belongs to a sales order, issue the invoice from the order. See [Record a customer advance on a pro forma](inregistrare-avans-client-pe-pro-forma.md). Those invoices do not appear in the screens below. Do not issue the advance twice."
+
+msgid "1. Deschideți asistentul"
+msgstr "1\\. Open the wizard"
+
+msgid "Deschideți **Contabilitate → Clienți → Factură de avans**. Meniul este în **Clienți**, dar îl folosiți și pentru furnizori."
+msgstr "Open **Accounting → Customers → Advance Invoice**. The menu is in **Customers**, but you also use it for vendors."
+
+msgid "![Meniul Clienți, cu intrarea Factură de avans încadrată](images/av4_01_meniu.png)"
+msgstr "![The Customers menu, with the Advance Invoice entry highlighted](images/av4_01_meniu.png)"
+
+msgid "Meniul Clienți, cu intrarea Factură de avans încadrată"
+msgstr "The Customers menu, with the Advance Invoice entry highlighted"
+
+msgid "2. Completați avansul"
+msgstr "2\\. Fill in the advance"
+
+msgid "La **Tip avans**, selectați **Client (419)** sau **Furnizor (4091)**."
+msgstr "In **Advance Type**, select **Client (out_invoice / 419)** (customer) or **Furnizor (in_invoice / 4091)** (vendor)."
+
+msgid "Selectați **Partener**."
+msgstr "Select the **Partner**."
+
+msgid "La furnizor, completați **Referință / Comandă** cu numărul facturii lui."
+msgstr "For a vendor, fill in **Reference / Order** with the invoice number of the vendor."
+
+msgid "Completați **Sumă avans (fără TVA)**."
+msgstr "Fill in **Advance Amount (excl. VAT)**."
+
+#, python-format
+msgid "Verificați **TVA**, **Jurnal** și **Data facturii**. Cota este cea a bunurilor sau serviciilor pentru care este avansul, de exemplu 21% sau 11%."
+msgstr "Check **Tax**, **Journal** and **Invoice Date**. The rate is that of the goods or services for which the advance is paid, for example 21% or 11%."
+
+msgid "Dacă știți numai suma încasată, scoateți TVA din ea. De exemplu, 1.210 lei cu 21% înseamnă 1.000 lei fără TVA."
+msgstr "If you know only the amount received, remove the VAT from it. For example, 1,210 lei with 21% means 1,000 lei without VAT."
+
+msgid "Dacă ați încasat avansul înainte de data facturii, treceți pe factură și data încasării."
+msgstr "If you received the advance before the invoice date, also write the receipt date on the invoice."
+
+msgid "**Atenție:** Odoo înregistrează TVA la data facturii. Dacă factura este din luna următoare încasării, anunțați contabilul înainte de confirmare."
+msgstr "**Warning:** Odoo records the VAT at the invoice date. If the invoice is from the month after the receipt, tell the accountant before the confirmation."
+
+msgid "Dacă schimbați tipul avansului, verificați din nou **Jurnal** și **TVA**."
+msgstr "If you change the advance type, check **Journal** and **Tax** again."
+
+msgid "![Asistentul completat cu un avans de 1.000 lei de la un client](images/av4_02_asistent.png)"
+msgstr "![The wizard filled in with an advance of 1,000 lei from a customer](images/av4_02_asistent.png)"
+
+msgid "Asistentul completat cu un avans de 1.000 lei de la un client"
+msgstr "The wizard filled in with an advance of 1,000 lei from a customer"
+
+msgid "Apăsați **Creează factură avans**."
+msgstr "Click **Create Advance Invoice**."
+
+msgid "3. Verificați și confirmați factura de avans"
+msgstr "3\\. Check and confirm the advance invoice"
+
+msgid "Factura se deschide în starea **Ciornă**. Are un mesaj galben, opțiunea **Factură de avans** activă și o singură linie."
+msgstr "The invoice opens in the **Draft** state. It has a yellow message, the **Advance Invoice** option active and only one line."
+
+msgid "Verificați contul liniei, taxa și totalul."
+msgstr "Check the account of the line, the tax and the total."
+
+msgid "![Factura de avans în ciornă, cu mesajul galben, linia pe 419000 și butonul Confirmă](images/av4_03_factura_avans.png)"
+msgstr "![The draft advance invoice, with the yellow message, the line on 419000 and the Confirm button](images/av4_03_factura_avans.png)"
+
+msgid "Factura de avans în ciornă, cu mesajul galben, linia pe 419000 și butonul Confirmă"
+msgstr "The draft advance invoice, with the yellow message, the line on 419000 and the Confirm button"
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "**Atenție:** confirmarea postează nota contabilă."
+msgstr "**Warning:** the confirmation posts the journal entry."
+
+msgid "Transmiteți factura emisă clientului în RO e-Factura în cel mult 5 zile lucrătoare."
+msgstr "Send the invoice issued to the customer to RO e-Factura within 5 working days."
+
+msgid "În exemplu, avansul de 1.000 lei are TVA 210 lei și total 1.210 lei. Încasarea sau plata o reconciliați din tranzacțiile bancare."
+msgstr "In the example, the advance of 1,000 lei has a VAT of 210 lei and a total of 1,210 lei. You reconcile the receipt or the payment from the bank transactions."
+
+msgid "4. Adăugați avansul pe factura finală"
+msgstr "4\\. Add the advance on the final invoice"
+
+msgid "Creați factura finală obișnuită pentru același partener, cu liniile livrării."
+msgstr "Create the usual final invoice for the same partner, with the lines of the delivery."
+
+msgid "Cât factura este în **Ciornă**, deschideți pagina **Avansuri**."
+msgstr "While the invoice is in **Draft**, open the **Advances** tab."
+
+msgid "Selectați factura de avans în câmpul de sub **TVA avans stornat**."
+msgstr "Select the advance invoice in the field below **Reversed Advance VAT**."
+
+msgid "Apăsați **Aplică avansuri selectate**."
+msgstr "Click **Apply Selected Advances**."
+
+msgid "![Pagina Avansuri, cu factura de avans selectată și butonul Aplică avansuri selectate](images/av4_04_tab_avansuri.png)"
+msgstr "![The Advances tab, with the advance invoice selected and the Apply Selected Advances button](images/av4_04_tab_avansuri.png)"
+
+msgid "Pagina Avansuri, cu factura de avans selectată și butonul Aplică avansuri selectate"
+msgstr "The Advances tab, with the advance invoice selected and the Apply Selected Advances button"
+
+msgid "Lista arată numai avansurile confirmate ale partenerului, care nu sunt scăzute pe altă factură."
+msgstr "The list shows only the confirmed advances of the partner that are not deducted on another invoice."
+
+msgid "5. Verificați și confirmați factura finală"
+msgstr "5\\. Check and confirm the final invoice"
+
+msgid "Odoo adaugă linia **Regularizare avans**, cu contul avansului, taxa lui și cantitatea -1. Dacă apăsați butonul din nou, linia se înlocuiește, nu se dublează."
+msgstr "Odoo adds the **Advance settlement** line, with the account of the advance, its tax and the quantity -1. If you click the button again, the line is replaced, not duplicated."
+
+msgid "![Factura finală cu linia de regularizare cu minus, totalul de 4.840 lei și butonul Confirmă](images/av4_05_regularizare.png)"
+msgstr "![The final invoice with the negative settlement line, the total of 4,840 lei and the Confirm button](images/av4_05_regularizare.png)"
+
+msgid "Factura finală cu linia de regularizare cu minus, totalul de 4.840 lei și butonul Confirmă"
+msgstr "The final invoice with the negative settlement line, the total of 4,840 lei and the Confirm button"
+
+msgid "Verificați totalul. În exemplu: 4.000 lei bază, 840 lei TVA și 4.840 lei de plată."
+msgstr "Check the total. In the example: 4,000 lei base, 840 lei VAT and 4,840 lei to pay."
+
+msgid "La confirmare, Odoo reconciliază linia de regularizare cu factura de avans, pe contul 419 sau 4091."
+msgstr "At the confirmation, Odoo reconciles the settlement line with the advance invoice, on account 419 or 4091."
+
+msgid "![Elementele de jurnal ale facturii finale, cu 419000 cu minus](images/av4_06_note.png)"
+msgstr "![The journal items of the final invoice, with 419000 with a minus sign](images/av4_06_note.png)"
+
+msgid "Elementele de jurnal ale facturii finale, cu 419000 cu minus"
+msgstr "The journal items of the final invoice, with 419000 with a minus sign"
+
+msgid "6. Urmăriți avansurile rămase"
+msgstr "6\\. Follow the remaining advances"
+
+msgid "Deschideți **Contabilitate → Clienți → Avansuri neregularizate**."
+msgstr "Open **Accounting → Customers → Unreconciled Advances**."
+
+msgid "Lista are facturile de avans confirmate, de client și de furnizor, care nu sunt scăzute pe o factură finală confirmată."
+msgstr "The list has the confirmed advance invoices, of customers and vendors, that are not deducted on a confirmed final invoice."
+
+msgid "![Lista Avansuri neregularizate, cu un avans de furnizor de 363 lei](images/av4_07_neregularizate.png)"
+msgstr "![The Unreconciled Advances list, with a vendor advance of 363 lei](images/av4_07_neregularizate.png)"
+
+msgid "Lista Avansuri neregularizate, cu un avans de furnizor de 363 lei"
+msgstr "The Unreconciled Advances list, with a vendor advance of 363 lei"
+
+msgid "Dacă anulați factura finală sau o readuceți în **Ciornă**, avansul reapare în listă."
+msgstr "If you cancel the final invoice or reset it to **Draft**, the advance appears in the list again."
+
+msgid "Note contabile din exemple"
+msgstr "Journal entries from the examples"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Sumă"
+msgstr "Amount"
+
+msgid "Avans client"
+msgstr "Customer advance"
+
+msgid "4111"
+msgstr "4111"
+
+msgid "419"
+msgstr "419"
+
+msgid "1.000 lei"
+msgstr "1,000 lei"
+
+msgid "Avans client, TVA"
+msgstr "Customer advance, VAT"
+
+msgid "4427"
+msgstr "4427"
+
+msgid "210 lei"
+msgstr "210 lei"
+
+msgid "Factura finală client"
+msgstr "Final customer invoice"
+
+msgid "707"
+msgstr "707"
+
+msgid "5.000 lei"
+msgstr "RON 5,000"
+
+msgid "Factura finală client, avans"
+msgstr "Final customer invoice, advance"
+
+msgid "-1.000 lei"
+msgstr "-1,000 lei"
+
+msgid "Factura finală client, TVA"
+msgstr "Final customer invoice, VAT"
+
+msgid "840 lei"
+msgstr "840 lei"
+
+msgid "Avans furnizor"
+msgstr "Vendor advance"
+
+msgid "4091"
+msgstr "4091"
+
+msgid "401"
+msgstr "401"
+
+msgid "500 lei"
+msgstr "500 lei"
+
+msgid "Avans furnizor, TVA"
+msgstr "Vendor advance, VAT"
+
+msgid "4426"
+msgstr "4426"
+
+msgid "105 lei"
+msgstr "105 lei"
+
+msgid "Factura finală furnizor"
+msgstr "Final vendor invoice"
+
+msgid "302"
+msgstr "302"
+
+msgid "2.000 lei"
+msgstr "2,000 lei"
+
+msgid "Factura finală furnizor, avans"
+msgstr "Final vendor invoice, advance"
+
+msgid "-500 lei"
+msgstr "-500 lei"
+
+msgid "Factura finală furnizor, TVA"
+msgstr "Final vendor invoice, VAT"
+
+msgid "315 lei"
+msgstr "315 lei"
+
+msgid "În exemplu, furnizorul livrează materiale consumabile, pe contul 302. Mărfurile se înregistrează pe 371."
+msgstr "In the example, the vendor delivers consumable materials, on account 302. Goods for resale are recorded on 371."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul de aplicare spune că factura trebuie să fie în ciornă."
+msgstr "The apply button says that the invoice must be in draft."
+
+msgid "Aplicați avansurile înainte de confirmare."
+msgstr "Apply the advances before the confirmation."
+
+msgid "Avansul este mai mare decât factura finală."
+msgstr "The advance is larger than the final invoice."
+
+msgid "Odoo refuză aplicarea. Cereți contabilului regularizarea parțială."
+msgstr "Odoo refuses to apply it. Ask the accountant for a partial settlement."
+
+msgid "Avansul către furnizor este pentru servicii sau imobilizări."
+msgstr "The advance to the vendor is for services or fixed assets."
+
+msgid "Pe factura de avans în ciornă, schimbați contul liniei: 4092 pentru servicii, 4093 pentru imobilizări corporale, 4094 pentru necorporale. La imobilizări, contul furnizorului este 404. Verificați cu contabilul."
+msgstr "On the draft advance invoice, change the account of the line: 4092 for services, 4093 for tangible fixed assets, 4094 for intangible assets. For fixed assets, the vendor account is 404. Check with the accountant."
+
+msgid "Avansul nu apare în pagina **Avansuri**."
+msgstr "The advance does not appear on the **Advances** tab."
+
+msgid "Verificați că este confirmat, al aceluiași partener și de același tip."
+msgstr "Make sure that it is confirmed, and that it has the same partner and the same type."
+
+msgid "Între avans și livrare s-a schimbat cota de TVA."
+msgstr "The VAT rate changed between the advance and the delivery."
+
+msgid "Avansul se scade cu cota de pe factura de avans. Livrarea se facturează integral cu cota de la data livrării. Verificați factura cu contabilul."
+msgstr "The advance is deducted with the rate on the advance invoice. The delivery is invoiced in full with the rate at the delivery date. Check the invoice with the accountant."
+
+msgid "Dumneavoastră sau furnizorul aplicați TVA la încasare."
+msgstr "You or the vendor apply cash basis VAT."
+
+msgid "TVA poate sta pe 4428 până la plată. Verificați taxa cu contabilul."
+msgstr "The VAT can stay on 4428 until the payment. Check the tax with the accountant."
+
+msgid "Factura de avans a furnizorului a venit deja din RO e-Factura."
+msgstr "The advance invoice of the vendor already arrived from RO e-Factura."
+
+msgid "Nu o creați a doua oară. Întrebați consultantul cum o marcați ca factură de avans."
+msgstr "Do not create it a second time. Ask the consultant how to mark it as an advance invoice."
+
+msgid "Furnizorul este din străinătate sau se aplică taxare inversă."
+msgstr "The vendor is from abroad or the reverse charge applies."
+
+msgid "Regularizarea are alte reguli. Întrebați contabilul."
+msgstr "The settlement has other rules. Ask the accountant."
+
+msgid "**Proces:** CB029"
+msgstr "**Process:** CB029"
+

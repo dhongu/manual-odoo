@@ -1,0 +1,154 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Instrumente de reaprovizionare"
+msgstr "Replenishment tools"
+
+msgid "Aceste funcții apar numai dacă firma le folosește. Ele completează regulile din articolul [Definire reguli de comandare](definire-reguli-de-comandare.md)."
+msgstr "These features appear only if the company uses them. They complete the rules in the article [Define reordering rules](definire-reguli-de-comandare.md)."
+
+msgid "1. Creați reguli automat"
+msgstr "1\\. Create rules automatically"
+
+msgid "Odoo creează o regulă pentru fiecare produs stocabil nou, cu **Min** 0, **Maxim** 0 și declanșare **Manual**. Administratorul poate schimba declanșarea implicită în **Auto**."
+msgstr "Odoo creates a rule for each new storable product, with **Min** 0, **Max** 0 and the **Manual** trigger. The administrator can change the default trigger to **Auto**."
+
+msgid "Administratorul selectează **Generare reguli de reaprovizionare** pe depozit, în pagina **Configurație depozit**. Câmpul apare numai cu mai multe depozite sau cu rute în mai mulți pași."
+msgstr "The administrator selects **Generate Reorder Rules** on the warehouse, on the **Warehouse Configuration** tab. The field appears only with several warehouses or with multi-step routes."
+
+msgid "Pentru produsele existente, selectați-le în lista de produse."
+msgstr "For existing products, select them in the product list."
+
+msgid "În **Acțiuni**, apăsați **Creează regulă**."
+msgstr "In **Actions**, click **Create rule**."
+
+msgid "Completați apoi **Min** și **Maxim** în regulile create."
+msgstr "Then fill in **Min** and **Max** in the created rules."
+
+msgid "Pentru cantități diferite pe mai multe locații, deschideți produsul. În **Acțiuni**, apăsați **Deschide asistentul pentru reguli**."
+msgstr "For different quantities on several locations, open the product. In **Actions**, click **Open Rules Wizard**."
+
+msgid "**Atenție:** asistentul nu verifică dacă există deja o regulă. Alegeți numai locații fără regulă."
+msgstr "**Warning:** the wizard does not check whether a rule already exists. Select only locations without a rule."
+
+msgid "2. Aflați de ce Odoo propune o cantitate"
+msgstr "2\\. Find out why Odoo proposes a quantity"
+
+msgid "Deschideți **Inventar → Operații → Aprovizionare → Reaprovizionare**."
+msgstr "Open **Inventory → Operations → Procurement → Replenishment**."
+
+msgid "Selectați un singur rând."
+msgstr "Select a single row."
+
+msgid "În **Acțiuni**, apăsați **De ce această reaprovizionare?**."
+msgstr "In **Actions**, click **Why this replenishment?**."
+
+msgid "![Dialogul De ce această reaprovizionare, cu cantitatea de comandat 22 și calculul prognozei](images/rc_07_de_ce_aceasta_reaprovizionare.png)"
+msgstr "![The Why this replenishment dialog, with the quantity to order 22 and the forecast calculation](images/rc_07_de_ce_aceasta_reaprovizionare.png)"
+
+msgid "Dialogul De ce această reaprovizionare, cu cantitatea de comandat 22 și calculul prognozei"
+msgstr "The Why this replenishment dialog, with the quantity to order 22 and the forecast calculation"
+
+msgid "Dialogul arată:"
+msgstr "The dialog shows:"
+
+msgid "cum s-a calculat prognoza;"
+msgstr "how the forecast was calculated;"
+
+msgid "de ce rezultă cantitatea, inclusiv rotunjirea la multiplu;"
+msgstr "why the quantity results, including the rounding to a multiple;"
+
+msgid "termenul de livrare și orizontul;"
+msgstr "the lead time and the horizon;"
+
+msgid "problemele posibile, de exemplu lipsa furnizorului."
+msgstr "possible problems, for example a missing vendor."
+
+msgid "Dialogul doar explică și nu schimbă nimic. Butonul **Deschide raportul de prognoză** arată documentele din calcul."
+msgstr "The dialog only explains and changes nothing. The **Open Forecast Report** button shows the documents in the calculation."
+
+msgid "3. Urmăriți limite simple de stoc pe produs"
+msgstr "3\\. Track simple stock limits on a product"
+
+msgid "Aceste limite sunt separate de regulile de reaprovizionare și nu creează comenzi."
+msgstr "These limits are separate from the reordering rules and do not create orders."
+
+msgid "Deschideți produsul."
+msgstr "Open the product."
+
+msgid "În pagina **Informații generale**, completați **Minim total** și **Maxim total**."
+msgstr "On the **General Information** tab, fill in **Total Minimum** and **Total Maximum**."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "![Produsul cu Minim total 20 și Maxim total 50](images/rc_08_limite_pe_produs.png)"
+msgstr "![Product with Total Minimum 20 and Total Maximum 50](images/rc_08_limite_pe_produs.png)"
+
+msgid "Produsul cu Minim total 20 și Maxim total 50"
+msgstr "Product with Total Minimum 20 and Total Maximum 50"
+
+msgid "Limitele se compară cu stocul total al produsului, pe toate variantele."
+msgstr "The limits are compared with the total stock of the product, across all variants."
+
+msgid "În lista de produse, aplicați filtrul **Sub minim**, ca să vedeți produsele sub minim."
+msgstr "In the product list, apply the **Below Minimum** filter to see the products below the minimum."
+
+msgid "Selectați produsele și, în **Acțiuni**, apăsați **Generează raportul de reaprovizionare**."
+msgstr "Select the products and, in **Actions**, click **Generate Reordering Report**."
+
+msgid "Apăsați **Generează Excel** și descărcați fișierul."
+msgstr "Click **Generate Excel** and download the file."
+
+msgid "![Meniul Acțiuni al listei de produse, cu Generează raportul de reaprovizionare](images/rc_09_raport_limite.png)"
+msgstr "![Actions menu of the product list, with Generate Reordering Report](images/rc_09_raport_limite.png)"
+
+msgid "Meniul Acțiuni al listei de produse, cu Generează raportul de reaprovizionare"
+msgstr "Actions menu of the product list, with Generate Reordering Report"
+
+msgid "Fișierul arată pentru fiecare produs cât lipsește până la minim și până la maxim. Creați comenzile manual."
+msgstr "The file shows, for each product, how much is missing up to the minimum and up to the maximum. Create the orders manually."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Produsul nou nu are regulă."
+msgstr "The new product has no rule."
+
+msgid "Verificați că este urmărit în stoc și că depozitul permite regulile automate."
+msgstr "Check that it is tracked in stock and that the warehouse allows automatic rules."
+
+msgid "Regulile automate nu apar în **Reaprovizionare**."
+msgstr "The automatic rules do not appear in **Replenishment**."
+
+msgid "Scoateți filtrul **De reaprovizionat**, deoarece regulile cu 0 nu au nimic de comandat."
+msgstr "Remove the **To Reorder** filter, because rules with 0 have nothing to order."
+
+msgid "Vreți un produs de tip kit, dar produsul are deja o regulă."
+msgstr "You want a kit product, but the product already has a rule."
+
+msgid "Ștergeți regula înainte de a crea lista de materiale."
+msgstr "Delete the rule before you create the bill of materials."
+
+msgid "Apare **Selectați o singură regulă de reaprovizionare ca să vedeți de ce este reaprovizionată.**"
+msgstr "The message **Select a single reordering rule to see why it is replenished.** appears."
+

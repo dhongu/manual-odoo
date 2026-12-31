@@ -1,0 +1,322 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Transfer între depozite în doi pași: fluxul de lucru"
+msgstr "Two-step transfer between warehouses: the workflow"
+
+msgid "Acest articol arată cum mutați marfa după ce ați făcut configurarea din articolul [Transfer între depozite în doi pași](transfer-intre-depozite-in-doi-pasi.md). În exemplu mutați 2 bucăți din **Depozit Cluj-Napoca** în **Depozit București**."
+msgstr "This article shows how to move goods after you did the configuration in the article [Two-step transfer between warehouses](transfer-intre-depozite-in-doi-pasi.md). In the example you move 2 units from **Cluj-Napoca Warehouse** to **Bucharest Warehouse**."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Ruta de aprovizionare și tipul **Transfer către depozite** sunt configurate."
+msgstr "The resupply route and the **Transfer to warehouses** type are configured."
+
+msgid "Produsul are stoc în depozitul central."
+msgstr "The product has stock in the central warehouse."
+
+msgid "1. Porniți reaprovizionarea"
+msgstr "1\\. Start the replenishment"
+
+msgid "Deschideți produsul din **Inventar → Produse → Produse**."
+msgstr "Open the product from **Inventory → Products → Products**."
+
+msgid "Apăsați rotița de lângă nume, apoi **Reaprovizionare**."
+msgstr "Click the gear next to the name, then **Replenish**."
+
+msgid "![Meniul de acțiuni al produsului, cu opțiunea Reaprovizionare](images/tdp_06_meniu_reaprovizionare.png)"
+msgstr "![Product actions menu, with the Replenish option](images/tdp_06_meniu_reaprovizionare.png)"
+
+msgid "Meniul de acțiuni al produsului, cu opțiunea Reaprovizionare"
+msgstr "Product actions menu, with the Replenish option"
+
+msgid "Completați fereastra în această ordine:"
+msgstr "Fill in the window in this order:"
+
+msgid "**Depozit**: depozitul care primește marfa;"
+msgstr "**Warehouse**: the warehouse that receives the goods;"
+
+msgid "**Traseul preferat**: ruta de aprovizionare a aceluiași depozit;"
+msgstr "**Preferred Route**: the resupply route of the same warehouse;"
+
+msgid "**Cantitate**: cantitatea de mutat."
+msgstr "**Quantity**: the quantity to move."
+
+msgid "Apoi apăsați **Confirmă**."
+msgstr "Then click **Confirm**."
+
+msgid "![Fereastra de reaprovizionare cu depozitul, traseul, cantitatea și Confirmă](images/tdp_07_fereastra_reaprovizionare.png)"
+msgstr "![Replenish window with the warehouse, route, quantity and Confirm](images/tdp_07_fereastra_reaprovizionare.png)"
+
+msgid "Fereastra de reaprovizionare cu depozitul, traseul, cantitatea și Confirmă"
+msgstr "Replenish window with the warehouse, route, quantity and Confirm"
+
+msgid "**Atenție:** când schimbați depozitul, **Cantitate** revine la 1. **Traseul preferat** nu se schimbă singur, deci un traseu greșit trimite marfa în alt depozit."
+msgstr "**Warning:** when you change the warehouse, **Quantity** goes back to 1. **Preferred Route** does not change by itself, so a wrong route sends the goods to another warehouse."
+
+msgid "Titlul ferestrei apare în engleză. Odoo afișează numărul recepției create și creează și transferul de ieșire."
+msgstr "Odoo shows the number of the created receipt and also creates the outgoing transfer."
+
+msgid "2. Deschideți documentul de lucru"
+msgstr "2\\. Open the working document"
+
+msgid "Deschideți **Inventar → Imagine de ansamblu**."
+msgstr "Open **Inventory → Overview**."
+
+msgid "Gestionarul central apasă **Procesare** pe cardul **Transfer către depozite**."
+msgstr "The central warehouse keeper clicks **To Process** on the **Transfer to warehouses** card."
+
+msgid "Gestionarul destinatar folosește cardul **Recepții** al depozitului său."
+msgstr "The destination warehouse keeper uses the **Receipts** card of the destination warehouse."
+
+msgid "![Cardul Transfer către depozite, cu butonul Procesare](images/tdp_08_imagine_ansamblu.png)"
+msgstr "![Transfer to warehouses card, with the To Process button](images/tdp_08_imagine_ansamblu.png)"
+
+msgid "Cardul Transfer către depozite, cu butonul Procesare"
+msgstr "Transfer to warehouses card, with the To Process button"
+
+msgid "3. Validați ieșirea din depozitul central"
+msgstr "3\\. Validate the issue from the central warehouse"
+
+msgid "Deschideți transferul **DepCJ/TR/…**, aflat în starea **Pregătit**."
+msgstr "Open the **DepCJ/TR/…** transfer, in the **Ready** state."
+
+msgid "Verificați **Locația sursă** și **Locația destinație**."
+msgstr "Check the **Source Location** and the **Destination Location**."
+
+msgid "Pregătiți avizul de însoțire și, dacă este necesar, codul UIT."
+msgstr "Prepare the delivery notice and, if needed, the UIT code."
+
+msgid "Când marfa pleacă, apăsați **Validează**."
+msgstr "When the goods leave, click **Validate**."
+
+msgid "![Transferul de ieșire în starea Pregătit, cu locațiile și Validează](images/tdp_09_iesire_pregatit.png)"
+msgstr "![Outgoing transfer in the Ready state, with the locations and Validate](images/tdp_09_iesire_pregatit.png)"
+
+msgid "Transferul de ieșire în starea Pregătit, cu locațiile și Validează"
+msgstr "Outgoing transfer in the Ready state, with the locations and Validate"
+
+msgid "Transferul trece în **Efectuat**. Marfa a ieșit din stocul central și se află în tranzit."
+msgstr "The transfer moves to **Done**. The goods left the central stock and are in transit."
+
+msgid "4. Recepționați la destinație"
+msgstr "4\\. Receive at the destination"
+
+msgid "Până la validarea ieșirii, recepția stă în starea **În așteptarea altei operații**, cu **Cantitate** 0."
+msgstr "Until the issue is validated, the receipt stays in the **Waiting Another Operation** state, with **Quantity** 0."
+
+msgid "![Recepția în așteptarea ieșirii, cu cantitatea 0](images/tdp_10_receptie_asteptare.png)"
+msgstr "![Receipt waiting for the issue, with quantity 0](images/tdp_10_receptie_asteptare.png)"
+
+msgid "Recepția în așteptarea ieșirii, cu cantitatea 0"
+msgstr "Receipt waiting for the issue, with quantity 0"
+
+msgid "**Atenție:** Odoo nu blochează o recepție cu cantitatea completată manual. Validați recepția numai după ieșirea din depozitul central."
+msgstr "**Warning:** Odoo does not block a receipt with a manually entered quantity. Validate the receipt only after the issue from the central warehouse."
+
+msgid "După ieșire, recepția trece în **Pregătit**, cu cantitatea completată."
+msgstr "After the issue, the receipt moves to **Ready**, with the quantity filled in."
+
+msgid "La sosirea mărfii, verificați produsele și apăsați **Validează**."
+msgstr "When the goods arrive, check the products and click **Validate**."
+
+msgid "![Recepția în starea Pregătit, cu cantitatea și Validează](images/tdp_11_receptie_pregatit.png)"
+msgstr "![Receipt in the Ready state, with the quantity and Validate](images/tdp_11_receptie_pregatit.png)"
+
+msgid "Recepția în starea Pregătit, cu cantitatea și Validează"
+msgstr "Receipt in the Ready state, with the quantity and Validate"
+
+msgid "Recepția trece în **Efectuat**, iar marfa intră în stocul destinației."
+msgstr "The receipt moves to **Done** and the goods enter the stock of the destination."
+
+msgid "5. Urmăriți marfa din tranzit"
+msgstr "5\\. Track the goods in transit"
+
+msgid "Deschideți **Inventar → Raportare → Locații**."
+msgstr "Open **Inventory → Reporting → Locations**."
+
+msgid "Ștergeți filtrul **Locații Interne**."
+msgstr "Remove the **Internal Locations** filter."
+
+msgid "Selectați filtrul **Locații tranzit**."
+msgstr "Select the **Transit Locations** filter."
+
+msgid "![Raportul Locații, filtrat pe tranzit, cu 2 bucăți pe drum](images/tdp_12_stoc_tranzit.png)"
+msgstr "![Locations report, filtered on transit, with 2 units on the way](images/tdp_12_stoc_tranzit.png)"
+
+msgid "Raportul Locații, filtrat pe tranzit, cu 2 bucăți pe drum"
+msgstr "Locations report, filtered on transit, with 2 units on the way"
+
+msgid "Marfa din tranzit nu apare în stocul niciunui depozit, deci nu o puteți vinde sau rezerva de acolo."
+msgstr "Goods in transit do not appear in the stock of any warehouse, so you cannot sell or reserve them from there."
+
+msgid "Variantă: transfer creat manual"
+msgstr "Alternative: transfer created manually"
+
+msgid "Puteți porni mutarea și fără reaprovizionare:"
+msgstr "You can also start the move without replenishment:"
+
+msgid "Creați un transfer cu tipul **Transfer către depozite**."
+msgstr "Create a transfer with the **Transfer to warehouses** type."
+
+msgid "La **Contact**, selectați adresa depozitului destinatar, apoi adăugați produsele."
+msgstr "In **Contact**, select the address of the destination warehouse, then add the products."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "**Atenție:** Odoo nu creează singur recepția. Creați-o manual, după plecarea mărfii:"
+msgstr "**Warning:** Odoo does not create the receipt itself. Create it manually, after the goods leave:"
+
+msgid "Creați un transfer cu tipul **Recepții** al depozitului destinatar."
+msgstr "Create a transfer with the **Receipts** type of the destination warehouse."
+
+msgid "La **Locația sursă**, selectați **Tranzit inter-depozit**."
+msgstr "In **Source Location**, select **Inter-warehouse transit**."
+
+msgid "Adăugați aceleași produse și cantități."
+msgstr "Add the same products and quantities."
+
+msgid "La sosirea mărfii, apăsați **Validează**."
+msgstr "When the goods arrive, click **Validate**."
+
+msgid "Funcție opțională: butonul Creare transfer"
+msgstr "Optional feature: the Create Transfer button"
+
+msgid "Acest buton apare numai dacă funcția este instalată la dumneavoastră. Folosiți-l pentru mutări printr-o locație de tranzit proprie, fără rută de aprovizionare."
+msgstr "This button appears only if the feature is installed in your database. Use it for moves through your own transit location, without a resupply route."
+
+msgid "Creați o locație de tip tranzit, de exemplu **Tranzit Cluj - București**."
+msgstr "Create a location of type transit, for example **Transit Cluj - Bucharest**."
+
+msgid "Creați un tip de operație de ieșire, cu **Transfer în două etape** = **Livrare**."
+msgstr "Create an outgoing operation type, with **Two Step Transfer Use** = **Delivery**."
+
+msgid "Creați un tip de operație în depozitul destinatar, cu **Transfer în două etape** = **Recepție**."
+msgstr "Create an operation type in the destination warehouse, with **Two Step Transfer Use** = **Reception**."
+
+msgid "Pe transferul de ieșire în starea **Pregătit**:"
+msgstr "On the outgoing transfer in the **Ready** state:"
+
+msgid "Verificați **Tip operație** și apăsați **Creare transfer**."
+msgstr "Check the **Operation Type** and click **Create Transfer**."
+
+msgid "![Transferul de ieșire cu butonul Creare transfer](images/tdp_13_buton_creare_transfer.png)"
+msgstr "![Outgoing transfer with the Create Transfer button](images/tdp_13_buton_creare_transfer.png)"
+
+msgid "Transferul de ieșire cu butonul Creare transfer"
+msgstr "Outgoing transfer with the Create Transfer button"
+
+msgid "Selectați tipul de recepție și apăsați **Confirmare**."
+msgstr "Select the reception type and click **Confirm**."
+
+msgid "![Fereastra Creare transfer, cu tipul de operație de recepție](images/tdp_14_asistent_creare_transfer.png)"
+msgstr "![Create Transfer window, with the reception operation type](images/tdp_14_asistent_creare_transfer.png)"
+
+msgid "Fereastra Creare transfer, cu tipul de operație de recepție"
+msgstr "Create Transfer window, with the reception operation type"
+
+msgid "Validați ieșirea, apoi recepția, ca în pașii 3 și 4."
+msgstr "Validate the issue, then the receipt, as in steps 3 and 4."
+
+msgid "Recepția copiază cantitățile din momentul creării. Modificările făcute apoi pe ieșire nu trec pe recepție."
+msgstr "The receipt copies the quantities at the time of creation. Changes made afterwards on the issue do not pass to the receipt."
+
+msgid "**Atenție:** nu folosiți butonul pe tranzitul rutei de aprovizionare. Reaprovizionarea creează acolo și recepția, deci apar două recepții pentru aceeași marfă."
+msgstr "**Warning:** do not use the button on the transit of the resupply route. The replenishment creates the receipt there too, so two receipts appear for the same goods."
+
+msgid "Cu opțiunea **Creează transferul secundar automat** pe tipul de ieșire, recepția apare la validare. Completați atunci **Contact** cu adresa depozitului destinatar."
+msgstr "With the **Create Second Transfer Automatically** option on the outgoing type, the receipt appears on validation. Then fill in **Contact** with the address of the destination warehouse."
+
+msgid "Verificări rapide"
+msgstr "Quick checks"
+
+msgid "Fiecare depozit aprovizionat are depozitul central la **Reaprovizionare din**."
+msgstr "Each supplied warehouse has the central warehouse in **Resupply From**."
+
+msgid "Pe fiecare rută, prima regulă folosește tipul **Transfer către depozite**."
+msgstr "On each route, the first rule uses the **Transfer to warehouses** type."
+
+msgid "După ieșire, marfa apare în tranzit, iar după recepție tranzitul revine la zero. La fel și contul de transfer, dacă îl folosiți."
+msgstr "After the issue, the goods appear in transit, and after the receipt the transit goes back to zero. The same applies to the transfer account, if you use it."
+
+msgid "Livrările către clienți își păstrează numerotarea continuă."
+msgstr "Deliveries to customers keep their continuous numbering."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Mesajul „Alertă de probleme de transfer! Validarea unui transfer de cantitate zero? …”"
+msgstr "The message “Transfer trouble alert! Validating a zero quantity transfer? …”"
+
+msgid "Marfa nu a plecat încă. Așteptați validarea ieșirii."
+msgstr "The goods have not left yet. Wait for the issue to be validated."
+
+msgid "Ieșirea apare cu seria livrărilor către clienți."
+msgstr "The issue appears with the number series of the customer deliveries."
+
+msgid "Completați **Tip operație** pe regula de ieșire a rutei."
+msgstr "Fill in the **Operation Type** on the outgoing rule of the route."
+
+msgid "Recepția a fost validată înainte de ieșire."
+msgstr "The receipt was validated before the issue."
+
+msgid "Tranzitul are stoc negativ. Validați ieșirea corespunzătoare și verificați stocul. Cereți contabilului să verifice contul de transfer."
+msgstr "The transit has negative stock. Validate the matching issue and check the stock. Ask the accountant to check the transfer account."
+
+msgid "La validarea ieșirii apare „Lipsește contul de debit…”."
+msgstr "On validation of the issue, “Missing debit account…” appears."
+
+msgid "Cereți contabilului să completeze **Contul de transfer al companiei românești**, în **Setări → Romania**."
+msgstr "Ask the accountant to fill in **Romania - Company Stock Transfer Account**, in **Settings → Romania**."
+
+msgid "La destinație lipsește marfă."
+msgstr "Goods are missing at the destination."
+
+msgid "Validați cantitatea primită și creați restanța. Întocmiți nota de recepție și constatare de diferențe și anunțați contabilul. Diferența rămâne în tranzit până la clarificare."
+msgstr "Validate the received quantity and create the backorder. Draw up the goods receipt and difference report and tell the accountant. The difference stays in transit until it is clarified."
+
+msgid "La sfârșitul lunii există marfă în tranzit."
+msgstr "At month end there are goods in transit."
+
+msgid "Trimiteți contabilului lista din raportul **Locații**. Nu generați închiderea de stoc fără acordul lui."
+msgstr "Send the accountant the list from the **Locations** report. Do not run the stock closing without the accountant's approval."
+
+msgid "Marfa ajunge în alt depozit."
+msgstr "The goods arrive at another warehouse."
+
+msgid "Verificați **Depozit** și **Traseul preferat** înainte de **Confirmă**."
+msgstr "Check **Warehouse** and **Preferred Route** before **Confirm**."
+
+msgid "Apare mesajul „Reaprovizionarea pentru acest produs și depozit a fost deja efectuată astăzi.”"
+msgstr "A message appears saying that the replenishment for this product and warehouse was already done today."
+
+msgid "Odoo oprește a doua cerere din aceeași zi. Modificați cantitatea pe transferurile create sau reveniți a doua zi."
+msgstr "Odoo stops the second request on the same day. Change the quantity on the created transfers, or try again the next day."
+
+msgid "Recepția din butonul **Creare transfer** nu are stoc disponibil."
+msgstr "The receipt from the **Create Transfer** button has no available stock."
+
+msgid "Verificați dacă ieșirea este validată și dacă nu există o a doua recepție pe același tranzit."
+msgstr "Check that the issue is validated and that there is no second receipt on the same transit."
+

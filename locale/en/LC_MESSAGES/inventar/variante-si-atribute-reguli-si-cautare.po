@@ -1,0 +1,166 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Variante și atribute: reguli și căutare"
+msgstr "Variants and attributes: rules and search"
+
+msgid "Acest articol completează articolul [Variante și atribute](variante-si-atribute.md). Fiecare secțiune apare doar dacă firma folosește funcția respectivă. Funcția **Variante** trebuie să fie activată."
+msgstr "This article completes the [Variants and attributes](variante-si-atribute.md) article. Each section applies only if the company uses that feature. The **Variants** feature must be enabled."
+
+msgid "1. Grupați atributele și limitați valorile"
+msgstr "1\\. Group the attributes and limit the values"
+
+msgid "Deschideți **Vânzări → Configurare → Produse → Grupuri de atribute** și apăsați **Nou(ă)**."
+msgstr "Open **Sales → Configuration → Products → Attribute group** and click **New**."
+
+msgid "Completați **Nume** și selectați **Tip**: **Una singură** sau **Mai multe**."
+msgstr "Fill in **Name** and select the **Type**: **Single** or **Multiple**."
+
+msgid "La **Mai multe**, completați **Minim** și **Maxim**. Valoarea 0 înseamnă fără limită."
+msgstr "For **Multiple**, fill in **Min** and **Max**. The value 0 means no limit."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "Pe fiecare atribut, completați câmpul **Grup**."
+msgstr "On each attribute, fill in the **Group** field."
+
+msgid "![Grup de atribute cu minim 1 și maxim 2 valori](images/var_06_grup.png)"
+msgstr "![Attribute group with minimum 1 and maximum 2 values](images/var_06_grup.png)"
+
+msgid "Grup de atribute cu minim 1 și maxim 2 valori"
+msgstr "Attribute group with minimum 1 and maximum 2 values"
+
+msgid "Limitele se aplică fiecărui atribut din grup, pe fiecare produs. Odoo refuză salvarea unui produs care nu le respectă, și la import."
+msgstr "The limits apply to each attribute of the group, on each product. Odoo refuses to save a product that does not respect them, also on import."
+
+msgid "2. Creați un atribut Da/Nu"
+msgstr "2\\. Create a Yes/No attribute"
+
+msgid "Creați un atribut și selectați **Tipul de afișare** **Da/Nu**."
+msgstr "Create an attribute and select the **Display Type** **Yes/No**."
+
+msgid "Odoo creează singur valorile **Da** și **Nu**. Atributul nu acceptă alte valori, dar le puteți redenumi."
+msgstr "Odoo creates the **Yes** and **No** values itself. The attribute does not accept other values, but you can rename them."
+
+msgid "![Atribut Da/Nu cu valorile create automat](images/var_07_da_nu.png)"
+msgstr "![Yes/No attribute with the values created automatically](images/var_07_da_nu.png)"
+
+msgid "Atribut Da/Nu cu valorile create automat"
+msgstr "Yes/No attribute with the values created automatically"
+
+msgid "Pe ofertă, în numele variantei apare doar numele atributului, și doar la valoarea **Da**."
+msgstr "On the quotation, the variant name shows only the attribute name, and only for the **Yes** value."
+
+msgid "![Ofertă cu două variante: una cu numele atributului, una fără](images/var_13_nume_da_nu.png)"
+msgstr "![Quotation with two variants: one with the attribute name, one without](images/var_13_nume_da_nu.png)"
+
+msgid "Ofertă cu două variante: una cu numele atributului, una fără"
+msgstr "Quotation with two variants: one with the attribute name, one without"
+
+msgid "3. Cereți atribute pe categorie"
+msgstr "3\\. Require attributes by category"
+
+msgid "Deschideți **Inventar → Configurare → Produse → Categorii** și deschideți categoria."
+msgstr "Open **Inventory → Configuration → Products → Categories** and open the category."
+
+msgid "În **Atribute obligatorii**, selectați atributele cerute."
+msgstr "In **Required Attributes**, select the required attributes."
+
+msgid "Subcategoriile moștenesc atributele cerute."
+msgstr "Subcategories inherit the required attributes."
+
+msgid "![Categorie cu un atribut obligatoriu și butonul Atribute lipsă](images/var_08_categorie.png)"
+msgstr "![Category with a required attribute and the Missing Attributes button](images/var_08_categorie.png)"
+
+msgid "Categorie cu un atribut obligatoriu și butonul Atribute lipsă"
+msgstr "Category with a required attribute and the Missing Attributes button"
+
+msgid "Administratorul alege în **Vânzări → Configurare → Setări**, la **Atribute obligatorii lipsă**:"
+msgstr "The administrator selects in **Sales → Configuration → Settings**, in **Missing Required Attributes**:"
+
+msgid "**Avertizare** (implicit): produsul se salvează și arată ce îi lipsește;"
+msgstr "**Warning** (default): the product is saved and shows what it is missing;"
+
+msgid "**Blocare**: un produs fără atributele cerute nu se salvează."
+msgstr "**Block**: a product without the required attributes is not saved."
+
+msgid "![Produs cu avertizarea „Categoria cere atributele”](images/var_09_atribute_lipsa.png)"
+msgstr "![Product with the warning “The category requires the attributes”](images/var_09_atribute_lipsa.png)"
+
+msgid "Produs cu avertizarea „Categoria cere atributele”"
+msgstr "Product with the warning “The category requires the attributes”"
+
+msgid "**Sfat:** începeți cu **Avertizare**. Treceți pe **Blocare** după ce completați catalogul, altfel importurile de produse sunt refuzate."
+msgstr "**Tip:** start with **Warning**. Move to **Block** after you complete the catalog, otherwise product imports are refused."
+
+msgid "Pentru produsele incomplete, deschideți categoria și apăsați **Atribute lipsă**."
+msgstr "For the incomplete products, open the category and click **Missing Attributes**."
+
+msgid "![Lista produselor fără atributele obligatorii](images/var_10_lista_lipsa.png)"
+msgstr "![List of products without the required attributes](images/var_10_lista_lipsa.png)"
+
+msgid "Lista produselor fără atributele obligatorii"
+msgstr "List of products without the required attributes"
+
+msgid "4. Căutați variante după valori"
+msgstr "4\\. Search variants by values"
+
+msgid "Pe atribut, bifa **Căutabil** este activă implicit."
+msgstr "On the attribute, the **Searchable** check box is selected by default."
+
+msgid "Pe o linie de cerere de ofertă, tastați valorile, de exemplu `gri mare`."
+msgstr "On a request for quotation line, type the values, for example `gri mare`."
+
+msgid "![Atribut cu bifa Căutabil activă](images/var_11_cautabil.png)"
+msgstr "![Attribute with the Searchable check box selected](images/var_11_cautabil.png)"
+
+msgid "Atribut cu bifa Căutabil activă"
+msgstr "Attribute with the Searchable check box selected"
+
+msgid "![Căutarea „gri mare” pe o cerere de ofertă găsește variantele potrivite](images/var_12_cautare.png)"
+msgstr "![Searching “gri mare” on a request for quotation finds the matching variants](images/var_12_cautare.png)"
+
+msgid "Căutarea „gri mare” pe o cerere de ofertă găsește variantele potrivite"
+msgstr "Searching “gri mare” on a request for quotation finds the matching variants"
+
+msgid "Fiecare cuvânt trebuie să se regăsească în numele produsului, în referință sau într-o valoare. Un text de peste cinci cuvinte se caută ca în Odoo standard."
+msgstr "Each word must appear in the product name, the reference or a value. A text of more than five words is searched as in standard Odoo."
+
+msgid "Dacă un atribut are valori foarte scurte, de exemplu `I` sau `2`, debifați **Căutabil**."
+msgstr "If an attribute has very short values, for example `I` or `2`, clear **Searchable**."
+
+msgid "Pe comanda de vânzare, coloana **Produs** găsește produsul, iar varianta o alegeți apoi în configurator."
+msgstr "On the sales order, the **Product** column finds the product, and you select the variant afterwards in the configurator."
+
+msgid "5. Formați referința variantei din atribute"
+msgstr "5\\. Build the variant reference from attributes"
+
+msgid "Pe atribut, bifați **Folosește în referința variantei** și completați **Cod de referință** pe fiecare valoare."
+msgstr "On the attribute, select **Use in Variant Reference** and fill in the **Reference Code** on each value."
+
+msgid "Pe produs, în **Atribute & variante**, completați **Rădăcina referinței** sau apăsați **Generează rădăcina**."
+msgstr "On the product, in **Attributes & Variants**, fill in the **Variant Reference Root** or click **Generate Root**."
+
+msgid "Variantele noi primesc rădăcina urmată de coduri, de exemplu `TL100-RO-M`."
+msgstr "New variants get the root followed by codes, for example `TL100-RO-M`."
+
+msgid "Referințele existente nu se schimbă singure. Apăsați **Recalculează referințele variantelor**, verificați lista și apoi **Aplică la cele bifate**."
+msgstr "Existing references do not change by themselves. Click **Recalculate Variant References**, check the list and then **Apply to Selected**."
+
+msgid "**Atenție:** înainte de recalculare verificați importurile și conectorii care caută produsul după referința veche."
+msgstr "**Warning:** before you recalculate, check the imports and connectors that search for the product by the old reference."
+

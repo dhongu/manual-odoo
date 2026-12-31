@@ -1,0 +1,109 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "DVI: onorariul comisionarului vamal și urmărirea declarațiilor"
+msgstr "DVI: the customs broker fee and the follow-up of declarations"
+
+msgid "Acest articol continuă [Declarația vamală de import (DVI) în Odoo](declaratia-vamala-de-import-dvi-in-odoo.md). Faceți întâi DVI-ul pentru factura mărfii."
+msgstr "This article continues [The import customs declaration (DVI) in Odoo](declaratia-vamala-de-import-dvi-in-odoo.md). First create the DVI for the bill of the goods."
+
+msgid "7. Înregistrați onorariul comisionarului vamal"
+msgstr "7\\. Record the customs broker fee"
+
+msgid "Onorariul nu se introduce în fereastra DVI. Comisionarul este un furnizor obișnuit, cu factura lui."
+msgstr "Do not enter the fee in the DVI window. The broker is a normal vendor, with a separate bill."
+
+msgid "Creați un produs de tip serviciu, **Onorariu comisionar vamal**."
+msgstr "Create a product of the service type, **Customs broker fee**."
+
+msgid "În pagina **Achiziții**, bifați **Este un cost adițional**."
+msgstr "On the **Purchase** tab, select **Is a Landed Cost**."
+
+msgid "În pagina **Contabilitate**, la **Cont de cheltuieli**, alegeți 473000. Onorariul legat direct de marfă intră în cost. Folosiți 622 numai dacă politica contabilă o cere."
+msgstr "On the **Accounting** tab, in **Expense Account**, select 473000. The fee that is directly related to the goods is included in the cost. Use 622 only if the accounting policy requires it."
+
+msgid "În pagina **Informații generale**, la **Taxe de achiziție**, puneți cota de pe factura comisionarului."
+msgstr "On the **General Information** tab, in **Purchase Taxes**, enter the rate on the broker's bill."
+
+msgid "Taxa depinde de baza din DVI:"
+msgstr "The tax depends on the base in the DVI:"
+
+msgid "onorariul nu este în baza B00: factura are TVA 21%;"
+msgstr "the fee is not in the B00 base: the bill has 21% VAT;"
+
+msgid "onorariul este în baza B00: factura este fără TVA, cu scutirea de la art. 294 alin. (1) lit. d)."
+msgstr "the fee is in the B00 base: the bill is without VAT, with the exemption in art. 294 para. (1) letter d)."
+
+msgid "Verificați în declarație dacă onorariul este în bază. Dacă lipsește, întrebați comisionarul de ce."
+msgstr "Check in the declaration if the fee is in the base. If it is missing, ask the broker why."
+
+msgid "Apoi:"
+msgstr "Then:"
+
+msgid "Înregistrați factura în **Contabilitate → Furnizori → Facturi** și confirmați."
+msgstr "Record the bill in **Accounting → Vendors → Bills** and confirm it."
+
+msgid "Apăsați **Creați costuri adiționale**."
+msgstr "Click **Create Landed Costs**."
+
+msgid "La **Transferuri**, alegeți recepția mărfii, apăsați **Calculează**, apoi **Validează**."
+msgstr "In **Transfers**, select the receipt of the goods, click **Compute**, then **Validate**."
+
+msgid "Dacă butonul ③ lipsește, afișați coloana **Costuri adiționale** ② pe linia facturii și bifați-o. Coloana se alege din pictograma de la capătul antetului."
+msgstr "If button ③ is missing, show the **Landed Costs** column ② on the bill line and select it. You select the column with the icon at the end of the table header."
+
+msgid "Verificați și contul liniei ①. Trebuie să fie cel ales pe produs."
+msgstr "Also check the account of the line ①. It must be the account selected on the product."
+
+msgid "![Factura comisionarului cu butonul Creați costuri adiționale și contul 473](images/dvi_07_broker.png)"
+msgstr "![The broker's bill with the Create Landed Costs button and account 473](images/dvi_07_broker.png)"
+
+msgid "Factura comisionarului cu butonul Creați costuri adiționale și contul 473"
+msgstr "The broker's bill with the Create Landed Costs button and account 473"
+
+msgid "Nota este 371 = 473. În exemplu, 350 lei închid contul 473, iar costul unitar ajunge la 108,50 lei."
+msgstr "The entry is 371 = 473. In the example, 350 lei close account 473, and the unit cost becomes 108.50 lei."
+
+msgid "**Atenție:** Odoo trece în stoc numai partea mărfii rămase. Dacă o parte din marfă a ieșit, restul onorariului rămâne pe 473. Verificați soldul contului 473 și stabiliți prin politica contabilă nota pentru diferență."
+msgstr "**Warning:** Odoo adds to the stock only the part for the remaining goods. If part of the goods left the stock, the rest of the fee stays on 473. Check the balance of account 473 and set the entry for the difference according to the accounting policy."
+
+msgid "De exemplu, din 100 de bucăți recepționate s-au livrat 40, iar onorariul este de 350 lei. Nota 371 = 473 este de numai 210 lei, iar 140 lei rămân pe 473. Dacă toată marfa a ieșit, Odoo nu face nicio notă și tot onorariul rămâne pe 473."
+msgstr "For example, 40 of the 100 received pieces were delivered, and the fee is 350 lei. The entry 371 = 473 is for only 210 lei, and 140 lei stay on 473. If all the goods left the stock, Odoo does not create any entry and the whole fee stays on 473."
+
+msgid "Pe factura comisionarului apare și butonul **DVI**. Nu îl folosiți aici."
+msgstr "The **DVI** button also appears on the broker's bill. Do not use it here."
+
+msgid "**Atenție:** dacă comisionarul a plătit taxa vamală și TVA în numele firmei, suma stinge 446200. Nu o înregistrați încă o dată la cost sau la TVA."
+msgstr "**Warning:** if the broker paid the customs duty and the VAT on behalf of the company, the amount settles 446200. Do not record it again in the cost or in the VAT."
+
+msgid "8. Urmăriți declarațiile"
+msgstr "8\\. Follow up the declarations"
+
+msgid "Deschideți **Contabilitate → Contabilitate → DVI — Costuri vamale**. Lista este grupată pe lună. Coloana **Număr DVI** ① identifică declarația. Căutați numărul în bara de căutare ②."
+msgstr "Open **Accounting → Accounting → DVI — Costuri vamale** (customs costs). The list is grouped by month. The **DVI Number** column ① identifies the declaration. Search for the number in the search bar ②."
+
+msgid "**Total** cuprinde numai taxa vamală, nu și TVA-ul. Costurile pentru comisionar și transport nu apar aici. Le găsiți în costurile adiționale din **Inventar**."
+msgstr "**Total** includes only the customs duty, not the VAT. The costs for the broker and for transport do not appear here. You find them in the landed costs in **Inventory**."
+
+msgid "![Lista declarațiilor, grupată pe lună, cu numărul DVI](images/dvi_08_lista.png)"
+msgstr "![The list of declarations, grouped by month, with the DVI number](images/dvi_08_lista.png)"
+
+msgid "Lista declarațiilor, grupată pe lună, cu numărul DVI"
+msgstr "The list of declarations, grouped by month, with the DVI number"
+
+msgid "**Proces:** CB027"
+msgstr "**Process:** CB027"
+

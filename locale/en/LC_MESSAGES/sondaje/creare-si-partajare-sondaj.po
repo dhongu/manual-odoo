@@ -1,0 +1,247 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Creare și partajare sondaj"
+msgstr "Create and share a survey"
+
+msgid "Acest articol arată cum creați un sondaj, cum îl trimiteți participanților și cum vedeți răspunsurile."
+msgstr "This article shows how to create a survey, how to send it to participants, and how to see the answers."
+
+msgid "Vedeți și [documentația standard Odoo 19](https://www.odoo.com/documentation/19.0/ro/applications/marketing/surveys/create.html)."
+msgstr "Also see the [standard Odoo 19 documentation](https://www.odoo.com/documentation/19.0/ro/applications/marketing/surveys/create.html)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicația **Sondaje** este instalată."
+msgstr "The **Surveys** app is installed."
+
+msgid "Participanții invitați prin e-mail și-au dat acordul să primească mesajul."
+msgstr "The participants invited by email agreed to receive the message."
+
+msgid "1. Creați sondajul"
+msgstr "1\\. Create the survey"
+
+msgid "Deschideți **Sondaje → Sondaje** și apăsați **Nou(ă)**."
+msgstr "Open **Surveys → Surveys** and click **New**."
+
+msgid "Selectați tipul: **Sondaj**, **Sesiune live**, **Evaluare** sau **Personalizat**. **Personalizat** este selectat implicit."
+msgstr "Select the type: **Survey**, **Live Session**, **Assessment**, or **Custom**. **Custom** is selected by default."
+
+msgid "Scrieți numele sondajului."
+msgstr "Type the name of the survey."
+
+msgid "Verificați **Responsabil**. Odoo completează utilizatorul care creează sondajul."
+msgstr "Check **Responsible**. Odoo fills in the user who creates the survey."
+
+msgid "![Sondaj nou cu tipul Sondaj, numele completat și responsabilul](images/son1_sondaj_nou.png)"
+msgstr "![A new survey with the Survey type, the name filled in, and the responsible user](images/son1_sondaj_nou.png)"
+
+msgid "Sondaj nou cu tipul Sondaj, numele completat și responsabilul"
+msgstr "A new survey with the Survey type, the name filled in, and the responsible user"
+
+msgid "2. Adăugați întrebările"
+msgstr "2\\. Add the questions"
+
+msgid "În pagina **Întrebări**, apăsați **Adăugați o întrebare**."
+msgstr "On the **Questions** tab, click **Add a question**."
+
+msgid "Scrieți întrebarea."
+msgstr "Type the question."
+
+msgid "Alegeți tipul. Pentru un singur răspuns: **Alegere multiplă: permis numai un răspuns**."
+msgstr "Choose the type. For a single answer: **Multiple choice: only one answer**."
+
+msgid "La întrebările cu variante, adăugați răspunsurile cu **Adăugă o linie**."
+msgstr "For questions with options, add the answers with **Add a line**."
+
+msgid "Apăsați **Salvează & creează nou(ă)** sau **Salvează & Închide**."
+msgstr "Click **Save & New** or **Save & Close**."
+
+msgid "![Întrebare cu un singur răspuns, cu cele trei variante](images/son2_intrebare.png)"
+msgstr "![A question with a single answer, with the three options](images/son2_intrebare.png)"
+
+msgid "Întrebare cu un singur răspuns, cu cele trei variante"
+msgstr "A question with a single answer, with the three options"
+
+msgid "Dacă răspunsul este obligatoriu, bifați **Răspuns obligatoriu** în pagina **Opțiuni** a ferestrei. Pentru text liber, alegeți **Casetă Text cu Linii Multiple**."
+msgstr "If the answer is required, select **Mandatory Answer** on the **Options** tab of the window. For free text, choose **Multiple Lines Text Box**."
+
+msgid "Pentru a grupa întrebările, apăsați **Adaugă o secțiune** și scrieți numele secțiunii."
+msgstr "To group the questions, click **Add a section** and type the name of the section."
+
+msgid "![Lista de întrebări cu o secțiune, cu butoanele de adăugare](images/son4_intrebari.png)"
+msgstr "![The list of questions with a section, with the add buttons](images/son4_intrebari.png)"
+
+msgid "Lista de întrebări cu o secțiune, cu butoanele de adăugare"
+msgstr "The list of questions with a section, with the add buttons"
+
+msgid "3. Stabiliți opțiunile"
+msgstr "3\\. Set the options"
+
+msgid "Deschideți pagina **Opțiuni**."
+msgstr "Open the **Options** tab."
+
+msgid "În **Paginare**, alegeți câte întrebări apar pe o pagină."
+msgstr "In **Pagination**, choose how many questions appear on a page."
+
+msgid "În **Mod Acces**, alegeți **Oricine care are legătura** sau **Numai persoane invitate**."
+msgstr "In **Access Mode**, choose **Anyone with the link** or **Invited people only**."
+
+msgid "Dacă participanții trebuie să aibă cont, bifați **Necesită Autentificare**."
+msgstr "If the participants must have an account, select **Require Login**."
+
+msgid "**Permite Roaming** permite întoarcerea la întrebările anterioare. **Aleatorizat pe secțiune** afișează întrebări alese la întâmplare."
+msgstr "**Allow Roaming** allows the participant to return to previous questions. **Randomized per Section** shows questions chosen at random."
+
+msgid "![Pagina Opțiuni, cu paginarea, modul de acces și autentificarea](images/son5_optiuni.png)"
+msgstr "![The Options tab, with the pagination, access mode, and login](images/son5_optiuni.png)"
+
+msgid "Pagina Opțiuni, cu paginarea, modul de acces și autentificarea"
+msgstr "The Options tab, with the pagination, access mode, and login"
+
+msgid "4. Scrieți mesajele"
+msgstr "4\\. Write the messages"
+
+msgid "În pagina **Descriere**, explicați pe scurt scopul sondajului. Textul apare înaintea primei întrebări."
+msgstr "On the **Description** tab, briefly explain the purpose of the survey. The text appears before the first question."
+
+msgid "În pagina **Finalizare Mesaj**, scrieți mulțumirea de la sfârșit."
+msgstr "On the **End Message** tab, write the thank-you text for the end."
+
+msgid "![Pagina Descriere, cu textul de prezentare](images/son6_mesaje.png)"
+msgstr "![The Description tab, with the introduction text](images/son6_mesaje.png)"
+
+msgid "Pagina Descriere, cu textul de prezentare"
+msgstr "The Description tab, with the introduction text"
+
+msgid "5. Testați și partajați"
+msgstr "5\\. Test and share"
+
+msgid "Apăsați **Test** și completați sondajul, pentru a verifica întrebările."
+msgstr "Click **Test** and complete the survey, to check the questions."
+
+msgid "Apăsați **Partajează**."
+msgstr "Click **Share**."
+
+msgid "Copiați **Link sondaj** și trimiteți-l participanților."
+msgstr "Copy **Survey Link** and send it to the participants."
+
+msgid "![Fereastra de partajare, cu linkul sondajului](images/son7_partajare.png)"
+msgstr "![The share window, with the survey link](images/son7_partajare.png)"
+
+msgid "Fereastra de partajare, cu linkul sondajului"
+msgstr "The share window, with the survey link"
+
+msgid "Pentru invitații prin e-mail:"
+msgstr "For email invitations:"
+
+msgid "Activați **Trimiteți prin email**."
+msgstr "Enable **Send by Email**."
+
+msgid "Completați **Destinatari** sau **E-mailuri suplimentare**."
+msgstr "Fill in **Recipients** or **Additional emails**."
+
+msgid "Verificați subiectul și textul, apoi apăsați **Trimite**."
+msgstr "Check the subject and the text, then click **Send**."
+
+msgid "**Atenție:** **Trimite** expediază invitațiile la toate adresele. Citiți întâi textul: șablonul implicit vorbește despre o certificare și conține o dată de exemplu."
+msgstr "**Warning:** **Send** sends the invitations to all addresses. Read the text first: the default template talks about a certification and contains a sample date."
+
+msgid "![Câmpurile pentru destinatarii invitației prin e-mail](images/son8_email.png)"
+msgstr "![The fields for the recipients of the email invitation](images/son8_email.png)"
+
+msgid "Câmpurile pentru destinatarii invitației prin e-mail"
+msgstr "The fields for the recipients of the email invitation"
+
+msgid "6. Participantul completează sondajul"
+msgstr "6\\. The participant completes the survey"
+
+msgid "Participantul deschide linkul și apasă **Start sondaj**."
+msgstr "The participant opens the link and clicks **Start Survey**."
+
+msgid "![Pagina de început a sondajului](images/son9_start.png)"
+msgstr "![The start page of the survey](images/son9_start.png)"
+
+msgid "Pagina de început a sondajului"
+msgstr "The start page of the survey"
+
+msgid "El alege răspunsul și apasă **Continuați**. La ultima pagină apasă **Trimite** și confirmă."
+msgstr "The participant chooses the answer and clicks **Continue**. On the last page, the participant clicks **Submit** and confirms."
+
+msgid "![Prima întrebare din sondaj, cu un răspuns ales și butonul Continuați](images/son10_raspuns.png)"
+msgstr "![The first question of the survey, with one answer chosen and the Continue button](images/son10_raspuns.png)"
+
+msgid "Prima întrebare din sondaj, cu un răspuns ales și butonul Continuați"
+msgstr "The first question of the survey, with one answer chosen and the Continue button"
+
+msgid "7. Vedeți rezultatele"
+msgstr "7\\. See the results"
+
+msgid "Pe sondaj, apăsați **Vezi rezultate**. Butonul apare după primul răspuns."
+msgstr "On the survey, click **See results**. The button appears after the first answer."
+
+msgid "![Sondajul cu un participant și butonul Vezi rezultate](images/son11_vezi_rezultate.png)"
+msgstr "![The survey with one participant and the See results button](images/son11_vezi_rezultate.png)"
+
+msgid "Sondajul cu un participant și butonul Vezi rezultate"
+msgstr "The survey with one participant and the See results button"
+
+msgid "Odoo afișează un grafic pentru întrebările cu variante și o listă pentru textele libere."
+msgstr "Odoo shows a chart for the questions with options and a list for the free texts."
+
+msgid "![Pagina de rezultate, cu graficul primei întrebări și răspunsul liber](images/son12_rezultate.png)"
+msgstr "![The results page, with the chart of the first question and the free answer](images/son12_rezultate.png)"
+
+msgid "Pagina de rezultate, cu graficul primei întrebări și răspunsul liber"
+msgstr "The results page, with the chart of the first question and the free answer"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul **Test** nu apare."
+msgstr "The **Test** button does not appear."
+
+msgid "Adăugați cel puțin o întrebare."
+msgstr "Add at least one question."
+
+msgid "Nu mai vreți să primiți răspunsuri."
+msgstr "You no longer want to receive answers."
+
+msgid "Apăsați **Închide**. Sondajul este arhivat."
+msgstr "Click **Close**. The survey is archived."
+
+msgid "Vreți să redeschideți un sondaj închis."
+msgstr "You want to reopen a closed survey."
+
+msgid "Apăsați **Redeschidere**."
+msgstr "Click **Reopen**."
+
+msgid "În **Partajează** nu vedeți **Link sondaj**."
+msgstr "In **Share**, you do not see **Survey Link**."
+
+msgid "Aveți **Numai persoane invitate**. Trimiteți invitații prin e-mail sau schimbați **Mod Acces**."
+msgstr "You have **Invited people only**. Send invitations by email or change **Access Mode**."
+
+msgid "**Proces:** SDJ001"
+msgstr "**Process:** SDJ001"
+

@@ -1,0 +1,226 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Rapoarte standard Odoo"
+msgstr "Standard Odoo reports"
+
+msgid "Rapoartele contabile arată situația financiară a firmei pe o perioadă aleasă. Alegeți raportul după întrebarea la care căutați răspuns."
+msgstr "The accounting reports show the financial position of the company for a selected period. Select the report by the question that you want to answer."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți un drept de acces la contabilitate."
+msgstr "You have an access right for accounting."
+
+msgid "Documentele sunt confirmate. Rapoartele arată implicit numai notele postate."
+msgstr "The documents are confirmed. By default, the reports show only the posted entries."
+
+msgid "1. Deschideți meniul Raportare"
+msgstr "1\\. Open the Reporting menu"
+
+msgid "Deschideți aplicația **Contabilitate**. Dacă firma folosește numai facturarea, aplicația se numește **Facturare**."
+msgstr "Open the **Accounting** app. If your company uses only invoicing, the app is named **Invoicing**."
+
+msgid "Apăsați **Raportare** și selectați raportul."
+msgstr "Click **Reporting** and select the report."
+
+msgid "![Meniul Raportare deschis, cu raportul Carte Mare încadrat](images/rap_01_meniu_raportare.png)"
+msgstr "![The Reporting menu open, with the General Ledger report highlighted](images/rap_01_meniu_raportare.png)"
+
+msgid "Meniul Raportare deschis, cu raportul Carte Mare încadrat"
+msgstr "The Reporting menu open, with the General Ledger report highlighted"
+
+msgid "Câteva rapoarte folosite des:"
+msgstr "Some reports that are used often:"
+
+msgid "Raport"
+msgstr "Report"
+
+msgid "La ce folosește"
+msgstr "What it is for"
+
+msgid "**Registre → Carte Mare**"
+msgstr "**Ledgers → General Ledger**"
+
+msgid "liniile și soldul fiecărui cont"
+msgstr "the lines and the balance of each account"
+
+msgid "**Registre → Fișă de Cont**"
+msgstr "**Ledgers → Account Ledger**"
+
+msgid "un cont, cu contul corespondent ([Fișa de Cont](fisa-de-cont.md))"
+msgstr "one account, with the corresponding account ([Account Ledger](fisa-de-cont.md))"
+
+msgid "**Registre → Balanța de verificare**"
+msgstr "**Ledgers → Trial Balance**"
+
+msgid "solduri și rulaje pe toate conturile"
+msgstr "balances and turnovers for all accounts"
+
+msgid "**Rapoarte partener → Registru Partener**"
+msgstr "**Partner Reports → Partner Ledger**"
+
+msgid "soldul fiecărui client sau furnizor"
+msgstr "the balance of each customer or vendor"
+
+msgid "**Rapoarte de extras → Profit și Pierdere**"
+msgstr "**Statement Reports → Profit and Loss**"
+
+msgid "venituri, cheltuieli și rezultat"
+msgstr "income, expenses and result"
+
+msgid "**Rapoarte de extras → Bilanț**"
+msgstr "**Statement Reports → Balance Sheet**"
+
+msgid "active, datorii și capitaluri"
+msgstr "assets, liabilities and equity"
+
+msgid "**Taxe și fiscalitate**"
+msgstr "**Taxes & Fiscal**"
+
+msgid "TVA și jurnalele de TVA"
+msgstr "VAT and the VAT journals"
+
+msgid "Lista din meniu depinde de funcțiile instalate la firma dumneavoastră."
+msgstr "The list in the menu depends on the features installed in your company."
+
+msgid "2. Setați perioada și opțiunile"
+msgstr "2\\. Set the period and the options"
+
+msgid "Filtrele stau în partea de sus a raportului. De exemplu, în **Carte Mare**:"
+msgstr "The filters are at the top of the report. For example, in the **General Ledger**:"
+
+msgid "butonul cu calendarul schimbă perioada;"
+msgstr "the button with the calendar changes the period;"
+
+msgid "butonul **Înregistrări postate** deschide opțiunile;"
+msgstr "the **Posted Entries** button opens the options;"
+
+msgid "butonul **În .lei** schimbă afișarea în lei, în mii (**În Klei**) sau în milioane (**În Mlei**)."
+msgstr "the **In .lei** button changes the display to lei, to thousands (**In Klei**) or to millions (**In Mlei**)."
+
+msgid "![Raportul Carte Mare, cu butoanele de perioadă, opțiuni și afișare a sumelor încadrate](images/rap_02_carte_mare.png)"
+msgstr "![The General Ledger report, with the buttons for the period, the options and the display of the amounts highlighted](images/rap_02_carte_mare.png)"
+
+msgid "Raportul Carte Mare, cu butoanele de perioadă, opțiuni și afișare a sumelor încadrate"
+msgstr "The General Ledger report, with the buttons for the period, the options and the display of the amounts highlighted"
+
+msgid "Apăsați butonul cu perioada și selectați **Lună**, **Trimestru**, **An** sau **Date personalizate**."
+msgstr "Click the button with the period and select **Month**, **Quarter**, **Year** or **Custom Dates**."
+
+msgid "![Filtrul de perioadă, cu Lună, Trimestru, An și Date personalizate](images/rap_03_perioada.png)"
+msgstr "![The period filter, with Month, Quarter, Year and Custom Dates](images/rap_03_perioada.png)"
+
+msgid "Filtrul de perioadă, cu Lună, Trimestru, An și Date personalizate"
+msgstr "The period filter, with Month, Quarter, Year and Custom Dates"
+
+msgid "Dacă vreți să vedeți și ciornele, bifați **Înregistrări provizorii** în opțiuni."
+msgstr "If you also want to see the drafts, select **Draft Entries** in the options."
+
+msgid "Pentru toate conturile desfășurate, bifați **Expandează tot**."
+msgstr "To unfold all accounts, select **Unfold All**."
+
+msgid "Unele rapoarte, de exemplu balanța, au și butonul **Comparație** pentru o altă perioadă. Butonul **Raport:** schimbă varianta raportului, de exemplu balanța cu 4 sau cu 5 coloane."
+msgstr "Some reports, for example the trial balance, also have the **Comparison** button for another period. The **Report:** button changes the variant of the report, for example the trial balance with 4 or 5 columns."
+
+msgid "3. Deschideți detaliile unui cont"
+msgstr "3\\. Open the details of an account"
+
+msgid "În **Carte Mare**, apăsați rândul contului."
+msgstr "In the **General Ledger**, click the row of the account."
+
+msgid "Odoo afișează liniile contului, cu data, partenerul, suma în valută și soldul."
+msgstr "Odoo shows the lines of the account, with the date, the partner, the amount in foreign currency and the balance."
+
+msgid "Pe rândul contului, **Debit** și **Credit** includ și soldul inițial. Pentru rulajul lunii, folosiți **Balanța de verificare**."
+msgstr "On the account row, **Debit** and **Credit** also include the initial balance. For the turnover of the month, use the **Trial Balance**."
+
+msgid "**Sold** este debit minus credit. Un sold cu minus este creditor, normal la furnizori, TVA colectată sau venituri."
+msgstr "**Balance** is debit minus credit. A negative balance is a credit balance, which is normal for vendors, output VAT or income."
+
+msgid "Pentru contul corespondent, folosiți [Fișa de Cont](fisa-de-cont.md)."
+msgstr "For the corresponding account, use the [Account Ledger](fisa-de-cont.md)."
+
+msgid "![Contul 401100 desfășurat în Carte Mare, cu soldul inițial și liniile lunii](images/rap_04_cont_desfasurat.png)"
+msgstr "![Account 401100 unfolded in the General Ledger, with the initial balance and the lines of the month](images/rap_04_cont_desfasurat.png)"
+
+msgid "Contul 401100 desfășurat în Carte Mare, cu soldul inițial și liniile lunii"
+msgstr "Account 401100 unfolded in the General Ledger, with the initial balance and the lines of the month"
+
+msgid "Pictograma **⋮** de lângă o linie permite deschiderea documentului."
+msgstr "With the **⋮** icon next to a line, you can open the document."
+
+msgid "4. Exportați raportul"
+msgstr "4\\. Export the report"
+
+msgid "Pentru PDF, apăsați **PDF**."
+msgstr "For PDF, click **PDF**."
+
+msgid "Pentru Excel, apăsați **XLSX**."
+msgstr "For Excel, click **XLSX**."
+
+msgid "![Balanța de verificare, cu butoanele PDF, XLSX, Comparație și Raport încadrate](images/rap_05_export.png)"
+msgstr "![The trial balance, with the PDF, XLSX, Comparison and Report buttons highlighted](images/rap_05_export.png)"
+
+msgid "Balanța de verificare, cu butoanele PDF, XLSX, Comparație și Raport încadrate"
+msgstr "The trial balance, with the PDF, XLSX, Comparison and Report buttons highlighted"
+
+msgid "Exportul păstrează perioada și opțiunile de pe ecran. Verificați sumele pe ecran înainte de export."
+msgstr "The export keeps the period and the options on the screen. Check the amounts on the screen before the export."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Raportul este gol."
+msgstr "The report is empty."
+
+msgid "Verificați perioada. Documentele pot fi încă în **Ciornă**."
+msgstr "Check the period. The documents can still be in **Draft**."
+
+msgid "Un document nu apare."
+msgstr "A document does not appear."
+
+msgid "Verificați data contabilă și starea documentului."
+msgstr "Check the accounting date and the state of the document."
+
+msgid "Raportul cerut lipsește din meniu."
+msgstr "The report that you need is missing from the menu."
+
+msgid "Funcția nu este instalată sau nu aveți dreptul de acces. Întrebați administratorul."
+msgstr "The feature is not installed or you do not have the access right. Ask the administrator."
+
+msgid "Apare mesajul despre **Elemente Jurnal nepostate**."
+msgstr "The message about **unposted Journal Entries** appears."
+
+msgid "Aveți documente în ciornă în perioadă. Verificați fiecare ciornă. Confirmați documentele reale și ștergeți numai ciornele greșite."
+msgstr "You have draft documents in the period. Check each draft. Confirm the real documents and delete only the wrong drafts."
+
+msgid "Vreți declarațiile D300 sau D390."
+msgstr "You want the D300 (VAT return) or D390 (recapitulative statement) declarations."
+
+msgid "Urmați articolele despre fiecare declarație."
+msgstr "Follow the articles about each declaration."
+
+msgid "**Proces:** CB012"
+msgstr "**Process:** CB012"
+

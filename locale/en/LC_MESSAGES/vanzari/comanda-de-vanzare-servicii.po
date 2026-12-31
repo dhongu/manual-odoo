@@ -1,0 +1,254 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Comandă de vânzare - servicii"
+msgstr "Sales order - services"
+
+msgid "Acest articol descrie vânzarea unui serviciu printr-o comandă de vânzare, la preț stabilit. Serviciul nu are stoc, deci comanda nu are livrare."
+msgstr "This article describes the sale of a service through a sales order, at an agreed price. A service has no stock, so the order has no delivery."
+
+msgid "Fluxul folosește aplicațiile **Vânzări** și **Contabilitate**. Pașii comuni cu produsele sunt în articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "The flow uses the **Sales** and **Accounting** apps. The steps shared with products are in the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Serviciul are **Tip produs** pe **Serviciu**."
+msgstr "The service has the **Product Type** set to **Service**."
+
+msgid "Serviciul are **Politică de facturare** pe **Cantități comandate** sau pe **Cantități livrate**."
+msgstr "The service has the **Invoicing Policy** set to **Ordered quantities** or **Delivered quantities**."
+
+msgid "Câmpul **Taxe pe vânzări** conține taxa pentru servicii."
+msgstr "The **Sales Taxes** field contains the tax for services."
+
+msgid "Contul de venit al serviciului este cel de servicii, de exemplu 704. Contul se stabilește pe categorie sau pe produs."
+msgstr "The income account of the service is the one for services, for example 704. The account is set on the category or on the product."
+
+msgid "1. Configurați serviciul"
+msgstr "1\\. Configure the service"
+
+msgid "Deschideți **Vânzări → Produse → Produse**."
+msgstr "Open **Sales → Products → Products**."
+
+msgid "Apăsați **Nou(ă)** sau deschideți serviciul existent."
+msgstr "Click **New** or open the existing service."
+
+msgid "În pagina **Informații generale**, selectați **Serviciu** la **Tip produs**."
+msgstr "On the **General Information** tab, select **Service** at **Product Type**."
+
+msgid "Selectați **Politică de facturare**."
+msgstr "Select the **Invoicing Policy**."
+
+msgid "Completați **Preț vânzare**, **Taxe pe vânzări** și **Categorie**."
+msgstr "Fill in **Sales Price**, **Sales Taxes** and **Category**."
+
+#, python-format
+msgid "Taxa propusă la un produs nou poate fi cea pentru bunuri, **21% G**. Înlocuiți-o cu taxa pentru servicii, **21% S**."
+msgstr "The tax proposed for a new product can be the one for goods, **21% G**. Replace it with the tax for services, **21% S**."
+
+msgid "![Fișa serviciului, cu tipul Serviciu, politica de facturare, taxa 21% S și categoria încadrate](images/vz003_01_produs.png)"
+msgstr "![The service form, with the Service type, invoicing policy, 21% S tax and category highlighted](images/vz003_01_produs.png)"
+
+msgid "Fișa serviciului, cu tipul Serviciu, politica de facturare, taxa 21% S și categoria încadrate"
+msgstr "The service form, with the Service type, invoicing policy, 21% S tax and category highlighted"
+
+msgid "Politică"
+msgstr "Policy"
+
+msgid "Când o folosiți"
+msgstr "When to use it"
+
+msgid "Ce se întâmplă"
+msgstr "What happens"
+
+msgid "**Cantități comandate**"
+msgstr "**Ordered quantities**"
+
+msgid "Preț fix sau plată înainte de prestare."
+msgstr "Fixed price or payment before the service is provided."
+
+msgid "Puteți factura imediat după confirmarea comenzii."
+msgstr "You can invoice immediately after you confirm the order."
+
+msgid "**Cantități livrate**"
+msgstr "**Delivered quantities**"
+
+msgid "Prestare în etape."
+msgstr "Service provided in stages."
+
+msgid "Completați coloana **Livrat**, apoi facturați."
+msgstr "Fill in the **Delivered** column, then invoice."
+
+msgid "Dacă facturați înainte de prestare, TVA se datorează de la data facturii, iar venitul se înregistrează la prestare. Contabilul folosește contul 472 sau 419, nu direct 704."
+msgstr "If you invoice before the service is provided, VAT is due from the invoice date, and the revenue is recorded when the service is provided. The accountant uses account 472 or 419, not 704 directly."
+
+msgid "Dacă firma aplică TVA la încasare, taxa devine exigibilă la încasare."
+msgstr "If the company applies cash basis VAT, the tax becomes chargeable on collection."
+
+msgid "Cu aplicația **Proiect** instalată, câmpul oferă și alte variante, de exemplu facturarea pe fișele de pontaj."
+msgstr "With the **Project** app installed, the field also offers other options, for example invoicing based on timesheets."
+
+msgid "2. Creați oferta și confirmați comanda"
+msgstr "2\\. Create the quotation and confirm the order"
+
+msgid "În aplicația **Vânzări**, apăsați **Nou(ă)** și selectați clientul."
+msgstr "In the **Sales** app, click **New** and select the customer."
+
+msgid "Apăsați **Adăugați un produs**, selectați serviciul și completați **Cantitate**, de exemplu 10."
+msgstr "Click **Add a product**, select the service and fill in the **Quantity**, for example 10."
+
+msgid "Apăsați **Confirmă** după ce clientul acceptă oferta."
+msgstr "Click **Confirm** after the customer accepts the quotation."
+
+msgid "Odoo completează prețul și taxa din fișa serviciului. Puteți trimite oferta cu **Trimite** înainte de confirmare."
+msgstr "Odoo fills in the price and the tax from the service form. You can send the quotation with **Send** before confirmation."
+
+msgid "![Oferta cu 10 unități de consultanță, cu linia și butonul Confirmă încadrate](images/vz003_02_oferta.png)"
+msgstr "![The quotation with 10 units of consulting, with the line and the Confirm button highlighted](images/vz003_02_oferta.png)"
+
+msgid "Oferta cu 10 unități de consultanță, cu linia și butonul Confirmă încadrate"
+msgstr "The quotation with 10 units of consulting, with the line and the Confirm button highlighted"
+
+msgid "Oferta trece în starea **Comandă de vânzare**. Odoo nu creează livrare. Pe linie apar coloanele **Livrat** și **Facturat**."
+msgstr "The quotation moves to the **Sales Order** state. Odoo does not create a delivery. The **Delivered** and **Invoiced** columns appear on the line."
+
+msgid "![Comanda confirmată, fără butonul Livrare, cu butonul Crează factura încadrat](images/vz003_03_confirmata.png)"
+msgstr "![The confirmed order, without the Delivery button, with the Create Invoice button highlighted](images/vz003_03_confirmata.png)"
+
+msgid "Comanda confirmată, fără butonul Livrare, cu butonul Crează factura încadrat"
+msgstr "The confirmed order, without the Delivery button, with the Create Invoice button highlighted"
+
+msgid "3. Creați și confirmați factura"
+msgstr "3\\. Create and confirm the invoice"
+
+msgid "Apăsați **Crează factura**, selectați **Factură normală** și apăsați **Creează ciornă**."
+msgstr "Click **Create Invoice**, select **Regular invoice** and click **Create Draft**."
+
+msgid "Verificați serviciul, cantitatea, taxa și coloana **Cont**."
+msgstr "Check the service, the quantity, the tax and the **Account** column."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "![Factura de client pentru serviciu, în starea Postat, cu linia încadrată](images/vz003_04_factura.png)"
+msgstr "![The customer invoice for the service, in the Posted state, with the line highlighted](images/vz003_04_factura.png)"
+
+msgid "Factura de client pentru serviciu, în starea Postat, cu linia încadrată"
+msgstr "The customer invoice for the service, in the Posted state, with the line highlighted"
+
+msgid "Factura trece în starea **Postat** și primește numărul definitiv."
+msgstr "The invoice changes to the **Posted** state and receives its final number."
+
+msgid "4. Verificați nota contabilă"
+msgstr "4\\. Check the journal entry"
+
+msgid "Deschideți pagina **Elemente jurnal** din factură."
+msgstr "Open the **Journal Items** tab of the invoice."
+
+msgid "![Pagina Elemente jurnal a facturii de servicii, cu liniile notei încadrate](images/vz003_05_nota.png)"
+msgstr "![The Journal Items tab of the service invoice, with the entry lines highlighted](images/vz003_05_nota.png)"
+
+msgid "Pagina Elemente jurnal a facturii de servicii, cu liniile notei încadrate"
+msgstr "The Journal Items tab of the service invoice, with the entry lines highlighted"
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "411100 Clienți"
+msgstr "411100 Customers"
+
+msgid "3.630,00"
+msgstr "3,630.00"
+
+msgid "704000 Venituri din servicii prestate"
+msgstr "704000 Revenue from services rendered"
+
+msgid "3.000,00"
+msgstr "3,000.00"
+
+msgid "442700 TVA colectată"
+msgstr "442700 Output VAT"
+
+msgid "630,00"
+msgstr "630.00"
+
+msgid "Nota din exemplu este corectă dacă serviciul este prestat la data facturii."
+msgstr "The entry in the example is correct if the service is provided on the invoice date."
+
+msgid "Dacă facturați pe cantități livrate"
+msgstr "If you invoice on delivered quantities"
+
+msgid "După confirmare, coloana **Livrat** are valoarea 0."
+msgstr "After confirmation, the **Delivered** column has the value 0."
+
+msgid "Completați coloana **Livrat** cu cantitatea prestată, de exemplu 4 din 10."
+msgstr "Fill in the **Delivered** column with the quantity provided, for example 4 out of 10."
+
+msgid "Salvați comanda. Apoi apăsați **Crează factura** și selectați **Factură normală**."
+msgstr "Save the order. Then click **Create Invoice** and select **Regular invoice**."
+
+msgid "![Comanda cu 4 unități în coloana Livrat și butonul Crează factura încadrate](images/vz003_06_livrat.png)"
+msgstr "![The order with 4 units in the Delivered column and the Create Invoice button highlighted](images/vz003_06_livrat.png)"
+
+msgid "Comanda cu 4 unități în coloana Livrat și butonul Crează factura încadrate"
+msgstr "The order with 4 units in the Delivered column and the Create Invoice button highlighted"
+
+msgid "Odoo facturează doar cantitatea livrată și nefacturată. Repetați pașii la fiecare etapă de prestare."
+msgstr "Odoo invoices only the quantity that is delivered and not yet invoiced. Repeat the steps at each stage of the service."
+
+msgid "Factură fără comandă de vânzare"
+msgstr "Invoice without a sales order"
+
+msgid "Puteți factura un serviciu și fără comandă. În **Contabilitate**, deschideți **Clienți → Facturi**, apăsați **Nou(ă)**, completați factura și apăsați **Confirmă**."
+msgstr "You can also invoice a service without an order. In **Accounting**, open **Customers → Invoices**, click **New**, fill in the invoice and click **Confirm**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Comanda are și bunuri, și servicii."
+msgstr "The order has both goods and services."
+
+msgid "Livrați bunurile. Serviciile nu apar în livrare."
+msgstr "Deliver the goods. Services do not appear on the delivery."
+
+msgid "Factura normală nu se poate crea după confirmare."
+msgstr "The regular invoice cannot be created after confirmation."
+
+msgid "Serviciul se facturează pe **Cantități livrate**. Completați coloana **Livrat**."
+msgstr "The service is invoiced on **Delivered quantities**. Fill in the **Delivered** column."
+
+msgid "Factura propune taxa pentru bunuri."
+msgstr "The invoice suggests the tax for goods."
+
+msgid "Corectați **Taxe pe vânzări** în fișa serviciului și verificați comenzile deschise."
+msgstr "Correct **Sales Taxes** on the service form and check the open orders."
+
+msgid "**Proces:** VZ003"
+msgstr "**Process:** VZ003"
+

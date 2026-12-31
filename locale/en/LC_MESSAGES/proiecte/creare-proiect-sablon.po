@@ -1,0 +1,184 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Creare proiect șablon"
+msgstr "Create a project template"
+
+msgid "Un proiect șablon păstrează etapele, sarcinile, subsarcinile și setările unui tip de lucrare. Îl folosiți ca să porniți proiecte noi fără să le configurați de fiecare dată."
+msgstr "A project template keeps the stages, tasks, sub-tasks, and settings of a type of work. Use it to start new projects without configuring them each time."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drepturi de administrator al aplicației **Proiect**."
+msgstr "You have administrator access rights for the **Project** app."
+
+msgid "Proiectul folosit ca model are etapele și sarcinile pregătite."
+msgstr "The project used as a model has its stages and tasks ready."
+
+msgid "În exemplu, proiectul „Amenajare birou – model” are patru sarcini în etapa **De făcut**."
+msgstr "In the example, the project \"Office fit-out – model\" has four tasks in the **To Do** stage."
+
+msgid "1. Pregătiți proiectul model"
+msgstr "1\\. Prepare the model project"
+
+msgid "Creați un proiect nou. Vedeți articolul [Crearea unui proiect](crearea-unui-proiect.md)."
+msgstr "Create a new project. See the article [Create a project](crearea-unui-proiect.md)."
+
+msgid "Adăugați etapele sarcinilor. Vedeți articolul [Crearea și editarea etapelor sarcinii](crearea-si-editarea-etapelor-sarcinii.md)."
+msgstr "Add the task stages. See the article [Create and edit task stages](crearea-si-editarea-etapelor-sarcinii.md)."
+
+msgid "Adăugați sarcinile care se repetă la fiecare lucrare."
+msgstr "Add the tasks that repeat for each job."
+
+msgid "![Tabla proiectului model, cu etapele și cele patru sarcini](images/sab_01_tabla_model.png)"
+msgstr "![The board of the model project, with the stages and the four tasks](images/sab_01_tabla_model.png)"
+
+msgid "Tabla proiectului model, cu etapele și cele patru sarcini"
+msgstr "The board of the model project, with the stages and the four tasks"
+
+msgid "Etapele și sarcinile din model apar în fiecare proiect creat din șablon."
+msgstr "The stages and tasks of the model appear in each project created from the template."
+
+msgid "2. Convertiți proiectul în șablon"
+msgstr "2\\. Convert the project to a template"
+
+msgid "**Atenție:** Odoo creează șablonul ca o copie și arhivează proiectul original. Nu convertiți un proiect la care încă lucrați."
+msgstr "**Warning:** Odoo creates the template as a copy and archives the original project. Do not convert a project that you are still working on."
+
+msgid "Deschideți fișa proiectului model."
+msgstr "Open the form of the model project."
+
+msgid "Apăsați pictograma ⚙ de lângă numele lui."
+msgstr "Click the ⚙ icon next to its name."
+
+msgid "Selectați **Convertește în șablon**."
+msgstr "Select **Convert to Template**."
+
+msgid "![Meniul de acțiuni al proiectului, cu opțiunea Convertește în șablon încadrată](images/sab_02_convertire.png)"
+msgstr "![The project actions menu, with the Convert to Template option highlighted](images/sab_02_convertire.png)"
+
+msgid "Meniul de acțiuni al proiectului, cu opțiunea Convertește în șablon încadrată"
+msgstr "The project actions menu, with the Convert to Template option highlighted"
+
+msgid "Șablonul are banda **Șablon** pe fișă și nu păstrează clientul."
+msgstr "The template has the **Template** ribbon on the form and does not keep the customer."
+
+msgid "![Fișa șablonului, cu banda Șablon](images/sab_03_sablon_creat.png)"
+msgstr "![The template form, with the Template ribbon](images/sab_03_sablon_creat.png)"
+
+msgid "Fișa șablonului, cu banda Șablon"
+msgstr "The template form, with the Template ribbon"
+
+msgid "3. Creați un proiect din șablon"
+msgstr "3\\. Create a project from a template"
+
+msgid "Deschideți **Proiect → Proiecte**."
+msgstr "Open **Project → Projects**."
+
+msgid "Apăsați **Nou(ă)**. Când există șabloane, butonul deschide o listă."
+msgstr "Click **New**. When there are templates, the button opens a list."
+
+msgid "Selectați șablonul. Pentru un proiect gol, selectați **Proiect nou**."
+msgstr "Select the template. For an empty project, select **New Project**."
+
+msgid "![Lista butonului Nou(ă), cu șablonul selectat](images/sab_04_folosire_sablon.png)"
+msgstr "![The list of the New button, with the template selected](images/sab_04_folosire_sablon.png)"
+
+msgid "Lista butonului Nou(ă), cu șablonul selectat"
+msgstr "The list of the New button, with the template selected"
+
+msgid "Completați **Nume** și, dacă doriți, **Dată planificată**."
+msgstr "Fill in **Name** and, if you want, **Planned Date**."
+
+msgid "Apăsați **Creați proiect**."
+msgstr "Click **Create project**."
+
+msgid "![Fereastra de creare a proiectului din șablon, cu numele completat](images/sab_05_dialog_sablon.png)"
+msgstr "![The window to create a project from a template, with the name filled in](images/sab_05_dialog_sablon.png)"
+
+msgid "Fereastra de creare a proiectului din șablon, cu numele completat"
+msgstr "The window to create a project from a template, with the name filled in"
+
+msgid "Proiectul nou are etapele și sarcinile din șablon. Verificați persoanele alocate, clientul și termenele."
+msgstr "The new project has the stages and tasks of the template. Check the assignees, the customer, and the deadlines."
+
+msgid "![Tabla proiectului creat din șablon, cu aceleași etape și sarcini](images/sab_06_proiect_din_sablon.png)"
+msgstr "![The board of the project created from the template, with the same stages and tasks](images/sab_06_proiect_din_sablon.png)"
+
+msgid "Tabla proiectului creat din șablon, cu aceleași etape și sarcini"
+msgstr "The board of the project created from the template, with the same stages and tasks"
+
+msgid "Etape proiect și etape sarcină"
+msgstr "Project stages and task stages"
+
+msgid "Tip"
+msgstr "Type"
+
+msgid "La ce folosește"
+msgstr "What it is for"
+
+msgid "Unde se configurează"
+msgstr "Where you configure it"
+
+msgid "Etape ale proiectelor"
+msgstr "Project stages"
+
+msgid "Coloanele din lista proiectelor"
+msgstr "The columns in the list of projects"
+
+msgid "**Proiect → Configurare → Etape proiect**"
+msgstr "**Project → Configuration → Project Stages**"
+
+msgid "Etape ale sarcinilor"
+msgstr "Task stages"
+
+msgid "Coloanele din tabla unui proiect"
+msgstr "The columns on the board of a project"
+
+msgid "Din tabla proiectului"
+msgstr "From the project board"
+
+msgid "Meniul **Etape proiect** apare după ce bifați **Etape proiect** în **Proiect → Configurare → Setări**. Aceleași etape de proiect se folosesc pentru toate proiectele. O etapă pliată apare strânsă în lista proiectelor."
+msgstr "The **Project Stages** menu appears after you select **Project Stages** in **Project → Configuration → Settings**. All projects use the same project stages. A folded stage appears collapsed in the list of projects."
+
+msgid "Etapele de sarcină pot fi diferite de la un proiect la altul. Adăugați sau scoateți un proiect dintr-o etapă în câmpul **Proiecte** al etapei."
+msgstr "Task stages can differ from one project to another. Add a project to a stage or remove it in the **Projects** field of the stage."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați convertit din greșeală"
+msgstr "You converted by mistake"
+
+msgid "Folosiți opțiunea de anulare din notificarea care apare după conversie."
+msgstr "Use the undo option in the notification that appears after the conversion."
+
+msgid "Aveți nevoie de proiectul original"
+msgstr "You need the original project"
+
+msgid "Îl găsiți cu filtrul **Arhivat** din lista proiectelor."
+msgstr "Find it with the **Archived** filter in the list of projects."
+
+msgid "**Proces:** PT007"
+msgstr "**Process:** PT007"
+

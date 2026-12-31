@@ -1,0 +1,241 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Gestionare comenzi de lucru"
+msgstr "Manage work orders"
+
+msgid "O comandă de lucru este o operație dintr-o comandă de producție, executată la un centru de lucru. Porniți operația, înregistrați timpul lucrat și închideți-o."
+msgstr "A work order is an operation in a manufacturing order, performed at a work center. Start the operation, record the worked time and close it."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Deschideți **Producție → Configurare → Setări**. Bifați **Comenzi de lucru** și salvați."
+msgstr "Open **Manufacturing → Configuration → Settings**. Select **Work Orders** and save."
+
+msgid "Lista de materiale are operații (vedeți [Gestionare operații producție](gestionare-operatii-productie.md) și [Definire centre de lucru](definire-centre-de-lucru.md))."
+msgstr "The bill of materials has operations (see [Manage manufacturing operations](gestionare-operatii-productie.md) and [Define work centers](definire-centre-de-lucru.md))."
+
+msgid "Comanda de producție este confirmată (vedeți [Comenzi de producție](comenzi-de-productie.md))."
+msgstr "The manufacturing order is confirmed (see [Manufacturing orders](comenzi-de-productie.md))."
+
+msgid "Utilizatorul care lucrează are o fișă de angajat legată de contul lui."
+msgstr "The user who works has an employee form linked to their account."
+
+msgid "![Setările producției, cu bifa Comenzi de lucru încadrată](images/clu_01_setari.png)"
+msgstr "![Manufacturing settings, with the Work Orders checkbox highlighted](images/clu_01_setari.png)"
+
+msgid "Setările producției, cu bifa Comenzi de lucru încadrată"
+msgstr "Manufacturing settings, with the Work Orders checkbox highlighted"
+
+msgid "1. Deschideți comenzile de lucru"
+msgstr "1\\. Open the work orders"
+
+msgid "Deschideți **Producție → Operații → Comenzi de lucru**."
+msgstr "Open **Manufacturing → Operations → Work Orders**."
+
+msgid "Fiecare rând arată operația, centrul de lucru, durata estimată, durata reală și starea."
+msgstr "Each row shows the operation, the work center, the estimated duration, the real duration and the status."
+
+msgid "Butonul verde de pornire începe operația."
+msgstr "The green start button starts the operation."
+
+msgid "Butonul de pauză o oprește temporar."
+msgstr "The pause button stops it temporarily."
+
+msgid "Butonul cu bifă o închide."
+msgstr "The check mark button closes it."
+
+msgid "![Lista comenzilor de lucru, cu butonul de pornire și starea Blocat(ă) încadrate](images/clu_02_lista.png)"
+msgstr "![List of work orders, with the start button and the Blocked state highlighted](images/clu_02_lista.png)"
+
+msgid "Lista comenzilor de lucru, cu butonul de pornire și starea Blocat(ă) încadrate"
+msgstr "List of work orders, with the start button and the Blocked state highlighted"
+
+msgid "O operație are starea **Blocat(ă)** până se închide operația de dinaintea ei."
+msgstr "An operation is in the **Blocked** state until the operation before it is closed."
+
+msgid "2. Deschideți o comandă de lucru"
+msgstr "2\\. Open a work order"
+
+msgid "Apăsați pe rândul operației."
+msgstr "Click the row of the operation."
+
+msgid "Apăsați **Deschideți atelierul**."
+msgstr "Click **Open Shop Floor**."
+
+msgid "![Formularul comenzii de lucru, cu butoanele Deschideți atelierul și Înregistrează cantitatea încadrate](images/clu_03_formular.png)"
+msgstr "![Work order form, with the Open Shop Floor and Register Quantity buttons highlighted](images/clu_03_formular.png)"
+
+msgid "Formularul comenzii de lucru, cu butoanele Deschideți atelierul și Înregistrează cantitatea încadrate"
+msgstr "Work order form, with the Open Shop Floor and Register Quantity buttons highlighted"
+
+msgid "3. Lucrați în atelier"
+msgstr "3\\. Work in the shop floor"
+
+msgid "La prima utilizare, apăsați **Activați centrele de lucru**, selectați centrul și apăsați **Confirmă**."
+msgstr "The first time, click **Activate your Work Centers**, select the center and click **Confirm**."
+
+msgid "Verificați ca operatorul să fie selectat în lista din stânga. Alți operatori se adaugă din **Editează operatorii**."
+msgstr "Make sure that the operator is selected in the list on the left. Add other operators with **Edit Operators**."
+
+msgid "Pe cardul operației, apăsați **Start**. Cronometrul pornește."
+msgstr "On the operation card, click **Start**. The timer starts."
+
+msgid "Pentru pauză, apăsați pe partea de sus a cardului. Apăsați din nou pentru a relua."
+msgstr "To pause, click the top part of the card. Click again to resume."
+
+msgid "La final, apăsați **Marchează ca Efectuat**."
+msgstr "At the end, click **Mark as Done**."
+
+msgid "![Cardul operației pornite în atelier, cu partea de sus a cardului și butonul Marchează ca Efectuat încadrate](images/clu_04_atelier.png)"
+msgstr "![Card of the started operation in the shop floor, with the top part of the card and the Mark as Done button highlighted](images/clu_04_atelier.png)"
+
+msgid "Cardul operației pornite în atelier, cu partea de sus a cardului și butonul Marchează ca Efectuat încadrate"
+msgstr "Card of the started operation in the shop floor, with the top part of the card and the Mark as Done button highlighted"
+
+msgid "Butonul cu trei puncte de pe card deschide **Opțiuni**:"
+msgstr "The three-dot button on the card opens **Options**:"
+
+msgid "Opțiune"
+msgstr "Option"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "**Înregistrează producția / seria**"
+msgstr "**Register Production / Serial**"
+
+msgid "Înregistrează cantitatea produsă, lotul sau seria."
+msgstr "Records the produced quantity, the lot or the serial number."
+
+msgid "**Rebut**"
+msgstr "**Scrap**"
+
+msgid "Trece în rebut componentele defecte."
+msgstr "Scraps the defective components."
+
+msgid "**Modifică fluxul tehnologic**"
+msgstr "**Modify Routing**"
+
+msgid "Modifică operațiile comenzii."
+msgstr "Changes the operations of the order."
+
+msgid "**Adăugare Integrant**"
+msgstr "**Add Component**"
+
+msgid "Adaugă o componentă la comandă."
+msgstr "Adds a component to the order."
+
+msgid "**Deschide comanda de producție**"
+msgstr "**Open Manufacturing Order**"
+
+msgid "Deschide comanda de producție."
+msgstr "Opens the manufacturing order."
+
+msgid "**Actualizați instrucțiunile**"
+msgstr "**Update Instructions**"
+
+msgid "Propune o modificare a instrucțiunilor."
+msgstr "Proposes a change to the instructions."
+
+msgid "**Solicită întreținere**"
+msgstr "**Request Maintenance**"
+
+msgid "Deschide o cerere de întreținere pentru centrul de lucru."
+msgstr "Opens a maintenance request for the work center."
+
+msgid "**Bloc**"
+msgstr "**Block**"
+
+msgid "Oprește lucrul la centrul de lucru până la deblocare."
+msgstr "Stops the work at the work center until you unblock it."
+
+msgid "![Fereastra Opțiuni a operației din atelier](images/clu_05_optiuni.png)"
+msgstr "![Options window of the operation in the shop floor](images/clu_05_optiuni.png)"
+
+msgid "Fereastra Opțiuni a operației din atelier"
+msgstr "Options window of the operation in the shop floor"
+
+msgid "4. Înregistrați cantitatea procesată"
+msgstr "4\\. Record the processed quantity"
+
+msgid "Acest pas apare numai dacă funcția de cantitate procesată este instalată. Folosiți-l când lucrați comanda în tranșe."
+msgstr "This step appears only if the processed quantity feature is installed. Use it when you work the order in batches."
+
+msgid "Pe comanda de lucru, apăsați **Înregistrează cantitatea**. În atelier, alegeți opțiunea **Înregistrează cantitatea procesată**."
+msgstr "On the work order, click **Register Quantity**. In the shop floor, select the **Register Processed Quantity** option."
+
+msgid "Introduceți **Cantitate** și, opțional, o **Notă**."
+msgstr "Enter the **Quantity** and, optionally, a **Note**."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "![Fereastra Înregistrează cantitatea procesată, cu câmpul Cantitate și butonul Confirmă încadrate](images/clu_06_cantitate.png)"
+msgstr "![Register Processed Quantity window, with the Quantity field and the Confirm button highlighted](images/clu_06_cantitate.png)"
+
+msgid "Fereastra Înregistrează cantitatea procesată, cu câmpul Cantitate și butonul Confirmă încadrate"
+msgstr "Register Processed Quantity window, with the Quantity field and the Confirm button highlighted"
+
+msgid "Cantitatea este doar o evidență: nu mișcă stocul și nu face note contabile. Nu puteți înregistra mai mult decât cantitatea comenzii sau decât a procesat operația de dinainte. O cantitate negativă corectează o greșeală."
+msgstr "The quantity is only a record: it does not move stock and creates no journal entries. You cannot record more than the quantity of the order or than the previous operation processed. A negative quantity corrects a mistake."
+
+msgid "5. Verificați rezultatul"
+msgstr "5\\. Check the result"
+
+msgid "Deschideți comanda de producție, pagina **Comenzi de lucru**."
+msgstr "Open the manufacturing order, the **Work Orders** tab."
+
+msgid "Pentru fiecare operație apar **Durata reală** și **Stare**."
+msgstr "Each operation shows the **Real Duration** and the **Status**."
+
+msgid "![Pagina Comenzi de lucru din comanda de producție, cu durata reală și starea încadrate](images/clu_07_rezultat.png)"
+msgstr "![Work Orders tab of the manufacturing order, with the real duration and status highlighted](images/clu_07_rezultat.png)"
+
+msgid "Pagina Comenzi de lucru din comanda de producție, cu durata reală și starea încadrate"
+msgstr "Work Orders tab of the manufacturing order, with the real duration and status highlighted"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare mesajul că trebuie să asociați utilizatorul unui angajat."
+msgstr "A message tells you to link the user to an employee."
+
+msgid "Legați contul utilizatorului de o fișă de angajat."
+msgstr "Link the user account to an employee form."
+
+msgid "Cardul operației este inactiv în atelier."
+msgstr "The operation card is inactive in the shop floor."
+
+msgid "Apăsați numele operatorului din stânga."
+msgstr "Click the name of the operator on the left."
+
+msgid "Aveți module de calitate."
+msgstr "You have quality modules."
+
+msgid "Opțiunile lor apar în meniul operației. Nu sunt descrise aici."
+msgstr "Their options appear in the menu of the operation. They are not described here."
+
+msgid "**Proces:** PD005"
+msgstr "**Process:** PD005"
+

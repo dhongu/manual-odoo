@@ -1,0 +1,367 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Import note salarii"
+msgstr "Import of payroll entries"
+
+msgid "Importați în Odoo nota contabilă lunară de salarii dintr-un fișier al aplicației de salarizare. Nu reintroduceți liniile manual."
+msgstr "Import into Odoo the monthly payroll journal entry from a file of the payroll application. Do not enter the lines again manually."
+
+msgid "Odoo nu calculează salariile și nu generează declarația D112. Plata salariilor rămâne separată."
+msgstr "Odoo does not calculate the salaries and does not generate declaration D112. The payment of the salaries stays separate."
+
+msgid "Ecranul apare numai dacă funcția de import este instalată."
+msgstr "The screen appears only if the import function is installed."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți un jurnal de tip **Diverse** pentru salarii, de exemplu **Salarii**."
+msgstr "You have a journal of the **Miscellaneous** type for salaries, for example **Salaries**."
+
+msgid "Aveți conturile de contribuții ale lunii. Planul de conturi standard are pentru unele contribuții doar subconturi „reluate”. Stabiliți conturile prin politica contabilă."
+msgstr "You have the contribution accounts of the month. For some contributions, the standard chart of accounts has only “carried over” sub-accounts. Set the accounts in the accounting policy."
+
+msgid "Pentru costul pe centre de cost, bifați **Contabilitate analitică** în **Contabilitate → Configurare → Setări**. Creați conturile analitice."
+msgstr "For the cost by cost center, select **Analytic Accounting** in **Accounting → Configuration → Settings**. Create the analytic accounts."
+
+msgid "Configurarea mapării cere drept de administrator în **Contabilitate**."
+msgstr "The configuration of the mapping requires the administrator right in **Accounting**."
+
+msgid "1. Verificați maparea și centrele de cost"
+msgstr "1\\. Check the mapping and the cost centers"
+
+msgid "Faceți acest pas la început și când apare un cont sau un centru de cost nou."
+msgstr "Do this step at the start and when a new account or a new cost center appears."
+
+msgid "Deschideți **Contabilitate → Contabilitate → Note Salarii → Configurare Mapare Conturi**."
+msgstr "Open **Accounting → Accounting → Payroll Notes → Account Mapping Configuration**."
+
+msgid "Deschideți configurarea, de exemplu **Mapare salarii**, sau creați una cu **Nou(ă)**."
+msgstr "Open the configuration, for example **Payroll mapping**, or create one with **New**."
+
+msgid "În pagina **Mapare conturi**, verificați **Cod extern** și **Cont Odoo** pentru fiecare simbol din fișier."
+msgstr "On the **Account Mapping** tab, check **External Code** and **Odoo Account** for each symbol in the file."
+
+msgid "Pentru un simbol lipsă, apăsați **Adăugă o linie**."
+msgstr "For a missing symbol, click **Add a line**."
+
+msgid "![Pagina Mapare conturi, cu codul extern, contul Odoo și adăugarea unei linii](images/ins_01_mapare_conturi.png)"
+msgstr "![The Account Mapping tab, with the external code, the Odoo account and the option to add a line](images/ins_01_mapare_conturi.png)"
+
+msgid "Pagina Mapare conturi, cu codul extern, contul Odoo și adăugarea unei linii"
+msgstr "The Account Mapping tab, with the external code, the Odoo account and the option to add a line"
+
+msgid "În exemplu, contribuțiile lunii merg pe 431500, 431600, 444000 și 436000, iar salariile pe 641000 și 421000."
+msgstr "In the example, the contributions of the month go to 431500, 431600, 444000 and 436000, and the salaries go to 641000 and 421000."
+
+msgid "Deschideți pagina **Mapare centre de cost**."
+msgstr "Open the **Cost Center Mapping** tab."
+
+msgid "Legați fiecare **Cod CC extern** din fișier de un **Cont analitic Odoo**."
+msgstr "Link each **External CC Code** in the file to an **Odoo Analytic Account**."
+
+msgid "![Pagina Mapare centre de cost, cu două coduri legate de conturile analitice](images/ins_02_mapare_centre_cost.png)"
+msgstr "![The Cost Center Mapping tab, with two codes linked to the analytic accounts](images/ins_02_mapare_centre_cost.png)"
+
+msgid "Pagina Mapare centre de cost, cu două coduri legate de conturile analitice"
+msgstr "The Cost Center Mapping tab, with two codes linked to the analytic accounts"
+
+msgid "Dacă fișierul are un centru de cost care nu este în mapare, linia rămâne fără distribuție analitică."
+msgstr "If the file has a cost center that is not in the mapping, the line stays without an analytic distribution."
+
+msgid "**Atenție:** dacă un simbol nu este în mapare, Odoo ia primul cont care începe cu acel simbol, fără mesaj. Un simbol scurt sau greșit poate ajunge astfel pe alt cont. Verificați conturile la pasul 3."
+msgstr "**Warning:** if a symbol is not in the mapping, Odoo takes the first account that starts with that symbol, without a message. In this way, a short or wrong symbol can go to a different account. Check the accounts in step 3."
+
+msgid "2. Pregătiți și importați fișierul"
+msgstr "2\\. Prepare and import the file"
+
+msgid "Fișierul poate fi Excel, CSV, JSON, Saga sau WinMentor. Pentru un fișier Excel:"
+msgstr "The file can be Excel, CSV, JSON, Saga or WinMentor. For an Excel file:"
+
+msgid "Puneți datele pe foaia care este activă la salvare, cu antetul pe rândul 1."
+msgstr "Put the data on the sheet that is active when you save, with the header on row 1."
+
+msgid "Folosiți coloanele **cont_debit**, **cont_credit** și **suma**. Acestea sunt obligatorii."
+msgstr "Use the columns **cont_debit** (debit account), **cont_credit** (credit account) and **suma** (amount). They are mandatory."
+
+msgid "Puteți adăuga **centru_cost**, **departament** și **descriere**. Alte coloane sunt ignorate."
+msgstr "You can add **centru_cost** (cost center), **departament** (department) and **descriere** (description). Other columns are ignored."
+
+msgid "Scrieți numele coloanelor exact, fără spații în locul liniuței de subliniere. Literele mari nu contează."
+msgstr "Write the column names exactly, without spaces instead of the underscore. Uppercase letters do not matter."
+
+msgid "Scrieți suma fără separator de mii și fără „lei”. Zecimalele pot avea virgulă sau punct."
+msgstr "Write the amount without a thousands separator and without “lei”. The decimals can have a comma or a point."
+
+msgid "Rândurile cu suma 0 sunt ignorate. Nu adăugați un rând de total."
+msgstr "Rows with the amount 0 are ignored. Do not add a total row."
+
+msgid "Scrieți **centru_cost** exact ca în mapare. Aici literele mari și mici contează."
+msgstr "Write **centru_cost** exactly as in the mapping. Here, uppercase and lowercase letters matter."
+
+msgid "**Descriere** devine eticheta liniei în nota contabilă. **Departament** se păstrează pe linie, dar nu repartizează costul."
+msgstr "**Descriere** becomes the label of the line in the journal entry. **Departament** is kept on the line, but it does not split the cost."
+
+msgid "Apoi importați fișierul:"
+msgstr "Then import the file:"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Note Salarii → Încarcă fișier salarii**."
+msgstr "Open **Accounting → Accounting → Payroll Notes → Upload Payroll File**."
+
+msgid "Încărcați **Fișier**. Verificați **Format fișier**; Odoo îl alege după extensie."
+msgstr "Upload the **File**. Check **File Format**; Odoo selects it from the extension."
+
+msgid "Selectați **Jurnal**."
+msgstr "Select the **Journal**."
+
+msgid "La **Perioadă**, puneți mereu ultima zi a lunii de salarii. Odoo recunoaște un import dublu numai dacă data și jurnalul sunt aceleași."
+msgstr "In **Period**, always enter the last day of the payroll month. Odoo recognizes a duplicate import only if the date and the journal are the same."
+
+msgid "Selectați **Configurare mapare**."
+msgstr "Select **Mapping Configuration**."
+
+msgid "Apăsați **Importă**."
+msgstr "Click **Import**."
+
+msgid "![Fereastra Import Notă Salarii, cu fișierul, formatul, jurnalul, perioada, maparea și butonul Importă](images/ins_03_incarcare_fisier.png)"
+msgstr "![The Payroll Import Note window, with the file, the format, the journal, the period, the mapping and the Import button](images/ins_03_incarcare_fisier.png)"
+
+msgid "Fereastra Import Notă Salarii, cu fișierul, formatul, jurnalul, perioada, maparea și butonul Importă"
+msgstr "The Payroll Import Note window, with the file, the format, the journal, the period, the mapping and the Import button"
+
+msgid "Fără mapare, Odoo caută conturile numai după începutul codului și nu pune conturi analitice."
+msgstr "Without a mapping, Odoo searches for the accounts only by the start of the code and does not set analytic accounts."
+
+msgid "La Saga și WinMentor, nota primește ultima zi a lunii articolelor din fișier. Un fișier cu articole din mai multe luni este respins."
+msgstr "For Saga and WinMentor, the entry gets the last day of the month of the items in the file. A file with items from several months is rejected."
+
+msgid "3. Verificați liniile importate"
+msgstr "3\\. Check the imported lines"
+
+msgid "În pagina **Linii notă salarii**, verificați **Cont Debit**, **Cont Credit**, **Sumă** și **Descriere**."
+msgstr "On the **Payroll Note Lines** tab, check **Debit Account**, **Credit Account**, **Amount** and **Description**."
+
+msgid "Verificați **Distribuție analitică** pe liniile de salarii brute și de contribuția pentru muncă."
+msgstr "Check **Analytic Distribution** on the lines for gross salaries and for the labor contribution."
+
+msgid "Pentru codurile din fișier, afișați coloanele **Cod CC extern** și **Cod departament extern**."
+msgstr "For the codes in the file, show the **External CC Code** and **External Department Code** columns."
+
+msgid "Cât timp documentul este **Schiță**, puteți corecta liniile."
+msgstr "While the document is **Draft**, you can correct the lines."
+
+msgid "![Documentul de import în starea Schiță, cu liniile debit și credit, distribuția analitică și butonul Validează](images/ins_04_linii_importate.png)"
+msgstr "![The import document in the Draft state, with the debit and credit lines, the analytic distribution and the Validate button](images/ins_04_linii_importate.png)"
+
+msgid "Documentul de import în starea Schiță, cu liniile debit și credit, distribuția analitică și butonul Validează"
+msgstr "The import document in the Draft state, with the debit and credit lines, the analytic distribution and the Validate button"
+
+msgid "Mesajul **Notă echilibrată** arată că documentul are linii. El nu verifică dacă sumele sunt corecte."
+msgstr "The message **Balanced note** shows that the document has lines. It does not check if the amounts are correct."
+
+msgid "4. Validați și contabilizați"
+msgstr "4\\. Validate and post"
+
+msgid "Apăsați **Validează**. Starea devine **Validat** și liniile nu se mai pot modifica."
+msgstr "Click **Validate**. The state becomes **Validated** and the lines can no longer be changed."
+
+msgid "![Documentul validat, cu butonul Contabilizează](images/ins_05_import_validat.png)"
+msgstr "![The validated document, with the Post button](images/ins_05_import_validat.png)"
+
+msgid "Documentul validat, cu butonul Contabilizează"
+msgstr "The validated document, with the Post button"
+
+msgid "**Atenție:** **Contabilizează** postează direct nota contabilă."
+msgstr "**Warning:** **Post** posts the journal entry directly."
+
+msgid "Apăsați **Contabilizează**."
+msgstr "Click **Post**."
+
+msgid "Apăsați **Vezi nota contabilă**."
+msgstr "Click **View Accounting Note**."
+
+msgid "![Documentul contabilizat, cu butonul Vezi nota contabilă](images/ins_06_import_contabilizat.png)"
+msgstr "![The posted document, with the View Accounting Note button](images/ins_06_import_contabilizat.png)"
+
+msgid "Documentul contabilizat, cu butonul Vezi nota contabilă"
+msgstr "The posted document, with the View Accounting Note button"
+
+msgid "Nota este în jurnalul de salarii, cu data perioadei. Fiecare rând din fișier devine o linie pe debit și una pe credit."
+msgstr "The entry is in the payroll journal, with the date of the period. Each row in the file becomes one debit line and one credit line."
+
+msgid "![Nota contabilă de salarii postată, cu liniile de salarii, contribuții și impozit](images/ins_07_nota_salarii.png)"
+msgstr "![The posted payroll journal entry, with the lines for salaries, contributions and tax](images/ins_07_nota_salarii.png)"
+
+msgid "Nota contabilă de salarii postată, cu liniile de salarii, contribuții și impozit"
+msgstr "The posted payroll journal entry, with the lines for salaries, contributions and tax"
+
+msgid "În exemplu, notele sunt:"
+msgstr "In the example, the entries are:"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Sumă (lei)"
+msgstr "Amount (lei)"
+
+msgid "Salarii brute, administrație și producție"
+msgstr "Gross salaries, administration and production"
+
+msgid "641000"
+msgstr "641000"
+
+msgid "421000"
+msgstr "421000"
+
+msgid "10.000,00"
+msgstr "10,000.00"
+
+msgid "CAS reținut"
+msgstr "CAS (social insurance contribution) withheld"
+
+msgid "431500"
+msgstr "431500"
+
+msgid "2.500,00"
+msgstr "2,500.00"
+
+msgid "CASS reținut"
+msgstr "CASS (health insurance contribution) withheld"
+
+msgid "431600"
+msgstr "431600"
+
+msgid "1.000,00"
+msgstr "1,000.00"
+
+msgid "Impozit pe salarii"
+msgstr "Tax on salaries"
+
+msgid "444000"
+msgstr "444000"
+
+msgid "650,00"
+msgstr "650.00"
+
+msgid "Contribuția asiguratorie pentru muncă"
+msgstr "Labor insurance contribution"
+
+msgid "646000"
+msgstr "646000"
+
+msgid "436000"
+msgstr "436000"
+
+msgid "225,00"
+msgstr "225.00"
+
+msgid "Exemplul nu are deducere personală și nici sume netaxabile."
+msgstr "The example has no personal deduction and no non-taxable amounts."
+
+msgid "5. Verificați costul pe centre de cost"
+msgstr "5\\. Check the cost by cost center"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Tranzacții → Elemente analitice**."
+msgstr "Open **Accounting → Accounting → Transactions → Analytic Items**."
+
+msgid "Păstrați filtrul **Conturi de profit și pierdere**, pentru a vedea numai cheltuielile."
+msgstr "Keep the **P&L Accounts** filter, to see only the expenses."
+
+msgid "Citiți **Valoare** pentru fiecare centru de cost."
+msgstr "Read the **Amount** for each cost center."
+
+msgid "![Elementele analitice, cu centrul de cost și valoarea fiecărei cheltuieli](images/ins_08_elemente_analitice.png)"
+msgstr "![The analytic items, with the cost center and the amount of each expense](images/ins_08_elemente_analitice.png)"
+
+msgid "Elementele analitice, cu centrul de cost și valoarea fiecărei cheltuieli"
+msgstr "The analytic items, with the cost center and the amount of each expense"
+
+msgid "**Atenție:** și linia de credit primește distribuția analitică. Fără filtrul de mai sus, totalul unui centru de cost iese zero."
+msgstr "**Warning:** the credit line also gets the analytic distribution. Without the filter above, the total of a cost center is zero."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Mesajul **Există deja un import contabilizat pentru perioada … în jurnalul …**"
+msgstr "The message **A posted import already exists for period … in journal …**"
+
+msgid "Luna este deja contabilizată. Ștergeți documentul nou sau anulați importul vechi."
+msgstr "The month is already posted. Delete the new document or cancel the old import."
+
+msgid "Corectați o lună deja contabilizată."
+msgstr "You correct a month that is already posted."
+
+msgid "Apăsați **Anulează**, apoi **Resetează la Schiță**. Corectați liniile, validați și contabilizați din nou."
+msgstr "Click **Cancel**, then **Reset to Draft**. Correct the lines, validate and post again."
+
+msgid "Ați anulat importul."
+msgstr "You cancelled the import."
+
+msgid "Nota veche rămâne anulată. Noua contabilizare creează o notă cu număr nou."
+msgstr "The old entry stays cancelled. The new posting creates an entry with a new number."
+
+msgid "Luna este blocată sau D112 este depusă."
+msgstr "The month is locked or D112 is submitted."
+
+msgid "Nu anulați nota veche. De regulă, stornați la data constatării, în același an, și depuneți o D112 rectificativă. Pentru un an închis, corecția se face de regulă prin contul 1174."
+msgstr "Do not cancel the old entry. Usually, you make a reversal on the date of the finding, in the same year, and submit a corrective D112. For a closed year, the correction is usually made through account 1174."
+
+msgid "Fișierul are sume negative (stornări)."
+msgstr "The file has negative amounts (reversals)."
+
+msgid "Odoo le înregistrează cu minus, pe aceleași conturi (stornare în roșu). Verificați nota."
+msgstr "Odoo records them with a minus sign, on the same accounts (red reversal). Check the entry."
+
+msgid "Apare o eroare de citire a fișierului."
+msgstr "An error appears when the file is read."
+
+msgid "Verificați ca sumele să nu aibă separator de mii. La CSV, separați coloanele cu virgulă sau punct și virgulă."
+msgstr "Check that the amounts have no thousands separator. For CSV, separate the columns with a comma or a semicolon."
+
+msgid "Mesajul **Fișierul nu conține linii valide.**"
+msgstr "The message **The file contains no valid lines.**"
+
+msgid "Verificați antetul, foaia activă și sumele."
+msgstr "Check the header, the active sheet and the amounts."
+
+msgid "Mesajul **Contul debit '…' nu există în planul de conturi.** (sau **Contul credit**)"
+msgstr "The message **Debit account '…' does not exist in the chart of accounts.** (or **Credit account**)"
+
+msgid "Adăugați simbolul în mapare."
+msgstr "Add the symbol to the mapping."
+
+msgid "Mesajul **Nu există linii de importat.**"
+msgstr "The message **There are no lines to import.**"
+
+msgid "Importați din nou fișierul."
+msgstr "Import the file again."
+
+msgid "**Proces:** CB033"
+msgstr "**Process:** CB033"
+

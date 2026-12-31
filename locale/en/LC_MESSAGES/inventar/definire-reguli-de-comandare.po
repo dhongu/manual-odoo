@@ -1,0 +1,214 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Definire reguli de comandare"
+msgstr "Define reordering rules"
+
+msgid "O regulă de reaprovizionare spune pentru un produs stocul minim și stocul maxim. Când stocul prognozat scade sub minim, Odoo propune sau creează o comandă până la maxim."
+msgstr "A reordering rule sets the minimum stock and the maximum stock for a product. When the forecasted stock drops below the minimum, Odoo proposes or creates an order up to the maximum."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsul este urmărit în stoc."
+msgstr "The product is tracked in stock."
+
+msgid "Pentru cumpărare, produsul are cel puțin un furnizor în pagina **Achiziții**."
+msgstr "For purchasing, the product has at least one vendor on the **Purchase** tab."
+
+msgid "Pentru producție, produsul are o listă de materiale."
+msgstr "For manufacturing, the product has a bill of materials."
+
+msgid "Meniul **Reaprovizionare** apare numai la un administrator de stoc."
+msgstr "The **Replenishment** menu appears only for a stock administrator."
+
+msgid "În exemplu, hârtia de copiator are stoc 8, minim 10 și maxim 30."
+msgstr "In the example, the copier paper has a stock of 8, a minimum of 10 and a maximum of 30."
+
+msgid "1. Deschideți regulile produsului"
+msgstr "1\\. Open the rules of the product"
+
+msgid "Deschideți **Inventar → Produse → Produse** și deschideți produsul."
+msgstr "Open **Inventory → Products → Products** and open the product."
+
+msgid "Apăsați **Mai mult**, apoi butonul cu **Min** și **Max**. Dacă produsul nu are o singură regulă, butonul arată numărul de reguli."
+msgstr "Click **More**, then the button with **Min** and **Max**. If the product does not have a single rule, the button shows the number of rules."
+
+msgid "![Produsul cu butonul Min 0,00 și Max 0,00 sub Mai mult](images/rc_01_buton_reguli_produs.png)"
+msgstr "![Product with the Min 0.00 and Max 0.00 button under More](images/rc_01_buton_reguli_produs.png)"
+
+msgid "Produsul cu butonul Min 0,00 și Max 0,00 sub Mai mult"
+msgstr "Product with the Min 0.00 and Max 0.00 button under More"
+
+msgid "Dacă firma folosește crearea automată a regulilor, produsul are deja o regulă cu **Min** 0 și **Maxim** 0. Completați regula existentă."
+msgstr "If the company uses automatic creation of rules, the product already has a rule with **Min** 0 and **Max** 0. Fill in the existing rule."
+
+msgid "2. Completați regula"
+msgstr "2\\. Fill in the rule"
+
+msgid "Dacă produsul nu are regulă, apăsați **Nou(ă)**."
+msgstr "If the product has no rule, click **New**."
+
+msgid "Verificați **Locație**, adică locul în care urmăriți stocul."
+msgstr "Check the **Location**, the place where you track the stock."
+
+msgid "În **Min**, introduceți cantitatea minimă."
+msgstr "In **Min**, enter the minimum quantity."
+
+msgid "În **Maxim**, introduceți cantitatea până la care comandați."
+msgstr "In **Max**, enter the quantity up to which you order."
+
+msgid "Apăsați în afara rândului, ca să salvați."
+msgstr "Click outside the row to save."
+
+msgid "![Regula cu Min 10, Maxim 30 și cantitatea de comandat 22](images/rc_02_regula_min_max.png)"
+msgstr "![Rule with Min 10, Max 30 and the quantity to order 22](images/rc_02_regula_min_max.png)"
+
+msgid "Regula cu Min 10, Maxim 30 și cantitatea de comandat 22"
+msgstr "Rule with Min 10, Max 30 and the quantity to order 22"
+
+msgid "Coloana **Estimare** arată stocul prognozat: stocul actual, plus recepțiile așteptate, minus livrările planificate. Coloana **A comanda** arată cantitatea propusă."
+msgstr "The **Forecast** column shows the forecasted stock: the current stock, plus expected receipts, minus planned deliveries. The **To Order** column shows the proposed quantity."
+
+msgid "3. Alegeți declanșarea"
+msgstr "3\\. Select the trigger"
+
+msgid "În coloana **Declanșați** aveți două variante:"
+msgstr "In the **Trigger** column you have two options:"
+
+msgid "**Auto**: Odoo creează singur comanda, când confirmați o mișcare de stoc sau la rularea zilnică a planificatorului."
+msgstr "**Auto**: Odoo creates the order itself, when you confirm a stock move or when the scheduler runs daily."
+
+msgid "**Manual**: Odoo numai propune cantitatea, iar dumneavoastră apăsați **Comandă**."
+msgstr "**Manual**: Odoo only proposes the quantity, and you click **Order**."
+
+msgid "Un rând nou pornește cu **Auto**."
+msgstr "A new row starts with **Auto**."
+
+msgid "![Rândul unei reguli noi, cu declanșarea Auto](images/rc_03_regula_noua.png)"
+msgstr "![Row of a new rule, with the Auto trigger](images/rc_03_regula_noua.png)"
+
+msgid "Rândul unei reguli noi, cu declanșarea Auto"
+msgstr "Row of a new rule, with the Auto trigger"
+
+msgid "4. Alegeți ruta și furnizorul"
+msgstr "4\\. Select the route and the vendor"
+
+msgid "Coloana **Rută** arată de unde vine marfa:"
+msgstr "The **Route** column shows where the goods come from:"
+
+msgid "**Cumpără** creează o cerere de ofertă;"
+msgstr "**Buy** creates a request for quotation;"
+
+msgid "**Producție** creează o comandă de producție."
+msgstr "**Manufacture** creates a manufacturing order."
+
+msgid "Ca să vedeți furnizorii, apăsați pictograma de informații din rând și deschideți pagina **Furnizori**."
+msgstr "To see the vendors, click the information icon on the row and open the **Vendors** tab."
+
+msgid "Apăsați **Setează ca furnizor**, dacă vreți alt furnizor decât cel implicit."
+msgstr "Click **Set as Supplier** if you want a vendor other than the default one."
+
+msgid "![Fereastra de informații, cu pagina Furnizori](images/rc_04_furnizori.png)"
+msgstr "![Information window, with the Vendors tab](images/rc_04_furnizori.png)"
+
+msgid "Fereastra de informații, cu pagina Furnizori"
+msgstr "Information window, with the Vendors tab"
+
+msgid "Aceeași fereastră arată termenul de livrare și o sugestie pentru **Min** și **Maxim**."
+msgstr "The same window shows the lead time and a suggestion for **Min** and **Max**."
+
+msgid "5. Comandați din ecranul Reaprovizionare"
+msgstr "5\\. Order from the Replenishment screen"
+
+msgid "Deschideți **Inventar → Operații → Aprovizionare → Reaprovizionare**."
+msgstr "Open **Inventory → Operations → Procurement → Replenishment**."
+
+msgid "Căutați produsul și verificați coloana **A comanda**."
+msgstr "Search for the product and check the **To Order** column."
+
+msgid "Apăsați **Comandă**."
+msgstr "Click **Order**."
+
+msgid "![Ecranul Reaprovizionare, cu butonul Comandă pe rândul produsului](images/rc_05_reaprovizionare.png)"
+msgstr "![Replenishment screen, with the Order button on the product row](images/rc_05_reaprovizionare.png)"
+
+msgid "Ecranul Reaprovizionare, cu butonul Comandă pe rândul produsului"
+msgstr "Replenishment screen, with the Order button on the product row"
+
+msgid "Odoo afișează numărul comenzii generate. Dacă există deja o cerere de ofertă în ciornă pentru același furnizor, Odoo poate adăuga linia în ea."
+msgstr "Odoo shows the number of the generated order. If a draft request for quotation already exists for the same vendor, Odoo can add the line to it."
+
+msgid "6. Verificați cererea de ofertă"
+msgstr "6\\. Check the request for quotation"
+
+msgid "Deschideți cererea de ofertă din aplicația **Achiziții**."
+msgstr "Open the request for quotation from the **Purchase** app."
+
+msgid "Verificați produsele, cantitățile și prețurile."
+msgstr "Check the products, quantities and prices."
+
+msgid "Apăsați **Trimiteți CdO** sau **Confirmă comanda**."
+msgstr "Click **Send RFQ** or **Confirm Order**."
+
+msgid "![Cererea de ofertă creată din regulile de reaprovizionare](images/rc_06_cerere_de_oferta.png)"
+msgstr "![Request for quotation created from the reordering rules](images/rc_06_cerere_de_oferta.png)"
+
+msgid "Cererea de ofertă creată din regulile de reaprovizionare"
+msgstr "Request for quotation created from the reordering rules"
+
+msgid "**Atenție:** și regula **Auto** creează doar o cerere de ofertă. Cineva o verifică și o confirmă."
+msgstr "**Warning:** an **Auto** rule also creates only a request for quotation. Someone checks and confirms it."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare mesajul **Nu a fost găsită nicio regulă care să se reumple** produsul în locație."
+msgstr "The message **No rule has been found to replenish** the product in the location appears."
+
+msgid "Verificați furnizorul sau lista de materiale a produsului."
+msgstr "Check the vendor or the bill of materials of the product."
+
+msgid "Regula nu apare în ecranul **Reaprovizionare**."
+msgstr "The rule does not appear on the **Replenishment** screen."
+
+msgid "Scoateți filtrul **De reaprovizionat** din bara de căutare."
+msgstr "Remove the **To Reorder** filter from the search bar."
+
+msgid "Cantitatea propusă include vânzări îndepărtate."
+msgstr "The proposed quantity includes distant sales."
+
+msgid "Verificați **Orizont**, în stânga ecranului. Implicit are 365 de zile."
+msgstr "Check the **Horizon**, on the left of the screen. By default it is 365 days."
+
+msgid "Nu vreți comandă acum."
+msgstr "You do not want to order now."
+
+msgid "Apăsați **Amână** pe rând."
+msgstr "Click **Snooze** on the row."
+
+msgid "Pentru reguli create automat, explicația cantității și limite simple de stoc, vedeți [Instrumente de reaprovizionare](instrumente-de-reaprovizionare.md)."
+msgstr "For rules created automatically, the explanation of the quantity and simple stock limits, see [Replenishment tools](instrumente-de-reaprovizionare.md)."
+
+msgid "**Proces:** ST003"
+msgstr "**Process:** ST003"
+

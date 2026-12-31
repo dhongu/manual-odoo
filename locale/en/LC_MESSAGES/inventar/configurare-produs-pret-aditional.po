@@ -1,0 +1,256 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurare produs preț adițional"
+msgstr "Landed cost product configuration"
+
+msgid "Un cost adițional este o cheltuială legată direct de achiziție, care intră în valoarea mărfii. Exemple: transportul, asigurarea pe transport sau taxele vamale. TVA-ul dedus nu intră în cost. Odoo repartizează această cheltuială pe produsele recepționate."
+msgstr "A landed cost is an expense directly linked to a purchase, which is added to the value of the goods. Examples: transport, transport insurance or customs duties. Deducted VAT is not part of the cost. Odoo splits this expense across the received products."
+
+msgid "Dacă un cost apare des, creați pentru el un produs de cost adițional. Apoi îl adăugați ca linie în cererea de ofertă sau în factura furnizor."
+msgstr "If a cost occurs often, create a landed cost product for it. Then add it as a line in the request for quotation or in the vendor bill."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicațiile **Inventar**, **Achiziții** și **Contabilitate** sunt instalate."
+msgstr "The **Inventory**, **Purchase** and **Accounting** apps are installed."
+
+msgid "În **Inventar → Configurare → Setări**, secțiunea **Evaluare**, opțiunea **Costuri adiționale** este selectată."
+msgstr "In **Inventory → Configuration → Settings**, **Valuation** section, the **Landed Costs** option is selected."
+
+msgid "Categoria mărfurilor are **Metodă de cost** setată pe **Costul mediu (AVCO)** sau pe **Primul intrat primul ieșit (FIFO)**, altfel costul nu modifică valoarea produselor."
+msgstr "The goods category has **Costing Method** set to **Average Cost (AVCO)** or to **First In First Out (FIFO)**. If not, the cost does not change the value of the products."
+
+msgid "Configurarea produsului o face un utilizator cu drept de administrare a produselor."
+msgstr "A user with product administration access configures the product."
+
+msgid "![Setările aplicației Inventar, cu opțiunea Costuri adiționale selectată](images/st011_01_setare_costuri_aditionale.png)"
+msgstr "![Inventory app settings, with the Landed Costs option selected](images/st011_01_setare_costuri_aditionale.png)"
+
+msgid "Setările aplicației Inventar, cu opțiunea Costuri adiționale selectată"
+msgstr "Inventory app settings, with the Landed Costs option selected"
+
+msgid "1. Deschideți lista de produse"
+msgstr "1\\. Open the product list"
+
+msgid "Deschideți aplicația **Inventar**."
+msgstr "Open the **Inventory** app."
+
+msgid "Deschideți meniul **Produse → Produse**."
+msgstr "Open the **Products → Products** menu."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista de produse, cu butonul Nou(ă) încadrat](images/st011_02_lista_produse.png)"
+msgstr "![Product list, with the New button highlighted](images/st011_02_lista_produse.png)"
+
+msgid "Lista de produse, cu butonul Nou(ă) încadrat"
+msgstr "Product list, with the New button highlighted"
+
+msgid "2. Completați datele produsului"
+msgstr "2\\. Fill in the product data"
+
+msgid "Completați denumirea, de exemplu **Transport marfă (cost adițional)**."
+msgstr "Fill in the name, for example **Goods transport (landed cost)**."
+
+msgid "La **Tip produs**, selectați **Serviciu**."
+msgstr "In **Product Type**, select **Service**."
+
+msgid "Verificați **Politică de facturare**, care contează dacă revindeți serviciul clientului."
+msgstr "Check the **Invoicing Policy**, which matters if you resell the service to the customer."
+
+msgid "Selectați **Categorie**, care stabilește contul de cheltuială al costului."
+msgstr "Select the **Category**, which sets the expense account of the cost."
+
+msgid "![Produs nou cu denumirea, tipul Serviciu, politica de facturare și categoria încadrate](images/st011_03_tip_produs.png)"
+msgstr "![New product with the name, the Service type, the invoicing policy and the category highlighted](images/st011_03_tip_produs.png)"
+
+msgid "Produs nou cu denumirea, tipul Serviciu, politica de facturare și categoria încadrate"
+msgstr "New product with the name, the Service type, the invoicing policy and the category highlighted"
+
+msgid "În exemplu, categoria **Transport** are contul de cheltuială **624**. Stabiliți contul fiecărui cost cu contabilul."
+msgstr "In the example, the **Transport** category has the expense account **624**. Define the account of each cost with the accountant."
+
+msgid "3. Marcați produsul ca cost adițional"
+msgstr "3\\. Mark the product as a landed cost"
+
+msgid "Deschideți pagina **Achiziții**."
+msgstr "Open the **Purchase** tab."
+
+msgid "În zona **Facturi Furnizor**, selectați **Este un cost adițional**."
+msgstr "In the **Vendor Bills** area, select **Is a Landed Cost**."
+
+msgid "Selectați **Metodă de divizare implicită**."
+msgstr "Select the **Default Split Method**."
+
+msgid "![Pagina Achiziții, cu bifa Este un cost adițional și lista metodelor de divizare](images/st011_04_cost_aditional_metoda.png)"
+msgstr "![Purchase tab, with the Is a Landed Cost check box and the list of split methods](images/st011_04_cost_aditional_metoda.png)"
+
+msgid "Pagina Achiziții, cu bifa Este un cost adițional și lista metodelor de divizare"
+msgstr "Purchase tab, with the Is a Landed Cost check box and the list of split methods"
+
+msgid "Metodă"
+msgstr "Method"
+
+msgid "Cum se repartizează costul"
+msgstr "How the cost is split"
+
+msgid "**Egal**"
+msgstr "**Equal**"
+
+msgid "În părți egale pe liniile recepției, indiferent de cantitate."
+msgstr "In equal parts across the receipt lines, whatever the quantity."
+
+msgid "**După cantitate**"
+msgstr "**By Quantity**"
+
+msgid "Proporțional cu cantitatea fiecărei linii."
+msgstr "In proportion to the quantity of each line."
+
+msgid "**După cost**"
+msgstr "**By Current Cost**"
+
+msgid "Proporțional cu valoarea fiecărei linii din recepție."
+msgstr "In proportion to the value of each receipt line."
+
+msgid "**După masă**"
+msgstr "**By Weight**"
+
+msgid "Proporțional cu greutatea produselor."
+msgstr "In proportion to the weight of the products."
+
+msgid "**După volum**"
+msgstr "**By Volume**"
+
+msgid "Proporțional cu volumul produselor."
+msgstr "In proportion to the volume of the products."
+
+msgid "Pentru **După masă** și **După volum**, completați greutatea sau volumul în fișele mărfurilor. Dacă toate sunt zero, Odoo împarte costul în părți egale."
+msgstr "For **By Weight** and **By Volume**, fill in the weight or the volume on the forms of the goods. If all are zero, Odoo splits the cost in equal parts."
+
+msgid "4. Salvați produsul"
+msgstr "4\\. Save the product"
+
+msgid "Apăsați pictograma de salvare, sus, lângă numele produsului."
+msgstr "Click the save icon, at the top, next to the product name."
+
+msgid "![Produsul completat, cu pictograma de salvare încadrată](images/st011_05_salvare.png)"
+msgstr "![Completed product, with the save icon highlighted](images/st011_05_salvare.png)"
+
+msgid "Produsul completat, cu pictograma de salvare încadrată"
+msgstr "Completed product, with the save icon highlighted"
+
+msgid "5. Verificați produsul pe o factură"
+msgstr "5\\. Check the product on a bill"
+
+msgid "Comandați marfa și transportul, apoi recepționați marfa."
+msgstr "Order the goods and the transport, then receive the goods."
+
+msgid "Creați factura furnizor, cu linia de transport, și apăsați **Confirmă**."
+msgstr "Create the vendor bill, with the transport line, and click **Confirm**."
+
+msgid "Apăsați **Creați costuri adiționale**."
+msgstr "Click **Create Landed Costs**."
+
+msgid "![Factura furnizor cu linia de transport și butonul Creați costuri adiționale](images/st011_06_factura_buton.png)"
+msgstr "![Vendor bill with the transport line and the Create Landed Costs button](images/st011_06_factura_buton.png)"
+
+msgid "Factura furnizor cu linia de transport și butonul Creați costuri adiționale"
+msgstr "Vendor bill with the transport line and the Create Landed Costs button"
+
+msgid "Odoo creează un document de cost adițional, cu recepția comenzii și costul din factură."
+msgstr "Odoo creates a landed cost document, with the receipt of the order and the cost from the bill."
+
+msgid "Apăsați **Calculează** și deschideți pagina **Cont evaluare stoc**."
+msgstr "Click **Compute** and open the **Valuation Adjustments** tab."
+
+msgid "Verificați repartizarea, apoi apăsați **Validează**."
+msgstr "Check the split, then click **Validate**."
+
+msgid "![Documentul de cost adițional, cu repartizarea pe produse și butonul Validează](images/st011_07_repartizare.png)"
+msgstr "![Landed cost document, with the split by product and the Validate button](images/st011_07_repartizare.png)"
+
+msgid "Documentul de cost adițional, cu repartizarea pe produse și butonul Validează"
+msgstr "Landed cost document, with the split by product and the Validate button"
+
+msgid "În exemplu, 300 lei de transport se împart după cost: 100 lei pentru 10 corpuri de iluminat și 200 lei pentru 40 de cabluri. Costul unui corp de iluminat crește de la 100 la 110 lei."
+msgstr "In the example, 300 lei of transport is split by cost: 100 lei for 10 light fixtures and 200 lei for 40 cables. The cost of a light fixture increases from 100 to 110 lei."
+
+msgid "Dacă categoria are **Evaluarea stocurilor** setată pe **Perpetuă (la facturare)**, Odoo generează nota contabilă: **371 Mărfuri** pe debit și contul costului pe credit, în exemplu **624**. Nota mută costul din cheltuieli în valoarea mărfii. Contabilul poate alege altă formă a notei."
+msgstr "If the category has **Inventory Valuation** set to **Perpetual (at invoicing)**, Odoo generates the journal entry: **371 Goods** on debit and the cost account on credit, in the example **624**. The entry moves the cost from expenses to the value of the goods. The accountant can choose a different form of the entry."
+
+msgid "![Nota contabilă a costului adițional: debit 371, credit 624](images/st011_08_nota_cost.png)"
+msgstr "![Journal entry of the landed cost: debit 371, credit 624](images/st011_08_nota_cost.png)"
+
+msgid "Nota contabilă a costului adițional: debit 371, credit 624"
+msgstr "Journal entry of the landed cost: debit 371, credit 624"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul **Creați costuri adiționale** nu apare."
+msgstr "The **Create Landed Costs** button does not appear."
+
+msgid "Verificați bifa **Este un cost adițional** în fișa produsului. Verificați drepturile de administrator de stoc și de facturare."
+msgstr "Check the **Is a Landed Cost** check box on the product form. Check the stock administrator and invoicing access rights."
+
+msgid "Factura nu vine dintr-o comandă de achiziție."
+msgstr "The bill does not come from a purchase order."
+
+msgid "Completați manual recepțiile în **Transferuri** pe documentul de cost adițional."
+msgstr "Fill in the receipts manually in **Transfers** on the landed cost document."
+
+msgid "**Evaluarea stocurilor** este **Periodic (la închidere)**."
+msgstr "**Inventory Valuation** is **Periodic (at closing)**."
+
+msgid "Odoo nu generează nota contabilă la validare. Stabiliți cu contabilul înregistrarea de închidere."
+msgstr "Odoo does not generate the journal entry on validation. Agree on the closing entry with the accountant."
+
+msgid "Ați greșit un cost deja validat."
+msgstr "You made a mistake in a cost that is already validated."
+
+msgid "Documentul validat nu se anulează. Creați un cost adițional cu valoare negativă. Dacă marfa a fost vândută între timp, întrebați întâi contabilul."
+msgstr "A validated document cannot be cancelled. Create a landed cost with a negative value. If the goods were sold in the meantime, ask the accountant first."
+
+msgid "Marfa este vândută parțial sau total."
+msgstr "The goods are sold partially or completely."
+
+msgid "Partea vândută rămâne cheltuială pe **624**. Întrebați contabilul dacă se mută pe **607**. Validați costul înainte de vânzare."
+msgstr "The part sold remains an expense on **624**. Ask the accountant if it moves to **607**. Validate the cost before the sale."
+
+msgid "Aveți declarație vamală de import (DVI)."
+msgstr "You have an import customs declaration (DVI)."
+
+msgid "Nu folosiți pașii de aici pentru taxa vamală și TVA-ul din vamă. Cereți contabilului procedura."
+msgstr "Do not use these steps for customs duty and import VAT. Ask the accountant for the procedure."
+
+msgid "Aveți nevoie de fluxul complet al costului."
+msgstr "You need the complete flow of the cost."
+
+msgid "Vedeți articolul [Adăugare cost adițional](../achizitii/adaugare-cost-aditional.md), din capitolul Achiziții."
+msgstr "See the article [Add a landed cost](../achizitii/adaugare-cost-aditional.md), in the Purchase chapter."
+
+msgid "**Proces:** ST011"
+msgstr "**Process:** ST011"
+

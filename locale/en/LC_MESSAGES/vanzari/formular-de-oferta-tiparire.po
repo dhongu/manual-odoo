@@ -1,0 +1,215 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Formular de ofertă - tipărire și trimitere"
+msgstr "Quotation template - printing and sending"
+
+msgid "Acest articol descrie ce conține oferta tipărită, cum o tipăriți și cum o trimiteți. Șablonul este descris în articolul [Formular de ofertă](formular-de-oferta.md)."
+msgstr "This article describes what the printed quotation contains, how to print it and how to send it. The template is described in the article [Quotation template](formular-de-oferta.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți o ofertă cu client și cel puțin o linie."
+msgstr "You have a quotation with a customer and at least one line."
+
+msgid "Opțiunile românești și proformele există dacă firma are instalat formularul românesc de ofertă."
+msgstr "The Romanian options and the proformas exist if the company has the Romanian quotation form installed."
+
+msgid "1. Ce conține oferta tipărită"
+msgstr "1\\. What the printed quotation contains"
+
+msgid "antetul companiei, blocul **Companie** și blocul **Client**;"
+msgstr "the company header, the **Company** block and the **Customer** block;"
+
+msgid "titlul **Ofertă #** sau, după confirmare, **Comandă #**;"
+msgstr "the title **Quotation #** or, after confirmation, **Order #**;"
+
+msgid "data ofertei, data de expirare și agentul de vânzări;"
+msgstr "the quotation date, the expiration date and the salesperson;"
+
+msgid "liniile, cu numărul liniei, imaginea produsului, cantitatea, prețul, reducerea, taxele și suma;"
+msgstr "the lines, with the line number, the product image, the quantity, the price, the discount, the taxes and the amount;"
+
+msgid "totalurile, termenii și condițiile."
+msgstr "the totals, the terms and conditions."
+
+msgid "Dacă termenul de plată are exact două linii cu scadențe diferite, sub text apar rândurile **Transa** și **Valoare**."
+msgstr "If the payment term has exactly two lines with different due dates, the rows **Transa** and **Valoare** (installment and amount) appear below the text."
+
+msgid "![Oferta tipărită, cu numerotarea liniilor, imaginile produselor și tranșele](images/vz009_07_oferta_pdf.png)"
+msgstr "![The printed quotation, with line numbering, product images and installments](images/vz009_07_oferta_pdf.png)"
+
+msgid "Oferta tipărită, cu numerotarea liniilor, imaginile produselor și tranșele"
+msgstr "The printed quotation, with line numbering, product images and installments"
+
+msgid "2. Tipăriți și trimiteți oferta"
+msgstr "2\\. Print and send the quotation"
+
+msgid "Deschideți oferta și apăsați **Tipăriți**."
+msgstr "Open the quotation and click **Print**."
+
+msgid "Pentru e-mail, apăsați **Trimite**, verificați destinatarul și textul, apoi trimiteți."
+msgstr "For email, click **Send**, check the recipient and the text, then send."
+
+msgid "Oferta trece în starea **Ofertă trimisă**. Pentru pagina clientului din portal, apăsați **Previzualizare**."
+msgstr "The quotation moves to the **Quotation Sent** state. For the customer page in the portal, click **Preview**."
+
+msgid "3. Configurați documentul"
+msgstr "3\\. Configure the document"
+
+msgid "Deschideți **Vânzări → Configurare → Setări**."
+msgstr "Open **Sales → Configuration → Settings**."
+
+msgid "![Setările de vânzări, cu opțiunile documentului de ofertă](images/vz009_10_setari.png)"
+msgstr "![The sales settings, with the quotation document options](images/vz009_10_setari.png)"
+
+msgid "Setările de vânzări, cu opțiunile documentului de ofertă"
+msgstr "The sales settings, with the quotation document options"
+
+msgid "Unele opțiuni au numele în engleză:"
+msgstr "Some options have these names:"
+
+msgid "Opțiune"
+msgstr "Option"
+
+msgid "Implicit"
+msgstr "Default"
+
+msgid "Efect pe PDF"
+msgstr "Effect on the PDF"
+
+msgid "**Counter sale order**"
+msgstr "**Counter sale order**"
+
+msgid "bifată"
+msgstr "selected"
+
+msgid "Numerotează liniile de produs."
+msgstr "Numbers the product lines."
+
+msgid "**Include imaginea**"
+msgstr "**Include image**"
+
+msgid "Coloană cu imaginea produsului."
+msgstr "Column with the product image."
+
+msgid "**Exclude product name from description**"
+msgstr "**Exclude product name from description**"
+
+msgid "nebifată"
+msgstr "not selected"
+
+msgid "Tipărește doar descrierea liniei."
+msgstr "Prints only the line description."
+
+msgid "**Make description smaller**"
+msgstr "**Make description smaller**"
+
+msgid "Descrierea apare mai mică, sub denumire."
+msgstr "The description appears smaller, below the name."
+
+msgid "**Show Total Amount with Taxes on SO**"
+msgstr "**Show Total Amount with Taxes on SO**"
+
+msgid "Coloane cu TVA și total cu TVA pe linie."
+msgstr "Columns with VAT and total with VAT on the line."
+
+msgid "**Show Lead Time on SO**"
+msgstr "**Show Lead Time on SO**"
+
+msgid "Coloana cu termenul de livrare."
+msgstr "The column with the delivery lead time."
+
+msgid "4. Tipăriți proforma de avans"
+msgstr "4\\. Print the down payment proforma"
+
+msgid "Selectați **Termene plată** pe ofertă."
+msgstr "Select **Payment Terms** on the quotation."
+
+msgid "Din meniul de acțiuni al ofertei, deschideți **Tipăriți → Proforma inițială**."
+msgstr "From the actions menu of the quotation, open **Print → Percent Proforma - first**."
+
+msgid "![Meniul Tipăriți, cu Proforma inițială și Proforma finală încadrate](images/vz009_11_meniu.png)"
+msgstr "![The Print menu, with Percent Proforma - first and Percent Proforma - last highlighted](images/vz009_11_meniu.png)"
+
+msgid "Meniul Tipăriți, cu Proforma inițială și Proforma finală încadrate"
+msgstr "The Print menu, with Percent Proforma - first and Percent Proforma - last highlighted"
+
+msgid "Proforma conține linia de avans, lista produselor, totalul comenzii și suma **De plată**. Odoo calculează avansul după prima linie a termenului de plată."
+msgstr "The proforma contains the down payment line, the list of products, the order total and the amount **To Pay**. Odoo calculates the down payment from the first line of the payment term."
+
+msgid "![Proforma inițială, cu avansul de 30 la sută](images/vz009_08_proforma_initiala.png)"
+msgstr "![The initial proforma, with the 30 percent down payment](images/vz009_08_proforma_initiala.png)"
+
+msgid "Proforma inițială, cu avansul de 30 la sută"
+msgstr "The initial proforma, with the 30 percent down payment"
+
+#, python-format
+msgid "Fără termen de plată, proforma arată 100% din comandă."
+msgstr "Without a payment term, the pro forma shows 100% of the order."
+
+msgid "5. Tipăriți proforma finală"
+msgstr "5\\. Print the final proforma"
+
+msgid "Din meniul de acțiuni, deschideți **Tipăriți → Proforma finală**."
+msgstr "From the actions menu, open **Print → Percent Proforma - last**."
+
+msgid "![Proforma finală, cu soldul de 70 la sută](images/vz009_09_proforma_finala.png)"
+msgstr "![The final proforma, with the 70 percent balance](images/vz009_09_proforma_finala.png)"
+
+msgid "Proforma finală, cu soldul de 70 la sută"
+msgstr "The final proforma, with the 70 percent balance"
+
+msgid "Numărul documentului are sufixul **/2**. Fără urmărirea plăților pe comenzi, suma este totalul minus prima linie a termenului de plată. Cu această urmărire, se scade încasarea."
+msgstr "The document number has the **/2** suffix. Without payment tracking on orders, the amount is the total minus the first line of the payment term. With this tracking, the collected amount is deducted."
+
+msgid "**Atenție:** fără urmărirea plăților, documentul presupune că avansul a fost încasat. Verificați încasarea înainte de trimitere."
+msgstr "**Warning:** without payment tracking, the document assumes that the down payment was collected. Check the collection before sending."
+
+msgid "Proforma nu este factură și nu se înregistrează în contabilitate. După ce clientul plătește, emiteți factura de avans cel târziu în 15 ale lunii următoare. Vedeți [Comandă de vânzare cu factură de avans](comanda-de-vanzare-cu-factura-de-avans.md)."
+msgstr "The proforma is not an invoice and is not recorded in accounting. In Romania, after the customer pays, issue the down payment invoice by the 15th of the following month at the latest. See [Sales order with a down payment invoice](comanda-de-vanzare-cu-factura-de-avans.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu apare imaginea."
+msgstr "The image does not appear."
+
+msgid "Verificați **Include imaginea** și imaginea produsului."
+msgstr "Check **Include image** and the product image."
+
+msgid "Nu apar tranșele."
+msgstr "The installments do not appear."
+
+msgid "Verificați că termenul de plată are exact două linii, cu scadențe diferite."
+msgstr "Check that the payment term has exactly two lines, with different due dates."
+
+msgid "Antetele încărcate lipsesc din PDF."
+msgstr "The uploaded headers are missing from the PDF."
+
+msgid "Verificați că sunt selectate în ofertă și că ea nu este confirmată."
+msgstr "Check that they are selected on the quotation and that the quotation is not confirmed."
+
+msgid "**Proces:** VZ009"
+msgstr "**Process:** VZ009"
+

@@ -1,0 +1,251 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Comandă de vânzare cu factură de avans"
+msgstr "Sales order with a down payment invoice"
+
+msgid "Avansul este o parte din valoarea comenzii, pe care clientul o plătește înainte de livrare."
+msgstr "A down payment is a part of the order value that the customer pays before delivery."
+
+msgid "În acest flux emiteți o factură de avans, livrați produsele și emiteți factura finală. Odoo scade avansul din factura finală."
+msgstr "In this flow you issue a down payment invoice, deliver the products and issue the final invoice. Odoo deducts the down payment from the final invoice."
+
+msgid "Fluxul folosește aplicațiile **Vânzări**, **Inventar** și **Contabilitate**."
+msgstr "The flow uses the **Sales**, **Inventory** and **Accounting** apps."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsul are tipul **Bunuri**, opțiunea **Urmărește stocul** bifată și stoc suficient."
+msgstr "The product has the **Goods** type, the **Track Inventory** option selected and enough stock."
+
+msgid "În exemplu, produsul are **Politică de facturare** pe **Cantități livrate**."
+msgstr "In the example, the product has the **Invoicing Policy** set to **Delivered quantities**."
+
+msgid "Câmpul **Cont plată în avans** din setările de contabilitate conține contul avansurilor de la clienți, de exemplu 419."
+msgstr "The **Downpayment Account** field in the accounting settings contains the account for customer advances, for example 419."
+
+msgid "Alegeți contul împreună cu contabilul. Fără cont setat, avansul poate ajunge greșit în venituri."
+msgstr "Select the account together with the accountant. Without a set account, the down payment can wrongly end up in revenue."
+
+msgid "**Atenție:** dacă avansul ține de o comandă de vânzare, emiteți factura din comandă. Nu emiteți avansul și din meniul de contabilitate, ca să nu îl dublați."
+msgstr "**Warning:** if the down payment belongs to a sales order, issue the invoice from the order. Do not also issue the down payment from the accounting menu, so that you do not duplicate it."
+
+msgid "1. Creați și confirmați comanda"
+msgstr "1\\. Create and confirm the order"
+
+msgid "În aplicația **Vânzări**, apăsați **Nou(ă)**, selectați clientul și adăugați produsele."
+msgstr "In the **Sales** app, click **New**, select the customer and add the products."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Odoo creează livrarea și afișează butonul **Livrare**."
+msgstr "Odoo creates the delivery and shows the **Delivery** button."
+
+msgid "2. Emiteți avansul"
+msgstr "2\\. Issue the down payment"
+
+msgid "În comandă, apăsați **Crează factura**."
+msgstr "On the order, click **Create Invoice**."
+
+msgid "Selectați **Plată în avans (procent)** și completați câmpul **Avans**, de exemplu 30."
+msgstr "Select **Down payment (percentage)** and fill in the **Down Payment** field, for example 30."
+
+msgid "Apăsați **Creează ciornă**."
+msgstr "Click **Create Draft**."
+
+msgid "![Fereastra de creare a facturii, cu Plată în avans (procent), 30% și Creează ciornă încadrate](images/vz007_01_fereastra.png)"
+msgstr "![The invoice creation window, with Down payment (percentage), 30% and Create Draft highlighted](images/vz007_01_fereastra.png)"
+
+msgid "Fereastra de creare a facturii, cu Plată în avans (procent), 30% și Creează ciornă încadrate"
+msgstr "The invoice creation window, with Down payment (percentage), 30% and Create Draft highlighted"
+
+msgid "Pentru o sumă fixă, selectați **Plată în avans (valoare fixă)** și completați suma, cu TVA inclus."
+msgstr "For a fixed amount, select **Down payment (fixed amount)** and fill in the amount, VAT included."
+
+msgid "TVA se datorează de la prima dintre cele două date: factura sau încasarea. Dacă ați încasat deja avansul, emiteți factura cel târziu în 15 ale lunii următoare."
+msgstr "In Romania, VAT is due from the first of two dates: the invoice or the collection. If you have already collected the down payment, issue the invoice by the 15th of the following month at the latest."
+
+msgid "Dacă firma aplică TVA la încasare, taxa devine exigibilă la încasare."
+msgstr "If the company applies cash basis VAT, the tax becomes chargeable on collection."
+
+msgid "3. Confirmați factura de avans"
+msgstr "3\\. Confirm the down payment invoice"
+
+msgid "Verificați clientul, suma, taxa și contul de pe linie."
+msgstr "Check the customer, the amount, the tax and the account on the line."
+
+msgid "![Factura de avans ciornă, cu linia de avans pe contul 419 și butonul Confirmă încadrate](images/vz007_02_ciorna.png)"
+msgstr "![The draft down payment invoice, with the down payment line on account 419 and the Confirm button highlighted](images/vz007_02_ciorna.png)"
+
+msgid "Factura de avans ciornă, cu linia de avans pe contul 419 și butonul Confirmă încadrate"
+msgstr "The draft down payment invoice, with the down payment line on account 419 and the Confirm button highlighted"
+
+#, python-format
+msgid "Factura trece în starea **Postat**. În exemplu, avansul de 30% dintr-o comandă de 1.936 lei este de 580,80 lei."
+msgstr "The invoice moves to the **Posted** state. In the example, the 30% down payment from an order of 1,936 lei is 580.80 lei."
+
+msgid "![Factura de avans confirmată, în starea Postat](images/vz007_03_avans.png)"
+msgstr "![The confirmed down payment invoice, in the Posted state](images/vz007_03_avans.png)"
+
+msgid "Factura de avans confirmată, în starea Postat"
+msgstr "The confirmed down payment invoice, in the Posted state"
+
+msgid "![Pagina Elemente jurnal a facturii de avans, cu liniile notei încadrate](images/vz007_04_nota_avans.png)"
+msgstr "![The Journal Items tab of the down payment invoice, with the entry lines highlighted](images/vz007_04_nota_avans.png)"
+
+msgid "Pagina Elemente jurnal a facturii de avans, cu liniile notei încadrate"
+msgstr "The Journal Items tab of the down payment invoice, with the entry lines highlighted"
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "411100 Clienți"
+msgstr "411100 Customers"
+
+msgid "580,80"
+msgstr "580.80"
+
+msgid "419000 Clienți - creditori"
+msgstr "419000 Customers - creditors"
+
+msgid "480,00"
+msgstr "480.00"
+
+msgid "442700 TVA colectată"
+msgstr "442700 Output VAT"
+
+msgid "100,80"
+msgstr "100.80"
+
+msgid "4. Livrați produsele"
+msgstr "4\\. Deliver the products"
+
+msgid "Comanda are acum secțiunea **Avansuri**, cu linia avansului și numărul facturii."
+msgstr "The order now has the **Down Payments** section, with the down payment line and the invoice number."
+
+msgid "![Comanda cu linia de avans și butonul Facturi încadrate](images/vz007_05_comanda.png)"
+msgstr "![The order with the down payment line and the Invoices button highlighted](images/vz007_05_comanda.png)"
+
+msgid "Comanda cu linia de avans și butonul Facturi încadrate"
+msgstr "The order with the down payment line and the Invoices button highlighted"
+
+msgid "Apăsați **Livrare**, verificați cantitățile și apăsați **Validează**."
+msgstr "Click **Delivery**, check the quantities and click **Validate**."
+
+msgid "**Sfat:** dacă firma livrează numai după încasare, verificați plata avansului înainte de livrare."
+msgstr "**Tip:** if the company delivers only after it receives payment, check before delivery that the down payment is paid."
+
+msgid "5. Creați factura finală"
+msgstr "5\\. Create the final invoice"
+
+msgid "**Atenție:** creați factura finală după livrare. Înainte de livrare, **Factură normală** generează aici o notă de credit pentru avans. Nu confirmați acel document."
+msgstr "**Warning:** create the final invoice after delivery. Before delivery, **Regular invoice** generates a credit note for the down payment here. Do not confirm that document."
+
+msgid "În comandă, apăsați **Crează factura** și selectați **Factură normală**."
+msgstr "In the order, click **Create Invoice** and select **Regular invoice**."
+
+msgid "Verificați câmpul **Deja facturat**, care arată avansurile confirmate."
+msgstr "Check the **Already invoiced** field, which shows the confirmed down payments."
+
+msgid "![Fereastra de creare a facturii finale, cu Factură normală și Creează ciornă încadrate](images/vz007_06_final.png)"
+msgstr "![The final invoice creation window, with Regular invoice and Create Draft highlighted](images/vz007_06_final.png)"
+
+msgid "Fereastra de creare a facturii finale, cu Factură normală și Creează ciornă încadrate"
+msgstr "The final invoice creation window, with Regular invoice and Create Draft highlighted"
+
+msgid "6. Confirmați factura finală"
+msgstr "6\\. Confirm the final invoice"
+
+msgid "Verificați că linia din secțiunea **Avansuri** are valoare negativă."
+msgstr "Check that the line in the **Down Payments** section has a negative value."
+
+msgid "Dacă s-a schimbat cota de TVA după avans, cereți verificarea contabilului."
+msgstr "If the VAT rate changed after the down payment, ask the accountant to check."
+
+msgid "![Factura finală, cu linia de avans negativă încadrată](images/vz007_07_factura_finala.png)"
+msgstr "![The final invoice, with the negative down payment line highlighted](images/vz007_07_factura_finala.png)"
+
+msgid "Factura finală, cu linia de avans negativă încadrată"
+msgstr "The final invoice, with the negative down payment line highlighted"
+
+msgid "În exemplu, clientul mai are de plătit 1.355,20 lei."
+msgstr "In the example, the customer still has to pay 1,355.20 lei."
+
+msgid "![Pagina Elemente jurnal a facturii finale, cu liniile notei încadrate](images/vz007_08_nota_finala.png)"
+msgstr "![The Journal Items tab of the final invoice, with the entry lines highlighted](images/vz007_08_nota_finala.png)"
+
+msgid "Pagina Elemente jurnal a facturii finale, cu liniile notei încadrate"
+msgstr "The Journal Items tab of the final invoice, with the entry lines highlighted"
+
+msgid "1.355,20"
+msgstr "1,355.20"
+
+msgid "707000 Venituri din vânzarea mărfurilor"
+msgstr "707000 Revenue from sale of goods"
+
+msgid "1.600,00"
+msgstr "1,600.00"
+
+msgid "-480,00"
+msgstr "-480.00"
+
+msgid "235,20"
+msgstr "235.20"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Produsul se facturează pe **Cantități comandate**."
+msgstr "The product is invoiced on **Ordered quantities**."
+
+msgid "Selectați întâi opțiunea de avans, apoi factura finală."
+msgstr "Select the down payment option first, then the final invoice."
+
+msgid "Factura de avans este încă în **Ciornă**."
+msgstr "The down payment invoice is still in **Draft**."
+
+msgid "Confirmați factura. Numai avansurile confirmate se scad."
+msgstr "Confirm the invoice. Only confirmed down payments are deducted."
+
+msgid "Stocul nu ajunge pentru toată comanda."
+msgstr "There is not enough stock for the whole order."
+
+msgid "Urmați articolul [Comandă de vânzare - livrare cu restanță](comanda-de-vanzare-livrare-cu-restanta.md)."
+msgstr "Follow the article [Sales order - delivery with a backorder](comanda-de-vanzare-livrare-cu-restanta.md)."
+
+msgid "Avansul nu ține de o comandă de vânzare."
+msgstr "The down payment does not belong to a sales order."
+
+msgid "Urmați [Facturi de avans cu TVA](../contabilitate/facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md)."
+msgstr "Follow [Advance invoices with VAT](../contabilitate/facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md)."
+
+msgid "**Proces:** VZ007"
+msgstr "**Process:** VZ007"
+

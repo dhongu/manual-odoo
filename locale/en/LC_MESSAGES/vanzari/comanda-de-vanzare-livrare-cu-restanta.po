@@ -1,0 +1,259 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Comandă de vânzare - livrare cu restanță"
+msgstr "Sales order - delivery with a backorder"
+
+msgid "Acest articol descrie o vânzare în care stocul ajunge doar pentru o parte din comandă. Clientul primește acum produsele din stoc și primește restul mai târziu. Cantitatea rămasă de livrat se numește restanță."
+msgstr "This article describes a sale in which the stock covers only part of the order. The customer receives the products in stock now and receives the rest later. The quantity that remains to be delivered is called a backorder."
+
+msgid "În exemplu, clientul comandă 10 birouri, iar în stoc sunt 6."
+msgstr "In the example, the customer orders 10 desks, and 6 are in stock."
+
+msgid "Fluxul folosește aplicațiile **Vânzări**, **Inventar** și **Contabilitate**. Pașii comuni sunt în articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "The flow uses the **Sales**, **Inventory** and **Accounting** apps. The shared steps are in the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsul are tipul **Bunuri** și opțiunea **Urmărește stocul** bifată."
+msgstr "The product has the type **Goods** and the **Track Inventory** option selected."
+
+msgid "Stocul produsului este mai mic decât cantitatea comandată."
+msgstr "The stock of the product is lower than the ordered quantity."
+
+msgid "Produsul are **Politică de facturare** pe **Cantități livrate**. Astfel facturați doar ce ați livrat."
+msgstr "The product has the **Invoicing Policy** set to **Delivered quantities**. This way you invoice only what you delivered."
+
+msgid "1. Creați oferta și verificați stocul"
+msgstr "1\\. Create the quotation and check the stock"
+
+msgid "În aplicația **Vânzări**, apăsați **Nou(ă)** și selectați clientul în câmpul **Client**."
+msgstr "In the **Sales** app, click **New** and select the customer in the **Customer** field."
+
+msgid "Apăsați **Adăugați un produs**, selectați produsul și completați **Cantitate**."
+msgstr "Click **Add a product**, select the product and fill in the **Quantity**."
+
+msgid "Dacă stocul nu ajunge, pictograma de grafic de lângă cantitate este roșie."
+msgstr "If there is not enough stock, the chart icon next to the quantity is red."
+
+msgid "Apăsați pictograma. Odoo afișează fereastra **Disponibilitate**, cu **Stoc prognozat** și **Disponibil**."
+msgstr "Click the icon. Odoo shows the **Availability** window, with **Forecasted Stock** and **Available**."
+
+msgid "![Oferta cu 10 birouri și fereastra Disponibilitate, care arată 6 bucăți disponibile](images/vz002_01_disponibil.png)"
+msgstr "![The quotation with 10 desks and the Availability window, which shows 6 units available](images/vz002_01_disponibil.png)"
+
+msgid "Oferta cu 10 birouri și fereastra Disponibilitate, care arată 6 bucăți disponibile"
+msgstr "The quotation with 10 desks and the Availability window, which shows 6 units available"
+
+msgid "Pentru intrările și ieșirile planificate, apăsați **Vezi estimare**. Stocul insuficient nu blochează oferta."
+msgstr "For the planned receipts and deliveries, click **View Forecast**. Insufficient stock does not block the quotation."
+
+msgid "2. Confirmați comanda și deschideți livrarea"
+msgstr "2\\. Confirm the order and open the delivery"
+
+msgid "Apăsați **Confirmă**. Odoo creează livrarea pentru toată cantitatea și rezervă stocul existent."
+msgstr "Click **Confirm**. Odoo creates the delivery for the whole quantity and reserves the existing stock."
+
+msgid "Apăsați butonul **Livrare** din partea de sus a comenzii."
+msgstr "Click the **Delivery** button at the top of the order."
+
+msgid "Comparați coloana **Necesar** cu coloana **Cantitate**."
+msgstr "Compare the **Demand** column with the **Quantity** column."
+
+msgid "**Necesar** este cantitatea comandată. **Cantitate** este cantitatea rezervată din stoc."
+msgstr "**Demand** is the ordered quantity. **Quantity** is the quantity reserved from stock."
+
+msgid "![Livrarea în starea Pregătit, cu Necesar 10, Cantitate 6 și mesajul Nu e disponibil](images/vz002_02_livrare.png)"
+msgstr "![The delivery in the Ready state, with Demand 10, Quantity 6 and the Not Available message](images/vz002_02_livrare.png)"
+
+msgid "Livrarea în starea Pregătit, cu Necesar 10, Cantitate 6 și mesajul Nu e disponibil"
+msgstr "The delivery in the Ready state, with Demand 10, Quantity 6 and the Not Available message"
+
+msgid "Livrarea este **Pregătit**, deoarece o parte din produse se poate livra. **Nu e disponibil** arată că restul lipsește."
+msgstr "The delivery is **Ready**, because a part of the products can be delivered. **Not Available** shows that the rest is missing."
+
+msgid "3. Validați livrarea și creați restanța"
+msgstr "3\\. Validate the delivery and create the backorder"
+
+msgid "Dacă livrați mai puțin decât cantitatea rezervată, modificați coloana **Cantitate**."
+msgstr "If you deliver less than the reserved quantity, change the **Quantity** column."
+
+msgid "Apăsați **Validează**. Odoo afișează fereastra **Creați o comandă restantă?**."
+msgstr "Click **Validate**. Odoo shows the **Create Backorder?** window."
+
+msgid "Apăsați **Crearea comenzii restante**."
+msgstr "Click **Create Backorder**."
+
+msgid "![Fereastra Creați o comandă restantă, cu butonul Crearea comenzii restante încadrat](images/vz002_03_restanta.png)"
+msgstr "![The Create Backorder window, with the Create Backorder button highlighted](images/vz002_03_restanta.png)"
+
+msgid "Fereastra Creați o comandă restantă, cu butonul Crearea comenzii restante încadrat"
+msgstr "The Create Backorder window, with the Create Backorder button highlighted"
+
+msgid "Celelalte butoane au alt efect:"
+msgstr "The other buttons have a different effect:"
+
+msgid "**Fără comandă restantă**: Odoo livrează cantitatea introdusă și nu creează a doua livrare. Restul nu se mai livrează."
+msgstr "**No Backorder**: Odoo delivers the entered quantity and does not create a second delivery. The rest is no longer delivered."
+
+msgid "**Abandonează**: închide fereastra, iar livrarea rămâne nevalidată."
+msgstr "**Discard**: closes the window, and the delivery stays not validated."
+
+msgid "Comanda are acum două livrări:"
+msgstr "The order now has two deliveries:"
+
+msgid "prima, în starea **Efectuat**, cu produsele livrate;"
+msgstr "the first one, in the **Done** state, with the delivered products;"
+
+msgid "a doua, în starea **În așteptare**, cu produsele rămase."
+msgstr "the second one, in the **Waiting** state, with the remaining products."
+
+msgid "Pentru a le vedea, reveniți la comandă și apăsați **Livrare**."
+msgstr "To see them, go back to the order and click **Delivery**."
+
+msgid "![Lista cu cele două livrări ale comenzii: una Efectuat și una În așteptare](images/vz002_04_doua.png)"
+msgstr "![The list with the two deliveries of the order: one Done and one Waiting](images/vz002_04_doua.png)"
+
+msgid "Lista cu cele două livrări ale comenzii: una Efectuat și una În așteptare"
+msgstr "The list with the two deliveries of the order: one Done and one Waiting"
+
+msgid "4. Facturați cantitatea livrată"
+msgstr "4\\. Invoice the delivered quantity"
+
+msgid "În comandă, apăsați **Crează factura**."
+msgstr "On the order, click **Create Invoice**."
+
+msgid "Selectați **Factură normală** și apăsați **Creează ciornă**."
+msgstr "Select **Regular invoice** and click **Create Draft**."
+
+msgid "Verificați factura și apăsați **Confirmă**."
+msgstr "Check the invoice and click **Confirm**."
+
+msgid "Factura conține doar cantitatea livrată: 6 bucăți din 10."
+msgstr "The invoice contains only the delivered quantity: 6 units out of 10."
+
+msgid "![Prima factură, în starea Postat, pentru 6 bucăți](images/vz002_05_factura1.png)"
+msgstr "![The first invoice, in the Posted state, for 6 units](images/vz002_05_factura1.png)"
+
+msgid "Prima factură, în starea Postat, pentru 6 bucăți"
+msgstr "The first invoice, in the Posted state, for 6 units"
+
+msgid "5. Livrați restanța"
+msgstr "5\\. Deliver the backorder"
+
+msgid "Când produsele lipsă intră în stoc, Odoo le rezervă pentru restanță. Livrarea trece din **În așteptare** în **Pregătit**."
+msgstr "When the missing products come into stock, Odoo reserves them for the backorder. The delivery moves from **Waiting** to **Ready**."
+
+msgid "Deschideți comanda și apăsați **Livrare**."
+msgstr "Open the order and click **Delivery**."
+
+msgid "Deschideți livrarea din starea **Pregătit**."
+msgstr "Open the delivery in the **Ready** state."
+
+msgid "Câmpul **Restanță la** arată prima livrare."
+msgstr "The **Back Order of** field shows the first delivery."
+
+msgid "![A doua livrare, în starea Pregătit, cu câmpul Restanță la și butonul Validează încadrate](images/vz002_06_restanta_gata.png)"
+msgstr "![The second delivery, in the Ready state, with the Back Order of field and the Validate button highlighted](images/vz002_06_restanta_gata.png)"
+
+msgid "A doua livrare, în starea Pregătit, cu câmpul Restanță la și butonul Validează încadrate"
+msgstr "The second delivery, in the Ready state, with the Back Order of field and the Validate button highlighted"
+
+msgid "Apăsați **Validează**. Livrarea trece în starea **Efectuat**."
+msgstr "Click **Validate**. The delivery moves to the **Done** state."
+
+msgid "6. Facturați restanța"
+msgstr "6\\. Invoice the backorder"
+
+msgid "În comandă, apăsați din nou **Crează factura**."
+msgstr "On the order, click **Create Invoice** again."
+
+msgid "A doua factură conține doar cantitatea din restanță: 4 bucăți."
+msgstr "The second invoice contains only the backorder quantity: 4 units."
+
+msgid "![A doua factură, în starea Postat, pentru cele 4 bucăți rămase](images/vz002_07_factura2.png)"
+msgstr "![The second invoice, in the Posted state, for the remaining 4 units](images/vz002_07_factura2.png)"
+
+msgid "A doua factură, în starea Postat, pentru cele 4 bucăți rămase"
+msgstr "The second invoice, in the Posted state, for the 4 remaining units"
+
+msgid "7. Verificați nota contabilă"
+msgstr "7\\. Check the journal entry"
+
+msgid "În fiecare factură, deschideți pagina **Elemente jurnal**."
+msgstr "On each invoice, open the **Journal Items** tab."
+
+msgid "![Pagina Elemente jurnal a celei de-a doua facturi, cu liniile notei încadrate](images/vz002_08_nota.png)"
+msgstr "![The Journal Items tab of the second invoice, with the entry lines highlighted](images/vz002_08_nota.png)"
+
+msgid "Pagina Elemente jurnal a celei de-a doua facturi, cu liniile notei încadrate"
+msgstr "The Journal Items tab of the second invoice, with the entry lines highlighted"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Stocul este zero la confirmarea comenzii."
+msgstr "The stock is zero when you confirm the order."
+
+msgid "Livrarea rămâne **În așteptare**. Recepționați întâi produsele."
+msgstr "The delivery stays **Waiting**. Receive the products first."
+
+msgid "Produsele sunt în stoc, dar restanța este tot **În așteptare**."
+msgstr "The products are in stock, but the backorder is still **Waiting**."
+
+msgid "Deschideți livrarea și apăsați **Verifică disponibilitatea**."
+msgstr "Open the delivery and click **Check Availability**."
+
+msgid "Clientul renunță la rest înainte de prima livrare."
+msgstr "The customer cancels the rest before the first delivery."
+
+msgid "La validare, apăsați **Fără comandă restantă**."
+msgstr "On validation, click **No Backorder**."
+
+msgid "Clientul renunță la rest după ce ați creat restanța."
+msgstr "The customer cancels the rest after you have created the backorder."
+
+msgid "Deschideți a doua livrare și apăsați **Anulează**."
+msgstr "Open the second delivery and click **Cancel**."
+
+msgid "Butonul **Crează factura** nu este evidențiat."
+msgstr "The **Create Invoice** button is not highlighted."
+
+msgid "Produsul se facturează pe **Cantități livrate**. Validați întâi livrarea."
+msgstr "The product is invoiced on **Delivered quantities**. Validate the delivery first."
+
+msgid "Produsul se facturează pe **Cantități comandate**."
+msgstr "The product is invoiced on **Ordered quantities**."
+
+msgid "Puteți factura toată comanda de la confirmare, chiar dacă livrarea este parțială."
+msgstr "You can invoice the whole order from the moment of confirmation, even if the delivery is partial."
+
+msgid "La validare nu apare fereastra de restanță."
+msgstr "The backorder window does not appear on validation."
+
+msgid "În **Inventar → Configurare → Tipuri operații**, verificați **Crearea comenzii restante**: **Întreabă** afișează fereastra."
+msgstr "In **Inventory → Configuration → Operation Types**, check **Create Backorder**: **Ask** shows the window."
+
+msgid "**Proces:** VZ002"
+msgstr "**Process:** VZ002"
+

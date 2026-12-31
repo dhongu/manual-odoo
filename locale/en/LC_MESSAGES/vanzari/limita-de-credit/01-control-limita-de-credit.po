@@ -1,0 +1,160 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Control limită de credit pentru parteneri"
+msgstr "Partner credit limit control"
+
+msgid "Odoo blochează confirmarea unei comenzi dacă datoria clientului și valoarea comenzii depășesc limita de credit. Blochează comanda și dacă clientul are facturi restante."
+msgstr "Odoo blocks the confirmation of an order if the customer debt and the order value exceed the credit limit. It also blocks the order if the customer has overdue invoices."
+
+msgid "Verificarea are loc la apăsarea butonului **Confirmă** și nu generează note contabile."
+msgstr "The check takes place when you click the **Confirm** button and does not generate journal entries."
+
+msgid "Continuați cu [Setările verificării](02-setarile-verificarii.md) și [Confirmarea comenzilor peste limită](03-confirmarea-comenzilor-peste-limita.md)."
+msgstr "Continue with [The check settings](02-setarile-verificarii.md) and [Confirming orders over the limit](03-confirmarea-comenzilor-peste-limita.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Pentru drepturi și setări aveți nevoie de un administrator."
+msgstr "For access rights and settings you need an administrator."
+
+msgid "Pentru limita unui client aveți nevoie de dreptul **Modifică limite de credit**."
+msgstr "For the limit of a customer you need the **Manage credit limits** access right."
+
+msgid "1. Acordați drepturile"
+msgstr "1\\. Grant the access rights"
+
+msgid "Activați modul dezvoltator."
+msgstr "Activate the developer mode."
+
+msgid "Deschideți **Setări → Utilizatori & Companii → Grupuri** și deschideți grupul."
+msgstr "Open **Settings → Users & Companies → Groups** and open the group."
+
+msgid "În pagina **Utilizatori**, adăugați persoanele."
+msgstr "On the **Users** tab, add the people."
+
+msgid "![Grupul Modifică limite de credit, cu pagina Utilizatori încadrată](../images/cr01_01_grup.png)"
+msgstr "![The Manage credit limits group, with the Users tab highlighted](../images/cr01_01_grup.png)"
+
+msgid "Grupul Modifică limite de credit, cu pagina Utilizatori încadrată"
+msgstr "The Manage credit limits group, with the Users tab highlighted"
+
+msgid "Grup"
+msgstr "Group"
+
+msgid "Cui îl acordați"
+msgstr "Who to grant it to"
+
+msgid "Ce permite"
+msgstr "What it allows"
+
+msgid "**Modifică limite de credit**"
+msgstr "**Manage credit limits**"
+
+msgid "de regulă contabilului"
+msgstr "usually the accountant"
+
+msgid "modifică limita, zilele de grație și excepția, blochează clientul la credit"
+msgstr "changes the limit, the clemency days and the exception, puts the customer on credit hold"
+
+msgid "**Poate aproba comenzi de vânzare peste limita de credit**"
+msgstr "**Can approve sale order over credit limit**"
+
+msgid "de regulă managerului de vânzări"
+msgstr "usually the sales manager"
+
+msgid "confirmă comenzile blocate"
+msgstr "confirms the blocked orders"
+
+msgid "**Atenție:** primul drept nu permite confirmarea unei comenzi blocate. Dacă aceeași persoană aprobă comenzi, acordați ambele drepturi."
+msgstr "**Warning:** the first right does not allow you to confirm a blocked order. If the same person approves orders, grant both rights."
+
+msgid "**Atenție:** pentru un aprobator, Odoo nu verifică limita și restanțele. Verifică numai blocarea la credit. Acordați dreptul doar persoanelor care decid asupra creditului."
+msgstr "**Warning:** for an approver, Odoo does not check the limit and the overdue invoices. It checks only the credit hold. Grant the right only to people who decide about credit."
+
+msgid "2. Configurați echipa de vânzări"
+msgstr "2\\. Configure the sales team"
+
+msgid "Deschideți **Vânzări → Configurare → Echipe de vânzări** și echipa."
+msgstr "Open **Sales → Configuration → Sales Teams** and the team."
+
+msgid "Selectați **Lider de echipă**. Liderul primește cererile de aprobare."
+msgstr "Select the **Team Leader**. The leader receives the approval requests."
+
+msgid "Pentru o echipă fără risc de credit, de exemplu cu plată la livrare, bifați **Ignoră limita de credit**."
+msgstr "For a team without credit risk, for example with cash on delivery, select **Ignore credit limits**."
+
+msgid "![Echipa de vânzări, cu Lider de echipă și Ignoră limita de credit încadrate](../images/cr01_02_echipa.png)"
+msgstr "![The sales team, with Team Leader and Ignore credit limits highlighted](../images/cr01_02_echipa.png)"
+
+msgid "Echipa de vânzări, cu Lider de echipă și Ignoră limita de credit încadrate"
+msgstr "The sales team, with Team Leader and Ignore credit limits highlighted"
+
+msgid "Liderul are nevoie de dreptul de aprobare. Fără lider, cererea rămâne la cel care o trimite."
+msgstr "The leader needs the approval right. Without a leader, the request stays with the person who sends it."
+
+msgid "3. Setați limita și excepțiile pe client"
+msgstr "3\\. Set the limit and the exceptions on the customer"
+
+msgid "Limita se pune pe **firma** clientului, nu pe o adresă de livrare sau pe o persoană de contact."
+msgstr "The limit is set on the customer **company**, not on a delivery address or a contact person."
+
+msgid "Deschideți fișa firmei, pagina **Vânzări & Achiziții**, secțiunea **Informație fiscală**."
+msgstr "Open the company form, **Sales & Purchase** tab, **Fiscal Information** section."
+
+msgid "Completați **Limită de credit**, cu TVA. Opțional, completați **Motivul modificării limitei**."
+msgstr "Fill in **Credit Limit**, VAT included. Optionally, fill in **Reason for the Limit Change**."
+
+msgid "Completați **Zile de grație**: numărul de zile după scadență în care suma nu este restantă."
+msgstr "Fill in **Clemency Days**: the number of days after the due date during which the amount is not overdue."
+
+msgid "Bifați **Permite vânzare peste credit?** numai pentru o excepție de la limită și restanțe."
+msgstr "Select **Allow Over Credit?** only for an exception from the limit and the overdue invoices."
+
+msgid "![Fișa clientului, cu limita de credit, zilele de grație și bifa încadrate](../images/cr01_04_client.png)"
+msgstr "![The customer form, with the credit limit, the clemency days and the checkbox highlighted](../images/cr01_04_client.png)"
+
+msgid "Fișa clientului, cu limita de credit, zilele de grație și bifa încadrate"
+msgstr "The customer form, with the credit limit, the clemency days and the checkbox highlighted"
+
+msgid "**Exemplu:** o factură are scadența pe 31 octombrie. Cu 10 zile de grație, ea este restantă din 11 noiembrie."
+msgstr "**Example:** an invoice is due on October 31. With 10 clemency days, it is overdue from November 11."
+
+msgid "4. Schimbați limita sau blocați clientul"
+msgstr "4\\. Change the limit or put the customer on hold"
+
+msgid "Deschideți pagina **Control credit** a firmei."
+msgstr "Open the **Credit Control** tab of the company."
+
+msgid "Pentru o limită nouă, apăsați **Schimbă limita de credit** și completați motivul."
+msgstr "For a new limit, click **Change the Credit Limit** and fill in the reason."
+
+msgid "Pentru a opri vânzarea, apăsați **Blochează la credit** și completați motivul."
+msgstr "To stop sales, click **Put on Credit Hold** and fill in the reason."
+
+msgid "![Pagina Control credit, cu butoanele de blocare și de schimbare a limitei și istoricul](../images/cr01_03_control.png)"
+msgstr "![The Credit Control tab, with the hold and limit change buttons and the history](../images/cr01_03_control.png)"
+
+msgid "Pagina Control credit, cu butoanele de blocare și de schimbare a limitei și istoricul"
+msgstr "The Credit Control tab, with the hold and limit change buttons and the history"
+
+msgid "Odoo păstrează aici istoricul limitei. Istoricul general este la **Vânzări → Configurare → Istoric limită de credit**."
+msgstr "Odoo keeps the limit history here. The general history is at **Sales → Configuration → Credit Limit History**."
+
+msgid "Blocarea oprește confirmarea indiferent de limită și se aplică **și aprobatorilor**. Trec doar comenzile cu excepția aprobată pe comandă sau plătite integral."
+msgstr "The hold stops confirmation regardless of the limit and applies to **approvers too**. Only orders with the exception approved on the order or paid in full pass."
+

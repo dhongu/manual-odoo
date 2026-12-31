@@ -1,0 +1,421 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Generare raport Intrastat"
+msgstr "Generate the Intrastat report"
+
+msgid "Declarația Intrastat raportează mișcările de bunuri între România și celelalte state din Uniunea Europeană. O depun lunar la Institutul Național de Statistică (INS) firmele care depășesc pragul anual, până pe 15 ale lunii următoare."
+msgstr "The Intrastat declaration reports the movements of goods between Romania and the other European Union states. The companies that exceed the annual threshold submit it monthly to the National Institute of Statistics (INS), by the 15th of the following month."
+
+msgid "Odoo construiește declarația din facturile intracomunitare confirmate și produce fișierul XML. Fișierul îl încărcați dumneavoastră în aplicația INS. Funcțiile INS apar numai dacă sunt instalate și numai pentru o firmă din România. Intrastat nu face note contabile."
+msgstr "Odoo builds the declaration from the confirmed intra-Community invoices and creates the XML file. You upload the file in the INS application. The INS functions appear only if they are installed and only for a company in Romania. Intrastat does not create journal entries."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Firma are completat codul de TVA. Fără el, Odoo refuză exportul."
+msgstr "The company has the VAT number filled in. Without it, Odoo refuses the export."
+
+msgid "Utilizatorul care exportă are un număr de telefon pe contactul său."
+msgstr "The user who does the export has a phone number on their contact."
+
+msgid "Partenerii intracomunitari au țara și codul de TVA completate."
+msgstr "The intra-Community partners have the country and the VAT number filled in."
+
+msgid "În **Contabilitate → Configurare → Setări**, la **Intrastat**, sunt completate **Codul implicit de tranzacție a facturii** și cel **a rambursării**. Alegeți coduri din două cifre, de exemplu 11 la facturi. Completați-le înainte de facturare: facturile deja create nu le preiau."
+msgstr "In **Accounting → Configuration → Settings**, at **Intrastat**, the **Default invoice transaction code** and the **Default refund transaction code** are filled in. Select two-digit codes, for example 11 for invoices. Fill them in before invoicing: the invoices that already exist do not take them."
+
+msgid "Tot în **Setări**, la **Intrastat — Praguri INS România**, ambele praguri sunt **0** sau au valoarea dorită. După o actualizare, verificați-le: o valoare veche, de exemplu 900.000 lei la sosiri, trebuie înlocuită cu **0**."
+msgstr "Also in **Settings**, at **Intrastat — INS Romania Thresholds**, both thresholds are **0** or have the value that you want. After an update, check them: an old value, for example 900,000 lei for arrivals, must be replaced with **0**."
+
+msgid "Știți dacă firma depune declarația standard sau pe cea extinsă. În 2026, declarația extinsă se cere de la 20.000.000 lei pe an la expedieri și de la 10.000.000 lei pe an la sosiri. Contează valoarea din 2025 sau din 2026. Pentru 2027, verificați pragul pe intrastat.ro."
+msgstr "You know if the company submits the standard declaration or the extended declaration. In 2026, the extended declaration is required from 20,000,000 lei per year for dispatches and from 10,000,000 lei per year for arrivals. The value in 2025 or in 2026 counts. For 2027, check the threshold on intrastat.ro."
+
+msgid "1. Pregătiți produsele"
+msgstr "1\\. Prepare the products"
+
+msgid "Deschideți produsul și pagina **Contabilitate**, secțiunea **Intrastat**."
+msgstr "Open the product and the **Accounting** tab, the **Intrastat** section."
+
+msgid "Completați **Cod Marfă** ① (codul NC8)."
+msgstr "Fill in **Commodity Code** ① (the NC8 code)."
+
+msgid "Completați **Masă** ② (netă, în kg, fără ambalaj). Câmpul apare numai după alegerea codului."
+msgstr "Fill in **Weight** ② (net, in kg, without packaging). The field appears only after you select the code."
+
+msgid "Completați **Țara de Origine** ③."
+msgstr "Fill in **Country of Origin** ③."
+
+msgid "![Secțiunea Intrastat de pe produs](images/ist_01_produs.png)"
+msgstr "![The Intrastat section on the product](images/ist_01_produs.png)"
+
+msgid "Secțiunea Intrastat de pe produs"
+msgstr "The Intrastat section on the product"
+
+msgid "Codurile se găsesc în **Contabilitate → Configurare → Facturare → Cod Intrastat**."
+msgstr "You find the codes in **Accounting → Configuration → Invoicing → Intrastat Code**."
+
+msgid "Completați produsul **înainte** de facturare. Linia facturii preia țara de origine când este creată."
+msgstr "Fill in the product **before** invoicing. The invoice line takes the country of origin when it is created."
+
+msgid "2. Completați livrarea și transportul pe factură"
+msgstr "2\\. Fill in the delivery and the transport on the invoice"
+
+msgid "Pe factură, deschideți **Alte informații**."
+msgstr "On the invoice, open **Other Info**."
+
+msgid "Completați **Incoterm** ① și **Mod Transport Intrastat** ②, înainte de confirmare."
+msgstr "Fill in **Incoterm** ① and **Intrastat Transport Mode** ② before you confirm."
+
+msgid "![Câmpurile Incoterm și Mod Transport Intrastat pe factură](images/ist_02_factura.png)"
+msgstr "![The Incoterm and Intrastat Transport Mode fields on the invoice](images/ist_02_factura.png)"
+
+msgid "Câmpurile Incoterm și Mod Transport Intrastat pe factură"
+msgstr "The Incoterm and Intrastat Transport Mode fields on the invoice"
+
+msgid "**Atenție:** modul de transport nu are o valoare implicită în setări, deci îl completați pe fiecare factură. Dacă lipsește, fișierul XML primește codul **5** (trimiteri poștale), fără avertizare la export."
+msgstr "**Warning:** the transport mode has no default value in the settings, so you fill it in on each invoice. If it is missing, the XML file receives code **5** (postal consignments), without a warning at export."
+
+msgid "Dacă factura nu are Incoterm, exportul folosește **Incoterm implicit** din setări, dacă este completat."
+msgstr "If the invoice has no Incoterm, the export uses **Default Incoterm** from the settings, if it is filled in."
+
+msgid "3. Declarația extinsă: completați costul de transport"
+msgstr "3\\. The extended declaration: fill in the transport cost"
+
+msgid "Dacă firma depune declarația standard, treceți la pasul 4."
+msgstr "If the company submits the standard declaration, go to step 4."
+
+msgid "Declarația extinsă cuprinde și valoarea statistică, adică valoarea bunurilor la frontiera României. Setarea se face o singură dată:"
+msgstr "The extended declaration also contains the statistical value, which is the value of the goods at the border of Romania. You make this setting only once:"
+
+msgid "Deschideți **Setări → Contabilitate → Intrastat — Praguri INS România**."
+msgstr "Open **Settings → Accounting → Intrastat — INS Romania Thresholds**."
+
+msgid "Bifați **Declarație extinsă la expedieri** ①, **Declarație extinsă la sosiri** ② sau pe ambele, după caz."
+msgstr "Select **Extended Declaration for Dispatches** ①, **Extended Declaration for Arrivals** ② or both, as applicable."
+
+msgid "![Bifele declarației extinse din setări](images/ist_08_setari.png)"
+msgstr "![The checkboxes for the extended declaration in the settings](images/ist_08_setari.png)"
+
+msgid "Bifele declarației extinse din setări"
+msgstr "The checkboxes for the extended declaration in the settings"
+
+msgid "Apoi, pe fiecare factură din fluxul bifat:"
+msgstr "Then, on each invoice in the selected flow:"
+
+msgid "În **Alte informații**, verificați **Incoterm** ①."
+msgstr "In **Other Info**, check **Incoterm** ①."
+
+msgid "Completați **Transport și asigurare Intrastat** ② cu o sumă pozitivă, în lei. O puteți completa și după confirmare."
+msgstr "Fill in **Intrastat Transport and Insurance** ② with a positive amount, in lei. You can also fill it in after you confirm."
+
+msgid "![Costul de transport pe o factură cu termenul DAP](images/ist_07_cost.png)"
+msgstr "![The transport cost on an invoice with the DAP term](images/ist_07_cost.png)"
+
+msgid "Costul de transport pe o factură cu termenul DAP"
+msgstr "The transport cost on an invoice with the DAP term"
+
+msgid "Incoterm arată ce cost scrieți și ce face Odoo cu el:"
+msgstr "The Incoterm shows which cost you enter and what Odoo does with it:"
+
+msgid "Incoterm"
+msgstr "Incoterm"
+
+msgid "Expedieri"
+msgstr "Dispatches"
+
+msgid "Sosiri"
+msgstr "Arrivals"
+
+msgid "EXW, FCA, FAS"
+msgstr "EXW, FCA, FAS"
+
+msgid "adaugă costul până la frontiera României"
+msgstr "adds the cost up to the border of Romania"
+
+msgid "FOB"
+msgstr "FOB"
+
+msgid "nu cere cost"
+msgstr "does not require a cost"
+
+msgid "CFR, CIF"
+msgstr "CFR, CIF"
+
+msgid "scade costul de după frontiera României"
+msgstr "subtracts the cost after the border of Romania"
+
+msgid "CPT, CIP, DPU, DAP, DDP"
+msgstr "CPT, CIP, DPU, DAP, DDP"
+
+msgid "scade costul de pe teritoriul României"
+msgstr "subtracts the cost on the territory of Romania"
+
+msgid "De exemplu, la o expediere DAP de 4.000 lei, cu un cost de 100 lei, valoarea statistică este 3.900 lei. Odoo împarte costul pe liniile facturii, proporțional cu valoarea lor. Dacă factura are bunuri cu coduri NC8 diferite, verificați împărțirea pe fiecare cod."
+msgstr "For example, for a DAP dispatch of 4,000 lei, with a cost of 100 lei, the statistical value is 3,900 lei. Odoo splits the cost over the invoice lines, in proportion to their value. If the invoice has goods with different NC8 codes, check the split for each code."
+
+msgid "**Atenție:** exemplul presupune că transportul este inclus în prețul bunurilor. Dacă transportul este pe o linie separată, Odoo nu îl adaugă la valoarea bunurilor, dar INS îl cere în valoarea facturată. Corectați valorile în aplicația INS. Regula este valabilă și la declarația standard."
+msgstr "**Warning:** the example assumes that the transport is included in the price of the goods. If the transport is on a separate line, Odoo does not add it to the value of the goods, but INS requires it in the invoiced value. Correct the values in the INS application. The rule also applies to the standard declaration."
+
+msgid "4. Deschideți raportul"
+msgstr "4\\. Open the report"
+
+msgid "Mergeți la **Contabilitate → Raportare → Taxe și fiscalitate → Intrastat**."
+msgstr "Go to **Accounting → Reporting → Taxes & Fiscal → Intrastat**."
+
+msgid "Alegeți luna raportată ①."
+msgstr "Select the reported month ①."
+
+msgid "Filtrul ② conține direcția, partenerii și modul de afișare."
+msgstr "Filter ② contains the direction, the partners and the display mode."
+
+msgid "La **Raport** ③ rămâne **Intrastat (Bunuri)**."
+msgstr "In **Report** ③, keep **Intrastat (Goods)**."
+
+msgid "![Luna, filtrul de direcție și tipul raportului](images/ist_03_raport.png)"
+msgstr "![The month, the direction filter and the report type](images/ist_03_raport.png)"
+
+msgid "Luna, filtrul de direcție și tipul raportului"
+msgstr "The month, the direction filter and the report type"
+
+msgid "INS cere luna în care bunurile au trecut frontiera, iar Odoo alege facturile după data contabilă. Verificați facturile de la începutul și de la sfârșitul lunii. Dacă luna diferă, corectați declarația în aplicația INS."
+msgstr "INS requires the month when the goods crossed the border, but Odoo selects the invoices by the accounting date. Check the invoices from the start and from the end of the month. If the month is different, correct the declaration in the INS application."
+
+msgid "Opțiunea **Mod extins** schimbă numai coloanele afișate. Ea nu activează declarația extinsă."
+msgstr "The **Extended Mode** option changes only the displayed columns. It does not activate the extended declaration."
+
+msgid "Deasupra tabelului, Odoo afișează avertizări pentru datele lipsă, de exemplu codurile de tranzacție sau de marfă. Unele avertizări sunt în engleză. Liniile fără produs nu pot fi raportate."
+msgstr "Above the table, Odoo shows warnings for missing data, for example the transaction codes or the commodity codes. Lines without a product cannot be reported."
+
+msgid "5. Verificați pragul"
+msgstr "5\\. Check the threshold"
+
+msgid "Apăsați rotița de lângă titlu și alegeți **Intrastat Threshold**."
+msgstr "Click the gear icon next to the title and select **Intrastat Threshold**."
+
+msgid "Fereastra arată, pe expedieri și pe sosiri, volumul anului, pragul, procentul și starea."
+msgstr "The window shows, for dispatches and for arrivals, the volume of the year, the threshold, the percentage and the state."
+
+msgid "![Fereastra cu pragurile anuale](images/ist_04_prag.png)"
+msgstr "![The window with the annual thresholds](images/ist_04_prag.png)"
+
+msgid "Fereastra cu pragurile anuale"
+msgstr "The window with the annual thresholds"
+
+msgid "Pragul INS este același la expedieri și la sosiri: 1.000.000 lei pentru 2026 și 2.000.000 lei pentru 2027. Odoo îl aplică pe cel al anului verificat, dacă pragurile din setări sunt **0**. Completați o valoare numai dacă vreți alt prag."
+msgstr "The INS threshold is the same for dispatches and for arrivals: 1,000,000 lei for 2026 and 2,000,000 lei for 2027. Odoo applies the threshold of the checked year, if the thresholds in the settings are **0**. Enter a value only if you want a different threshold."
+
+msgid "Dacă un flux depășește pragul, îl declarați din acea lună până la sfârșitul anului următor. La prima depășire, completați întâi chestionarul pentru furnizorii de date de pe intrastat.ro și trimiteți-l la INS. Volumul nu include produsele fără cod NC8, deci completați întâi codurile."
+msgstr "If a flow exceeds the threshold, you declare it from that month until the end of the following year. When you exceed the threshold for the first time, first fill in the questionnaire for data providers on intrastat.ro and send it to INS. The volume does not include the products without an NC8 code, so fill in the codes first."
+
+msgid "Dacă un flux a depășit 1.000.000 lei în 2026, îl declarați și în 2027, din ianuarie. Bifați **Declarat Intrastat obligatoriu** în setări. Bifa se aplică la ambele fluxuri și oprește avertizările de prag. Verificați lunar volumul fluxului pe care nu îl declarați."
+msgstr "If a flow exceeded 1,000,000 lei in 2026, you also declare it in 2027, from January. Select **Mandatory Intrastat Registrant** in the settings. The checkbox applies to both flows and stops the threshold warnings. Each month, check the volume of the flow that you do not declare."
+
+msgid "În fiecare ianuarie, verificați pe intrastat.ro pragurile și versiunea nomenclatorului NC8 și actualizați setările."
+msgstr "Each January, check the thresholds and the version of the NC8 nomenclature on intrastat.ro and update the settings."
+
+msgid "6. Verificați erorile"
+msgstr "6\\. Check the errors"
+
+msgid "În filtrul modului și partenerilor, bifați o singură direcție, **Expediere** sau **Sosire**."
+msgstr "In the mode and partner filter, select only one direction, **Dispatch** or **Arrival**."
+
+msgid "Apăsați **Verificare INS**. Repetați pentru cealaltă direcție."
+msgstr "Click **INS Validation**. Repeat for the other direction."
+
+msgid "Odoo listează liniile cu date lipsă, de exemplu codul NC8, modul de transport sau termenii de livrare. La declarația extinsă, listează și facturile fără cost de transport. Verificarea este locală și nu trimite nimic la INS."
+msgstr "Odoo lists the lines with missing data, for example the NC8 code, the transport mode or the delivery terms. For the extended declaration, it also lists the invoices without a transport cost. The check is local and does not send anything to INS."
+
+msgid "Coloana **Probleme** ① arată ce lipsește."
+msgstr "The **Issues** column ① shows what is missing."
+
+msgid "![Lista erorilor, cu o linie fără cod NC8](images/ist_05_verificare.png)"
+msgstr "![The list of errors, with a line without an NC8 code](images/ist_05_verificare.png)"
+
+msgid "Lista erorilor, cu o linie fără cod NC8"
+msgstr "The list of errors, with a line without an NC8 code"
+
+msgid "Corectați datele și verificați din nou, până când apare mesajul **Nicio eroare**."
+msgstr "Correct the data and check again, until the message **No errors** appears."
+
+msgid "Verificați și coloana **Țara de origine** din raport. Valoarea **QV** arată o linie creată înainte de completarea produsului. Cereți sprijinul consultantului."
+msgstr "Also check the **Country of Origin** column in the report. The value **QV** shows a line created before the product was filled in. Ask the consultant for help."
+
+msgid "7. Generați fișierul XML"
+msgstr "7\\. Generate the XML file"
+
+msgid "INS cere câte un fișier pentru fiecare direcție. Fără o direcție aleasă, Odoo refuză exportul."
+msgstr "INS requires one file for each direction. If no direction is selected, Odoo refuses the export."
+
+msgid "În filtrul modului și partenerilor ①, bifați **Expediere** sau **Sosire**."
+msgstr "In the mode and partner filter ①, select **Dispatch** or **Arrival**."
+
+msgid "Apăsați **XML** ②. Fișierul se descarcă pe calculator."
+msgstr "Click **XML** ②. The file is downloaded to the computer."
+
+msgid "![Direcția Expediere aleasă și butonul XML](images/ist_06_xml.png)"
+msgstr "![The Dispatch direction selected and the XML button](images/ist_06_xml.png)"
+
+msgid "Direcția Expediere aleasă și butonul XML"
+msgstr "The Dispatch direction selected and the XML button"
+
+msgid "**Atenție:** exportul nu verifică toate datele lipsă. De exemplu, o linie fără cod NC8 ajunge în fișier. Faceți întâi pasul 6."
+msgstr "**Warning:** the export does not check all the missing data. For example, a line without an NC8 code gets into the file. Do step 6 first."
+
+msgid "8. Depuneți declarația"
+msgstr "8\\. Submit the declaration"
+
+msgid "Repetați exportul pentru cealaltă direcție, dacă o declarați."
+msgstr "Repeat the export for the other direction, if you declare it."
+
+msgid "Încărcați fiecare fișier în aplicația INS, în termen."
+msgstr "Upload each file in the INS application, by the deadline."
+
+msgid "Pentru lipsă, întârziere sau date greșite, amenda este între 7.500 și 15.000 lei."
+msgstr "For missing, late or incorrect data, the fine is between 7,500 and 15,000 lei."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Mesajul **Alegeți întâi direcția**."
+msgstr "The message **Select the direction first**."
+
+msgid "Bifați **Sosire** sau **Expediere**."
+msgstr "Select **Arrival** or **Dispatch**."
+
+msgid "Ați bifat și **Sosire**, și **Expediere**."
+msgstr "You selected both **Arrival** and **Dispatch**."
+
+msgid "Exportul este refuzat. Lăsați o singură direcție."
+msgstr "The export is refused. Keep only one direction."
+
+msgid "Perioada are mai mult de o lună."
+msgstr "The period is longer than one month."
+
+msgid "Alegeți o singură lună."
+msgstr "Select a single month."
+
+msgid "Mesajul **Missing contact person phone number**."
+msgstr "The message **Missing contact person phone number**."
+
+msgid "Completați telefonul pe contactul utilizatorului care exportă."
+msgstr "Fill in the phone number on the contact of the user who does the export."
+
+msgid "Mesajul că firma nu are cod de TVA."
+msgstr "The message that the company has no VAT number."
+
+msgid "Completați codul în fișa companiei, apoi exportați din nou."
+msgstr "Fill in the number on the company form, then export again."
+
+msgid "Client persoană fizică, fără cod de TVA."
+msgstr "A customer that is a natural person, without a VAT number."
+
+msgid "La expedieri se exportă ca partener neidentificat (QV). La o firmă, cereți codul de TVA."
+msgstr "For dispatches, it is exported as an unidentified partner (QV). For a company, ask for the VAT number."
+
+msgid "Declarați un flux, dar luna nu are mișcări."
+msgstr "You declare a flow, but the month has no movements."
+
+msgid "Depuneți o declarație nulă în aplicația INS, în același termen."
+msgstr "Submit a nil declaration in the INS application, by the same deadline."
+
+msgid "Ați găsit o greșeală după depunere."
+msgstr "You found a mistake after submission."
+
+msgid "Corectați și retransmiteți declarația ca revizuire."
+msgstr "Correct the declaration and send it again as a revision."
+
+msgid "Mesajul **Declarația extinsă cere valoarea statistică**."
+msgstr "The message **The extended declaration requires the statistical value**."
+
+msgid "Completați costul sau Incoterm pe facturile din listă, apoi exportați din nou."
+msgstr "Fill in the cost or the Incoterm on the invoices in the list, then export again."
+
+msgid "Locul de livrare este foarte aproape de frontieră, la circa 50 km."
+msgstr "The place of delivery is very close to the border, at about 50 km."
+
+msgid "Bifați **Valoare statistică = valoarea facturii** pe factură, în locul costului."
+msgstr "Select **Statistical Value = Invoice Value** on the invoice, instead of the cost."
+
+msgid "Nu știți costul exact de transport."
+msgstr "You do not know the exact transport cost."
+
+msgid "Întrebați INS, la intrastat@insse.ro, dacă acceptă o estimare."
+msgstr "Ask INS, at intrastat@insse.ro, if they accept an estimate."
+
+msgid "Câmpul de cost nu apare pe factură."
+msgstr "The cost field does not appear on the invoice."
+
+msgid "Verificați bifa din setări, **Țara Intrastat** și Incoterm. La unele termene, costul nu este necesar."
+msgstr "Check the checkbox in the settings, **Intrastat Country** and the Incoterm. For some terms, the cost is not necessary."
+
+msgid "**Verificare INS** avertizează că volumul anual atinge pragul declarației extinse."
+msgstr "**INS Validation** warns that the annual volume reaches the threshold of the extended declaration."
+
+msgid "Verificați obligația pe baza volumului anual, apoi bifați declarația extinsă. Avertizarea nu oprește exportul."
+msgstr "Check the obligation based on the annual volume, then select the extended declaration. The warning does not stop the export."
+
+msgid "Retur fizic de bunuri."
+msgstr "A physical return of goods."
+
+msgid "Se declară pe fluxul opus, numai dacă declarați acel flux. Un retur de la client este o sosire. Codul de tranzacție este din grupa 2."
+msgstr "It is declared on the opposite flow, only if you declare that flow. A return from the customer is an arrival. The transaction code is from group 2."
+
+msgid "Reducere globală acordată ulterior, fără retur."
+msgstr "A global discount granted later, without a return."
+
+msgid "Nu se declară. Odoo pune factura storno pe fluxul opus: scoateți linia în aplicația INS."
+msgstr "It is not declared. Odoo puts the reversal invoice on the opposite flow: remove the line in the INS application."
+
+msgid "Storno pentru o factură greșită."
+msgstr "A reversal of an incorrect invoice."
+
+msgid "Nu este o mișcare nouă de bunuri. Verificați dacă declarația inițială trebuie revizuită."
+msgstr "It is not a new movement of goods. Check if the initial declaration must be revised."
+
+msgid "Bunuri fără factură, de exemplu pentru prelucrare (lohn) sau transferuri proprii."
+msgstr "Goods without an invoice, for example for processing (lohn) or own transfers."
+
+msgid "Odoo nu le include în declarație și nici în volumul pentru prag. Adăugați-le în aplicația INS, la valoarea totală a bunurilor."
+msgstr "Odoo does not include them in the declaration or in the volume for the threshold. Add them in the INS application, at the total value of the goods."
+
+msgid "Aplicația INS refuză versiunile de nomenclator."
+msgstr "The INS application refuses the nomenclature versions."
+
+msgid "Aliniați versiunile din setări cu cele din aplicația INS."
+msgstr "Align the versions in the settings with those in the INS application."
+
+msgid "Vreți să comparați cu D390."
+msgstr "You want to compare with D390."
+
+msgid "Apăsați **Reconciliere D390**, dacă apare. Verificați diferențele înainte de depunere. Avansurile, retururile și facturile din altă lună pot da diferențe normale."
+msgstr "Click **D390 Reconciliation**, if it appears. Check the differences before submission. Advances, returns and invoices from another month can cause normal differences."
+
+msgid "Aveți și servicii intracomunitare."
+msgstr "You also have intra-Community services."
+
+msgid "Nu se declară în Intrastat. Apar în D390, după regulile de TVA."
+msgstr "They are not declared in Intrastat. They appear in D390, according to the VAT rules."
+
+msgid "**Proces:** CB019"
+msgstr "**Process:** CB019"
+

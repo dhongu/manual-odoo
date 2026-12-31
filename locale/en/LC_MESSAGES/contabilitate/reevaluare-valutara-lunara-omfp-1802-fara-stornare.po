@@ -1,0 +1,307 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Reevaluare valutară lunară (OMFP 1802, fără stornare)"
+msgstr "Monthly currency revaluation (OMFP 1802, without reversal)"
+
+msgid "La sfârșitul fiecărei luni, evaluați soldurile în valută la cursul BNR. Odoo calculează diferențele și le înregistrează în conturile 665 (pierderi) și 765 (câștiguri)."
+msgstr "At the end of each month, you value the balances in foreign currency at the rate of the National Bank of Romania (BNR). Odoo calculates the differences and records them on accounts 665 (losses) and 765 (gains)."
+
+msgid "Reevaluarea se face separat pentru fiecare partener, deci fișa lui în lei rămâne la zi. Băncile și casa se reevaluează pe cont."
+msgstr "The revaluation is done separately for each partner, so the partner ledger in lei stays up to date. The banks and the cash are revalued by account."
+
+msgid "Diferențele rămân definitive: Odoo nu le stornează în luna următoare. Ecranul apare numai dacă funcția de reevaluare pentru România este instalată."
+msgstr "The differences stay final: Odoo does not reverse them in the following month. The screen appears only if the revaluation function for Romania is installed."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "În **Contabilitate → Configurare → Setări**, la **Revaluation Provision Accounts**, sunt completate **Loss (665)**, **Gain (765)** și **Journal**. Etichetele apar în engleză. Fără conturi, nota nu poate fi postată."
+msgstr "In **Accounting → Configuration → Settings**, at **Revaluation Provision Accounts**, **Loss (665)**, **Gain (765)** and **Journal** are filled in. Without accounts, the entry cannot be posted."
+
+msgid "La **Revaluation Standard** este selectat **OMFP 1802/2014 (no automatic reversal)**."
+msgstr "In **Revaluation Standard**, **OMFP 1802/2014 (no automatic reversal)** is selected."
+
+msgid "Cursul BNR din ultima zi bancară a lunii este în **Contabilitate → Configurare → Valute**. BNR îl publică în jurul orei 13. Cursul preluat automat are în listă data zilei următoare publicării."
+msgstr "The BNR rate of the last banking day of the month is in **Accounting → Configuration → Currencies**. BNR publishes it at about 13:00. In the list, a rate that is imported automatically has the date of the day after the publication."
+
+msgid "Facturile, plățile și extrasele lunii sunt înregistrate."
+msgstr "The invoices, the payments and the statements of the month are recorded."
+
+msgid "**Atenție:** dacă lipsește cursul din ultima zi bancară, Odoo folosește un curs mai vechi și nu vă avertizează."
+msgstr "**Warning:** if the rate of the last banking day is missing, Odoo uses an older rate and does not warn you."
+
+msgid "În exemplu, reevaluarea este la 30.11.2026. Ziua este sărbătoare legală, deci se folosește cursul din 27.11.2026: 5,10 lei pentru 1 EUR și 4,50 lei pentru 1 USD. Soldurile sunt:"
+msgstr "In the example, the revaluation is on 11/30/2026. The day is a public holiday, so the rates of 11/27/2026 are used: 5.10 lei for 1 EUR and 4.50 lei for 1 USD. The balances are:"
+
+msgid "un furnizor cu 500 USD de plătit, la cursul 4,40;"
+msgstr "a vendor with 500 USD to pay, at the rate 4.40;"
+
+msgid "un client cu 1.000 EUR de încasat, la cursul 5,00;"
+msgstr "a customer with 1,000 EUR to collect, at the rate 5.00;"
+
+msgid "600 EUR în banca în valută, la cursul 5,00."
+msgstr "600 EUR in the foreign currency bank account, at the rate 5.00."
+
+msgid "1. Deschideți lista reevaluărilor"
+msgstr "1\\. Open the list of revaluations"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Reevaluare valutară RO**."
+msgstr "Open **Accounting → Accounting → RO Currency Revaluation**."
+
+msgid "Lista pornește cu filtrul **Postată**. Ștergeți filtrul dacă vreți să vedeți ciornele și reevaluările anulate."
+msgstr "The list opens with the **Posted** filter. Remove the filter if you want to see the drafts and the cancelled revaluations."
+
+msgid "![Lista reevaluărilor, cu butonul Nou(ă) și filtrul Postată](images/rvl_01_lista.png)"
+msgstr "![The list of revaluations, with the New button and the Posted filter](images/rvl_01_lista.png)"
+
+msgid "Lista reevaluărilor, cu butonul Nou(ă) și filtrul Postată"
+msgstr "The list of revaluations, with the New button and the Posted filter"
+
+msgid "2. Creați reevaluarea"
+msgstr "2\\. Create the revaluation"
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "În **Dată**, selectați ultima zi a lunii încheiate."
+msgstr "In **Date**, select the last day of the finished month."
+
+msgid "Verificați **Jurnal**. Odoo îl completează din setări."
+msgstr "Check the **Journal**. Odoo fills it in from the settings."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "Numele se generează din lună și an, de exemplu „Reevaluare valutară 11/2026”."
+msgstr "The name is generated from the month and the year, for example “Currency Revaluation 11/2026”."
+
+msgid "**Atenție:** pentru o companie există o singură reevaluare pe aceeași dată, chiar dacă este anulată. Mesajul este „Există deja o reevaluare pentru această dată și companie.”"
+msgstr "**Warning:** for a company, there is only one revaluation on the same date, even if it is cancelled. The message is “A revaluation already exists for this date and company.”"
+
+msgid "![Reevaluarea nouă, cu data, jurnalul și butonul Calculează](images/rvl_02_reevaluare_noua.png)"
+msgstr "![The new revaluation, with the date, the journal and the Compute button](images/rvl_02_reevaluare_noua.png)"
+
+msgid "Reevaluarea nouă, cu data, jurnalul și butonul Calculează"
+msgstr "The new revaluation, with the date, the journal and the Compute button"
+
+msgid "3. Calculați diferențele"
+msgstr "3\\. Calculate the differences"
+
+msgid "Apăsați **Calculează**."
+msgstr "Click **Compute**."
+
+msgid "Odoo afișează o linie pentru fiecare cont, partener și valută. Băncile și casa apar fără partener. Verificați:"
+msgstr "Odoo shows one line for each account, partner and currency. The banks and the cash appear without a partner. Check:"
+
+msgid "**Sold rezidual (val.)**: suma în valută;"
+msgstr "**Residual Balance (FCY)**: the amount in foreign currency;"
+
+msgid "**Sold contabil RON**: suma în lei din contabilitate;"
+msgstr "**Book Balance (RON)**: the amount in lei from the accounting data;"
+
+msgid "**Curs BNR**: comparați-l cu cursul publicat de BNR în ultima zi bancară a lunii. Dacă diferă, nu postați;"
+msgstr "**BNR Rate**: compare it with the rate that BNR published on the last banking day of the month. If it is different, do not post;"
+
+msgid "**Diferență (Δ)** și **Tip diferență**: **Câștig 765** sau **Pierdere 665**."
+msgstr "**Difference (Δ)** and **Difference Type**: **Gain 765** or **Loss 665**."
+
+msgid "![Liniile calculate, pe partener și valută, cu soldurile, cursul BNR, diferențele și butonul Postează nota](images/rvl_03_linii_calculate.png)"
+msgstr "![The calculated lines, by partner and currency, with the balances, the BNR rate, the differences and the Post Entry button](images/rvl_03_linii_calculate.png)"
+
+msgid "Liniile calculate, pe partener și valută, cu soldurile, cursul BNR, diferențele și butonul Postează nota"
+msgstr "The calculated lines, by partner and currency, with the balances, the BNR rate, the differences and the Post Entry button"
+
+msgid "4. Postați nota contabilă"
+msgstr "4\\. Post the journal entry"
+
+msgid "**Atenție:** **Postează nota** înregistrează direct nota contabilă. Pentru corecție folosiți **Anulează**, nu modificați nota."
+msgstr "**Warning:** **Post Entry** records the journal entry directly. For a correction, use **Cancel**; do not change the entry."
+
+msgid "Apăsați **Postează nota**."
+msgstr "Click **Post Entry**."
+
+msgid "Odoo creează nota în jurnalul de reevaluare, o postează și o deschide. Faceți reevaluarea numai pentru o lună încheiată."
+msgstr "Odoo creates the entry in the revaluation journal, posts it and opens it. Do the revaluation only for a finished month."
+
+msgid "În exemplu, nota este:"
+msgstr "In the example, the entry is:"
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Partener"
+msgstr "Partner"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "665100 Diferențe nefavorabile de curs valutar"
+msgstr "665100 Unfavorable exchange rate differences"
+
+msgid "furnizor"
+msgstr "vendor"
+
+msgid "50 lei"
+msgstr "50 lei"
+
+msgid "401100 Furnizori"
+msgstr "401100 Suppliers"
+
+msgid "411100 Clienți"
+msgstr "411100 Customers"
+
+msgid "client"
+msgstr "customer"
+
+msgid "100 lei"
+msgstr "100 lei"
+
+msgid "765100 Diferențe favorabile de curs valutar"
+msgstr "765100 Favorable exchange rate differences"
+
+msgid "512104 Bancă EUR"
+msgstr "512104 EUR bank account"
+
+msgid "60 lei"
+msgstr "60 lei"
+
+msgid "![Nota contabilă de reevaluare, cu data de 30 noiembrie, conturile, partenerii și totalul de 210 lei](images/rvl_04_nota_contabila.png)"
+msgstr "![The revaluation journal entry dated November 30, with the accounts, the partners and the total of 210 lei](images/rvl_04_nota_contabila.png)"
+
+msgid "Nota contabilă de reevaluare, cu data de 30 noiembrie, conturile, partenerii și totalul de 210 lei"
+msgstr "The revaluation journal entry dated November 30, with the accounts, the partners and the total of 210 lei"
+
+msgid "Reveniți la reevaluare din calea de sus a paginii. Reevaluarea este în starea **Postată**. Butonul **Vezi nota contabilă** deschide din nou nota."
+msgstr "Go back to the revaluation with the path at the top of the page. The revaluation is in the **Posted** state. The **View Accounting Entry** button opens the entry again."
+
+msgid "![Reevaluarea postată, cu butoanele Vezi nota contabilă și Raport audit (PDF) și cu starea Postată](images/rvl_05_postata.png)"
+msgstr "![The posted revaluation, with the View Accounting Entry and Audit Report (PDF) buttons and with the Posted state](images/rvl_05_postata.png)"
+
+msgid "Reevaluarea postată, cu butoanele Vezi nota contabilă și Raport audit (PDF) și cu starea Postată"
+msgstr "The posted revaluation, with the View Accounting Entry and Audit Report (PDF) buttons and with the Posted state"
+
+msgid "5. Generați raportul de audit"
+msgstr "5\\. Generate the audit report"
+
+msgid "Apăsați **Raport audit (PDF)**. Fișierul se descarcă în browser."
+msgstr "Click **Audit Report (PDF)**. The file is downloaded in the browser."
+
+msgid "Raportul conține data, compania, jurnalul, nota și tabelul cu diferențele. Verificați că totalurile coincid cu nota și păstrați raportul la dosarul lunii."
+msgstr "The report contains the date, the company, the journal, the entry and the table with the differences. Check that the totals match the entry and keep the report in the file of the month."
+
+msgid "![Raportul de audit, cu liniile și totalurile 665 și 765](images/rvl_06_raport_audit.png)"
+msgstr "![The audit report, with the lines and the totals 665 and 765](images/rvl_06_raport_audit.png)"
+
+msgid "Raportul de audit, cu liniile și totalurile 665 și 765"
+msgstr "The audit report, with the lines and the totals 665 and 765"
+
+msgid "6. Anulați o reevaluare greșită"
+msgstr "6\\. Cancel an incorrect revaluation"
+
+msgid "Pe reevaluarea postată, apăsați **Anulează**."
+msgstr "On the posted revaluation, click **Cancel**."
+
+msgid "În fereastra de confirmare, apăsați **Ok**."
+msgstr "In the confirmation window, click **Ok**."
+
+msgid "![Confirmarea stornării](images/rvl_07_confirmare_anulare.png)"
+msgstr "![The confirmation of the reversal](images/rvl_07_confirmare_anulare.png)"
+
+msgid "Confirmarea stornării"
+msgstr "The confirmation of the reversal"
+
+msgid "Reevaluarea trece în starea **Anulată**. Odoo creează o notă nouă în același jurnal, cu referința „Stornare: Reevaluare valutară 11/2026”. Nota inițială rămâne neschimbată."
+msgstr "The revaluation moves to the **Cancelled** state. Odoo creates a new entry in the same journal, with the reference “Reversal: Currency Revaluation 11/2026”. The initial entry stays unchanged."
+
+msgid "Nota de stornare folosește aceleași conturi, cu sume negative (stornare în roșu). O găsiți în **Contabilitate → Contabilitate → Note contabile**, după referință."
+msgstr "The reversal entry uses the same accounts, with negative amounts (red reversal). You find it in **Accounting → Accounting → Journal Entries**, by the reference."
+
+msgid "![Reevaluarea anulată](images/rvl_08_anulata.png)"
+msgstr "![The cancelled revaluation](images/rvl_08_anulata.png)"
+
+msgid "Reevaluarea anulată"
+msgstr "The cancelled revaluation"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Trebuie să refaceți reevaluarea pe aceeași dată."
+msgstr "You must redo the revaluation on the same date."
+
+msgid "Anulați-o, ștergeți reevaluarea anulată și creați alta."
+msgstr "Cancel it, delete the cancelled revaluation and create another one."
+
+msgid "Compania aplică IFRS."
+msgstr "The company applies IFRS."
+
+msgid "Folosiți reevaluarea standard din Odoo; ecranul pentru România refuză calculul."
+msgstr "Use the standard revaluation in Odoo; the screen for Romania refuses the calculation."
+
+msgid "Există avansuri în valută (409, 419)."
+msgstr "There are advances in foreign currency (409, 419)."
+
+msgid "Nu se reevaluează (OMFP 1802/2014, pct. 316). Odoo le exclude automat."
+msgstr "They are not revalued (OMFP 1802/2014, point 316). Odoo excludes them automatically."
+
+msgid "Ați încasat sau plătit un sold reevaluat."
+msgstr "You collected or paid a revalued balance."
+
+msgid "Un rest în lei poate rămâne pe partener. Faceți reevaluarea și în luna încasării sau plății: ea închide restul."
+msgstr "A remainder in lei can stay on the partner. Also do the revaluation in the month of the collection or payment: it closes the remainder."
+
+msgid "Există solduri în valută pe 5124, 5314, 408, 413, 418, 451, 453, 4558, 456, 457, 267, 508, 541 sau 542."
+msgstr "There are balances in foreign currency on 5124, 5314, 408, 413, 418, 451, 453, 4558, 456, 457, 267, 508, 541 or 542."
+
+msgid "Odoo le omite, dacă pe cont nu este setată valuta. Setați valuta pe cont, apoi calculați din nou."
+msgstr "Odoo skips them, if the currency is not set on the account. Set the currency on the account, then calculate again."
+
+msgid "Odoo refuză valuta, deoarece contul are și note în lei sau în altă valută."
+msgstr "Odoo refuses the currency, because the account also has entries in lei or in another currency."
+
+msgid "Creați un cont analitic pentru fiecare valută și setați valuta pe el. Mutați acolo soldul în valută, apoi calculați din nou."
+msgstr "Create a sub-account for each currency and set the currency on it. Move the balance in foreign currency there, then calculate again."
+
+msgid "Factura este în lei, dar se plătește la cursul valutei."
+msgstr "The invoice is in lei, but is paid at the rate of the foreign currency."
+
+msgid "Nu intră în acest ecran. Evaluați lunar și înregistrați manual diferența pe 668 sau 768 (OMFP 1802, pct. 325 alin. (3))."
+msgstr "It is not included in this screen. Value it each month and record the difference manually on 668 or 768 (OMFP 1802, point 325 para. (3))."
+
+msgid "Introduceți cursul manual."
+msgstr "You enter the rate manually."
+
+msgid "Puneți data zilei următoare publicării, ca la preluarea automată. Pentru cursul publicat pe 30 aprilie, data este 1 mai."
+msgstr "Enter the date of the day after the publication, as for the automatic import. For the rate published on April 30, the date is May 1."
+
+msgid "Ați schimbat cursul după **Calculează**."
+msgstr "You changed the rate after **Compute**."
+
+msgid "Apăsați din nou **Calculează**, înainte de postare."
+msgstr "Click **Compute** again, before posting."
+
+msgid "**Proces:** CB024"
+msgstr "**Process:** CB024"
+

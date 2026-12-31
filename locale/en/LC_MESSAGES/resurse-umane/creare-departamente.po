@@ -1,0 +1,130 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Creare departamente"
+msgstr "Create departments"
+
+msgid "Departamentele grupează angajații firmei. În fiecare fișă de angajat puteți selecta departamentul din care face parte angajatul."
+msgstr "Departments group the employees of the company. On each employee form, you can select the department of the employee."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de dreptul **Ofițer: Gestionează toți angajații** sau **Administrator** în aplicația **Angajați**."
+msgstr "You need the **Officer: Manage all employees** or **Administrator** access right in the **Employees** app."
+
+msgid "Dacă departamentul are un manager, creați mai întâi fișa de angajat a managerului."
+msgstr "If the department has a manager, first create the employee form of the manager."
+
+msgid "1. Deschideți lista de departamente"
+msgstr "1\\. Open the list of departments"
+
+msgid "Deschideți **Angajați → Departamente**."
+msgstr "Open **Employees → Departments**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Departamentele existente, fiecare cu butonul care arată numărul de angajați](images/dep_lista.png)"
+msgstr "![The existing departments, each with the button that shows the number of employees](images/dep_lista.png)"
+
+msgid "Departamentele existente, fiecare cu butonul care arată numărul de angajați"
+msgstr "The existing departments, each with the button that shows the number of employees"
+
+msgid "2. Completați formularul"
+msgstr "2\\. Fill in the form"
+
+msgid "Completați numele departamentului în primul câmp, de exemplu **Marketing**."
+msgstr "Fill in the name of the department in the first field, for example **Marketing**."
+
+msgid "În câmpul **Manager**, selectați angajatul care conduce departamentul."
+msgstr "In the **Manager** field, select the employee who leads the department."
+
+msgid "Dacă departamentul face parte din alt departament, selectați-l în câmpul **Departament Superior**."
+msgstr "If the department is part of another department, select it in the **Parent Department** field."
+
+msgid "La **Culoare**, selectați o culoare."
+msgstr "In **Color**, select a color."
+
+msgid "Salvați cu pictograma de nor de lângă titlu."
+msgstr "Save with the cloud icon next to the title."
+
+msgid "![Formularul departamentului Marketing, cu manager, departament superior și paleta de culori](images/dep_formular.png)"
+msgstr "![The form of the Marketing department, with manager, parent department and the color palette](images/dep_formular.png)"
+
+msgid "Formularul departamentului Marketing, cu manager, departament superior și paleta de culori"
+msgstr "The form of the Marketing department, with manager, parent department and the color palette"
+
+msgid "După salvare, Odoo afișează schema **Organizarea departamentului** dacă departamentul are un departament superior sau subordonate. Butonul **Angajați** din partea de sus deschide angajații departamentului."
+msgstr "After saving, Odoo shows the **Department Organization** chart if the department has a parent department or subdepartments. The **Employees** button at the top opens the employees of the department."
+
+msgid "![Departamentul salvat, cu schema de organizare și butoanele Angajați și Planuri](images/dep_salvat.png)"
+msgstr "![The saved department, with the organization chart and the Employees and Plans buttons](images/dep_salvat.png)"
+
+msgid "Departamentul salvat, cu schema de organizare și butoanele Angajați și Planuri"
+msgstr "The saved department, with the organization chart and the Employees and Plans buttons"
+
+msgid "Departamentul nou apare în lista de departamente, cu managerul și culoarea lui."
+msgstr "The new department appears in the list of departments, with its manager and color."
+
+msgid "![Lista de departamente, cu departamentul Marketing marcat cu culoarea aleasă](images/dep_lista_finala.png)"
+msgstr "![The list of departments, with the Marketing department marked with the chosen color](images/dep_lista_finala.png)"
+
+msgid "Lista de departamente, cu departamentul Marketing marcat cu culoarea aleasă"
+msgstr "The list of departments, with the Marketing department marked with the chosen color"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce se întâmplă sau ce faceți"
+msgstr "What happens or what to do"
+
+msgid "Schimbați managerul unui departament"
+msgstr "You change the manager of a department"
+
+msgid "Odoo pune noul manager la angajații departamentului care aveau ca manager pe cel vechi."
+msgstr "Odoo sets the new manager on the employees of the department who had the old one as manager."
+
+msgid "Departamentul nu avea manager și adăugați unul"
+msgstr "The department had no manager and you add one"
+
+msgid "Angajații departamentului fără manager primesc noul manager."
+msgstr "The employees of the department without a manager receive the new manager."
+
+msgid "Nu mai folosiți departamentul"
+msgstr "You no longer use the department"
+
+msgid "În listă, apăsați **⋮** pe cardul departamentului, apoi **Arhivează**."
+msgstr "In the list, click **⋮** on the department card, then **Archive**."
+
+msgid "Baza de date are mai multe companii"
+msgstr "The database has several companies"
+
+msgid "Formularul are și câmpul **Companie**."
+msgstr "The form also has the **Company** field."
+
+msgid "Pentru angajații noului departament, vedeți articolul [Creare fișă angajat](creare-fisa-angajat.md)."
+msgstr "For the employees of the new department, see the article [Create an employee form](creare-fisa-angajat.md)."
+
+msgid "Documentația Odoo: [Departamente](https://www.odoo.com/documentation/19.0/ro/applications/hr/employees/departments.html)."
+msgstr "Odoo documentation: [Departments](https://www.odoo.com/documentation/19.0/ro/applications/hr/employees/departments.html)."
+
+msgid "**Proces:** RU001"
+msgstr "**Process:** RU001"
+

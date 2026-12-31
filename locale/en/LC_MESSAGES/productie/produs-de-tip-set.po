@@ -1,0 +1,178 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Produs de tip set"
+msgstr "Kit product"
+
+msgid "Un set (kit) este un produs cu o listă de materiale de tip **Set**. Vindeți setul pe o singură linie, iar Odoo afișează componentele pe livrare. Setul nu se fabrică."
+msgstr "A kit is a product with a bill of materials of type **Kit**. You sell the kit on a single line and Odoo shows the components on the delivery. You do not manufacture the kit."
+
+msgid "Aici găsiți pașii din Producție și controlul seturilor la livrare."
+msgstr "Here you find the steps in Manufacturing and the control of kits at delivery."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicațiile **Producție**, **Inventar** și **Vânzări** sunt instalate."
+msgstr "The **Manufacturing**, **Inventory** and **Sales** apps are installed."
+
+msgid "Componentele există ca produse și au stocul urmărit."
+msgstr "The components exist as products and their stock is tracked."
+
+msgid "1. Creați produsul set"
+msgstr "1\\. Create the kit product"
+
+msgid "Deschideți **Producție → Produse → Produse** și apăsați **Nou(ă)**."
+msgstr "Open **Manufacturing → Products → Products** and click **New**."
+
+msgid "Completați numele și selectați **Tip produs** → **Bunuri**."
+msgstr "Fill in the name and select **Product Type** → **Goods**."
+
+msgid "Completați **Politică de facturare** și **Categorie**."
+msgstr "Fill in **Invoicing Policy** and **Category**."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "2. Creați lista de materiale de tip set"
+msgstr "2\\. Create the kit bill of materials"
+
+msgid "Deschideți **Producție → Produse → Liste de materiale** și apăsați **Nou(ă)**. Puteți apăsa și butonul **Listă de materiale** de pe produs."
+msgstr "Open **Manufacturing → Products → Bills of Materials** and click **New**. You can also click the **Bill of Materials** button on the product."
+
+msgid "La **Produs**, selectați setul."
+msgstr "In **Product**, select the kit."
+
+msgid "La **Tip LdM**, selectați **Set**."
+msgstr "In **BoM Type**, select **Kit**."
+
+msgid "În pagina **Componente**, apăsați **Adăugă o linie** pentru fiecare componentă."
+msgstr "On the **Components** tab, click **Add a line** for each component."
+
+msgid "Completați **Integrant** și **Cantitate** pentru un set."
+msgstr "Fill in **Component** and **Quantity** for one kit."
+
+msgid "Dacă livrarea trebuie să conțină numai seturi complete, bifați **Restricționează livrarea incompletă**. Opțiunea apare numai dacă funcția este instalată la dumneavoastră."
+msgstr "If the delivery must contain only complete kits, select **Restrict Incomplete Delivery**. The option appears only if the feature is installed in your database."
+
+msgid "![Lista de materiale de tip Set, cu produsul, tipul și opțiunea Restricționează livrarea incompletă încadrate](images/set_01_lista_materiale.png)"
+msgstr "![Bill of materials of type Kit, with the product, the type and the Restrict Incomplete Delivery option highlighted](images/set_01_lista_materiale.png)"
+
+msgid "Lista de materiale de tip Set, cu produsul, tipul și opțiunea Restricționează livrarea incompletă încadrate"
+msgstr "Bill of materials of type Kit, with the product, the type and the Restrict Incomplete Delivery option highlighted"
+
+msgid "3. Vindeți setul"
+msgstr "3\\. Sell the kit"
+
+msgid "Creați comanda de vânzare cu setul și apăsați **Confirmă**."
+msgstr "Create the sales order with the kit and click **Confirm**."
+
+msgid "Apăsați butonul **Livrare**."
+msgstr "Click the **Delivery** button."
+
+msgid "![Comanda de vânzare cu o linie pentru set și butonul Livrare](images/set_02_comanda.png)"
+msgstr "![Sales order with one line for the kit and the Delivery button](images/set_02_comanda.png)"
+
+msgid "Comanda de vânzare cu o linie pentru set și butonul Livrare"
+msgstr "Sales order with one line for the kit and the Delivery button"
+
+msgid "Puteți confirma comanda chiar dacă nu aveți stoc pentru toate componentele. Livrarea rezervă doar ce există în stoc."
+msgstr "You can confirm the order even if you do not have stock for all components. The delivery reserves only what is in stock."
+
+msgid "4. Livrați numai seturi complete"
+msgstr "4\\. Deliver only complete kits"
+
+msgid "În exemplu, comanda are 2 seturi, deci 8 picioare. În stoc sunt numai 6."
+msgstr "In the example, the order has 2 kits, so 8 legs. Only 6 are in stock."
+
+msgid "În coloana **Cantitate**, verificați sau introduceți cantitățile pregătite."
+msgstr "In the **Quantity** column, check or enter the prepared quantities."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "![Livrarea cu 6 picioare din 8 și butonul Validează](images/set_03_livrare.png)"
+msgstr "![Delivery with 6 legs out of 8 and the Validate button](images/set_03_livrare.png)"
+
+msgid "Livrarea cu 6 picioare din 8 și butonul Validează"
+msgstr "Delivery with 6 legs out of 8 and the Validate button"
+
+msgid "Dacă restricția este bifată și cantitățile nu respectă proporția din listă, Odoo blochează validarea. Restricția se aplică livrărilor din comenzile de vânzare. Mesajul numește produsul, transferul și setul."
+msgstr "If the restriction is selected and the quantities do not keep the proportion of the list, Odoo blocks the validation. The restriction applies to deliveries from sales orders. The message names the product, the transfer and the kit."
+
+msgid "![Mesajul Operație invalidă pentru un set incomplet](images/set_04_mesaj.png)"
+msgstr "![Invalid Operation message for an incomplete kit](images/set_04_mesaj.png)"
+
+msgid "Mesajul Operație invalidă pentru un set incomplet"
+msgstr "Invalid Operation message for an incomplete kit"
+
+msgid "Apăsați **Închide**."
+msgstr "Click **Close**."
+
+msgid "Completați cantitățile pentru un singur set: 1 blat, 4 picioare și 1 set de montaj."
+msgstr "Fill in the quantities for a single kit: 1 tabletop, 4 legs and 1 assembly set."
+
+msgid "Apăsați **Validează**, apoi **Crearea comenzii restante**."
+msgstr "Click **Validate**, then **Create Backorder**."
+
+msgid "![Fereastra de restanță, cu butonul Crearea comenzii restante încadrat](images/set_05_restanta.png)"
+msgstr "![Backorder window, with the Create Backorder button highlighted](images/set_05_restanta.png)"
+
+msgid "Fereastra de restanță, cu butonul Crearea comenzii restante încadrat"
+msgstr "Backorder window, with the Create Backorder button highlighted"
+
+msgid "Odoo livrează un set complet și păstrează al doilea set pe restanță. Pe comandă, coloana **Livrat** arată 1."
+msgstr "Odoo delivers one complete kit and keeps the second kit on backorder. On the order, the **Delivered** column shows 1."
+
+msgid "![Comanda de vânzare cu 1 în coloana Livrat](images/set_06_livrat.png)"
+msgstr "![Sales order with 1 in the Delivered column](images/set_06_livrat.png)"
+
+msgid "Comanda de vânzare cu 1 în coloana Livrat"
+msgstr "Sales order with 1 in the Delivered column"
+
+msgid "La validare, Odoo generează note contabile pentru componente, nu pentru set. În exemplu, fiecare componentă are o categorie de mărfuri cu evaluare perpetuă, iar nota este 607 = 371, la cost. Dacă o componentă este produs finit sau materie primă, nota este alta. Stabiliți conturile categoriilor cu contabilul. Venitul se înregistrează la facturare, pe set, în contul din categoria setului. Dacă livrați într-o lună și facturați în luna următoare, anunțați contabilul (contul 418)."
+msgstr "At validation, Odoo generates journal entries for the components, not for the kit. In the example, each component has a goods category with perpetual valuation and the entry is 607 = 371, at cost. If a component is a finished product or a raw material, the entry is different. Agree the accounts of the categories with your accountant. The revenue is recorded at invoicing, on the kit, in the account from the category of the kit. If you deliver in one month and invoice in the next month, tell your accountant (account 418)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Folosiți setul ca integrant într-o listă de fabricație."
+msgstr "You use the kit as a component in a manufacturing list."
+
+msgid "Comanda de producție afișează componentele setului, nu setul."
+msgstr "The manufacturing order shows the components of the kit, not the kit."
+
+msgid "Aveți retur de la client pentru un set cu restricție."
+msgstr "You have a customer return for a kit with restriction."
+
+msgid "Odoo nu verifică proporția la retur. Returnați componentele în proporția din listă."
+msgstr "Odoo does not check the proportion on returns. Return the components in the proportion of the list."
+
+msgid "Setul nu are restricție."
+msgstr "The kit has no restriction."
+
+msgid "Odoo validează și o livrare cu componente incomplete."
+msgstr "Odoo also validates a delivery with incomplete components."
+
+msgid "**Proces:** PD015"
+msgstr "**Process:** PD015"
+

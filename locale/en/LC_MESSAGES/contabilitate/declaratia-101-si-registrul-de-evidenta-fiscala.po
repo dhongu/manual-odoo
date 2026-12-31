@@ -1,0 +1,163 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Declarația 101 și registrul de evidență fiscală"
+msgstr "Declaration 101 and the fiscal records register"
+
+msgid "Acest articol completează [Impozitul pe profit: calcul, D101 și registrul de evidență fiscală](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md)."
+msgstr "This article completes [Corporate income tax: calculation, D101 and the fiscal records register](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md)."
+
+msgid "Pentru anul fiscal 2026, D101 se depune și impozitul se plătește până la 25 iunie 2027. Alte termene se aplică la anul fiscal modificat și la dizolvare."
+msgstr "For fiscal year 2026, D101 is submitted and the tax is paid by June 25, 2027. Other deadlines apply to a modified fiscal year and to dissolution."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți un calcul postat, cu perioada **Anual** pentru D101."
+msgstr "You have a posted calculation, with the **Annual** period for D101."
+
+msgid "Firma are CUI, adresă, județ și cod CAEN completate."
+msgstr "The company has the CUI (tax identification number), the address, the county and the CAEN code (activity code) filled in."
+
+msgid "În **Contabilitate → Configurare → Setări**, verificați persoana de contact și **Tip export**."
+msgstr "In **Accounting → Configuration → Settings**, check the contact person and the **Export Type**."
+
+msgid "1. Exportați D101"
+msgstr "1\\. Export D101"
+
+msgid "**Atenție:** Odoo generează fișierul, dar nu îl depune la ANAF."
+msgstr "**Warning:** Odoo generates the file, but does not submit it to ANAF."
+
+msgid "Pe calculul anual postat, apăsați **Export D101 XML** sau **Export D101 XDP**."
+msgstr "On the posted annual calculation, click **Export D101 XML** or **Export D101 XDP**."
+
+msgid "Butoanele se văd în captura din articolul anterior, după postare."
+msgstr "You can see the buttons in the screenshot in the previous article, after posting."
+
+msgid "Odoo atașează fișierul la calcul. Formatul dat de **Export D101 XDP** depinde de **Tip export**: XDP sau PDF."
+msgstr "Odoo attaches the file to the calculation. The format that **Export D101 XDP** gives depends on **Export Type**: XDP or PDF."
+
+msgid "Pentru XML, validați și semnați cu ultima versiune a programului ANAF DUKIntegrator, apoi depuneți pe portalul ANAF."
+msgstr "For XML, validate and sign with the latest version of the ANAF program DUKIntegrator, then submit on the ANAF portal."
+
+msgid "Pentru XDP sau PDF, deschideți fișierul în Adobe Reader, verificați, validați, semnați și depuneți pe portalul ANAF."
+msgstr "For XDP or PDF, open the file in Adobe Reader, check it, validate it, sign it and submit it on the ANAF portal."
+
+msgid "Verificați în formular rezultatul brut, profitul impozabil și impozitul de plată. Completați manual rândurile de detaliu pe care exportul nu le completează."
+msgstr "In the form, check the gross result, the taxable profit and the tax to pay. Fill in manually the detail rows that the export does not fill in."
+
+msgid "2. Generați registrul"
+msgstr "2\\. Generate the register"
+
+msgid "Faceți registrul pentru fiecare perioadă pe care o declarați: trimestrial și anual, după caz."
+msgstr "Create the register for each period that you declare: quarterly and annually, as applicable."
+
+msgid "Deschideți **Contabilitate → Contabilitate → Registru de evidență fiscală** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Accounting → Fiscal Records Register** and click **New**."
+
+msgid "Completați **An fiscal**, **Perioadă de declarare** și **Calcul impozit pe profit**."
+msgstr "Fill in **Fiscal Year**, **Declaration Period** and **Corporate Income Tax Calculation**."
+
+msgid "Apăsați **Generează din calcul**."
+msgstr "Click **Generate from Calculation**."
+
+msgid "![Registrul nou, cu anul, perioada, calculul și butonul Generează din calcul](images/imp_09_registru_nou.png)"
+msgstr "![The new register, with the year, the period, the calculation and the Generate from Calculation button](images/imp_09_registru_nou.png)"
+
+msgid "Registrul nou, cu anul, perioada, calculul și butonul Generează din calcul"
+msgstr "The new register, with the year, the period, the calculation and the Generate from Calculation button"
+
+msgid "3. Verificați și închideți registrul"
+msgstr "3\\. Check and close the register"
+
+msgid "Comparați **Bază impozabilă (registru)** cu baza din calcul."
+msgstr "Compare **Taxable Base (register)** with the base in the calculation."
+
+msgid "Verificați bifa **Reconciliat cu calculul**."
+msgstr "Check the **Reconciled with the Calculation** checkbox."
+
+msgid "Apăsați **Tipărește registrul**."
+msgstr "Click **Print Register**."
+
+msgid "După verificare, apăsați **Închide perioada**."
+msgstr "After you check the register, click **Close Period**."
+
+msgid "![Registrul generat, cu baza impozabilă, bifa de reconciliere și butoanele Tipărește registrul și Închide perioada](images/imp_10_registru_generat.png)"
+msgstr "![The generated register, with the taxable base, the reconciliation checkbox and the Print Register and Close Period buttons](images/imp_10_registru_generat.png)"
+
+msgid "Registrul generat, cu baza impozabilă, bifa de reconciliere și butoanele Tipărește registrul și Închide perioada"
+msgstr "The generated register, with the taxable base, the reconciliation checkbox and the Print Register and Close Period buttons"
+
+msgid "**Atenție:** un registru închis nu se mai modifică și nu se șterge. Pentru o corecție, apăsați **Redeschide**, corectați și închideți din nou."
+msgstr "**Warning:** a closed register can no longer be changed or deleted. For a correction, click **Reopen**, make the correction and close the register again."
+
+msgid "În exemplu, registrul are amenda de 500 lei, impozitul de 2.257 lei și pierderea dedusă de 2.000 lei. Baza este 14.109 lei, ca în calcul."
+msgstr "In the example, the register has the fine of 500 lei, the tax of 2,257 lei and the deducted loss of 2,000 lei. The base is 14,109 lei, the same as in the calculation."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul de export nu apare."
+msgstr "The export button does not appear."
+
+msgid "Verificați că perioada este **Anual** și calculul este postat."
+msgstr "Check that the period is **Annual** and that the calculation is posted."
+
+msgid "Mesaj despre CUI, CAEN sau județ."
+msgstr "A message about the CUI, the CAEN code or the county."
+
+msgid "Completați datele firmei."
+msgstr "Fill in the company data."
+
+msgid "Exportul este refuzat la un an cu pierdere mare."
+msgstr "The export is refused for a year with a large loss."
+
+msgid "Completați declarația manual, în formularul ANAF."
+msgstr "Fill in the declaration manually, in the ANAF form."
+
+msgid "Apare rândul „Diferență față de calculul de impozit”."
+msgstr "The row “Difference from the tax calculation” appears."
+
+msgid "Recalculați și regenerați registrul."
+msgstr "Recalculate and generate the register again."
+
+msgid "Lipsește formularul PDF ANAF."
+msgstr "The ANAF PDF form is missing."
+
+msgid "Alegeți exportul XDP și anunțați administratorul."
+msgstr "Select the XDP export and tell the administrator."
+
+msgid "Sponsorizare peste limită sau limită nefolosită."
+msgstr "Sponsorship over the limit, or unused limit."
+
+msgid "Suma peste limită nu se mai reportează la sponsorizările din 2024 încoace. Limita nefolosită se poate redirecționa până la termenul D101. Verificați și sumele din anii anteriori."
+msgstr "The amount over the limit is no longer carried forward for sponsorships from 2024 onwards. The unused limit can be redirected until the D101 deadline. Also check the amounts from previous years."
+
+msgid "Ați făcut sponsorizări."
+msgstr "You made sponsorships."
+
+msgid "Depuneți și D107, până la același termen."
+msgstr "Also submit D107, by the same deadline."
+
+msgid "**Proces:** CB042"
+msgstr "**Process:** CB042"
+

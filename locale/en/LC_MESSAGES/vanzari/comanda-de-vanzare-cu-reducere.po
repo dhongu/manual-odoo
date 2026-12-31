@@ -1,0 +1,233 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Comandă de vânzare cu reducere"
+msgstr "Sales order with a discount"
+
+msgid "Acest articol descrie cum acordați o reducere într-o ofertă de vânzare. Puteți reduce prețul pe o linie sau pe întreaga comandă."
+msgstr "This article describes how to give a discount on a sales quotation. You can reduce the price on one line or on the whole order."
+
+msgid "Pașii comuni cu o vânzare obișnuită sunt în articolul [Comandă de vânzare - livrare integrală](comanda-de-vanzare-livrare-integrala.md)."
+msgstr "The steps shared with a regular sale are in the article [Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Activați reducerile o singură dată, cu un cont de administrator:"
+msgstr "Activate discounts one time only, with an administrator account:"
+
+msgid "Deschideți **Vânzări → Configurare → Setări**."
+msgstr "Open **Sales → Configuration → Settings**."
+
+msgid "În secțiunea **Prețuri**, bifați **Reduceri** și apăsați **Salvează**."
+msgstr "In the **Pricing** section, select **Discounts** and click **Save**."
+
+msgid "După salvare, liniile ofertei au coloana **Reduc.%**, iar sub linii apare butonul **Reducere**."
+msgstr "After saving, the quotation lines have the **Disc.%** column, and the **Discount** button appears below the lines."
+
+msgid "1. Creați oferta"
+msgstr "1\\. Create the quotation"
+
+msgid "În aplicația **Vânzări**, apăsați **Nou(ă)** și selectați clientul."
+msgstr "In the **Sales** app, click **New** and select the customer."
+
+msgid "Apăsați **Adăugați un produs**, selectați produsul și completați **Cantitate**."
+msgstr "Click **Add a product**, select the product and fill in the **Quantity**."
+
+msgid "În exemplu, 4 scaune la 500 lei dau o valoare fără taxe de 2.000 lei."
+msgstr "In the example, 4 chairs at 500 lei give an untaxed amount of 2,000 lei."
+
+msgid "2. Acordați reducerea pe linie"
+msgstr "2\\. Give the discount on the line"
+
+msgid "Completați procentul în coloana **Reduc.%** a liniei. În exemplu, introduceți 10."
+msgstr "Fill in the percentage in the **Disc.%** column of the line. In the example, enter 10."
+
+msgid "Odoo recalculează suma, taxele și totalul. Valoarea fără taxe scade la 1.800 lei."
+msgstr "Odoo recalculates the amount, the taxes and the total. The untaxed amount drops to 1,800 lei."
+
+msgid "![Oferta cu 10 în coloana Reduc.% și totalurile recalculate, încadrate](images/vz005_01_reducere_linie.png)"
+msgstr "![The quotation with 10 in the Disc.% column and the recalculated totals, highlighted](images/vz005_01_reducere_linie.png)"
+
+msgid "Oferta cu 10 în coloana Reduc.% și totalurile recalculate, încadrate"
+msgstr "The quotation with 10 in the Disc.% column and the recalculated totals, highlighted"
+
+msgid "3. Acordați reducerea pe întreaga comandă"
+msgstr "3\\. Give the discount on the whole order"
+
+msgid "Apăsați butonul **Reducere**, de sub liniile comenzii."
+msgstr "Click the **Discount** button, below the order lines."
+
+msgid "Selectați tipul reducerii și completați valoarea."
+msgstr "Select the discount type and fill in the value."
+
+msgid "Apăsați **Aplică**."
+msgstr "Click **Apply**."
+
+msgid "![Fereastra Reducere, cu Reducere globală selectată și butonul Aplică încadrate](images/vz005_02_asistent.png)"
+msgstr "![The Discount window, with Global Discount selected and the Apply button highlighted](images/vz005_02_asistent.png)"
+
+msgid "Fereastra Reducere, cu Reducere globală selectată și butonul Aplică încadrate"
+msgstr "The Discount window, with Global Discount selected and the Apply button highlighted"
+
+msgid "Tip"
+msgstr "Type"
+
+msgid "Ce face Odoo"
+msgstr "What Odoo does"
+
+msgid "**Pe toate liniile de comandă**"
+msgstr "**On All Order Lines**"
+
+msgid "Scrie procentul în coloana **Reduc.%** a fiecărei linii."
+msgstr "It writes the percentage in the **Disc.%** column of each line."
+
+msgid "**Reducere globală**"
+msgstr "**Global Discount**"
+
+msgid "Adaugă o linie separată cu preț negativ, calculată ca procent."
+msgstr "Adds a separate line with a negative price, calculated as a percentage."
+
+msgid "**Sumă fixă**"
+msgstr "**Fixed Amount**"
+
+msgid "Adaugă o linie separată cu preț negativ, pentru suma introdusă."
+msgstr "It adds a separate line with a negative price, for the entered amount."
+
+#, python-format
+msgid "În exemplu, reducerea globală de 5% se aplică peste reducerea de pe linie. Odoo adaugă linia **Reducere** cu -90 lei."
+msgstr "In the example, the 5% global discount applies on top of the line discount. Odoo adds the **Discount** line with -90 lei."
+
+msgid "![Oferta cu linia Reducere de -90 lei încadrată](images/vz005_03_globala.png)"
+msgstr "![The quotation with the -90 lei Discount line highlighted](images/vz005_03_globala.png)"
+
+msgid "Oferta cu linia Reducere de -90 lei încadrată"
+msgstr "The quotation with the -90 lei Discount line highlighted"
+
+msgid "Valoarea fără taxe devine 1.710 lei, iar totalul devine 2.069,10 lei. Dacă liniile au taxe diferite, Odoo face câte o linie de reducere pentru fiecare taxă."
+msgstr "The untaxed amount becomes 1,710 lei, and the total becomes 2,069.10 lei. If the lines have different taxes, Odoo creates one discount line for each tax."
+
+msgid "**Atenție:** linia de reducere nu se recalculează. Dacă modificați comanda, ștergeți linia de reducere și aplicați reducerea din nou."
+msgstr "**Warning:** the discount line is not recalculated. If you change the order, delete the discount line and apply the discount again."
+
+msgid "4. Confirmați comanda și facturați"
+msgstr "4\\. Confirm the order and invoice"
+
+msgid "Verificați totalul și apăsați **Confirmă**."
+msgstr "Check the total and click **Confirm**."
+
+msgid "**Atenție:** cu o linie de reducere și facturare pe **Cantități livrate**, nu facturați înainte de livrare. Odoo creează atunci o notă de credit doar pentru reducere. Dacă ați creat-o, ștergeți ciorna."
+msgstr "**Warning:** with a discount line and invoicing on **Delivered quantities**, do not invoice before delivery. Odoo then creates a credit note only for the discount. If you created it, delete the draft."
+
+msgid "Validați întâi livrarea."
+msgstr "Validate the delivery first."
+
+msgid "Apoi apăsați **Crează factura**, selectați **Factură normală** și apăsați **Creează ciornă**."
+msgstr "Then click **Create Invoice**, select **Regular invoice** and click **Create Draft**."
+
+msgid "Verificați factura și apăsați **Confirmă**."
+msgstr "Check the invoice and click **Confirm**."
+
+msgid "Factura conține produsele și linia de reducere."
+msgstr "The invoice contains the products and the discount line."
+
+msgid "![Factura de client, cu produsul și linia Reducere](images/vz005_04_factura.png)"
+msgstr "![The customer invoice, with the product and the Discount line](images/vz005_04_factura.png)"
+
+msgid "Factura de client, cu produsul și linia Reducere"
+msgstr "The customer invoice, with the product and the Discount line"
+
+msgid "5. Verificați nota contabilă"
+msgstr "5\\. Check the journal entry"
+
+msgid "Deschideți pagina **Elemente jurnal** din factură."
+msgstr "Open the **Journal Items** tab of the invoice."
+
+msgid "![Pagina Elemente jurnal a facturii cu reducere, cu liniile notei încadrate](images/vz005_05_nota.png)"
+msgstr "![The Journal Items tab of the invoice with discount, with the entry lines highlighted](images/vz005_05_nota.png)"
+
+msgid "Pagina Elemente jurnal a facturii cu reducere, cu liniile notei încadrate"
+msgstr "The Journal Items tab of the invoice with discount, with the entry lines highlighted"
+
+msgid "În exemplu, reducerea globală micșorează venitul în același cont de venit:"
+msgstr "In the example, the global discount reduces the revenue in the same revenue account:"
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "411100 Clienți"
+msgstr "411100 Customers"
+
+msgid "2.069,10"
+msgstr "2,069.10"
+
+msgid "707000 Venituri din vânzarea mărfurilor"
+msgstr "707000 Revenue from sale of goods"
+
+msgid "1.800,00"
+msgstr "1,800.00"
+
+msgid "-90,00"
+msgstr "-90.00"
+
+msgid "442700 TVA colectată"
+msgstr "442700 Output VAT"
+
+msgid "359,10"
+msgstr "359.10"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Coloana **Reduc.%** sau butonul **Reducere** nu apare."
+msgstr "The **Disc.%** column or the **Discount** button does not appear."
+
+msgid "Cereți administratorului să activeze opțiunea **Reduceri**."
+msgstr "Ask the administrator to activate the **Discounts** option."
+
+msgid "Ați aplicat de două ori **Reducere globală** sau **Sumă fixă**."
+msgstr "You applied **Global Discount** or **Fixed Amount** twice."
+
+msgid "Odoo adaugă a doua linie. Ștergeți linia în plus."
+msgstr "Odoo adds a second line. Delete the extra line."
+
+msgid "Aveți o linie de reducere și selectați **Pe toate liniile de comandă**."
+msgstr "You have a discount line and you select **On All Order Lines**."
+
+msgid "Ștergeți întâi linia de reducere, deoarece primește și ea procentul."
+msgstr "Delete the discount line first, because it also receives the percentage."
+
+msgid "Vreți reduceri automate pe client sau pe cantitate."
+msgstr "You want automatic discounts by customer or by quantity."
+
+msgid "Configurați listele de prețuri, după articolul [Configurare liste de preț](configurare-liste-de-pret.md)."
+msgstr "Configure the pricelists, as described in the article [Pricelist configuration](configurare-liste-de-pret.md)."
+
+msgid "**Proces:** VZ005"
+msgstr "**Process:** VZ005"
+

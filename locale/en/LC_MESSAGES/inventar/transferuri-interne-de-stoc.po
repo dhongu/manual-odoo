@@ -1,0 +1,205 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Transferuri interne de stoc"
+msgstr "Internal stock transfers"
+
+msgid "Un transfer intern mută produse dintr-o locație de stoc în alta, în aceeași firmă. Folosiți-l ca Odoo să știe unde se află marfa și să păstreze istoricul mutărilor."
+msgstr "An internal transfer moves products from one stock location to another, within the same company. Use it so that Odoo knows where the goods are and keeps the history of the moves."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "În **Inventar → Configurare → Setări**, opțiunea **Locații de stocare** este selectată."
+msgstr "In **Inventory → Configuration → Settings**, the **Storage Locations** option is selected."
+
+msgid "Cele două locații există. Le găsiți la **Inventar → Configurare → Gestiunea depozitului → Locații**."
+msgstr "The two locations exist. You find them under **Inventory → Configuration → Warehouse Management → Locations**."
+
+msgid "Produsele au stoc în locația sursă."
+msgstr "The products have stock in the source location."
+
+msgid "În exemplu, mutați 10 organizatoare de cabluri și 5 suporturi de monitor de pe **Raft A** pe **Raft B**."
+msgstr "In the example, you move 10 cable organizers and 5 monitor stands from **Rack A** to **Rack B**."
+
+msgid "1. Deschideți transferurile interne"
+msgstr "1\\. Open the internal transfers"
+
+msgid "Deschideți aplicația **Inventar**."
+msgstr "Open the **Inventory** app."
+
+msgid "Deschideți **Operații → Transferuri → Intern**."
+msgstr "Open **Operations → Transfers → Internal**."
+
+msgid "![Meniul Operații al aplicației Inventar, cu opțiunea Intern în grupul Transferuri](images/ti_01_meniu_intern.png)"
+msgstr "![Operations menu of the Inventory app, with the Internal option in the Transfers group](images/ti_01_meniu_intern.png)"
+
+msgid "Meniul Operații al aplicației Inventar, cu opțiunea Intern în grupul Transferuri"
+msgstr "Operations menu of the Inventory app, with the Internal option in the Transfers group"
+
+msgid "Odoo afișează lista **Transferuri interne**."
+msgstr "Odoo shows the **Internal Transfers** list."
+
+msgid "2. Completați transferul"
+msgstr "2\\. Fill in the transfer"
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "În **Locația sursă**, selectați locația din care pleacă marfa."
+msgstr "In **Source Location**, select the location that the goods leave."
+
+msgid "În **Locația destinație**, selectați locația în care ajunge marfa."
+msgstr "In **Destination Location**, select the location that the goods reach."
+
+msgid "În pagina **Operații**, apăsați **Adaugă un produs**."
+msgstr "On the **Operations** tab, click **Add a Product**."
+
+msgid "Selectați produsul și completați cantitatea în coloana **Necesar**."
+msgstr "Select the product and fill in the quantity in the **Demand** column."
+
+msgid "Repetați pentru fiecare produs, apoi salvați."
+msgstr "Repeat for each product, then save."
+
+msgid "![Transfer în starea Ciornă, de pe Raft A pe Raft B, cu două produse disponibile](images/ti_02_transfer_ciorna.png)"
+msgstr "![Transfer in the Draft state, from Rack A to Rack B, with two available products](images/ti_02_transfer_ciorna.png)"
+
+msgid "Transfer în starea Ciornă, de pe Raft A pe Raft B, cu două produse disponibile"
+msgstr "Transfer in the Draft state, from Rack A to Rack B, with two available products"
+
+msgid "Transferul este în starea **Ciornă** și primește un număr, de exemplu WH/INT/00001."
+msgstr "The transfer is in the **Draft** state and gets a number, for example WH/INT/00001."
+
+msgid "3. Marcați transferul"
+msgstr "3\\. Mark the transfer"
+
+msgid "Apăsați **Marchează de efectuat**."
+msgstr "Click **Mark as Todo**."
+
+msgid "Odoo rezervă marfa din locația sursă. Dacă marfa este disponibilă, transferul trece în starea **Pregătit** și afișează coloana **Cantitate**."
+msgstr "Odoo reserves the goods in the source location. If the goods are available, the transfer moves to the **Ready** state and shows the **Quantity** column."
+
+msgid "![Transfer în starea Pregătit, cu butoanele Validează și Tipăriți](images/ti_03_transfer_pregatit.png)"
+msgstr "![Transfer in the Ready state, with the Validate and Print buttons](images/ti_03_transfer_pregatit.png)"
+
+msgid "Transfer în starea Pregătit, cu butoanele Validează și Tipăriți"
+msgstr "Transfer in the Ready state, with the Validate and Print buttons"
+
+msgid "Dacă în locația sursă nu este nimic disponibil, transferul rămâne în starea **În așteptare**. După ce aduceți marfa, apăsați **Rezervă**."
+msgstr "If nothing is available in the source location, the transfer stays in the **Waiting** state. After you bring the goods, click **Reserve**."
+
+msgid "4. Validați transferul"
+msgstr "4\\. Validate the transfer"
+
+msgid "Mutați fizic marfa."
+msgstr "Move the goods physically."
+
+msgid "Verificați coloana **Cantitate**."
+msgstr "Check the **Quantity** column."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "![Transfer în starea Efectuat, cu data efectivă și butonul Retur](images/ti_04_transfer_efectuat.png)"
+msgstr "![Transfer in the Done state, with the effective date and the Return button](images/ti_04_transfer_efectuat.png)"
+
+msgid "Transfer în starea Efectuat, cu data efectivă și butonul Retur"
+msgstr "Transfer in the Done state, with the effective date and the Return button"
+
+msgid "Transferul trece în starea **Efectuat**. Stocul din locația sursă scade, iar stocul din locația destinație crește cu aceeași cantitate."
+msgstr "The transfer moves to the **Done** state. The stock of the source location decreases, and the stock of the destination location increases by the same quantity."
+
+msgid "Un transfer între două locații ale aceleiași gestiuni schimbă numai locul mărfii, nu și valoarea stocului. Dacă firma ține stocul pe gestiuni cu conturi diferite, Odoo poate crea o notă contabilă la validare. La fel se întâmplă la magazinele cu evidență la preț de vânzare. Întrebați contabilul înainte de primul transfer între gestiuni."
+msgstr "A transfer between two locations of the same warehouse changes only the place of the goods, not the stock value. If the company keeps stock by warehouses with different accounts, Odoo can create a journal entry on validation. The same happens at stores that keep records at sales price. Ask the accountant before the first transfer between warehouses."
+
+msgid "Între gestiuni aflate la adrese diferite, marfa circulă cu aviz de însoțire, cu mențiunea „Fără factură”."
+msgstr "Between warehouses at different addresses, goods travel with a delivery notice, with the note “Without invoice”."
+
+msgid "5. Tipăriți documentul"
+msgstr "5\\. Print the document"
+
+msgid "Pe transferul validat, apăsați **Tipăriți**."
+msgstr "On the validated transfer, click **Print**."
+
+msgid "![Documentul tipărit Mișcare internă, cu produsele, cantitățile comandate și cantitățile livrate](images/ti_05_document_tiparit.png)"
+msgstr "![Printed Internal Move document, with the products, ordered quantities and delivered quantities](images/ti_05_document_tiparit.png)"
+
+msgid "Documentul tipărit Mișcare internă, cu produsele, cantitățile comandate și cantitățile livrate"
+msgstr "Printed Internal Move document, with the products, ordered quantities and delivered quantities"
+
+msgid "Documentul standard se numește **Mișcare internă**. El arată produsele și cantitățile, fără prețuri."
+msgstr "The standard document is called **Internal Move**. It shows the products and quantities, without prices."
+
+msgid "Pe un transfer în starea **Pregătit**, butonul **Tipăriți** generează lista de operații pentru cel care ia marfa din raft."
+msgstr "On a transfer in the **Ready** state, the **Print** button generates the operations list for the person who picks the goods from the shelf."
+
+msgid "Dacă firma folosește rapoartele românești de gestiune, butonul **Tipăriți** generează documentul românesc de transfer intern. Acest document are și coloane de preț."
+msgstr "If the company uses the Romanian warehouse reports, the **Print** button generates the Romanian internal transfer document. This document also has price columns."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Nu aveți toată cantitatea"
+msgstr "You do not have the whole quantity"
+
+msgid "Dacă este disponibilă doar o parte din cantitate, transferul apare **Pregătit**, cu butonul **Rezervă**. La validare, Odoo afișează fereastra **Creați o comandă restantă?**."
+msgstr "If only part of the quantity is available, the transfer shows as **Ready**, with the **Reserve** button. On validation, Odoo shows the **Create Backorder?** window."
+
+msgid "Apăsați **Crearea comenzii restante** dacă mutați restul mai târziu."
+msgstr "Click **Create Backorder** if you move the rest later."
+
+msgid "Apăsați **Fără comandă restantă** dacă renunțați la rest."
+msgstr "Click **No Backorder** if you give up the rest."
+
+msgid "Apăsați **Abandonează** dacă vreți să verificați întâi cantitatea."
+msgstr "Click **Discard** if you want to check the quantity first."
+
+msgid "![Fereastra Creați o comandă restantă, cu cele trei butoane](images/ti_06_restanta.png)"
+msgstr "![Create Backorder window, with the three buttons](images/ti_06_restanta.png)"
+
+msgid "Fereastra Creați o comandă restantă, cu cele trei butoane"
+msgstr "Create Backorder window, with the three buttons"
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare mesajul **Alertă de probleme de transfer! Validarea unui transfer de cantitate zero?**"
+msgstr "The message **Transfer trouble alert! Validating a zero quantity transfer?** appears."
+
+msgid "Nicio cantitate nu este rezervată sau completată. Verificați stocul din locația sursă."
+msgstr "No quantity is reserved or filled in. Check the stock of the source location."
+
+msgid "Nu vedeți câmpurile **Locația sursă** și **Locația destinație**."
+msgstr "You do not see the **Source Location** and **Destination Location** fields."
+
+msgid "Selectați opțiunea **Locații de stocare** în setările de inventar."
+msgstr "Select the **Storage Locations** option in the inventory settings."
+
+msgid "Trebuie să mutați marfa înapoi."
+msgstr "You need to move the goods back."
+
+msgid "Pe transferul validat, apăsați **Retur**."
+msgstr "On the validated transfer, click **Return**."
+
+msgid "**Proces:** ST004"
+msgstr "**Process:** ST004"
+

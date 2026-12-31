@@ -1,0 +1,211 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "E-factura clienți: corectare și trimitere automată"
+msgstr "Customer E-Factura: correction and automatic sending"
+
+msgid "Aici corectați o factură respinsă și aflați ce trimite Odoo singur. Trimiterea obișnuită este în [E-factura clienți](e-factura-clienti.md)."
+msgstr "Here you correct a refused invoice and find out what Odoo sends automatically. For the usual sending, see [Customer E-Factura](e-factura-clienti.md)."
+
+msgid "1. Corectați o factură respinsă"
+msgstr "1\\. Correct a refused invoice"
+
+msgid "Deschideți factura cu starea **Respins**."
+msgstr "Open the invoice with the **Refused** state."
+
+msgid "Citiți motivul în istoricul facturii."
+msgstr "Read the reason in the history of the invoice."
+
+msgid "Dacă clientul a primit deja factura, vorbiți cu contabilul înainte de corectare."
+msgstr "If the customer already received the invoice, speak with the accountant before you correct it."
+
+msgid "![Factură respinsă, cu butonul Retrimite în SPV și motivul respingerii în istoric](images/efc_06_respinsa.png)"
+msgstr "![A refused invoice, with the Retrimite în SPV button and the reason for the refusal in the history](images/efc_06_respinsa.png)"
+
+msgid "Factură respinsă, cu butonul Retrimite în SPV și motivul respingerii în istoric"
+msgstr "A refused invoice, with the Retrimite în SPV button and the reason for the refusal in the history"
+
+msgid "Dacă greșeala este în datele clientului:"
+msgstr "If the mistake is in the customer data:"
+
+msgid "Corectați fișa clientului."
+msgstr "Correct the customer form."
+
+msgid "Reveniți pe factură, apăsați **Trimite** și trimiteți-o din nou în SPV."
+msgstr "Go back to the invoice, click **Send** and send it to SPV again."
+
+msgid "Dacă greșeala este pe factură:"
+msgstr "If the mistake is on the invoice:"
+
+msgid "Apăsați **Resetare la Ciornă** și corectați factura."
+msgstr "Click **Reset to Draft** and correct the invoice."
+
+msgid "Confirmați factura și trimiteți-o din nou."
+msgstr "Confirm the invoice and send it again."
+
+msgid "Nu ștergeți atașamentele, deoarece la respingere Odoo desprinde singur fișierele vechi și generează altele."
+msgstr "Do not delete the attachments, because after a refusal Odoo detaches the old files and generates new ones automatically."
+
+msgid "Dacă firma folosește retrimiterea din factură, apăsați **Retrimite în SPV**. Butonul trimite numai în SPV."
+msgstr "If your company uses the resending from the invoice, click **Retrimite în SPV** (send to SPV again). The button sends only to SPV."
+
+msgid "2. Deblocați o factură neindexată"
+msgstr "2\\. Unblock an invoice that is not indexed"
+
+msgid "Starea **Neindexat** apare când ANAF nu a răspuns cu un index. Odoo caută factura în SPV la sincronizarea următoare."
+msgstr "The **Not indexed** state appears when ANAF did not respond with an index. Odoo looks for the invoice in SPV at the next synchronization."
+
+msgid "După mai mult de 3 zile, Odoo marchează factura **Respins** și cere să o duplicați."
+msgstr "After more than 3 days, Odoo marks the invoice as **Refused** and asks you to duplicate it."
+
+msgid "**Atenție:** nu duplicați factura imediat, deoarece rămân două facturi confirmate pentru aceeași vânzare."
+msgstr "**Warning:** do not duplicate the invoice immediately, because two confirmed invoices stay for the same sale."
+
+msgid "Căutați factura în SPV."
+msgstr "Look for the invoice in SPV."
+
+msgid "Dacă factura există în SPV, nu o retrimiteți și anunțați contabilul."
+msgstr "If the invoice exists in SPV, do not send it again and tell the accountant."
+
+msgid "Dacă factura nu există în SPV, retrimiteți aceeași factură."
+msgstr "If the invoice does not exist in SPV, send the same invoice again."
+
+msgid "Dacă ați duplicat-o deja, anunțați contabilul."
+msgstr "If you already duplicated it, tell the accountant."
+
+msgid "Dacă firma folosește resetarea trimiterii:"
+msgstr "If your company uses the reset of the sending:"
+
+msgid "Verificați în SPV că factura nu există."
+msgstr "Check in SPV that the invoice does not exist."
+
+msgid "Pe factură, apăsați **Resetează trimiterea SPV** și confirmați."
+msgstr "On the invoice, click **Resetează trimiterea SPV** (reset the SPV sending) and confirm."
+
+msgid "Odoo caută factura numai în mesajele SPV din ultima zi. Dacă o găsește, nu resetează nimic. Dacă nu o găsește, o trece în **Respins**, iar dumneavoastră o trimiteți din nou."
+msgstr "Odoo looks for the invoice only in the SPV messages of the last day. If it finds the invoice, it does not reset anything. If it does not find it, it moves the invoice to **Refused**, and you send it again."
+
+msgid "**Atenție:** la o factură trimisă de mai mult de o zi, căutarea din Odoo nu este suficientă. Dacă nu ați verificat direct în SPV, puteți trimite factura de două ori."
+msgstr "**Warning:** for an invoice sent more than one day ago, the search from Odoo is not sufficient. If you did not check directly in SPV, you can send the invoice twice."
+
+msgid "**Atenție:** nu apăsați butonul imediat după trimitere, deoarece ANAF poate încă prelucra factura. Butonul nu verifică cât timp a trecut."
+msgstr "**Warning:** do not click the button immediately after the sending, because ANAF can still be processing the invoice. The button does not check how much time passed."
+
+msgid "3. Trimitere automată"
+msgstr "3\\. Automatic sending"
+
+msgid "Dacă firma folosește trimiterea automată, Odoo trimite zilnic în SPV facturile și notele de credit care îndeplinesc toate condițiile:"
+msgstr "If your company uses the automatic sending, Odoo sends to SPV every day the invoices and credit notes that meet all the conditions:"
+
+msgid "sunt confirmate și nu au stare de e-Factura;"
+msgstr "they are confirmed and do not have an E-Factura status;"
+
+msgid "sunt din ultimele 30 de zile, fără cele de azi;"
+msgstr "they are from the last 30 days, without those of today;"
+
+msgid "sunt pentru clienți din România."
+msgstr "they are for customers in Romania."
+
+msgid "Pentru un client din altă țară, întrebați contabilul dacă factura se trimite în SPV. Odoo nu o trimite automat."
+msgstr "For a customer from another country, ask the accountant if the invoice must be sent to SPV. Odoo does not send it automatically."
+
+msgid "**Atenție:** trimiterea automată este activă de la instalare. Corectați o factură înainte de ziua următoare."
+msgstr "**Warning:** the automatic sending is active from the installation. Correct an invoice before the next day."
+
+msgid "Termenul de trimitere este de 5 zile lucrătoare de la emitere, dar nu mai târziu de 5 zile lucrătoare de la data-limită de emitere. Data-limită este ziua 15 a lunii următoare livrării, prestării sau încasării avansului. Respingerea nu prelungește termenul. Verificați zilnic facturile fără stare, deoarece trimiterea automată poate trimite o factură și după termen."
+msgstr "The sending deadline is 5 working days from the issue date, but not later than 5 working days from the issue deadline. The issue deadline is the 15th day of the month after the delivery, the service or the receipt of the advance. A refusal does not extend the deadline. Check the invoices without a status every day, because the automatic sending can also send an invoice after the deadline."
+
+msgid "Odoo reîncearcă de cel mult 3 ori o trimitere eșuată. Odoo nu retrimite singur facturile **Respins**."
+msgstr "Odoo tries a failed sending again 3 times at most. Odoo does not send the **Refused** invoices again automatically."
+
+msgid "După **Validat**, Odoo trimite factura pe e-mail, dacă nu a plecat deja și clientul are e-mailul ca metodă de trimitere. Administratorul oprește e-mailul cu **Trimite în SPV fără email (cron)**. Un raport al trimiterilor ajunge la adresele din **Email raport cron SPV**."
+msgstr "After **Validated**, Odoo sends the invoice by email, if it was not already sent and the customer has email as the sending method. The administrator stops the email with **Trimite in SPV fara email (cron)** (send to SPV without email). A report of the sendings goes to the addresses in **Email raport cron SPV** (email for the SPV report)."
+
+msgid "4. Facturați unei persoane fizice"
+msgstr "4\\. Invoice an individual"
+
+msgid "Facturile către persoane fizice se trimit în SPV. Excepție fac bonurile fiscale care sunt facturi simplificate."
+msgstr "Invoices to individuals are sent to SPV. The exception is the fiscal receipts that are simplified invoices."
+
+msgid "Dacă firma folosește e-Factura pentru persoane fizice și clientul vrea să fie identificat prin CNP:"
+msgstr "If your company uses E-Factura for individuals and the customer wants to be identified by CNP (the Romanian personal identification number):"
+
+msgid "Pe fișa clientului, care este persoană și nu companie, completați **CNP (Persoană Fizică RO)**."
+msgstr "On the form of the customer, who is an individual and not a company, fill in **CNP (Romanian Individual)**."
+
+msgid "Salvați. Odoo refuză un CNP greșit."
+msgstr "Save. Odoo refuses an incorrect CNP."
+
+msgid "![Factura unei persoane fizice, cu avertismentul de completare a CNP-ului](images/efc_07_persoana_fizica.png)"
+msgstr "![The invoice of an individual, with the warning to fill in the CNP](images/efc_07_persoana_fizica.png)"
+
+msgid "Factura unei persoane fizice, cu avertismentul de completare a CNP-ului"
+msgstr "The invoice of an individual, with the warning to fill in the CNP"
+
+msgid "Fără CNP, factura afișează un avertisment, dar o puteți trimite. Odoo completează atunci 13 zerouri în locul codului."
+msgstr "Without a CNP, the invoice shows a warning, but you can send it. Odoo then fills in 13 zeros instead of the code."
+
+msgid "5. Cerințe speciale ale clientului și unități de măsură"
+msgstr "5\\. Special requirements of the customer and units of measure"
+
+msgid "Dacă firma folosește reguli XML pe client, ele completează de exemplu numărul comenzii clientului. Vedeți **Contabilitate → Configurare → Facturare → Profiluri XML e-Factura**."
+msgstr "If your company uses XML rules for each customer, they fill in, for example, the order number of the customer. See **Accounting → Configuration → Invoicing → e-Invoice XML Profiles**."
+
+msgid "O regulă obligatorie fără valoare oprește trimiterea. Mesajul numește clientul și câmpul lipsă."
+msgstr "A required rule without a value stops the sending. The message names the customer and the missing field."
+
+msgid "Numai utilizatorii cu dreptul **Gestiune reguli XML e-Factura** modifică regulile."
+msgstr "Only users with the **Manage e-Invoice XML rules** access right change the rules."
+
+msgid "Dacă ANAF respinge o unitate de măsură și firma folosește codurile de unitate, administratorul selectează **Cod UNECE** pe unitate."
+msgstr "If ANAF refuses a unit of measure and your company uses the unit codes, the administrator selects the **UNECE Code** on the unit."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Trimiterea automată sare o factură după 3 încercări."
+msgstr "The automatic sending skips an invoice after 3 tries."
+
+msgid "Corectați cauza din istoric și trimiteți factura manual."
+msgstr "Correct the cause from the history and send the invoice manually."
+
+msgid "În istoric apare **Răspunsul din SPV nu a putut fi descărcat**."
+msgstr "The message **Răspunsul din SPV nu a putut fi descărcat** (the response from SPV could not be downloaded) appears in the history."
+
+msgid "Nu retrimiteți factura. Rămâne **Trimis**, iar Odoo citește din nou starea la sincronizarea următoare. Dacă mesajul se repetă, administratorul verifică tokenul ANAF."
+msgstr "Do not send the invoice again. It stays **Sent**, and Odoo reads the status again at the next synchronization. If the message repeats, the administrator checks the ANAF token."
+
+msgid "Factura **Respins** nu pleacă singură."
+msgstr "The **Refused** invoice is not sent automatically."
+
+msgid "Corectați-o și trimiteți-o manual."
+msgstr "Correct it and send it manually."
+
+msgid "Ați legat un mesaj de eroare SPV de factură."
+msgstr "You linked an SPV error message to the invoice."
+
+msgid "Factura rămâne fără stare. Corectați-o imediat, vedeți [Mesaje SPV](mesaje-spv.md)."
+msgstr "The invoice stays without a status. Correct it immediately, see [SPV messages](mesaje-spv.md)."
+
+msgid "**Proces:** CB001"
+msgstr "**Process:** CB001"
+

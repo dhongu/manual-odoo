@@ -1,0 +1,100 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Creare cont bancar în contact"
+msgstr "Create a bank account on a contact"
+
+msgid "Adăugați contul bancar al unui client sau furnizor direct în fișa lui."
+msgstr "Add the bank account of a customer or vendor directly on the contact form."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de drept în facturare sau în contabilitate, altfel pagina **Contabilitate** nu apare."
+msgstr "You need invoicing or accounting access rights. Otherwise, the **Accounting** tab does not appear."
+
+msgid "Adăugați contul pe firmă, nu pe persoana de contact."
+msgstr "Add the account on the company, not on the contact person."
+
+msgid "1. Adăugați contul"
+msgstr "1\\. Add the account"
+
+msgid "Deschideți contactul și apoi pagina **Contabilitate**."
+msgstr "Open the contact and then the **Accounting** tab."
+
+msgid "În câmpul **Conturi bancare**, scrieți IBAN-ul."
+msgstr "In the **Bank Accounts** field, type the IBAN."
+
+msgid "Selectați **Creează și editează...**."
+msgstr "Select **Create and edit...**."
+
+msgid "![Câmpul Conturi bancare cu IBAN-ul scris și opțiunile de creare](images/con20_cont_camp.png)"
+msgstr "![The Bank Accounts field with the IBAN typed and the create options](images/con20_cont_camp.png)"
+
+msgid "Câmpul Conturi bancare cu IBAN-ul scris și opțiunile de creare"
+msgstr "The Bank Accounts field with the IBAN typed and the create options"
+
+msgid "2. Completați datele"
+msgstr "2\\. Fill in the data"
+
+msgid "Verificați **Număr de cont**. Semnul verde arată un IBAN cu format valid. Nu arată că acel cont aparține furnizorului."
+msgstr "Check **Account Number**. The green mark shows an IBAN with a valid format. It does not show that the account belongs to the vendor."
+
+msgid "Verificați **Numele deținătorului contului**. Odoo propune numele contactului."
+msgstr "Check **Account Holder Name**. Odoo proposes the contact name."
+
+msgid "Dacă este nevoie, selectați **Bancă** și **Moneda**."
+msgstr "If needed, select **Bank** and **Currency**."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Fereastra contului bancar, cu IBAN-ul, numele deținătorului și banca](images/con21_cont_formular.png)"
+msgstr "![The bank account window, with the IBAN, the holder name, and the bank](images/con21_cont_formular.png)"
+
+msgid "Fereastra contului bancar, cu IBAN-ul, numele deținătorului și banca"
+msgstr "The bank account window, with the IBAN, the holder name, and the bank"
+
+msgid "3. Verificați contul înainte de plată"
+msgstr "3\\. Verify the account before payment"
+
+msgid "Un cont nou apare cu roșu în fișă, deoarece nu este marcat de încredere."
+msgstr "A new account appears in red on the form, because it is not marked as trusted."
+
+msgid "![Cont bancar neverificat, afișat cu roșu în pagina Contabilitate](images/con22_cont_pe_contact.png)"
+msgstr "![An unverified bank account, shown in red on the Accounting tab](images/con22_cont_pe_contact.png)"
+
+msgid "Cont bancar neverificat, afișat cu roșu în pagina Contabilitate"
+msgstr "An unverified bank account, shown in red on the Accounting tab"
+
+msgid "**Atenție:** fraudele cu facturi folosesc conturi bancare false. Confirmați IBAN-ul cu furnizorul, de exemplu telefonic, la un număr pe care îl aveți deja."
+msgstr "**Warning:** invoice fraud uses fake bank accounts. Confirm the IBAN with the vendor, for example by phone, at a number that you already have."
+
+msgid "După verificare, apăsați pe contul din fișă."
+msgstr "After verification, click the account on the form."
+
+msgid "Activați comutatorul **Plată**. Starea se schimbă din **Nesigur**."
+msgstr "Turn on the **Send Money** switch. The state changes from **Untrusted**."
+
+msgid "![Fereastra contului bancar, cu comutatorul Plată în starea Nesigur](images/con23_cont_incredere.png)"
+msgstr "![The bank account window, with the Send Money switch in the Untrusted state](images/con23_cont_incredere.png)"
+
+msgid "Fereastra contului bancar, cu comutatorul Plată în starea Nesigur"
+msgstr "The bank account window, with the Send Money switch in the Untrusted state"
+
+msgid "Comutatorul cere dreptul **Validează contul bancar** sau drept de administrator. Cât timp contul este de încredere, numărul și partenerul lui nu se pot modifica."
+msgstr "The switch requires the **Validate bank account** access right or administrator rights. While the account is trusted, you cannot change its number or partner."
+

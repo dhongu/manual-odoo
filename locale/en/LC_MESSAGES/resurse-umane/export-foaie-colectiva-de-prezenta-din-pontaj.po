@@ -1,0 +1,238 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Foaia colectivă de prezență din Pontaj"
+msgstr "Collective attendance sheet from the timesheet"
+
+msgid "Odoo propune pontajul lunii din programul de lucru, sărbătorile legale și concediile aprobate. Dumneavoastră corectați doar ce s-a întâmplat altfel, apoi tipăriți sau exportați foaia."
+msgstr "Odoo proposes the timesheet of the month from the working schedule, the public holidays and the approved time off. You correct only what happened differently, then you print or export the sheet."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de dreptul **Responsabil: Gestionați toate cererile** în aplicația **Concediu**."
+msgstr "You need the **Officer: Manage all requests** access right in the **Time Off** app."
+
+msgid "Fiecare angajat are contract și program de lucru."
+msgstr "Each employee has a contract and a working schedule."
+
+msgid "1. Generați sărbătorile legale"
+msgstr "1\\. Generate the public holidays"
+
+msgid "Deschideți **Concediu → Management → Generează sărbătorile legale**."
+msgstr "Open **Time Off → Management → Generate Public Holidays**."
+
+msgid "Completați **An** și verificați lista propusă."
+msgstr "Fill in **Year** and check the proposed list."
+
+msgid "Apăsați **Generează**."
+msgstr "Click **Generate**."
+
+msgid "Odoo nu dublează zilele deja marcate. Generați sărbătorile la începutul anului. Odoo recalculează cererile existente care se suprapun cu ele."
+msgstr "Odoo does not duplicate the days already marked. Generate the holidays at the start of the year. Odoo recalculates the existing requests that overlap them."
+
+msgid "![Fereastra Sărbători legale România, cu anul 2026 și lista zilelor](images/fcp_sarbatori.png)"
+msgstr "![The Romanian Public Holidays window, with the year 2026 and the list of days](images/fcp_sarbatori.png)"
+
+msgid "Fereastra Sărbători legale România, cu anul 2026 și lista zilelor"
+msgstr "The Romanian Public Holidays window, with the year 2026 and the list of days"
+
+msgid "2. Deschideți foaia lunii"
+msgstr "2\\. Open the sheet of the month"
+
+msgid "Deschideți **Concediu → Management → Pontaj**."
+msgstr "Open **Time Off → Management → Timesheet**."
+
+msgid "Selectați **Luna**, **An** și, dacă doriți, **Departament**."
+msgstr "Select **Month**, **Year** and, if you want, **Department**."
+
+msgid "Cifra din celulă înseamnă orele lucrate. Un cod arată altă situație, de exemplu **SL** sau **CO**, iar legenda de sub foaie explică fiecare cod. La capătul rândului vedeți zilele, orele și numărul de zile pe cod."
+msgstr "The figure in the cell means the hours worked. A code shows another situation, for example **SL** or **CO**, and the legend under the sheet explains each code. At the end of the row you see the days, the hours and the number of days per code."
+
+msgid "![Foaia din decembrie 2026, cu sărbători, un concediu de odihnă, o absență și o delegație](images/fcp_foaie.png)"
+msgstr "![The sheet of December 2026, with holidays, an annual leave, an absence and a business trip](images/fcp_foaie.png)"
+
+msgid "Foaia din decembrie 2026, cu sărbători, un concediu de odihnă, o absență și o delegație"
+msgstr "The sheet of December 2026, with holidays, an annual leave, an absence and a business trip"
+
+msgid "3. Corectați o zi"
+msgstr "3\\. Correct a day"
+
+msgid "Apăsați celula zilei."
+msgstr "Click the cell of the day."
+
+msgid "Selectați codul, de exemplu **N** pentru absență nemotivată sau **D** pentru delegație."
+msgstr "Select the code, for example **N** for unjustified absence or **D** for business trip."
+
+msgid "Celula primește un colț marcat, iar totalurile se recalculează. Pentru a renunța la corecție, selectați **Înapoi la codul generat**. Zilele din afara contractului nu se pot corecta."
+msgstr "The cell receives a marked corner and the totals are recalculated. To cancel the correction, select **Back to the generated code**. The days outside the contract cannot be corrected."
+
+msgid "![Meniul de corecție al unei zile, cu lista codurilor și opțiunea Înapoi la codul generat](images/fcp_corectie.png)"
+msgstr "![The correction menu of a day, with the list of codes and the Back to the generated code option](images/fcp_corectie.png)"
+
+msgid "Meniul de corecție al unei zile, cu lista codurilor și opțiunea Înapoi la codul generat"
+msgstr "The correction menu of a day, with the list of codes and the Back to the generated code option"
+
+msgid "Înainte de închidere, corectați orele care diferă de program. Evidența trebuie să arate orele lucrate efectiv."
+msgstr "Before closing, correct the hours that differ from the schedule. The record must show the hours actually worked."
+
+msgid "4. Completați motivul corecțiilor"
+msgstr "4\\. Fill in the reason for the corrections"
+
+msgid "Deschideți **Concediu → Management → Corecții pontaj** și deschideți grupul lunii."
+msgstr "Open **Time Off → Management → Timesheet Corrections** and open the group of the month."
+
+msgid "Apăsați pe coloana **Motiv**, scrieți motivul și salvați."
+msgstr "Click the **Reason** column, write the reason and save."
+
+msgid "Pentru o zi lucrată cu alt orar, afișați și completați coloanele **Ore**, **Început** și **Sfârșit**. Evidența legală cere aceste ore."
+msgstr "For a day worked with a different timetable, show and fill in the **Hours**, **Start** and **End** columns. The legal record requires these hours."
+
+msgid "![Lista Corecții pontaj, cu motivul fiecărei corecții](images/fcp_corectii.png)"
+msgstr "![The Timesheet Corrections list, with the reason for each correction](images/fcp_corectii.png)"
+
+msgid "Lista Corecții pontaj, cu motivul fiecărei corecții"
+msgstr "The Timesheet Corrections list, with the reason for each correction"
+
+msgid "5. Verificați luna"
+msgstr "5\\. Check the month"
+
+msgid "Pe ecranul **Pontaj**, apăsați **Verificări**."
+msgstr "On the **Timesheet** screen, click **Checks**."
+
+msgid "Citiți lista din fereastra **Verificări pontaj**."
+msgstr "Read the list in the **Timesheet Checks** window."
+
+msgid "După corecții, apăsați **Verifică din nou**, apoi **Închide**."
+msgstr "After the corrections, click **Check again**, then **Close**."
+
+msgid "![Ecranul Pontaj, cu butonul Verificări încadrat](images/fcp_butoane_verificari.png)"
+msgstr "![The Timesheet screen, with the Checks button framed](images/fcp_butoane_verificari.png)"
+
+msgid "Ecranul Pontaj, cu butonul Verificări încadrat"
+msgstr "The Timesheet screen, with the Checks button framed"
+
+msgid "![Fereastra Verificări pontaj, cu mesajele lunii și butonul Verifică din nou](images/fcp_verificare_fereastra.png)"
+msgstr "![The Timesheet Checks window, with the messages of the month and the Check again button](images/fcp_verificare_fereastra.png)"
+
+msgid "Fereastra Verificări pontaj, cu mesajele lunii și butonul Verifică din nou"
+msgstr "The Timesheet Checks window, with the messages of the month and the Check again button"
+
+msgid "Verificările caută, de exemplu, concedii neaprobate, sărbători negenerate și corecții fără motiv. Ele nu modifică foaia."
+msgstr "The checks look, for example, for unapproved time off, holidays not generated and corrections without a reason. They do not change the sheet."
+
+msgid "6. Tipăriți sau exportați foaia"
+msgstr "6\\. Print or export the sheet"
+
+msgid "Pentru foaia de semnat, apăsați **Tipărește**. Odoo generează un PDF cu legenda și rubricile **Întocmit** și **Aprobat**."
+msgstr "For the sheet to sign, click **Print**. Odoo generates a PDF with the legend and the **Prepared by** and **Approved by** boxes."
+
+msgid "Pentru Excel, apăsați **Excel**. Fișierul are numele **pontaj_**, urmat de an și lună."
+msgstr "For Excel, click **Excel**. The file has the name **pontaj_**, followed by the year and month."
+
+msgid "![Ecranul Pontaj, cu butoanele Tipărește și Excel încadrate](images/fcp_butoane_tiparire.png)"
+msgstr "![The Timesheet screen, with the Print and Excel buttons framed](images/fcp_butoane_tiparire.png)"
+
+msgid "Ecranul Pontaj, cu butoanele Tipărește și Excel încadrate"
+msgstr "The Timesheet screen, with the Print and Excel buttons framed"
+
+msgid "![Foaia tipărită în PDF, cu totaluri, legendă și rubrici de semnătură](images/fcp_pdf.png)"
+msgstr "![The sheet printed to PDF, with totals, legend and signature boxes](images/fcp_pdf.png)"
+
+msgid "Foaia tipărită în PDF, cu totaluri, legendă și rubrici de semnătură"
+msgstr "The sheet printed to PDF, with totals, legend and signature boxes"
+
+msgid "7. Închideți luna"
+msgstr "7\\. Close the month"
+
+msgid "Apăsați **Închide luna**."
+msgstr "Click **Close month**."
+
+msgid "Dacă apare o întrebare despre erori sau avertismente, apăsați **Vezi verificările** sau **Închide oricum**."
+msgstr "If a question about errors or warnings appears, click **Review the checks** or **Close anyway**."
+
+msgid "![Ecranul Pontaj, cu butonul Închide luna încadrat](images/fcp_buton_inchide.png)"
+msgstr "![The Timesheet screen, with the Close month button framed](images/fcp_buton_inchide.png)"
+
+msgid "Ecranul Pontaj, cu butonul Închide luna încadrat"
+msgstr "The Timesheet screen, with the Close month button framed"
+
+msgid "Pe foaie apare **Lună închisă**, iar corecțiile nu se mai pot modifica. Un concediu aprobat mai târziu apare totuși pe foaie, deci aprobați toate cererile înainte de închidere."
+msgstr "The sheet shows **Closed month** and the corrections can no longer be changed. A time off approved later still appears on the sheet, so approve all the requests before closing."
+
+msgid "![Foaia unei luni închise, cu eticheta Lună închisă și butonul Redeschide](images/fcp_luna_inchisa.png)"
+msgstr "![The sheet of a closed month, with the Closed month label and the Reopen button](images/fcp_luna_inchisa.png)"
+
+msgid "Foaia unei luni închise, cu eticheta Lună închisă și butonul Redeschide"
+msgstr "The sheet of a closed month, with the Closed month label and the Reopen button"
+
+msgid "Doar un utilizator cu dreptul **Administrator** în **Concediu** vede butonul **Redeschide**. Starea fiecărei luni se vede în **Concediu → Management → Luni pontaj**."
+msgstr "Only a user with the **Administrator** access right in **Time Off** sees the **Reopen** button. The state of each month is shown in **Time Off → Management → Timesheet Months**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce se întâmplă"
+msgstr "What happens"
+
+msgid "Coloana **Program** din Excel este goală"
+msgstr "The **Schedule** column in Excel is empty"
+
+msgid "Programul are doar ore pe zi. Completați în program ora de început și de sfârșit: evidența legală le cere."
+msgstr "The schedule has only hours per day. Fill in the start and end time in the schedule: the legal record requires them."
+
+msgid "Mai multe situații cad în aceeași zi"
+msgstr "Several situations fall on the same day"
+
+msgid "Corecția are prioritate. Concediul medical are prioritate față de concediul de odihnă."
+msgstr "The correction has priority. Sick leave has priority over annual leave."
+
+msgid "Angajatul intră în concediu medical în timpul concediului de odihnă"
+msgstr "The employee goes on sick leave during annual leave"
+
+msgid "Scurtați întâi concediul de odihnă. Zilele neefectuate se reprogramează."
+msgstr "First shorten the annual leave. The days not taken are rescheduled."
+
+msgid "Angajatul este de alt cult"
+msgstr "The employee belongs to another religion"
+
+msgid "La alt cult creștin diferă Vinerea Mare, Paștele și Rusaliile. Cultele necreștine au zile proprii. Nu le scădeți din concediul de odihnă."
+msgstr "For another Christian denomination, Good Friday, Easter and Pentecost differ. Non-Christian religions have their own days. Do not deduct them from annual leave."
+
+msgid "Angajatul are bifa **Pe baza prezenței**"
+msgstr "The employee has the **Attendance Based** checkbox selected"
+
+msgid "Foaia preia orele din aplicația **Prezențe**."
+msgstr "The sheet takes the hours from the **Attendances** app."
+
+msgid "Faceți salariile în Odoo"
+msgstr "You run payroll in Odoo"
+
+msgid "Corectați pontajul înainte de a crea fluturașii lunii."
+msgstr "Correct the timesheet before you create the payslips of the month."
+
+msgid "Butonul **Șterge corecțiile**"
+msgstr "The **Remove corrections** button"
+
+msgid "Apare doar dacă luna are corecții și șterge definitiv toate corecțiile lunii, după confirmare."
+msgstr "It appears only if the month has corrections. After confirmation, it permanently deletes all the corrections of the month."
+
+msgid "Pentru exportul din lista de angajați, vedeți [Export Foaie Colectivă de prezență](export-foaie-colectiva-de-prezenta.md)."
+msgstr "For the export from the employee list, see [Export the collective attendance sheet](export-foaie-colectiva-de-prezenta.md)."
+

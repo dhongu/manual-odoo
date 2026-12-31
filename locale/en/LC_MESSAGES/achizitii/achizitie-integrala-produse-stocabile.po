@@ -1,0 +1,268 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Achiziție integrală produse stocabile"
+msgstr "Full purchase of storable products"
+
+msgid "Acest articol descrie o achiziție completă: cerere de ofertă, comandă de achiziție, recepția mărfii și factura furnizorului."
+msgstr "This article describes a complete purchase: request for quotation, purchase order, receipt of goods and vendor bill."
+
+msgid "Fluxul folosește aplicațiile **Achiziții**, **Inventar** și **Contabilitate** (sau **Facturare**)."
+msgstr "The flow uses the **Purchase**, **Inventory** and **Accounting** (or **Invoicing**) apps."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Furnizorul există în **Contacte**."
+msgstr "The vendor exists in **Contacts**."
+
+msgid "Produsul are bifa **Achiziții**, sub nume, și este urmărit în stoc."
+msgstr "The product has the **Purchase** check box selected, under the name, and is tracked in stock."
+
+msgid "În pagina **Achiziții** a produsului puteți completa furnizorul, prețul și termenul de livrare. Odoo le preia în comandă."
+msgstr "On the **Purchase** tab of the product you can fill in the vendor, price and lead time. Odoo takes them into the order."
+
+msgid "În aceeași pagină, câmpul **Politică control** stabilește ce cantitate se facturează: **Pe cantitățile primite** sau **Pe cantitățile comandate**."
+msgstr "On the same tab, the **Control Policy** field sets which quantity is invoiced: **On received quantities** or **On ordered quantities**."
+
+msgid "![Fișa produsului, pagina Achiziții, cu furnizorul, prețul și politica de control](images/ac001_01_produs_achizitii.png)"
+msgstr "![Product form, Purchase tab, with the vendor, price and control policy](images/ac001_01_produs_achizitii.png)"
+
+msgid "Fișa produsului, pagina Achiziții, cu furnizorul, prețul și politica de control"
+msgstr "Product form, Purchase tab, with the vendor, price and control policy"
+
+msgid "1. Creați cererea de ofertă"
+msgstr "1\\. Create the request for quotation"
+
+msgid "Deschideți **Achiziții → Comenzi → Cereri de ofertă** și apăsați **Nou(ă)**."
+msgstr "Open **Purchase → Orders → Requests for Quotation** and click **New**."
+
+msgid "Selectați furnizorul în câmpul **Furnizor**."
+msgstr "Select the vendor in the **Vendor** field."
+
+msgid "Verificați câmpul **Moneda**. Pentru un furnizor din străinătate, selectați moneda lui."
+msgstr "Check the **Currency** field. For a foreign vendor, select the vendor's currency."
+
+msgid "Apăsați **Adăugați un produs**, apoi selectați produsul și completați **Cantitate**."
+msgstr "Click **Add a product**, then select the product and fill in the **Quantity**."
+
+msgid "Verificați **Preț unitar** și **Taxe**, apoi salvați."
+msgstr "Check the **Unit Price** and **Taxes**, then save."
+
+msgid "![Cerere de ofertă în starea CdO, cu două produse](images/ac001_02_cerere_de_oferta.png)"
+msgstr "![Request for quotation in the RFQ state, with two products](images/ac001_02_cerere_de_oferta.png)"
+
+msgid "Cerere de ofertă în starea CdO, cu două produse"
+msgstr "Request for quotation in the RFQ state, with two products"
+
+msgid "2. Trimiteți cererea furnizorului"
+msgstr "2\\. Send the request to the vendor"
+
+msgid "Apăsați **Trimiteți CdO**."
+msgstr "Click **Send RFQ**."
+
+msgid "Verificați mesajul și apăsați **Trimite**."
+msgstr "Check the message and click **Send**."
+
+msgid "Cererea trece în starea **CdO Trimisă**. Pasul este opțional: puteți confirma comanda și fără trimitere."
+msgstr "The request moves to the **RFQ Sent** state. The step is optional: you can also confirm the order without sending it."
+
+msgid "3. Confirmați comanda de achiziție"
+msgstr "3\\. Confirm the purchase order"
+
+msgid "Apăsați **Confirmă comanda**, după ce furnizorul acceptă."
+msgstr "Click **Confirm Order** after the vendor accepts."
+
+msgid "Cererea devine **Comandă de achiziție**. Odoo creează recepția și afișează butonul inteligent **Recepție**."
+msgstr "The request becomes a **Purchase Order**. Odoo creates the receipt and shows the **Receipt** smart button."
+
+msgid "![Comanda de achiziție confirmată, cu butoanele Primire și Încarcă factură](images/ac001_03_comanda_confirmata.png)"
+msgstr "![Confirmed purchase order, with the Receive and Upload Bill buttons](images/ac001_03_comanda_confirmata.png)"
+
+msgid "Comanda de achiziție confirmată, cu butoanele Primire și Încarcă factură"
+msgstr "Confirmed purchase order, with the Receive and Upload Bill buttons"
+
+msgid "4. Recepționați marfa"
+msgstr "4\\. Receive the goods"
+
+msgid "Apăsați **Primire** sau butonul inteligent **Recepție**."
+msgstr "Click **Receive** or the **Receipt** smart button."
+
+msgid "Comparați coloana **Cantitate** cu marfa primită. Corectați cantitatea dacă diferă."
+msgstr "Compare the **Quantity** column with the goods received. Correct the quantity if it differs."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "![Recepția în starea Pregătit, cu cantitățile completate](images/ac001_04_receptie.png)"
+msgstr "![Receipt in the Ready state, with the quantities filled in](images/ac001_04_receptie.png)"
+
+msgid "Recepția în starea Pregătit, cu cantitățile completate"
+msgstr "Receipt in the Ready state, with the quantities filled in"
+
+msgid "Recepția trece în starea **Efectuat** și marfa intră în stoc. La recepția obișnuită, Odoo nu generează notă contabilă. Nota apare la factură."
+msgstr "The receipt moves to the **Done** state and the goods enter stock. For a standard receipt, Odoo does not generate a journal entry. The entry appears at the bill."
+
+msgid "**Atenție:** dacă factura nu sosește până la sfârșitul lunii, marfa trebuie înregistrată pe contul **408**. Dacă știți dinainte că factura întârzie, folosiți recepția pe aviz."
+msgstr "**Warning:** if the bill does not arrive by the end of the month, the goods must be recorded on account **408**. If you know in advance that the bill is late, use the receipt with a delivery notice."
+
+msgid "![Recepția validată, în starea Efectuat](images/ac001_06_receptie_efectuata.png)"
+msgstr "![Validated receipt, in the Done state](images/ac001_06_receptie_efectuata.png)"
+
+msgid "Recepția validată, în starea Efectuat"
+msgstr "Validated receipt, in the Done state"
+
+msgid "**Numere de serie.** Dacă produsul se urmărește pe numere de serie, completați-le înainte de validare."
+msgstr "**Serial numbers.** If the product is tracked by serial numbers, fill them in before validation."
+
+msgid "Apăsați **Detalii** pe linia produsului."
+msgstr "Click **Details** on the product line."
+
+msgid "Scrieți numerele în coloana **Număr de lot/serie**."
+msgstr "Write the numbers in the **Lot/Serial Number** column."
+
+msgid "Pentru mai multe numere, folosiți **Generați Serii/Loturi** sau **Importați Seriile/Loturile**."
+msgstr "For several numbers, use **Generate Serials/Lots** or **Import Serials/Lots**."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Fereastra Operații detaliate, cu butoanele pentru numerele de serie](images/ac001_05_numere_de_serie.png)"
+msgstr "![Detailed Operations window, with the serial number buttons](images/ac001_05_numere_de_serie.png)"
+
+msgid "Fereastra Operații detaliate, cu butoanele pentru numerele de serie"
+msgstr "Detailed Operations window, with the serial number buttons"
+
+msgid "5. Creați factura furnizorului"
+msgstr "5\\. Create the vendor bill"
+
+msgid "Pe comandă nu există buton pentru factură fără fișier. Folosiți una dintre cele trei variante."
+msgstr "The order has no button for a bill without a file. Use one of the three options."
+
+msgid "**Cu fișierul primit de la furnizor.** Apăsați **Încarcă factură** pe comandă și alegeți fișierul. Odoo creează factura din liniile comenzii și atașează fișierul."
+msgstr "**With the file received from the vendor.** Click **Upload Bill** on the order and select the file. Odoo creates the bill from the order lines and attaches the file."
+
+msgid "**Din lista comenzilor.** Deschideți **Achiziții → Comenzi → Comenzi de achiziție**. Selectați comanda și apăsați **Creați facturi**."
+msgstr "**From the order list.** Open **Purchase → Orders → Purchase Orders**. Select the order and click **Create Bills**."
+
+msgid "![Lista comenzilor de achiziție, cu o comandă selectată și butonul Creați facturi](images/ac001_07_creati_facturi.png)"
+msgstr "![Purchase order list, with a selected order and the Create Bills button](images/ac001_07_creati_facturi.png)"
+
+msgid "Lista comenzilor de achiziție, cu o comandă selectată și butonul Creați facturi"
+msgstr "Purchase order list, with a selected order and the Create Bills button"
+
+msgid "**Dintr-o factură nouă.** Deschideți o factură furnizor nouă și selectați furnizorul. În câmpul **Completare automată**, selectați comanda."
+msgstr "**From a new bill.** Open a new vendor bill and select the vendor. In the **Auto-Complete** field, select the order."
+
+msgid "![Factură nouă completată automat din comanda de achiziție](images/ac001_08_completare_automata.png)"
+msgstr "![New bill completed automatically from the purchase order](images/ac001_08_completare_automata.png)"
+
+msgid "Factură nouă completată automat din comanda de achiziție"
+msgstr "New bill completed automatically from the purchase order"
+
+msgid "6. Confirmați factura"
+msgstr "6\\. Confirm the invoice"
+
+msgid "Completați **Data facturii** și **Referință factură** (numărul facturii furnizorului)."
+msgstr "Fill in the **Bill Date** and the **Bill Reference** (the number of the vendor's invoice)."
+
+msgid "Comparați liniile, cantitățile, prețurile și totalul cu factura primită."
+msgstr "Compare the lines, quantities, prices and total with the invoice received."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Factura trece în starea **Postat**."
+msgstr "The invoice changes to the **Posted** state."
+
+msgid "![Factura furnizorului în starea Postat](images/ac001_09_factura_postata.png)"
+msgstr "![Vendor bill in the Posted state](images/ac001_09_factura_postata.png)"
+
+msgid "Factura furnizorului în starea Postat"
+msgstr "Vendor bill in the Posted state"
+
+msgid "7. Verificați nota contabilă"
+msgstr "7\\. Check the journal entry"
+
+msgid "Deschideți pagina **Elemente jurnal** din factură."
+msgstr "Open the **Journal Items** tab of the invoice."
+
+msgid "Verificați conturile și sumele împreună cu contabilul."
+msgstr "Check the accounts and the amounts together with the accountant."
+
+msgid "În exemplu, marfa intră pe contul de stoc din categoria produsului. TVA-ul intră pe **TVA deductibilă**, iar totalul pe **Furnizori**."
+msgstr "In the example, the goods go to the stock account of the product category. VAT goes to **Deductible VAT** and the total to **Suppliers**."
+
+msgid "![Pagina Elemente jurnal a facturii furnizor](images/ac001_10_note_contabile.png)"
+msgstr "![Journal Items tab of the vendor bill](images/ac001_10_note_contabile.png)"
+
+msgid "Pagina Elemente jurnal a facturii furnizor"
+msgstr "Journal Items tab of the vendor bill"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați primit doar o parte din marfă."
+msgstr "You received only part of the goods."
+
+msgid "Corectați **Cantitate** pe recepție și validați. Dacă așteptați restul, apăsați **Crearea comenzii restante**. Altfel, apăsați **Fără comandă restantă**."
+msgstr "Correct the **Quantity** on the receipt and validate. If you expect the rest, click **Create Backorder**. Otherwise, click **No Backorder**."
+
+msgid "Factura creată cu **Pe cantitățile primite** are cantitatea 0."
+msgstr "The bill created with **On received quantities** has quantity 0."
+
+msgid "Ștergeți ciorna, validați recepția și creați din nou factura."
+msgstr "Delete the draft, validate the receipt and create the bill again."
+
+msgid "Factura a venit deja prin e-Factura."
+msgstr "The invoice already arrived through e-Factura."
+
+msgid "Nu creați o a doua factură din comandă. Lucrați pe factura primită."
+msgstr "Do not create a second bill from the order. Work on the received bill."
+
+msgid "Ați primit marfa doar cu aviz."
+msgstr "You received the goods only with a delivery notice."
+
+msgid "Vedeți articolul [Achiziție produse stocabile cu recepție pe bază de aviz](achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md)."
+msgstr "See the article [Purchase of storable products with receipt on delivery notice](achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md)."
+
+msgid "Factura nu a sosit până la sfârșitul lunii."
+msgstr "The bill has not arrived by the end of the month."
+
+msgid "Trimiteți contabilului lista recepțiilor nefacturate. El înregistrează marfa pe 408 și corectează nota la sosirea facturii."
+msgstr "Send the accountant the list of unbilled receipts. The accountant records the goods on 408 and corrects the entry when the bill arrives."
+
+msgid "Furnizorul este din altă țară."
+msgstr "The vendor is from another country."
+
+msgid "Cereți contabilului taxa potrivită înainte de confirmarea facturii."
+msgstr "Ask the accountant for the correct tax before you confirm the bill."
+
+msgid "Furnizorul aplică TVA la încasare."
+msgstr "The vendor applies cash basis VAT."
+
+msgid "TVA-ul se deduce la plată. Cereți contabilului taxa potrivită."
+msgstr "VAT is deducted on payment. Ask the accountant for the correct tax."
+
+msgid "**Proces:** AC001"
+msgstr "**Process:** AC001"
+

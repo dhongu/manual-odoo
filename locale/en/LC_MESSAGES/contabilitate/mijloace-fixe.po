@@ -1,0 +1,349 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Mijloace fixe"
+msgstr "Fixed assets"
+
+msgid "Un mijloc fix este un bun pe care firma îl folosește mai mult de un an și care are cel puțin valoarea prevăzută de lege. Pentru bunurile intrate din anul fiscal 2026, pragul fiscal este de 5.000 lei. Factura de furnizor creează mijlocul fix, iar Odoo calculează apoi amortizarea."
+msgstr "A fixed asset is an asset that the company uses for more than one year and that has at least the value set by law. For assets recorded from fiscal year 2026 onwards, the tax threshold in Romania is 5,000 lei. The vendor bill creates the fixed asset, and Odoo then calculates the depreciation."
+
+msgid "**Atenție:** Odoo nu verifică pragul de valoare. Stabiliți prin politica contabilă încadrarea bunului și durata de amortizare."
+msgstr "**Warning:** Odoo does not check the value threshold. Set the classification of the asset and the depreciation duration in the accounting policy."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Funcțiile din pagina **Informații RO** apar numai dacă localizarea pentru mijloace fixe este instalată."
+msgstr "The functions on the **RO Information** tab appear only if the fixed assets localization is installed."
+
+msgid "Aveți un furnizor, un produs și un jurnal separat pentru amortizare, de tip **Diverse**."
+msgstr "You have a vendor, a product and a separate journal for depreciation, of the **Miscellaneous** type."
+
+msgid "Aveți drept de contabil."
+msgstr "You have accountant rights."
+
+msgid "1. Pregătiți modelele de amortizare"
+msgstr "1\\. Prepare the depreciation models"
+
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Modele active**."
+msgstr "Open **Accounting → Configuration → Accounting → Asset Models**."
+
+msgid "Apăsați **Încarcă modelele RO**. Odoo creează modelele românești, cu durata și conturile fiecărui grup de bunuri."
+msgstr "Click **Load Romanian Models**. Odoo creates the Romanian models, with the duration and the accounts of each group of assets."
+
+msgid "Deschideți modelul pe care îl folosiți."
+msgstr "Open the model that you use."
+
+msgid "Verificați **Cont de Devalorizare** ① (amortizarea cumulată) și **Cont de cheltuieli** ②."
+msgstr "Check **Depreciation Account** ① (the accumulated depreciation) and **Expense Account** ②."
+
+msgid "La **Jurnal** ③, selectați jurnalul de amortizare al firmei."
+msgstr "In **Journal** ③, select the depreciation journal of the company."
+
+msgid "![Modelul de amortizare cu cele două conturi și jurnalul](images/mfa_01_model.png)"
+msgstr "![The depreciation model with the two accounts and the journal](images/mfa_01_model.png)"
+
+msgid "Modelul de amortizare cu cele două conturi și jurnalul"
+msgstr "The depreciation model with the two accounts and the journal"
+
+msgid "**Atenție:** modelele încărcate pot primi un jurnal nepotrivit, de exemplu cel al declarațiilor fiscale. Verificați jurnalul pe fiecare model folosit."
+msgstr "**Warning:** the loaded models can get a wrong journal, for example the tax returns journal. Check the journal on each model that you use."
+
+msgid "2. Verificați contul de imobilizări"
+msgstr "2\\. Check the fixed assets account"
+
+msgid "Deschideți contul din **Contabilitate → Configurare → Contabilitate → Plan de Conturi**, de exemplu 213100."
+msgstr "Open the account from **Accounting → Configuration → Accounting → Chart of Accounts**, for example 213100."
+
+msgid "Deschideți pagina **Automatizare** ①."
+msgstr "Open the **Automation** tab ①."
+
+msgid "La **Automatizează activul** ②, selectați **Creează în stadiu de proiect**."
+msgstr "In **Automate Asset** ②, select **Create in draft**."
+
+msgid "La **Model activ** ③, selectați modelul de amortizare."
+msgstr "In **Asset Model** ③, select the depreciation model."
+
+msgid "![Contul 213100, pagina Automatizare, cu modelul de amortizare](images/mfa_02_cont.png)"
+msgstr "![Account 213100, the Automation tab, with the depreciation model](images/mfa_02_cont.png)"
+
+msgid "Contul 213100, pagina Automatizare, cu modelul de amortizare"
+msgstr "Account 213100, the Automation tab, with the depreciation model"
+
+msgid "Cu aceste setări, orice factură de furnizor pe acest cont creează mijlocul fix, în ciornă."
+msgstr "With these settings, any vendor bill on this account creates the fixed asset, in draft."
+
+msgid "O linie cu cantitatea 2 creează un singur mijloc fix, cu valoarea totală. Pentru câte un mijloc fix pe bucată, bifați **Gestionează elemente** pe cont."
+msgstr "A line with the quantity 2 creates a single fixed asset, with the total value. To get one fixed asset for each piece, select **Manage Items** on the account."
+
+msgid "3. Setați contul furnizorului"
+msgstr "3\\. Set the vendor account"
+
+msgid "Deschideți fișa furnizorului și pagina **Contabilitate** ①."
+msgstr "Open the vendor form and the **Accounting** tab ①."
+
+msgid "La **Cont datorii** ②, selectați **404100 Furnizori de imobilizări**."
+msgstr "In **Account Payable** ②, select **404100 Suppliers of fixed assets**."
+
+msgid "![Fișa furnizorului cu contul de datorii 404100](images/mfa_03_furnizor.png)"
+msgstr "![The vendor form with the payable account 404100](images/mfa_03_furnizor.png)"
+
+msgid "Fișa furnizorului cu contul de datorii 404100"
+msgstr "The vendor form with the payable account 404100"
+
+msgid "Dacă lăsați contul implicit, factura ajunge pe furnizorii obișnuiți (401)."
+msgstr "If you keep the default account, the bill goes to the normal vendors (401)."
+
+msgid "4. Cumpărați și facturați bunul"
+msgstr "4\\. Buy the asset and record the bill"
+
+msgid "Creați comanda de achiziție și confirmați-o."
+msgstr "Create the purchase order and confirm it."
+
+msgid "Validați recepția, dacă produsul are recepție."
+msgstr "Validate the receipt, if the product has a receipt."
+
+msgid "Creați factura furnizorului. Pe linie, verificați contul de imobilizări."
+msgstr "Create the vendor bill. On the line, check the fixed assets account."
+
+msgid "Completați data facturii și confirmați factura."
+msgstr "Fill in the bill date and confirm the bill."
+
+msgid "Nota facturii din exemplu, pentru un utilaj de 12.000 lei cu TVA 21%:"
+msgstr "The journal entry of the bill in the example, for a machine of 12,000 lei with 21% VAT:"
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "213100 Echipamente tehnologice"
+msgstr "213100 Technological equipment"
+
+msgid "12.000,00"
+msgstr "12,000.00"
+
+msgid "442600 TVA deductibilă"
+msgstr "442600 Deductible VAT"
+
+msgid "2.520,00"
+msgstr "2,520.00"
+
+msgid "404100 Furnizori de imobilizări"
+msgstr "404100 Suppliers of fixed assets"
+
+msgid "14.520,00"
+msgstr "14,520.00"
+
+msgid "Apăsați butonul **Activ(e)** ① și deschideți mijlocul fix."
+msgstr "Click the **Asset(s)** button ① and open the fixed asset."
+
+msgid "În pagina **Elemente jurnal**, verificați contul 404100 ②."
+msgstr "On the **Journal Items** tab, check account 404100 ②."
+
+msgid "![Factura cu butonul Activ(e) și linia de credit pe contul 404100](images/mfa_04_factura.png)"
+msgstr "![The bill with the Asset(s) button and the credit line on account 404100](images/mfa_04_factura.png)"
+
+msgid "Factura cu butonul Activ(e) și linia de credit pe contul 404100"
+msgstr "The bill with the Asset(s) button and the credit line on account 404100"
+
+msgid "5. Completați informațiile mijlocului fix"
+msgstr "5\\. Fill in the information of the fixed asset"
+
+msgid "Lista mijloacelor fixe este în **Contabilitate → Contabilitate → Active și pasive → Active**. Mijlocul fix din factură este în starea **Ciornă**."
+msgstr "The list of fixed assets is in **Accounting → Accounting → Assets & Liabilities → Assets**. The fixed asset from the bill is in the **Draft** state."
+
+msgid "În pagina **Active**:"
+msgstr "On the **Asset** tab:"
+
+msgid "Verificați **Model activ**, **Metodă**, **Durată**, **Cont de Devalorizare**, **Cont de cheltuieli** și **Jurnal**."
+msgstr "Check **Asset Model**, **Method**, **Duration**, **Depreciation Account**, **Expense Account** and **Journal**."
+
+msgid "Apăsați **Generează nr. inventar** sau completați **Nr. inventar** manual."
+msgstr "Click **Generate Inventory Number** or fill in **Inventory Number** manually."
+
+msgid "**Atenție:** verificați modelul la fiecare bun. Contul 213300 poate propune modelul pentru autoturisme, iar 213200 pe cel pentru aparate de măsură. Pentru o utilitară sau un calculator, schimbați modelul."
+msgstr "**Warning:** check the model for each asset. Account 213300 can propose the model for cars, and 213200 the model for measuring devices. For a van or a computer, change the model."
+
+msgid "În pagina **Informații RO** ①:"
+msgstr "On the **RO Information** tab ①:"
+
+msgid "Completați **Data PIF** ②, adică data punerii în funcțiune."
+msgstr "Fill in **Commissioning Date (PIF)** ②, which is the date when the asset is put in use."
+
+msgid "Completați **Locație** ③ și **Responsabil custodie** ④."
+msgstr "Fill in **Location** ③ and **Custody Responsible** ④."
+
+msgid "Verificați **DNU catalog HG 2139/2004 (ani)** și **Cod de clasificare (HG 2139/2004)**. Valorile vin din model."
+msgstr "Check **Normal Useful Life - GD 2139/2004 (years)** and **Classification Code (GD 2139/2004)**. The values come from the model."
+
+msgid "Verificați grupul **Amortizare fiscală**."
+msgstr "Check the **Fiscal Depreciation** group."
+
+msgid "![Pagina Informații RO cu data punerii în funcțiune, locația, responsabilul și butonul Confirmă](images/mfa_05_informatii.png)"
+msgstr "![The RO Information tab with the commissioning date, the location, the custodian and the Confirm button](images/mfa_05_informatii.png)"
+
+msgid "Pagina Informații RO cu data punerii în funcțiune, locația, responsabilul și butonul Confirmă"
+msgstr "The RO Information tab with the commissioning date, the location, the custodian and the Confirm button"
+
+msgid "Pentru un autoturism din categoria M1, bifați **Autoturism M1**. Fiscal, amortizarea se deduce în limita a 1.500 lei pe lună pentru fiecare autoturism, cu excepțiile din lege. În contabilitate, amortizarea se înregistrează integral."
+msgstr "For a car in category M1, select **M1 Passenger Car**. For tax purposes, the depreciation is deducted up to 1,500 lei per month for each car, with the exceptions in the law. In the accounting records, the depreciation is recorded in full."
+
+msgid "Grupul **Recepție** cuprinde documentul, comisia și constatările. Odoo completează **Nr. PV de recepție** la confirmare."
+msgstr "The **Reception** group contains the document, the committee and the findings. Odoo fills in **Reception Report No.** at confirmation."
+
+msgid "Metoda de amortizare"
+msgstr "The depreciation method"
+
+msgid "Metodă"
+msgstr "Method"
+
+msgid "Când o folosiți"
+msgstr "When to use it"
+
+msgid "**Linie dreaptă**"
+msgstr "**Straight Line**"
+
+msgid "Aceeași sumă în fiecare lună. Este metoda modelelor românești."
+msgstr "The same amount each month. It is the method of the Romanian models."
+
+msgid "**Conform planului fiscal (RO)**"
+msgstr "**As Fiscal Board (RO)**"
+
+msgid "Amortizarea contabilă urmează planul fiscal, de exemplu cel accelerat."
+msgstr "The accounting depreciation follows the tax schedule, for example the accelerated schedule."
+
+msgid "Alegeți **Conform planului fiscal (RO)** numai dacă firma are aceeași politică în contabilitate și în fiscal."
+msgstr "Select **As Fiscal Board (RO)** only if the company has the same policy for accounting and for tax."
+
+msgid "6. Confirmați mijlocul fix"
+msgstr "6\\. Confirm the fixed asset"
+
+msgid "**Atenție:** notele pentru lunile deja trecute se postează imediat. Verificați datele și conturile înainte de confirmare."
+msgstr "**Warning:** the entries for months that are already past are posted immediately. Check the dates and the accounts before confirmation."
+
+msgid "Apăsați **Confirmă** ⑤."
+msgstr "Click **Confirm** ⑤."
+
+msgid "Odoo trece mijlocul fix în starea **În execuție** ① și calculează planul de amortizare. Amortizarea începe din luna următoare punerii în funcțiune."
+msgstr "Odoo moves the fixed asset to the **Running** state ① and calculates the depreciation schedule. The depreciation starts in the month after the commissioning."
+
+msgid "Deschideți pagina **Panou Devalorizare** ②."
+msgstr "Open the **Depreciation Board** tab ②."
+
+msgid "Verificați prima lună ③ și suma lunară."
+msgstr "Check the first month ③ and the monthly amount."
+
+msgid "![Mijlocul fix în execuție, cu planul de amortizare de 125 lei pe lună](images/mfa_06_plan.png)"
+msgstr "![The running fixed asset, with the depreciation schedule of 125 lei per month](images/mfa_06_plan.png)"
+
+msgid "Mijlocul fix în execuție, cu planul de amortizare de 125 lei pe lună"
+msgstr "The running fixed asset, with the depreciation schedule of 125 lei per month"
+
+msgid "În exemplu, punerea în funcțiune este pe 20 iunie, iar prima notă este la 31 iulie. Fiecare lună are nota:"
+msgstr "In the example, the commissioning is on June 20, and the first entry is on July 31. Each month has the entry:"
+
+msgid "681100 Cheltuieli cu amortizarea"
+msgstr "681100 Depreciation expenses"
+
+msgid "125,00"
+msgstr "125.00"
+
+msgid "281300 Amortizarea instalațiilor și mijloacelor de transport"
+msgstr "281300 Depreciation of installations and means of transport"
+
+msgid "Notele lunilor următoare rămân în ciornă și se postează la data lor."
+msgstr "The entries of the following months stay in draft and are posted on their date."
+
+msgid "Amortizarea cumulată în anul următor"
+msgstr "The accumulated depreciation in the following year"
+
+msgid "**Atenție:** la 1 ianuarie, **Balanța de verificare** nu reportează soldul conturilor 28x. Suma apare în **Rezultat reportat**, deși nu este rezultat."
+msgstr "**Warning:** on January 1, the **Trial Balance** does not carry forward the balance of the 28x accounts. The amount appears in **Result Brought Forward**, although it is not a result."
+
+msgid "În exemplu, contul 281300 are sold creditor 1.114,58 lei la 31.12.2026. În balanța pe ianuarie 2027, contul nu mai apare."
+msgstr "In the example, account 281300 has a credit balance of 1,114.58 lei on 12/31/2026. In the trial balance for January 2027, the account no longer appears."
+
+msgid "Verificați amortizarea cumulată în **Registrul imobilizărilor (RO)**, nu în balanța anului nou."
+msgstr "Check the accumulated depreciation in the **Fixed Assets Register (RO)**, not in the trial balance of the new year."
+
+msgid "Pentru soldul corect în balanță, alegeți o perioadă care începe înainte de prima amortizare."
+msgstr "For the correct balance in the trial balance, select a period that starts before the first depreciation."
+
+msgid "Nu faceți notă contabilă pentru această diferență. Soldul din contabilitate este corect; numai afișarea este greșită."
+msgstr "Do not create a journal entry for this difference. The balance in the accounting records is correct; only the display is wrong."
+
+msgid "Casarea, vânzarea, reevaluarea, punerea în funcțiune din 231, închiderea lunii și registrul sunt în articolul [Mijloace fixe: operațiuni și rapoarte](mijloace-fixe-operatiuni.md)."
+msgstr "The disposal, the sale, the revaluation, the commissioning from 231, the month closing and the register are in the article [Fixed assets: operations and reports](mijloace-fixe-operatiuni.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Factura nu a creat mijlocul fix."
+msgstr "The bill did not create the fixed asset."
+
+msgid "Verificați contul liniei. În pagina **Automatizare** a contului, **Automatizează activul** nu trebuie să fie pe **Nu**."
+msgstr "Check the account of the line. On the **Automation** tab of the account, **Automate Asset** must not be set to **No**."
+
+msgid "Bunul este un teren sau o investiție în curs."
+msgstr "The asset is land or an investment in progress."
+
+msgid "Conturile 211 și 231 nu creează mijloc fix din factură. Pentru 231, folosiți punerea în funcțiune."
+msgstr "Accounts 211 and 231 do not create a fixed asset from the bill. For 231, use the commissioning."
+
+msgid "Data PIF este înaintea datei de achiziție."
+msgstr "The commissioning date is before the acquisition date."
+
+msgid "Odoo refuză data. Corectați **Data PIF** sau **Dată achiziție**."
+msgstr "Odoo refuses the date. Correct **Commissioning Date (PIF)** or **Acquisition Date**."
+
+msgid "Data PIF lipsește."
+msgstr "The commissioning date is missing."
+
+msgid "Amortizarea pornește din luna următoare achiziției. Completați data înainte de confirmare."
+msgstr "The depreciation starts in the month after the acquisition. Fill in the date before confirmation."
+
+msgid "Durata firmei diferă de cea din catalog."
+msgstr "The duration in the company is different from the duration in the catalog."
+
+msgid "Modificați **Durată** înainte de confirmare și documentați politica."
+msgstr "Change **Duration** before confirmation and document the policy."
+
+msgid "Bunul se recepționează fără factură."
+msgstr "The asset is received without a bill."
+
+msgid "Nu creați un al doilea activ când sosește factura. Stabiliți fluxul prin politica contabilă."
+msgstr "Do not create a second asset when the bill arrives. Set the flow in the accounting policy."
+
+msgid "Ați confirmat cu date greșite."
+msgstr "You confirmed with wrong data."
+
+msgid "Nu ștergeți notele postate. Stabiliți corecția prin politica contabilă."
+msgstr "Do not delete the posted entries. Set the correction according to the accounting policy."
+
+msgid "**Proces:** CB028"
+msgstr "**Process:** CB028"
+
