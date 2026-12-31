@@ -116,3 +116,5 @@ Pentru a vedea nota contabilă a unei facturi, deschideți pagina **Elemente jur
 | Factura de avans este încă în **Ciornă**. | Confirmați factura. Câmpul **Deja facturat** numără numai avansurile confirmate. |
 | Fereastra afișează un avertisment despre **Facturi ciornă**. | Deschideți facturile ciornă și verificați-le înainte de a crea altă factură. |
 | Stocul nu ajunge pentru toată comanda. | Urmați articolul [Comandă de vânzare - livrare cu restanță](comanda-de-vanzare-livrare-cu-restanta.md). |
+
+**Proces:** VZ007

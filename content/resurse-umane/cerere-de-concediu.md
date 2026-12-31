@@ -82,3 +82,5 @@ Pentru o cerere în așteptare:
 | Aveți nevoie de cerere tipărită | Dacă există în meniul ⋮ al cererii, apăsați **Cerere de concediu (RO)**. |
 
 Aprobarea este descrisă în articolul [Aprobare cerere de concediu](aprobare-cerere-de-concediu.md).
+
+**Proces:** RU004

@@ -100,3 +100,5 @@ Pentru export și registru, vedeți [Declarația 101 și registrul de evidență
 | Ați postat note după calcul. | Anulați calculul, readuceți-l în ciornă și calculați din nou. |
 | Impozit minim pe cifra de afaceri (peste 50 de milioane de euro în anul precedent; 0,5% pentru 2026). | Calculați-l cu contabilul; declarația se completează manual. |
 | Închideți exercițiul din checklist. | Postați nota de impozit, apoi închideți 691 pe 121, apoi validați luna decembrie. |
+
+**Proces:** CB042

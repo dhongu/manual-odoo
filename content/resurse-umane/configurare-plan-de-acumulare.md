@@ -82,3 +82,5 @@ Prima perioadă se calculează proporțional dacă alocarea începe în mijlocul
 | Nu puteți șterge planul | Ștergeți sau anulați întâi alocările care îl folosesc. |
 
 Vedeți și articolele [Configurare tipuri de concediu](configurare-tipuri-de-concediu.md) și [Aprobare cerere de concediu](aprobare-cerere-de-concediu.md).
+
+**Proces:** RU006

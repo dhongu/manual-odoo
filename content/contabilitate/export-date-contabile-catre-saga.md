@@ -94,3 +94,5 @@ Numele fișierelor din arhivă pot diferi puțin, în funcție de jurnale. Numai
 | Conexiunea cade în timpul exportului. | Căutați întâi în **Exporturi SAGA**: arhiva poate fi deja salvată. |
 | Diferența de control nu este zero. | Verificați dacă ați exclus jurnale, dacă ați inclus documente anulate sau dacă o factură de furnizor este pe un cont de venituri. |
 | Firma aplică TVA la încasare. | TVA exigibilă o calculează SAGA la import. Comparați cu decontul din Odoo. |
+
+**Proces:** CB006

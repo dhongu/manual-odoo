@@ -87,3 +87,5 @@ Dacă este disponibilă doar o parte din cantitate, transferul apare **Pregătit
 | Apare mesajul **Alertă de probleme de transfer! Validarea unui transfer de cantitate zero?** | Nicio cantitate nu este rezervată sau completată. Verificați stocul din locația sursă. |
 | Nu vedeți câmpurile **Locația sursă** și **Locația destinație**. | Selectați opțiunea **Locații de stocare** în setările de inventar. |
 | Trebuie să mutați marfa înapoi. | Pe transferul validat, apăsați **Retur**. |
+
+**Proces:** ST004

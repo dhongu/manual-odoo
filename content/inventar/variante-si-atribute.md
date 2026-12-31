@@ -102,3 +102,5 @@ Pentru o variantă care nu se mai vinde, arhivați-o, nu o ștergeți. Astfel p�
 ## Reguli și căutare
 
 Grupurile de atribute, atributele Da/Nu, atributele obligatorii și căutarea după valori sunt descrise în **Variante și atribute: reguli și căutare**.
+
+**Proces:** ST002

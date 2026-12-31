@@ -49,3 +49,5 @@ Politica **Preplătit/Preț fix** facturează la începutul perioadei. Celelalte
 - Repetați pentru fiecare plan și salvați.
 
 ![Prețurile lunar și anual ale produsului](images/apr_05_preturi_recurente.png)
+
+**Proces:** AB002

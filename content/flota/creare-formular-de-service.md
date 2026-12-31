@@ -41,3 +41,5 @@ Din bara de etape, alegeți **Nou(ă)**, **În execuție**, **Efectuat** sau **A
 ![Lista de servicii cu lucrarea înregistrată pentru vehiculul DEMO-001](images/fse_03_lista.png)
 
 Pe fișa vehiculului, butonul **Servicii** arată lucrările acelui vehicul.
+
+**Proces:** FLT004

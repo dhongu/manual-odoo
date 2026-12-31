@@ -117,3 +117,5 @@ Continuarea, cu pașii 7–8, este în [Onorariul comisionarului și urmărirea 
 | Factura este în valută. | Transcrieți din DVI sumele în lei. Vama folosește cursul vamal, iar factura se înregistrează la cursul BNR. Nu corectați diferența dintre ele. |
 | Ați greșit sumele și ați validat. | Costul validat nu se anulează. Stabiliți corecția cu contabilul. |
 | Importul este scutit, urmat de livrare în alt stat UE. | La **Regim vamal**, alegeți 4200 și confirmați tratamentul cu contabilul. |
+
+**Proces:** CB027

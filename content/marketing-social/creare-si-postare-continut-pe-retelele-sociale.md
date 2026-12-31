@@ -80,3 +80,5 @@ Postarea trece în starea **Programat**. Odoo o publică la data aleasă.
 | Vreți să refolosiți o postare publicată. | Apăsați **Duplicare**. |
 
 Pentru gruparea postărilor, vedeți [Creare campanie de marketing social](creare-campanie-de-marketing-social.md).
+
+**Proces:** MKTS001

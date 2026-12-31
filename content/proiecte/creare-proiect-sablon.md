@@ -69,3 +69,5 @@ Etapele de sarcină pot fi diferite de la un proiect la altul. Adăugați sau sc
 |---|---|
 | Ați convertit din greșeală | Folosiți opțiunea de anulare din notificarea care apare după conversie. |
 | Aveți nevoie de proiectul original | Îl găsiți cu filtrul **Arhivat** din lista proiectelor. |
+
+**Proces:** PT007

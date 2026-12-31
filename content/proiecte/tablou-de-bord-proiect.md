@@ -77,3 +77,5 @@ Costul din pontaje se calculează din costul orar al angajatului. Raportul pentr
 | Vreți o prognoză | Deschideți **Proiect → Raportare → Marje prognozate**. Raportul apare numai dacă funcția este instalată. |
 
 Documentația Odoo: [Tablou de bord proiect](https://www.odoo.com/documentation/20.0/ro/applications/services/project/project_management/project_dashboard.html).
+
+**Proces:** PT006

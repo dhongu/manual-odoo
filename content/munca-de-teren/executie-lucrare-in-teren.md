@@ -104,3 +104,5 @@ Facturați în aceeași lună cu lucrarea. Dacă factura rămâne pentru luna ur
 | Intervenția nu are comandă de vânzare. | La **Completat**, Odoo creează una. Serviciul vine din **Serviciu de facturat** de pe angajat, altfel din serviciul implicit pe pontaj. |
 | Clientul nu este de față. | Trimiteți raportul cu **Trimite raport**, după **Completat**. |
 | Clientul semnează înainte de **Completat**. | Butonul apare și atunci, dar raportul semnat nu conține orele. |
+
+**Proces:** FS003

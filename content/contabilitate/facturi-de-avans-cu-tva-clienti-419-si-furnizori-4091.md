@@ -111,3 +111,5 @@ Dacă anulați factura finală sau o readuceți în **Ciornă**, avansul reapare
 | Dumneavoastră sau furnizorul aplicați TVA la încasare. | TVA poate sta pe 4428 până la plată. Verificați taxa cu contabilul. |
 | Factura de avans a furnizorului a venit deja din RO e-Factura. | Nu o creați a doua oară. Întrebați consultantul cum o marcați ca factură de avans. |
 | Furnizorul este din străinătate sau se aplică taxare inversă. | Regularizarea are alte reguli. Întrebați contabilul. |
+
+**Proces:** CB029

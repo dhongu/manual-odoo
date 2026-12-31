@@ -64,3 +64,5 @@ Lista arată fiecare înregistrare cu data, proiectul, sarcina, descrierea și t
 | Totalul din grilă apare cu roșu | Orele pontate sunt sub programul angajatului pentru perioada respectivă. |
 
 Documentația Odoo: [Rate de facturare](https://www.odoo.com/documentation/20.0/ro/applications/services/timesheets/billing_rates.html).
+
+**Proces:** FDP001

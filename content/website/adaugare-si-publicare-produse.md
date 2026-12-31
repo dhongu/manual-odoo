@@ -83,3 +83,5 @@ Puteți publica și din fișă: în pagina **eCommerce**, activați comutatorul 
 | Clientul nu vede produsul. | Verificați că eticheta din bara de sus arată **Publicat**. |
 | Vreți să publicați produsul mai târziu. | În pagina **eCommerce** a fișei, completați **Publică la**. |
 | Vreți să ascundeți un produs. | Apăsați din nou comutatorul de publicare. |
+
+**Proces:** WB002

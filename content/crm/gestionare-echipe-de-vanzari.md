@@ -71,3 +71,5 @@ Odoo completează câmpul **Depozit** cu depozitul echipei. Verificați depozitu
 | Echipa nu are depozit implicit. | Odoo păstrează depozitul existent pe ofertă. |
 | Comanda vine din import sau dintr-o integrare. | Odoo nu aplică depozitul echipei. Verificați depozitul pe comandă. |
 | Un șef de echipă trebuie să vadă doar documentele echipei lui. | Cu aceeași funcție instalată, cereți administratorului grupul **Team Manager**. |
+
+**Proces:** CR001

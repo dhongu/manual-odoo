@@ -68,3 +68,5 @@ Funcțiile de mai jos apar numai dacă sunt instalate la dumneavoastră.
 | O componentă are înlocuitori acceptați. | Definiți-i pe linia componentei, cu coloana **Substituție** și butonul **Alternative**. |
 | Cantitatea depinde de atributele variantei. | Scrieți o formulă în coloana **Quantity Formula**. |
 | Produsul se obține prin diluare sau concentrare. | Completați **Concentrație**, **Concentrație primară** și **Tip ingredient**. |
+
+**Proces:** PD001

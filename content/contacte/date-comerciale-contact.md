@@ -51,3 +51,5 @@ Dacă avertismentele sunt activate în setări, pagina are și un câmp de avert
 | Firma are puncte de lucru cu alte conturi | Contul bancar se adaugă pe firmă, nu pe adresă. |
 
 Vedeți și articolul [Creare cont bancar în contact](creare-cont-bancar-in-contact.md).
+
+**Proces:** CT001

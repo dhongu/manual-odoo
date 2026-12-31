@@ -130,3 +130,5 @@ Raportul se deschide filtrat pe produs.
 | Factura sosește după o închidere care a acoperit recepția. | Anunțați contabilul: marfa este de două ori pe **371**. El alege corecția. |
 | Luna se încheie, iar factura pentru marfa primită nu a sosit. | Contabilul înregistrează datoria prin **408** și corectează nota la sosirea facturii. Nu folosiți **Generează înregistrări** în locul acestei note. |
 | **Diferență** este diferită de zero după închidere. | Deschideți **Explică diferența** și tratați cauzele rămase cu contabilul. |
+
+**Proces:** ST007

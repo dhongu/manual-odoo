@@ -119,3 +119,5 @@ Dacă returnați materiale consumate într-un an deja închis, întrebați conta
 | Consumați o marfă destinată vânzării. | Întrebați contabilul înainte. Poate fi nevoie să o mutați întâi într-o gestiune de materiale. |
 | Consumați materiale înainte să sosească factura. | Anunțați contabilul. Recepția obișnuită nu are notă contabilă, deci contul de stoc poate avea temporar sold creditor. |
 | Consumul depășește norma firmei sau materialele lipsesc. | Nu acoperiți lipsa cu un bon de consum. Întrebați contabilul; poate fi nevoie de ajustarea TVA-ului dedus. |
+
+**Proces:** ST012

@@ -106,3 +106,5 @@ Lista **Corespondenta** arată coloanele **Dată**, **Subiect**, **Responsabil**
 | Vreți să comparați două variante. | În pagina **Setări**, bifați **Permite testare A / B**. |
 | Trimiteți prin SMS. | Este nevoie de aplicația de marketing prin SMS. |
 | Vreți să legați trimiterea de o campanie. | Activați **Campanii Corespondență**, apoi completați **Campanie** în pagina **Setări**. |
+
+**Proces:** MKT002

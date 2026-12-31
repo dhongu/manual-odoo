@@ -54,3 +54,5 @@ Eticheta politicii își schimbă culoarea:
 | Roșu | Termenul este depășit |
 
 Pentru analiză, deschideți **Raportare → Stare Analiză SLA**.
+
+**Proces:** HP003

@@ -70,3 +70,5 @@ Verificați pe ecran perioada și soldurile înainte de export.
 | Contul nu apare. | Verificați perioada și starea documentelor. |
 | O linie cu minus nu are cont corespondent. | Deschideți nota liniei. |
 | Apare **Diverși** și vreți conturile exacte. | Deschideți nota liniei. |
+
+**Proces:** CB025

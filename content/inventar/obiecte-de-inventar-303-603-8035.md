@@ -102,3 +102,5 @@ Scoaterea din gestiune, documentele tipăribile și reconcilierea contului 8035 
 | Darea în folosință este refuzată din lipsă de stoc. | Verificați recepția și depozitul fișei. |
 | Doriți darea în folosință numai după factură. | Pe companie, selectați **Cere factura înainte de darea în folosință**. |
 | Factura vine după darea în folosință, la alt preț. | Fișa și notele nu se modifică. Trimiteți contabilului diferența, pentru regularizarea conturilor și a fișei. Ca să evitați situația, selectați pe companie **Cere factura înainte de darea în folosință**. |
+
+**Proces:** ST013

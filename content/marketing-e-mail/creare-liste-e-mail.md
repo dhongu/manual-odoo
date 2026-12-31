@@ -82,3 +82,5 @@ Butoanele de sus arată situația listei:
 | Nu mai folosiți lista. | În meniul ⋮, selectați **Arhivează**. |
 
 Pentru trimiterea unui mesaj către listă, vedeți [Crearea unui e-mail](crearea-unui-e-mail.md).
+
+**Proces:** MKT001

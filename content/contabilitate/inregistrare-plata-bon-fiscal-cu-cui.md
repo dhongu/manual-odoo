@@ -90,3 +90,5 @@ Bonul trece în starea **Plătit**.
 | Ați plătit cu cardul firmei. | La plată, selectați jurnalul de bancă. |
 | Un angajat a plătit din avans de trezorerie. | Urmați articolul despre decontul din avans de trezorerie. |
 | Bonul rămâne **În plată**. | Verificați **Cont Plată** din jurnalul folosit. |
+
+**Proces:** CB011

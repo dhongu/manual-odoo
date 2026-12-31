@@ -81,3 +81,5 @@ O factură fără stare nu a fost trimisă în SPV. Pentru mai multe facturi tri
 | Apare mesajul **Partenerul(ii) trebuie să aibă o adresă de email**. | Completați e-mailul clientului sau deselectați **prin e-mail**. |
 | Factura are starea **Respins** sau **Neindexat**. | Vedeți [E-factura clienți: corectare și trimitere automată](e-factura-clienti-corectare-si-trimitere-automata.md). |
 | Vreți să vedeți răspunsurile din SPV ca listă de mesaje. | Vedeți [Mesaje SPV](mesaje-spv.md). |
+
+**Proces:** CB001

@@ -105,3 +105,5 @@ Factura trece în starea **Postat**.
 | Factura nu a sosit până la sfârșitul lunii. | Trimiteți contabilului lista recepțiilor nefacturate. El înregistrează marfa pe 408 și corectează nota la sosirea facturii. |
 | Furnizorul este din altă țară. | Cereți contabilului taxa potrivită înainte de confirmarea facturii. |
 | Furnizorul aplică TVA la încasare. | TVA-ul se deduce la plată. Cereți contabilului taxa potrivită. |
+
+**Proces:** AC001

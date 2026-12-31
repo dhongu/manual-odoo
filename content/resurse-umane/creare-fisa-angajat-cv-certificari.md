@@ -72,3 +72,5 @@ Odoo afișează angajatul, certificarea și perioada de valabilitate. Cu **Nou(�
 |---|---|
 | Lipsește pagina **Certificări** | Definiți întâi un tip cu **Certificare** activ (pasul 3). |
 | Lipsește competența din listă | Un ofițer de resurse umane o adaugă în **Tipurile Aptitudinii**. |
+
+**Proces:** RU002

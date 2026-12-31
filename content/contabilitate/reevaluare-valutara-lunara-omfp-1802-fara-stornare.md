@@ -110,3 +110,5 @@ Nota de stornare folosește aceleași conturi, cu sume negative (stornare în ro
 | Există solduri în valută pe 408, 418, 413, 451, 453, 267, 508, 541 sau 542. | Odoo le poate omite, dacă pe cont nu este setată valuta. Comparați lista cu balanța și anunțați contabilul. |
 | Factura este în lei, dar se plătește la cursul valutei. | Nu intră în acest ecran. Contabilul înregistrează diferența pe 668 sau 768. |
 | Cursul a fost introdus manual. | Păstrați data publicării. Calculați reevaluarea înainte de a introduce cursul din prima zi a lunii următoare. |
+
+**Proces:** CB024

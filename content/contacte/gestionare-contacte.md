@@ -66,3 +66,5 @@ O adresă nouă pornește cu adresa firmei. Modificați-o înainte de salvare.
 | Nu vedeți pagina **Facturare** | Aveți nevoie de drept în aplicația de facturare sau contabilitate. |
 
 Vedeți și articolele [Datele comerciale și de facturare ale contactului](date-comerciale-contact.md) și [Datele personale și partenerul generic](date-personale-si-partener-generic.md).
+
+**Proces:** CT001

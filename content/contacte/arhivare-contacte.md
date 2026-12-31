@@ -37,3 +37,5 @@ Lista cuprinde și contacte de sistem, de exemplu **OdooBot**. Căutați după n
 |---|---|
 | **Nu puteți arhiva contactele legate de un utilizator activ.** | Arhivați întâi utilizatorul. |
 | Arhivați o firmă | Persoanele și adresele ei rămân active. Arhivați-le separat. |
+
+**Proces:** CT004

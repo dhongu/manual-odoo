@@ -59,3 +59,5 @@ Aveți nevoie de aplicația **Proiect**.
 Activitățile fără proiect au un lacăt și sunt private: le văd doar persoanele alocate.
 
 ![Sarcinile mele din Proiect: activitățile private au lacăt](images/con_todo_in_proiect.png)
+
+**Proces:** ES002

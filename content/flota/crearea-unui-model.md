@@ -44,3 +44,5 @@ Categoriile se administrează și din **Flotă → Configurare → Categorii**.
 ## Rezultatul
 
 Modelul apare în lista de modele, sub producătorul lui. Continuați cu [Crearea unui nou vehicul](crearea-unui-nou-vehicul.md).
+
+**Proces:** FLT002

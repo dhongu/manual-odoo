@@ -106,3 +106,5 @@ Dacă ați greșit și decontul **nu este depus la ANAF**, apăsați meniul **�
 Dacă exportul se oprește din cauza codului CAEN, completați un cod real de 4 cifre.
 
 Mai departe: [D390 — Declarație recapitulativă UE](d390-declaratie-recapitulativa-ue.md).
+
+**Procese:** CB014, CB044

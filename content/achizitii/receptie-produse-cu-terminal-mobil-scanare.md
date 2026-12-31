@@ -106,3 +106,5 @@ Pe o recepție venită din comandă, cantitatea este deja completată, deci scan
 | La scanarea pe formular apare mesajul „Lotul este deja prezent în listă” pentru un produs nou. | Verificați linia adăugată; la produsele fără lot, linia este adăugată. |
 | Produsele au loturi sau numere de serie. | Cereți consultantului configurarea tipului de operație înainte de prima recepție. |
 | Scanarea pe formular nu funcționează. | Verificați bifa **Permite adăugarea de produse prin scanare** pe tipul de operație. |
+
+**Proces:** AC008

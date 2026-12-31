@@ -86,3 +86,5 @@ Ca să opriți aplicarea automată, apăsați **Setați manual**. Tranzacțiile 
 | Apar modele pe care nu le-ați creat. | Odoo le creează când setați același cont pe tranzacții cu descrieri asemănătoare. Ștergeți filtrul **Creat de utilizator** ca să le vedeți. |
 | Ați automatizat un model fără linie de contrapartidă. | Modelul nu face nimic. Completați-l sau apăsați **Setați manual**. |
 | O reconciliere automată este greșită. | Anulați reconcilierea și corectați condițiile modelului. |
+
+**Proces:** CB020

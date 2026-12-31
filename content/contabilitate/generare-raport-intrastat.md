@@ -98,3 +98,5 @@ Exportul nu verifică datele lipsă. Faceți întâi pasul 5.
 | Aplicația INS refuză versiunile de nomenclator. | Aliniați versiunile din setări cu cele din aplicația INS. |
 | Vreți să comparați cu D390. | Apăsați **Reconciliere D390**, dacă apare. Verificați diferențele înainte de depunere. |
 | Aveți și servicii intracomunitare. | Nu se declară în Intrastat. Apar în D390, după regulile de TVA. |
+
+**Proces:** CB019

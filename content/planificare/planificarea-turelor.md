@@ -60,3 +60,5 @@ Starea turei devine **Programat**. În calendar, turele în ciornă apar hașura
 | La **Publică** apare o fereastră care cere **Email serviciu**. | Completați adresa angajatului și apăsați **Salvează**. |
 | Angajatul nu poate lua tura. | Angajatul apasă **Cereți un înlocuitor** pe tura publicată. Verificați opțiunea din **Configurare → Setări**, la **Modificări de ture**. |
 | Aveți nevoie de o tură care se repetă. | Apăsați pictograma de repetare de lângă **Dată** și completați intervalul. |
+
+**Proces:** Plan0002

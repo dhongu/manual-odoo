@@ -156,3 +156,5 @@ Registrul arată numai mijloacele fixe confirmate. Pentru fiecare bun vedeți nu
 | Bunul casat are o subvenție nerecunoscută. | Cereți contabilului să treacă pe venituri suma rămasă pe 475. |
 | Ați casat un bun din greșeală. | Nu modificați singur notele. Cereți contabilului corecția. |
 | Cumpărătorul primește factura înainte de predare. | Stabiliți cu contabilul momentul cedării. |
+
+**Proces:** CB028

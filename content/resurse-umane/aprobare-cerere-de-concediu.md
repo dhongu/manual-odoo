@@ -80,3 +80,5 @@ Pentru o cerere de concediu pentru mai mulți angajați, folosiți **Timp liber 
 | Vreți un raport | Deschideți **Concediu → Raportare**: **după Angajat**, **după Tip** sau **Sold**. **Sold** apare doar la administrator. |
 
 Vedeți și articolul [Cerere de concediu](cerere-de-concediu.md).
+
+**Proces:** RU005

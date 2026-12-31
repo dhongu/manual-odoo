@@ -61,3 +61,5 @@ Toate operațiile se văd și în **Producție → Configurare → Operații**.
 |---|---|
 | O operație poate începe doar după alta. | În pagina **Diverse** a listei de materiale, bifați **Dependențe personalizate între operații**. Apoi completați operațiile care o blochează. |
 | Aveți operații identice în altă listă. | Apăsați **Copiază operațiile existente**. |
+
+**Proces:** PD002

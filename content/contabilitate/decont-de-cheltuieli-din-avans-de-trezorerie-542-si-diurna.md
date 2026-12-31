@@ -129,3 +129,5 @@ Diurna neimpozabilă este limitată și la 3 salarii de bază, calculate pe zile
 | Lipsesc butoanele **Avans** sau **Validează**. | Verificați rolul utilizatorului. |
 
 Pentru cardul de firmă și varianta cu soldul 542 urmărit pe angajat, vedeți [Decont cu card de firmă și sold 542](decont-de-cheltuieli-card-de-firma-si-sold-542.md).
+
+**Proces:** CB022

@@ -57,3 +57,5 @@ Acest pas este pentru cine administrează prezențele.
 | Este activă **Fă fotografii la înregistrarea sosirii** | Fereastra folosește camera la intrare. Permiteți browserului accesul la cameră. |
 | Este activă **Gestionarea pauzei la plecare** | Puteți înregistra durata pauzei după ieșire. |
 | Aveți dreptul **Modificare proprie a prezenței** | Puteți corecta, din fereastră, pontajele proprii nevalidate. Dacă firma nu folosește validarea, le puteți corecta pe toate. |
+
+**Proces:** PR0001

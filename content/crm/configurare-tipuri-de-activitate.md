@@ -78,3 +78,5 @@ Odoo deschide o activitate nouă, cu tipul următor deja selectat. Verificați d
 |---|---|
 | Nu aveți o activitate următoare. | În fereastra **Efectuat**, apăsați **Efectuat**. |
 | Un tip nu mai este folosit. | Arhivați tipul din meniul ⋮ al formularului. |
+
+**Proces:** CR002

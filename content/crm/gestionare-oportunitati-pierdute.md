@@ -60,3 +60,5 @@ Oportunitatea revine în flux, în etapa în care era. Odoo șterge motivul pier
 |---|---|
 | Nu găsiți motivul potrivit. | Creați motivul din lista **Motivele pierderii**, apoi marcați oportunitatea. |
 | Vreți să vedeți pierderile pe motive. | Cu filtrul **Pierdut(ă)** activ, grupați după **Motivul pierderii**. |
+
+**Proces:** CR003

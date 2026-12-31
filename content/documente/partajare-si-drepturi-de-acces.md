@@ -59,3 +59,5 @@ Când partajarea nu mai este necesară, alegeți **Fără** la **Acces prin link
 | Accesul trebuie să expire singur. | La persoana din listă, folosiți **Setează data expirării**. Opțiunea apare când partajați un singur element. |
 | Vreți să retrageți accesul unei persoane. | La persoana din listă, folosiți **Eliminare membru**, apoi salvați. |
 | Aveți mai mulți colaboratori din aceeași echipă. | Alegeți **Adaugă grupuri** în loc de persoane. |
+
+**Proces:** DC003

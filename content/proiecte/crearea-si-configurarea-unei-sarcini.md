@@ -74,3 +74,5 @@ Odoo calculează **Timp rămas** din timpul alocat minus timpul consumat. Pagina
 | Nu vedeți o sarcină închisă | Ștergeți filtrul **Afișare** din bara de căutare. |
 
 Documentația Odoo: [Crearea sarcinilor](https://www.odoo.com/documentation/20.0/ro/applications/services/project/tasks/task_creation.html).
+
+**Proces:** PT003

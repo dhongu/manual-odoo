@@ -124,3 +124,5 @@ A doua factură conține doar cantitatea din restanță: 4 bucăți.
 | Butonul **Crează factura** nu este evidențiat. | Produsul se facturează pe **Cantități livrate**. Validați întâi livrarea. |
 | Produsul se facturează pe **Cantități comandate**. | Puteți factura toată comanda de la confirmare, chiar dacă livrarea este parțială. |
 | La validare nu apare fereastra **Creați restanță?**. | Verificați setarea **Creați restanță** din tipul de operație al livrărilor. Valoarea **Întreabă** afișează fereastra. |
+
+**Proces:** VZ002

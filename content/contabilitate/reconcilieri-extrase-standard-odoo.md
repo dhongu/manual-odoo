@@ -128,3 +128,5 @@ Dacă nu știți ce reprezintă o sumă, apăsați **Setează contul** și selec
 | Sumele importate sunt de 100 de ori mai mari. | Ștergeți extrasul și importați din nou, cu separatorii corecți. |
 | Apare **Nu puteți șterge o tranzacție dintr-un extras de cont valid.** | Ștergeți întâi extrasul (meniul cardului → **Extrase**), apoi tranzacția din **⋮ → Șterge tranzacția**. |
 | Butonul de anulare lipsește. | Nota este securizată. Întrebați contabilul. |
+
+**Proces:** CB004

@@ -107,3 +107,5 @@ Trimiteți oferta după pașii din articolul [Formular de ofertă - tipărire ș
 - **Șablon dintr-o ofertă existentă.** Administratorul de vânzări poate deschide meniul ⋮ al ofertei și apăsa **Salvează ca șablon**.
 - **Șablonul nu se mai poate schimba.** După confirmarea sau anularea comenzii, câmpul **Șablon** este blocat.
 - **Fișier refuzat.** Antetele și subsolurile acceptă doar fișiere PDF.
+
+**Proces:** VZ009
