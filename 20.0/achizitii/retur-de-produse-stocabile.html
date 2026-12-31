@@ -584,10 +584,9 @@
 <ul class="simple">
 <li><p>În coloana <strong>Necesar</strong>, introduceți cantitatea returnată, de exemplu 3.</p></li>
 <li><p>Ștergeți liniile produselor pe care nu le returnați.</p></li>
-<li><p>Dacă ați primit marfa pe aviz, bifați <strong>Recepție pe aviz</strong> și pe retur.</p></li>
 <li><p>Salvați.</p></li>
 </ul>
-<p><strong>Atenție:</strong> Odoo nu preia bifa de aviz pe retur. Fără bifă, conturile <strong>408</strong> și de stoc rămân cu solduri greșite.</p>
+<p>Dacă ați primit marfa pe aviz, nu bifați nimic în plus pe retur. La validarea returului, Odoo stornează nota pe <strong>408</strong> a recepției.</p>
 <p>Pentru a returna toată marfa, apăsați <strong>Retur toate</strong>. Pentru a aduce toate cantitățile la zero, apăsați <strong>Golește</strong>.</p>
 <p><img alt="Transferul de retur cu cantitatea 3 în coloana Necesar" src="../_images/ac002_03_cantitate_returnata.png" /></p>
 </section>
@@ -598,7 +597,8 @@
 <li><p>Apăsați <strong>Validează</strong>.</p></li>
 </ul>
 <p>Returul trece în starea <strong>Efectuat</strong>. Odoo scade marfa din stoc și din coloana <strong>Primit</strong> a comenzii.</p>
-<p><strong>Atenție:</strong> la recepția obișnuită, returul nu generează notă contabilă. Până la nota de credit, contul de stoc include și marfa returnată. Dacă nota nu sosește până la sfârșitul lunii, anunțați contabilul.</p>
+<p>De regulă, marfa primită pe aviz iese la prețul recepției. În unele cazuri, Odoo folosește costul curent: la cost standard, la evaluare pe lot sau dacă marfa recepției a fost deja consumată.</p>
+<p><strong>Atenție:</strong> la recepția fără notă pe <strong>408</strong>, returul nu generează notă contabilă. Până la nota de credit, contul de stoc include și marfa returnată. Dacă nota nu sosește până la sfârșitul lunii, anunțați contabilul.</p>
 <p><img alt="Returul validat, cu butonul Schimb" src="../_images/ac002_04_retur_validat.png" /></p>
 </section>
 <section id="creati-nota-de-credit">
@@ -665,8 +665,8 @@
 <tr class="row-odd"><td><p>Factura inițială este deja plătită.</p></td>
 <td><p>Nota rămâne ca sumă de recuperat. Cereți banii sau folosiți suma la o factură următoare.</p></td>
 </tr>
-<tr class="row-even"><td><p>Returnați marfă primită pe aviz, cu preț diferit de costul mediu din stoc.</p></td>
-<td><p>Cereți contabilului să verifice soldul contului <strong>408</strong>.</p></td>
+<tr class="row-even"><td><p>Contul <strong>408</strong> are sold pentru recepția returnată.</p></td>
+<td><p>După factură și înainte de nota de credit, soldul este normal. Dacă rămâne sold și după nota de credit, anunțați contabilul.</p></td>
 </tr>
 </tbody>
 </table>

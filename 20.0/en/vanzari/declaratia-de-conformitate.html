@@ -560,6 +560,13 @@
 <li><p>the Trade Register number, which appears if it is filled in in the Romanian localization;</p></li>
 <li><p>the user right in <strong>Sales</strong>, for the declarations menu, and in <strong>Inventory</strong>, for lots and deliveries.</p></li>
 </ul>
+<p>If the company has a form code in its quality management system, the administrator fills it in only once:</p>
+<ul class="simple">
+<li><p>Open <strong>Settings → Users &amp; Companies → Companies</strong> and open the company.</p></li>
+<li><p>Fill in <strong>Declaration of Conformity Form Code</strong>, for example “FC-01”. Save.</p></li>
+</ul>
+<p>The code appears at the end of the declaration, after the signature. If you leave the field empty, nothing appears.</p>
+<p><img alt="The company form, with the Declaration of Conformity Form Code field filled in" src="../_images/dcf_10_companie_cod_formular.en.png" /></p>
 <p>If you work with lots:</p>
 <ul class="simple">
 <li><p>Open <strong>Inventory → Configuration → Settings</strong> and select <strong>Lots &amp; Serial Numbers</strong>. Save.</p></li>
@@ -603,7 +610,8 @@
 <li><p>the company that issues the declaration: name, tax ID, registration number and address;</p></li>
 <li><p>the product name, the lot number and the expiration date, if the lot has an expiration;</p></li>
 <li><p>the list below “is made in accordance with”;</p></li>
-<li><p>the date of the quality control plan.</p></li>
+<li><p>the date of the quality control plan;</p></li>
+<li><p>the form code, if it is filled in on the company.</p></li>
 </ol>
 <p><img alt="Declaration of conformity DC/00001 for a washable paint, with the lot, the expiration date, the standards and the signature line" src="../_images/dcf_03_declaratie_din_lot.en.png" /></p>
 <p>Odoo does not print the signature. Sign the document after printing. The screenshots show a demo company without a tax ID and a registration number.</p>
@@ -634,7 +642,7 @@
 <p><strong>Warning:</strong> do not use the form for products with a use-by date. Keep a copy of the signed document.</p>
 <p>The document shows the company, the work point of the warehouse, the customer’s order and a table with the products. The <strong>Storage Conditions</strong> column takes the text from <strong>Standards</strong> on the product.</p>
 <p>The <strong>Expiration Date</strong> column shows the date from the <strong>Expiration</strong> field of the lot.</p>
-<p>The customer’s reference appears next to the order, so fill in <strong>Customer Reference</strong> on the order. Form 2 has no number and does not appear in the list of declarations.</p>
+<p>The customer’s reference appears next to the order, so fill in <strong>Customer Reference</strong> on the order. Form 2 has no number or form code and does not appear in the list of declarations.</p>
 <p><img alt="Declaration of Conformity 2, with the table of products, quantities, lots and storage conditions" src="../_images/dcf_06_declaratie_formular_2.en.png" /></p>
 </section>
 <section id="tipariti-declaratiile-din-factura">
@@ -659,7 +667,7 @@
 <p><img alt="The list of declarations of conformity, with number, date, product and lot" src="../_images/dcf_08_lista_declaratii.en.png" /></p>
 <p>Declarations created earlier from receipts or from vendor bills stay in the list. Check them and decide what to do with them.</p>
 <p>In the form of a declaration, you can correct <strong>Product</strong>, <strong>Lot</strong> and <strong>Date of Declaration</strong>. The quality references are only displayed. You change them on the product.</p>
-<p><strong>Warning:</strong> a reprinted declaration shows the current references of the product, not those from the first printing.</p>
+<p><strong>Warning:</strong> a reprinted declaration shows the current references of the product and the current code of the company, not those from the first printing.</p>
 <p>To reprint, click the <strong>⋮</strong> menu and select <strong>Print → Declaration of Conformity</strong>.</p>
 <p><img alt="The form of declaration DC/00001, with the product, the lot, the date and the quality references" src="../_images/dcf_09_declaratie_formular.en.png" /></p>
 <p>For a declaration that you make without printing, click <strong>New</strong> in the list. Enter the number manually, because Odoo numbers only the declarations created at printing.</p>
@@ -698,7 +706,10 @@
 <tr class="row-odd"><td><p>The declaration in Romanian or in English</p></td>
 <td><p>The liability text has different content in each language. The two versions are not equivalent. The quality manager approves the text before sending.</p></td>
 </tr>
-<tr class="row-even"><td><p>Form 2 shows “Registration Nr.”</p></td>
+<tr class="row-even"><td><p>At the end of the declaration there is a code that the company does not use</p></td>
+<td><p>Ask the administrator to correct or delete the code on the company.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Form 2 shows “Registration Nr.”</p></td>
 <td><p>The heading is in English and stays empty.</p></td>
 </tr>
 </tbody>

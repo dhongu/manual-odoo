@@ -555,10 +555,33 @@
 <span id="registrul-de-casă"></span><h1>Registrul de casă<a class="headerlink" href="#registrul-de-casa" title="Link to this heading">¶</a></h1>
 <p>În <strong>Registrul de casă</strong> înregistrați și urmăriți mișcările zilnice de numerar ale companiei: încasările de la clienți, plățile către furnizori și transferurile de numerar cu banca.</p>
 <p>Companiile care au încasări sau plăți în numerar întocmesc zilnic registrul de casă. Fiecare registru acoperă o zi de lucru și cuprinde soldul inițial, lista mișcărilor și soldul final. Deoarece păstrează urma fiecărei încasări și plăți, vă ajută să găsiți diferențele de casă înainte de închiderea perioadei contabile.</p>
+<section id="cine-lucreaza-in-registru">
+<span id="cine-lucrează-în-registru"></span><h2>Cine lucrează în registru<a class="headerlink" href="#cine-lucreaza-in-registru" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Rol</p></th>
+<th class="head"><p>Ce poate face</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>Contabil, cu dreptul <strong>Administrator</strong> în aplicația <strong>Contabilitate</strong></p></td>
+<td><p>toate operațiunile, pe toate casele</p></td>
+</tr>
+<tr class="row-odd"><td><p>Casier, cu dreptul <strong>Operator registru de casă</strong></p></td>
+<td><p>înregistrează operații, numără numerarul, înregistrează diferența, tipărește și închide ziua, doar pe casele la care este alocat</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Contabilul alocă fiecare casier în câmpul <strong>Operatori casă</strong> de pe jurnalul casei. Dacă lista este goală, niciun casier nu vede casa.</p>
+<p>Casierul fără alte drepturi contabile nu vede butoanele <strong>Încasare</strong>, <strong>Plată</strong> și <strong>Redeschide</strong>. Încasările și plățile pe factură le înregistrează contabilul sau un utilizator cu dreptul <strong>Facturare</strong>. Casierul semnează chitanța pentru banii primiți.</p>
+<p><img alt="Registrul zilei văzut de casier, cu butoanele Operație, Numără numerarul și Închide ziua" src="../_images/zi_22_registru_casier.png" /></p>
+</section>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Verificați că aveți dreptul de acces <strong>Administrator</strong> în aplicația <strong>Contabilitate</strong>. Fără acest drept, Odoo nu afișează meniul din pasul 1.</p></li>
+<li><p>Verificați că aveți unul dintre rolurile din tabelul de mai sus.</p></li>
 <li><p>Verificați că există un jurnal de tip <strong>Numerar</strong> pentru casă.</p></li>
 <li><p>Dacă firma are mai multe case, de exemplu la sediu și la un punct de lucru, creați câte un jurnal de tip <strong>Numerar</strong> pentru fiecare.</p></li>
 <li><p>Selectați pe fiecare jurnal un cont de numerar propriu, deoarece soldurile a două jurnale cu același cont se amestecă.</p></li>
@@ -568,7 +591,8 @@
 <section id="deschideti-lista-registrelor-de-casa">
 <span id="1-deschideți-lista-registrelor-de-casă"></span><h2>1. Deschideți lista registrelor de casă<a class="headerlink" href="#deschideti-lista-registrelor-de-casa" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>În aplicația <strong>Contabilitate</strong>, deschideți meniul <strong>Contabilitate → Registrul de casă</strong>.</p></li>
+<li><p>Contabil: în aplicația <strong>Contabilitate</strong>, deschideți meniul <strong>Contabilitate → Registrul de casă</strong>.</p></li>
+<li><p>Casier: deschideți aplicația <strong>Registrul de casă</strong>.</p></li>
 </ul>
 <p><img alt="Meniul Contabilitate, cu opțiunea Registrul de casă" src="../_images/zi_16_meniu_registru.png" /></p>
 <p>Puteți deschide lista și din tabloul de bord, cu un clic pe cardul casei.</p>
@@ -625,6 +649,7 @@
 <span id="5-înregistrați-un-transfer-de-numerar-cu-banca"></span><h2>5. Înregistrați un transfer de numerar cu banca<a class="headerlink" href="#inregistrati-un-transfer-de-numerar-cu-banca" title="Link to this heading">¶</a></h2>
 <p>Folosiți butonul <strong>Operație</strong> pentru mișcările fără factură: transferul cu banca, un avans de trezorerie sau restituirea unui avans.</p>
 <p><strong>Atenție:</strong> Odoo nu verifică plafoanele de numerar la mișcările făcute cu <strong>Operație</strong>.</p>
+<p><strong>Atenție:</strong> nu folosiți <strong>Operație</strong> pentru o factură, deoarece factura rămâne neîncasată în Odoo.</p>
 <p><strong>Atenție:</strong> sensul operației se referă la casă, nu la bancă. Dacă selectați sensul greșit, soldul casei este greșit.</p>
 <ul class="simple">
 <li><p><strong>Depunere</strong>: banii intră în casă, ridicați de la bancă, de exemplu pentru mărunt sau pentru plăți curente.</p></li>
@@ -641,6 +666,13 @@
 </ul>
 <p><img alt="Fereastra Operațiune registrul de casă, cu câmpurile Operație, Suma, Descriere, Partener și Cont" src="../_images/zi_04_wizard_operatiune.png" /></p>
 <p>Odoo generează nota contabilă și adaugă mișcarea în registru. Nota conține doar partea de casă a transferului, deci partea de bancă se înregistrează separat, din extrasul de cont.</p>
+<section id="transferul-intre-doua-case">
+<span id="transferul-între-două-case"></span><h3>Transferul între două case<a class="headerlink" href="#transferul-intre-doua-case" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p>Faceți <strong>Retragere</strong> pe prima casă și <strong>Depunere</strong> pe a doua, ambele cu contul de transfer intern propus de Odoo.</p></li>
+</ul>
+<p>Dintre conturile de casă și de bancă, casierul poate folosi doar acest cont. Dacă nu sunteți alocat pe ambele case, cealaltă parte o înregistrează casierul ei sau contabilul.</p>
+</section>
 <section id="campul-partener">
 <span id="câmpul-partener"></span><h3>Câmpul Partener<a class="headerlink" href="#campul-partener" title="Link to this heading">¶</a></h3>
 <p>Câmpul <strong>Partener</strong> este opțional. La un transfer cu banca, el arată doar cine este asociat cu mișcarea de numerar: angajatul care a adus banii, administratorul care a depus sau a ridicat suma ori banca, dacă are o fișă de contact.</p>
@@ -780,12 +812,14 @@
           <div class="toc-tree">
             <ul>
 <li><a class="reference internal" href="#">Registrul de casă</a><ul>
+<li><a class="reference internal" href="#cine-lucreaza-in-registru">Cine lucrează în registru</a></li>
 <li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
 <li><a class="reference internal" href="#deschideti-lista-registrelor-de-casa">1. Deschideți lista registrelor de casă</a></li>
 <li><a class="reference internal" href="#deschideti-registrul-zilei">2. Deschideți registrul zilei</a></li>
 <li><a class="reference internal" href="#inregistrati-o-incasare">3. Înregistrați o încasare</a></li>
 <li><a class="reference internal" href="#inregistrati-o-plata">4. Înregistrați o plată</a></li>
 <li><a class="reference internal" href="#inregistrati-un-transfer-de-numerar-cu-banca">5. Înregistrați un transfer de numerar cu banca</a><ul>
+<li><a class="reference internal" href="#transferul-intre-doua-case">Transferul între două case</a></li>
 <li><a class="reference internal" href="#campul-partener">Câmpul Partener</a></li>
 </ul>
 </li>

@@ -578,10 +578,10 @@
 <td><p>cererea nu își schimbă starea; rămâne o notă în istoric</p></td>
 </tr>
 <tr class="row-even"><td><p>Cererea este închisă</p></td>
-<td><p>Odoo refuză scanarea; deschideți cererea și apăsați <strong>Redeschide</strong></p></td>
+<td><p>Odoo nu o găsește după codul de pe fișă și refuză AWB-ul; deschideți cererea din registru și apăsați <strong>Redeschide</strong></p></td>
 </tr>
-<tr class="row-odd"><td><p>Codul nu există</p></td>
-<td><p>căutați clientul în registrul de retururi</p></td>
+<tr class="row-odd"><td><p>Odoo nu găsește nicio cerere</p></td>
+<td><p>căutați clientul în registrul de retururi; cererea poate fi închisă</p></td>
 </tr>
 </tbody>
 </table>
@@ -607,6 +607,7 @@
 </ul>
 <p><img alt="Transferul de retur pregătit, cu butonul Validează și documentul sursă" src="../../_images/rma_16_transfer_retur.png" /></p>
 <p><strong>Atenție:</strong> marfa intră în stoc abia după validarea transferului.</p>
+<p><strong>Atenție:</strong> puteți apăsa <strong>Repune în stoc</strong> o singură dată. Completați întâi toate cantitățile și verdictele și nu anulați transferul creat.</p>
 <p>Produsele cu verdictul <strong>Defect confirmat</strong> sau <strong>Deteriorat de client sau la transport</strong> intră printr-un transfer separat, în locația pentru marfa defectă. Acest lucru are loc doar dacă locația este setată.</p>
 <p><img alt="Transferul separat, spre locația Marfă defectă" src="../../_images/rma_25_transfer_marfa_defecta.png" /></p>
 <p>La <strong>Reparăm și returnăm</strong> sau <strong>Cerere refuzată</strong>, marfa defectă rămâne a clientului și nu intră în stoc. Țineți-o separat de marfa firmei și anunțați contabilul, care o urmărește până la restituire. După ce marfa defectă a intrat în stoc, cererea nu mai poate trece pe aceste două rezolvări.</p>
@@ -617,7 +618,7 @@
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
-<tr class="row-odd"><th class="head"><p>Mesaj</p></th>
+<tr class="row-odd"><th class="head"><p>Situație sau mesaj</p></th>
 <th class="head"><p>Ce faceți</p></th>
 </tr>
 </thead>
@@ -627,6 +628,9 @@
 </tr>
 <tr class="row-odd"><td><p>Returul are nevoie de intervenție manuală</p></td>
 <td><p>o parte din cantitate nu are livrare validată; rezolvați activitatea programată</p></td>
+</tr>
+<tr class="row-even"><td><p>Ați anulat transferul de retur</p></td>
+<td><p>faceți returul din livrarea inițială, cu butonul <strong>Retur</strong>; acest transfer nu se leagă de cerere</p></td>
 </tr>
 </tbody>
 </table>
