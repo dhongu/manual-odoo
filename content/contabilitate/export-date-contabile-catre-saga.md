@@ -2,7 +2,7 @@
 
 Acest articol descrie exportul lunii din Odoo și importul manual al fișierelor în SAGA. Meniul apare numai dacă funcția de export SAGA este instalată.
 
-Codurile SAGA și opțiunile de configurare le stabiliți cu consultantul, înainte de primul export.
+Codurile SAGA și opțiunile de configurare le stabiliți cu consultantul, înainte de primul export. Pașii sunt în articolul [Interfața SAGA: coduri și import de date](interfata-saga-coduri-si-import-de-date.md).
 
 ## Înainte de a începe
 
@@ -101,6 +101,8 @@ Numele fișierelor din arhivă pot diferi puțin, în funcție de jurnale. Numai
 | Aveți nevoie de cantități în SAGA. | La **Tip export**, selectați **Cantitativ-Valoric** și verificați configurarea gestiunilor. |
 | Conexiunea cade în timpul exportului. | Căutați întâi în **Exporturi SAGA**: arhiva poate fi deja salvată. |
 | Diferența de control nu este zero. | Verificați dacă ați exclus jurnale, dacă ați inclus documente anulate sau dacă o factură de furnizor este pe un cont de venituri. |
+| O factură are și linii cu taxare inversă, și linii cu TVA obișnuit. | Implicit, Odoo nu o exportă și afișează o eroare. Introduceți factura manual în SAGA, cu același număr. |
+| Un furnizor străin nu are țara completată. | Factura pleacă drept factură din România. Completați **Țara** pe partener și refaceți exportul, înainte de importul în SAGA. |
 | Firma aplică TVA la încasare. | TVA exigibilă o calculează SAGA la import. Comparați cu decontul din Odoo. |
 
 **Proces:** CB006
