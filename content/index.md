@@ -5,7 +5,7 @@ Manualele Terrabit pentru Odoo 20: pașii de lucru, setările și mesajele pe ca
 Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „încasare” sau „plafon”.
 
 ```{toctree}
-:maxdepth: 2
+:maxdepth: 3
 
 procese-esentiale
 contacte
