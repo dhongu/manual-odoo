@@ -51,3 +51,16 @@ contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere
 contabilitate/declaratia-394-d394-generare-verificare-si-depunere
 contabilitate/d390-declaratie-recapitulativa-ue
 ```
+
+```{toctree}
+:maxdepth: 1
+:caption: Mijloace fixe, leasing și subvenții
+
+contabilitate/mijloace-fixe
+contabilitate/mijloace-fixe-operatiuni
+contabilitate/leasing-financiar-si-operational
+contabilitate/leasing-operational
+contabilitate/leasing-operatiuni
+contabilitate/subventii-si-fonduri-nerambursabile
+contabilitate/subventii-cereri-de-rambursare
+```
