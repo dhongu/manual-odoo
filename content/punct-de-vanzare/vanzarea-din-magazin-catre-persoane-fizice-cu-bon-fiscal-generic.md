@@ -54,7 +54,7 @@ Documentul are tipul **Chitanță vânzări**, jurnalul **Bonuri fiscale** și b
 
 - Pe bon, apăsați **Bon în factură** și confirmați întrebarea.
 - În fereastra **Bon în factură**, selectați la **Jurnal** un jurnal fără bifa **Bon fiscal**, de exemplu **Vânzări**.
-- La **Dată**, lăsați data de azi. Transformarea merge numai în luna bonului.
+- La **Dată**, lăsați data de azi. Transformarea merge numai în luna bonului. Emiteți factura, de regulă, în ziua bonului.
 - Apăsați **Transformă**.
 
 ![Fereastra de transformare a bonului, cu jurnalul Vânzări, data și butonul Transformă](images/st_12_transforma.png)
@@ -63,6 +63,7 @@ Odoo creează factura în ciornă, cu mențiunea „Conform bon fiscal nr. …�
 
 - La **Client**, înlocuiți **Generic** cu clientul real.
 - În mențiune, Odoo scrie numărul documentului din Odoo. Înlocuiți-l cu numărul și data de pe bonul fiscal.
+- La **Tip document D394**, alegeți **Factură**.
 - Apăsați **Confirmă**.
 
 Factura preia încasarea bonului și apare **Plătit**. Odoo mută suma de pe clientul **Generic** pe clientul facturii, printr-o notă în jurnalul **Diverse operații**.
@@ -70,6 +71,8 @@ Factura preia încasarea bonului și apare **Plătit**. Odoo mută suma de pe cl
 ![Factura din bon, pe clientul Client Angro Demo SRL, cu mențiunea bonului și banderola Plătit](images/st_13_factura_din_bon.png)
 
 - Transmiteți factura în RO e-Factura, în termenul legal.
+
+**Atenție:** dacă clientul este firmă, plafonul de numerar este de 5.000 lei pe zi, nu 10.000 lei.
 
 ## Cazuri speciale
 
@@ -79,7 +82,7 @@ Factura preia încasarea bonului și apare **Plătit**. Odoo mută suma de pe cl
 | La factură apare „… nu poate fi validată: „Generic” este partenerul generic …” | Setați clientul real pe factură, apoi confirmați. |
 | Apare „Bonul … are data …, într-o altă lună decât data facturii …” | Nu schimbați data facturii ca să treacă de mesaj. Cereți contabilului să emită factura. |
 
-**Atenție:** nu înregistrați încă o dată în contabilitate vânzările de pe raportul Z. Odoo le-a înregistrat deja. Păstrați raportul Z ca document justificativ și verificați că totalul zilei este același.
+**Atenție:** nu înregistrați încă o dată în contabilitate vânzările de pe raportul Z. Odoo le-a înregistrat deja. Păstrați raportul Z ca document justificativ. Comparați-l cu totalul din **Bonuri fiscale** plus facturile încasate cu bon în acea zi. Un bon transformat ulterior apare la data facturii.
 
 Pentru clientul care cere factură de la început, consultați [Vânzarea din magazin cu factură și bon fiscal](vanzarea-din-magazin-cu-factura-si-bon-fiscal.md). Pentru încasările în numerar, consultați **Plafoane de numerar**.
 
