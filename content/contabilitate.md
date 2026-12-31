@@ -29,6 +29,11 @@ contabilitate/urmarire-plati-facturi-scadente
 
 contabilitate/inregistrare-avans-client-pe-pro-forma
 contabilitate/facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091
+contabilitate/inregistrare-plata-bon-fiscal-cu-cui
+contabilitate/instrumente-de-plata-cecuri-bilete-la-ordin-si-cambii
+contabilitate/instrumente-de-plata-emise-scadentar-si-corectare
+contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna
+contabilitate/decont-de-cheltuieli-card-de-firma-si-sold-542
 ```
 
 ```{toctree}
@@ -50,4 +55,7 @@ contabilitate/jurnale-de-tva-vanzari-si-cumparari
 contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere
 contabilitate/declaratia-394-d394-generare-verificare-si-depunere
 contabilitate/d390-declaratie-recapitulativa-ue
+contabilitate/generare-raport-intrastat
+contabilitate/declaratia-vamala-de-import-dvi-in-odoo
+contabilitate/dvi-comisionar-vamal-si-urmarire
 ```
