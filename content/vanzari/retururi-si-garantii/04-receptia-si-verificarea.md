@@ -16,8 +16,8 @@ Spațiile, cratimele și literele mari sau mici din cod nu contează.
 |---|---|
 | Același cod se potrivește la mai multe cereri | Odoo afișează lista; alegeți cererea coletului din mână |
 | Coletul este scanat a doua oară | cererea nu își schimbă starea; rămâne o notă în istoric |
-| Cererea este închisă | Odoo refuză scanarea; deschideți cererea și apăsați **Redeschide** |
-| Codul nu există | căutați clientul în registrul de retururi |
+| Cererea este închisă | Odoo nu o găsește după codul de pe fișă și refuză AWB-ul; deschideți cererea din registru și apăsați **Redeschide** |
+| Odoo nu găsește nicio cerere | căutați clientul în registrul de retururi; cererea poate fi închisă |
 
 ## 2. Dați verdictul
 
@@ -41,6 +41,8 @@ Alegeți **Rezolvare** înainte de **Repune în stoc** dacă există produse def
 
 **Atenție:** marfa intră în stoc abia după validarea transferului.
 
+**Atenție:** puteți apăsa **Repune în stoc** o singură dată. Completați întâi toate cantitățile și verdictele și nu anulați transferul creat.
+
 Produsele cu verdictul **Defect confirmat** sau **Deteriorat de client sau la transport** intră printr-un transfer separat, în locația pentru marfa defectă. Acest lucru are loc doar dacă locația este setată.
 
 ![Transferul separat, spre locația Marfă defectă](../images/rma_25_transfer_marfa_defecta.png)
@@ -51,9 +53,10 @@ Dacă locația nu este setată, Odoo lasă o notă pe cerere. Anunțați contabi
 
 ## Cazuri speciale
 
-| Mesaj | Ce faceți |
+| Situație sau mesaj | Ce faceți |
 |---|---|
 | **Nimic de repus în stoc** | verificați verdictele și dacă livrarea inițială este validată |
 | Returul are nevoie de intervenție manuală | o parte din cantitate nu are livrare validată; rezolvați activitatea programată |
+| Ați anulat transferul de retur | faceți returul din livrarea inițială, cu butonul **Retur**; acest transfer nu se leagă de cerere |
 
 Următorul articol: [Rezolvarea și închiderea cererii](05-rezolvarea-si-inchiderea.md).

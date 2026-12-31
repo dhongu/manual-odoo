@@ -52,11 +52,13 @@ Deschideți **Vânzări → Configurare → Setări**, blocul **Oferte și Comen
 | Opțiune | Implicit | Efect pe PDF |
 |---|---|---|
 | **Counter sale order** | bifată | Coloana **No.** numerotează liniile de produs. |
-| **Include imaginea** | bifată | Coloană cu imaginea produsului, înaintea descrierii. |
+| **Include imaginea** | bifată | Coloană cu imaginea produsului, înaintea descrierii. Imaginea apare și în portal. |
 | **Exclude product name from description** | nebifată | Tipărește doar descrierea liniei. Dacă linia nu are descriere, celula rămâne goală. |
 | **Make description smaller** | nebifată | Denumirea produsului apare pe un rând, iar descrierea dedesubt, mai mică. |
 | **Show Total Amount with Taxes on SO** | nebifată | Coloanele **Taxes Values** și **Total amount (with taxes)**. |
 | **Show Lead Time on SO** | nebifată | Coloana **Lead Time (days)**, dacă o linie are termen de livrare. |
+
+În Odoo, liniile ofertei au coloana **Imagine**, indiferent de opțiune. O puteți ascunde din lista coloanelor.
 
 Etichetele modulului rămân în engleză în setări și în coloanele adăugate.
 
@@ -64,7 +66,7 @@ Etichetele modulului rămân în engleză în setări și în coloanele adăugat
 
 Pentru termenul de livrare, completați **Termen de livrare** pe produs sau **Termen livrare** pe linia ofertei.
 
-**Atenție:** Odoo are și opțiuni proprii în același bloc. Dacă bifați **Numere de linie** împreună cu **Counter sale order**, liniile se numerotează de două ori. La fel, **Afișează imaginile produselor** împreună cu **Include imaginea** tipărește imaginea de două ori. Păstrați câte o singură opțiune din fiecare pereche.
+**Atenție:** Odoo are și opțiuni proprii în același bloc. Dacă bifați **Numere de linie** împreună cu **Counter sale order**, liniile se numerotează de două ori. La fel, **Afișează imaginile produselor** împreună cu **Include imaginea** tipărește imaginea de două ori în PDF. Păstrați câte o singură opțiune din fiecare pereche.
 
 ## 5. Tipăriți proforma de avans
 

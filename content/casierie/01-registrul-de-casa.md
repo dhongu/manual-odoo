@@ -4,9 +4,22 @@
 
 Companiile care au încasări sau plăți în numerar întocmesc zilnic registrul de casă. Fiecare registru acoperă o zi de lucru și cuprinde soldul inițial, lista mișcărilor și soldul final. Deoarece păstrează urma fiecărei încasări și plăți, vă ajută să găsiți diferențele de casă înainte de închiderea perioadei contabile.
 
+## Cine lucrează în registru
+
+| Rol | Ce poate face |
+|---|---|
+| Contabil, cu dreptul **Administrator** în aplicația **Contabilitate** | toate operațiunile, pe toate casele |
+| Casier, cu dreptul **Operator registru de casă** | înregistrează operații, numără numerarul, înregistrează diferența, tipărește și închide ziua, doar pe casele la care este alocat |
+
+Contabilul alocă fiecare casier în câmpul **Operatori casă** de pe jurnalul casei. Dacă lista este goală, niciun casier nu vede casa.
+
+Casierul fără alte drepturi contabile nu vede butoanele **Încasare**, **Plată** și **Redeschide**. Încasările și plățile pe factură le înregistrează contabilul sau un utilizator cu dreptul **Facturare**. Casierul semnează chitanța pentru banii primiți.
+
+![Registrul zilei văzut de casier, cu butoanele Operație, Numără numerarul și Închide ziua](images/zi_22_registru_casier.png)
+
 ## Înainte de a începe
 
-- Verificați că aveți dreptul de acces **Administrator** în aplicația **Contabilitate**. Fără acest drept, Odoo nu afișează meniul din pasul 1.
+- Verificați că aveți unul dintre rolurile din tabelul de mai sus.
 - Verificați că există un jurnal de tip **Numerar** pentru casă.
 - Dacă firma are mai multe case, de exemplu la sediu și la un punct de lucru, creați câte un jurnal de tip **Numerar** pentru fiecare.
 - Selectați pe fiecare jurnal un cont de numerar propriu, deoarece soldurile a două jurnale cu același cont se amestecă.
@@ -14,7 +27,8 @@ Companiile care au încasări sau plăți în numerar întocmesc zilnic registru
 
 ## 1. Deschideți lista registrelor de casă
 
-- În aplicația **Contabilitate**, deschideți meniul **Contabilitate → Registrul de casă**.
+- Contabil: în aplicația **Contabilitate**, deschideți meniul **Contabilitate → Registrul de casă**.
+- Casier: deschideți aplicația **Registrul de casă**.
 
 ![Meniul Contabilitate, cu opțiunea Registrul de casă](images/zi_16_meniu_registru.png)
 
@@ -81,6 +95,8 @@ Folosiți butonul **Operație** pentru mișcările fără factură: transferul c
 
 **Atenție:** Odoo nu verifică plafoanele de numerar la mișcările făcute cu **Operație**.
 
+**Atenție:** nu folosiți **Operație** pentru o factură, deoarece factura rămâne neîncasată în Odoo.
+
 **Atenție:** sensul operației se referă la casă, nu la bancă. Dacă selectați sensul greșit, soldul casei este greșit.
 
 - **Depunere**: banii intră în casă, ridicați de la bancă, de exemplu pentru mărunt sau pentru plăți curente.
@@ -98,6 +114,12 @@ Pentru a înregistra transferul:
 ![Fereastra Operațiune registrul de casă, cu câmpurile Operație, Suma, Descriere, Partener și Cont](images/zi_04_wizard_operatiune.png)
 
 Odoo generează nota contabilă și adaugă mișcarea în registru. Nota conține doar partea de casă a transferului, deci partea de bancă se înregistrează separat, din extrasul de cont.
+
+### Transferul între două case
+
+- Faceți **Retragere** pe prima casă și **Depunere** pe a doua, ambele cu contul de transfer intern propus de Odoo.
+
+Dintre conturile de casă și de bancă, casierul poate folosi doar acest cont. Dacă nu sunteți alocat pe ambele case, cealaltă parte o înregistrează casierul ei sau contabilul.
 
 ### Câmpul Partener
 

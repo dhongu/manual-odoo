@@ -49,6 +49,7 @@ La facturile în valută, nota păstrează cursul facturii inițiale. Dacă modi
 - Produsul înlocuitor pleacă cu aviz de însoțire. Scrieți pe aviz că este o înlocuire în garanție și numărul cererii.
 - Stabiliți cu contabilul tratamentul TVA și celelalte documente.
 - Pentru alt produs în loc, completați coloana **Înlocuit cu** înainte de a apăsa butonul.
+- Verificați cantitatea și unitatea din ofertă. Odoo păstrează unitatea liniei returnate, de exemplu duzina. Dacă produsul nou are o unitate incompatibilă, Odoo pune unitatea lui, cu aceeași cantitate.
 - Dacă există taxă, apăsați **Factură taxă** înainte de **Rezolvat**.
 
 Când verificarea nu găsește defectul, returnați marfa clientului:
