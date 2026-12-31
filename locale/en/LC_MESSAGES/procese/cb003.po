@@ -1,0 +1,271 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "CB003 – Facturile furnizorilor din SPV"
+msgstr "CB003 – Vendor bills from SPV"
+
+msgid "Contabilul preia facturile furnizorilor din SPV, le leagă de documentele din Odoo și le confirmă."
+msgstr "The accountant retrieves the vendor bills from SPV, links them to the documents in Odoo and confirms them."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Furnizorul a trimis factura în SPV."
+msgstr "The vendor sent the invoice to SPV."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Factura este confirmată, iar mesajul din SPV este închis."
+msgstr "The bill is confirmed, and the SPV message is closed."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "Zilnic sau de câteva ori pe săptămână."
+msgstr "Daily or several times a week."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Preluarea mesajelor](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md#2-descărcați-mesajele)**"
+msgstr "**[Retrieving the messages](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md#2-descărcați-mesajele)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Actualizați lista și descărcați mesajele noi."
+msgstr "Update the list and download the new messages."
+
+msgid "Rezultă: Mesaje descărcate"
+msgstr "Result: Messages downloaded"
+
+msgid "**[Legarea de documente](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md#3-legați-o-factură-care-există-deja)**"
+msgstr "**[Linking to documents](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md#3-legați-o-factură-care-există-deja)**"
+
+msgid "Căutați factura care există deja în Odoo."
+msgstr "Search for the bill that already exists in Odoo."
+
+msgid "Rezultă: Mesaj legat de factură"
+msgstr "Result: Message linked to the bill"
+
+msgid "**[Marfa din comandă](../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md#1-găsiți-comanda)**"
+msgstr "**[Goods from an order](../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md#1-găsiți-comanda)**"
+
+msgid "Pentru produse care intră în stoc, legați mesajul de comanda de achiziție."
+msgstr "For products that enter stock, link the message to the purchase order."
+
+msgid "Rezultă: Comandă găsită"
+msgstr "Result: Order found"
+
+msgid "**[Recepția](../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md#4-recepționați-marfa)**"
+msgstr "**[The receipt](../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md#4-recepționați-marfa)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Recepționați marfa înainte de crearea facturii."
+msgstr "Receive the goods before you create the bill."
+
+msgid "Rezultă: Recepție validată"
+msgstr "Result: Receipt validated"
+
+msgid "**[Factura din mesaj](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md#5-creați-factura-din-mesaj)**"
+msgstr "**[The bill from the message](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md#5-creați-factura-din-mesaj)**"
+
+msgid "Creați factura din mesaj, dacă nu există."
+msgstr "Create the bill from the message, if it does not exist."
+
+msgid "Rezultă: Factură în ciornă"
+msgstr "Result: Draft bill"
+
+msgid "**[Verificarea](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md#6-verificați-liniile-facturii)**"
+msgstr "**[Checking](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md#6-verificați-liniile-facturii)**"
+
+msgid "Verificați conturile, taxele, totalul și data contabilă."
+msgstr "Check the accounts, the taxes, the total and the accounting date."
+
+msgid "Rezultă: Factură verificată"
+msgstr "Result: Bill checked"
+
+msgid "**[Confirmarea](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md#8-închideți-mesajul)**"
+msgstr "**[Confirmation](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md#8-închideți-mesajul)**"
+
+msgid "Confirmați factura și închideți mesajul."
+msgstr "Confirm the bill and close the message."
+
+msgid "Rezultă: Mesaj efectuat"
+msgstr "Result: Message done"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Preia mesajele, verifică facturile și le confirmă."
+msgstr "Retrieves the messages, checks the bills and confirms them."
+
+msgid "Achizitor"
+msgstr "Buyer"
+
+msgid "Creează comanda și clarifică diferențele de preț."
+msgstr "Creates the order and clarifies the price differences."
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Recepționează marfa înainte de factură."
+msgstr "Receives the goods before the bill."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Conexiunea cu SPV este configurată."
+msgstr "The connection with SPV is configured."
+
+msgid "Produsele au codul furnizorului sau codul de bare."
+msgstr "The products have the vendor code or the barcode."
+
+msgid "Știți să citiți lista de mesaje. Vedeți [Mesaje SPV](../contabilitate/mesaje-spv.md)."
+msgstr "You know how to read the message list. See [SPV messages](../contabilitate/mesaje-spv.md)."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Factură de servicii, valoarea fără TVA"
+msgstr "Service bill, amount without VAT"
+
+msgid "628 Alte cheltuieli cu serviciile executate de terți"
+msgstr "628 Other expenses with services performed by third parties"
+
+msgid "401 Furnizori"
+msgstr "401 Vendors"
+
+msgid "Factură de mărfuri, valoarea fără TVA"
+msgstr "Bill for goods, amount without VAT"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "TVA de pe factură"
+msgstr "VAT on the bill"
+
+msgid "4426 TVA deductibilă"
+msgstr "4426 Input VAT"
+
+msgid "Contul de cheltuială depinde de serviciu. Dacă furnizorul sau firma dumneavoastră aplică TVA la încasare, TVA stă pe 4428 până la plată."
+msgstr "The expense account depends on the service. If the vendor or your company applies cash-basis VAT, the VAT stays on 4428 until payment."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Fiecare mesaj de achiziție este legat de o factură."
+msgstr "Each purchase message is linked to a bill."
+
+msgid "Totalul facturii este egal cu totalul din mesaj."
+msgstr "The bill total is equal to the total in the message."
+
+msgid "Aceeași factură nu este înregistrată de două ori."
+msgstr "The same bill is not recorded twice."
+
+msgid "Facturile de marfă sunt legate de comandă și de recepție."
+msgstr "Bills for goods are linked to the order and to the receipt."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Totalul din mesaj diferă de factură."
+msgstr "The total in the message differs from the bill."
+
+msgid "[Gestionare facturi furnizori prin Mesaje SPV](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md#4-verificați-diferențele-de-sumă)"
+msgstr "[Manage vendor bills with SPV messages](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md#4-verificați-diferențele-de-sumă)"
+
+msgid "Nu există comandă în Odoo."
+msgstr "There is no order in Odoo."
+
+msgid "[Facturi din SPV și comanda de achiziție](../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md#3-creați-comanda-dacă-nu-există)"
+msgstr "[Bills from SPV and the purchase order](../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md#3-creați-comanda-dacă-nu-există)"
+
+msgid "Vreți să completați comanda din factură."
+msgstr "You want to complete the order from the bill."
+
+msgid "[Importul facturii pe comanda de achiziție](../contabilitate/importul-facturii-pe-comanda-de-achizitie.md)"
+msgstr "[Import of the bill on the purchase order](../contabilitate/importul-facturii-pe-comanda-de-achizitie.md)"
+
+msgid "Marfa a sosit, dar factura lipsește la sfârșitul lunii."
+msgstr "The goods arrived, but the bill is missing at the end of the month."
+
+msgid "[ST007 – Fișa de Magazie și Balanța Analitică a Stocurilor](st007.md)"
+msgstr "[ST007 – Stock sheet and analytic stock balance](st007.md)"
+
+msgid "Mesajul conține o eroare."
+msgstr "The message contains an error."
+
+msgid "[Mesaje SPV](../contabilitate/mesaje-spv.md#8-tratați-mesajele-de-eroare)"
+msgstr "[SPV messages](../contabilitate/mesaje-spv.md#8-tratați-mesajele-de-eroare)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 299 – condițiile de deducere a TVA."
+msgstr "Law 227/2015 (Fiscal Code), art. 299 – the conditions for VAT deduction."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 319 – factura."
+msgstr "Law 227/2015 (Fiscal Code), art. 319 – the invoice."
+
+msgid "OUG 120/2021 – sistemul național RO e-Factura."
+msgstr "GEO 120/2021 – the national RO e-Factura system."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Gestionare facturi furnizori prin Mesaje SPV](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md)"
+msgstr "[Manage vendor bills with SPV messages](../contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md)"
+
+msgid "[Facturi din SPV și comanda de achiziție](../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md)"
+msgstr "[Bills from SPV and the purchase order](../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md)"
+
+msgid "[Mesaje SPV](../contabilitate/mesaje-spv.md)"
+msgstr "[SPV messages](../contabilitate/mesaje-spv.md)"
+

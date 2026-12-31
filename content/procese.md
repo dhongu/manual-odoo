@@ -11,6 +11,7 @@ Codul este cel din lista de procese a proiectului dumneavoastră. Dacă numele p
 :hidden:
 
 procese/achizitii
+procese/cheltuieli
 procese/contabilitate
 procese/productie
 procese/stoc
@@ -53,44 +54,44 @@ procese/vanzari
 
 | Cod | Proces | Articole |
 |---|---|---|
-| CH001 | Înregistrare cheltuială nouă | [Înregistrare cheltuială nouă](cheltuieli/inregistrare-cheltuiala-noua.md)<br>[Aprobarea și rambursarea cheltuielilor](cheltuieli/aprobare-si-rambursare-cheltuieli.md) |
+| CH001 | [Înregistrare cheltuială nouă](procese/ch001.md) | [Înregistrare cheltuială nouă](cheltuieli/inregistrare-cheltuiala-noua.md)<br>[Aprobarea și rambursarea cheltuielilor](cheltuieli/aprobare-si-rambursare-cheltuieli.md) |
 
 ## Contabilitate
 
 | Cod | Proces | Articole |
 |---|---|---|
-| CB001 | E-factura clienți | [E-factura clienți](contabilitate/e-factura-clienti.md)<br>[E-factura clienți: corectare și trimitere automată](contabilitate/e-factura-clienti-corectare-si-trimitere-automata.md) |
-| CB002 | Mesaje SPV | [Mesaje SPV](contabilitate/mesaje-spv.md) |
-| CB003 | Gestionare facturi furnizori prin Mesaje SPV | [Gestionare facturi furnizori prin Mesaje SPV](contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md)<br>[Facturi din SPV și comanda de achiziție](contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md)<br>[Importul facturii pe comanda de achiziție](contabilitate/importul-facturii-pe-comanda-de-achizitie.md) |
-| CB004 | Reconcilieri extrase standard Odoo | [Reconcilieri extrase standard Odoo](contabilitate/reconcilieri-extrase-standard-odoo.md) |
-| CB006 | Export date contabilitate - SAGA | [Export date contabile către SAGA](contabilitate/export-date-contabile-catre-saga.md) |
-| CB008 | Înregistrare avans client pe pro-forma | [Înregistrare avans client pe pro-formă](contabilitate/inregistrare-avans-client-pe-pro-forma.md) |
-| CB009 | Urmărire plăți facturi scadente | [Urmărire plăți facturi scadente](contabilitate/urmarire-plati-facturi-scadente.md) |
+| CB001 | [E-factura clienți](procese/cb001.md) | [E-factura clienți](contabilitate/e-factura-clienti.md)<br>[E-factura clienți: corectare și trimitere automată](contabilitate/e-factura-clienti-corectare-si-trimitere-automata.md) |
+| CB002 | [Mesaje SPV](procese/cb003.md) | [Mesaje SPV](contabilitate/mesaje-spv.md) |
+| CB003 | [Gestionare facturi furnizori prin Mesaje SPV](procese/cb003.md) | [Gestionare facturi furnizori prin Mesaje SPV](contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md)<br>[Facturi din SPV și comanda de achiziție](contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md)<br>[Importul facturii pe comanda de achiziție](contabilitate/importul-facturii-pe-comanda-de-achizitie.md) |
+| CB004 | [Reconcilieri extrase standard Odoo](procese/cb004.md) | [Reconcilieri extrase standard Odoo](contabilitate/reconcilieri-extrase-standard-odoo.md) |
+| CB006 | [Export date contabilitate - SAGA](procese/cb006.md) | [Export date contabile către SAGA](contabilitate/export-date-contabile-catre-saga.md) |
+| CB008 | [Înregistrare avans client pe pro-forma](procese/cb008.md) | [Înregistrare avans client pe pro-formă](contabilitate/inregistrare-avans-client-pe-pro-forma.md) |
+| CB009 | [Urmărire plăți facturi scadente](procese/cb009.md) | [Urmărire plăți facturi scadente](contabilitate/urmarire-plati-facturi-scadente.md) |
 | CB011 | Înregistrare plată bon fiscal cu CUI | [Înregistrare plată bon fiscal cu CUI](contabilitate/inregistrare-plata-bon-fiscal-cu-cui.md) |
 | CB012 | Rapoarte standard Odoo | [Rapoarte standard Odoo](contabilitate/rapoarte-standard-odoo.md) |
-| CB013 | Închidere de lună | [Închiderea veniturilor și cheltuielilor prin contul 121](contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md)<br>[Închiderea de lună – checklist de închidere a perioadei](contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)<br>[Situații lunare, validare și blocarea perioadei](contabilitate/situatii-lunare-validare-si-blocarea-perioadei.md) |
+| CB013 | [Închidere de lună](procese/cb047.md) | [Închiderea veniturilor și cheltuielilor prin contul 121](contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md)<br>[Închiderea de lună – checklist de închidere a perioadei](contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)<br>[Situații lunare, validare și blocarea perioadei](contabilitate/situatii-lunare-validare-si-blocarea-perioadei.md) |
 | CB014 | [Generare declarația 300](procese/cb044.md) | [Decontul de TVA (D300) – generare, verificare și depunere](contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md) |
-| CB015 | Generare declarația 394 | [Declarația 394 (D394) – generare, verificare și depunere](contabilitate/declaratia-394-d394-generare-verificare-si-depunere.md) |
-| CB019 | Generare raport Intrastat | [Generare raport Intrastat](contabilitate/generare-raport-intrastat.md) |
-| CB020 | Modele de reconciliere | [Modele de reconciliere](contabilitate/modele-de-reconciliere.md) |
-| CB022 | Decont de cheltuieli din avans de trezorerie (542) și diurnă | [Decont de cheltuieli din avans de trezorerie (542) și diurnă](contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md)<br>[Decont cu card de firmă și sold 542](contabilitate/decont-de-cheltuieli-card-de-firma-si-sold-542.md) |
+| CB015 | [Generare declarația 394](procese/cb046.md) | [Declarația 394 (D394) – generare, verificare și depunere](contabilitate/declaratia-394-d394-generare-verificare-si-depunere.md) |
+| CB019 | [Generare raport Intrastat](procese/cb019.md) | [Generare raport Intrastat](contabilitate/generare-raport-intrastat.md) |
+| CB020 | [Modele de reconciliere](procese/cb004.md) | [Modele de reconciliere](contabilitate/modele-de-reconciliere.md) |
+| CB022 | [Decont de cheltuieli din avans de trezorerie (542) și diurnă](procese/cb022.md) | [Decont de cheltuieli din avans de trezorerie (542) și diurnă](contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md)<br>[Decont cu card de firmă și sold 542](contabilitate/decont-de-cheltuieli-card-de-firma-si-sold-542.md) |
 | CB023 | Cheltuieli și venituri înregistrate în avans (4711/4721) | [Cheltuieli și Venituri Înregistrate în Avans (4711/4721)](contabilitate/cheltuieli-si-venituri-inregistrate-in-avans-4711-4721.md) |
 | CB024 | Reevaluare valutară lunară (OMFP 1802, fără stornare) | [Reevaluare valutară lunară (OMFP 1802, fără stornare)](contabilitate/reevaluare-valutara-lunara-omfp-1802-fara-stornare.md) |
 | CB025 | Fișa de Cont | [Fișa de Cont](contabilitate/fisa-de-cont.md) |
 | CB026 | Fișa Partenerului în Valută | [Fișa partenerului în valută](contabilitate/fisa-partenerului-in-valuta.md) |
-| CB027 | Declarația vamală de import (DVI) în Odoo | [Declarația vamală de import (DVI) în Odoo](contabilitate/declaratia-vamala-de-import-dvi-in-odoo.md)<br>[DVI: onorariul comisionarului vamal și urmărirea declarațiilor](contabilitate/dvi-comisionar-vamal-si-urmarire.md) |
-| CB028 | Mijloace Fixe | [Mijloace Fixe](contabilitate/mijloace-fixe.md)<br>[Mijloace Fixe: operațiuni și rapoarte](contabilitate/mijloace-fixe-operatiuni.md) |
-| CB029 | Facturi de avans cu TVA – Clienți (419) și Furnizori (4091) | [Facturi de avans cu TVA – Clienți (419) și Furnizori (4091)](contabilitate/facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md) |
-| CB030 | Confirmarea soldurilor cu partenerii (Extras de cont) | [Confirmarea soldurilor cu partenerii (Extras de cont)](contabilitate/confirmarea-soldurilor-cu-partenerii-extras-de-cont.md)<br>[Confirmări de sold: trimitere și răspunsuri](contabilitate/confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.md) |
-| CB031 | D390 — Declarație recapitulativă UE | [D390 — Declarație recapitulativă UE](contabilitate/d390-declaratie-recapitulativa-ue.md) |
-| CB033 | Import note salarii | [Import note salarii](contabilitate/import-note-salarii.md) |
-| CB036 | Subvenții și fonduri nerambursabile | [Subvenții și fonduri nerambursabile](contabilitate/subventii-si-fonduri-nerambursabile.md)<br>[Subvenții: cererea de rambursare și finalizarea](contabilitate/subventii-cereri-de-rambursare.md) |
-| CB041 | Închiderea veniturilor și cheltuielilor prin contul 121 | [Închiderea veniturilor și cheltuielilor prin contul 121](contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md) |
-| CB042 | Impozitul pe profit: calcul, D101 și registrul de evidență fiscală | [Impozitul pe profit: calcul, D101 și registrul de evidență fiscală](contabilitate/impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md) |
+| CB027 | [Declarația vamală de import (DVI) în Odoo](procese/cb027.md) | [Declarația vamală de import (DVI) în Odoo](contabilitate/declaratia-vamala-de-import-dvi-in-odoo.md)<br>[DVI: onorariul comisionarului vamal și urmărirea declarațiilor](contabilitate/dvi-comisionar-vamal-si-urmarire.md) |
+| CB028 | [Mijloace Fixe](procese/cb028.md) | [Mijloace Fixe](contabilitate/mijloace-fixe.md)<br>[Mijloace Fixe: operațiuni și rapoarte](contabilitate/mijloace-fixe-operatiuni.md) |
+| CB029 | [Facturi de avans cu TVA – Clienți (419) și Furnizori (4091)](procese/cb029.md) | [Facturi de avans cu TVA – Clienți (419) și Furnizori (4091)](contabilitate/facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md) |
+| CB030 | [Confirmarea soldurilor cu partenerii (Extras de cont)](procese/cb030.md) | [Confirmarea soldurilor cu partenerii (Extras de cont)](contabilitate/confirmarea-soldurilor-cu-partenerii-extras-de-cont.md)<br>[Confirmări de sold: trimitere și răspunsuri](contabilitate/confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.md) |
+| CB031 | [D390 — Declarație recapitulativă UE](procese/cb031.md) | [D390 — Declarație recapitulativă UE](contabilitate/d390-declaratie-recapitulativa-ue.md) |
+| CB033 | [Import note salarii](procese/cb033.md) | [Import note salarii](contabilitate/import-note-salarii.md) |
+| CB036 | [Subvenții și fonduri nerambursabile](procese/cb036.md) | [Subvenții și fonduri nerambursabile](contabilitate/subventii-si-fonduri-nerambursabile.md)<br>[Subvenții: cererea de rambursare și finalizarea](contabilitate/subventii-cereri-de-rambursare.md) |
+| CB041 | [Închiderea veniturilor și cheltuielilor prin contul 121](procese/cb047.md) | [Închiderea veniturilor și cheltuielilor prin contul 121](contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md) |
+| CB042 | [Impozitul pe profit: calcul, D101 și registrul de evidență fiscală](procese/cb042.md) | [Impozitul pe profit: calcul, D101 și registrul de evidență fiscală](contabilitate/impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md) |
 | CB043 | Jurnale de TVA – vânzări și cumpărări | [Jurnale de TVA – vânzări și cumpărări](contabilitate/jurnale-de-tva-vanzari-si-cumparari.md) |
 | CB044 | [Decontul de TVA (D300) – generare, verificare și depunere](procese/cb044.md) | [Decontul de TVA (D300) – generare, verificare și depunere](contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md) |
-| CB046 | Declarația 394 (D394) – generare, verificare și depunere | [Declarația 394 (D394) – generare, verificare și depunere](contabilitate/declaratia-394-d394-generare-verificare-si-depunere.md) |
-| CB047 | Închiderea de lună – checklist de închidere a perioadei | [Închiderea de lună – checklist de închidere a perioadei](contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md) |
+| CB046 | [Declarația 394 (D394) – generare, verificare și depunere](procese/cb046.md) | [Declarația 394 (D394) – generare, verificare și depunere](contabilitate/declaratia-394-d394-generare-verificare-si-depunere.md) |
+| CB047 | [Închiderea de lună – checklist de închidere a perioadei](procese/cb047.md) | [Închiderea de lună – checklist de închidere a perioadei](contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md) |
 
 ## Contacte
 
