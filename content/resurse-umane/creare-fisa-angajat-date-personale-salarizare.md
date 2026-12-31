@@ -42,7 +42,7 @@ Fără **Categorie de plată**, angajatul nu intră în calculul salariilor. Cu 
 La **Salarizare România**, verificați următoarele câmpuri:
 
 - **Funcție de bază**: bifați dacă firma este locul funcției de bază; deducerea personală se acordă numai acolo.
-- **Persoane în întreținere**: numărați numai persoanele care îndeplinesc condițiile din Codul fiscal, inclusiv limita de venit. Odoo nu le verifică.
+- **Persoane în întreținere**: copiii minori se consideră întreținuți, dacă nu sunt încadrați în muncă. Pentru ceilalți, verificați condițiile din Codul fiscal, inclusiv limita de venit. Odoo nu le verifică.
 - **Deducere sub 26 de ani**: bifați pentru un angajat sub 26 de ani. Odoo acordă deducerea numai la funcția de bază și până la plafonul de venit.
 - **Pensionar**: bifați dacă angajatul primește pensie.
 - **Exceptare de la baza minimă CAS/CASS**: selectați motivul prevăzut de lege și păstrați dovada. Odoo calculează CAS și CASS la venitul real, chiar sub salariul minim.
@@ -57,7 +57,8 @@ La **Programare**, câmpul **Valoare bon de masă** ține valoarea unui tichet. 
 - La **Persoane în întreținere (RO)**, apăsați **Adăugă o linie**.
 - Selectați **Relația** și completați **Nume**, **Prenume** și **Din data**.
 - Completați **CNP** sau **Data nașterii**.
-- Bifați **Școală** pentru un copil sub 18 ani, înscris în învățământ. Dacă îl întrețin ambii părinți, deducerea o primește numai unul, cu declarație.
+- Bifați **Școală** pentru un copil sub 18 ani, înscris în învățământ. Bifa acordă suplimentul de 100 lei.
+- Suplimentul îl primește un singur părinte, cu dovada înscrierii și declarație. Copilul minor rămâne în lista ambilor părinți.
 - Salvați fișa.
 
 ![Datele de salarizare pentru România și o persoană în întreținere](images/ang_14_salarizare_ro.png)

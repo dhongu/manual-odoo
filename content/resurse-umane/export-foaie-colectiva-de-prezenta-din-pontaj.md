@@ -42,7 +42,7 @@ Celula primește un colț marcat, iar totalurile se recalculează. Pentru a renu
 - Deschideți **Concediu → Management → Corecții pontaj** și deschideți grupul lunii.
 - Apăsați pe coloana **Motiv**, scrieți motivul și salvați.
 
-În aceeași listă puteți afișa coloanele **Ore**, **Început** și **Sfârșit**, pentru o zi lucrată cu alt orar.
+Pentru o zi lucrată cu alt orar, afișați și completați coloanele **Ore**, **Început** și **Sfârșit**. Evidența legală cere aceste ore.
 
 ![Lista Corecții pontaj, cu motivul fiecărei corecții](images/fcp_corectii.png)
 
@@ -87,7 +87,7 @@ Doar un utilizator cu dreptul **Administrator** în **Concediu** vede butonul **
 | Coloana **Program** din Excel este goală | Programul are doar ore pe zi. Completați în program ora de început și de sfârșit: evidența legală le cere. |
 | Mai multe situații cad în aceeași zi | Corecția are prioritate. Concediul medical are prioritate față de concediul de odihnă. |
 | Angajatul intră în concediu medical în timpul concediului de odihnă | Scurtați întâi concediul de odihnă. Zilele neefectuate se reprogramează. |
-| Angajatul este de alt cult | Zilele libere pot avea alte date. Înregistrați-le separat. |
+| Angajatul este de alt cult | La alt cult creștin diferă Vinerea Mare, Paștele și Rusaliile. Cultele necreștine au zile proprii. Nu le scădeți din concediul de odihnă. |
 | Angajatul are bifa **Pe baza prezenței** | Foaia preia orele din aplicația **Prezențe**. |
 | Faceți salariile în Odoo | Corectați pontajul înainte de a crea fluturașii lunii. |
 | Butonul **Șterge corecțiile** | Apare doar dacă luna are corecții și șterge definitiv toate corecțiile lunii, după confirmare. |

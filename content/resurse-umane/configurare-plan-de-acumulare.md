@@ -7,7 +7,8 @@ Cu un plan de acumulare, angajatul primește zilele libere treptat, de exemplu �
 - Aveți nevoie de dreptul de **Administrator** în aplicația **Concediu**.
 - Planul se folosește la un tip de concediu care necesită alocare.
 - Stabiliți ritmul și plafoanele după contractele și regulamentul firmei.
-- Pentru concediul de odihnă, respectați minimul legal de 20 de zile lucrătoare pe an și reportul de 18 luni.
+- Concediul de odihnă are minimum 20 de zile lucrătoare pe an. Unele categorii, de exemplu persoanele cu handicap, primesc cel puțin 3 zile în plus.
+- Zilele neefectuate se acordă în 18 luni, începând cu anul următor.
 
 ## 1. Creați planul
 
