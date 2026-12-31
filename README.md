@@ -12,6 +12,10 @@ Site-ul: <https://dhongu.github.io/manual-odoo/20.0/>. Versiunea în engleză es
 2. Puneți capturile în folderul `images/` al capitolului, numai cu date demonstrative.
 3. Deschideți un pull request către ramura `20.0`. Verificarea automată generează site-ul și semnalează linkurile sau imaginile lipsă.
 
+## Paginile de proces
+
+`content/procese.md` și folderul `content/procese/` sunt generate din catalogul intern de procese. Nu le modificați aici: la următoarea generare, modificarea se pierde. Codul de la finalul unui articol, de exemplu `**Proces:** VZ001`, devine automat link dacă procesul are pagină.
+
 ## Cum traduceți un articol
 
 Articolele se scriu în română. Traducerea în engleză este în `locale/en/LC_MESSAGES/`, câte un fișier `.po` pentru fiecare articol.

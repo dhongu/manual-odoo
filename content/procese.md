@@ -1,0 +1,270 @@
+<!-- Pagină generată din catalogul de procese cu tools/gen_pagini_manual.py. Nu o modificați aici. -->
+
+# Procese
+
+Procesul arată cine lucrează, în ce ordine și ce rezultă. Pașii din Odoo sunt în articolele din manual.
+
+Codul este cel din lista de procese a proiectului dumneavoastră. Dacă numele procesului este un link, procesul are pagina lui.
+
+```{toctree}
+:maxdepth: 1
+:hidden:
+
+procese/ac001
+procese/cb044
+procese/pd004
+procese/vz001
+procese/vz004
+```
+
+## Abonamente
+
+| Cod | Proces | Articole |
+|---|---|---|
+| AB001 | Configurare plan recurent | [Configurare plan recurent](abonamente/configurare-plan-recurent.md) |
+| AB002 | Configurare produse | [Configurare produse](abonamente/configurare-produse.md) |
+| AB003 | Comandă de vânzare abonament | [Comandă de vânzare abonament](abonamente/comanda-de-vanzare-abonament.md) |
+
+## Achiziții
+
+| Cod | Proces | Articole |
+|---|---|---|
+| AC001 | [Achiziție integrală produse stocabile](procese/ac001.md) | [Achiziție integrală produse stocabile](achizitii/achizitie-integrala-produse-stocabile.md) |
+| AC002 | Retur de produse stocabile | [Retur de produse stocabile](achizitii/retur-de-produse-stocabile.md) |
+| AC003 | Achiziție produse stocabile cu recepție pe bază de aviz | [Achiziție produse stocabile cu recepție pe bază de aviz](achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md) |
+| AC004 | Achiziție produse în altă monedă | [Achiziție produse în altă monedă](achizitii/achizitie-produse-in-alta-moneda.md) |
+| AC005 | Achiziție de servicii | [Achiziție de servicii](achizitii/achizitie-de-servicii.md) |
+| AC006 | Adăugare cost adițional | [Adăugare cost adițional](achizitii/adaugare-cost-aditional.md) |
+| AC007 | Reaprovizionare la comandă (MTO) | [Aprovizionare la comandă (MTO)](achizitii/aprovizionare-la-comanda-mto.md) |
+| AC008 | Recepție produse cu terminalul mobil (scanare) | [Recepție produse cu terminal mobil (scanare)](achizitii/receptie-produse-cu-terminal-mobil-scanare.md) |
+| AC010 | Cerere de ofertă comparativă (oferte alternative) | [Cerere de ofertă comparativă (oferte alternative)](achizitii/cerere-de-oferta-comparativa-oferte-alternative.md) |
+| AC015 | Import prețuri de furnizor pe produse | [Import prețuri de furnizor pe produse](achizitii/import-preturi-de-furnizor-pe-produse.md) |
+
+## CRM
+
+| Cod | Proces | Articole |
+|---|---|---|
+| CR001 | Gestionare echipe de vânzări | [Gestionare echipe de vânzări](crm/gestionare-echipe-de-vanzari.md) |
+| CR002 | Configurare tipuri de activitate | [Configurare tipuri de activitate](crm/configurare-tipuri-de-activitate.md) |
+| CR003 | Gestionare oportunități pierdute | [Gestionare oportunități pierdute](crm/gestionare-oportunitati-pierdute.md) |
+| CR004 | Creare oportunitate și trimitere oferte | [Creare oportunitate - trimitere oferte](crm/creare-oportunitate-trimitere-oferte.md) |
+
+## Cheltuieli
+
+| Cod | Proces | Articole |
+|---|---|---|
+| CH001 | Înregistrare cheltuială nouă | [Înregistrare cheltuială nouă](cheltuieli/inregistrare-cheltuiala-noua.md)<br>[Aprobarea și rambursarea cheltuielilor](cheltuieli/aprobare-si-rambursare-cheltuieli.md) |
+
+## Contabilitate
+
+| Cod | Proces | Articole |
+|---|---|---|
+| CB001 | E-factura clienți | [E-factura clienți](contabilitate/e-factura-clienti.md)<br>[E-factura clienți: corectare și trimitere automată](contabilitate/e-factura-clienti-corectare-si-trimitere-automata.md) |
+| CB002 | Mesaje SPV | [Mesaje SPV](contabilitate/mesaje-spv.md) |
+| CB003 | Gestionare facturi furnizori prin Mesaje SPV | [Gestionare facturi furnizori prin Mesaje SPV](contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md)<br>[Facturi din SPV și comanda de achiziție](contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md)<br>[Importul facturii pe comanda de achiziție](contabilitate/importul-facturii-pe-comanda-de-achizitie.md) |
+| CB004 | Reconcilieri extrase standard Odoo | [Reconcilieri extrase standard Odoo](contabilitate/reconcilieri-extrase-standard-odoo.md) |
+| CB006 | Export date contabilitate - SAGA | [Export date contabile către SAGA](contabilitate/export-date-contabile-catre-saga.md) |
+| CB008 | Înregistrare avans client pe pro-forma | [Înregistrare avans client pe pro-formă](contabilitate/inregistrare-avans-client-pe-pro-forma.md) |
+| CB009 | Urmărire plăți facturi scadente | [Urmărire plăți facturi scadente](contabilitate/urmarire-plati-facturi-scadente.md) |
+| CB011 | Înregistrare plată bon fiscal cu CUI | [Înregistrare plată bon fiscal cu CUI](contabilitate/inregistrare-plata-bon-fiscal-cu-cui.md) |
+| CB012 | Rapoarte standard Odoo | [Rapoarte standard Odoo](contabilitate/rapoarte-standard-odoo.md) |
+| CB013 | Închidere de lună | [Închiderea veniturilor și cheltuielilor prin contul 121](contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md)<br>[Închiderea de lună – checklist de închidere a perioadei](contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)<br>[Situații lunare, validare și blocarea perioadei](contabilitate/situatii-lunare-validare-si-blocarea-perioadei.md) |
+| CB014 | [Generare declarația 300](procese/cb044.md) | [Decontul de TVA (D300) – generare, verificare și depunere](contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md) |
+| CB015 | Generare declarația 394 | [Declarația 394 (D394) – generare, verificare și depunere](contabilitate/declaratia-394-d394-generare-verificare-si-depunere.md) |
+| CB019 | Generare raport Intrastat | [Generare raport Intrastat](contabilitate/generare-raport-intrastat.md) |
+| CB020 | Modele de reconciliere | [Modele de reconciliere](contabilitate/modele-de-reconciliere.md) |
+| CB022 | Decont de cheltuieli din avans de trezorerie (542) și diurnă | [Decont de cheltuieli din avans de trezorerie (542) și diurnă](contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md)<br>[Decont cu card de firmă și sold 542](contabilitate/decont-de-cheltuieli-card-de-firma-si-sold-542.md) |
+| CB023 | Cheltuieli și venituri înregistrate în avans (4711/4721) | [Cheltuieli și Venituri Înregistrate în Avans (4711/4721)](contabilitate/cheltuieli-si-venituri-inregistrate-in-avans-4711-4721.md) |
+| CB024 | Reevaluare valutară lunară (OMFP 1802, fără stornare) | [Reevaluare valutară lunară (OMFP 1802, fără stornare)](contabilitate/reevaluare-valutara-lunara-omfp-1802-fara-stornare.md) |
+| CB025 | Fișa de Cont | [Fișa de Cont](contabilitate/fisa-de-cont.md) |
+| CB026 | Fișa Partenerului în Valută | [Fișa partenerului în valută](contabilitate/fisa-partenerului-in-valuta.md) |
+| CB027 | Declarația vamală de import (DVI) în Odoo | [Declarația vamală de import (DVI) în Odoo](contabilitate/declaratia-vamala-de-import-dvi-in-odoo.md)<br>[DVI: onorariul comisionarului vamal și urmărirea declarațiilor](contabilitate/dvi-comisionar-vamal-si-urmarire.md) |
+| CB028 | Mijloace Fixe | [Mijloace Fixe](contabilitate/mijloace-fixe.md)<br>[Mijloace Fixe: operațiuni și rapoarte](contabilitate/mijloace-fixe-operatiuni.md) |
+| CB029 | Facturi de avans cu TVA – Clienți (419) și Furnizori (4091) | [Facturi de avans cu TVA – Clienți (419) și Furnizori (4091)](contabilitate/facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md) |
+| CB030 | Confirmarea soldurilor cu partenerii (Extras de cont) | [Confirmarea soldurilor cu partenerii (Extras de cont)](contabilitate/confirmarea-soldurilor-cu-partenerii-extras-de-cont.md)<br>[Confirmări de sold: trimitere și răspunsuri](contabilitate/confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.md) |
+| CB031 | D390 — Declarație recapitulativă UE | [D390 — Declarație recapitulativă UE](contabilitate/d390-declaratie-recapitulativa-ue.md) |
+| CB033 | Import note salarii | [Import note salarii](contabilitate/import-note-salarii.md) |
+| CB036 | Subvenții și fonduri nerambursabile | [Subvenții și fonduri nerambursabile](contabilitate/subventii-si-fonduri-nerambursabile.md)<br>[Subvenții: cererea de rambursare și finalizarea](contabilitate/subventii-cereri-de-rambursare.md) |
+| CB041 | Închiderea veniturilor și cheltuielilor prin contul 121 | [Închiderea veniturilor și cheltuielilor prin contul 121](contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md) |
+| CB042 | Impozitul pe profit: calcul, D101 și registrul de evidență fiscală | [Impozitul pe profit: calcul, D101 și registrul de evidență fiscală](contabilitate/impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md) |
+| CB043 | Jurnale de TVA – vânzări și cumpărări | [Jurnale de TVA – vânzări și cumpărări](contabilitate/jurnale-de-tva-vanzari-si-cumparari.md) |
+| CB044 | [Decontul de TVA (D300) – generare, verificare și depunere](procese/cb044.md) | [Decontul de TVA (D300) – generare, verificare și depunere](contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md) |
+| CB046 | Declarația 394 (D394) – generare, verificare și depunere | [Declarația 394 (D394) – generare, verificare și depunere](contabilitate/declaratia-394-d394-generare-verificare-si-depunere.md) |
+| CB047 | Închiderea de lună – checklist de închidere a perioadei | [Închiderea de lună – checklist de închidere a perioadei](contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md) |
+
+## Contacte
+
+| Cod | Proces | Articole |
+|---|---|---|
+| CT001 | Gestionare contacte | [Gestionare contacte](contacte/gestionare-contacte.md)<br>[Datele comerciale și de facturare ale contactului](contacte/date-comerciale-contact.md) |
+| CT002 | Etichetare parteneri | [Etichetare contacte](contacte/etichetare-contacte.md) |
+| CT003 | Îmbinare contacte | [Îmbinare contacte](contacte/imbinare-contacte.md) |
+| CT004 | Arhivare contacte | [Arhivare contacte](contacte/arhivare-contacte.md) |
+
+## Documente
+
+| Cod | Proces | Articole |
+|---|---|---|
+| DC001 | Gestionare documente | [Gestionare documente](documente/gestionare-documente.md) |
+| DC002 | Creare etichete | [Creare etichete](documente/creare-etichete.md) |
+| DC003 | Partajare și drepturi de acces | [Partajare și drepturi de acces](documente/partajare-si-drepturi-de-acces.md) |
+
+## Esențiale
+
+| Cod | Proces | Articole |
+|---|---|---|
+| ES001 | Căutare, filtrare, grupare înregistrări | [Căutare, filtrare, grupare înregistrări](procese-esentiale/cautare-filtrare-grupare-inregistrari.md) |
+| ES002 | Creare To-Do | [Creare To-Do](procese-esentiale/creare-to-do.md) |
+
+## Fișe pontaj
+
+| Cod | Proces | Articole |
+|---|---|---|
+| FDP001 | Înregistrare fișă de pontaj | [Înregistrare fișă de pontaj](fise-de-pontaj/inregistrare-fisa-de-pontaj.md) |
+
+## Flotă
+
+| Cod | Proces | Articole |
+|---|---|---|
+| FLT001 | Adăugarea unui producător | [Adăugarea unui producător](flota/adaugarea-unui-producator.md) |
+| FLT002 | Creare unui model | [Crearea unui model](flota/crearea-unui-model.md) |
+| FLT003 | Crearea unui nou vehicul | [Crearea unui nou vehicul](flota/crearea-unui-nou-vehicul.md) |
+| FLT004 | Creare formular de service | [Creare formular de service](flota/creare-formular-de-service.md) |
+
+## Helpdesk
+
+| Cod | Proces | Articole |
+|---|---|---|
+| HP001 | Creare echipe helpdesk | [Creare echipe helpdesk](helpdesk/creare-echipe-helpdesk.md) |
+| HP002 | Configurare etape helpdesk | [Configurare etape helpdesk](helpdesk/configurare-etape-helpdesk.md) |
+| HP003 | Configurare politici SLA | [Configurare politici SLA](helpdesk/configurare-politici-sla.md) |
+| HP004 | Creare tichet manual | [Creare tichet manual](helpdesk/creare-tichet-manual.md) |
+| HP005 | Operare tichete recepționate | [Operare tichete recepționate](helpdesk/operare-tichete-receptionate.md) |
+
+## Marketing E-mail
+
+| Cod | Proces | Articole |
+|---|---|---|
+| MKT001 | Creare liste e-mail | [Creare liste e-mail](marketing-e-mail/creare-liste-e-mail.md) |
+| MKT002 | Crearea unui e-mail | [Crearea unui e-mail](marketing-e-mail/crearea-unui-e-mail.md) |
+
+## Marketing social
+
+| Cod | Proces | Articole |
+|---|---|---|
+| MKTS001 | Creare și postare conținut pe rețelele sociale | [Creare și postare conținut pe rețelele sociale](marketing-social/creare-si-postare-continut-pe-retelele-sociale.md) |
+| MKTS002 | Creare campanie de marketing social | [Creare campanie de marketing social](marketing-social/creare-campanie-de-marketing-social.md) |
+
+## Mesagerie
+
+| Cod | Proces | Articole |
+|---|---|---|
+| MSG001 | Creare canal de comunicare | [Creare canal de comunicare](mesagerie/creare-canal-de-comunicare.md) |
+
+## Muncă de teren
+
+| Cod | Proces | Articole |
+|---|---|---|
+| FS001 | Creare sarcini de service pe teren | [Creare sarcini de service pe teren](munca-de-teren/creare-sarcini-de-service-pe-teren.md) |
+| FS002 | Gestionare produse tehnicieni | [Gestionare produse tehnicieni](munca-de-teren/gestionare-produse-tehnicieni.md) |
+| FS003 | Execuție lucrare în teren | [Execuție lucrare în teren](munca-de-teren/executie-lucrare-in-teren.md) |
+
+## Planificare
+
+| Cod | Proces | Articole |
+|---|---|---|
+| Plan0001 | Definirea rolurilor | [Definirea rolurilor](planificare/definirea-rolurilor.md) |
+| Plan0002 | Planificarea turelor | [Planificarea turelor](planificare/planificarea-turelor.md) |
+
+## Prezențe
+
+| Cod | Proces | Articole |
+|---|---|---|
+| PR0001 | Creare prezență intrare și ieșire | [Creare prezență intrare și ieșire](prezente/creare-prezenta-intrare-si-iesire.md) |
+
+## Producție
+
+| Cod | Proces | Articole |
+|---|---|---|
+| PD001 | Gestionare liste de materiale | [Gestionare liste de materiale](productie/gestionare-liste-de-materiale.md) |
+| PD002 | Gestionare operații producție | [Gestionare operații producție](productie/gestionare-operatii-productie.md) |
+| PD003 | Definire centre de lucru | [Definire centre de lucru](productie/definire-centre-de-lucru.md) |
+| PD004 | [Comenzi de producție](procese/pd004.md) | [Comenzi de producție](productie/comenzi-de-productie.md) |
+| PD005 | Gestionare comenzi de lucru | [Gestionare comenzi de lucru](productie/gestionare-comenzi-de-lucru.md) |
+| PD008 | Gestionare comenzi de dezmembrare | [Gestionare comenzi de dezmembrare](productie/gestionare-comenzi-de-dezmembrare.md) |
+| PD009 | Rapoarte de producție standard | [Rapoarte de producție standard](productie/rapoarte-de-productie-standard.md) |
+| PD015 | Vânzare de produse de tip kit | [Produs de tip set](productie/produs-de-tip-set.md) |
+
+## Proiect
+
+| Cod | Proces | Articole |
+|---|---|---|
+| PT001 | Crearea unui proiect | [Crearea unui proiect](proiecte/crearea-unui-proiect.md) |
+| PT002 | Crearea și editarea etapelor sarcinii | [Crearea și editarea etapelor sarcinii](proiecte/crearea-si-editarea-etapelor-sarcinii.md) |
+| PT003 | Crearea și configurarea sarcinilor | [Crearea și configurarea unei sarcini](proiecte/crearea-si-configurarea-unei-sarcini.md) |
+| PT004 | Crearea subsarcinilor | [Crearea subsarcinilor](proiecte/crearea-subsarcinilor.md) |
+| PT005 | Generare sarcini recurente | [Generare sarcini recurente](proiecte/generare-sarcini-recurente.md) |
+| PT006 | Tablou de bord proiect | [Tablou de bord proiect](proiecte/tablou-de-bord-proiect.md) |
+| PT007 | Creare proiect șablon | [Creare proiect șablon](proiecte/creare-proiect-sablon.md) |
+
+## Resurse umane
+
+| Cod | Proces | Articole |
+|---|---|---|
+| RU001 | Creare departamente | [Creare departamente](resurse-umane/creare-departamente.md) |
+| RU002 | Creare fișă angajat | [Creare fișă angajat](resurse-umane/creare-fisa-angajat.md)<br>[Creare fișă angajat: CV, competențe și certificări](resurse-umane/creare-fisa-angajat-cv-certificari.md)<br>[Creare fișă angajat: date personale și salarizare](resurse-umane/creare-fisa-angajat-date-personale-salarizare.md) |
+| RU003 | Configurare tipuri de concediu | [Configurare tipuri de concediu](resurse-umane/configurare-tipuri-de-concediu.md) |
+| RU004 | Cerere de concediu | [Cerere de concediu](resurse-umane/cerere-de-concediu.md) |
+| RU005 | Aprobare cerere de concediu | [Aprobare cerere de concediu](resurse-umane/aprobare-cerere-de-concediu.md) |
+| RU006 | Configurare plan de acumulare | [Configurare plan de acumulare](resurse-umane/configurare-plan-de-acumulare.md) |
+
+## Sondaje
+
+| Cod | Proces | Articole |
+|---|---|---|
+| SDJ001 | Creare și partajare sondaj | [Creare și partajare sondaj](sondaje/creare-si-partajare-sondaj.md) |
+
+## Stoc
+
+| Cod | Proces | Articole |
+|---|---|---|
+| ST001 | Gestionare produse | [Gestionare produse](inventar/gestionare-produse.md) |
+| ST002 | Variante și atribute | [Variante și atribute](inventar/variante-si-atribute.md) |
+| ST003 | Definire reguli de comandare | [Definire reguli de comandare](inventar/definire-reguli-de-comandare.md) |
+| ST004 | Transferuri interne de stoc | [Transferuri interne de stoc](inventar/transferuri-interne-de-stoc.md) |
+| ST005 | Inventariere fizică | [Inventariere fizică](inventar/inventariere-fizica.md) |
+| ST007 | Fișa de Magazie și Balanța Analitică a Stocurilor | [Fișa de magazie și balanța analitică a stocurilor](inventar/fisa-de-magazie-si-balanta-analitica-a-stocurilor.md) |
+| ST011 | Configurare produs cost adițional | [Configurare produs preț adițional](inventar/configurare-produs-pret-aditional.md) |
+| ST012 | Bon de consum | [Bon de consum](inventar/bon-de-consum.md) |
+| ST013 | Obiecte de Inventar (303/603/8035) | [Obiecte de Inventar (303/603/8035)](inventar/obiecte-de-inventar-303-603-8035.md)<br>[Obiecte de inventar: scoatere din gestiune și reconciliere](inventar/obiecte-de-inventar-scoatere-si-reconciliere.md) |
+| ST014 | Configurare produs de tip set | [Configurare produs de tip set](inventar/configurare-produs-de-tip-set.md) |
+
+## Vânzare din magazin
+
+| Cod | Proces | Articole |
+|---|---|---|
+| VM001 | Vânzare din magazin cu factură și bon fiscal | [Vânzarea din magazin cu factura si bon fiscal](punct-de-vanzare/vanzarea-din-magazin-cu-factura-si-bon-fiscal.md) |
+| VM002 | Vânzare din magazin către persoane fizice cu bon fiscal (Generic) | [Vânzarea din magazin către persoane fizice cu bon fiscal (Generic)](punct-de-vanzare/vanzarea-din-magazin-catre-persoane-fizice-cu-bon-fiscal-generic.md) |
+
+## Vânzări
+
+| Cod | Proces | Articole |
+|---|---|---|
+| VZ001 | [Comenzi de vânzare - livrare integrală](procese/vz001.md) | [Comandă de vânzare - livrare integrală](vanzari/comanda-de-vanzare-livrare-integrala.md) |
+| VZ002 | Comandă de vânzare - livrare cu restanță | [Comandă de vânzare - livrare cu restanță](vanzari/comanda-de-vanzare-livrare-cu-restanta.md) |
+| VZ003 | Comandă de vânzare - servicii | [Comandă de vânzare - servicii](vanzari/comanda-de-vanzare-servicii.md) |
+| VZ004 | [Retur produse stocabile](procese/vz004.md) | [Retur produse stocabile](vanzari/retur-produse-stocabile.md) |
+| VZ005 | Comandă de vânzare cu reducere | [Comandă de vânzare cu reducere](vanzari/comanda-de-vanzare-cu-reducere.md) |
+| VZ006 | Configurare liste de preț | [Configurare liste de preț](vanzari/configurare-liste-de-pret.md) |
+| VZ007 | Vânzare cu factură de avans | [Comandă de vânzare cu factură de avans](vanzari/comanda-de-vanzare-cu-factura-de-avans.md) |
+| VZ008 | Generare AWB curieri | [Generare AWB curieri](vanzari/generare-awb-curieri.md)<br>[Generare AWB curieri: configurare](vanzari/generare-awb-curieri-configurare.md) |
+| VZ009 | Formular de ofertă | [Formular de ofertă](vanzari/formular-de-oferta.md) |
+| VZ020 | Vânzare de produse făcute la comandă (MTO) | [Vânzare de produse făcute la comandă (MTO)](vanzari/vanzare-de-produse-facute-la-comanda-mto.md) |
+
+## Website
+
+| Cod | Proces | Articole |
+|---|---|---|
+| WB001 | Crearea și gestionarea website-ului | [Creare și gestionare website](website/creare-si-gestionare-website.md) |
+| WB002 | Adăugare și publicare produse | [Adăugare și publicare produse](website/adaugare-si-publicare-produse.md) |
+| WB003 | Comandă online în calitate de client | [Comandă online în calitate de client](website/comanda-online-in-calitate-de-client.md) |

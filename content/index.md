@@ -7,6 +7,7 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „încasare�
 ```{toctree}
 :maxdepth: 3
 
+procese
 procese-esentiale
 contacte
 crm

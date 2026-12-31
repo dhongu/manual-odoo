@@ -3,3 +3,11 @@
 .tb-versiune-activa { background: #006F42; color: #fff; border-color: #006F42; }
 .sidebar-logo { max-width: 170px; }
 article img { border: 1px solid var(--color-background-border); border-radius: 6px; }
+
+/* Fluxul unui proces: etape numerotate, una sub alta pe telefon și în șir pe ecran lat. */
+.tb-flux { counter-reset: etapa; display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; margin: 1rem 0 1.5rem; }
+.tb-flux > .tb-etapa.container { counter-increment: etapa; position: relative; padding: .8rem .9rem; border: 1px solid var(--color-background-border); border-top: 3px solid var(--color-brand-primary); border-radius: 6px; font-size: .9rem; }
+.tb-etapa p { margin: 0 0 .45rem; }
+.tb-etapa p:last-child { margin: 0; color: var(--color-foreground-secondary); font-size: .82rem; }
+.tb-etapa p:first-child::before { content: counter(etapa); display: inline-block; min-width: 1.5em; margin-right: .45em; border-radius: 1em; background: #006F42; color: #fff; text-align: center; font-weight: bold; }
+.tb-etapa p em { font-style: normal; padding: .1rem .55rem; border-radius: 1rem; background: var(--color-background-secondary); font-size: .8rem; }
