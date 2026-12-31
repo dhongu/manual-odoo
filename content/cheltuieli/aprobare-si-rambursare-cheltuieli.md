@@ -2,6 +2,8 @@
 
 Aprobatorul aprobă cheltuiala trimisă de angajat, apoi contabilul o înregistrează și o rambursează.
 
+Pentru avansuri și diurnă, vedeți [Decont de cheltuieli din avans de trezorerie (542) și diurnă](../contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md).
+
 ## Înainte de a începe
 
 - Cheltuiala este în starea **Trimis**, cu documentul atașat. Vedeți [Înregistrare cheltuială nouă](inregistrare-cheltuiala-noua.md).
@@ -76,6 +78,8 @@ La aprobare, Odoo creează o plată în ciornă și trece cheltuiala direct în 
 Până la extrasul bancar, suma stă într-un cont de așteptare stabilit de contabil. Plata se reconciliază apoi cu extrasul. Angajatul nu primește nicio rambursare.
 
 ![Plata în ciornă creată pentru cheltuiala plătită cu cardul companiei](images/ch_12_plata_card.png)
+
+Pentru decontul cu soldul 542 urmărit pe angajat, vedeți [Decont cu card de firmă și sold 542](../contabilitate/decont-de-cheltuieli-card-de-firma-si-sold-542.md).
 
 ## Cazuri speciale
 
