@@ -1,0 +1,193 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Creare sarcini de service pe teren"
+msgstr "Create field service tasks"
+
+msgid "Pe Odoo 20, munca de teren se face din aplicația **Planificare** (setarea **Munca de teren**). Aplicația separată **Muncă de teren** de pe Odoo 19 nu mai există."
+msgstr "In Odoo 20, field service is done from the **Planning** app (the **Field Service** setting). The separate **Field Service** app of Odoo 19 no longer exists."
+
+msgid "Sarcina de pe 19 este acum o tură cu client, numită în continuare intervenție. O puteți crea manual sau automat, dintr-o comandă de vânzare."
+msgstr "The task of Odoo 19 is now a shift with a customer, called an intervention below. You can create it manually or automatically, from a sales order."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "În **Planificare → Configurare → Setări** este bifată opțiunea **Munca de teren**."
+msgstr "The **Field Service** option is selected in **Planning → Configuration → Settings**."
+
+msgid "Tehnicianul este angajat, are utilizator în Odoo și rolul **Tehnician**."
+msgstr "The technician is an employee, has an Odoo user and has the **Technician** role."
+
+msgid "1. Deschideți calendarul"
+msgstr "1\\. Open the calendar"
+
+msgid "Deschideți **Planificare → Programare → Prin Resursă**."
+msgstr "Open **Planning → Schedule → By Resource**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Calendarul de programare, cu butonul Nou(ă)](images/tsa_01_programare.png)"
+msgstr "![Schedule calendar, with the New button](images/tsa_01_programare.png)"
+
+msgid "Calendarul de programare, cu butonul Nou(ă)"
+msgstr "Schedule calendar, with the New button"
+
+msgid "2. Completați intervenția"
+msgstr "2\\. Fill in the intervention"
+
+msgid "La **Resurse**, selectați unul sau mai mulți tehnicieni."
+msgstr "In **Resources**, select one or more technicians."
+
+msgid "La **Client**, selectați clientul. Fără client nu apar butoanele de execuție."
+msgstr "In **Customer**, select the customer. Without a customer, the execution buttons do not appear."
+
+msgid "La **Dată**, introduceți perioada planificată."
+msgstr "In **Date**, enter the planned period."
+
+msgid "În pagina **Notă**, descrieți detaliile necesare tehnicianului."
+msgstr "On the **Note** tab, describe the details that the technician needs."
+
+msgid "Apăsați **Salvează** pentru ciornă sau **Publică**."
+msgstr "Click **Save** to keep a draft or **Publish**."
+
+msgid "![Intervenție nouă cu tehnician, client, dată și descriere](images/tsa_02_interventie_noua.png)"
+msgstr "![New intervention with technician, customer, date and description](images/tsa_02_interventie_noua.png)"
+
+msgid "Intervenție nouă cu tehnician, client, dată și descriere"
+msgstr "New intervention with technician, customer, date and description"
+
+msgid "Câmpul **Titlu** de pe 19 nu mai există. Odoo afișează în calendar numele clientului."
+msgstr "The **Title** field of Odoo 19 no longer exists. Odoo shows the name of the customer in the calendar."
+
+msgid "**Atenție:** la **Publică**, Odoo trimite tehnicianului e-mail. Dacă în **Setări** este bifat **E-mail de confirmare**, Odoo trimite e-mail și clientului."
+msgstr "**Warning:** on **Publish**, Odoo sends the technician an email. If **Confirmation Email** is selected in **Settings**, Odoo also sends the customer an email."
+
+msgid "3. Pregătiți fișa de lucru (opțional)"
+msgstr "3\\. Prepare the worksheet (optional)"
+
+msgid "Fișa de lucru îl ajută pe tehnician să raporteze lucrarea la fața locului."
+msgstr "The worksheet helps the technician report the work on site."
+
+msgid "Deschideți **Planificare → Configurare → Șablone Foaie de lucru**."
+msgstr "Open **Planning → Configuration → Worksheet Templates**."
+
+msgid "Apăsați **Nou(ă)** și completați **Nume**."
+msgstr "Click **New** and fill in **Name**."
+
+msgid "Apăsați **Adăugați proprietate** pentru fiecare câmp, de exemplu o bifă sau un text."
+msgstr "Click **Add Property** for each field, for example a checkbox or a text."
+
+msgid "![Șablon de fișă de lucru cu două bife și un text](images/tsa_07_sablon_fisa_de_lucru.png)"
+msgstr "![Worksheet template with two checkboxes and a text](images/tsa_07_sablon_fisa_de_lucru.png)"
+
+msgid "Șablon de fișă de lucru cu două bife și un text"
+msgstr "Worksheet template with two checkboxes and a text"
+
+msgid "Configurarea mai complexă a fișei o face de regulă echipa de implementare."
+msgstr "The implementation team usually does the more complex configuration of the worksheet."
+
+msgid "4. Creați intervenția dintr-o comandă de vânzare"
+msgstr "4\\. Create the intervention from a sales order"
+
+msgid "Configurați o singură dată serviciul:"
+msgstr "Configure the service only once:"
+
+msgid "Deschideți **Planificare → Configurare → Produse** și selectați serviciul."
+msgstr "Open **Planning → Configuration → Products** and select the service."
+
+msgid "Bifați **Servicii de planificare** și alegeți rolul **Tehnician**."
+msgstr "Select **Plan Services** and select the **Technician** role."
+
+msgid "Opțional, completați **Fișă de lucru**."
+msgstr "Optionally, fill in **Worksheet**."
+
+msgid "![Fișa serviciului, cu Servicii de planificare și Fișă de lucru](images/tsa_03_produs_serviciu.png)"
+msgstr "![Service form, with Plan Services and Worksheet](images/tsa_03_produs_serviciu.png)"
+
+msgid "Fișa serviciului, cu Servicii de planificare și Fișă de lucru"
+msgstr "Service form, with Plan Services and Worksheet"
+
+msgid "Apoi, pentru fiecare lucrare:"
+msgstr "Then, for each job:"
+
+msgid "Creați oferta cu serviciul și confirmați comanda. Odoo creează o intervenție fără dată."
+msgstr "Create the quotation with the service and confirm the order. Odoo creates an intervention without a date."
+
+msgid "Pe comandă, apăsați **De planificat**."
+msgstr "On the order, click **To Plan**."
+
+msgid "![Comandă confirmată cu butonul De planificat](images/tsa_04_comanda_de_planificat.png)"
+msgstr "![Confirmed order with the To Plan button](images/tsa_04_comanda_de_planificat.png)"
+
+msgid "Comandă confirmată cu butonul De planificat"
+msgstr "Confirmed order with the To Plan button"
+
+msgid "Trageți intervenția din lista **de programat** pe ziua și pe rândul tehnicianului."
+msgstr "Drag the intervention from the **Shifts to Schedule** list to the day and the row of the technician."
+
+msgid "![Calendarul cu lista de programat și ziua tehnicianului](images/tsa_05_de_programat.png)"
+msgstr "![Calendar with the list of shifts to schedule and the day of the technician](images/tsa_05_de_programat.png)"
+
+msgid "Calendarul cu lista de programat și ziua tehnicianului"
+msgstr "Calendar with the list of shifts to schedule and the day of the technician"
+
+msgid "5. Publicați intervenția"
+msgstr "5\\. Publish the intervention"
+
+msgid "Deschideți intervenția și apăsați **Publică**."
+msgstr "Open the intervention and click **Publish**."
+
+msgid "Starea devine **Programat** și tehnicianul vede intervenția în planificarea lui."
+msgstr "The state becomes **Scheduled** and the technician sees the intervention in their schedule."
+
+msgid "![Intervenție în ciornă cu butonul Publică și bara de stări](images/tsa_06_publica.png)"
+msgstr "![Draft intervention with the Publish button and the status bar](images/tsa_06_publica.png)"
+
+msgid "Intervenție în ciornă cu butonul Publică și bara de stări"
+msgstr "Draft intervention with the Publish button and the status bar"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Tehnicianul nu vede intervenția."
+msgstr "The technician does not see the intervention."
+
+msgid "Verificați dacă este publicată (**Programat**) și dacă angajatul are utilizator."
+msgstr "Check that it is published (**Scheduled**) and that the employee has a user."
+
+msgid "Intervenția vine dintr-un tichet."
+msgstr "The intervention comes from a ticket."
+
+msgid "Este necesară legătura cu **Serviciu de asistenta tehnica**. Cereți configurarea echipei de implementare."
+msgstr "The connection with **Helpdesk** is needed. Ask the implementation team for the configuration."
+
+msgid "Intervenția este în garanție."
+msgstr "The intervention is under warranty."
+
+msgid "Bifați **În garanție** pe intervenție, ca să nu facturați orele."
+msgstr "Select **Under Warranty** on the intervention, so that you do not invoice the hours."
+
+msgid "**Proces:** FS001"
+msgstr "**Process:** FS001"
+

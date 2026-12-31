@@ -1,0 +1,172 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Fișa de Cont"
+msgstr "Account Ledger"
+
+msgid "**Fișa de Cont** arată, pe conturi și în ordine cronologică, soldul inițial, rulajele, contul corespondent și soldul după fiecare linie. O folosiți la verificarea unui cont și la închiderea de lună."
+msgstr "The **Account Ledger** shows, for each account and in chronological order, the initial balance, the turnovers, the corresponding account and the balance after each line. You use it to check an account and at the month closing."
+
+msgid "Ecranul apare numai dacă funcția este instalată la firma dumneavoastră."
+msgstr "The screen is available only if the feature is installed in your company."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Firma are România ca țară."
+msgstr "The company has Romania as its country."
+
+msgid "Aveți un drept de acces la contabilitate."
+msgstr "You have an access right for accounting."
+
+msgid "Documentele sunt confirmate."
+msgstr "The documents are confirmed."
+
+msgid "1. Deschideți raportul"
+msgstr "1\\. Open the report"
+
+msgid "Deschideți **Contabilitate → Raportare → Fișă de Cont**, din grupul **Registre**. Dacă folosiți numai facturarea, aplicația se numește **Facturare**."
+msgstr "Open **Accounting → Reporting → Account Ledger**, from the **Ledgers** group. If you use only invoicing, the app is named **Invoicing**."
+
+msgid "![Meniul Raportare, cu intrarea Fișă de Cont încadrată](images/fct_01_meniu.png)"
+msgstr "![The Reporting menu, with the Account Ledger entry highlighted](images/fct_01_meniu.png)"
+
+msgid "Meniul Raportare, cu intrarea Fișă de Cont încadrată"
+msgstr "The Reporting menu, with the Account Ledger entry highlighted"
+
+msgid "Raportul se deschide pe luna curentă. Fiecare cont cu mișcări stă pe un rând."
+msgstr "The report opens on the current month. Each account with movements is on one row."
+
+msgid "2. Alegeți perioada și contul"
+msgstr "2\\. Select the period and the account"
+
+msgid "Apăsați butonul cu perioada și selectați **Lună**, **Trimestru**, **An fiscal** sau **Date personalizate**."
+msgstr "Click the button with the period and select **Month**, **Quarter**, **Fiscal Year** or **Custom Dates**."
+
+msgid "Pentru un singur cont, completați **Căutare** cu codul sau denumirea contului, de exemplu 401."
+msgstr "For a single account, fill in **Search** with the code or the name of the account, for example 401."
+
+msgid "![Raportul pe decembrie 2026, cu butonul de perioadă și căutarea încadrate](images/fct_02_raport.png)"
+msgstr "![The report for December 2026, with the period button and the search highlighted](images/fct_02_raport.png)"
+
+msgid "Raportul pe decembrie 2026, cu butonul de perioadă și căutarea încadrate"
+msgstr "The report for December 2026, with the period button and the search highlighted"
+
+msgid "3. Desfășurați contul"
+msgstr "3\\. Unfold the account"
+
+msgid "Apăsați săgeata din stânga contului."
+msgstr "Click the arrow to the left of the account."
+
+msgid "Odoo afișează liniile contului:"
+msgstr "Odoo shows the lines of the account:"
+
+msgid "**Soldul inițial** apare dacă contul are sold dinaintea perioadei. La venituri și cheltuieli se calculează de la începutul anului;"
+msgstr "**Initial Balance** appears if the account has a balance from before the period. For income and expenses, it is calculated from the beginning of the year;"
+
+msgid "**Dată** și **Partener** arată când și cu cine a fost operațiunea;"
+msgstr "**Date** and **Partner** show when and with whom the operation was made;"
+
+msgid "**Cont Corespondent** arată contul de pe partea opusă a notei;"
+msgstr "**Corresponding Account** shows the account on the opposite side of the entry;"
+
+msgid "**Sold** se adună linie cu linie. Este debit minus credit, deci un sold cu minus este creditor."
+msgstr "**Balance** is added line by line. It is debit minus credit, so a negative balance is a credit balance."
+
+msgid "Pe rândul contului, **Debit** și **Credit** includ și soldul inițial."
+msgstr "On the account row, **Debit** and **Credit** also include the initial balance."
+
+msgid "Dacă pe partea opusă sunt două sau mai multe conturi, apare **Diverși**."
+msgstr "If there are two or more accounts on the opposite side, **Various** appears."
+
+msgid "![Conturi desfășurate, cu Soldul inițial la 512100 și coloana Cont Corespondent](images/fct_03_desfasurat.png)"
+msgstr "![Unfolded accounts, with the Initial Balance for 512100 and the Corresponding Account column](images/fct_03_desfasurat.png)"
+
+msgid "Conturi desfășurate, cu Soldul inițial la 512100 și coloana Cont Corespondent"
+msgstr "Unfolded accounts, with the Initial Balance for 512100 and the Corresponding Account column"
+
+msgid "Exemplu din imagine: contul 401100 are două facturi de achiziție și o plată. La facturi apare **Diverși**, iar la plată apare contul băncii."
+msgstr "Example from the image: account 401100 has two vendor bills and one payment. For the bills, **Various** appears, and for the payment, the bank account appears."
+
+msgid "4. Deschideți nota unei linii"
+msgstr "4\\. Open the entry of a line"
+
+msgid "Apăsați pictograma **⋮** de lângă linie."
+msgstr "Click the **⋮** icon next to the line."
+
+msgid "Apăsați **Afișare notă contabilă**."
+msgstr "Click **View Journal Entry**."
+
+msgid "![Meniul liniei, cu opțiunea Afișare notă contabilă](images/fct_04_nota.png)"
+msgstr "![The menu of the line, with the View Journal Entry option](images/fct_04_nota.png)"
+
+msgid "Meniul liniei, cu opțiunea Afișare notă contabilă"
+msgstr "The menu of the line, with the View Journal Entry option"
+
+msgid "Odoo deschide documentul din care provine linia."
+msgstr "Odoo opens the document from which the line comes."
+
+msgid "5. Exportați fișa"
+msgstr "5\\. Export the ledger"
+
+msgid "Pentru PDF, apăsați **Tipăriți**."
+msgstr "For PDF, click **Print**."
+
+msgid "Pentru Excel, apăsați pictograma roții și selectați **XLSX**."
+msgstr "For Excel, click the gear icon and select **XLSX**."
+
+msgid "![Butonul Tipăriți, pictograma roții și opțiunea XLSX încadrate](images/fct_05_export.png)"
+msgstr "![The Print button, the gear icon and the XLSX option highlighted](images/fct_05_export.png)"
+
+msgid "Butonul Tipăriți, pictograma roții și opțiunea XLSX încadrate"
+msgstr "The Print button, the gear icon and the XLSX option highlighted"
+
+msgid "Verificați pe ecran perioada și soldurile înainte de export."
+msgstr "Check the period and the balances on the screen before the export."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul **Parteneri** afișează **Ups!**"
+msgstr "The **Partners** button shows **Oops!**"
+
+msgid "Apăsați **Închide**. Raportul rămâne deschis. Anunțați administratorul, deoarece filtrul are nevoie de o corecție."
+msgstr "Click **Close**. The report stays open. Tell the administrator, because the filter needs a correction."
+
+msgid "Contul nu apare."
+msgstr "The account does not appear."
+
+msgid "Verificați perioada și starea documentelor."
+msgstr "Check the period and the state of the documents."
+
+msgid "O linie cu minus nu are cont corespondent."
+msgstr "A line with a minus sign does not have a corresponding account."
+
+msgid "Deschideți nota liniei."
+msgstr "Open the entry of the line."
+
+msgid "Apare **Diverși** și vreți conturile exacte."
+msgstr "**Various** appears and you want the exact accounts."
+
+msgid "**Proces:** CB025"
+msgstr "**Process:** CB025"
+

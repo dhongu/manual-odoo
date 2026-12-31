@@ -1,0 +1,331 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Import prețuri de furnizor pe produse"
+msgstr "Import vendor prices for products"
+
+msgid "Odoo păstrează prețurile negociate cu furnizorii în **Liste de prețuri furnizor**. Fiecare preț are furnizor, produs, monedă, cantitate minimă, termen de livrare și perioadă de valabilitate."
+msgstr "Odoo keeps the prices negotiated with vendors in **Vendor Pricelists**. Each price has a vendor, product, currency, minimum quantity, lead time and validity period."
+
+msgid "Când lista primită are multe articole, pregătiți un fișier Excel și importați toate prețurile odată. Odoo propune apoi prețurile pe cererile de ofertă."
+msgstr "When the list you receive has many items, prepare an Excel file and import all the prices at once. Odoo then proposes the prices on requests for quotation."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți rolul **Administrator** pe **Achiziții** sau dreptul **Produse / Creează**."
+msgstr "You have the **Administrator** role in **Purchase** or the **Products / Create** access right."
+
+msgid "Furnizorii și produsele din fișier există în Odoo. Dacă un nume nu se potrivește, opriți importul și creați întâi fișa."
+msgstr "The vendors and products in the file exist in Odoo. If a name does not match, stop the import and create the record first."
+
+msgid "Monedele folosite sunt active."
+msgstr "The currencies used are active."
+
+msgid "1. Deschideți ecranul de import"
+msgstr "1\\. Open the import screen"
+
+msgid "Deschideți **Achiziții → Configurare → Liste de prețuri furnizor**."
+msgstr "Open **Purchase → Configuration → Vendor Pricelists**."
+
+msgid "Apăsați meniul **Acțiuni** (⋮) de lângă titlu și selectați **Importă**."
+msgstr "Click the **Actions** menu (⋮) next to the title and select **Import**."
+
+msgid "![Lista prețurilor de furnizor, cu meniul Acțiuni și opțiunea Importă](images/ac015_01_lista_si_meniu_import.png)"
+msgstr "![Vendor price list, with the Actions menu and the Import option](images/ac015_01_lista_si_meniu_import.png)"
+
+msgid "Lista prețurilor de furnizor, cu meniul Acțiuni și opțiunea Importă"
+msgstr "Vendor price list, with the Actions menu and the Import option"
+
+msgid "Puteți descărca **Șablon pentru liste de prețuri furnizor**. Antetele din șablon sunt în engleză."
+msgstr "You can download the **Template for Vendor Pricelists**. The headers in the template are in English."
+
+msgid "![Ecranul de import, cu șablonul și butonul Încarcă](images/ac015_02_ecran_de_import.png)"
+msgstr "![Import screen, with the template and the Upload button](images/ac015_02_ecran_de_import.png)"
+
+msgid "Ecranul de import, cu șablonul și butonul Încarcă"
+msgstr "Import screen, with the template and the Upload button"
+
+msgid "2. Pregătiți fișierul Excel"
+msgstr "2\\. Prepare the Excel file"
+
+msgid "Primul rând conține denumirile coloanelor. Fiecare rând următor este un preț. Dacă folosiți denumirile de mai jos, Odoo potrivește coloanele automat."
+msgstr "The first row contains the column names. Each following row is a price. If you use the names below, Odoo matches the columns automatically."
+
+msgid "Coloană"
+msgstr "Column"
+
+msgid "Obligatoriu"
+msgstr "Required"
+
+msgid "Ce completați"
+msgstr "What to fill in"
+
+msgid "**Furnizor**"
+msgstr "**Vendor**"
+
+msgid "Da"
+msgstr "Yes"
+
+msgid "Numele furnizorului, exact ca în Odoo."
+msgstr "The name of the vendor, exactly as in Odoo."
+
+msgid "**Șablon produs**"
+msgstr "**Product Template**"
+
+msgid "Codul intern al produsului sau numele lui complet."
+msgstr "The internal code of the product or its full name."
+
+msgid "**Nume produs furnizor**"
+msgstr "**Vendor Product Name**"
+
+msgid "Nu"
+msgstr "No"
+
+msgid "Numele articolului în catalogul furnizorului."
+msgstr "The name of the item in the vendor's catalog."
+
+msgid "**Cod produs furnizor**"
+msgstr "**Vendor Product Code**"
+
+msgid "Codul articolului în catalogul furnizorului."
+msgstr "The code of the item in the vendor's catalog."
+
+msgid "**Preț unitar**"
+msgstr "**Unit Price**"
+
+msgid "Prețul de achiziție, fără TVA."
+msgstr "The purchase price, without VAT."
+
+msgid "**Moneda**"
+msgstr "**Currency**"
+
+msgid "Codul monedei, de exemplu RON sau EUR."
+msgstr "The currency code, for example RON or EUR."
+
+msgid "**Cantitate**"
+msgstr "**Quantity**"
+
+msgid "Cantitatea minimă de la care se aplică prețul."
+msgstr "The minimum quantity from which the price applies."
+
+msgid "**Termen livrare**"
+msgstr "**Lead Time**"
+
+msgid "Numărul de zile până la livrare."
+msgstr "The number of days until delivery."
+
+msgid "**Dată început** și **Dată sfârșit**"
+msgstr "**Start Date** and **End Date**"
+
+msgid "Perioada de valabilitate a prețului."
+msgstr "The validity period of the price."
+
+msgid "În exemplu, un aparat de aer condiționat are 1.450 lei de la 1 bucată și 1.380 lei de la 10 bucăți. Panoul fotovoltaic are preț în EUR, fără perioadă de valabilitate."
+msgstr "In the example, an air conditioner costs 1,450 lei from 1 unit and 1,380 lei from 10 units. The photovoltaic panel has a price in EUR, without a validity period."
+
+msgid "3. Încărcați fișierul și verificați coloanele"
+msgstr "3\\. Upload the file and check the columns"
+
+msgid "Apăsați **Încarcă** și selectați fișierul."
+msgstr "Click **Upload** and select the file."
+
+msgid "Verificați că fiecare **Coloană fișier** are câmpul corect în **Câmp Odoo**."
+msgstr "Check that each **File Column** has the correct field in **Odoo Field**."
+
+msgid "Dacă o coloană nu a fost recunoscută, selectați câmpul din listă."
+msgstr "If a column was not recognized, select the field from the list."
+
+msgid "Lăsați bifată opțiunea **Folosește primul rând drept antet**."
+msgstr "Leave the **Use first row as header** option selected."
+
+msgid "![Potrivirea coloanelor din fișier cu câmpurile Odoo](images/ac015_03_potrivire_coloane.png)"
+msgstr "![Matching the columns of the file with the Odoo fields](images/ac015_03_potrivire_coloane.png)"
+
+msgid "Potrivirea coloanelor din fișier cu câmpurile Odoo"
+msgstr "Matching the columns of the file with the Odoo fields"
+
+msgid "4. Testați importul"
+msgstr "4\\. Test the import"
+
+msgid "Apăsați **Test**. Odoo verifică rândurile fără să salveze nimic."
+msgstr "Click **Test**. Odoo checks the rows without saving anything."
+
+msgid "Dacă apare **Totul pare valabil.**, continuați."
+msgstr "If **Everything seems valid.** appears, continue."
+
+msgid "Dacă apar erori, corectați fișierul, apăsați **Încarcă din nou** și testați iar."
+msgstr "If errors appear, correct the file, click **Re-Upload** and test again."
+
+msgid "![Mesajul Totul pare valabil și butoanele Test și Importă](images/ac015_04_test_reusit.png)"
+msgstr "![The Everything seems valid message and the Test and Import buttons](images/ac015_04_test_reusit.png)"
+
+msgid "Mesajul Totul pare valabil și butoanele Test și Importă"
+msgstr "The Everything seems valid message and the Test and Import buttons"
+
+msgid "5. Importați prețurile"
+msgstr "5\\. Import the prices"
+
+msgid "Apăsați **Importă**."
+msgstr "Click **Import**."
+
+msgid "Odoo afișează lista **Înregistrări importate**."
+msgstr "Odoo shows the **Imported records** list."
+
+msgid "![Cele patru prețuri importate](images/ac015_05_preturi_importate.png)"
+msgstr "![The four imported prices](images/ac015_05_preturi_importate.png)"
+
+msgid "Cele patru prețuri importate"
+msgstr "The four imported prices"
+
+msgid "Prețurile apar și în fișa fiecărui produs, în pagina **Achiziții**."
+msgstr "The prices also appear on the form of each product, on the **Purchase** tab."
+
+msgid "![Fișa produsului, pagina Achiziții, cu cele două prețuri ale furnizorului](images/ac015_06_pret_pe_produs.png)"
+msgstr "![Product form, Purchase tab, with the two vendor prices](images/ac015_06_pret_pe_produs.png)"
+
+msgid "Fișa produsului, pagina Achiziții, cu cele două prețuri ale furnizorului"
+msgstr "Product form, Purchase tab, with the two vendor prices"
+
+msgid "6. Actualizați prețurile existente"
+msgstr "6\\. Update the existing prices"
+
+msgid "Nu importați din nou aceeași listă fără identificator, deoarece prețurile se dublează. Exportați întâi prețurile existente."
+msgstr "Do not import the same list again without an identifier, because the prices are duplicated. First export the existing prices."
+
+msgid "În listă, căutați furnizorul și bifați rândurile lui."
+msgstr "In the list, search for the vendor and select the vendor's rows."
+
+msgid "Apăsați **Acțiuni → Export**."
+msgstr "Click **Actions → Export**."
+
+msgid "Activați **Doar câmpuri actualizabile**. Fișierul primește coloana **id**."
+msgstr "Enable **Updatable fields only**. The file gets the **id** column."
+
+msgid "Adăugați coloanele pe care le modificați, de exemplu **Cantitate**, **Dată început** și **Dată sfârșit**."
+msgstr "Add the columns that you change, for example **Quantity**, **Start Date** and **End Date**."
+
+msgid "Apăsați **Export**."
+msgstr "Click **Export**."
+
+msgid "![Fereastra de export, cu opțiunea Doar câmpuri actualizabile și câmpurile exportate](images/ac015_07_export_pentru_actualizare.png)"
+msgstr "![Export window, with the Updatable fields only option and the exported fields](images/ac015_07_export_pentru_actualizare.png)"
+
+msgid "Fereastra de export, cu opțiunea Doar câmpuri actualizabile și câmpurile exportate"
+msgstr "Export window, with the Updatable fields only option and the exported fields"
+
+msgid "Modificați prețurile în fișier. Nu modificați și nu ștergeți coloana **id**."
+msgstr "Change the prices in the file. Do not change or delete the **id** column."
+
+msgid "Importați fișierul cu pașii 1, 3, 4 și 5."
+msgstr "Import the file with steps 1, 3, 4 and 5."
+
+msgid "Odoo actualizează rândurile cu **id**. Un rând nou, fără **id**, devine preț nou. În exemplu, un preț a devenit 1.500 lei și s-a adăugat un singur preț nou."
+msgstr "Odoo updates the rows with **id**. A new row, without **id**, becomes a new price. In the example, one price became 1,500 lei and only one new price was added."
+
+msgid "Antetele fișierului exportat sunt nume tehnice în engleză. Odoo le recunoaște la import."
+msgstr "The headers of the exported file are technical names in English. Odoo recognizes them on import."
+
+msgid "**Sfat:** pentru a păstra istoricul, completați **Dată sfârșit** la prețul vechi. Apoi adăugați prețul nou, cu **Dată început**."
+msgstr "**Tip:** to keep the history, fill in the **End Date** on the old price. Then add the new price, with a **Start Date**."
+
+msgid "7. Folosiți prețurile în cererea de ofertă"
+msgstr "7\\. Use the prices in the request for quotation"
+
+msgid "Creați o cerere de ofertă și selectați furnizorul, apoi adăugați produsul."
+msgstr "Create a request for quotation and select the vendor, then add the product."
+
+msgid "Completați **Cantitate**."
+msgstr "Fill in the **Quantity**."
+
+msgid "Odoo completează **Preț unitar** din lista furnizorului și ține cont de:"
+msgstr "Odoo fills in the **Unit Price** from the vendor's list and takes into account:"
+
+msgid "cantitate: aplică prețul cu cea mai mare cantitate minimă atinsă;"
+msgstr "quantity: it applies the price with the largest minimum quantity reached;"
+
+msgid "data comenzii: ia în calcul numai prețurile valabile;"
+msgstr "order date: it considers only valid prices;"
+
+msgid "moneda: convertește prețul la cursul din sistem, dacă moneda comenzii diferă."
+msgstr "currency: it converts the price at the rate in the system, if the order currency differs."
+
+msgid "În exemplu, 2 bucăți au prețul 1.500 lei, iar 10 bucăți au 1.380 lei. **Sosirea așteptată** se calculează din **Termen livrare**."
+msgstr "In the example, 2 units cost 1,500 lei and 10 units cost 1,380 lei. The **Expected Arrival** is calculated from the **Lead Time**."
+
+msgid "Cererea de ofertă tipărită arată codul și numele articolului din catalogul furnizorului."
+msgstr "The printed request for quotation shows the item code and name from the vendor's catalog."
+
+msgid "![Cerere de ofertă cu prețuri diferite pentru 2 și 10 bucăți](images/ac015_08_preturi_pe_cererea_de_oferta.png)"
+msgstr "![Request for quotation with different prices for 2 and 10 units](images/ac015_08_preturi_pe_cererea_de_oferta.png)"
+
+msgid "Cerere de ofertă cu prețuri diferite pentru 2 și 10 bucăți"
+msgstr "Request for quotation with different prices for 2 and 10 units"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Furnizorul nu este găsit."
+msgstr "The vendor is not found."
+
+msgid "Verificați numele, spațiile și punctuația, de exemplu „S.R.L.” față de „SRL”."
+msgstr "Check the name, spaces and punctuation, for example “S.R.L.” versus “SRL”."
+
+msgid "Produsul nu este găsit."
+msgstr "The product is not found."
+
+msgid "Verificați codul intern și dacă produsul nu este arhivat."
+msgstr "Check the internal code and that the product is not archived."
+
+msgid "Moneda nu este găsită."
+msgstr "The currency is not found."
+
+msgid "Activați moneda sau corectați codul."
+msgstr "Activate the currency or correct the code."
+
+msgid "Apare și mesajul că lipsește **Unitate**."
+msgstr "The message that **Unit** is missing also appears."
+
+msgid "Corectați întâi produsul de pe acel rând."
+msgstr "First correct the product on that row."
+
+msgid "Prețul pe cerere este 0."
+msgstr "The price on the request is 0."
+
+msgid "Verificați în fișa produsului dacă există un preț pentru furnizor, cantitate și dată."
+msgstr "Check on the product form whether there is a price for the vendor, quantity and date."
+
+msgid "Nu vedeți opțiunea de import."
+msgstr "You do not see the import option."
+
+msgid "Verificați drepturile de acces."
+msgstr "Check the access rights."
+
+msgid "La cererea de ofertă alegeți un articol nou din greșeală."
+msgstr "On the request for quotation you select a new item by mistake."
+
+msgid "Alegeți articolul din listă, nu opțiunea **Creează**."
+msgstr "Select the item from the list, not the **Create** option."
+
+msgid "**Proces:** AC015"
+msgstr "**Process:** AC015"
+

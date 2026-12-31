@@ -1,0 +1,295 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Închiderea veniturilor și cheltuielilor prin contul 121"
+msgstr "Closing of income and expenses through account 121"
+
+msgid "La sfârșitul lunii, aduceți la zero conturile de venituri (clasa 7) și de cheltuieli (clasa 6). Odoo mută rezultatul în contul **121 Profit sau pierdere**."
+msgstr "At the end of the month, you bring the income accounts (class 7) and the expense accounts (class 6) to zero. Odoo moves the result to account **121 Profit or loss**."
+
+msgid "Ecranul apare numai dacă funcția de închidere este instalată."
+msgstr "The screen appears only if the closing function is installed."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți localizarea contabilă românească."
+msgstr "You have the Romanian accounting localization."
+
+msgid "Aveți un jurnal de tip **Diverse** pentru închidere, de exemplu **Închidere lunară P&L**."
+msgstr "You have a journal of the **Miscellaneous** type for the closing, for example **Monthly P&L closing**."
+
+msgid "Aveți contul 121 și drept de **Contabil**."
+msgstr "You have account 121 and the **Bookkeeper** right."
+
+msgid "Configurarea tipului de închidere"
+msgstr "Configuration of the closing type"
+
+msgid "Faceți acest pas o singură dată."
+msgstr "Do this step only once."
+
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Tipuri de returnare**."
+msgstr "Open **Accounting → Configuration → Accounting → Return Types**."
+
+msgid "Deschideți **RO – Închidere P&L (Venituri/Cheltuieli)**."
+msgstr "Open **RO – P&L Closing (Income/Expense)**."
+
+msgid "Completați **Jurnal de închidere P&L** și **Cont rezultat P&L (121)**."
+msgstr "Fill in **P&L Closing Journal** and **P&L Result Account (121)**."
+
+msgid "În **Conturi pentru care se evită verificarea părții la închidere**, adăugați conturile care pot avea sold invers, de exemplu 609, 709, 711 și 712."
+msgstr "In **Bypass Closing Side Check Accounts**, add the accounts that can have an opposite balance, for example 609, 709, 711 and 712."
+
+msgid "![Tipul de închidere, cu jurnalul, contul 121 și conturile speciale](images/i121_01_configurare_tip.png)"
+msgstr "![The closing type, with the journal, account 121 and the special accounts](images/i121_01_configurare_tip.png)"
+
+msgid "Tipul de închidere, cu jurnalul, contul 121 și conturile speciale"
+msgstr "The closing type, with the journal, account 121 and the special accounts"
+
+msgid "Un cont din această listă este închis cu soldul lui, pe partea corectă. Stabiliți lista cu contabilul."
+msgstr "An account in this list is closed with its own balance, on the correct side. Decide on the list with the accountant."
+
+msgid "1. Pregătiți luna"
+msgstr "1\\. Prepare the month"
+
+msgid "Confirmați sau anulați facturile și notele rămase în ciornă."
+msgstr "Confirm or cancel the invoices and the entries that are still in draft."
+
+msgid "Reconciliați extrasele de bancă și de casă."
+msgstr "Reconcile the bank and cash statements."
+
+msgid "Verificați soldurile de clienți (4111) și furnizori (401) în balanța de verificare."
+msgstr "Check the balances of customers (4111) and vendors (401) in the trial balance."
+
+msgid "Faceți reevaluarea valutară, dacă aveți solduri în valută."
+msgstr "Do the currency revaluation, if you have balances in foreign currency."
+
+msgid "Postați salariile, amortizarea și celelalte note ale lunii."
+msgstr "Post the salaries, the depreciation and the other entries of the month."
+
+msgid "La sfârșit de trimestru și de an, postați și impozitul (691 sau 698) înainte de închidere."
+msgstr "At the end of the quarter and of the year, also post the income tax (691 or 698) before the closing."
+
+msgid "2. Creați închiderea lunii"
+msgstr "2\\. Create the closing of the month"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Închidere → Rulați închiderea P&L**."
+msgstr "Open **Accounting → Accounting → Closing → Run P&L Closing**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "Selectați **Tip returnare → RO – Închidere P&L (Venituri/Cheltuieli)**."
+msgstr "Select **Return Type → RO – P&L Closing (Income/Expense)**."
+
+msgid "Completați **Date**, de la prima la ultima zi a lunii."
+msgstr "Fill in **Dates**, from the first to the last day of the month."
+
+msgid "Apăsați **Generează retur**."
+msgstr "Click **Generate Return**."
+
+msgid "**Atenție:** în fereastră este preselectat alt tip. Verificați că ați selectat închiderea P&L."
+msgstr "**Warning:** another type is preselected in the window. Check that you selected the P&L closing."
+
+msgid "![Fereastra Începe un audit, cu tipul de închidere P&L, perioada și butonul Generează retur](images/i121_02_inchidere_noua.png)"
+msgstr "![The Start an Audit window, with the P&L closing type, the period and the Generate Return button](images/i121_02_inchidere_noua.png)"
+
+msgid "Fereastra Începe un audit, cu tipul de închidere P&L, perioada și butonul Generează retur"
+msgstr "The Start an Audit window, with the P&L closing type, the period and the Generate Return button"
+
+msgid "3. Verificați soldurile"
+msgstr "3\\. Check the balances"
+
+msgid "Pe verificarea **Revizuiți soldurile P&L**, deschideți linkul **Element jurnal**."
+msgstr "On the **Review P&L Balances** check, open the **Journal Item** link."
+
+msgid "Verificați că toate documentele lunii sunt în listă."
+msgstr "Check that all the documents of the month are in the list."
+
+msgid "Reveniți. Apăsați starea **Anomalie** și selectați **Revizuit**."
+msgstr "Go back. Click the **Anomaly** state and select **Reviewed**."
+
+msgid "![Verificările închiderii, cu linkul Element jurnal, starea Anomalie și butonul Validează](images/i121_03_verificari.png)"
+msgstr "![The checks of the closing, with the Journal Item link, the Anomaly state and the Validate button](images/i121_03_verificari.png)"
+
+msgid "Verificările închiderii, cu linkul Element jurnal, starea Anomalie și butonul Validează"
+msgstr "The checks of the closing, with the Journal Item link, the Anomaly state and the Validate button"
+
+msgid "![Liniile de venituri și cheltuieli ale perioadei, grupate pe clasele 6 și 7](images/i121_04_elemente_jurnal.png)"
+msgstr "![The income and expense lines of the period, grouped by classes 6 and 7](images/i121_04_elemente_jurnal.png)"
+
+msgid "Liniile de venituri și cheltuieli ale perioadei, grupate pe clasele 6 și 7"
+msgstr "The income and expense lines of the period, grouped by classes 6 and 7"
+
+msgid "4. Validați închiderea"
+msgstr "4\\. Validate the closing"
+
+msgid "**Atenție:** **Validează** generează și postează direct nota de închidere."
+msgstr "**Warning:** **Validate** generates and posts the closing entry directly."
+
+msgid "Odoo permite validarea chiar dacă verificarea nu este revizuită, deci revizuiți soldurile înainte."
+msgstr "Odoo allows the validation even if the check is not reviewed, so review the balances first."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "![Verificarea marcată Revizuit și butonul Validează](images/i121_05_validare.png)"
+msgstr "![The check marked Reviewed and the Validate button](images/i121_05_validare.png)"
+
+msgid "Verificarea marcată Revizuit și butonul Validează"
+msgstr "The check marked Reviewed and the Validate button"
+
+msgid "Închiderea trece în **Finalizat**. Cardul lunii arată rezultatul **Profit / Pierdere**."
+msgstr "The closing moves to **Done**. The card of the month shows the **Profit / Loss** result."
+
+msgid "![Cardul închiderii, cu starea Finalizat și rezultatul](images/i121_08_lista_inchideri.png)"
+msgstr "![The closing card, with the Done state and the result](images/i121_08_lista_inchideri.png)"
+
+msgid "Cardul închiderii, cu starea Finalizat și rezultatul"
+msgstr "The closing card, with the Done state and the result"
+
+msgid "5. Verificați nota de închidere"
+msgstr "5\\. Check the closing entry"
+
+msgid "Deschideți închiderea și apăsați meniul cu trei puncte din antet."
+msgstr "Open the closing and click the three-dot menu in the header."
+
+msgid "Apăsați **Vizualizare înregistrare**."
+msgstr "Click **View Entry**."
+
+msgid "![Meniul închiderii, cu Vizualizare înregistrare și Resetare](images/i121_06_meniu_nota_resetare.png)"
+msgstr "![The closing menu, with View Entry and Reset](images/i121_06_meniu_nota_resetare.png)"
+
+msgid "Meniul închiderii, cu Vizualizare înregistrare și Resetare"
+msgstr "The closing menu, with View Entry and Reset"
+
+msgid "Verificați în notă:"
+msgstr "In the entry, check that:"
+
+msgid "**Dată contabilă** este ultima zi a lunii;"
+msgstr "**Accounting Date** is the last day of the month;"
+
+msgid "conturile 6xx sunt închise prin credit, iar conturile 7xx prin debit;"
+msgstr "the 6xx accounts are closed on the credit side, and the 7xx accounts on the debit side;"
+
+msgid "fiecare cont are o linie corespondentă pe 121;"
+msgstr "each account has a counterpart line on 121;"
+
+msgid "totalul debit este egal cu totalul credit."
+msgstr "the total debit is equal to the total credit."
+
+msgid "![Nota de închidere, cu data, jurnalul și liniile pe conturile 6, 7 și 121](images/i121_07_nota_inchidere.png)"
+msgstr "![The closing entry, with the date, the journal and the lines on accounts 6, 7 and 121](images/i121_07_nota_inchidere.png)"
+
+msgid "Nota de închidere, cu data, jurnalul și liniile pe conturile 6, 7 și 121"
+msgstr "The closing entry, with the date, the journal and the lines on accounts 6, 7 and 121"
+
+msgid "În exemplu, închiderea are aceste rulaje:"
+msgstr "In the example, the closing has these turnovers:"
+
+msgid "Conturi închise"
+msgstr "Closed accounts"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Sumă (lei)"
+msgstr "Amount (lei)"
+
+msgid "Cheltuieli 625, 641, 646"
+msgstr "Expenses 625, 641, 646"
+
+msgid "121000"
+msgstr "121000"
+
+msgid "625000, 641000, 646100"
+msgstr "625000, 641000, 646100"
+
+msgid "11.152,50"
+msgstr "11,152.50"
+
+msgid "Venituri 704, 707"
+msgstr "Income 704, 707"
+
+msgid "704000, 707000"
+msgstr "704000, 707000"
+
+msgid "81.540,00"
+msgstr "81,540.00"
+
+msgid "Profitul perioadei este de 70.387,50 lei. Nota nu are distribuție analitică."
+msgstr "The profit of the period is 70,387.50 lei. The entry has no analytic distribution."
+
+msgid "6. Corectați și reluați"
+msgstr "6\\. Correct and repeat"
+
+msgid "Dacă apar documente după închidere, iar luna nu este blocată sau raportată:"
+msgstr "If documents appear after the closing, and the month is not locked or reported:"
+
+msgid "În meniul cu trei puncte, apăsați **Resetare**. Odoo șterge nota de închidere."
+msgstr "In the three-dot menu, click **Reset**. Odoo deletes the closing entry."
+
+msgid "Postați documentele."
+msgstr "Post the documents."
+
+msgid "Refaceți pașii 3–5."
+msgstr "Repeat steps 3–5."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ștergeți o închidere cu notă."
+msgstr "You delete a closing that has an entry."
+
+msgid "Odoo afișează **Resetați închiderea înainte de ștergere.** Apăsați **Resetare**, apoi ștergeți."
+msgstr "Odoo shows **Reset the closing before deleting it.** Click **Reset**, then delete it."
+
+msgid "Mesajul despre jurnalul și contul 121 neconfigurate."
+msgstr "The message about the journal and account 121 not being configured."
+
+msgid "Completați tipul de închidere."
+msgstr "Fill in the closing type."
+
+msgid "**Nu există solduri de închis pe conturile de venit/cheltuieli pentru perioada selectată.**"
+msgstr "**No balances to close on income/expense accounts for the selected period.**"
+
+msgid "Verificați perioada și dacă documentele sunt postate."
+msgstr "Check the period and check that the documents are posted."
+
+msgid "Un cont cu sold invers apare cu minus în nota de închidere."
+msgstr "An account with an opposite balance appears with a minus sign in the closing entry."
+
+msgid "Adăugați-l în lista conturilor speciale, resetați și validați din nou."
+msgstr "Add it to the list of special accounts, reset and validate again."
+
+msgid "Luna este deja blocată."
+msgstr "The month is already locked."
+
+msgid "Ridicați blocarea cu drept de contabil șef, înainte de închidere."
+msgstr "Remove the lock with chief accountant rights, before the closing."
+
+msgid "**Procese:** CB013, CB041"
+msgstr "**Processes:** CB013, CB041"
+

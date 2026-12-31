@@ -1,0 +1,251 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+#, python-format
+msgid "Redirecționarea a 3,5% din impozit"
+msgstr "Redirect 3.5% of the income tax"
+
+msgid "Un salariat poate cere ca o parte din impozitul lui să ajungă la o entitate nonprofit sau la o bursă privată. Odoo calculează suma pe fluturaș și o trece în D112."
+msgstr "An employee can ask that a part of their income tax goes to a non-profit entity or to a private scholarship. Odoo calculates the amount on the payslip and puts it in D112."
+
+#, python-format
+msgid "Salariatul poate redirecționa cel mult 3,5% din impozitul pe salariu. Încheie un înscris cu angajatorul, care trebuie să fie de acord. Opțiunea este valabilă cel mult 2 ani fiscali consecutivi, pentru aceiași beneficiari. Apoi se poate reînnoi. Salariatul poate renunța sau poate schimba beneficiarii oricând. Pentru același salariu și aceeași perioadă, salariatul nu mai depune formularul 230."
+msgstr "The employee can redirect at most 3.5% of the salary income tax. The employee concludes a written document with the employer, who must agree. The option is valid for at most 2 consecutive fiscal years, for the same beneficiaries. Then it can be renewed. The employee can give up or change the beneficiaries at any time. For the same salary and the same period, the employee no longer submits form 230."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți cererea semnată a salariatului și acordul companiei."
+msgstr "You have the signed request of the employee and the agreement of the company."
+
+msgid "Entitatea figurează în Registrul ANAF al entităților și unităților de cult. Repetați verificarea la fiecare plată."
+msgstr "The entity is listed in the ANAF Register of entities and religious units. Repeat the check at each payment."
+
+msgid "Aveți drepturi de utilizator în Stat de plată."
+msgstr "You have user rights in Payroll."
+
+msgid "Impozitul se reține integral. Netul salariatului nu se schimbă."
+msgstr "The income tax is withheld in full. The net salary of the employee does not change."
+
+msgid "Adăugați redirecționarea"
+msgstr "Add the redirection"
+
+#, python-format
+msgid "Deschideți **Stat de plată → Angajați → Redirecționare 3,5% din impozit**."
+msgstr "Open **Payroll → Employees → Income Tax Redirection (3.5%)**."
+
+msgid "Apăsați **Nou**."
+msgstr "Click **New**."
+
+msgid "![Lista redirecționărilor, cu butonul Nou încadrat](images/red_lista.png)"
+msgstr "![The list of redirections, with the New button framed](images/red_lista.png)"
+
+msgid "Lista redirecționărilor, cu butonul Nou încadrat"
+msgstr "The list of redirections, with the New button framed"
+
+msgid "Alegeți **Angajat** și **Tipul beneficiarului**."
+msgstr "Choose **Employee** and **Beneficiary Type**."
+
+msgid "Scrieți denumirea în **Beneficiar** și codul fiscal în **CIF**, doar cifre, fără RO."
+msgstr "Write the name in **Beneficiary** and the tax ID in **Tax ID (CIF)**, digits only, without RO."
+
+msgid "Scrieți **Cota din impozit (%)**: 1 sau 2 pentru o entitate."
+msgstr "Write **Share of the Income Tax (%)**: 1 or 2 for an entity."
+
+msgid "Completați **Se aplică de la** și **Se aplică până la**."
+msgstr "Fill in **Applies From** and **Applies Until**."
+
+msgid "![Formularul redirecționării, cu angajatul, tipul, beneficiarul, CIF-ul, cota și perioada încadrate](images/red_formular.png)"
+msgstr "![The redirection form, with the employee, the type, the beneficiary, the CIF, the share and the period framed](images/red_formular.png)"
+
+msgid "Formularul redirecționării, cu angajatul, tipul, beneficiarul, CIF-ul, cota și perioada încadrate"
+msgstr "The redirection form, with the employee, the type, the beneficiary, the CIF, the share and the period framed"
+
+msgid "**Atenție:** câmpul cotei pornește de la 3,5. La o entitate, schimbați-l, altfel Odoo nu salvează."
+msgstr "**Warning:** the share field starts at 3.5. For an entity, change it, otherwise Odoo does not save."
+
+msgid "**Atenție:** completați mereu data de sfârșit. Fără ea, redirecționarea se aplică fără limită."
+msgstr "**Warning:** always fill in the end date. Without it, the redirection applies without a limit."
+
+msgid "Verificați cu atenție CIF-ul. Odoo îl acceptă și greșit, iar D112 îl respinge abia la generarea fișierului."
+msgstr "Check the CIF carefully. Odoo also accepts a wrong one, and D112 rejects it only when the file is generated."
+
+msgid "Pentru o bursă privată, alegeți **Bursă privată**. Completați CNP-ul beneficiarului, numărul și data contractului, apoi cota, cel mult 3,5."
+msgstr "For a private scholarship, choose **Private Scholarship**. Fill in the CNP of the beneficiary, the number and date of the contract, then the share, at most 3.5."
+
+msgid "Legea permite mai mulți beneficiari. Odoo acceptă cel mult o entitate și o bursă în aceeași perioadă. Cotele lor însumate nu depășesc 3,5."
+msgstr "The law allows several beneficiaries. Odoo accepts at most one entity and one scholarship in the same period. Their shares added together do not exceed 3.5."
+
+#, python-format
+msgid "Legea permite până la 3,5% și pentru o singură entitate. În Odoo, cota unei entități este doar 1 sau 2. Pentru o cotă de 3,5% către o entitate, nu acceptați cererea prin Odoo. Salariatul poate folosi formularul 230."
+msgstr "The law allows up to 3.5% also for a single entity. In Odoo, the share of an entity is only 1 or 2. For a share of 3.5% to one entity, do not accept the request through Odoo. The employee can use form 230."
+
+msgid "**Atenție:** Odoo generează D112 pentru o bursă doar dacă există și o entitate. Este o limită a programului, nu a legii."
+msgstr "**Warning:** Odoo generates D112 for a scholarship only if there is also an entity. This is a limit of the program, not of the law."
+
+msgid "Beneficiarul bursei nu poate fi rudă sau afin până la gradul al IV-lea."
+msgstr "The scholarship beneficiary cannot be a relative by blood or by marriage up to the fourth degree."
+
+msgid "Pregătiți nota contabilă"
+msgstr "Prepare the journal entry"
+
+msgid "Faceți acest pas o singură dată. Conturile pot lipsi de pe regulă."
+msgstr "Do this step only once. The accounts can be missing from the rule."
+
+msgid "Deschideți **Stat de plată → Configurare → Salariu → Reguli**."
+msgstr "Open **Payroll → Configuration → Salary → Rules**."
+
+msgid "Deschideți regula **Impozit redirecționat către beneficiari**, apoi fila **Contabilitate**."
+msgstr "Open the **Tax Redirected to Beneficiaries** rule, then the **Accounting** tab."
+
+msgid "La **Cont de Debit**, alegeți 4441. La **Cont de Credit**, alegeți 462."
+msgstr "In **Debit Account**, choose 4441. In **Credit Account**, choose 462."
+
+msgid "![Regula de redirecționare, cu fila Contabilitate și cele două conturi încadrate](images/red_regula.png)"
+msgstr "![The redirection rule, with the Accounting tab and the two accounts framed](images/red_regula.png)"
+
+msgid "Regula de redirecționare, cu fila Contabilitate și cele două conturi încadrate"
+msgstr "The redirection rule, with the Accounting tab and the two accounts framed"
+
+msgid "Faceți acest pas înainte de validarea fluturașilor."
+msgstr "Do this step before you validate the payslips."
+
+msgid "Verificați fluturașul"
+msgstr "Check the payslip"
+
+msgid "Calculați fluturașul lunii, ca de obicei."
+msgstr "Calculate the payslip of the month as usual."
+
+msgid "Verificați linia **Impozit redirecționat către beneficiari**."
+msgstr "Check the **Tax Redirected to Beneficiaries** line."
+
+msgid "Comparați suma cu impozitul înmulțit cu cota, rotunjit la leu."
+msgstr "Compare the amount with the income tax multiplied by the share, rounded to the leu."
+
+msgid "În exemplu, impozitul este 690 lei și cota 2, deci linia arată 14 lei. **Salariu net** rămâne același."
+msgstr "In the example, the income tax is 690 lei and the share 2, so the line shows 14 lei. **Net Salary** stays the same."
+
+msgid "![Fluturașul, cu impozitul, suma redirecționată și salariul net încadrate](images/red_fluturas.png)"
+msgstr "![The payslip, with the income tax, the redirected amount and the net salary framed](images/red_fluturas.png)"
+
+msgid "Fluturașul, cu impozitul, suma redirecționată și salariul net încadrate"
+msgstr "The payslip, with the income tax, the redirected amount and the net salary framed"
+
+msgid "Dacă adăugați redirecționarea după calcul, recalculați fluturașul cât este ciornă."
+msgstr "If you add the redirection after the calculation, recalculate the payslip while it is a draft."
+
+msgid "Verificați nota contabilă"
+msgstr "Check the journal entry"
+
+msgid "La validare, nota lunii primește două linii în plus: debit 444100 și credit 462100, cu suma redirecționată."
+msgstr "At validation, the entry of the month receives two more lines: debit 444100 and credit 462100, with the redirected amount."
+
+msgid "![Nota fluturașului, cu cele două linii ale redirecționării încadrate](images/red_nota.png)"
+msgstr "![The entry of the payslip, with the two redirection lines framed](images/red_nota.png)"
+
+msgid "Nota fluturașului, cu cele două linii ale redirecționării încadrate"
+msgstr "The entry of the payslip, with the two redirection lines framed"
+
+msgid "Nota nu desparte suma pe beneficiari. Țineți această evidență separat."
+msgstr "The entry does not split the amount by beneficiaries. Keep this record separately."
+
+msgid "Declarați în D112"
+msgstr "Declare in D112"
+
+msgid "Calculați și validați declarația lunii, ca în [Declarația 112](declaratia-112.md)."
+msgstr "Calculate and validate the declaration of the month, as in [Declaration 112](declaratia-112.md)."
+
+msgid "Apăsați **Generează XML**."
+msgstr "Click **Generate XML**."
+
+msgid "![Declarația D112, cu totalul impozitului și butonul Generează XML încadrate](images/red_d112.png)"
+msgstr "![The D112 declaration, with the income tax total and the Generate XML button framed](images/red_d112.png)"
+
+msgid "Declarația D112, cu totalul impozitului și butonul Generează XML încadrate"
+msgstr "The D112 declaration, with the income tax total and the Generate XML button framed"
+
+msgid "**Total impozit venit** arată impozitul întreg, aici 690 lei. Suma redirecționată scade impozitul de plată numai în fișierul XML: aici 676 lei."
+msgstr "**Total Income Tax** shows the whole income tax, here 690 lei. The redirected amount reduces the tax to pay only in the XML file: here 676 lei."
+
+msgid "**Atenție:** ecranul declarației nu arată beneficiarul. Verificați în fișierul XML denumirea, CIF-ul, cota și suma."
+msgstr "**Warning:** the declaration screen does not show the beneficiary. Check the name, the CIF, the share and the amount in the XML file."
+
+msgid "Odoo preia redirecționarea când adaugă linia angajatului în declarație. Dacă o schimbați, apăsați **Resetează**, ștergeți linia și apăsați **Calculează**."
+msgstr "Odoo takes over the redirection when it adds the line of the employee to the declaration. If you change it, click **Reset**, delete the line and click **Compute**."
+
+msgid "Plătiți beneficiarii"
+msgstr "Pay the beneficiaries"
+
+msgid "Plătiți fiecare beneficiar din bancă, cu suma lui. Plata închide contul 462. Odoo nu face această plată și nu verifică registrul entităților."
+msgstr "Pay each beneficiary from the bank, with their amount. The payment closes account 462. Odoo does not make this payment and does not check the register of entities."
+
+msgid "Plătiți beneficiarul până la termenul impozitului: 25 a lunii următoare. La plata trimestrială, termenul este 25 a lunii de după trimestru."
+msgstr "Pay the beneficiary by the income tax deadline: the 25th of the following month. For quarterly payment, the deadline is the 25th of the month after the quarter."
+
+msgid "Înainte de fiecare plată, verificați entitatea în registrul ANAF. Dacă nu figurează acolo, refuzați plata."
+msgstr "Before each payment, check the entity in the ANAF register. If it is not listed there, refuse the payment."
+
+msgid "Pentru o bursă, salariatul prezintă contractul în 30 de zile de la încheiere. Lunar, prezintă justificativele până la termenul de plată al impozitului. Redirecționați cel mult suma plătită efectiv. Fără justificative la termen, dreptul se pierde."
+msgstr "For a scholarship, the employee presents the contract within 30 days of its conclusion. Every month, the employee presents the supporting documents by the income tax payment deadline. Redirect at most the amount actually paid. Without the documents on time, the right is lost."
+
+msgid "Probleme frecvente"
+msgstr "Common problems"
+
+msgid "Ce vedeți"
+msgstr "What you see"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Cota unei entități nonprofit este 1 sau 2"
+msgstr "The share of a non-profit entity is 1 or 2"
+
+msgid "Alegeți 1 sau 2."
+msgstr "Choose 1 or 2."
+
+msgid "Cotele însumează peste 3,5%"
+msgstr "The shares add up to more than 3.5%"
+
+msgid "Micșorați cotele sau separați perioadele."
+msgstr "Reduce the shares or separate the periods."
+
+msgid "CIF-ul trebuie să conțină doar cifre"
+msgstr "The CIF must contain only digits"
+
+msgid "Ștergeți prefixul RO."
+msgstr "Delete the RO prefix."
+
+msgid "Redirecționarea se aplică pe cel mult 2 ani fiscali"
+msgstr "The redirection applies for at most 2 fiscal years"
+
+msgid "Scurtați perioada."
+msgstr "Shorten the period."
+
+msgid "Nota nu are liniile 444100 și 462100"
+msgstr "The entry does not have lines 444100 and 462100"
+
+msgid "Completați conturile pe regulă."
+msgstr "Fill in the accounts on the rule."
+
+msgid "Vezi și"
+msgstr "See also"
+
+msgid "[Contabilizarea salariilor](contabilizare-salarii.md)"
+msgstr "[Post the salaries](contabilizare-salarii.md)"
+
+msgid "[Declarația 112](declaratia-112.md)"
+msgstr "[Declaration 112](declaratia-112.md)"
+

@@ -1,0 +1,289 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Mesaje SPV"
+msgstr "SPV messages"
+
+msgid "În **Mesaje SPV** vedeți ce primește și ce trimite firma prin SPV. De aici descărcați fișierele și legați mesajele de facturile din Odoo."
+msgstr "In **Messages SPV** you see what your company receives and sends through SPV. From here, you download the files and link the messages to the invoices in Odoo."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Administratorul a configurat tokenul ANAF."
+msgstr "The administrator configured the ANAF token."
+
+msgid "Aveți dreptul **Meniuri** al localizării românești, ca să vedeți meniul **SPV**."
+msgstr "You have the **Romania Menus** access right of the Romanian localization, so that you see the **SPV** menu."
+
+msgid "Butoanele de lucru cer drepturi de contabil."
+msgstr "The action buttons require accountant access rights."
+
+msgid "1. Deschideți mesajele"
+msgstr "1\\. Open the messages"
+
+msgid "Deschideți **Facturare → Contabilitate → SPV → Mesaje SPV**."
+msgstr "Open **Invoicing → Accounting → SPV → Messages SPV**."
+
+msgid "Dacă firma folosește vederea împărțită, mesajele apar ca niște carduri."
+msgstr "If your company uses the split view, the messages appear as cards."
+
+msgid "Apăsați pe un card. În dreapta apar partenerul, totalul, butoanele și factura citită din XML."
+msgstr "Click a card. The partner, the total, the buttons and the invoice read from the XML appear on the right."
+
+msgid "Ca să deschideți formularul complet, apăsați săgeata spre exterior din panou."
+msgstr "To open the full form, click the outward arrow in the panel."
+
+msgid "![Carduri de mesaje SPV în stânga și factura mesajului selectat în dreapta](images/spv_01_vedere_impartita.png)"
+msgstr "![SPV message cards on the left and the invoice of the selected message on the right](images/spv_01_vedere_impartita.png)"
+
+msgid "Carduri de mesaje SPV în stânga și factura mesajului selectat în dreapta"
+msgstr "SPV message cards on the left and the invoice of the selected message on the right"
+
+msgid "Pe ecrane înguste, un click deschide direct formularul."
+msgstr "On narrow screens, a click opens the form directly."
+
+msgid "2. Aduceți mesajele noi"
+msgstr "2\\. Get the new messages"
+
+msgid "În listă, apăsați **Actualizare**."
+msgstr "In the list, click **Refresh**."
+
+msgid "Odoo aduce lista mesajelor din ultimele zile, cel mult 60. Un mesaj nou are starea **Ciornă**. Odoo face această actualizare și automat, o dată pe zi."
+msgstr "Odoo gets the list of messages from the last days, 60 at most. A new message has the **Draft** state. Odoo also does this update automatically, once a day."
+
+msgid "Ultima sincronizare reușită apare în setările **E-Factura românească**, la **Ultima sincronizare a mesajelor SPV**. Acolo administratorul modifică și numărul de zile. Dacă sincronizarea automată eșuează, contabilii-șefi și administratorii primesc o notificare."
+msgstr "The last successful synchronization appears in the **Romanian E-Factura** settings, at **Last SPV message sync**. The administrator also changes the number of days there. If the automatic synchronization fails, the chief accountants and the administrators receive a notification."
+
+msgid "**Atenție:** mesajele se pot descărca timp de 60 de zile. După aceea, ANAF le arhivează și le eliberează numai la cerere. Verificați data ultimei sincronizări."
+msgstr "**Warning:** the messages can be downloaded for 60 days. After that, ANAF archives them and releases them only on request. Check the date of the last synchronization."
+
+msgid "3. Citiți lista"
+msgstr "3\\. Read the list"
+
+msgid "Apăsați pictograma de listă din dreapta sus."
+msgstr "Click the list icon at the top right."
+
+msgid "![Lista mesajelor SPV cu referință, tip, date, sume, factură și stare](images/spv_02_lista.png)"
+msgstr "![The list of SPV messages with the reference, type, dates, amounts, invoice and state](images/spv_02_lista.png)"
+
+msgid "Lista mesajelor SPV cu referință, tip, date, sume, factură și stare"
+msgstr "The list of SPV messages with the reference, type, dates, amounts, invoice and state"
+
+msgid "**Referință** este numărul facturii."
+msgstr "**Reference** is the invoice number."
+
+msgid "**Tip** arată dacă este factură de achiziție, de vânzare, cu bon, mesaj sau eroare."
+msgstr "**Type** shows if it is a purchase invoice, a sales invoice, an invoice with a receipt, a message or an error."
+
+msgid "**Denumire partener** vine din XML. Se vede și când partenerul nu există în Odoo."
+msgstr "**Partner Name** comes from the XML. It is also shown when the partner does not exist in Odoo."
+
+msgid "**Factură** se completează după ce mesajul este legat de o factură."
+msgstr "**Invoice** is filled in after the message is linked to an invoice."
+
+msgid "Stare"
+msgstr "State"
+
+msgid "Ce înseamnă"
+msgstr "What it means"
+
+msgid "**Ciornă**"
+msgstr "**Draft**"
+
+msgid "Arhiva nu este descărcată."
+msgstr "The archive is not downloaded."
+
+msgid "**Descărcat**"
+msgstr "**Downloaded**"
+
+msgid "Aveți arhiva și datele facturii."
+msgstr "You have the archive and the invoice data."
+
+msgid "**Factură**"
+msgstr "**Invoice**"
+
+msgid "Mesajul este legat de o factură în ciornă."
+msgstr "The message is linked to a draft invoice."
+
+msgid "**Efectuat**"
+msgstr "**Done**"
+
+msgid "Factura legată este confirmată."
+msgstr "The linked invoice is confirmed."
+
+msgid "**Eroare**"
+msgstr "**Error**"
+
+msgid "Descărcarea a eșuat."
+msgstr "The download failed."
+
+msgid "4. Descărcați arhiva"
+msgstr "4\\. Download the archive"
+
+msgid "Deschideți un mesaj în starea **Ciornă**."
+msgstr "Open a message in the **Draft** state."
+
+msgid "Apăsați **Descarcă**."
+msgstr "Click **Download**."
+
+msgid "![Formularul unui mesaj în starea Ciornă, cu butonul Descarcă](images/spv_03_descarca.png)"
+msgstr "![The form of a message in the Draft state, with the Download button](images/spv_03_descarca.png)"
+
+msgid "Formularul unui mesaj în starea Ciornă, cu butonul Descarcă"
+msgstr "The form of a message in the Draft state, with the Download button"
+
+msgid "Odoo completează referința, datele și sumele, iar starea devine **Descărcat**. Odoo descarcă arhivele și automat. După 3 încercări eșuate într-o zi, mesajul trece în **Eroare**, iar Odoo reîncearcă a doua zi."
+msgstr "Odoo fills in the reference, the dates and the amounts, and the state becomes **Downloaded**. Odoo also downloads the archives automatically. After 3 failed tries in one day, the message moves to **Error**, and Odoo tries again the next day."
+
+msgid "5. Găsiți factura"
+msgstr "5\\. Find the invoice"
+
+msgid "Apăsați **Găsește factură**."
+msgstr "Click **Get Invoice**."
+
+msgid "![Mesaj legat de factura de furnizor, cu starea Efectuat și butonul Factură](images/spv_04_factura_gasita.png)"
+msgstr "![Message linked to the vendor bill, with the Done state and the Invoice button](images/spv_04_factura_gasita.png)"
+
+msgid "Mesaj legat de factura de furnizor, cu starea Efectuat și butonul Factură"
+msgstr "Message linked to the vendor bill, with the Done state and the Invoice button"
+
+msgid "Odoo caută factura firmei după datele SPV sau după referință. Dacă o găsește, o leagă de mesaj și completează **Factură**. Dacă nu o găsește, mesajul rămâne neschimbat."
+msgstr "Odoo looks for the invoice of your company by the SPV data or by the reference. If it finds the invoice, it links it to the message and fills in **Invoice**. If it does not find it, the message stays unchanged."
+
+msgid "Ca să creați factura de furnizor, vedeți [Gestionare facturi furnizori prin Mesaje SPV](gestionare-facturi-furnizori-prin-mesaje-spv.md)."
+msgstr "To create the vendor bill, see [Manage vendor bills with SPV messages](gestionare-facturi-furnizori-prin-mesaje-spv.md)."
+
+msgid "6. Descărcați fișierele"
+msgstr "6\\. Download the files"
+
+msgid "Buton"
+msgstr "Button"
+
+msgid "Ce primiți"
+msgstr "What you get"
+
+msgid "**ZIP**"
+msgstr "**ZIP**"
+
+msgid "Arhiva cu XML-ul și sigiliul electronic al Ministerului Finanțelor. Aceasta este factura originală."
+msgstr "The archive with the XML and the electronic seal of the Ministry of Finance. This is the original invoice."
+
+msgid "**XML**"
+msgstr "**XML**"
+
+msgid "Fișierul XML al facturii."
+msgstr "The XML file of the invoice."
+
+msgid "**PDF ANAF**"
+msgstr "**PDF ANAF**"
+
+msgid "PDF generat de serviciul ANAF."
+msgstr "PDF generated by the ANAF service."
+
+msgid "**PDF**"
+msgstr "**PDF**"
+
+msgid "PDF-ul pus de furnizor în XML."
+msgstr "The PDF that the vendor included in the XML."
+
+msgid "În formular, **PDF** afișează un mesaj dacă XML-ul nu conține PDF. În panou și în listă, pictograma PDF cere atunci PDF-ul de la ANAF."
+msgstr "In the form, **PDF** shows a message if the XML does not contain a PDF. In the panel and in the list, the PDF icon then asks ANAF for the PDF."
+
+msgid "7. Lucrați cu mai multe mesaje"
+msgstr "7\\. Work with several messages"
+
+msgid "Filtrați lista, de exemplu cu **Ciornă**, **Facturi achiziție** sau **Necontabilizate**."
+msgstr "Filter the list, for example by **Draft**, **In Invoices** or **Not Accounted**."
+
+msgid "Selectați mesajele."
+msgstr "Select the messages."
+
+msgid "Apăsați **Descarcă**, **Găsește factură** sau **Arată factură**."
+msgstr "Click **Download**, **Get Invoice** or **Show Invoice**."
+
+msgid "![Șase mesaje selectate, cu butoanele de grup deasupra listei](images/spv_05_lucru_in_grup.png)"
+msgstr "![Six messages selected, with the group buttons above the list](images/spv_05_lucru_in_grup.png)"
+
+msgid "Șase mesaje selectate, cu butoanele de grup deasupra listei"
+msgstr "Six messages selected, with the group buttons above the list"
+
+msgid "Dacă firma folosește exportul arhivelor, deschideți **Acțiuni → Exporta atasamente**. Selectați ce descărcați și gruparea după codul fiscal, apoi apăsați **Aplica**. Un utilizator fără drepturi de administrator apasă întâi **Găsește factură**."
+msgstr "If your company uses the export of the archives, open **Actions → Export Attachments**. Select what to download and the grouping by VAT number, then click **Apply**. A user without administrator access rights first clicks **Get Invoice**."
+
+msgid "![Meniul Acțiuni cu opțiunea Exporta atasamente](images/spv_06_exporta_atasamente.png)"
+msgstr "![The Actions menu with the Export Attachments option](images/spv_06_exporta_atasamente.png)"
+
+msgid "Meniul Acțiuni cu opțiunea Exporta atasamente"
+msgstr "The Actions menu with the Export Attachments option"
+
+msgid "8. Tratați mesajele de eroare"
+msgstr "8\\. Process the error messages"
+
+msgid "Un mesaj de tip **Eroare** arată că ANAF a respins o factură trimisă de firmă."
+msgstr "A message of type **Error** shows that ANAF refused an invoice sent by your company."
+
+msgid "Selectați filtrul **Erori**."
+msgstr "Select the **Errors** filter."
+
+msgid "Deschideți mesajul și citiți câmpul **Eroare**. Dacă este gol, apăsați întâi **Descarcă**."
+msgstr "Open the message and read the **Error** field. If it is empty, first click **Download**."
+
+msgid "Pentru mai multe erori, selectați mesajele, apăsați **Găsește factură**, apoi **Arată factură**. Corectați facturile și trimiteți-le în lot."
+msgstr "For several errors, select the messages, click **Get Invoice**, then **Show Invoice**. Correct the invoices and send them in a batch."
+
+msgid "![Mesaj de eroare legat de factura respinsă, cu textul erorii ANAF](images/spv_07_eroare.png)"
+msgstr "![Error message linked to the refused invoice, with the text of the ANAF error](images/spv_07_eroare.png)"
+
+msgid "Mesaj de eroare legat de factura respinsă, cu textul erorii ANAF"
+msgstr "Error message linked to the refused invoice, with the text of the ANAF error"
+
+msgid "**Atenție:** pe factura găsită, Odoo șterge fișierele XML și PDF și golește starea de e-Factura. Corectați factura imediat, deoarece trimiterea automată o poate trimite din nou."
+msgstr "**Warning:** on the invoice found, Odoo deletes the XML and PDF files and clears the E-Factura status. Correct the invoice immediately, because the automatic sending can send it again."
+
+msgid "Apoi trimiteți factura, ca în articolul [E-factura clienți](e-factura-clienti.md). La fiecare **Actualizare**, Odoo șterge mesajele de eroare și le aduce din nou în **Ciornă**."
+msgstr "Then send the invoice, as in the article [Customer E-Factura](e-factura-clienti.md). At each **Refresh**, Odoo deletes the error messages and gets them again in **Draft**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Furnizorul nu există în Odoo."
+msgstr "The vendor does not exist in Odoo."
+
+msgid "Nu creați nimic acum. Odoo îl creează odată cu factura."
+msgstr "Do not create anything now. Odoo creates the vendor together with the bill."
+
+msgid "**Găsește factură** nu găsește factura."
+msgstr "**Get Invoice** does not find the invoice."
+
+msgid "Verificați numărul de pe factura din Odoo."
+msgstr "Check the number on the invoice in Odoo."
+
+msgid "Firma verifică facturile primite înainte de înregistrare."
+msgstr "Your company checks the received invoices before the registration."
+
+msgid "Folosiți butoanele **Acceptă** și **Respinge** pe mesajele de achiziție."
+msgstr "Use the **Accept** and **Reject** buttons on the purchase messages."
+
+msgid "**Proces:** CB002"
+msgstr "**Process:** CB002"
+

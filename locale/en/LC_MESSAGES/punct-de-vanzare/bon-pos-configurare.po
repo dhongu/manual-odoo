@@ -1,0 +1,151 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Bon fiscal din punctul de vânzare: configurare"
+msgstr "Fiscal receipt from the point of sale: configuration"
+
+msgid "Configurarea se face o singură dată pentru fiecare punct de vânzare. Este treaba administratorului, nu a casierului."
+msgstr "You configure each point of sale only once. This is the job of the administrator, not of the cashier."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aflați modelul casei de marcat și programul cu care primește bonurile."
+msgstr "Find out the model of the cash register and the program that receives the receipts."
+
+msgid "Cereți service-ului tipurile de plată și cotele de TVA programate pe aparat."
+msgstr "Ask the service company for the payment types and the VAT rates programmed on the device."
+
+msgid "1. Configurați casa de marcat"
+msgstr "1\\. Configure the cash register"
+
+msgid "Deschideți **Punct de vânzare → Configurare → Setări** și alegeți punctul de vânzare."
+msgstr "Open **Point of Sale → Configuration → Settings** and select the point of sale."
+
+msgid "În secțiunea **Casa de marcat**, alegeți **Driver** și **Transport ECR**."
+msgstr "In the **ECR** section, select **Driver** and **ECR transport**."
+
+msgid "Completați **Prefix fișier** și **Extensie fișier**, după programul casei."
+msgstr "Fill in **File prefix** and **File extension**, according to the program of the cash register."
+
+msgid "![Secțiunea Casa de marcat din setări, cu driverul, extensia și transportul](images/bon_00_casa_de_marcat.png)"
+msgstr "![ECR section in the settings, with the driver, extension and transport](images/bon_00_casa_de_marcat.png)"
+
+msgid "Secțiunea Casa de marcat din setări, cu driverul, extensia și transportul"
+msgstr "ECR section in the settings, with the driver, extension and transport"
+
+msgid "Transport ECR"
+msgstr "ECR transport"
+
+msgid "Cum ajunge bonul la casă"
+msgstr "How the receipt gets to the cash register"
+
+msgid "**Fișier (descărcare .prn/.inp)**"
+msgstr "**File (.prn/.inp download)**"
+
+msgid "Browserul descarcă fișierul, iar programul casei îl preia."
+msgstr "The browser downloads the file and the program of the cash register takes it."
+
+msgid "**Terrabit Connect (agent local)**"
+msgstr "**Terrabit Connect (local agent)**"
+
+msgid "Un agent de pe calculator tipărește bonul. Agentul este în fază pilot și îl instalează doar Terrabit."
+msgstr "An agent on the computer prints the receipt. The agent is in pilot phase and only Terrabit installs it."
+
+msgid "**DxPrint (driver local)**"
+msgstr "**DxPrint (local driver)**"
+
+msgid "Driverul DxPrint, pentru casele Datecs și Daisy, primește bonul."
+msgstr "The DxPrint driver, for Datecs and Daisy cash registers, receives the receipt."
+
+msgid "2. Alegeți ce se trimite și ce se tipărește"
+msgstr "2\\. Select what is sent and what is printed"
+
+msgid "Bifați **Intrare/Ieșire numerar la ECR** pentru a trimite la casă numerarul de deschidere și mișcările de numerar."
+msgstr "Select **Cash In/Out to ECR** to send the opening cash and the cash movements to the cash register."
+
+msgid "Bifați **Forțează total = Preț \\* Cantitate** dacă totalul din Odoo diferă de cel de pe casă cu câțiva bani."
+msgstr "Select **Force total = Price \\* Quantity** if the total in Odoo differs from the total on the cash register by a few bani."
+
+msgid "Bifați **Tipărește numărul comenzii ca cod de bare** pentru a regăsi comanda prin scanare."
+msgstr "Select **Print order number as barcode** to find the order again by scanning."
+
+msgid "Bifați **Tipărește codul intern al produsului** dacă depozitul eliberează marfa după cod."
+msgstr "Select **Print product internal reference** if the warehouse releases the goods by code."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "3. Completați codul pe metodele de plată"
+msgstr "3\\. Fill in the code on the payment methods"
+
+msgid "Deschideți **Punct de vânzare → Configurare → Metode de plată** și fiecare metodă."
+msgstr "Open **Point of Sale → Configuration → Payment Methods** and each method."
+
+msgid "Completați **Cod ECR** cu codurile primite de la service. Codurile diferă de la o casă la alta."
+msgstr "Fill in **Cod ECR** with the codes received from the service company. The codes differ from one cash register to another."
+
+msgid "Verificați **Tip de plată AMEF**, folosit la raportul Z."
+msgstr "Check **AMEF Payment Type**, used in the Z report."
+
+msgid "Un cod greșit strică defalcarea pe plăți din raportul Z."
+msgstr "A wrong code breaks the payment breakdown in the Z report."
+
+msgid "![Metoda de plată Card cu jurnalul, codul ECR și tipul de plată AMEF Card](images/bon_00_metoda_plata.png)"
+msgstr "![Card payment method with the journal, the ECR code and the AMEF payment type Card](images/bon_00_metoda_plata.png)"
+
+msgid "Metoda de plată Card cu jurnalul, codul ECR și tipul de plată AMEF Card"
+msgstr "Card payment method with the journal, the ECR code and the AMEF payment type Card"
+
+msgid "4. Verificați cu un bon"
+msgstr "4\\. Check with one receipt"
+
+msgid "Redeschideți sesiunea, ca setările noi să ajungă în punctul de vânzare."
+msgstr "Reopen the session, so that the new settings reach the point of sale."
+
+msgid "Vindeți un produs și verificați pe bon denumirea, cota de TVA și tipul plății."
+msgstr "Sell a product and check the name, the VAT rate and the payment type on the receipt."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Bonul iese pe altă cotă de TVA"
+msgstr "The receipt comes out with another VAT rate"
+
+msgid "Verificați **Cod ECR** pe taxă și programarea casei."
+msgstr "Check **Cod ECR** on the tax and the programming of the cash register."
+
+msgid "Denumirile lungi nu încap pe bon"
+msgstr "Long names do not fit on the receipt"
+
+msgid "Bifați **Trunchiere nume lung produse** și stabiliți lungimea."
+msgstr "Select **Trim long product name** and set the length."
+
+msgid "Instruire fără aparat"
+msgstr "Training without a device"
+
+msgid "Cereți administratorului un punct de vânzare separat, în simulare."
+msgstr "Ask the administrator for a separate point of sale, in simulation."
+
+msgid "**Atenție:** nimic tipărit în simulare nu este bon fiscal. Nu lăsați în simulare punctele de vânzare ale magazinului."
+msgstr "**Warning:** nothing printed in simulation is a fiscal receipt. Do not leave the points of sale of the store in simulation."
+

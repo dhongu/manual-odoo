@@ -1,0 +1,256 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Gestionare produse"
+msgstr "Product management"
+
+msgid "În Odoo, bunurile și serviciile se definesc ca produse. Câmpurile produsului decid cum vindeți, cumpărați, urmăriți și facturați produsul."
+msgstr "In Odoo, goods and services are defined as products. The product fields decide how you sell, buy, track and invoice the product."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicația **Inventar** este instalată. Paginile **Vânzări** și **Achiziții** depind de aplicațiile respective."
+msgstr "The **Inventory** app is installed. The **Sales** and **Purchase** tabs depend on those apps."
+
+msgid "Categoriile de produse sunt create."
+msgstr "The product categories are created."
+
+msgid "Aveți dreptul de a crea produse."
+msgstr "You have the access right to create products."
+
+msgid "Unele câmpuri apar doar cu anumite configurări sau funcții ale firmei."
+msgstr "Some fields appear only with certain company configurations or features."
+
+msgid "1. Deschideți lista de produse"
+msgstr "1\\. Open the product list"
+
+msgid "Deschideți **Inventar → Produse → Produse**."
+msgstr "Open **Inventory → Products → Products**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista de produse din aplicația Inventar](images/prod_01_lista.png)"
+msgstr "![Product list in the Inventory app](images/prod_01_lista.png)"
+
+msgid "Lista de produse din aplicația Inventar"
+msgstr "Product list in the Inventory app"
+
+msgid "2. Completați datele generale"
+msgstr "2\\. Fill in the general data"
+
+msgid "Completați numele produsului."
+msgstr "Fill in the product name."
+
+msgid "Bifați **Vânzări** dacă vindeți produsul. Bifați **Achiziții** dacă îl cumpărați."
+msgstr "Select **Sales** if you sell the product. Select **Purchase** if you buy it."
+
+msgid "Dacă doriți, apăsați pe pictograma camerei și adăugați o imagine."
+msgstr "If you want, click the camera icon and add an image."
+
+msgid "3. Completați pagina Informații generale"
+msgstr "3\\. Fill in the General Information tab"
+
+msgid "La **Tip produs**, selectați una dintre opțiuni:"
+msgstr "In **Product Type**, select one of the options:"
+
+msgid "**Bunuri**: un obiect material;"
+msgstr "**Goods**: a physical object;"
+
+msgid "**Service**: o prestare de servicii;"
+msgstr "**Service**: a provision of services;"
+
+msgid "**Combo**: un pachet din care clientul alege produse."
+msgstr "**Combo**: a package from which the customer selects products."
+
+msgid "La **Politică de facturare**, selectați momentul facturării:"
+msgstr "In **Invoicing Policy**, select when to invoice:"
+
+msgid "**Cantități comandate**: facturați după confirmarea comenzii;"
+msgstr "**Ordered quantities**: you invoice after you confirm the order;"
+
+msgid "**Cantități livrate**: facturați după livrare."
+msgstr "**Delivered quantities**: you invoice after delivery."
+
+msgid "Dacă firma folosește proiecte și pontaj, produsele de tip **Service** au mai multe opțiuni de facturare."
+msgstr "If the company uses projects and timesheets, products of type **Service** have more invoicing options."
+
+msgid "Pentru bunuri, stabiliți cum urmăriți stocul. Dacă firma folosește loturi sau serii, câmpul se numește **Trasabilitate**:"
+msgstr "For goods, set how you track the stock. If the company uses lots or serial numbers, the field is called **Tracking**:"
+
+msgid "**Fără**: Odoo nu ține stoc;"
+msgstr "**None**: Odoo does not keep stock;"
+
+msgid "**După cantitate**: Odoo ține doar cantitatea;"
+msgstr "**By Quantity**: Odoo keeps only the quantity;"
+
+msgid "**Prin loturi**: urmăriți loturi, de exemplu la medicamente sau alimente;"
+msgstr "**By Lots**: you track lots, for example for medicines or food;"
+
+msgid "**Prin număr serial unic**: fiecare bucată are numărul ei, de exemplu la echipamente."
+msgstr "**By Unique Serial Number**: each unit has its own number, for example for equipment."
+
+msgid "Fără loturi și serii, activați opțiunea **Urmărește stocul**."
+msgstr "Without lots and serial numbers, enable the **Track Inventory** option."
+
+msgid "**Sfat:** întrebați contabilul înainte să lăsați stocul neurmărit la rechizite sau materiale de ambalare."
+msgstr "**Tip:** ask the accountant before you leave the stock of office supplies or packaging materials untracked."
+
+msgid "![Produs nou, cu pagina Informații generale completată](images/prod_02_nou.png)"
+msgstr "![New product, with the General Information tab filled in](images/prod_02_nou.png)"
+
+msgid "Produs nou, cu pagina Informații generale completată"
+msgstr "New product, with the General Information tab filled in"
+
+msgid "4. Completați prețul, taxele și categoria"
+msgstr "4\\. Fill in the price, taxes and category"
+
+msgid "În **Preț vânzare**, introduceți prețul. Unitatea de măsură apare lângă preț, dacă firma folosește unități."
+msgstr "In **Sales Price**, enter the price. The unit of measure appears next to the price, if the company uses units."
+
+msgid "**Cost** arată costul produsului. La metoda **Preț standard** îl completați manual; la celelalte metode îl actualizează Odoo."
+msgstr "**Cost** shows the product cost. With the **Standard Price** method you fill it in manually. With the other methods Odoo updates it."
+
+msgid "Verificați **Taxe pe vânzări** și **Taxe de achiziție**. Odoo completează taxele implicite ale firmei."
+msgstr "Check the **Sales Taxes** and the **Purchase Taxes**. Odoo fills in the default taxes of the company."
+
+msgid "Selectați **Categorie**."
+msgstr "Select the **Category**."
+
+msgid "Metoda de cost se stabilește pe categorie. Pentru un produs de tip **Service**, selectați taxele cu litera **S**, de exemplu **21% S**. Pentru bunuri, folosiți litera **G**. Cota o stabilește contabilul. Odoo propune implicit taxa pentru bunuri, deci la servicii o schimbați manual."
+msgstr "The cost method is set on the category. For a product of type **Service**, select the taxes with the letter **S**, for example **21% S**. For goods, use the letter **G**. The accountant sets the rate. Odoo proposes the goods tax by default, so for services you change it manually."
+
+msgid "5. Completați codurile"
+msgstr "5\\. Fill in the codes"
+
+msgid "**Referință** este codul intern al produsului. **Cod de bare** este codul de bare."
+msgstr "**Reference** is the internal code of the product. **Barcode** is the barcode."
+
+msgid "Dacă firma folosește codificarea automată, lăsați ambele câmpuri goale. Odoo le completează la salvare din setările categoriei."
+msgstr "If the company uses automatic coding, leave both fields empty. Odoo fills them in from the category settings when you save."
+
+msgid "Salvați produsul."
+msgstr "Save the product."
+
+msgid "![Produsul salvat, cu referința și codul de bare generate automat](images/prod_03_salvat.png)"
+msgstr "![Saved product, with the reference and barcode generated automatically](images/prod_03_salvat.png)"
+
+msgid "Produsul salvat, cu referința și codul de bare generate automat"
+msgstr "Saved product, with the reference and barcode generated automatically"
+
+msgid "Două produse active din aceeași firmă nu pot avea aceeași referință. Odoo afișează un mesaj care începe cu „Referința internă”."
+msgstr "Two active products of the same company cannot have the same reference. Odoo shows a message that starts with “The Internal Reference”."
+
+msgid "6. Completați pagina Prețuri"
+msgstr "6\\. Fill in the Prices tab"
+
+msgid "Pagina **Prețuri** apare dacă firma folosește liste de prețuri."
+msgstr "The **Prices** tab appears if the company uses pricelists."
+
+msgid "Apăsați **Adăugare preț**."
+msgstr "Click **Add a price**."
+
+msgid "Selectați **Listă de prețuri**. Completați **Cantitate min.** și **Preț unitar**."
+msgstr "Select the **Pricelist**. Fill in **Min. Quantity** and **Unit Price**."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "![Pagina Prețuri, cu o linie nouă pentru o listă de prețuri](images/prod_07_preturi.png)"
+msgstr "![Prices tab, with a new line for a pricelist](images/prod_07_preturi.png)"
+
+msgid "Pagina Prețuri, cu o linie nouă pentru o listă de prețuri"
+msgstr "Prices tab, with a new line for a pricelist"
+
+msgid "Listele de prețuri sunt descrise în capitolul **Vânzări**."
+msgstr "The pricelists are described in the **Sales** chapter."
+
+msgid "7. Completați pagina Achiziții"
+msgstr "7\\. Fill in the Purchase tab"
+
+msgid "Apăsați **Adăugă o linie** și selectați furnizorul."
+msgstr "Click **Add a line** and select the vendor."
+
+msgid "În **Cantitate**, introduceți cantitatea minimă pentru acel preț."
+msgstr "In **Quantity**, enter the minimum quantity for that price."
+
+msgid "Completați **Preț unitar** și **Termen livrare** (zile de la confirmarea comenzii)."
+msgstr "Fill in **Unit Price** and **Lead Time** (days from order confirmation)."
+
+msgid "La **Politică control**, selectați **Pe cantitățile comandate** sau **Pe cantitățile primite**."
+msgstr "In **Control Policy**, select **On ordered quantities** or **On received quantities**."
+
+msgid "În **Descriere achiziție**, scrieți nota pentru cererile de ofertă."
+msgstr "In **Purchase Description**, write the note for the requests for quotation."
+
+msgid "![Pagina Achiziții, cu un furnizor, politica de control și descrierea](images/prod_04_achizitii.png)"
+msgstr "![Purchase tab, with a vendor, the control policy and the description](images/prod_04_achizitii.png)"
+
+msgid "Pagina Achiziții, cu un furnizor, politica de control și descrierea"
+msgstr "Purchase tab, with a vendor, the control policy and the description"
+
+msgid "8. Completați pagina Inventar"
+msgstr "8\\. Fill in the Inventory tab"
+
+msgid "În **Masă**, introduceți greutatea în kg."
+msgstr "In **Weight**, enter the weight in kg."
+
+msgid "În **Termen de livrare**, introduceți numărul de zile promis clientului."
+msgstr "In **Delivery Time**, enter the number of days promised to the customer."
+
+msgid "Completați descrierile pentru recepții, transferuri interne și livrări, dacă este cazul."
+msgstr "Fill in the descriptions for receipts, internal transfers and deliveries, if needed."
+
+msgid "Dacă firma folosește dimensiunile produsului, completați **Dimensiune** (lungime, lățime, înălțime, în cm). Odoo calculează **Volum** în metri cubi."
+msgstr "If the company uses product dimensions, fill in **Dimension** (length, width, height, in cm). Odoo calculates the **Volume** in cubic meters."
+
+msgid "**Atenție:** un produs nou pornește cu dimensiunile 1 × 1 × 1 cm. Dacă o dimensiune este 0, Odoo nu recalculează volumul."
+msgstr "**Warning:** a new product starts with dimensions 1 × 1 × 1 cm. If a dimension is 0, Odoo does not recalculate the volume."
+
+msgid "![Pagina Inventar, cu masa, dimensiunile și volumul calculat](images/prod_05_inventar.png)"
+msgstr "![Inventory tab, with the weight, dimensions and calculated volume](images/prod_05_inventar.png)"
+
+msgid "Pagina Inventar, cu masa, dimensiunile și volumul calculat"
+msgstr "Inventory tab, with the weight, dimensions and calculated volume"
+
+msgid "9. Completați pagina Contabilitate"
+msgstr "9\\. Fill in the Accounting tab"
+
+msgid "Lăsați **Cont de venituri** și **Cont de cheltuieli** goale. Produsul folosește conturile categoriei. Pentru servicii, alegeți o categorie cu conturi de servicii. Altfel, Odoo poate folosi conturile de mărfuri."
+msgstr "Leave **Income Account** and **Expense Account** empty. The product uses the accounts of the category. For services, select a category with service accounts. Otherwise, Odoo can use the goods accounts."
+
+msgid "Dacă produsul are un cod CPV, selectați-l în **Cod CPV**."
+msgstr "If the product has a CPV code, select it in **CPV Code**."
+
+msgid "Dacă firma folosește Intrastat, completați **Cod Marfă** și **Țara de Origine**. Codul marfă este folosit și la e-Transport."
+msgstr "If the company uses Intrastat, fill in **Commodity Code** and **Country of Origin**. The commodity code is also used for e-Transport."
+
+msgid "![Pagina Contabilitate a produsului](images/prod_06_contabilitate.png)"
+msgstr "![Accounting tab of the product](images/prod_06_contabilitate.png)"
+
+msgid "Pagina Contabilitate a produsului"
+msgstr "Accounting tab of the product"
+
+msgid "Funcții suplimentare"
+msgstr "Additional features"
+
+msgid "Codificarea automată, producătorul, listele de produse și protecția istoricului sunt descrise în articolul [Gestionare produse: funcții suplimentare](gestionare-produse-functii-suplimentare.md)."
+msgstr "Automatic coding, the manufacturer, product lists and history protection are described in the article [Product management: additional features](gestionare-produse-functii-suplimentare.md)."
+
+msgid "**Proces:** ST001"
+msgstr "**Process:** ST001"
+

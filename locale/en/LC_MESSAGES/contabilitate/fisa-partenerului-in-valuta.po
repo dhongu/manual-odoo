@@ -1,0 +1,193 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Fișa partenerului în valută"
+msgstr "Partner ledger in foreign currency"
+
+msgid "Fișa arată soldul fiecărui partener în lei și în moneda tranzacției, de exemplu EUR sau USD. O folosiți pentru verificare și pentru confirmarea soldurilor cu partenerii externi."
+msgstr "The ledger shows the balance of each partner in lei and in the currency of the transaction, for example EUR or USD. You use it to check and to confirm the balances with foreign partners."
+
+msgid "Fișa standard din Odoo arată în principal sumele în lei. Acest raport apare numai dacă funcția este instalată, pentru o companie din România."
+msgstr "The standard ledger in Odoo shows mainly the amounts in lei. This report is available only if the feature is installed, for a company in Romania."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Facturile și plățile în valută sunt înregistrate."
+msgstr "The invoices and payments in foreign currency are recorded."
+
+msgid "Valutele sunt active și au cursuri în **Valute**."
+msgstr "The currencies are active and have rates in **Currencies**."
+
+msgid "1. Deschideți raportul"
+msgstr "1\\. Open the report"
+
+msgid "Deschideți **Contabilitate → Raportare → Rapoarte partener → Fișa Partenerului în Valută**."
+msgstr "Open **Accounting → Reporting → Partner Reports → Partner Ledger in Foreign Currency**."
+
+msgid "Raportul pornește pe anul curent. Din butonul cu anul puteți selecta altă perioadă."
+msgstr "The report opens on the current year. With the year button, you can select another period."
+
+msgid "2. Alegeți tipurile de cont"
+msgstr "2\\. Select the account types"
+
+msgid "Deschideți filtrul **Cont: Parteneri comerciali**."
+msgstr "Open the filter **Account: Trade Partners**."
+
+msgid "Bifați sau debifați **Creanță**, **Creanțe non-comerciale**, **Datorie** și **Datorii non-comerciale**."
+msgstr "Select or clear **Receivable**, **Non Trade Receivable**, **Payable** and **Non Trade Payable**."
+
+msgid "Implicit sunt bifate **Creanță** și **Datorie**, adică de regulă clienții și furnizorii."
+msgstr "By default, **Receivable** and **Payable** are selected, which are usually the customers and the vendors."
+
+msgid "![Filtrul tipurilor de cont](images/fpv_01_filtru_cont.png)"
+msgstr "![The filter for the account types](images/fpv_01_filtru_cont.png)"
+
+msgid "Filtrul tipurilor de cont"
+msgstr "The filter for the account types"
+
+msgid "3. Găsiți partenerul"
+msgstr "3\\. Find the partner"
+
+msgid "În câmpul **Căutare**, introduceți o parte din numele partenerului."
+msgstr "In the **Search** field, enter a part of the partner name."
+
+msgid "Apăsați săgeata din fața partenerului. Odoo afișează câte un grup pentru fiecare valută."
+msgstr "Click the arrow in front of the partner. Odoo shows one group for each currency."
+
+msgid "**Atenție:** rândul de total de sus rămâne pentru toți partenerii, chiar dacă ați căutat un partener."
+msgstr "**Warning:** the total row at the top stays for all partners, even if you searched for one partner."
+
+msgid "![Parteneri externi, cu grupurile Valută EUR și Valută USD](images/fpv_02_partener_valute.png)"
+msgstr "![Foreign partners, with the groups Currency EUR and Currency USD](images/fpv_02_partener_valute.png)"
+
+msgid "Parteneri externi, cu grupurile Valută EUR și Valută USD"
+msgstr "Foreign partners, with the groups Currency EUR and Currency USD"
+
+msgid "4. Citiți coloanele în valută"
+msgstr "4\\. Read the currency columns"
+
+msgid "Desfaceți grupul valutei ca să vedeți documentele."
+msgstr "Unfold the group of the currency to see the documents."
+
+msgid "Coloanele din dreapta sunt:"
+msgstr "The columns on the right are:"
+
+msgid "**Valută**: suma documentului în moneda lui;"
+msgstr "**Currency**: the amount of the document in its currency;"
+
+msgid "**Debit Valută** și **Credit Valută**: rulajele în valută;"
+msgstr "**Currency Debit** and **Currency Credit**: the turnovers in the currency;"
+
+msgid "**Sold Valută**: soldul în valută."
+msgstr "**Currency Balance**: the balance in the currency."
+
+msgid "Fiecare valută are soldul ei. Soldul în lei al partenerului adună toate valutele. Când partenerul are mai multe valute, rândul lui nu are sold în valută."
+msgstr "Each currency has its own balance. The balance in lei of the partner adds all the currencies. When the partner has several currencies, the partner row has no currency balance."
+
+msgid "Un sold negativ înseamnă de regulă o sumă de plătit, iar un sold pozitiv o sumă de încasat."
+msgstr "A negative balance usually means an amount to pay, and a positive balance an amount to receive."
+
+msgid "În exemplu, clientul are factura de 1.000 EUR, o încasare de 400 EUR și sold 600 EUR. Liniile de diferență de curs schimbă numai soldul în lei."
+msgstr "In the example, the customer has the invoice of 1,000 EUR, a receipt of 400 EUR and a balance of 600 EUR. The exchange difference lines change only the balance in lei."
+
+msgid "![Mișcările în EUR ale clientului, cu coloanele Valută și Sold Valută](images/fpv_03_miscari_valuta.png)"
+msgstr "![The EUR movements of the customer, with the Currency and Currency Balance columns](images/fpv_03_miscari_valuta.png)"
+
+msgid "Mișcările în EUR ale clientului, cu coloanele Valută și Sold Valută"
+msgstr "The EUR movements of the customer, with the Currency and Currency Balance columns"
+
+msgid "5. Exportați documentele"
+msgstr "5\\. Export the documents"
+
+msgid "Pentru confirmarea de la sfârșitul anului, selectați perioada până la 31 decembrie. Faceți întâi reevaluarea valutară, ca soldul în lei să fie la zi."
+msgstr "For the confirmation at the end of the year, select the period until December 31. First do the currency revaluation, so that the balance in lei is up to date."
+
+msgid "Căutați partenerul înainte de export, altfel documentul conține toți partenerii din perioadă."
+msgstr "Search for the partner before the export. If you do not, the document contains all the partners in the period."
+
+msgid "Pentru partener, apăsați **Confirmare sold (PDF)**."
+msgstr "For the partner, click **Balance Confirmation (PDF)**."
+
+msgid "Pentru verificarea internă, apăsați **Fișă în valută (PDF)**."
+msgstr "For the internal check, click **Foreign Currency Ledger (PDF)**."
+
+msgid "![Butoanele de export Confirmare sold și Fișă în valută](images/fpv_04_butoane_pdf.png)"
+msgstr "![The export buttons Balance Confirmation and Foreign Currency Ledger](images/fpv_04_butoane_pdf.png)"
+
+msgid "Butoanele de export Confirmare sold și Fișă în valută"
+msgstr "The export buttons Balance Confirmation and Foreign Currency Ledger"
+
+msgid "**Confirmare sold (PDF)** conține câte un rând pentru fiecare valută, în valută și în lei, textul de confirmare și locurile de semnătură. Trimiteți-l partenerului dumneavoastră. Odoo doar descarcă fișierul."
+msgstr "**Balance Confirmation (PDF)** contains one row for each currency, in the currency and in lei, the confirmation text and the places for signatures. Send it to your partner. Odoo only downloads the file."
+
+msgid "![Extrasul de cont cu confirmarea soldului în EUR și USD](images/fpv_05_confirmare_sold.png)"
+msgstr "![The account statement with the balance confirmation in EUR and USD](images/fpv_05_confirmare_sold.png)"
+
+msgid "Extrasul de cont cu confirmarea soldului în EUR și USD"
+msgstr "The account statement with the balance confirmation in EUR and USD"
+
+msgid "**Fișă în valută (PDF)** este o fișă de cont clasică, numai în valută. Are câte o pagină pentru fiecare partener, cont și valută."
+msgstr "**Foreign Currency Ledger (PDF)** is a classic account ledger, only in the foreign currency. It has one page for each partner, account and currency."
+
+msgid "![Fișa contului 401100 în EUR](images/fpv_06_fisa_in_valuta.png)"
+msgstr "![The ledger of account 401100 in EUR](images/fpv_06_fisa_in_valuta.png)"
+
+msgid "Fișa contului 401100 în EUR"
+msgstr "The ledger of account 401100 in EUR"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Partenerul este și client, și furnizor."
+msgstr "The partner is both a customer and a vendor."
+
+msgid "Confirmarea are rânduri separate pentru creanțe și datorii. Confirmați fiecare rând."
+msgstr "The confirmation has separate rows for receivables and payables. Confirm each row."
+
+msgid "Partenerul are avansuri (409 sau 419)."
+msgstr "The partner has advances (409 or 419)."
+
+msgid "Avansul apare pe rând separat în confirmare. Confirmați fiecare rând separat. Totalul din raport include și avansul."
+msgstr "The advance appears on a separate row in the confirmation. Confirm each row separately. The total in the report also includes the advance."
+
+msgid "Coloanele în valută sunt goale."
+msgstr "The currency columns are empty."
+
+msgid "Tranzacția este în lei."
+msgstr "The transaction is in lei."
+
+msgid "Exportul fișei în valută depășește 100 de fișe."
+msgstr "The export of the foreign currency ledger is larger than 100 ledgers."
+
+msgid "Restrângeți perioada sau căutați un partener."
+msgstr "Make the period shorter or search for one partner."
+
+msgid "Aveți nevoie de raportul complet."
+msgstr "You need the full report."
+
+msgid "Apăsați **Tipăriți** pentru PDF."
+msgstr "Click **Print** for PDF."
+
+msgid "**Proces:** CB026"
+msgstr "**Process:** CB026"
+

@@ -1,0 +1,316 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Majorarea colectivă a salariilor"
+msgstr "Collective salary increase"
+
+msgid "Modificați salariile mai multor angajați deodată. Odoo creează versiuni noi de contract de la data aleasă și pregătește actele adiționale."
+msgstr "Change the salaries of several employees at once. Odoo creates new contract versions from the chosen date and prepares the addenda."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți rolul de administrator în aplicația **Stat de plată**."
+msgstr "You have the administrator role in the **Payroll** app."
+
+msgid "Fiecare angajat are un contract în vigoare la data de efect, cu salariul completat."
+msgstr "Each employee has a contract in force at the effective date, with the wage filled in."
+
+msgid "Verificați lunile deja calculate după data de efect, deoarece Odoo nu recalculează fluturașii."
+msgstr "Check the months already calculated after the effective date, because Odoo does not recalculate the payslips."
+
+msgid "1. Deschideți asistentul"
+msgstr "1\\. Open the wizard"
+
+msgid "Deschideți **Stat de plată → Angajați → Majorare colectivă a salariilor (RO)**."
+msgstr "Open **Payroll → Employees → Collective Salary Increase (RO)**."
+
+msgid "![Meniul Angajați din Stat de plată, cu opțiunea Majorare colectivă a salariilor încadrată](images/maj_01_meniu.png)"
+msgstr "![The Employees menu in Payroll, with the Collective Salary Increase option framed](images/maj_01_meniu.png)"
+
+msgid "Meniul Angajați din Stat de plată, cu opțiunea Majorare colectivă a salariilor încadrată"
+msgstr "The Employees menu in Payroll, with the Collective Salary Increase option framed"
+
+msgid "Puteți porni și din lista de angajați:"
+msgstr "You can also start from the list of employees:"
+
+msgid "În aplicația **Angajați**, selectați angajații din listă."
+msgstr "In the **Employees** app, select the employees from the list."
+
+msgid "Apăsați **Acțiuni → Majorare colectivă a salariilor**. Odoo completează asistentul cu angajații selectați."
+msgstr "Click **Actions → Collective Salary Increase**. Odoo fills in the wizard with the selected employees."
+
+msgid "Nu selectați **Majorare salarială**: este altă acțiune."
+msgstr "Do not select **Salary Increase**: it is another action."
+
+msgid "![Lista de angajați cu doi angajați selectați și meniul Acțiuni deschis, cu Majorare colectivă a salariilor încadrată](images/maj_08_din_lista_angajati.png)"
+msgstr "![The list of employees with two employees selected and the Actions menu open, with Collective Salary Increase framed](images/maj_08_din_lista_angajati.png)"
+
+msgid "Lista de angajați cu doi angajați selectați și meniul Acțiuni deschis, cu Majorare colectivă a salariilor încadrată"
+msgstr "The list of employees with two employees selected and the Actions menu open, with Collective Salary Increase framed"
+
+msgid "2. Alegeți angajații și majorarea"
+msgstr "2\\. Choose the employees and the increase"
+
+msgid "La **Selecție**, alegeți **Toți angajații**, **Departamente**, **Funcții** sau **Angajați aleși**."
+msgstr "In **Scope**, choose **All Employees**, **Departments**, **Job Positions** or **Selected Employees**."
+
+msgid "Dacă ați ales departamente, funcții sau angajați, completați lista care apare."
+msgstr "If you chose departments, job positions or employees, fill in the list that appears."
+
+msgid "Verificați **Data de efect**. Odoo propune prima zi a lunii următoare."
+msgstr "Check **Effective Date**. Odoo proposes the first day of the following month."
+
+msgid "La **Metodă**, alegeți o variantă din tabel și completați valoarea."
+msgstr "In **Method**, choose a variant from the table and fill in the value."
+
+msgid "Completați **Motiv**. Motivul apare în fișa angajatului."
+msgstr "Fill in **Reason**. The reason appears on the employee form."
+
+msgid "Lăsați bifat **Generează acte adiționale**, dacă aveți nevoie de acte."
+msgstr "Keep **Generate Addenda** selected if you need the documents."
+
+msgid "Apăsați **Previzualizare**."
+msgstr "Click **Preview**."
+
+msgid "Metodă"
+msgstr "Method"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "**Procent**"
+msgstr "**Percentage**"
+
+msgid "Mărește salariul cu procentul completat în **Majorare (%)**."
+msgstr "Raises the wage by the percentage filled in **Increase (%)**."
+
+msgid "**Sumă fixă**"
+msgstr "**Fixed Amount**"
+
+msgid "Adaugă suma completată în **Suma majorării**."
+msgstr "Adds the amount filled in **Increase Amount**."
+
+msgid "**Salariu nou**"
+msgstr "**New Wage**"
+
+msgid "Pune același salariu, completat în **Salariu nou**, tuturor angajaților selectați."
+msgstr "Sets the same wage, filled in **New Wage**, for all the selected employees."
+
+msgid "**Noul salariu minim**"
+msgstr "**New Minimum Wage**"
+
+msgid "Ridică la salariul minim doar contractele care sunt sub el."
+msgstr "Raises to the minimum wage only the contracts that are below it."
+
+msgid "La **Noul salariu minim**, Odoo propune **Salariul minim** și **Salariu minim (construcții)** din parametrii de salarizare. Verificați ambele valori. Pentru construcții, Odoo propune 4.325 lei, dar minimul legal este 4.582 lei. Corectați valoarea înainte de previzualizare. La normă parțială, Odoo calculează minimul proporțional cu programul de lucru."
+msgstr "For **New Minimum Wage**, Odoo proposes **Minimum Wage** and **Minimum Wage (Construction)** from the payroll parameters. Check both values. For construction, Odoo proposes 4,325 lei, but the legal minimum is 4,582 lei. Correct the value before the preview. For part-time work, Odoo calculates the minimum in proportion to the working schedule."
+
+msgid "Angajatorul este obligat să asigure cel puțin salariul minim. La această metodă, Odoo nu bifează implicit actele adiționale. Dacă aveți nevoie de ele, bifați **Generează acte adiționale**."
+msgstr "The employer must ensure at least the minimum wage. With this method, Odoo does not select the addenda by default. If you need them, select **Generate Addenda**."
+
+msgid "Salariul minim pe țară se poate acorda cel mult 24 de luni de la încheierea contractului. După acest termen, stabiliți un salariu de bază mai mare. Odoo nu verifică termenul."
+msgstr "The national minimum wage can be granted for at most 24 months from the conclusion of the contract. After this period, set a higher basic wage. Odoo does not check the period."
+
+msgid "![Asistentul de majorare: departamentele Vânzări și Depozit, data de efect 1 martie 2027, metoda Procent cu 5 la sută, motivul și bifa pentru acte adiționale](images/maj_02_selectie_si_majorare.png)"
+msgstr "![The increase wizard: the Sales and Warehouse departments, effective date March 1, 2027, the Percentage method with 5 percent, the reason and the addenda checkbox](images/maj_02_selectie_si_majorare.png)"
+
+msgid "Asistentul de majorare: departamentele Vânzări și Depozit, data de efect 1 martie 2027, metoda Procent cu 5 la sută, motivul și bifa pentru acte adiționale"
+msgstr "The increase wizard: the Sales and Warehouse departments, effective date March 1, 2027, the Percentage method with 5 percent, the reason and the addenda checkbox"
+
+msgid "3. Verificați previzualizarea"
+msgstr "3\\. Check the preview"
+
+msgid "Citiți pentru fiecare angajat salariul actual, salariul nou, diferența și **Avertizare**."
+msgstr "For each employee, read the current wage, the new wage, the difference and **Warning**."
+
+msgid "Dacă un angajat nu primește majorarea, opriți comutatorul **Inclus** de pe linie."
+msgstr "If an employee does not receive the increase, turn off the **Include** toggle on the line."
+
+msgid "Dacă o valoare este greșită, modificați direct **Salariu nou**."
+msgstr "If a value is wrong, change **New Wage** directly."
+
+msgid "După o schimbare a selecției sau a metodei, apăsați **Reîmprospătează previzualizarea**."
+msgstr "After you change the selection or the method, click **Refresh Preview**."
+
+msgid "Odoo exclude implicit angajații al căror salariu nou nu este mai mare decât cel actual. Exclude și contractele care au deja versiuni după data de efect. Angajații fără contract la data de efect nu apar în listă."
+msgstr "By default, Odoo excludes the employees whose new wage is not higher than the current one. It also excludes the contracts that already have versions after the effective date. Employees without a contract at the effective date do not appear in the list."
+
+msgid "![Previzualizarea cu trei angajați, coloanele Inclus, Salariu nou și Avertizare încadrate și butonul Aplică](images/maj_03_previzualizare.png)"
+msgstr "![The preview with three employees, the Include, New Wage and Warning columns and the Apply button framed](images/maj_03_previzualizare.png)"
+
+msgid "Previzualizarea cu trei angajați, coloanele Inclus, Salariu nou și Avertizare încadrate și butonul Aplică"
+msgstr "The preview with three employees, the Include, New Wage and Warning columns and the Apply button framed"
+
+msgid "4. Aplicați majorarea"
+msgstr "4\\. Apply the increase"
+
+msgid "**Atenție:** la contractele active în REGES, **Aplică** trimite imediat modificarea, chiar dacă data de efect este în viitor. Obțineți acordul scris al angajaților înainte să apăsați **Aplică**. Legea permite transmiterea în 20 de zile lucrătoare de la modificarea salariului. Dacă un angajat nu semnează, corectați imediat contractul și datele din REGES."
+msgstr "**Warning:** for contracts that are active in REGES, **Apply** sends the change immediately, even if the effective date is in the future. Get the written agreement of the employees before you click **Apply**. The law allows sending within 20 working days from the change of the wage. If an employee does not sign, correct the contract and the data in REGES immediately."
+
+msgid "Apăsați **Aplică**."
+msgstr "Click **Apply**."
+
+msgid "În fereastra **Confirmare**, apăsați **Ok**."
+msgstr "In the **Confirmation** window, click **OK**."
+
+msgid "![Fereastra de confirmare: se creează versiuni noi ale contractelor de la data de efect](images/maj_04_confirmare.png)"
+msgstr "![The confirmation window: new versions of the contracts are created from the effective date](images/maj_04_confirmare.png)"
+
+msgid "Fereastra de confirmare: se creează versiuni noi ale contractelor de la data de efect"
+msgstr "The confirmation window: new versions of the contracts are created from the effective date"
+
+msgid "Pentru fiecare angajat inclus, Odoo:"
+msgstr "For each included employee, Odoo:"
+
+msgid "creează o versiune nouă a contractului de la data de efect, iar versiunea veche rămâne neschimbată;"
+msgstr "creates a new version of the contract from the effective date, and the old version stays unchanged;"
+
+msgid "notează în fișa angajatului salariul vechi, salariul nou și motivul;"
+msgstr "notes the old wage, the new wage and the reason on the employee form;"
+
+msgid "creează actul adițional în ciornă, dacă ați lăsat bifa."
+msgstr "creates the addendum in draft, if you kept the checkbox selected."
+
+msgid "Coloana **REGES** arată rezultatul: **Trimis**, **Eroare** sau **Netransmis**. **Netransmis** apare la contractele inactive în REGES și la cele plătite la oră. Pentru cele din urmă, transmiteți modificarea separat."
+msgstr "The **REGES** column shows the result: **Sent**, **Error** or **Not transmitted**. **Not transmitted** appears for contracts inactive in REGES and for those paid by the hour. For the latter, send the change separately."
+
+msgid "![Rezultatul aplicării, cu coloana REGES și butoanele Tipărește actele adiționale și Deschide actele adiționale](images/maj_05_rezultat.png)"
+msgstr "![The result of applying, with the REGES column and the Print Addenda and Open Addenda buttons](images/maj_05_rezultat.png)"
+
+msgid "Rezultatul aplicării, cu coloana REGES și butoanele Tipărește actele adiționale și Deschide actele adiționale"
+msgstr "The result of applying, with the REGES column and the Print Addenda and Open Addenda buttons"
+
+msgid "5. Emiteți și tipăriți actele adiționale"
+msgstr "5\\. Issue and print the addenda"
+
+msgid "Încheiați actul adițional, semnat de ambele părți, înainte de data de efect. Excepție fac modificările prevăzute expres de lege sau de contractul colectiv de muncă aplicabil."
+msgstr "Conclude the addendum, signed by both parties, before the effective date. The exception is changes expressly provided by law or by the applicable collective labor agreement."
+
+msgid "Verificați data documentului: trebuie să fie înainte de data de efect. Emiteți întâi fiecare act, apoi tipăriți actul numerotat."
+msgstr "Check the date of the document: it must be before the effective date. Issue each document first, then print the numbered document."
+
+msgid "Apăsați **Deschide actele adiționale**. Mai târziu, găsiți actele în **Angajați → Documente HR (RO)**."
+msgstr "Click **Open Addenda**. Later, find the documents in **Employees → HR Documents (RO)**."
+
+msgid "Deschideți actul adițional."
+msgstr "Open the addendum."
+
+msgid "Apăsați **Emite**. Odoo dă număr actului și atașează PDF-ul la fișa angajatului."
+msgstr "Click **Issue**. Odoo numbers the document and attaches the PDF to the employee form."
+
+msgid "![Actul adițional în ciornă, cu butonul Emite și starea încadrate](images/maj_07_act_aditional_ciorna.png)"
+msgstr "![The draft addendum, with the Issue button and the state framed](images/maj_07_act_aditional_ciorna.png)"
+
+msgid "Actul adițional în ciornă, cu butonul Emite și starea încadrate"
+msgstr "The draft addendum, with the Issue button and the state framed"
+
+msgid "Butonul **Tipărește actele adiționale** funcționează doar pentru un singur act. Pentru mai multe acte, tipăriți-le din listă:"
+msgstr "The **Print Addenda** button works only for a single document. For several documents, print them from the list:"
+
+msgid "Selectați actele din listă."
+msgstr "Select the documents from the list."
+
+msgid "Apăsați **Tipăriți → Document HR**."
+msgstr "Click **Print → HR Document**."
+
+msgid "![Lista de documente HR cu trei acte adiționale emise, selectate, și opțiunea Document HR din butonul Tipăriți](images/maj_09_tipareste_din_lista.png)"
+msgstr "![The list of HR documents with three issued addenda, selected, and the HR Document option of the Print button](images/maj_09_tipareste_din_lista.png)"
+
+msgid "Lista de documente HR cu trei acte adiționale emise, selectate, și opțiunea Document HR din butonul Tipăriți"
+msgstr "The list of HR documents with three issued addenda, selected, and the HR Document option of the Print button"
+
+msgid "Semnați actul cu angajatul și păstrați exemplarul semnat în dosarul de personal."
+msgstr "Sign the document with the employee and keep the signed copy in the personnel file."
+
+msgid "Dacă angajatul nu are CNP completat, Odoo afișează o avertizare. Completați CNP-ul în fișa angajatului înainte de emitere."
+msgstr "If the employee has no CNP filled in, Odoo shows a warning. Fill in the CNP on the employee form before issue."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Data de efect este în trecut. Odoo afișează o avertizare."
+msgstr "The effective date is in the past. Odoo shows a warning."
+
+msgid "Alegeți o dată viitoare. Dacă majorarea era obligatorie prin lege, calculați diferențele cu contabilul."
+msgstr "Choose a future date. If the increase was mandatory by law, calculate the differences with the accountant."
+
+msgid "Avertizare „Fluturașii deja validați după data de efect nu se recalculează.”"
+msgstr "Warning \"Payslips already validated after the effective date are not recalculated.\""
+
+msgid "Verificați acei fluturași și diferențele de salariu."
+msgstr "Check those payslips and the salary differences."
+
+msgid "Avertizare „Salariul nou este sub salariul minim.”"
+msgstr "Warning \"The new wage is below the minimum wage.\""
+
+msgid "Corectați **Salariu nou** sau excludeți angajatul."
+msgstr "Correct **New Wage** or exclude the employee."
+
+msgid "Contractul începe chiar la data de efect."
+msgstr "The contract starts exactly on the effective date."
+
+msgid "Odoo modifică salariul în contract și nu creează act adițional. Dacă contractul este deja semnat, întocmiți manual actul, înainte de data de efect."
+msgstr "Odoo changes the wage in the contract and does not create an addendum. If the contract is already signed, prepare the document by hand, before the effective date."
+
+msgid "Contract plătit la oră."
+msgstr "Contract paid by the hour."
+
+msgid "Odoo majorează salariul orar. **Noul salariu minim** nu include aceste contracte. Comparați manual salariul orar cu minimul orar legal."
+msgstr "Odoo increases the hourly wage. **New Minimum Wage** does not include these contracts. Compare the hourly wage with the legal hourly minimum by hand."
+
+msgid "La **Noul salariu minim**, lista rămâne goală."
+msgstr "With **New Minimum Wage**, the list stays empty."
+
+msgid "Niciun contract selectat nu este sub minim. Odoo nu afișează un mesaj."
+msgstr "No selected contract is below the minimum. Odoo does not show a message."
+
+msgid "„Introduceți un procent mai mare decât zero.”"
+msgstr "\"Enter a percentage greater than zero.\""
+
+msgid "Completați **Majorare (%)**."
+msgstr "Fill in **Increase (%)**."
+
+msgid "„Introduceți o sumă mai mare decât zero.”"
+msgstr "\"Enter an amount greater than zero.\""
+
+msgid "Completați **Suma majorării**."
+msgstr "Fill in **Increase Amount**."
+
+msgid "„Introduceți salariul nou.” / „Introduceți salariul minim.”"
+msgstr "\"Enter the new wage.\" / \"Enter the minimum wage.\""
+
+msgid "Completați câmpul cerut."
+msgstr "Fill in the requested field."
+
+msgid "„Niciun angajat nu este selectat pentru majorare.”"
+msgstr "\"There is no employee selected for the increase.\""
+
+msgid "Porniți **Inclus** pe cel puțin o linie."
+msgstr "Turn on **Include** on at least one line."
+
+msgid "„Salariul nou trebuie să fie mai mare decât cel actual”"
+msgstr "\"The new wage must be greater than the current one\""
+
+msgid "Corectați salariul nou sau excludeți angajatul."
+msgstr "Correct the new wage or exclude the employee."
+

@@ -1,0 +1,235 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Raportarea salariaților în REGES-Online"
+msgstr "Report employees in REGES-Online"
+
+msgid "Registrul general de evidență a salariaților, REGES-ONLINE, este administrat de Inspecția Muncii. Din Odoo transmiteți salariații și contractele, apoi urmăriți confirmările."
+msgstr "In Romania, the general register of employees, REGES-ONLINE, is administered by the Labor Inspectorate. From Odoo, you send the employees and the contracts, then you follow the confirmations."
+
+msgid "Salariatul și contractul se transmit cel târziu în ziua anterioară începerii activității. Trimiteți salariatul cu cel puțin două zile înainte: contractul așteaptă confirmarea lui."
+msgstr "The employee and the contract are sent at the latest the day before the work starts. Send the employee at least two days earlier: the contract waits for the confirmation of the employee."
+
+msgid "Angajatorul desemnează prin decizie scrisă persoana care transmite datele."
+msgstr "The employer appoints, by written decision, the person who sends the data."
+
+msgid "Acest articol arată configurarea și înregistrarea salariatului. Contractele sunt în [Contracte în REGES-Online](reges-contracte.md)."
+msgstr "This article shows the configuration and the registration of the employee. The contracts are in [Contracts in REGES-Online](reges-contracte.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Trimiterea din Odoo cere un utilizator care este **Administrator REGES** și administrator al sistemului."
+msgstr "Sending from Odoo requires a user who is **REGES Administrator** and system administrator."
+
+msgid "Firma folosește planul de conturi românesc."
+msgstr "The company uses the Romanian chart of accounts."
+
+msgid "În datele firmei, completați județul. Fără județ, Odoo trimite București ca loc de muncă."
+msgstr "In the company data, fill in the county. Without a county, Odoo sends Bucharest as the workplace."
+
+msgid "Pentru salariați deja înregistrați în portal, nu apăsați **Trimite la REGES**. Odoo nu preia datele existente din registru."
+msgstr "For employees already registered in the portal, do not click **Send to REGES**. Odoo does not take over the existing data from the register."
+
+msgid "1. Obțineți datele de acces"
+msgstr "1\\. Get the access data"
+
+msgid "Reprezentantul legal sau împuternicitul lui obține datele în portalul REGES, separat pentru fiecare CUI."
+msgstr "The legal representative or the authorized person gets the data in the REGES portal, separately for each CUI (tax identification code)."
+
+msgid "Intrați în **Registrul pentru angajatori** și selectați firma."
+msgstr "Go to **Registrul pentru angajatori** (employer registry) and select the company."
+
+msgid "Dacă registrul este blocat, deblocați-l pentru scriere."
+msgstr "If the registry is locked, unlock it for writing."
+
+msgid "Deschideți **Setări → Angajator → Utile** și, la **Acces sistem extern**, apăsați **Obține credențialele**."
+msgstr "Open **Setări → Angajator → Utile** (Settings → Employer → Useful) and, in **Acces sistem extern** (External System Access), click **Obține credențialele** (Get Credentials)."
+
+msgid "Salvați imediat utilizatorul (ID angajator) și parola."
+msgstr "Save the user (employer ID) and the password immediately."
+
+msgid "**Atenție:** fiecare apăsare pe **Obține credențialele** schimbă parola. Parola veche nu mai funcționează."
+msgstr "**Warning:** each click on **Obține credențialele** (Get Credentials) changes the password. The old password no longer works."
+
+msgid "2. Configurați accesul în Odoo"
+msgstr "2\\. Configure the access in Odoo"
+
+msgid "Deschideți **Setări → Angajați**, secțiunea **Integrare REGES-Online**."
+msgstr "Open **Settings → Employees**, the **REGES-Online Integration** section."
+
+msgid "Pentru probe, lăsați bifat **Mediu de test (dev)**. Pentru raportarea reală, debifați opțiunea."
+msgstr "For tests, keep **Test Environment (dev)** selected. For real reporting, clear the option."
+
+msgid "Completați **Utilizator (ID angajator)** și **Parolă**, apoi apăsați **Salvează**."
+msgstr "Fill in **Username (Employer ID)** and **Password**, then click **Save**."
+
+msgid "Apăsați **Testează conexiunea**."
+msgstr "Click **Test Connection**."
+
+msgid "![Secțiunea Integrare REGES-Online, cu mediul, utilizatorul, parola și testul conexiunii încadrate](images/reg_01_setari.png)"
+msgstr "![The REGES-Online Integration section, with the environment, the user, the password and the connection test framed](images/reg_01_setari.png)"
+
+msgid "Secțiunea Integrare REGES-Online, cu mediul, utilizatorul, parola și testul conexiunii încadrate"
+msgstr "The REGES-Online Integration section, with the environment, the user, the password and the connection test framed"
+
+msgid "La succes apare mesajul **Conexiune REGES reușită! Angajator:** urmat de numele firmei."
+msgstr "On success, the message **REGES connection successful! Employer:** appears, followed by the name of the company."
+
+msgid "3. Sincronizați nomenclatorul de ocupații"
+msgstr "3\\. Synchronize the occupation nomenclature"
+
+msgid "Deschideți **Angajați → REGES → Nomenclator COR**."
+msgstr "Open **Employees → REGES → COR Nomenclature**."
+
+msgid "Apăsați **Sincronizează COR din REGES**."
+msgstr "Click **Sync COR from REGES**."
+
+msgid "![Nomenclatorul COR, cu butonul de sincronizare încadrat](images/reg_02_cor.png)"
+msgstr "![The COR nomenclature, with the synchronization button framed](images/reg_02_cor.png)"
+
+msgid "Nomenclatorul COR, cu butonul de sincronizare încadrat"
+msgstr "The COR nomenclature, with the synchronization button framed"
+
+msgid "Lista se completează cu codurile de ocupații și denumirile lor."
+msgstr "The list is filled with the occupation codes and their names."
+
+msgid "4. Completați datele salariatului"
+msgstr "4\\. Fill in the data of the employee"
+
+msgid "Scrieți numele angajatului în ordinea prenume, apoi nume de familie. Odoo trimite ultimul cuvânt ca nume de familie."
+msgstr "Write the name of the employee in the order first name, then last name. Odoo sends the last word as the last name."
+
+msgid "Deschideți fișa angajatului și pagina **Personal**."
+msgstr "Open the employee form and the **Personal** tab."
+
+msgid "Completați **Data nașterii**, **Naționalitate (Țara)** și **Tip act identitate**."
+msgstr "Fill in **Birth Date**, **Nationality (Country)** and **ID Document Type**."
+
+msgid "La **Adresă privată**, completați strada și localitatea."
+msgstr "In **Private Address**, fill in the street and the locality."
+
+msgid "![Pagina Personal, cu data nașterii, naționalitatea, tipul actului și adresa încadrate](images/reg_02_personal.png)"
+msgstr "![The Personal tab, with the date of birth, the nationality, the document type and the address framed](images/reg_02_personal.png)"
+
+msgid "Pagina Personal, cu data nașterii, naționalitatea, tipul actului și adresa încadrate"
+msgstr "The Personal tab, with the date of birth, the nationality, the document type and the address framed"
+
+msgid "Adresa este obligatorie la trimitere. Seria, numărul și emitentul actului nu se trimit la REGES."
+msgstr "The address is mandatory when you send. The series, number and issuer of the document are not sent to REGES."
+
+msgid "5. Trimiteți salariatul"
+msgstr "5\\. Send the employee"
+
+msgid "Deschideți pagina **REGES** și completați **CNP**."
+msgstr "Open the **REGES** tab and fill in **CNP**."
+
+msgid "Selectați **Nivel studii**."
+msgstr "Select **Education Level**."
+
+msgid "Verificați datele, apoi apăsați **Trimite la REGES**."
+msgstr "Check the data, then click **Send to REGES**."
+
+msgid "![Pagina REGES a angajatului, cu CNP, nivelul studiilor și butonul de trimitere încadrate](images/reg_03_angajat.png)"
+msgstr "![The REGES tab of the employee, with the CNP, the education level and the send button framed](images/reg_03_angajat.png)"
+
+msgid "Pagina REGES a angajatului, cu CNP, nivelul studiilor și butonul de trimitere încadrate"
+msgstr "The REGES tab of the employee, with the CNP, the education level and the send button framed"
+
+msgid "Fără nivel de studii, Odoo trimite studii medii generale. Completați-l întotdeauna: datele eronate se amendează."
+msgstr "Without an education level, Odoo sends general secondary education. Always fill it in: incorrect data is fined."
+
+msgid "Butonul trimite date reale dacă **Mediu de test (dev)** este debifat. După trimitere, starea devine **În așteptare confirmare REGES**."
+msgstr "The button sends real data if **Test Environment (dev)** is cleared. After sending, the state becomes **Awaiting REGES Confirmation**."
+
+msgid "6. Citiți confirmarea"
+msgstr "6\\. Read the confirmation"
+
+msgid "Deschideți **Angajați → REGES → Transmisii**."
+msgstr "Open **Employees → REGES → Transmissions**."
+
+msgid "Apăsați **Actualizează din REGES**."
+msgstr "Click **Refresh from REGES**."
+
+msgid "![Lista transmisiilor, cu butonul de actualizare încadrat](images/reg_07_transmisii.png)"
+msgstr "![The list of transmissions, with the refresh button framed](images/reg_07_transmisii.png)"
+
+msgid "Lista transmisiilor, cu butonul de actualizare încadrat"
+msgstr "The list of transmissions, with the refresh button framed"
+
+msgid "Lista se deschide cu filtrul **În așteptare**. Scoateți filtrul pentru a vedea toate mesajele."
+msgstr "The list opens with the **Pending** filter. Remove the filter to see all the messages."
+
+msgid "La confirmare, salariatul trece în **Înregistrat în REGES** și primește un ID. La respingere, starea devine **Eroare transmitere**, cu motivul. Recipisa primită la trimitere nu înseamnă înregistrare."
+msgstr "On confirmation, the employee moves to **Registered in REGES** and receives an ID. On rejection, the state becomes **Transmission Error**, with the reason. The receipt received when sending does not mean registration."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce se întâmplă sau ce faceți"
+msgstr "What happens or what to do"
+
+msgid "Modificați numele, CNP-ul, studiile, tipul actului, data nașterii sau naționalitatea"
+msgstr "You change the name, the CNP, the education, the document type, the date of birth or the nationality"
+
+msgid "La un salariat înregistrat, Odoo trimite singur modificarea, la salvare. Verificați lista de transmisii."
+msgstr "For a registered employee, Odoo sends the change by itself when you save. Check the list of transmissions."
+
+msgid "Modificați adresa sau seria actului"
+msgstr "You change the address or the series of the document"
+
+msgid "Odoo nu trimite modificarea. Actualizați datele în portal."
+msgstr "Odoo does not send the change. Update the data in the portal."
+
+msgid "**Angajatul … nu are CNP completat.**"
+msgstr "**The employee … has no CNP filled in.**"
+
+msgid "Completați CNP-ul."
+msgstr "Fill in the CNP."
+
+msgid "**Completați adresa privată (domiciliul) angajatului …**"
+msgstr "**Please fill in the private address (home address) for employee …**"
+
+msgid "Completați strada și localitatea."
+msgstr "Fill in the street and the locality."
+
+msgid "**Credentialele REGES nu sunt configurate pentru compania …**"
+msgstr "**REGES credentials are not configured for company …**"
+
+msgid "Completați datele de acces în **Setări**."
+msgstr "Fill in the access data in **Settings**."
+
+msgid "Corectați un mesaj respins"
+msgstr "You correct a rejected message"
+
+msgid "La adăugarea unui salariat sau contract, corectați datele și apăsați **Retrimitere**. La o modificare, suspendare sau încetare, corectați în portal."
+msgstr "When you add an employee or a contract, correct the data and click **Resend**. For a change, suspension or termination, correct it in the portal."
+
+msgid "Radiați un salariat"
+msgstr "You remove an employee from the register"
+
+msgid "Butonul **Radiere REGES** apare la salariatul înregistrat. Verificați rezultatul în portal."
+msgstr "The **Remove from REGES** button appears on a registered employee. Check the result in the portal."
+
+msgid "Aveți nevoie de extrase sau adeverințe din registru"
+msgstr "You need extracts or certificates from the register"
+
+msgid "Le descărcați din portalul REGES. Odoo nu le descarcă."
+msgstr "You download them from the REGES portal. Odoo does not download them."
+

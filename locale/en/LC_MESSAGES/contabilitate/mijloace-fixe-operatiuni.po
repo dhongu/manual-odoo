@@ -1,0 +1,382 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Mijloace Fixe: operațiuni și rapoarte"
+msgstr "Fixed Assets: operations and reports"
+
+msgid "Acest articol arată ieșirea, reevaluarea și urmărirea mijloacelor fixe. Creați și confirmați mijlocul fix după articolul **Mijloace Fixe**."
+msgstr "This article shows the exit, the revaluation and the follow-up of fixed assets. Create and confirm the fixed asset according to the article **Fixed Assets**."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Mijlocul fix este în starea **În execuție**."
+msgstr "The fixed asset is in the **Running** state."
+
+msgid "Aveți drept de contabil, iar pentru reevaluare în lot, de manager contabil."
+msgstr "You have accountant rights and, for revaluation in batch, accounting manager rights."
+
+msgid "Funcțiile românești apar numai dacă localizarea pentru mijloace fixe este instalată la dumneavoastră."
+msgstr "The Romanian functions appear only if the fixed assets localization is installed for you."
+
+msgid "1. Casați un mijloc fix"
+msgstr "1\\. Dispose of a fixed asset"
+
+msgid "Deschideți mijlocul fix și apăsați **Modifică amortizarea**."
+msgstr "Open the fixed asset and click **Modify Depreciation**."
+
+msgid "La **Acțiune**, selectați **Casează**."
+msgstr "In **Action**, select **Dispose**."
+
+msgid "Completați **Dată**, **Cont Pierderi** (658300) și **Notă**, cu motivul."
+msgstr "Fill in **Date**, **Loss Account** (658300) and **Note**, with the reason."
+
+msgid "Apăsați **Casează**."
+msgstr "Click **Dispose**."
+
+msgid "![Asistentul de casare cu acțiunea, data, contul de pierderi și nota](images/mfx_06_casare.png)"
+msgstr "![The disposal wizard with the action, the date, the loss account and the note](images/mfx_06_casare.png)"
+
+msgid "Asistentul de casare cu acțiunea, data, contul de pierderi și nota"
+msgstr "The disposal wizard with the action, the date, the loss account and the note"
+
+msgid "Odoo creează nota de cedare în ciornă și o deschide. Verificați liniile, apoi apăsați **Postează**."
+msgstr "Odoo creates the draft disposal entry and opens it. Check the lines, then click **Post**."
+
+msgid "![Nota de casare în ciornă, cu valoarea neamortizată pe 658300](images/mfx_07_nota_casare.png)"
+msgstr "![The draft disposal entry, with the undepreciated value on 658300](images/mfx_07_nota_casare.png)"
+
+msgid "Nota de casare în ciornă, cu valoarea neamortizată pe 658300"
+msgstr "The draft disposal entry, with the undepreciated value on 658300"
+
+msgid "Nota din exemplu, pentru un utilaj de 9.600 lei amortizat cu 500 lei:"
+msgstr "The entry in the example, for a machine of 9,600 lei with a depreciation of 500 lei:"
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "281300 Amortizarea instalațiilor și mijloacelor de transport"
+msgstr "281300 Depreciation of installations and means of transport"
+
+msgid "500,00"
+msgstr "500.00"
+
+msgid "658300 Cheltuieli privind activele cedate"
+msgstr "658300 Expenses related to disposed assets"
+
+msgid "9.100,00"
+msgstr "9,100.00"
+
+msgid "213100 Echipamente tehnologice"
+msgstr "213100 Technological equipment"
+
+msgid "9.600,00"
+msgstr "9,600.00"
+
+msgid "Mijlocul fix trece în starea închisă, iar amortizările viitoare nepostate dispar. Implicit, luna casării nu se amortizează."
+msgstr "The fixed asset moves to the closed state, and the future depreciation entries that are not posted disappear. By default, the month of the disposal is not depreciated."
+
+msgid "Dacă bunul a fost reevaluat, Odoo trece rezerva rămasă din 105 pe 117500. **Atenție:** această notă se postează direct."
+msgstr "If the asset was revalued, Odoo moves the remaining reserve from 105 to 117500. **Warning:** this entry is posted directly."
+
+msgid "După casare, deschideți pagina **Informații RO**. Completați numărul deciziei de casare și motivul."
+msgstr "After the disposal, open the **RO Information** tab. Fill in the number of the disposal decision and the reason."
+
+msgid "La casarea unui bun de capital nu se ajustează TVA dedusă. Pentru lipsă din gestiune sau vânzare fără TVA, cereți contabilului să verifice ajustarea. Piesele recuperate se înregistrează separat."
+msgstr "For the disposal of a capital asset, the deducted VAT is not adjusted. For a missing asset or a sale without VAT, ask the accountant to check the adjustment. The recovered parts are recorded separately."
+
+msgid "2. Vindeți un mijloc fix"
+msgstr "2\\. Sell a fixed asset"
+
+msgid "Vânzarea unui mijloc fix este ocazională, deoarece bunul nu a fost cumpărat pentru vânzare."
+msgstr "The sale of a fixed asset is occasional, because the asset was not bought for sale."
+
+msgid "Creați factura client, cu linia pe contul **758300 Venituri din vânzarea activelor**, și confirmați-o."
+msgstr "Create the customer invoice, with the line on account **758300 Income from the sale of assets**, and confirm it."
+
+msgid "La **Acțiune**, selectați **Vinde**."
+msgstr "In **Action**, select **Sell**."
+
+msgid "La **Factură client**, selectați factura. Odoo completează linia facturii."
+msgstr "In **Customer Invoice**, select the invoice. Odoo fills in the invoice line."
+
+msgid "Verificați **Cont Pierderi** și apăsați **Vinde**."
+msgstr "Check **Loss Account** and click **Sell**."
+
+msgid "![Asistentul de vânzare cu factura client selectată](images/mfx_08_vanzare.png)"
+msgstr "![The sale wizard with the customer invoice selected](images/mfx_08_vanzare.png)"
+
+msgid "Asistentul de vânzare cu factura client selectată"
+msgstr "The sale wizard with the customer invoice selected"
+
+msgid "Odoo creează nota de cedare în ciornă. Verificați-o și apăsați **Postează**."
+msgstr "Odoo creates the draft disposal entry. Check it and click **Post**."
+
+msgid "Exemplu: un transpalet de 24.000 lei, amortizat cu 1.250 lei, vândut cu 20.000 lei plus TVA 21%."
+msgstr "Example: a pallet truck of 24,000 lei, with a depreciation of 1,250 lei, sold for 20,000 lei plus 21% VAT."
+
+msgid "Document"
+msgstr "Document"
+
+msgid "Factura"
+msgstr "The invoice"
+
+msgid "461000 Debitori diverși"
+msgstr "461000 Sundry debtors"
+
+msgid "24.200,00"
+msgstr "24,200.00"
+
+msgid "758300 Venituri din vânzarea activelor"
+msgstr "758300 Income from the sale of assets"
+
+msgid "20.000,00"
+msgstr "20,000.00"
+
+msgid "442700 TVA colectată"
+msgstr "442700 Output VAT"
+
+msgid "4.200,00"
+msgstr "4,200.00"
+
+msgid "Cedare"
+msgstr "Disposal"
+
+msgid "281300 Amortizare"
+msgstr "281300 Depreciation"
+
+msgid "1.250,00"
+msgstr "1,250.00"
+
+msgid "22.750,00"
+msgstr "22,750.00"
+
+msgid "24.000,00"
+msgstr "24,000.00"
+
+msgid "Creanța clientului merge automat pe contul 461. Dacă firma folosește **Contabilitate Storno**, Odoo poate afișa la vânzare liniile 213 și 281 cu semn negativ, pe partea opusă. Soldurile sunt corecte, dar rulajele diferă. Verificați nota cu contabilul înainte de **Postează**."
+msgstr "The customer receivable goes automatically to account 461. If the company uses **Storno Accounting**, for a sale Odoo can show the lines 213 and 281 with a negative sign, on the opposite side. The balances are correct, but the turnovers are different. Check the entry with the accountant before you click **Post**."
+
+msgid "3. Reevaluați un mijloc fix"
+msgstr "3\\. Revalue a fixed asset"
+
+msgid "Reevaluarea se face la sfârșitul exercițiului financiar, pentru toată categoria din care face parte bunul. Cereți raportul evaluatorului."
+msgstr "The revaluation is done at the end of the fiscal year, for the whole category to which the asset belongs. Ask for the report of the valuer."
+
+msgid "**Atenție:** postați mai întâi amortizarea lunii. Altfel, registrul poate arăta temporar o amortizare negativă."
+msgstr "**Warning:** first post the depreciation of the month. Otherwise, the register can temporarily show a negative depreciation."
+
+msgid "Deschideți mijlocul fix și pagina **Informații RO**."
+msgstr "Open the fixed asset and the **RO Information** tab."
+
+msgid "Apăsați **Reevaluează mijlocul fix**."
+msgstr "Click **Revalue Fixed Asset**."
+
+msgid "Completați **Date** (ultima zi a exercițiului), **Evaluator / Baza evaluării**, **Metodă** și **Valoare justă**."
+msgstr "Fill in **Date** (the last day of the fiscal year), **Evaluator / Valuation Basis**, **Method** and **Fair Value**."
+
+msgid "Verificați conturile 105, 655 și 755."
+msgstr "Check accounts 105, 655 and 755."
+
+msgid "Apăsați **Confirmă reevaluarea**."
+msgstr "Click **Confirm Revaluation**."
+
+msgid "![Asistentul de reevaluare cu data, metoda, valoarea justă și contul de rezervă](images/mfx_09_reevaluare.png)"
+msgstr "![The revaluation wizard with the date, the method, the fair value and the reserve account](images/mfx_09_reevaluare.png)"
+
+msgid "Asistentul de reevaluare cu data, metoda, valoarea justă și contul de rezervă"
+msgstr "The revaluation wizard with the date, the method, the fair value and the reserve account"
+
+msgid "**Atenție:** notele de reevaluare se postează direct."
+msgstr "**Warning:** the revaluation entries are posted directly."
+
+msgid "Exemplu, metoda **Netă**: un mobilier de 7.500 lei, amortizat cu 416,67 lei, este reevaluat la 8.000 lei. Odoo postează două note, la sfârșitul lunii:"
+msgstr "Example, the **Net** method: a piece of furniture of 7,500 lei, with a depreciation of 416.67 lei, is revalued to 8,000 lei. Odoo posts two entries, at the end of the month:"
+
+msgid "281400 Amortizarea altor imobilizări"
+msgstr "281400 Depreciation of other fixed assets"
+
+msgid "416,67"
+msgstr "416.67"
+
+msgid "214000 Mobilier"
+msgstr "214000 Furniture"
+
+msgid "916,67"
+msgstr "916.67"
+
+msgid "105000 Rezerve din reevaluare"
+msgstr "105000 Revaluation reserves"
+
+msgid "Valoarea justă se amortizează pe durata rămasă, din exercițiul financiar următor. De aceea folosiți data de 31 decembrie. Butonul **Rezervă 105**, din partea de sus, arată rezerva. Dacă valoarea scade, Odoo consumă întâi rezerva bunului, apoi înregistrează restul pe 655. Dacă valoarea crește după o scădere trecută pe 655, creșterea merge întâi pe 755, apoi pe 105."
+msgstr "The fair value is depreciated over the remaining duration, from the following fiscal year. For this reason, use the date December 31. The **Reserve 105** button, at the top, shows the reserve. If the value decreases, Odoo first uses the reserve of the asset, then records the rest on 655. If the value increases after a decrease recorded on 655, the increase goes first to 755, then to 105."
+
+msgid "La metoda **Brută**, introduceți **Cost de înlocuire brut** și **Depreciere (%)**. Odoo calculează **Valoare justă**. Luați deprecierea din raportul evaluatorului."
+msgstr "For the **Gross** method, enter **Gross Replacement Cost** and **Depreciation (%)**. Odoo calculates the **Fair Value**. Take the depreciation from the report of the valuer."
+
+msgid "Din **Modifică amortizarea → Reevaluează** puteți alege și **Modernizare (21x = 404 / 231)**. Completați data, durata în luni, valoarea și conturile cerute. Dacă factura este deja înregistrată pe 231, alegeți 231, nu 404. Altfel, datoria apare de două ori."
+msgstr "From **Modify Depreciation → Re-evaluate**, you can also select **Improvement / modernisation (21x = 404 / 231)**. Fill in the date, the duration in months, the value and the required accounts. If the bill is already recorded on 231, select 231, not 404. Otherwise, the debt appears twice."
+
+msgid "4. Puneți în funcțiune din 231"
+msgstr "4\\. Commission an asset from 231"
+
+msgid "Folosiți acest pas când ați strâns costurile unei investiții în contul 231."
+msgstr "Use this step when you collected the costs of an investment on account 231."
+
+msgid "Deschideți **Contabilitate → Contabilitate → Active și pasive → Punere în funcțiune din 231**."
+msgstr "Open **Accounting → Accounting → Assets & Liabilities → Commissioning from 231**."
+
+msgid "Completați **Denumire mijloc fix**, **Cont mijloc fix** și **Data punerii în funcțiune**."
+msgstr "Fill in **Asset Name**, **Fixed Asset Account** and **Commissioning Date**."
+
+msgid "Verificați **Journal** și selectați jurnalul de mijloace fixe."
+msgstr "Check **Journal** and select the fixed assets journal."
+
+msgid "Apăsați **Adăugă o linie**, bifați facturile sau notele de investiție și apăsați **Selectează**."
+msgstr "Click **Add a line**, select the investment bills or entries and click **Select**."
+
+msgid "Apăsați **Pune în funcțiune**."
+msgstr "Click **Commission**."
+
+msgid "![Asistentul de punere în funcțiune cu două facturi din contul 231](images/mfx_10_punere_in_functiune.png)"
+msgstr "![The commissioning wizard with two bills from account 231](images/mfx_10_punere_in_functiune.png)"
+
+msgid "Asistentul de punere în funcțiune cu două facturi din contul 231"
+msgstr "The commissioning wizard with two bills from account 231"
+
+msgid "**Atenție:** nota contabilă se postează direct. În exemplu: 213100 debit 35.000 lei, 231000 credit 35.000 lei."
+msgstr "**Warning:** the journal entry is posted directly. In the example: 213100 debit 35,000 lei, 231000 credit 35,000 lei."
+
+msgid "Mijlocul fix apare în ciornă. Selectați modelul de amortizare românesc, verificați durata și jurnalul, apoi confirmați-l."
+msgstr "The fixed asset appears in draft. Select the Romanian depreciation model, check the duration and the journal, then confirm it."
+
+msgid "5. Lucrați cu grila, transferul și inventarul"
+msgstr "5\\. Work with the grid, the transfer and the inventory"
+
+msgid "Toate se găsesc în **Contabilitate → Contabilitate → Active și pasive**."
+msgstr "You find all of them in **Accounting → Accounting → Assets & Liabilities**."
+
+msgid "**Grila mijloacelor fixe**: completați rapid mai multe active în ciornă și vedeți situația celor în funcțiune."
+msgstr "**Fixed Assets Grid**: quickly fill in several draft assets and see the status of the assets in use."
+
+msgid "**Transferuri mijloace fixe**: mutați un bun în altă locație sau la alt responsabil. Puteți porni și din pagina **Informații RO**, cu butonul **Transfer**. Valoarea și amortizarea nu se schimbă."
+msgstr "**Fixed Asset Transfers**: move an asset to another location or to another custodian. You can also start from the **RO Information** tab, with the **Transfer** button. The value and the depreciation do not change."
+
+msgid "**Liste de inventariere mijloace fixe**: liste pe locații, pentru verificarea fizică."
+msgstr "**Fixed Asset Inventory Lists**: lists by location, for the physical check."
+
+msgid "Verificați la transfer **Responsabilul** nou, deoarece un câmp gol șterge responsabilul de pe activ."
+msgstr "In the transfer, check the new custodian in **To Custodian**, because an empty field deletes the custodian from the asset."
+
+msgid "6. Închideți luna mijloacelor fixe"
+msgstr "6\\. Close the month for fixed assets"
+
+msgid "Deschideți **Închiderea lunii — mijloace fixe** și apăsați **Nou(ă)**."
+msgstr "Open **Fixed Assets Month Closing** and click **New**."
+
+msgid "Apăsați **Verifică** și rezolvați problemele din pagina **Verificări**."
+msgstr "Click **Check** and solve the problems on the **Checks** tab."
+
+msgid "Verificați **Diferență de reconciliere** dintre registru și balanță."
+msgstr "Check the **Reconciliation Difference** between the register and the trial balance."
+
+msgid "Apăsați **Postează amortizarea și închide**."
+msgstr "Click **Post Depreciation and Close**."
+
+msgid "![Închiderea lunii verificată, cu diferență de reconciliere zero](images/mfx_12_inchidere_luna.png)"
+msgstr "![The checked month closing, with a reconciliation difference of zero](images/mfx_12_inchidere_luna.png)"
+
+msgid "Închiderea lunii verificată, cu diferență de reconciliere zero"
+msgstr "The checked month closing, with a reconciliation difference of zero"
+
+msgid "**Atenție:** butonul **Postează amortizarea și închide** postează notele direct. Verificați luna înainte. Managerul contabil poate apoi bloca perioada."
+msgstr "**Warning:** the **Post Depreciation and Close** button posts the entries directly. Check the month first. The accounting manager can then lock the period."
+
+msgid "7. Verificați registrul imobilizărilor"
+msgstr "7\\. Check the fixed assets register"
+
+msgid "Deschideți **Contabilitate → Raportare → Rapoarte de extras → Registrul imobilizărilor (RO)**."
+msgstr "Open **Accounting → Reporting → Statement Reports → Fixed Assets Register (RO)**."
+
+msgid "Alegeți data de referință, în butonul **La data de**."
+msgstr "Select the reference date with the **At the date of** button."
+
+msgid "Desfaceți grupurile pe conturi."
+msgstr "Expand the groups by account."
+
+msgid "Apăsați **Tipăriți** pentru PDF sau XLSX."
+msgstr "Click **Print** for PDF or XLSX."
+
+msgid "![Registrul imobilizărilor la 31.12.2026, grupat pe conturi](images/mfx_11_registru.png)"
+msgstr "![The fixed assets register on 12/31/2026, grouped by account](images/mfx_11_registru.png)"
+
+msgid "Registrul imobilizărilor la 31.12.2026, grupat pe conturi"
+msgstr "The fixed assets register on 12/31/2026, grouped by account"
+
+msgid "Registrul arată numai mijloacele fixe confirmate. Pentru fiecare bun vedeți numărul de inventar, documentul, valorile, durata, amortizarea, valoarea netă, locația și data ieșirii."
+msgstr "The register shows only the confirmed fixed assets. For each asset, you see the inventory number, the document, the values, the duration, the depreciation, the net value, the location and the exit date."
+
+msgid "8. Tipăriți documentele"
+msgstr "8\\. Print the documents"
+
+msgid "Deschideți mijlocul fix, apăsați pictograma cu trei puncte și deschideți **Tipăriți**."
+msgstr "Open the fixed asset, click the three-dot icon and open **Print**."
+
+msgid "Documentele sunt: **Decizie de casare**, **Fișa mijlocului fix (14-2-2)**, **PV de recepție (14-2-5)**, **PV de scoatere din funcțiune (14-2-3/aA)** și **Registrul numerelor de inventar (14-2-1)**."
+msgstr "The documents are: **Disposal Decision**, **Fixed Asset Card (14-2-2)**, **Reception Report (14-2-5)**, **Retirement Report (14-2-3/aA)** and **Inventory Numbers Register (14-2-1)**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Preluați registrul din alt program."
+msgstr "You import the register from another program."
+
+msgid "Folosiți **Contabilitate → Configurare → Active și venituri → Import din SAGA**, cu ajutorul consultantului."
+msgstr "Use **Accounting → Configuration → Assets and Revenues → Import from SAGA**, with the help of the consultant."
+
+msgid "Bunul casat are o subvenție nerecunoscută."
+msgstr "The disposed asset has a grant that is not recognized."
+
+msgid "Cereți contabilului să treacă pe venituri suma rămasă pe 475."
+msgstr "Ask the accountant to move the amount that remains on 475 to income."
+
+msgid "Ați casat un bun din greșeală."
+msgstr "You disposed of an asset by mistake."
+
+msgid "Nu modificați singur notele. Cereți contabilului corecția."
+msgstr "Do not change the entries yourself. Ask the accountant for the correction."
+
+msgid "Cumpărătorul primește factura înainte de predare."
+msgstr "The buyer receives the invoice before the handover."
+
+msgid "Stabiliți cu contabilul momentul cedării."
+msgstr "Decide with the accountant on the moment of the disposal."
+
+msgid "**Proces:** CB028"
+msgstr "**Process:** CB028"
+

@@ -1,0 +1,163 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Definire centre de lucru"
+msgstr "Define work centers"
+
+msgid "Centrul de lucru este locul unde se execută comenzile de lucru. Odoo îl folosește pentru costuri, programare, capacitate și eficiență. Operațiile din lista de materiale au nevoie de un centru de lucru."
+msgstr "A work center is the place where work orders are performed. Odoo uses it for costs, scheduling, capacity and efficiency. The operations in a bill of materials need a work center."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Deschideți **Producție → Configurare → Setări**, bifați **Comenzi de lucru** și salvați."
+msgstr "Open **Manufacturing → Configuration → Settings**, select **Work Orders** and save."
+
+msgid "Pentru pagina **Echipament**, aplicația **Întreținere** este instalată și integrată cu Producția."
+msgstr "For the **Equipment** tab, the **Maintenance** app is installed and integrated with Manufacturing."
+
+msgid "1. Deschideți centrele de lucru"
+msgstr "1\\. Open the work centers"
+
+msgid "Deschideți **Producție → Configurare → Centre de lucru**."
+msgstr "Open **Manufacturing → Configuration → Work Centers**."
+
+msgid "2. Creați un centru de lucru"
+msgstr "2\\. Create a work center"
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista centrelor de lucru, cu butonul Nou(ă)](images/cdl_01_lista.png)"
+msgstr "![List of work centers, with the New button](images/cdl_01_lista.png)"
+
+msgid "Lista centrelor de lucru, cu butonul Nou(ă)"
+msgstr "List of work centers, with the New button"
+
+msgid "3. Completați numele și codul"
+msgstr "3\\. Fill in the name and the code"
+
+msgid "Completați **Nume centru lucru** și **Cod**."
+msgstr "Fill in **Work Center Name** and **Code**."
+
+msgid "Verificați **Program de lucru**, adică orele în care centrul poate lucra."
+msgstr "Check the **Working Hours**, which are the hours when the center can work."
+
+msgid "![Formularul centrului de lucru cu nume, cod și program de lucru](images/cdl_02_nume_cod.png)"
+msgstr "![Work center form with name, code and working hours](images/cdl_02_nume_cod.png)"
+
+msgid "Formularul centrului de lucru cu nume, cod și program de lucru"
+msgstr "Work center form with name, code and working hours"
+
+msgid "Opțional, completați **Etichetă** pentru grupare. La **Centre de lucru alternative**, alegeți unde se poate muta lucrul dacă centrul nu este disponibil."
+msgstr "Optionally, fill in **Tag** for grouping. In **Alternative Workcenters**, select where the work can move if the center is not available."
+
+msgid "4. Setați eficiența, timpii și costul"
+msgstr "4\\. Set the efficiency, the times and the cost"
+
+msgid "În pagina **Informații generale**, completați:"
+msgstr "On the **General Information** tab, fill in:"
+
+msgid "**Eficiența timpului**: procentul care modifică durata operațiilor;"
+msgstr "**Time Efficiency**: the percentage that changes the duration of operations;"
+
+msgid "**Țintă EGE**: ținta de utilizare; de exemplu, 7 ore din 8 înseamnă 87,5%;"
+msgstr "**OEE Target**: the utilization target; for example, 7 hours out of 8 means 87.5%;"
+
+msgid "**Timp de pregătire** și **Timp de curățare**;"
+msgstr "**Setup Time** and **Cleanup Time**;"
+
+msgid "**Cost pe ora**: costul centrului și, dacă este cazul, costul **pe angajat**."
+msgstr "**Cost per hour**: the cost of the center and, if needed, the cost **per employee**."
+
+msgid "![Eficiența, ținta EGE, timpii și costul pe oră](images/cdl_03_capacitate_cost.png)"
+msgstr "![Efficiency, OEE target, times and cost per hour](images/cdl_03_capacitate_cost.png)"
+
+msgid "Eficiența, ținta EGE, timpii și costul pe oră"
+msgstr "Efficiency, OEE target, times and cost per hour"
+
+msgid "La **Angajați permiși**, alegeți cine poate lucra aici. Dacă lăsați câmpul gol, pot lucra toți. Costul unui angajat se completează pe fișa angajatului, la **Cost orar**."
+msgstr "In **Allowed Employees**, select who can work here. If you leave the field empty, everyone can work here. Fill in the cost of an employee on the employee form, in **Hourly Cost**."
+
+msgid "5. Setați capacitățile pe produs"
+msgstr "5\\. Set the capacities per product"
+
+msgid "Deschideți pagina **Capacități produs** și apăsați **Adăugă o linie**."
+msgstr "Open the **Product Capacities** tab and click **Add a line**."
+
+msgid "Selectați **Produs** și completați **Capacitate**: câte unități se lucrează simultan."
+msgstr "Select the **Product** and fill in **Capacity**: how many units are processed at the same time."
+
+msgid "Completați și **Timp de pregătire** și **Timp de curățare**. Pentru acel produs, Odoo folosește timpii de pe linie, nu pe cei ai centrului."
+msgstr "Also fill in **Setup Time** and **Cleanup Time**. For that product, Odoo uses the times on the line, not those of the center."
+
+msgid "![Pagina Capacități produs cu o linie pentru produsul fabricat](images/cdl_04_capacitati.png)"
+msgstr "![Product Capacities tab with a line for the manufactured product](images/cdl_04_capacitati.png)"
+
+msgid "Pagina Capacități produs cu o linie pentru produsul fabricat"
+msgstr "Product Capacities tab with a line for the manufactured product"
+
+msgid "6. Atribuiți echipamentele"
+msgstr "6\\. Assign the equipment"
+
+msgid "Deschideți pagina **Echipament** și apăsați **Adăugă o linie**."
+msgstr "Open the **Equipment** tab and click **Add a line**."
+
+msgid "Selectați echipamentele folosite de centru."
+msgstr "Select the equipment used by the center."
+
+msgid "![Pagina Echipament cu un echipament atribuit centrului](images/cdl_05_echipament.png)"
+msgstr "![Equipment tab with one piece of equipment assigned to the center](images/cdl_05_echipament.png)"
+
+msgid "Pagina Echipament cu un echipament atribuit centrului"
+msgstr "Equipment tab with one piece of equipment assigned to the center"
+
+msgid "Coloanele **Tehnician** și **Categorie echipament** vin din fișa echipamentului. **TMIE** (timpul mediu între eșecuri), **MTTR** (timpul mediu de reparare) și **Est. Următorul eșec** se calculează din istoricul de întreținere."
+msgstr "The **Technician** and **Equipment Category** columns come from the equipment form. **MTBF** (mean time between failures), **MTTR** (mean time to repair) and **Est. Next Failure** are calculated from the maintenance history."
+
+msgid "Salvați centrul de lucru."
+msgstr "Save the work center."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu vedeți pagina **Echipament**."
+msgstr "You do not see the **Equipment** tab."
+
+msgid "Funcția apare numai dacă este instalată integrarea cu întreținerea."
+msgstr "The feature appears only if the maintenance integration is installed."
+
+msgid "Un produs se lucrează mai multe bucăți odată."
+msgstr "Several pieces of a product are processed at once."
+
+msgid "Completați capacitatea pe produs; Odoo calculează durata pe cicluri."
+msgstr "Fill in the capacity per product; Odoo calculates the duration in cycles."
+
+msgid "Vreți să vedeți gradul de utilizare."
+msgstr "You want to see the utilization rate."
+
+msgid "Apăsați butoanele **EGE**, **Încărcare** sau **Performanță** de pe formular."
+msgstr "Click the **OEE**, **Load** or **Performance** buttons on the form."
+
+msgid "**Proces:** PD003"
+msgstr "**Process:** PD003"
+

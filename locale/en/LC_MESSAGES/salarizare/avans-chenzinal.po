@@ -1,0 +1,355 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Avansul chenzinal"
+msgstr "The mid-month advance"
+
+msgid "Plătiți o parte din salariu în cursul lunii. La salariul lunii, Odoo scade avansul din suma de plată."
+msgstr "Pay part of the salary during the month. At the monthly salary, Odoo subtracts the advance from the amount to pay."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți rolul de administrator în aplicația **Stat de plată**."
+msgstr "You have the administrator role in the **Payroll** app."
+
+msgid "Fiecare angajat are un contract în vigoare în luna avansului."
+msgstr "Each employee has a contract in force in the month of the advance."
+
+msgid "Data plății se stabilește în contractul individual, în contractul colectiv sau în regulamentul intern."
+msgstr "The payment date is set in the individual contract, the collective agreement or the internal regulations."
+
+msgid "Codul muncii nu fixează mărimea avansului. Stabiliți-o în aceleași documente."
+msgstr "The Labor Code does not set the size of the advance. Set it in the same documents."
+
+msgid "Aveți un jurnal de bancă sau de numerar cu cont implicit."
+msgstr "You have a bank or cash journal with a default account."
+
+msgid "În **Setări → Stat de plată**, opțiunea **Anonimizează notele contabile** este dezactivată, altfel Odoo nu reconciliază avansul automat."
+msgstr "In **Settings → Payroll**, the **Anonymize Journal Entries** option is disabled. Otherwise, Odoo does not reconcile the advance automatically."
+
+msgid "1. Configurați procentul și jurnalul"
+msgstr "1\\. Configure the percentage and the journal"
+
+msgid "Deschideți **Setări → Stat de plată → Avans de salarii**."
+msgstr "Open **Settings → Payroll → Salary Advance**."
+
+msgid "Completați procentul implicit din salariul de bază și apăsați **Salvează**."
+msgstr "Fill in the default percentage of the basic wage and click **Save**."
+
+msgid "![Setarea Avans de salarii, cu procentul de 40 la sută încadrat](images/av_01_setari_procent.png)"
+msgstr "![The Salary Advance setting, with the percentage of 40 percent framed](images/av_01_setari_procent.png)"
+
+msgid "Setarea Avans de salarii, cu procentul de 40 la sută încadrat"
+msgstr "The Salary Advance setting, with the percentage of 40 percent framed"
+
+msgid "Pentru un jurnal de bancă, completați și contul de plăți în curs:"
+msgstr "For a bank journal, also fill in the outstanding payments account:"
+
+msgid "Deschideți **Contabilitate → Configurare → Jurnale** și jurnalul de bancă."
+msgstr "Open **Accounting → Configuration → Journals** and the bank journal."
+
+msgid "Deschideți pagina **Plăți Efectuate**."
+msgstr "Open the **Outgoing Payments** tab."
+
+msgid "Pe metoda **Plată manuală**, completați **Conturi de plăți restante**, de exemplu cu contul 512103."
+msgstr "On the **Manual Payment** method, fill in **Outstanding Payments accounts**, for example with account 512103."
+
+msgid "Salvați jurnalul."
+msgstr "Save the journal."
+
+msgid "![Jurnalul de bancă, pagina Plăți Efectuate, cu contul 512103 pe metoda de plată manuală](images/av_05_jurnal_cont_plati.png)"
+msgstr "![The bank journal, Outgoing Payments tab, with account 512103 on the manual payment method](images/av_05_jurnal_cont_plati.png)"
+
+msgid "Jurnalul de bancă, pagina Plăți Efectuate, cu contul 512103 pe metoda de plată manuală"
+msgstr "The bank journal, Outgoing Payments tab, with account 512103 on the manual payment method"
+
+msgid "Păstrați **Plată manuală** prima în listă. Metoda ISO20022 cere un cont bancar validat pentru angajat."
+msgstr "Keep **Manual Payment** first in the list. The ISO20022 method requires a validated bank account for the employee."
+
+msgid "2. Pregătiți avansul"
+msgstr "2\\. Prepare the advance"
+
+msgid "Deschideți **Stat de plată → Fluturași de salariu → Avansuri de salarii**."
+msgstr "Open **Payroll → Payslips → Salary Advances**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Meniul Fluturași de salariu, cu opțiunea Avansuri de salarii încadrată](images/av_02_meniu.png)"
+msgstr "![The Payslips menu, with the Salary Advances option framed](images/av_02_meniu.png)"
+
+msgid "Meniul Fluturași de salariu, cu opțiunea Avansuri de salarii încadrată"
+msgstr "The Payslips menu, with the Salary Advances option framed"
+
+msgid "Completați **An**, **Luna**, **Data plății** și **Jurnal de plată**."
+msgstr "Fill in **Year**, **Month**, **Payment Date** and **Payment Journal**."
+
+msgid "La **Tipul sumei**, lăsați **Procent din salariul de bază** sau alegeți **Sumă fixă**."
+msgstr "In **Amount Type**, keep **Percentage of the base salary** or choose **Fixed Amount**."
+
+msgid "Apăsați **Generează salariații**."
+msgstr "Click **Generate Employees**."
+
+msgid "Ștergeți liniile angajaților care nu primesc avans și modificați, unde este nevoie, suma din coloana **Avans**."
+msgstr "Delete the lines of the employees who do not receive an advance and change, where needed, the amount in the **Advance** column."
+
+msgid "Salvați avansul."
+msgstr "Save the advance."
+
+msgid "Odoo adaugă angajații cu contract în luna aleasă, câte o linie fiecare. Dacă o sumă depășește **Net estimat**, Odoo marchează linia cu roșu și afișează o avertizare."
+msgstr "Odoo adds the employees with a contract in the chosen month, one line each. If an amount exceeds **Estimated Net**, Odoo marks the line in red and shows a warning."
+
+msgid "**Net estimat** este o aproximare: fără fluturaș calculat, Odoo nu ține cont de deducerile personale sau de sporuri."
+msgstr "**Estimated Net** is an approximation: without a calculated payslip, Odoo does not take into account the personal deductions or the bonuses."
+
+msgid "Butonul **Recalculează sumele** reface toate sumele și șterge modificările manuale."
+msgstr "The **Recompute Amounts** button rebuilds all the amounts and deletes the manual changes."
+
+msgid "![Avansul din februarie 2027: luna, data, jurnalul, procentul, butonul Generează salariații și o sumă peste netul estimat](images/av_03_lot_ciorna.png)"
+msgstr "![The February 2027 advance: the month, the date, the journal, the percentage, the Generate Employees button and an amount above the estimated net](images/av_03_lot_ciorna.png)"
+
+msgid "Avansul din februarie 2027: luna, data, jurnalul, procentul, butonul Generează salariații și o sumă peste netul estimat"
+msgstr "The February 2027 advance: the month, the date, the journal, the percentage, the Generate Employees button and an amount above the estimated net"
+
+msgid "Ștergeți și liniile angajaților cu contract suspendat toată luna. Dacă angajatul are popriri, limitați avansul la suma care rămâne după reținere. Odoo scade întâi popririle, apoi avansul."
+msgstr "Also delete the lines of the employees whose contract is suspended for the whole month. If the employee has garnishments, limit the advance to the amount that remains after the withholding. Odoo subtracts the garnishments first, then the advance."
+
+msgid "Nu folosiți avansul pentru prime sau stimulente. La acestea, impozitul se reține la fiecare plată."
+msgstr "Do not use the advance for premiums or incentives. For these, the income tax is withheld at each payment."
+
+msgid "3. Confirmați plata"
+msgstr "3\\. Confirm the payment"
+
+msgid "Apăsați **Confirmă plata**."
+msgstr "Click **Confirm Payment**."
+
+msgid "![Butonul Confirmă plata încadrat](images/av_06_confirma.png)"
+msgstr "![The Confirm Payment button framed](images/av_06_confirma.png)"
+
+msgid "Butonul Confirmă plata încadrat"
+msgstr "The Confirm Payment button framed"
+
+msgid "La un jurnal de bancă, Odoo creează câte o plată pentru fiecare angajat. La un jurnal de numerar, Odoo creează direct o notă contabilă. Starea devine **Plătit**."
+msgstr "For a bank journal, Odoo creates one payment for each employee. For a cash journal, Odoo creates a journal entry directly. The state becomes **Paid**."
+
+msgid "**Atenție:** **Confirmă plata** înregistrează plata în Odoo, dar nu trimite banii la bancă. Modulul nu generează fișier bancar pentru avans."
+msgstr "**Warning:** **Confirm Payment** records the payment in Odoo, but does not send the money to the bank. The module does not generate a bank file for the advance."
+
+msgid "Dacă lipsește contul de plăți în curs, Odoo afișează mesajul de mai jos și avansul rămâne în ciornă. Completați contul la pasul 1."
+msgstr "If the outstanding payments account is missing, Odoo shows the message below and the advance stays in draft. Fill in the account at step 1."
+
+msgid "![Eroarea: setați contul de plăți în curs pe metoda de plată de ieșire a jurnalului Bancă](images/av_04_eroare_cont_plati.png)"
+msgstr "![The error: set the outstanding payments account on the outgoing payment method of the Bank journal](images/av_04_eroare_cont_plati.png)"
+
+msgid "Eroarea: setați contul de plăți în curs pe metoda de plată de ieșire a jurnalului Bancă"
+msgstr "The error: set the outstanding payments account on the outgoing payment method of the Bank journal"
+
+msgid "Verificați starea **Plătit**."
+msgstr "Check the **Paid** state."
+
+msgid "Apăsați **Plăți / Notă** pentru a vedea plățile."
+msgstr "Click **Payments / Entry** to see the payments."
+
+msgid "![Avansul plătit, cu starea, butonul Plăți / Notă, Tipărește statul și Exportă XLSX încadrate](images/av_07_lot_platit.png)"
+msgstr "![The paid advance, with the state and the Payments / Entry, Print Statement and Export XLSX buttons framed](images/av_07_lot_platit.png)"
+
+msgid "Avansul plătit, cu starea, butonul Plăți / Notă, Tipărește statul și Exportă XLSX încadrate"
+msgstr "The paid advance, with the state and the Payments / Entry, Print Statement and Export XLSX buttons framed"
+
+msgid "La plata prin bancă, Odoo debitează contul 425 și creditează contul de plăți în curs. La numerar, creditează contul de casă. Fiecare linie are angajatul ca partener."
+msgstr "For payment by bank, Odoo debits account 425 and credits the outstanding payments account. For cash, it credits the cash account. Each line has the employee as partner."
+
+msgid "![Nota plății unui avans: contul 512103 la credit și contul 425 la debit, pe angajat](images/av_08_nota_plata.png)"
+msgstr "![The payment entry of an advance: account 512103 on credit and account 425 on debit, per employee](images/av_08_nota_plata.png)"
+
+msgid "Nota plății unui avans: contul 512103 la credit și contul 425 la debit, pe angajat"
+msgstr "The payment entry of an advance: account 512103 on credit and account 425 on debit, per employee"
+
+msgid "La importul extrasului, reconciliați linia de extras cu plata. Nu o înregistrați separat, pentru că banca s-ar credita de două ori."
+msgstr "When you import the bank statement, reconcile the statement line with the payment. Do not record it separately, because the bank would be credited twice."
+
+msgid "4. Tipăriți statul de avansuri"
+msgstr "4\\. Print the advance statement"
+
+msgid "Apăsați **Tipărește statul** pentru un PDF cu loc de semnătură."
+msgstr "Click **Print Statement** for a PDF with room for signature."
+
+msgid "Apăsați **Exportă XLSX** pentru foaia de calcul."
+msgstr "Click **Export XLSX** for the spreadsheet."
+
+msgid "La plata în numerar, cereți semnătura fiecărui angajat pe stat și păstrați documentul."
+msgstr "For cash payment, ask for the signature of each employee on the statement and keep the document."
+
+msgid "![Statul de avansuri cu salariu de bază, avans, total și coloana de semnătură](images/av_09_stat_avansuri.png)"
+msgstr "![The advance statement with basic wage, advance, total and the signature column](images/av_09_stat_avansuri.png)"
+
+msgid "Statul de avansuri cu salariu de bază, avans, total și coloana de semnătură"
+msgstr "The advance statement with basic wage, advance, total and the signature column"
+
+msgid "5. Calculați salariul lunii"
+msgstr "5\\. Calculate the salary of the month"
+
+msgid "Calculați fluturașii ca de obicei. Pe fluturaș apare linia **Lichidare avans**, cu minus, după salariul net."
+msgstr "Calculate the payslips as usual. The payslip shows the **Salary Advance Settlement** line, with a minus, after the net salary."
+
+msgid "Verificați avertizările de pe fluturaș."
+msgstr "Check the warnings on the payslip."
+
+msgid "Verificați linia **Lichidare avans**."
+msgstr "Check the **Salary Advance Settlement** line."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "Avansul nu schimbă brutul, contribuțiile, impozitul sau netul. Schimbă doar suma rămasă de plată."
+msgstr "The advance does not change the gross salary, the contributions, the income tax or the net salary. It changes only the amount left to pay."
+
+msgid "![Fluturașul cu avertizarea de avans peste net, linia Lichidare avans și butonul Validează](images/av_10_fluturas_lichidare.png)"
+msgstr "![The payslip with the warning of an advance above the net, the Salary Advance Settlement line and the Validate button](images/av_10_fluturas_lichidare.png)"
+
+msgid "Fluturașul cu avertizarea de avans peste net, linia Lichidare avans și butonul Validează"
+msgstr "The payslip with the warning of an advance above the net, the Salary Advance Settlement line and the Validate button"
+
+msgid "Fluturașul tipărit arată **Rest de plată**, iar suma de plătit în cont este restul, nu netul."
+msgstr "The printed payslip shows **Left to Pay**, and the amount to pay into the account is this balance, not the net salary."
+
+msgid "![Fluturașul tipărit: Salariu net, Lichidare avans, Rest de plată și suma de plătit](images/av_11_fluturas_rest_de_plata.png)"
+msgstr "![The printed payslip: Net Salary, Salary Advance Settlement, Left to Pay and the amount to pay](images/av_11_fluturas_rest_de_plata.png)"
+
+msgid "Fluturașul tipărit: Salariu net, Lichidare avans, Rest de plată și suma de plătit"
+msgstr "The printed payslip: Net Salary, Salary Advance Settlement, Left to Pay and the amount to pay"
+
+msgid "Postați nota contabilă a fluturașului."
+msgstr "Post the journal entry of the payslip."
+
+msgid "La validarea fluturașului, Odoo pregătește nota de lichidare: debit 421, credit 425. După postarea notei, Odoo reconciliază automat contul 425."
+msgstr "When you validate the payslip, Odoo prepares the settlement entry: debit 421, credit 425. After you post the entry, Odoo reconciles account 425 automatically."
+
+msgid "![Nota fluturașului, cu liniile de lichidare pe conturile 425 și 421 încadrate](images/av_12_nota_lichidare.png)"
+msgstr "![The entry of the payslip, with the settlement lines on accounts 425 and 421 framed](images/av_12_nota_lichidare.png)"
+
+msgid "Nota fluturașului, cu liniile de lichidare pe conturile 425 și 421 încadrate"
+msgstr "The entry of the payslip, with the settlement lines on accounts 425 and 421 framed"
+
+msgid "6. Verificați ce a rămas"
+msgstr "6\\. Check what remains"
+
+msgid "Redeschideți avansul din **Avansuri de salarii**."
+msgstr "Open the advance again from **Salary Advances**."
+
+msgid "Verificați coloanele **Sumă lichidată**, **Rest pe 425** și **Starea lichidării**."
+msgstr "Check the **Settled Amount**, **Left on 425** and **Settlement State** columns."
+
+msgid "![Avansul după salariu: un angajat Lichidat și unul Parțial lichidat, cu rest pe 425](images/av_13_lot_lichidat.png)"
+msgstr "![The advance after the salary: one employee settled and one partially settled, with a balance on 425](images/av_13_lot_lichidat.png)"
+
+msgid "Avansul după salariu: un angajat Lichidat și unul Parțial lichidat, cu rest pe 425"
+msgstr "The advance after the salary: one employee settled and one partially settled, with a balance on 425"
+
+msgid "Dacă avansul depășește netul, Odoo scade doar netul, iar restul de plată este zero. Diferența rămâne pe contul 425. Odoo nu o reține automat în luna următoare. Reținerile dintr-o lună, inclusiv popririle, nu pot depăși împreună jumătate din salariul net. Stabiliți recuperarea cu contabilul și juristul."
+msgstr "If the advance exceeds the net salary, Odoo subtracts only the net salary, and the balance to pay is zero. The difference stays on account 425. Odoo does not withhold it automatically in the following month. The withholdings of one month, including garnishments, cannot together exceed half of the net salary. Set the recovery with the accountant and the lawyer."
+
+msgid "Anulați un avans"
+msgstr "Cancel an advance"
+
+msgid "Anulați avansul doar dacă banii nu au ajuns la angajat."
+msgstr "Cancel the advance only if the money has not reached the employee."
+
+msgid "Deschideți avansul și apăsați **Anulează**. Confirmați."
+msgstr "Open the advance and click **Cancel**. Confirm."
+
+msgid "Odoo anulează plățile sau nota de numerar. Coloana **Rest pe 425** a unui avans anulat arată în continuare suma. Verificați soldul real în fișa contului 425."
+msgstr "Odoo cancels the payments or the cash entry. The **Left on 425** column of a cancelled advance still shows the amount. Check the real balance in the ledger of account 425."
+
+msgid "Dacă un fluturaș validat a lichidat avansul, urmați pașii în ordine:"
+msgstr "If a validated payslip has settled the advance, follow the steps in order:"
+
+msgid "Pe fluturaș, apăsați **Anulează**."
+msgstr "On the payslip, click **Cancel**."
+
+msgid "Apoi apăsați **Setează ca ciornă**, pe formularul fluturașului."
+msgstr "Then click **Set to Draft**, on the payslip form."
+
+msgid "Recalculați sau ștergeți fluturașul în ciornă, apoi anulați avansul."
+msgstr "Recalculate or delete the draft payslip, then cancel the advance."
+
+msgid "Nu folosiți **Setează ca ciornă** din lista de fluturași: Odoo blochează acțiunea la fluturașii cu avans."
+msgstr "Do not use **Set to Draft** from the list of payslips: Odoo blocks the action for payslips with an advance."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație sau mesaj"
+msgstr "Situation or message"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Adăugați cel puțin un salariat în avans.”"
+msgstr "\"Add at least one employee to the advance.\""
+
+msgid "Apăsați **Generează salariații** sau adăugați o linie."
+msgstr "Click **Generate Employees** or add a line."
+
+msgid "„Fiecare linie trebuie să aibă o sumă mai mare decât 0”"
+msgstr "\"Every line must have an amount greater than 0\""
+
+msgid "Completați suma sau ștergeți linia."
+msgstr "Fill in the amount or delete the line."
+
+msgid "„Un avans plătit nu se poate șterge: anulați-l mai întâi.”"
+msgstr "\"A paid advance cannot be deleted: cancel it first.\""
+
+msgid "Anulați avansul, apoi ștergeți-l."
+msgstr "Cancel the advance, then delete it."
+
+msgid "„Avansul … este deja lichidat pe un fluturaș validat”"
+msgstr "\"The advance … is already settled on a validated payslip\""
+
+msgid "Anulați fluturașul, apoi avansul."
+msgstr "Cancel the payslip, then the advance."
+
+msgid "„Fluturașii în ciornă deduc deja avansul”"
+msgstr "\"Draft payslips already deduct the advance\""
+
+msgid "Recalculați sau ștergeți fluturașii în ciornă, apoi anulați avansul."
+msgstr "Recalculate or delete the draft payslips, then cancel the advance."
+
+msgid "„… este deja reconciliată cu un extras de cont”"
+msgstr "\"… is already reconciled with a bank statement\""
+
+msgid "Desfaceți reconcilierea bancară, apoi anulați."
+msgstr "Undo the bank reconciliation, then cancel."
+
+msgid "„… nu are contact de muncă”"
+msgstr "\"… has no work contact\""
+
+msgid "Completați contactul de muncă al angajatului."
+msgstr "Fill in the work contact of the employee."
+
+msgid "Fluturașul a fost validat înaintea avansului."
+msgstr "The payslip was validated before the advance."
+
+msgid "Anulați fluturașul, puneți-l în ciornă și recalculați-l."
+msgstr "Cancel the payslip, set it to draft and recalculate it."
+
+msgid "Al doilea fluturaș al aceleiași luni."
+msgstr "The second payslip of the same month."
+
+msgid "Odoo nu scade din nou avansul deja lichidat."
+msgstr "Odoo does not subtract again an advance that is already settled."
+

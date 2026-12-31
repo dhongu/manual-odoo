@@ -1,0 +1,241 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Costul pe factură și raportul de profit"
+msgstr "Cost on the invoice and the profit report"
+
+msgid "După vânzare, vedeți costul pe fiecare linie de factură și profitul pe produs, client sau agent."
+msgstr "After the sale, see the cost on each invoice line and the profit by product, customer or salesperson."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Pentru coloana **Preț cost**, aveți nevoie de dreptul de a vedea costul."
+msgstr "For the **Cost Price** column, you need the right to see the cost."
+
+msgid "Pentru raport și recalculare, aveți nevoie de rolul **Administrator** pe Vânzări."
+msgstr "For the report and the recalculation, you need the **Administrator** role on Sales."
+
+msgid "1. Verificați costul pe factură"
+msgstr "1\\. Check the cost on the invoice"
+
+msgid "Deschideți factura clientului și citiți coloana **Preț cost**, lângă **Preț**."
+msgstr "Open the customer invoice and read the **Cost Price** column, next to **Price**."
+
+msgid "![Factură client cu coloana Preț cost pe linia produsului](../images/mrj_03_factura_pret_cost.png)"
+msgstr "![Customer invoice with the Cost Price column on the product line](../images/mrj_03_factura_pret_cost.png)"
+
+msgid "Factură client cu coloana Preț cost pe linia produsului"
+msgstr "Customer invoice with the Cost Price column on the product line"
+
+msgid "Odoo completează costul singur, după documente:"
+msgstr "Odoo fills in the cost on its own, according to the documents:"
+
+msgid "Factură"
+msgstr "Invoice"
+
+msgid "De unde vine costul"
+msgstr "Where the cost comes from"
+
+msgid "Cu livrare"
+msgstr "With delivery"
+
+msgid "din livrare, pentru marfa ieșită din stoc"
+msgstr "from the delivery, for the goods that left the stock"
+
+msgid "Cu kit"
+msgstr "With a kit"
+
+msgid "din componentele livrate"
+msgstr "from the delivered components"
+
+msgid "Fără comandă sau fără livrare"
+msgstr "Without an order or without a delivery"
+
+msgid "din **Cost** de pe produs"
+msgstr "from the **Cost** on the product"
+
+msgid "Notă de credit cu retur"
+msgstr "Credit note with return"
+
+msgid "din returul mărfii"
+msgstr "from the return of the goods"
+
+msgid "Stornare la același preț, fără retur"
+msgstr "Reversal at the same price, without return"
+
+msgid "costul liniei din factură, deci profit total 0"
+msgstr "the cost of the invoice line, so the total profit is 0"
+
+msgid "Reducere de preț, fără retur"
+msgstr "Price reduction, without return"
+
+msgid "cost 0"
+msgstr "cost 0"
+
+msgid "Pe facturile în valută, **Preț cost** este în moneda companiei."
+msgstr "On invoices in foreign currency, the **Cost Price** is in the company currency."
+
+msgid "În modul **Blochează vânzarea**, Odoo poate refuza o factură în ciornă cu preț sub cost. Mesajul este „Nu puteți vinde sub prețul de achiziție.”."
+msgstr "In the **Block the sale** mode, Odoo can refuse a draft invoice with a price below cost. The message is “You can not sell below the purchase price.”."
+
+msgid "Verificarea apare dacă prețul facturii diferă de prețul comenzii, sau dacă factura nu are comandă. Ea compară prețul înainte de discount. Utilizatorii cu dreptul **Vânzare sub prețul de achiziție** trec."
+msgstr "The check appears if the invoice price differs from the order price, or if the invoice has no order. It compares the price before discount. Users with the **Sell below the purchase price** right pass."
+
+msgid "2. Analizați profitul"
+msgstr "2\\. Analyze the profit"
+
+msgid "Deschideți **Vânzări → Raportare → Raport analiză profit**."
+msgstr "Open **Sales → Reporting → Sale Margin Report**."
+
+msgid "Raportul se deschide pe luna trecută, cu filtrul **Produse stocabile** și gruparea **Produs**. El cuprinde facturile client, notele de credit și chitanțele postate."
+msgstr "The report opens on the last month, with the **Storable Products** filter and the **Product** grouping. It includes the posted customer invoices, credit notes and receipts."
+
+msgid "![Raport analiză profit: valoare vânzare, cost, profit, adaos și marjă pe produs](../images/mrj_04_raport_profit.png)"
+msgstr "![Sale Margin Report: sale amount, cost, profit, markup and margin by product](../images/mrj_04_raport_profit.png)"
+
+msgid "Raport analiză profit: valoare vânzare, cost, profit, adaos și marjă pe produs"
+msgstr "Sale Margin Report: sale amount, cost, profit, markup and margin by product"
+
+msgid "Coloană"
+msgstr "Column"
+
+msgid "Ce arată"
+msgstr "What it shows"
+
+msgid "**Valoare vânzare**"
+msgstr "**Sale Amount**"
+
+msgid "vânzarea fără TVA"
+msgstr "the sale without VAT"
+
+msgid "**Valoare cost**"
+msgstr "**Stock Amount**"
+
+msgid "costul mărfii"
+msgstr "the cost of the goods"
+
+msgid "**Valoare profit**"
+msgstr "**Profit Amount**"
+
+msgid "vânzare minus cost"
+msgstr "sale minus cost"
+
+msgid "**Adaos (%)**"
+msgstr "**Markup**"
+
+msgid "profit raportat la cost"
+msgstr "profit relative to cost"
+
+msgid "**Marjă profit (%)**"
+msgstr "**Profit Margin**"
+
+msgid "profit raportat la vânzare"
+msgstr "profit relative to the sale"
+
+msgid "Pe totaluri, Odoo calculează adaosul și marja din sume. Nu face media rândurilor."
+msgstr "On totals, Odoo calculates the markup and the margin from the amounts. It does not average the rows."
+
+msgid "Pentru servicii și produse fără stoc, scoateți filtrul **Produse stocabile**."
+msgstr "For services and products without stock, remove the **Storable Products** filter."
+
+msgid "Grupați după agent, client, categorie, factură, jurnal sau dată."
+msgstr "Group by salesperson, customer, category, invoice, journal or date."
+
+msgid "Exportați tabelul din butonul de descărcare."
+msgstr "Export the table with the download button."
+
+msgid "Raportul este o analiză de gestiune, nu rezultatul contabil."
+msgstr "The report is a management analysis, not the accounting result."
+
+msgid "3. Recalculați costul"
+msgstr "3\\. Recalculate the cost"
+
+msgid "Recalculați dacă livrarea s-a validat după factură sau ați corectat costul produsului."
+msgstr "Recalculate if the delivery was validated after the invoice or if you corrected the product cost."
+
+msgid "Treceți raportul pe listă."
+msgstr "Switch the report to the list view."
+
+msgid "Scoateți gruparea **Produs** și selectați liniile."
+msgstr "Remove the **Product** grouping and select the lines."
+
+msgid "Apăsați **Acțiuni → Actualizare preț achiziție**."
+msgstr "Click **Actions → Update Purchase Price**."
+
+msgid "![Raportul de profit pe listă, cu acțiunea Actualizare preț achiziție](../images/mrj_13_raport_actiuni.png)"
+msgstr "![The profit report as a list, with the Update Purchase Price action](../images/mrj_13_raport_actiuni.png)"
+
+msgid "Raportul de profit pe listă, cu acțiunea Actualizare preț achiziție"
+msgstr "The profit report as a list, with the Update Purchase Price action"
+
+msgid "Lăsați bifat **Preț din livrare** și apăsați **Aplică**."
+msgstr "Leave **Price from delivery** selected and click **Apply**."
+
+msgid "![Asistentul Actualizare preț achiziție cu bifele Pentru toate liniile și Preț din livrare](../images/mrj_05_actualizare_pret_achizitie.png)"
+msgstr "![The Update Purchase Price wizard with the For all lines and Price from delivery checkboxes](../images/mrj_05_actualizare_pret_achizitie.png)"
+
+msgid "Asistentul Actualizare preț achiziție cu bifele Pentru toate liniile și Preț din livrare"
+msgstr "The Update Purchase Price wizard with the For all lines and Price from delivery checkboxes"
+
+msgid "**Atenție:** recalcularea schimbă profitul deja raportat. Notele contabile nu se modifică. Pentru perioade închise, cereți acordul conducerii."
+msgstr "**Warning:** the recalculation changes the profit already reported. The journal entries do not change. For closed periods, ask for the approval of management."
+
+msgid "**Atenție:** **Pentru toate liniile** recalculează întreg istoricul, nu doar selecția."
+msgstr "**Warning:** **For all lines** recalculates the whole history, not only the selection."
+
+msgid "Fără **Preț din livrare**, Odoo ia costul curent al produsului pe facturi. Acest cost poate diferi de cel al mărfii livrate atunci. Folosiți varianta bifată."
+msgstr "Without **Price from delivery**, Odoo takes the current product cost on the invoices. This cost can differ from that of the goods delivered then. Use the selected option."
+
+msgid "Pe notele de credit, Odoo nu ia costul curent. O stornare la același preț preia costul din factură. O reducere de preț rămâne cu cost 0."
+msgstr "On credit notes, Odoo does not take the current cost. A reversal at the same price takes the cost from the invoice. A price reduction stays with cost 0."
+
+msgid "Odoo mai recalculează o dată pe zi liniile facturate în ultimele 7 zile. Această rulare nu scrie niciodată cost 0."
+msgstr "Once a day, Odoo also recalculates the lines invoiced in the last 7 days. This run never writes a cost of 0."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Cost greșit sau 0 în raport"
+msgstr "Wrong or 0 cost in the report"
+
+msgid "Validați livrarea, apoi recalculați costul."
+msgstr "Validate the delivery, then recalculate the cost."
+
+msgid "Factură fără livrare, cost corectat manual"
+msgstr "Invoice without delivery, cost corrected manually"
+
+msgid "Recalcularea zilnică și cea cu **Preț din livrare** păstrează costul. Nu debifați **Preț din livrare**."
+msgstr "The daily recalculation and the one with **Price from delivery** keep the cost. Do not clear **Price from delivery**."
+
+msgid "„În raportul de profit se pot modifica doar liniile de factură.”"
+msgstr "“Only invoice lines can be changed in the profit report.”"
+
+msgid "Rândurile bonurilor de casă sunt doar pentru citire."
+msgstr "The rows of the store receipts are read-only."
+
+msgid "Meniul **Raport analiză profit** lipsește"
+msgstr "The **Sale Margin Report** menu is missing"
+
+msgid "Cereți rolul **Administrator** pe Vânzări."
+msgstr "Ask for the **Administrator** role on Sales."
+

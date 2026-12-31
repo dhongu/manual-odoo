@@ -1,0 +1,154 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Gestionare oportunități pierdute"
+msgstr "Managing lost opportunities"
+
+msgid "Când o vânzare nu se încheie, marcați oportunitatea ca pierdută și notați motivul. Motivele vă arată de ce pierdeți vânzări."
+msgstr "When a sale does not close, mark the opportunity as lost and record the reason. The reasons show you why you lose sales."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicația **CRM** este instalată."
+msgstr "The **CRM** app is installed."
+
+msgid "Pentru a configura motivele, aveți drepturi de administrator de vânzări."
+msgstr "To configure the reasons, you need sales administrator access rights."
+
+msgid "1. Deschideți motivele de pierdere"
+msgstr "1\\. Open the lost reasons"
+
+msgid "Deschideți **CRM → Configurare → Flux de activitate → Motivele pierderii**."
+msgstr "Open **CRM → Configuration → Pipeline → Lost Reasons**."
+
+msgid "![Lista motivelor de pierdere, cu butonul Nou(ă)](images/pie_01_motive.png)"
+msgstr "![The list of lost reasons, with the New button](images/pie_01_motive.png)"
+
+msgid "Lista motivelor de pierdere, cu butonul Nou(ă)"
+msgstr "The list of lost reasons, with the New button"
+
+msgid "2. Adăugați sau modificați un motiv"
+msgstr "2\\. Add or change a reason"
+
+msgid "Apăsați **Nou(ă)** și introduceți descrierea motivului."
+msgstr "Click **New** and enter the description of the reason."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Motiv nou introdus în listă, cu butonul Salvează](images/pie_02_motiv_nou.png)"
+msgstr "![A new reason entered in the list, with the Save button](images/pie_02_motiv_nou.png)"
+
+msgid "Motiv nou introdus în listă, cu butonul Salvează"
+msgstr "A new reason entered in the list, with the Save button"
+
+msgid "Pentru un motiv existent, apăsați rândul, modificați textul și apăsați **Salvează**."
+msgstr "For an existing reason, click the row, change the text and click **Save**."
+
+msgid "3. Marcați oportunitatea ca pierdută"
+msgstr "3\\. Mark the opportunity as lost"
+
+msgid "Deschideți oportunitatea."
+msgstr "Open the opportunity."
+
+msgid "Apăsați **Pierdut(ă)**."
+msgstr "Click **Lost**."
+
+msgid "![Formularul oportunității, cu butonul Pierdut(ă)](images/pie_03_pierdut.png)"
+msgstr "![The opportunity form, with the Lost button](images/pie_03_pierdut.png)"
+
+msgid "Formularul oportunității, cu butonul Pierdut(ă)"
+msgstr "The opportunity form, with the Lost button"
+
+msgid "Selectați motivul."
+msgstr "Select the reason."
+
+msgid "Opțional, scrieți explicația la **Notă închidere**."
+msgstr "Optionally, write the explanation at **Closing Note**."
+
+msgid "Apăsați **Marchează ca pierdută**."
+msgstr "Click **Mark as Lost**."
+
+msgid "![Fereastra Marchează drept pierdut, cu motivul, nota și butonul de confirmare](images/pie_04_motiv.png)"
+msgstr "![The Mark Lost window, with the reason, the note and the confirmation button](images/pie_04_motiv.png)"
+
+msgid "Fereastra Marchează drept pierdut, cu motivul, nota și butonul de confirmare"
+msgstr "The Mark Lost window, with the reason, the note and the confirmation button"
+
+msgid "Odoo arhivează oportunitatea, pune probabilitatea la 0% și afișează banda roșie **Pierdut(ă)**."
+msgstr "Odoo archives the opportunity, sets the probability to 0% and shows the red **Lost** ribbon."
+
+msgid "4. Găsiți oportunitățile pierdute"
+msgstr "4\\. Find the lost opportunities"
+
+msgid "Deschideți **CRM → Vânzări → Oportunitățile mele**."
+msgstr "Open **CRM → Sales → My Pipeline**."
+
+msgid "Dacă vreți oportunitățile tuturor agenților, ștergeți filtrul **Oportunitățile mele** din bara de căutare."
+msgstr "If you want the opportunities of all salespersons, remove the **My Pipeline** filter from the search bar."
+
+msgid "Deschideți lista filtrelor și selectați **Pierdut(ă)**."
+msgstr "Open the list of filters and select **Lost**."
+
+msgid "![Filtrul Pierdut(ă) selectat și oportunitatea pierdută în flux](images/pie_05_filtru.png)"
+msgstr "![The Lost filter selected and the lost opportunity in the pipeline](images/pie_05_filtru.png)"
+
+msgid "Filtrul Pierdut(ă) selectat și oportunitatea pierdută în flux"
+msgstr "The Lost filter selected and the lost opportunity in the pipeline"
+
+msgid "5. Restabiliți o oportunitate pierdută"
+msgstr "5\\. Restore a lost opportunity"
+
+msgid "Deschideți oportunitatea pierdută."
+msgstr "Open the lost opportunity."
+
+msgid "Apăsați **Restabiliți**."
+msgstr "Click **Restore**."
+
+msgid "![Oportunitatea pierdută, cu butonul Restabiliți](images/pie_06_restabilire.png)"
+msgstr "![The lost opportunity, with the Restore button](images/pie_06_restabilire.png)"
+
+msgid "Oportunitatea pierdută, cu butonul Restabiliți"
+msgstr "The lost opportunity, with the Restore button"
+
+msgid "Oportunitatea revine în flux, în etapa în care era. Odoo șterge motivul pierderii și recalculează probabilitatea."
+msgstr "The opportunity returns to the pipeline, in the stage where it was. Odoo deletes the lost reason and recalculates the probability."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu găsiți motivul potrivit."
+msgstr "You cannot find the right reason."
+
+msgid "Creați motivul din lista **Motivele pierderii**, apoi marcați oportunitatea."
+msgstr "Create the reason from the **Lost Reasons** list, then mark the opportunity."
+
+msgid "Vreți să vedeți pierderile pe motive."
+msgstr "You want to see the losses by reason."
+
+msgid "Cu filtrul **Pierdut(ă)** activ, grupați după **Motivul pierderii**."
+msgstr "With the **Lost** filter active, group by **Lost Reason**."
+
+msgid "**Proces:** CR003"
+msgstr "**Process:** CR003"
+

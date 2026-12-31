@@ -1,0 +1,283 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "D390 — Declarație recapitulativă UE"
+msgstr "D390 — EU recapitulative statement"
+
+msgid "Declarația 390 (VIES) raportează la ANAF operațiunile cu parteneri din alte state membre UE. Temeiul este art. 325 din Codul fiscal."
+msgstr "Declaration 390 (VIES) reports to ANAF (the Romanian tax authority) the operations with partners from other EU member states. The legal basis is art. 325 of the Romanian Tax Code."
+
+msgid "O depun persoanele înregistrate în scopuri de TVA, normal (art. 316) sau special (art. 317), numai pentru lunile cu operațiuni. Declarația este lunară și la firmele cu TVA trimestrială."
+msgstr "It is submitted by persons registered for VAT purposes, normally (art. 316) or specially (art. 317), only for the months with operations. The declaration is monthly, also for companies with quarterly VAT."
+
+msgid "Termenul este 25 inclusiv a lunii următoare. Dacă 25 este zi nelucrătoare, termenul este prima zi lucrătoare de după."
+msgstr "The deadline is the 25th of the following month, inclusive. If the 25th is a non-working day, the deadline is the first working day after it."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Partenerii din UE au țara și codul de TVA cu prefixul țării."
+msgstr "The EU partners have the country and the VAT number with the country prefix."
+
+msgid "Verificați codurile în VIES. Odoo nu le verifică în acest flux."
+msgstr "Check the VAT numbers in VIES. Odoo does not check them in this flow."
+
+msgid "Facturile au taxele intracomunitare, de exemplu pentru livrare de bunuri, servicii sau achiziții cu taxare inversă."
+msgstr "The invoices have the intra-Community taxes, for example for the supply of goods, for services or for acquisitions with reverse charge."
+
+msgid "În **Setări → Contabilitate → Declarații ANAF România**, completați **Întocmit de** sau **Reprezentant legal**."
+msgstr "In **Settings → Accounting → Romanian ANAF Declarations**, fill in **Person responsible for declarations** or **Legal Representative**."
+
+msgid "1. Deschideți raportul"
+msgstr "1\\. Open the report"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Declarație 390**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → Declaration 390**."
+
+msgid "Selectați luna ①."
+msgstr "Select the month ①."
+
+msgid "Verificați codul operațiunii ② și suma ③."
+msgstr "Check the operation code ② and the amount ③."
+
+msgid "![Raportul D390 cu patru operațiuni pe noiembrie 2026](images/d390_01_raport.png)"
+msgstr "![The D390 report with four operations in November 2026](images/d390_01_raport.png)"
+
+msgid "Raportul D390 cu patru operațiuni pe noiembrie 2026"
+msgstr "The D390 report with four operations in November 2026"
+
+msgid "Cod"
+msgstr "Code"
+
+msgid "Operațiunea"
+msgstr "Operation"
+
+msgid "**L**"
+msgstr "**L**"
+
+msgid "livrare intracomunitară de bunuri"
+msgstr "intra-Community supply of goods"
+
+msgid "**T**"
+msgstr "**T**"
+
+msgid "livrare în operațiune triunghiulară"
+msgstr "supply in a triangular operation"
+
+msgid "**P**"
+msgstr "**P**"
+
+msgid "prestare intracomunitară de servicii"
+msgstr "intra-Community supply of services"
+
+msgid "**A**"
+msgstr "**A**"
+
+msgid "achiziție intracomunitară de bunuri"
+msgstr "intra-Community acquisition of goods"
+
+msgid "**S**"
+msgstr "**S**"
+
+msgid "achiziție intracomunitară de servicii"
+msgstr "intra-Community acquisition of services"
+
+msgid "Codul **R**, pentru livrările agricultorilor cu regim special, nu se completează din Odoo."
+msgstr "Code **R**, for supplies made by farmers under the special scheme, is not filled in from Odoo."
+
+msgid "Achizițiile (**A**, **S**) apar cu minus în raport, iar în fișier se declară pozitiv. Totalul raportului este net."
+msgstr "The acquisitions (**A**, **S**) appear with a minus sign in the report, but they are declared as positive in the file. The total of the report is net."
+
+msgid "2. Comparați cu D300"
+msgstr "2\\. Compare with D300"
+
+msgid "Comparați fiecare sumă cu rândurile din D300 și cu jurnalele de TVA."
+msgstr "Compare each amount with the rows in D300 and with the VAT journals."
+
+msgid "Sumă în exemplu"
+msgstr "Amount in the example"
+
+msgid "Rând D300"
+msgstr "D300 row"
+
+msgid "L"
+msgstr "L"
+
+msgid "5.000 lei"
+msgstr "RON 5,000"
+
+msgid "1"
+msgstr "1"
+
+msgid "P"
+msgstr "P"
+
+msgid "1.500 lei"
+msgstr "1,500 lei"
+
+msgid "3 și 3.1"
+msgstr "3 and 3.1"
+
+msgid "A"
+msgstr "A"
+
+msgid "3.000 lei"
+msgstr "3,000 lei"
+
+msgid "5 și 20"
+msgstr "5 and 20"
+
+msgid "S"
+msgstr "S"
+
+msgid "800 lei"
+msgstr "800 lei"
+
+msgid "7 și 22"
+msgstr "7 and 22"
+
+msgid "Aceste operațiuni nu intră în D394."
+msgstr "These operations are not included in D394."
+
+msgid "3. Generați fișierul"
+msgstr "3\\. Generate the file"
+
+msgid "Apăsați **D390 file XML (Soft J)** ① sau **D390 file XDP (Soft A)** ②."
+msgstr "Click **D390 file XML (Soft J)** ① or **D390 file XDP (Soft A)** ②."
+
+msgid "![Butoanele de export D390](images/d390_02_export.png)"
+msgstr "![The D390 export buttons](images/d390_02_export.png)"
+
+msgid "Butoanele de export D390"
+msgstr "The D390 export buttons"
+
+msgid "Fișierul are sumele în lei întregi. Exportul se oprește dacă lipsesc adresa sau codul de TVA al firmei. Se oprește și dacă un partener cu L, T sau P nu are cod de TVA."
+msgstr "The file has the amounts in whole lei. The export stops if the address or the VAT number of the company is missing. It also stops if a partner with L, T or P has no VAT number."
+
+msgid "Validați XML-ul în DUKIntegrator, semnați și depuneți în portalul ANAF. Odoo nu trimite declarația."
+msgstr "Validate the XML in DUKIntegrator (the ANAF validation program), sign it and submit it on the ANAF portal. Odoo does not send the declaration."
+
+msgid "4. Deschideți declarația perioadei"
+msgstr "4\\. Open the return of the period"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Închidere → Declarații fiscale**."
+msgstr "Open **Accounting → Accounting → Closing → Tax Returns**."
+
+msgid "Pe cardul **Listă Vânzări EC** al lunii, apăsați **Revizuire** ①."
+msgstr "On the **EC Sales List** card of the month, click **Review** ①."
+
+msgid "![Cardul Listă Vânzări EC pentru noiembrie 2026](images/d390_03_declaratii.png)"
+msgstr "![The EC Sales List card for November 2026](images/d390_03_declaratii.png)"
+
+msgid "Cardul Listă Vânzări EC pentru noiembrie 2026"
+msgstr "The EC Sales List card for November 2026"
+
+msgid "5. Parcurgeți verificările"
+msgstr "5\\. Go through the checks"
+
+msgid "Verificați **Operațiuni intracomunitare în perioadă** ① și **Parteneri fără cod de TVA sau țară** ②."
+msgstr "Check **Intra-Community operations in the period** ① and **Partners without VAT number or country** ②."
+
+msgid "Atașați XML-ul semnat sau recipisa la **Atașați D390 (XML semnat / recipisă ANAF)**."
+msgstr "Attach the signed XML or the receipt in **Attach D390 (Signed XML / ANAF Receipt)**."
+
+msgid "Când totul este corect, apăsați **Validează** ③."
+msgstr "When everything is correct, click **Validate** ③."
+
+msgid "![Verificările declarației D390](images/d390_04_verificari.png)"
+msgstr "![The checks of the D390 return](images/d390_04_verificari.png)"
+
+msgid "Verificările declarației D390"
+msgstr "The checks of the D390 return"
+
+msgid "6. Completați datele declarantului"
+msgstr "6\\. Fill in the declarant data"
+
+msgid "Verificați declarantul și funcția lui. Etichetele de nume sunt inversate în Odoo: în **Nume** scrieți numele de familie, iar în **Nume de familie** scrieți prenumele."
+msgstr "Check the declarant and their position. The name labels are swapped in Odoo: enter the family name in **Name** and the first name in **Surname**."
+
+msgid "Bifați **Declarație rectificativă** dacă depuneți o corectură. Rectificativa cuprinde toate operațiunile lunii, nu numai diferențele."
+msgstr "Select **Corrective declaration** if you submit a correction. The corrective declaration contains all the operations of the month, not only the differences."
+
+msgid "Apăsați **Descarcă XML (D390)** ①."
+msgstr "Click **Download XML (D390)** ①."
+
+msgid "![Fereastra cu datele declarantului](images/d390_05_declarant.png)"
+msgstr "![The window with the declarant data](images/d390_05_declarant.png)"
+
+msgid "Fereastra cu datele declarantului"
+msgstr "The window with the declarant data"
+
+msgid "După depunerea declarației, Odoo bifează singur rectificativa."
+msgstr "After the declaration is submitted, Odoo selects the corrective option automatically."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Lipsește un partener."
+msgstr "A partner is missing."
+
+msgid "Verificați țara și codul de TVA ale partenerului."
+msgstr "Check the country and the VAT number of the partner."
+
+msgid "Lipsește o operațiune."
+msgstr "An operation is missing."
+
+msgid "Verificați taxa de pe factură și poziția fiscală."
+msgstr "Check the tax on the invoice and the fiscal position."
+
+msgid "Partener din afara UE pe o taxă intracomunitară."
+msgstr "A partner from outside the EU on an intra-Community tax."
+
+msgid "Corectați țara sau taxa."
+msgstr "Correct the country or the tax."
+
+msgid "Servicii cu un partener din Irlanda de Nord (XI)."
+msgstr "Services with a partner from Northern Ireland (XI)."
+
+msgid "Nu se declară în D390. Verificați taxa cu contabilul."
+msgstr "They are not declared in D390. Check the tax with the accountant."
+
+msgid "Declarant firmă în loc de persoană."
+msgstr "The declarant is a company, not a person."
+
+msgid "Completați **Reprezentant legal** cu o persoană fizică."
+msgstr "Fill in **Legal Representative** with a natural person."
+
+msgid "Servicii scutite de TVA cu parteneri din UE."
+msgstr "VAT-exempt services with EU partners."
+
+msgid "Firmă cu TVA trimestrială care face o achiziție intracomunitară de bunuri."
+msgstr "A company with quarterly VAT that makes an intra-Community acquisition of goods."
+
+msgid "Perioada de TVA devine lunară. Depuneți declarația de mențiuni în cel mult 5 zile lucrătoare de la sfârșitul lunii. Stabiliți cu contabilul de când se aplică."
+msgstr "The VAT period becomes monthly. Submit the declaration of changes within 5 working days from the end of the month. Decide with the accountant from when it applies."
+
+msgid "Stocuri la dispoziția clientului."
+msgstr "Call-off stock."
+
+msgid "Secțiunea apare numai cu funcția de consignație instalată."
+msgstr "The section appears only if the consignment function is installed."
+
+msgid "**Proces:** CB031"
+msgstr "**Process:** CB031"
+

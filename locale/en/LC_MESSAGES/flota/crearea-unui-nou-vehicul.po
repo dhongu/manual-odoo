@@ -1,0 +1,154 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Crearea unui nou vehicul"
+msgstr "Create a new vehicle"
+
+msgid "Aplicația **Flotă** ține evidența vehiculelor, a șoferilor și a întreținerii."
+msgstr "The **Fleet** app keeps the records of vehicles, drivers and maintenance."
+
+msgid "Documentația standard Odoo: <https://www.odoo.com/documentation/20.0/ro/applications/hr/fleet/new_vehicle.html>"
+msgstr "Standard Odoo documentation: <https://www.odoo.com/documentation/20.0/ro/applications/hr/fleet/new_vehicle.html>"
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Producătorul și modelul există. Vedeți [Adăugarea unui producător](adaugarea-unui-producator.md) și [Crearea unui model](crearea-unui-model.md)."
+msgstr "The manufacturer and the model exist. See [Add a manufacturer](adaugarea-unui-producator.md) and [Create a model](crearea-unui-model.md)."
+
+msgid "Șoferul există ca persoană în contacte, sau îl creați din câmpul **Șofer**."
+msgstr "The driver exists as a person in contacts, or you create them from the **Driver** field."
+
+msgid "1. Creați vehiculul"
+msgstr "1\\. Create the vehicle"
+
+msgid "Deschideți **Flotă**. Se deschide lista **Vehicule**."
+msgstr "Open **Fleet**. The **Vehicles** list opens."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista de vehicule pe etape, cu butonul Nou(ă)](images/fve_01_vehicule.png)"
+msgstr "![List of vehicles by stage, with the New button](images/fve_01_vehicule.png)"
+
+msgid "Lista de vehicule pe etape, cu butonul Nou(ă)"
+msgstr "List of vehicles by stage, with the New button"
+
+msgid "2. Completați datele principale"
+msgstr "2\\. Fill in the main data"
+
+msgid "Completați **Placuță de înmatriculare**."
+msgstr "Fill in **License Plate**."
+
+msgid "Selectați **Model**. Odoo preia categoria și datele tehnice ale modelului."
+msgstr "Select the **Model**. Odoo takes the category and the technical data of the model."
+
+msgid "Adăugați **Etichete**, dacă folosiți."
+msgstr "Add **Tags**, if you use them."
+
+msgid "La **Șofer**, selectați persoana care conduce acum vehiculul."
+msgstr "In **Driver**, select the person who drives the vehicle now."
+
+msgid "![Partea de sus a fișei, cu numărul de înmatriculare, modelul, eticheta și șoferul](images/fve_02_date_generale.png)"
+msgstr "![Top part of the form, with the license plate, model, tag and driver](images/fve_02_date_generale.png)"
+
+msgid "Partea de sus a fișei, cu numărul de înmatriculare, modelul, eticheta și șoferul"
+msgstr "Top part of the form, with the license plate, model, tag and driver"
+
+msgid "Pentru o schimbare viitoare, completați **Șofer Viitor** și **Disponibil de la**."
+msgstr "For a future change, fill in **Future Driver** and **Available From**."
+
+msgid "3. Completați datele vehiculului"
+msgstr "3\\. Fill in the vehicle data"
+
+msgid "**Data comenzii** și **Data înregistrării**;"
+msgstr "**Order Date** and **Registration Date**;"
+
+msgid "**Numărul de șasiu** (VIN) și **Ultimul kilometraj**, în km sau mile;"
+msgstr "**Chassis Number** (VIN) and **Last Odometer**, in km or miles;"
+
+msgid "**Manager Parc Auto** și **Locație**."
+msgstr "**Fleet Manager** and **Location**."
+
+msgid "Completați **Dată anulare** când numărul de înmatriculare este anulat sau vehiculul iese din flotă."
+msgstr "Fill in **Cancellation Date** when the license plate is canceled or the vehicle leaves the fleet."
+
+msgid "Salvați cu pictograma în formă de nor, de lângă titlu."
+msgstr "Save with the cloud-shaped icon next to the title."
+
+msgid "![Datele vehiculului: șasiu, kilometraj, manager, locație și pictograma de salvare](images/fve_03_vehicul.png)"
+msgstr "![Vehicle data: chassis, odometer, manager, location and save icon](images/fve_03_vehicul.png)"
+
+msgid "Datele vehiculului: șasiu, kilometraj, manager, locație și pictograma de salvare"
+msgstr "Vehicle data: chassis, odometer, manager, location and save icon"
+
+msgid "4. Verificați fila Model"
+msgstr "4\\. Check the Model tab"
+
+msgid "Deschideți fila **Model**."
+msgstr "Open the **Model** tab."
+
+msgid "Verificați datele preluate de la model și completați culoarea sau cârligul de remorcă."
+msgstr "Check the data taken from the model and fill in the color or the tow hitch."
+
+msgid "![Fila Model cu datele tehnice preluate](images/fve_04_model.png)"
+msgstr "![Model tab with the technical data taken over](images/fve_04_model.png)"
+
+msgid "Fila Model cu datele tehnice preluate"
+msgstr "Model tab with the technical data taken over"
+
+msgid "Rezultatul"
+msgstr "Result"
+
+msgid "Vehiculul apare în prima etapă, **Cerere nouă**. Mutați-l în altă etapă din bara de etape de pe fișă."
+msgstr "The vehicle appears in the first stage, **New Request**. Move it to another stage from the stage bar on the form."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Modelul nu există."
+msgstr "The model does not exist."
+
+msgid "Scrieți numele în **Model** și alegeți **Creează și editează...**."
+msgstr "Type the name in **Model** and select **Create and edit...**."
+
+msgid "Șoferul viitor preia vehiculul."
+msgstr "The future driver takes over the vehicle."
+
+msgid "Apăsați **Aplică șofer nou**. Odoo păstrează istoricul în **Istorie Șoferi**."
+msgstr "Click **Apply New Driver**. Odoo keeps the history in **Drivers History**."
+
+msgid "Introduceți un kilometraj mai mic decât cel anterior."
+msgstr "You enter an odometer value lower than the previous one."
+
+msgid "Odoo refuză valoarea. Verificați cifra."
+msgstr "Odoo refuses the value. Check the figure."
+
+msgid "Vedeți fila **Informații fiscale**."
+msgstr "You see the **Tax Info** tab."
+
+msgid "Apare numai cu anumite funcții de contabilitate. Stabiliți completarea cu contabilul."
+msgstr "It appears only with certain accounting features. Agree how to fill it in with your accountant."
+
+msgid "**Proces:** FLT003"
+msgstr "**Process:** FLT003"
+

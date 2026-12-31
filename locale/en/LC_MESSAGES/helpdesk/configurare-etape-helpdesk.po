@@ -1,0 +1,154 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurare etape helpdesk"
+msgstr "Configure helpdesk stages"
+
+msgid "Etapele arată în ce stadiu este un tichet. O etapă poate fi folosită de mai multe echipe."
+msgstr "The stages show the status of a ticket. Several teams can use the same stage."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drepturi de administrator în **Serviciu de asistenta tehnica**."
+msgstr "You have administrator rights in **Helpdesk**."
+
+msgid "Meniul **Etape** apare numai în modul dezvoltator. Activați-l din **Setări** sau cereți ajutorul administratorului."
+msgstr "The **Stages** menu appears only in developer mode. Activate it from **Settings** or ask your administrator for help."
+
+msgid "1. Deschideți lista de etape"
+msgstr "1\\. Open the list of stages"
+
+msgid "Deschideți **Serviciu de asistenta tehnica → Configurare → Etape**."
+msgstr "Open **Helpdesk → Configuration → Stages**."
+
+msgid "Apăsați **Nou(ă)**. Odoo adaugă un rând nou în listă."
+msgstr "Click **New**. Odoo adds a new row in the list."
+
+msgid "![Meniul Etape și butonul Nou(ă)](images/het_01_meniu.png)"
+msgstr "![Stages menu and New button](images/het_01_meniu.png)"
+
+msgid "Meniul Etape și butonul Nou(ă)"
+msgstr "Stages menu and New button"
+
+msgid "2. Completați etapa"
+msgstr "2\\. Fill in the stage"
+
+msgid "În **Nume etapă**, scrieți numele."
+msgstr "In **Stage Name**, type the name."
+
+msgid "În **Echipe HelpDesk**, alegeți echipele care folosesc etapa."
+msgstr "In **Helpdesk Teams**, select the teams that use the stage."
+
+msgid "Bifați **Pliat** pentru o etapă de final. Odoo consideră închise tichetele din această etapă."
+msgstr "Select **Folded** for a final stage. Odoo considers the tickets in this stage closed."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Rândul etapei noi cu numele, echipa și bifa Pliat](images/het_02_etapa_noua.png)"
+msgstr "![Row of the new stage with the name, team and Folded checkbox](images/het_02_etapa_noua.png)"
+
+msgid "Rândul etapei noi cu numele, echipa și bifa Pliat"
+msgstr "Row of the new stage with the name, team and Folded checkbox"
+
+msgid "Ordinea etapelor se schimbă prin tragere, de la mânerul din stânga rândului."
+msgstr "To change the order of the stages, drag them by the handle on the left of the row."
+
+msgid "3. Afișați coloanele suplimentare"
+msgstr "3\\. Show the additional columns"
+
+msgid "Apăsați pictograma de coloane, din dreapta antetului listei."
+msgstr "Click the columns icon at the right of the list header."
+
+msgid "Bifați **Șablon email**. Odoo afișează coloana în listă."
+msgstr "Select **Email Template**. Odoo shows the column in the list."
+
+msgid "La aceeași pictogramă găsiți și **Șablon SMS** și **Zile până la învechire**."
+msgstr "The same icon also has **SMS Template** and **Days to rot**."
+
+msgid "![Activarea coloanei Șablon email](images/het_03_coloane.png)"
+msgstr "![Enabling the Email Template column](images/het_03_coloane.png)"
+
+msgid "Activarea coloanei Șablon email"
+msgstr "Enabling the Email Template column"
+
+msgid "4. Completați detaliile din tabloul cu tichete"
+msgstr "4\\. Fill in the details from the ticket board"
+
+msgid "Această cale nu cere modul dezvoltator."
+msgstr "This way does not require developer mode."
+
+msgid "Deschideți **Imagine de ansamblu** și apăsați **Tichete** pe cardul echipei."
+msgstr "Open **Overview** and click **Tickets** on the card of the team."
+
+msgid "Pe coloana etapei, apăsați pictograma ⚙ și alegeți **Editare**."
+msgstr "On the stage column, click the ⚙ icon and select **Edit**."
+
+msgid "![Meniul coloanei de etapă cu opțiunea Editare](images/het_04_coloana_editare.png)"
+msgstr "![Menu of the stage column with the Edit option](images/het_04_coloana_editare.png)"
+
+msgid "Meniul coloanei de etapă cu opțiunea Editare"
+msgstr "Menu of the stage column with the Edit option"
+
+msgid "La **Șablon email**, alegeți mesajul trimis clientului când tichetul ajunge în etapă."
+msgstr "In **Email Template**, select the message that is sent to the customer when the ticket reaches the stage."
+
+msgid "Activați **Solicită evaluări** dacă vreți o cerere de evaluare în această etapă."
+msgstr "Enable **Ask for Ratings** if you want a rating request at this stage."
+
+msgid "Verificați **Echipe HelpDesk** și **Pliat implicit**."
+msgstr "Check **Helpdesk Teams** and **Fold by Default**."
+
+msgid "![Dialogul de editare a etapei](images/het_05_detalii_etapa.png)"
+msgstr "![Stage edit dialog](images/het_05_detalii_etapa.png)"
+
+msgid "Dialogul de editare a etapei"
+msgstr "Stage edit dialog"
+
+msgid "**Atenție:** cu un șablon ales, Odoo trimite e-mailul automat, dacă clientul are adresă de e-mail."
+msgstr "**Warning:** with a template selected, Odoo sends the email automatically, if the customer has an email address."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Căutați o culoare pentru etapă"
+msgstr "You look for a color for the stage"
+
+msgid "Etapele nu au câmp de culoare."
+msgstr "The stages have no color field."
+
+msgid "O echipă nu mai folosește etapa"
+msgstr "A team no longer uses the stage"
+
+msgid "Scoateți echipa din **Echipe HelpDesk**."
+msgstr "Remove the team from **Helpdesk Teams**."
+
+msgid "Etapa este de final"
+msgstr "The stage is a final one"
+
+msgid "Bifați **Pliat**, ca tichetele să conteze drept închise."
+msgstr "Select **Folded**, so that the tickets count as closed."
+
+msgid "**Proces:** HP002"
+msgstr "**Process:** HP002"
+

@@ -1,0 +1,178 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Importul facturii pe comanda de achiziție"
+msgstr "Import of the bill on the purchase order"
+
+msgid "Dacă firma folosește această funcție, Odoo completează comanda de achiziție din fișierul XML al facturii. Citiți întâi [Facturi din SPV și comanda de achiziție](facturi-furnizori-spv-comanda-de-achizitie.md)."
+msgstr "If your company uses this feature, Odoo fills in the purchase order from the XML file of the bill. First read [Bills from SPV and the purchase order](facturi-furnizori-spv-comanda-de-achizitie.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Mesajul are completat câmpul **Partener**."
+msgstr "The message has the **Partner** field filled in."
+
+msgid "Deschideți mesajul în formularul complet."
+msgstr "Open the message in the full form."
+
+msgid "1. Porniți importul"
+msgstr "1\\. Start the import"
+
+msgid "Apăsați **Găsește Comanda** sau **Creează Comanda**."
+msgstr "Click **Găsește Comanda** (find the order) or **Creează Comanda** (create the order)."
+
+msgid "Dacă identifică toate liniile după cod sau cod de bare și totalul corespunde, Odoo importă direct. Afișează notificarea **Factură importată**. Altfel deschide fereastra **Import factură**."
+msgstr "If Odoo identifies all the lines by code or barcode and the total matches, it imports directly. It shows the notification **Invoice imported**. If not, it opens the **Import Invoice** window."
+
+msgid "**Atenție:** importul schimbă cantitatea și prețul din comandă după factură, chiar și pe o comandă confirmată. Totalul corespunde după schimbare, deci importul direct nu vă întreabă. Comparați comanda cu factura și citiți istoricul comenzii."
+msgstr "**Warning:** the import changes the quantity and the price in the order to those of the bill, also on a confirmed order. The total matches after the change, so the direct import does not ask you. Compare the order with the bill and read the history of the order."
+
+msgid "2. Verificați previzualizarea"
+msgstr "2\\. Check the preview"
+
+msgid "Apăsați **Previzualizare**, dacă fereastra nu arată încă liniile."
+msgstr "Click **Preview**, if the window does not show the lines yet."
+
+msgid "Culoare"
+msgstr "Color"
+
+msgid "Coloana **Tip potrivire**"
+msgstr "The **Match Type** column"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Verde"
+msgstr "Green"
+
+msgid "**După cod furnizor** sau **După cod de bare**"
+msgstr "**By supplier code** or **By barcode**"
+
+msgid "Verificați cantitatea și prețul."
+msgstr "Check the quantity and the price."
+
+msgid "Galben"
+msgstr "Yellow"
+
+msgid "**După nume**"
+msgstr "**By name**"
+
+msgid "Verificați produsul."
+msgstr "Check the product."
+
+msgid "Roșu"
+msgstr "Red"
+
+msgid "**Negăsit**"
+msgstr "**Not found**"
+
+msgid "Selectați un produs sau o acțiune."
+msgstr "Select a product or an action."
+
+msgid "![Previzualizarea importului, cu linii verzi, galbene și roșii](images/fsp_16_import_factura.png)"
+msgstr "![The import preview, with green, yellow and red lines](images/fsp_16_import_factura.png)"
+
+msgid "Previzualizarea importului, cu linii verzi, galbene și roșii"
+msgstr "The import preview, with green, yellow and red lines"
+
+msgid "Pentru o linie roșie, selectați **Produs**. Altfel, în **Acțiune**, selectați **Creează produs nou** sau **Ignoră**."
+msgstr "For a red line, select the **Product**. If not, in **Action**, select **Create new product** or **Ignore**."
+
+msgid "Apăsați **Importă**."
+msgstr "Click **Import**."
+
+msgid "Linia cu **Ignoră** nu ajunge pe comandă. Fereastra arată rezultatul: diferențele de total, produsele create și liniile neasociate."
+msgstr "The line with **Ignore** is not added to the order. The window shows the result: the differences in the total, the products created and the lines that were not matched."
+
+msgid "Un produs nou nu are categorie și nici cod intern. Completați-le și verificați politica de facturare."
+msgstr "A new product has no category and no internal code. Fill them in and check the invoicing policy."
+
+msgid "3. Factura furnizor"
+msgstr "3\\. The vendor bill"
+
+msgid "Cu bifa **Creează factură furnizor**, importul creează factura numai dacă există ceva de facturat."
+msgstr "With the **Create vendor bill** check box selected, the import creates the bill only if there is something to invoice."
+
+msgid "Starea comenzii"
+msgstr "State of the order"
+
+msgid "Rezultat"
+msgstr "Result"
+
+msgid "Neconfirmată"
+msgstr "Not confirmed"
+
+msgid "Liniile se completează. Factura nu se creează."
+msgstr "The lines are filled in. The bill is not created."
+
+msgid "Confirmată, marfă nerecepționată"
+msgstr "Confirmed, goods not received"
+
+msgid "Pentru produsele facturate la cantitatea primită, factura nu se creează."
+msgstr "For the products invoiced on the received quantity, the bill is not created."
+
+msgid "Confirmată, marfă recepționată"
+msgstr "Confirmed, goods received"
+
+msgid "Odoo creează factura ciornă."
+msgstr "Odoo creates the draft bill."
+
+msgid "Pentru o comandă nouă, apăsați **Confirmă comanda**, apoi **Primire** și **Validează**."
+msgstr "For a new order, click **Confirm Order**, then **Receive** and **Validate**."
+
+msgid "Creați factura din mesaj sau, pe comandă, cu **Import factură**, apoi **Previzualizare** și **Importă**."
+msgstr "Create the bill from the message or, on the order, with **Import Invoice**, then **Preview** and **Import**."
+
+msgid "După confirmarea facturii, apăsați **Găsește factură** pe mesaj."
+msgstr "After you confirm the bill, click **Get Invoice** on the message."
+
+msgid "Factura creată prin import nu apare pe mesaj până nu o confirmați sau nu apăsați **Găsește factură**."
+msgstr "The bill created by the import does not appear on the message until you confirm it or click **Get Invoice**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ați închis fereastra fără import."
+msgstr "You closed the window without an import."
+
+msgid "Deschideți comanda și apăsați **Import factură**."
+msgstr "Open the order and click **Import Invoice**."
+
+msgid "Factura creată din mesaj înainte de recepție nu are butonul **Achiziții**."
+msgstr "The bill created from the message before the receipt does not have the **Purchases** button."
+
+msgid "Validați recepția, apoi apăsați **Reîncarcă datele** pe factură."
+msgstr "Validate the receipt, then click **Reload Data** on the bill."
+
+msgid "Factura are altă cantitate decât documentul furnizorului."
+msgstr "The bill has a different quantity than the document of the vendor."
+
+msgid "Cantitatea vine din recepție. Dacă recepția este greșită, corectați-o. Dacă ați primit altă cantitate decât cea facturată, anunțați furnizorul și contabilul."
+msgstr "The quantity comes from the receipt. If the receipt is wrong, correct it. If you received a different quantity than the invoiced quantity, tell the vendor and the accountant."
+
+msgid "Comanda are activitatea **Import SPV necesită verificare**."
+msgstr "The order has the activity **SPV import needs review**."
+
+msgid "Verificați liniile și totalul, apoi marcați activitatea ca efectuată. Nu se închide singură."
+msgstr "Check the lines and the total, then mark the activity as done. It does not close automatically."
+
+msgid "**Proces:** CB003"
+msgstr "**Process:** CB003"
+

@@ -1,0 +1,241 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Statul de plată și plata salariilor prin bancă"
+msgstr "Payroll statement and salary payment by bank"
+
+msgid "După validarea fluturașilor, tipăriți statul de plată și pregătiți fișierul pe care îl încărcați în aplicația băncii."
+msgstr "After you validate the payslips, print the payroll statement and prepare the file that you upload to the bank application."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Lotul de fluturași este validat, în starea **Efectuat**."
+msgstr "The pay run is validated, in the **Done** state."
+
+msgid "Aveți drept de utilizator în aplicația **Stat de plată**."
+msgstr "You have the user access right in the **Payroll** app."
+
+msgid "Fiecare angajat plătit prin bancă are contul bancar completat pe fișa sa."
+msgstr "Each employee paid by bank has the bank account filled in on their form."
+
+msgid "1. Alegeți raportul"
+msgstr "1\\. Choose the report"
+
+msgid "Deschideți **Stat de plată → Raportare → Stat de plată (RO)**."
+msgstr "Open **Payroll → Reporting → Payroll Statement (RO)**."
+
+msgid "Selectați **Tipul raportului** și **Lot de fluturași**. Fără lot, completați anul și luna."
+msgstr "Select **Report Type** and **Pay Run**. Without a pay run, fill in the year and the month."
+
+msgid "Apăsați **Tipărește** pentru PDF sau **Exportă XLSX** pentru foaia de calcul."
+msgstr "Click **Print** for PDF or **Export XLSX** for the spreadsheet."
+
+msgid "![Fereastra Stat de plată (RO), cu tipul raportului, lotul și butoanele Tipărește și Exportă XLSX](images/stat_01_fereastra.png)"
+msgstr "![The Payroll Statement (RO) window, with the report type, the pay run and the Print and Export XLSX buttons](images/stat_01_fereastra.png)"
+
+msgid "Fereastra Stat de plată (RO), cu tipul raportului, lotul și butoanele Tipărește și Exportă XLSX"
+msgstr "The Payroll Statement (RO) window, with the report type, the pay run and the Print and Export XLSX buttons"
+
+msgid "Puteți filtra pe **Departamente** și pe **Puncte de lucru**. Raportul cuprinde fluturașii validați și plătiți. Ciornele apar numai cu bifa **Include fluturașii în ciornă**."
+msgstr "You can filter by **Departments** and by **Work Locations**. The report includes the validated and paid payslips. Drafts appear only with the **Include Draft Payslips** checkbox."
+
+msgid "2. Verificați statul de plată"
+msgstr "2\\. Check the payroll statement"
+
+msgid "Statul are un rând pentru fiecare salariat, cu brutul, indemnizația FNUASS, contribuțiile, deducerea și impozitul. Urmează reținerile, netul, avansul, restul de plată și semnătura."
+msgstr "The statement has one row for each employee, with the gross salary, the FNUASS allowance, the contributions, the deduction and the income tax. Then come the withholdings, the net salary, the advance, the balance to pay and the signature."
+
+msgid "![Statul de plată pe ianuarie 2027, cu trei salariați și rândul de totaluri](images/stat_02_pdf_stat.png)"
+msgstr "![The payroll statement for January 2027, with three employees and the totals row](images/stat_02_pdf_stat.png)"
+
+msgid "Statul de plată pe ianuarie 2027, cu trei salariați și rândul de totaluri"
+msgstr "The payroll statement for January 2027, with three employees and the totals row"
+
+msgid "Comparați numărul de rânduri cu numărul fluturașilor din lot."
+msgstr "Compare the number of rows with the number of payslips in the pay run."
+
+msgid "Comparați totalul coloanei **Net** cu netul lotului."
+msgstr "Compare the total of the **Net** column with the net of the pay run."
+
+msgid "Coloana **Alte rețineri** cuprinde, de exemplu, popririle. **Deducere personală** nu se scade din brut, deoarece reduce doar baza impozitului."
+msgstr "The **Other Withholdings** column includes, for example, garnishments. **Personal Deduction** is not subtracted from the gross salary, because it reduces only the tax base."
+
+msgid "Persoana care întocmește statul îl semnează, pentru confirmarea calculelor. La plata în numerar, salariatul semnează în coloana **Semnătură**. La plata prin bancă, dovada este extrasul de cont."
+msgstr "The person who prepares the statement signs it, to confirm the calculations. For cash payment, the employee signs in the **Signature** column. For bank payment, the proof is the bank statement."
+
+msgid "Păstrați statele de plată 5 ani, calculați de la 1 iulie a anului următor."
+msgstr "Keep the payroll statements for 5 years, counted from July 1 of the following year."
+
+msgid "3. Verificați recapitulația și sporurile"
+msgstr "3\\. Check the summary and the bonuses"
+
+msgid "Selectați **Tipul raportului** → **Recapitulație pe reguli**."
+msgstr "Select **Report Type** → **Summary by Rule**."
+
+msgid "Comparați totalurile cu nota contabilă a salariilor. Reținerile apar cu semnul minus."
+msgstr "Compare the totals with the journal entry of the salaries. Withholdings appear with a minus sign."
+
+msgid "![Recapitulația pe reguli, cu categoria, numărul de salariați și totalul fiecărei reguli](images/stat_03_pdf_recapitulatie.png)"
+msgstr "![The summary by rule, with the category, the number of employees and the total of each rule](images/stat_03_pdf_recapitulatie.png)"
+
+msgid "Recapitulația pe reguli, cu categoria, numărul de salariați și totalul fiecărei reguli"
+msgstr "The summary by rule, with the category, the number of employees and the total of each rule"
+
+msgid "Tipul **Sporuri și rețineri** arată sumele fiecărui salariat, pe coloane. Salariații fără astfel de sume nu apar."
+msgstr "The **Allowances and Withholdings** type shows the amounts of each employee, in columns. Employees without such amounts do not appear."
+
+msgid "![Centralizatorul de sporuri și rețineri, cu sporul de vechime, concediul de odihnă și popririle](images/stat_04_pdf_sporuri.png)"
+msgstr "![The summary of bonuses and withholdings, with the seniority bonus, the annual leave and the garnishments](images/stat_04_pdf_sporuri.png)"
+
+msgid "Centralizatorul de sporuri și rețineri, cu sporul de vechime, concediul de odihnă și popririle"
+msgstr "The summary of bonuses and withholdings, with the seniority bonus, the annual leave and the garnishments"
+
+msgid "4. Generați fișierul băncii"
+msgstr "4\\. Generate the bank file"
+
+msgid "Deschideți **Stat de plată → Fluturași de salariu → Loturi de plată**."
+msgstr "Open **Payroll → Payslips → Pay Runs**."
+
+msgid "Pe lot, apăsați **Plătește**."
+msgstr "On the pay run, click **Pay**."
+
+msgid "![Lista loturilor de plată, cu butonul Plătește al lotului ian. 2027](images/stat_05_lot_plateste.png)"
+msgstr "![The list of pay runs, with the Pay button of the Jan 2027 pay run](images/stat_05_lot_plateste.png)"
+
+msgid "Lista loturilor de plată, cu butonul Plătește al lotului ian. 2027"
+msgstr "The list of pay runs, with the Pay button of the Jan 2027 pay run"
+
+msgid "La **Mod**, selectați formatul băncii, de exemplu **Banca Transilvania: BT GO (CSV)**."
+msgstr "In **Mode**, select the format of the bank, for example **Banca Transilvania: BT GO (CSV)**."
+
+msgid "Verificați **Data plății** și **Explicația plății**."
+msgstr "Check **Payment Date** and **Payment Details**."
+
+msgid "Păstrați bifa **Doar angajații acestei bănci** și apăsați **Descarcă**."
+msgstr "Keep the **Only Employees of This Bank** checkbox and click **Download**."
+
+msgid "![Fereastra Plătește, cu formatul băncii, data, explicația, bifa și butonul Descarcă](images/stat_06_fereastra_banca.png)"
+msgstr "![The Pay window, with the bank format, the date, the details, the checkbox and the Download button](images/stat_06_fereastra_banca.png)"
+
+msgid "Fereastra Plătește, cu formatul băncii, data, explicația, bifa și butonul Descarcă"
+msgstr "The Pay window, with the bank format, the date, the details, the checkbox and the Download button"
+
+msgid "Cu bifa activă, fișierul cuprinde numai conturile deschise la banca formatului. Fișierul are numele angajaților, conturile, sumele și explicația plății."
+msgstr "With the checkbox selected, the file includes only the accounts opened at the bank of the format. The file has the names of the employees, the accounts, the amounts and the payment details."
+
+msgid "Sunt disponibile formate pentru BT, BRD, BCR, ING, CEC, Raiffeisen, UniCredit, OTP și Alpha Bank. La BCR alegeți și **Contul plătitor**, un cont bancar al firmei."
+msgstr "Formats are available for BT, BRD, BCR, ING, CEC, Raiffeisen, UniCredit, OTP and Alpha Bank. For BCR, also choose the **Paying Account**, a bank account of the company."
+
+msgid "5. Încărcați fișierele în aplicația băncii"
+msgstr "5\\. Upload the files to the bank application"
+
+msgid "Deschideți fișierul descărcat și adunați sumele."
+msgstr "Open the downloaded file and add up the amounts."
+
+msgid "Comparați suma cu restul de plată al acelor salariați din stat."
+msgstr "Compare the sum with the balance to pay of those employees in the statement."
+
+msgid "Încărcați fișierul în aplicația băncii și aprobați plata acolo."
+msgstr "Upload the file to the bank application and approve the payment there."
+
+msgid "Odoo nu trimite fișierul la bancă. Pentru altă bancă, reluați pasul 4 cu formatul ei."
+msgstr "Odoo does not send the file to the bank. For another bank, repeat step 4 with its format."
+
+msgid "**Atenție:** lotul păstrează un singur fișier, iar fiecare generare îl înlocuiește. Descărcați fiecare fișier înainte de următorul."
+msgstr "**Warning:** the pay run keeps a single file, and each generation replaces it. Download each file before the next one."
+
+msgid "![Lotul cu butonul de descărcare a ultimului fișier generat](images/stat_07_lot_fisier.png)"
+msgstr "![The pay run with the button to download the last generated file](images/stat_07_lot_fisier.png)"
+
+msgid "Lotul cu butonul de descărcare a ultimului fișier generat"
+msgstr "The pay run with the button to download the last generated file"
+
+msgid "6. Marcați lotul ca plătit"
+msgstr "6\\. Mark the pay run as paid"
+
+msgid "După ce banca execută plățile, marcați lotul."
+msgstr "After the bank makes the payments, mark the pay run."
+
+msgid "**Atenție:** fereastra se poate deschide cu modul **CSV**. În acest mod, marcarea înlocuiește fișierul băncii cu un CSV general."
+msgstr "**Warning:** the window can open with the **CSV** mode. In this mode, marking replaces the bank file with a general CSV."
+
+msgid "La **Mod**, selectați **Manually** (plată manuală), apoi apăsați **Marcați ca plătit**."
+msgstr "In **Mode**, select **Manually** (manual payment), then click **Mark as Paid**."
+
+msgid "![Fereastra Plătește cu modul Manually și butonul Marcați ca plătit](images/stat_08_marcati_platit.png)"
+msgstr "![The Pay window with the Manually mode and the Mark as Paid button](images/stat_08_marcati_platit.png)"
+
+msgid "Fereastra Plătește cu modul Manually și butonul Marcați ca plătit"
+msgstr "The Pay window with the Manually mode and the Mark as Paid button"
+
+msgid "Lotul și fluturașii trec în starea **Plătit**. Marcarea nu creează nota plății, pe care contabilul o înregistrează din extrasul de cont. Nota este 421 = 5121 pentru salariu și 423 = 5121 pentru indemnizația din FNUASS."
+msgstr "The pay run and the payslips move to the **Paid** state. Marking does not create the payment entry. The accountant records it from the bank statement. The entry is 421 = 5121 for the salary and 423 = 5121 for the FNUASS allowance."
+
+msgid "![Lotul ian. 2027 în starea Plătit](images/stat_09_lot_platit.png)"
+msgstr "![The Jan 2027 pay run in the Paid state](images/stat_09_lot_platit.png)"
+
+msgid "Lotul ian. 2027 în starea Plătit"
+msgstr "The Jan 2027 pay run in the Paid state"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "**Nu există fluturași pentru filtrele alese.**"
+msgstr "**No payslips found for the selected filters.**"
+
+msgid "Validați fluturașii sau lărgiți filtrele."
+msgstr "Validate the payslips or widen the filters."
+
+msgid "**Niciun angajat nu are cont la banca formatului ales.**"
+msgstr "**No employee has an account at the bank of the chosen format.**"
+
+msgid "Selectați alt format sau debifați **Doar angajații acestei bănci**."
+msgstr "Select another format or clear **Only Employees of This Bank**."
+
+msgid "**Conținutul fișierului** arată 0 plăți"
+msgstr "**File Content** shows 0 payments"
+
+msgid "Generați fișierul și verificați rândurile din el."
+msgstr "Generate the file and check its rows."
+
+msgid "Un salariat lipsește din fișier"
+msgstr "An employee is missing from the file"
+
+msgid "Verificați contul bancar de pe fișa lui și banca formatului."
+msgstr "Check the bank account on their form and the bank of the format."
+
+msgid "Numele fișierului XLSX arată altă lună"
+msgstr "The name of the XLSX file shows another month"
+
+msgid "Verificați titlul din fișier, care numește lotul ales."
+msgstr "Check the title in the file, which names the chosen pay run."
+
+msgid "Antetul coloanei de poprire arată un singur dosar"
+msgstr "The header of the garnishment column shows a single case file"
+
+msgid "Coloana adună sumele tuturor salariaților cu poprire."
+msgstr "The column adds up the amounts of all employees with a garnishment."
+
+msgid "Sumele reținute din popriri nu intră în fișierul de salarii. Virați-le separat, executorului sau creditorului, după articolul [Popriri pe salarii](popriri.md)."
+msgstr "The amounts withheld from garnishments are not in the salary file. Transfer them separately, to the enforcement officer or the creditor, as in the article [Salary garnishments](popriri.md)."
+

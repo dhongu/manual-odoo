@@ -1,0 +1,217 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Marja pe comandă și vânzarea sub cost"
+msgstr "Margin on the order and sale below cost"
+
+msgid "Vedeți marja în timp ce scrieți oferta. Odoo avertizează sau blochează, după modul ales în configurare."
+msgstr "See the margin while you write the quotation. Odoo warns or blocks, according to the mode chosen in the configuration."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Modul și drepturile sunt descrise în [Controlul costului, marjei și profitului pe vânzări](01-controlul-marjei-prezentare-si-configurare.md)."
+msgstr "The mode and the access rights are described in [Control of cost, margin and profit on sales](01-controlul-marjei-prezentare-si-configurare.md)."
+
+msgid "Fluxul comenzii este în articolul [Comandă de vânzare - livrare integrală](../comanda-de-vanzare-livrare-integrala.md)."
+msgstr "The order flow is in the article [Sales order - full delivery](../comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "1. Completați oferta"
+msgstr "1\\. Fill in the quotation"
+
+msgid "Deschideți **Vânzări → Comenzi → Oferte** și creați o ofertă."
+msgstr "Open **Sales → Orders → Quotations** and create a quotation."
+
+msgid "Adăugați produsul, cantitatea și **Preț unitar**."
+msgstr "Add the product, the quantity and the **Unit Price**."
+
+msgid "Dacă marja liniei este sub limită, Odoo colorează rândul și afișează un mesaj în capul comenzii. Mesajul apare doar pe oferte, înainte de confirmare."
+msgstr "If the line margin is below the limit, Odoo colors the row and shows a message at the top of the order. The message appears only on quotations, before confirmation."
+
+msgid "În modul **Doar avertisment**, mesajul se încheie cu „Comanda poate fi confirmată.”. Nu așteptați o aprobare."
+msgstr "In the **Warn only** mode, the message ends with “The order can still be confirmed.”. Do not wait for an approval."
+
+msgid "În modul **Blochează vânzarea**, fără bifa de confirmare, apare fereastra **Eroare preț!** cu textul „Nu puteți vinde sub prețul de achiziție.”."
+msgstr "In the **Block the sale** mode, without the confirmation checkbox, the **Price Error!** window appears with the text “Do not sell below the purchase price.”."
+
+msgid "Fereastra este un avertisment. Oferta nouă se poate salva, dar un utilizator fără drept nu o poate confirma."
+msgstr "The window is a warning. The new quotation can be saved, but a user without the right cannot confirm it."
+
+msgid "![Fereastra Eroare preț!](../images/mrj_08_eroare_pret.png)"
+msgstr "![The Price Error window](../images/mrj_08_eroare_pret.png)"
+
+msgid "Fereastra Eroare preț!"
+msgstr "The Price Error window"
+
+msgid "![Ofertă cu preț sub cost: mesaj în capul comenzii, rând colorat și marjă negativă în totaluri](../images/mrj_02_comanda_sub_cost.png)"
+msgstr "![Quotation with a price below cost: message at the top of the order, colored row and negative margin in the totals](../images/mrj_02_comanda_sub_cost.png)"
+
+msgid "Ofertă cu preț sub cost: mesaj în capul comenzii, rând colorat și marjă negativă în totaluri"
+msgstr "Quotation with a price below cost: message at the top of the order, colored row and negative margin in the totals"
+
+msgid "Odoo compară costul și prețul în unitatea liniei, fără TVA, după discount. De exemplu, la un cost de 3 lei pe kg, o cutie de 12 kg costă 36 lei. Un preț de 30 lei pe cutie este sub cost."
+msgstr "Odoo compares the cost and the price in the unit of the line, without VAT, after discount. For example, at a cost of 3 lei per kg, a 12 kg box costs 36 lei. A price of 30 lei per box is below cost."
+
+msgid "2. Verificați marja"
+msgstr "2\\. Check the margin"
+
+msgid "Numai persoanele cu drept de cost văd cifrele."
+msgstr "Only people with the cost right see the figures."
+
+msgid "Sub totaluri, citiți linia **Marjă**, cu suma și procentul."
+msgstr "Below the totals, read the **Margin** line, with the amount and the percentage."
+
+msgid "Pe linii, afișați coloanele opționale **Costul unității**, **Marja** și **Marjă (%)**, din selectorul de coloane. **Marja** și **Marjă (%)** apar sub **Preț unitar**, ca **M:** și **M%:**."
+msgstr "On the lines, show the optional **Unit Cost**, **Margin** and **Margin (%)** columns, from the column selector. **Margin** and **Margin (%)** appear below **Unit Price**, as **M:** and **M%:**."
+
+msgid "![Liniile ofertei, cu Costul unității și cu marja sub Preț unitar](../images/mrj_07_coloane_marja_kit.png)"
+msgstr "![The quotation lines, with Unit Cost and the margin below Unit Price](../images/mrj_07_coloane_marja_kit.png)"
+
+msgid "Liniile ofertei, cu Costul unității și cu marja sub Preț unitar"
+msgstr "The quotation lines, with Unit Cost and the margin below Unit Price"
+
+msgid "Odoo calculează marja ca valoarea fără TVA minus costul pentru cantitatea comandată. Procentul se raportează la valoarea vânzării."
+msgstr "Odoo calculates the margin as the untaxed amount minus the cost for the ordered quantity. The percentage is relative to the sale value."
+
+msgid "Costul liniei este cel din momentul adăugării liniei. Cu **Costul de azi pe liniile nelivrate**, apăsați **Actualizare cost** ca să îl aduceți la zi."
+msgstr "The line cost is the one from the moment the line was added. With **Today's cost on undelivered lines**, click **Update Cost** to bring it up to date."
+
+msgid "După livrare, Odoo ia costul din livrare, dacă **Metodă de cost** a categoriei nu este costul standard."
+msgstr "After delivery, Odoo takes the cost from the delivery, if the **Costing Method** of the category is not standard cost."
+
+msgid "3. Confirmați comanda"
+msgstr "3\\. Confirm the order"
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "În modul **Doar avertisment**, Odoo scrie o singură notă în istoricul comenzii. Nota arată liniile sub limită, prețul și marja fiecăreia."
+msgstr "In the **Warn only** mode, Odoo writes a single note in the order history. The note shows the lines below the limit, the price and the margin of each."
+
+msgid "![Comanda confirmată, cu nota Vânzare sub cost - confirmată în istoric](../images/mrj_09_nota_istoric.png)"
+msgstr "![The confirmed order, with the Sold below cost - confirmed note in the history](../images/mrj_09_nota_istoric.png)"
+
+msgid "Comanda confirmată, cu nota Vânzare sub cost - confirmată în istoric"
+msgstr "The confirmed order, with the Sold below cost - confirmed note in the history"
+
+msgid "În modul **Blochează vânzarea**, Odoo verifică prețurile și la confirmare:"
+msgstr "In the **Block the sale** mode, Odoo checks the prices at confirmation too:"
+
+msgid "fără bifa **Verifică marja doar la confirmare**, verifică liniile introduse de un utilizator fără drept;"
+msgstr "without the **Check margin on confirmation only** checkbox, it checks the lines entered by a user without the right;"
+
+msgid "cu bifa, verifică toate liniile."
+msgstr "with the checkbox, it checks all lines."
+
+msgid "Un utilizator fără drept primește una dintre erorile din tabel."
+msgstr "A user without the right gets one of the errors in the table."
+
+msgid "Un utilizator cu drept poate confirma comanda. Odoo notează în istoric liniile verificate, de exemplu „Vânzare … sub prețul de achiziție.”."
+msgstr "A user with the right can confirm the order. Odoo notes the checked lines in the history, for example “Sale … under the purchase price.”."
+
+msgid "Restricția de modificare a prețului"
+msgstr "The price change restriction"
+
+msgid "Membrii grupului **Nu permite modificarea prețului în comanda de vânzare** nu pot schimba **Preț unitar** sau discountul. Câmpurile sunt doar pentru citire."
+msgstr "Members of the **No change price on sale order** group cannot change the **Unit Price** or the discount. The fields are read-only."
+
+msgid "Restricția se aplică și la modificările făcute prin import sau prin alte programe. O linie nouă creată cu un preț nu este blocată."
+msgstr "The restriction also applies to changes made through import or through other programs. A new line created with a price is not blocked."
+
+msgid "**Atenție:** dacă un asemenea utilizator schimbă **Listă de prețuri** pe o ofertă salvată, ecranul arată prețul nou. După salvare rămâne prețul vechi. Ștergeți linia, adăugați-o din nou și verificați prețul."
+msgstr "**Warning:** if such a user changes the **Pricelist** on a saved quotation, the screen shows the new price. After saving, the old price remains. Delete the line, add it again and check the price."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Nu puteți vinde sub prețul de achiziție: …”"
+msgstr "“You can not sell below the purchase price: …”"
+
+msgid "Corectați prețul. Sau cereți confirmarea unei persoane cu drept."
+msgstr "Correct the price. Or ask for confirmation from a person with the right."
+
+msgid "„Nu puteți vinde sub marjă: …”"
+msgstr "“You can not sell below margin: …”"
+
+msgid "Corectați prețul sau cereți schimbarea limitei."
+msgstr "Correct the price or ask to change the limit."
+
+msgid "„Nu puteți vinde … fără preț.”"
+msgstr "“You can not sell … without price.”"
+
+msgid "Completați prețul."
+msgstr "Fill in the price."
+
+msgid "Oferta s-a salvat, dar **Confirmă** este refuzat"
+msgstr "The quotation was saved, but **Confirm** is refused"
+
+msgid "O linie este sub cost sau sub limită. Corectați prețul sau cereți confirmarea unei persoane cu drept."
+msgstr "A line is below cost or below the limit. Correct the price or ask for confirmation from a person with the right."
+
+msgid "„Nu aveți dreptul să modificați prețul sau discountul pe liniile comenzii de vânzare.”"
+msgstr "“You are not allowed to change the price or the discount on sale order lines.”"
+
+msgid "Păstrați prețul din lista de prețuri."
+msgstr "Keep the price from the pricelist."
+
+msgid "Preț vizibil mic, dar fără semnal"
+msgstr "Visibly low price, but no flag"
+
+msgid "Verificați **Cost** pe produs. Costul 0 nu se semnalează."
+msgstr "Check the **Cost** on the product. A cost of 0 is not flagged."
+
+msgid "Un produs nu se marchează niciodată"
+msgstr "A product is never flagged"
+
+msgid "Unitatea liniei și unitatea produsului sunt din familii diferite. Corectați unitatea produsului."
+msgstr "The line unit and the product unit belong to different families. Correct the product unit."
+
+msgid "Servicii și linii de transport"
+msgstr "Services and shipping lines"
+
+msgid "Odoo nu le verifică."
+msgstr "Odoo does not check them."
+
+msgid "Comenzi din magazinul online și din marketplace"
+msgstr "Orders from the online store and from the marketplace"
+
+msgid "Odoo nu verifică prețurile."
+msgstr "Odoo does not check the prices."
+
+msgid "Comanda s-a confirmat sub cost, deși modul este **Blochează vânzarea**"
+msgstr "The order was confirmed below cost, although the mode is **Block the sale**"
+
+msgid "Costul a crescut după adăugarea liniei. Folosiți **Costul de azi pe liniile nelivrate**."
+msgstr "The cost increased after the line was added. Use **Today's cost on undelivered lines**."
+
+msgid "Utilizator fără drept de cost"
+msgstr "User without the cost right"
+
+msgid "Vede marcajul și mesajul, dar nu vede costul."
+msgstr "Sees the flag and the message, but not the cost."
+
+msgid "Companie nouă blochează comenzile"
+msgstr "A new company blocks orders"
+
+msgid "Setați **Vânzare sub cost** pe acea companie."
+msgstr "Set **Selling below cost** on that company."
+

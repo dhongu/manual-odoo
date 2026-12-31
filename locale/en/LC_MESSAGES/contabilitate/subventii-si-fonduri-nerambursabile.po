@@ -1,0 +1,247 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Subvenții și fonduri nerambursabile"
+msgstr "Grants and non-reimbursable funds"
+
+msgid "O finanțare nerambursabilă (de exemplu PNRR sau fonduri structurale) se urmărește pe un contract de finanțare. Pe contract țineți bugetul, tranșele, cererile de rambursare și trecerea subvenției în venituri."
+msgstr "Non-reimbursable financing (for example PNRR, the Romanian recovery and resilience plan, or structural funds) is tracked on a financing contract. On the contract, you keep the budget, the tranches, the reimbursement requests and the transfer of the grant to income."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Ecranele apar numai dacă funcția pentru granturi este instalată la dumneavoastră."
+msgstr "The screens appear only if the grants function is installed for you."
+
+msgid "Creați finanțatorul în **Contacte**, ca societate."
+msgstr "Create the funding body in **Contacts**, as a company."
+
+msgid "Creați contul analitic al proiectului în **Contabilitate → Configurare → Contabilitate analitică**."
+msgstr "Create the analytic account of the project in **Accounting → Configuration → Analytic Accounting**."
+
+msgid "Verificați tipul conturilor 475110 și 475120. Tipul corect este **Datorii Curente**, respectiv **Pasivele Imobilizate**, nu **Alte venituri**."
+msgstr "Check the type of accounts 475110 and 475120. The correct types are **Current Liabilities** and **Non-current Liabilities**, in this order, not **Other Income**."
+
+msgid "**Atenție:** cu tipul **Alte venituri**, subvenția amânată apare în rezultat. Cereți contabilului să corecteze tipul înainte de prima tranșă."
+msgstr "**Warning:** with the type **Other Income**, the deferred grant appears in the result. Ask the accountant to correct the type before the first tranche."
+
+msgid "1. Creați contractul de finanțare"
+msgstr "1\\. Create the financing contract"
+
+msgid "Deschideți **Contabilitate → Raportare → Granturi → Contracte finanțare** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Reporting → Grants → Financing Contracts** and click **New**."
+
+msgid "Completați **Număr contract finanțare**, **Finanțator** și **Program finanțare**."
+msgstr "Fill in **Financing Contract Number**, **Funder** and **Financing Program**."
+
+msgid "La **Tip subvenție**, selectați ce finanțează contractul: active, cheltuieli, dobânzi sau mixtă."
+msgstr "In **Grant Type**, select what the contract finances: assets, expenses, interest or mixed."
+
+msgid "Completați **Data start proiect**, **Data finalizare proiect**, **Valoare nerambursabilă totală** și **Valoare totală proiect**."
+msgstr "Fill in **Project Start Date**, **Project End Date**, **Total Non-Reimbursable Amount** and **Total Project Value**."
+
+msgid "Selectați **Cont venituri amânate**, **Cont venituri recunoscute**, **Cont bancă (tranșe)** și **Cont analitic proiect**."
+msgstr "Select **Deferred Income Account**, **Recognised Income Account**, **Bank Account (Tranches)** and **Project Analytic Account**."
+
+msgid "Odoo nu completează singur conturile. Pentru active, folosiți 475 și 758400. Pentru cheltuieli și dobânzi, folosiți 472 și contul 741 potrivit, nu 131 sau 132."
+msgstr "Odoo does not fill in the accounts automatically. For assets, use 475 and 758400. For expenses and interest, use 472 and the appropriate 741 account, not 131 or 132."
+
+msgid "Contul 475110 este pentru partea care devine venit în cel mult un an, iar 475120 pentru rest. Contractul are un singur cont, deci contabilul face împărțirea prin notă, cel târziu la sfârșitul anului."
+msgstr "Account 475110 is for the part that becomes income within one year, and 475120 is for the rest. The contract has only one account, so the accountant makes the split with an entry, no later than the end of the year."
+
+msgid "![Contractul AE 001 cu finanțatorul, valoarea nerambursabilă și conturile completate](images/sub_01_contract.png)"
+msgstr "![Contract AE 001 with the funder, the non-reimbursable amount and the accounts filled in](images/sub_01_contract.png)"
+
+msgid "Contractul AE 001 cu finanțatorul, valoarea nerambursabilă și conturile completate"
+msgstr "Contract AE 001 with the funder, the non-reimbursable amount and the accounts filled in"
+
+msgid "Exemplu: 50.000 lei nerambursabil dintr-un proiect de 100.000 lei. **Procent nerambursabil (%)** devine 50."
+msgstr "Example: 50,000 lei non-reimbursable from a project of 100,000 lei. **Non-Reimbursable Percentage (%)** becomes 50."
+
+msgid "2. Definiți bugetul și excluderile"
+msgstr "2\\. Set the budget and the exclusions"
+
+msgid "În pagina **Buget pe categorii**, apăsați **Adăugă o linie** pentru fiecare categorie aprobată."
+msgstr "On the **Budget by Category** tab, click **Add a line** for each approved category."
+
+msgid "Completați categoria, bugetul, conturile eligibile și pragul de alertă (implicit 90)."
+msgstr "Fill in the category, the budget, the eligible accounts and the alert threshold (90 by default)."
+
+msgid "La **Conturi excluse explicit**, adăugați 442600, dacă TVA este deductibilă."
+msgstr "In **Explicitly Excluded Accounts**, add 442600, if the VAT is deductible."
+
+msgid "La **Furnizori afiliați excluși**, adăugați firmele care nu intră în cererea de rambursare."
+msgstr "In **Excluded Affiliated Vendors**, add the companies that are not included in the reimbursement request."
+
+msgid "O categorie fără conturi eligibile nu apare în cererile de rambursare."
+msgstr "A category without eligible accounts does not appear in the reimbursement requests."
+
+msgid "3. Aprobați și activați contractul"
+msgstr "3\\. Approve and activate the contract"
+
+msgid "După semnare, apăsați **Aprobă**. Starea devine **Contractat**."
+msgstr "After the signature, click **Approve**. The state becomes **Contracted**."
+
+msgid "La începerea proiectului, apăsați **Activează**. Starea devine **În derulare**."
+msgstr "At the start of the project, click **Activate**. The state becomes **In Progress**."
+
+msgid "![Contractul în ciornă, cu butonul Aprobă și contul 442600 exclus](images/sub_02_buget_excluderi.png)"
+msgstr "![The draft contract, with the Approve button and account 442600 excluded](images/sub_02_buget_excluderi.png)"
+
+msgid "Contractul în ciornă, cu butonul Aprobă și contul 442600 exclus"
+msgstr "The draft contract, with the Approve button and account 442600 excluded"
+
+msgid "4. Înregistrați tranșa primită"
+msgstr "4\\. Record the received tranche"
+
+msgid "**Atenție:** **Contabilizează** postează direct nota de încasare în bancă. Folosiți butonul numai după ce banii au intrat."
+msgstr "**Warning:** **Post** directly posts the entry for the receipt in the bank. Use the button only after the money arrives."
+
+msgid "În pagina **Tranșe primite**, apăsați **Adăugă o linie**."
+msgstr "On the **Received Tranches** tab, click **Add a line**."
+
+msgid "Completați **Denumire tranșă**, **Data primirii** și **Sumă primită**, apoi salvați."
+msgstr "Fill in **Tranche Name**, **Date Received** and **Amount Received**, then save."
+
+msgid "Pe linie, apăsați **Contabilizează**."
+msgstr "On the line, click **Post**."
+
+msgid "![Tranșa 1 în ciornă, cu butonul Contabilizează](images/sub_03_transa.png)"
+msgstr "![Draft tranche 1, with the Post button](images/sub_03_transa.png)"
+
+msgid "Tranșa 1 în ciornă, cu butonul Contabilizează"
+msgstr "Draft tranche 1, with the Post button"
+
+msgid "Nota din exemplu:"
+msgstr "The entry in the example:"
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "512100 Conturi la bănci în lei"
+msgstr "512100 Bank accounts in lei"
+
+msgid "20.000,00"
+msgstr "20,000.00"
+
+msgid "475110 Subvenții pentru investiții"
+msgstr "475110 Investment grants"
+
+msgid "Dacă încasarea apare și în extrasul bancar, nu o înregistrați a doua oară. Cereți contabilului cum se reconciliază linia de extras cu nota tranșei."
+msgstr "If the receipt also appears in the bank statement, do not record it a second time. Ask the accountant how to reconcile the statement line with the tranche entry."
+
+msgid "Odoo 20 nu înregistrează creanța pentru o sumă cuvenită, dar neîncasată. Contabilul o înregistrează manual (445100 = 475110 sau 475120)."
+msgstr "Odoo 20 does not record the receivable for an amount that is due but not collected. The accountant records it manually (445100 = 475110 or 475120)."
+
+msgid "**Atenție:** dacă există această notă, **Contabilizează** pe tranșă dublează contul 475. Stabiliți înainte cum se închide creanța."
+msgstr "**Warning:** if this entry exists, **Post** on the tranche doubles account 475. Decide in advance how the receivable is closed."
+
+msgid "5. Înregistrați cheltuielile și actualizați eligibilitatea"
+msgstr "5\\. Record the expenses and update the eligibility"
+
+msgid "Înregistrați facturile în **Contabilitate → Furnizori → Facturi**."
+msgstr "Record the bills in **Accounting → Vendors → Bills**."
+
+msgid "Pe liniile proiectului, completați la **Analitic** contul analitic al proiectului, apoi confirmați."
+msgstr "On the lines of the project, in **Analytic**, enter the analytic account of the project, then confirm."
+
+msgid "Pe contract, apăsați **Actualizează eligibilitate**."
+msgstr "On the contract, click **Update Eligibility**."
+
+msgid "Verificați **Realizat (RON)** în pagina **Buget pe categorii**."
+msgstr "Check **Actual (RON)** on the **Budget by Category** tab."
+
+msgid "![Bugetul cu sumele realizate de 30.000 și 18.500 lei](images/sub_04_eligibilitate.png)"
+msgstr "![The budget with the actual amounts of 30,000 and 18,500 lei](images/sub_04_eligibilitate.png)"
+
+msgid "Bugetul cu sumele realizate de 30.000 și 18.500 lei"
+msgstr "The budget with the actual amounts of 30,000 and 18,500 lei"
+
+msgid "Facturile fără analitic nu se numără. La atingerea pragului de alertă, contractul primește o activitate de avertizare."
+msgstr "Bills without an analytic account are not counted. When the alert threshold is reached, the contract gets a warning activity."
+
+msgid "6. Recunoașteți venitul din subvenție"
+msgstr "6\\. Recognize the income from the grant"
+
+msgid "Subvenția devine venit treptat: la active, odată cu amortizarea; la cheltuieli, odată cu cheltuielile acoperite."
+msgstr "The grant becomes income gradually: for assets, together with the depreciation; for expenses, together with the covered expenses."
+
+msgid "În pagina **Recunoașteri venituri**, apăsați **Adăugă o linie**."
+msgstr "On the **Income Recognitions** tab, click **Add a line**."
+
+msgid "Completați **Descriere**, **Data** (ultima zi a lunii) și **Sumă recunoscută**, apoi salvați."
+msgstr "Fill in **Description**, **Date** (the last day of the month) and **Recognised Amount**, then save."
+
+msgid "Apăsați **Contabilizează**. Nota se postează direct."
+msgstr "Click **Post**. The entry is posted directly."
+
+msgid "![Recunoașterea de 673,61 lei în ciornă, cu butonul Contabilizează](images/sub_05_recunoastere.png)"
+msgstr "![The draft recognition of 673.61 lei, with the Post button](images/sub_05_recunoastere.png)"
+
+msgid "Recunoașterea de 673,61 lei în ciornă, cu butonul Contabilizează"
+msgstr "The draft recognition of 673.61 lei, with the Post button"
+
+msgid "Exemplu: active de 48.500 lei amortizate în 36 de luni dau 1.347,22 lei pe lună. La 50%, venitul lunar este 673,61 lei."
+msgstr "Example: assets of 48,500 lei depreciated over 36 months give 1,347.22 lei per month. At 50%, the monthly income is 673.61 lei."
+
+msgid "Suma urmează amortizarea, chiar dacă ați încasat doar o tranșă. În exemplu, din 24.250 lei cuveniți s-au încasat 20.000 lei. Diferența de 4.250 lei trebuie încasată sau înregistrată drept creanță."
+msgstr "The amount follows the depreciation, even if you collected only one tranche. In the example, 20,000 lei were collected out of the 24,250 lei due. The difference of 4,250 lei must be collected or recorded as a receivable."
+
+msgid "673,61"
+msgstr "673.61"
+
+msgid "758400 Venituri din subvenții pentru investiții"
+msgstr "758400 Income from investment grants"
+
+msgid "**Atenție:** Odoo nu verifică dacă suma depășește venitul rămas amânat. Comparați suma cu **Rămas amânat (475/131)**. Câmpul arată numai tranșele contabilizate din contract, nu și creanța înregistrată manual."
+msgstr "**Warning:** Odoo does not check if the amount exceeds the remaining deferred income. Compare the amount with **Remaining Deferred (475/131)**. The field shows only the posted tranches in the contract, not the receivable recorded manually."
+
+msgid "Există și o acțiune programată de recunoaștere lunară pentru subvențiile de active, dezactivată implicit. Ea calculează după durata proiectului, nu după amortizare. Activați-o numai cu acordul contabilului."
+msgstr "There is also a scheduled action for monthly recognition for asset grants, which is off by default. It calculates by the duration of the project, not by the depreciation. Turn it on only with the agreement of the accountant."
+
+msgid "Continuarea, cu pașii 7–9, este în [Cererea de rambursare și finalizarea](subventii-cereri-de-rambursare.md)."
+msgstr "The continuation, with steps 7–9, is in [The reimbursement request and completion](subventii-cereri-de-rambursare.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați contabilizat o tranșă greșită."
+msgstr "You posted an incorrect tranche."
+
+msgid "Contractul nu are buton de anulare pentru tranșă. Cereți contabilului corecția notei."
+msgstr "The contract has no cancel button for a tranche. Ask the accountant to correct the entry."
+
+msgid "Realizat rămâne zero."
+msgstr "The actual amount stays zero."
+
+msgid "Verificați contul analitic de pe facturi și conturile eligibile ale categoriei."
+msgstr "Check the analytic account on the bills and the eligible accounts of the category."
+
+msgid "**Proces:** CB036"
+msgstr "**Process:** CB036"
+

@@ -1,0 +1,202 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Rapoarte de producție standard"
+msgstr "Standard manufacturing reports"
+
+msgid "Rapoartele arată cantitățile fabricate, costurile și duratele, ca grafic sau ca tabel pivot."
+msgstr "The reports show the manufactured quantities, costs and durations, as a graph or as a pivot table."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți comenzi de producție efectuate (vedeți [Comenzi de producție](comenzi-de-productie.md))."
+msgstr "You have done manufacturing orders (see [Manufacturing orders](comenzi-de-productie.md))."
+
+msgid "Pentru analiza pe centre de lucru, activați **Comenzi de lucru** (vedeți [Gestionare comenzi de lucru](gestionare-comenzi-de-lucru.md))."
+msgstr "For the analysis by work center, enable **Work Orders** (see [Manage work orders](gestionare-comenzi-de-lucru.md))."
+
+msgid "Raportul de producție include numai comenzile în starea **Efectuat**."
+msgstr "The production report includes only orders in the **Done** state."
+
+msgid "1. Deschideți analiza producției"
+msgstr "1\\. Open the production analysis"
+
+msgid "Deschideți **Producție → Raportare → Analiză producție**."
+msgstr "Open **Manufacturing → Reporting → Production Analysis**."
+
+msgid "Comutați între **Grafic** și **Pivot**."
+msgstr "Switch between **Graph** and **Pivot**."
+
+msgid "În grafic, apăsați butonul indicatorului și selectați, de exemplu, **Cost total**."
+msgstr "In the graph, click the measure button and select, for example, **Total Cost**."
+
+msgid "![Graficul analizei de producție, cu butoanele de vizualizare și indicatorul încadrate](images/rpr_01_grafic.png)"
+msgstr "![Graph of the production analysis, with the view buttons and the measure highlighted](images/rpr_01_grafic.png)"
+
+msgid "Graficul analizei de producție, cu butoanele de vizualizare și indicatorul încadrate"
+msgstr "Graph of the production analysis, with the view buttons and the measure highlighted"
+
+msgid "2. Filtrați și grupați"
+msgstr "2\\. Filter and group"
+
+msgid "Implicit, raportul filtrează după **Dată sfârșit** din anul curent."
+msgstr "By default, the report filters by the **End Date** of the current year."
+
+msgid "Deschideți panoul de căutare."
+msgstr "Open the search panel."
+
+msgid "Selectați perioada din **Filtre**."
+msgstr "Select the period in **Filters**."
+
+msgid "Selectați **Produs** sau **Dată sfârșit** din **Grupează după**."
+msgstr "Select **Product** or **End Date** in **Group By**."
+
+msgid "![Panoul de căutare deschis, cu filtrele de dată și grupările încadrate](images/rpr_02_filtre.png)"
+msgstr "![Open search panel, with the date filters and groupings highlighted](images/rpr_02_filtre.png)"
+
+msgid "Panoul de căutare deschis, cu filtrele de dată și grupările încadrate"
+msgstr "Open search panel, with the date filters and groupings highlighted"
+
+msgid "3. Analizați în pivot"
+msgstr "3\\. Analyze in the pivot"
+
+msgid "Apăsați **Pivot**."
+msgstr "Click **Pivot**."
+
+msgid "Apăsați **Indicatori** și bifați coloanele dorite."
+msgstr "Click **Measures** and select the columns that you want."
+
+msgid "![Tabelul pivot pe produse, cu butoanele Indicatori și de descărcare încadrate](images/rpr_03_pivot.png)"
+msgstr "![Pivot table by product, with the Measures and download buttons highlighted](images/rpr_03_pivot.png)"
+
+msgid "Tabelul pivot pe produse, cu butoanele Indicatori și de descărcare încadrate"
+msgstr "Pivot table by product, with the Measures and download buttons highlighted"
+
+msgid "![Lista de indicatori a analizei de producție](images/rpr_04_indicatori.png)"
+msgstr "![List of measures of the production analysis](images/rpr_04_indicatori.png)"
+
+msgid "Lista de indicatori a analizei de producție"
+msgstr "List of measures of the production analysis"
+
+msgid "Indicator"
+msgstr "Measure"
+
+msgid "Ce arată"
+msgstr "What it shows"
+
+msgid "**Cantitatea cerută**, **Cantitatea obținută**"
+msgstr "**Quantity Demanded**, **Quantity Produced**"
+
+msgid "Cantitatea din comenzi și cantitatea fabricată."
+msgstr "The quantity in the orders and the manufactured quantity."
+
+msgid "**Procentaj randament (%)**"
+msgstr "**Yield Percentage(%)**"
+
+msgid "Cantitatea obținută raportată la cea cerută."
+msgstr "The quantity produced compared with the quantity demanded."
+
+msgid "**Cost total**, **Cost total / unitate**"
+msgstr "**Total Cost**, **Total Cost / Unit**"
+
+msgid "Costul total și costul mediu pe unitate."
+msgstr "The total cost and the average cost per unit."
+
+msgid "**Cost total componentă**, **Cost total operație**"
+msgstr "**Total Component Cost**, **Total Operation Cost**"
+
+msgid "Costul componentelor și al operațiilor."
+msgstr "The cost of the components and of the operations."
+
+msgid "**Cost total al centrului de lucru**, **Cost total al angajaților**"
+msgstr "**Total Work Center Cost**, **Total Employee Cost**"
+
+msgid "Costul centrelor de lucru și al angajaților."
+msgstr "The cost of the work centers and of the employees."
+
+msgid "**Durata totală a operațiunilor**"
+msgstr "**Total Duration of Operations**"
+
+msgid "Durata operațiilor."
+msgstr "The duration of the operations."
+
+msgid "**Număr**"
+msgstr "**Count**"
+
+msgid "Numărul de înregistrări din raport."
+msgstr "The number of records in the report."
+
+msgid "Indicatorii care conțin „estimat” arată costul estimat, pentru comparație cu cel real."
+msgstr "The measures that contain \"expected\" show the estimated cost, to compare it with the actual cost."
+
+msgid "**Atenție:** nu adunați costurile pe unitate ale unor produse diferite. În grafic, folosiți **Cost total**."
+msgstr "**Warning:** do not add up the unit costs of different products. In the graph, use **Total Cost**."
+
+msgid "4. Analizați comenzile de lucru"
+msgstr "4\\. Analyze the work orders"
+
+msgid "Deschideți **Producție → Raportare → Comenzi de lucru**."
+msgstr "Open **Manufacturing → Reporting → Work Orders**."
+
+msgid "Ștergeți filtrul implicit, care arată numai operațiile deschise."
+msgstr "Remove the default filter, which shows only the open operations."
+
+msgid "Grupați după **Centru de lucru** sau după **Produs**."
+msgstr "Group by **Work Center** or by **Product**."
+
+msgid "Selectați indicatorul **Durată**, în minute, sau **Durată estimată**."
+msgstr "Select the **Duration** measure, in minutes, or **Expected Duration**."
+
+msgid "![Analiza comenzilor de lucru pe centru, cu vizualizările, gruparea și indicatorul Durată încadrate](images/rpr_05_comenzi_lucru.png)"
+msgstr "![Work order analysis by center, with the views, the grouping and the Duration measure highlighted](images/rpr_05_comenzi_lucru.png)"
+
+msgid "Analiza comenzilor de lucru pe centru, cu vizualizările, gruparea și indicatorul Durată încadrate"
+msgstr "Work order analysis by center, with the views, the grouping and the Duration measure highlighted"
+
+msgid "5. Exportați datele (opțional)"
+msgstr "5\\. Export the data (optional)"
+
+msgid "În pivot, apăsați **Descărcați xlsx**."
+msgstr "In the pivot, click **Download xlsx**."
+
+msgid "Butonul **Foaie de calcul** inserează raportul într-o foaie de calcul Odoo, dacă aveți această aplicație."
+msgstr "The **Spreadsheet** button inserts the report into an Odoo spreadsheet, if you have this app."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Raportul este gol."
+msgstr "The report is empty."
+
+msgid "Verificați filtrul de dată și starea comenzilor."
+msgstr "Check the date filter and the state of the orders."
+
+msgid "Ați dezmembrat produse."
+msgstr "You unbuilt products."
+
+msgid "Cantitatea obținută din raport nu scade. Vedeți [Gestionare comenzi de dezmembrare](gestionare-comenzi-de-dezmembrare.md)."
+msgstr "The quantity produced in the report does not decrease. See [Manage unbuild orders](gestionare-comenzi-de-dezmembrare.md)."
+
+msgid "**Proces:** PD009"
+msgstr "**Process:** PD009"
+

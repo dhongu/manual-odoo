@@ -1,0 +1,262 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Retururi și garanții (RMA)"
+msgstr "Returns and warranties (RMA)"
+
+msgid "Cu **Retururi și garanții**, clientul cere singur, din contul lui de pe site, returul sau garanția unui produs. Echipa primește cererea în Odoo și o aprobă sau o refuză."
+msgstr "With **Returns and Warranty Claims**, the customer requests a return or a warranty claim for a product on their own, from their account on the website. The team receives the request in Odoo and approves or declines it."
+
+msgid "Apoi echipa recepționează coletul, verifică marfa și decide ce se întâmplă cu ea. Politica de retur se configurează pe fiecare motiv de retur și se aplică automat."
+msgstr "Then the team receives the parcel, checks the goods and decides what happens to them. The return policy is configured for each return reason and applies automatically."
+
+msgid "Returul comercial și garanția **nu** sunt același lucru cu retragerea legală în 14 zile. Retragerea nu are aprobare și se gestionează separat."
+msgstr "The commercial return and the warranty are **not** the same thing as the statutory 14-day withdrawal. Withdrawal needs no approval and is handled separately."
+
+msgid "Termenul de retragere curge de la primirea coletului și se aplică la vânzările la distanță către consumatori. Nu tratați o retragere ca retur excepțional cu taxă."
+msgstr "The withdrawal period runs from the receipt of the parcel and applies to distance sales to consumers. Do not treat a withdrawal as an exceptional return with a fee."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Pentru setări, aveți nevoie de un administrator."
+msgstr "For the settings, you need an administrator."
+
+msgid "Pentru motivele de retur, aveți nevoie de dreptul **Responsabil** la **Retururi și garanții**."
+msgstr "For the return reasons, you need the **Responsible** access right in **Returns and Warranty Claims**."
+
+msgid "Completați adresa și e-mailul firmei. Fișa de retur tipărește adresa unde clientul trimite coletul."
+msgstr "Fill in the address and email of the company. The return slip prints the address where the customer sends the parcel."
+
+msgid "1. Stabiliți accesul și termenele"
+msgstr "1\\. Set the access and the periods"
+
+msgid "Deschideți **Vânzări → Configurare → Setări**, blocul **Retururi și garanții**."
+msgstr "Open **Sales → Configuration → Settings**, **Returns and Warranty Claims** block."
+
+msgid "Verificați valorile din tabel și salvați."
+msgstr "Check the values in the table and save."
+
+msgid "Setare"
+msgstr "Setting"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Valoare inițială"
+msgstr "Initial value"
+
+msgid "**Toți utilizatorii interni lucrează cu retururi**"
+msgstr "**All Internal Users Handle Returns**"
+
+msgid "toți colegii interni, inclusiv cei noi, lucrează cu retururi"
+msgstr "all internal colleagues, including new ones, work with returns"
+
+msgid "bifată"
+msgstr "selected"
+
+msgid "**Responsabil implicit**"
+msgstr "**Default Responsible**"
+
+msgid "preia cererile a căror comandă nu are agent de vânzări"
+msgstr "takes over the requests whose order has no salesperson"
+
+msgid "necompletat"
+msgstr "empty"
+
+msgid "**Termen de garanție (luni)**"
+msgstr "**Warranty Period (months)**"
+
+msgid "cât timp după comandă clientul poate cere garanție"
+msgstr "how long after the order the customer can claim warranty"
+
+msgid "24"
+msgstr "24"
+
+msgid "**Termen de retur (zile)**"
+msgstr "**Return Period (days)**"
+
+msgid "cât timp după comandă clientul poate cere retur sau înlocuire"
+msgstr "how long after the order the customer can request a return or a replacement"
+
+msgid "14"
+msgstr "14"
+
+msgid "**Răspundem în (zile lucrătoare)**"
+msgstr "**Answer Within (working days)**"
+
+msgid "termenul de răspuns promis clientului"
+msgstr "the response time promised to the customer"
+
+msgid "1"
+msgstr "1"
+
+msgid "**Verificăm în (zile lucrătoare)**"
+msgstr "**Check Within (working days)**"
+
+msgid "termenul de verificare promis după primirea coletului"
+msgstr "the check time promised after the parcel is received"
+
+msgid "0"
+msgstr "0"
+
+msgid "![Blocul Retururi și garanții din setări, cu accesul colegilor, responsabilul implicit, fereastra de eligibilitate și termenele promise](../images/rma_18_setari_acces_si_termene.png)"
+msgstr "![The Returns and Warranty Claims block in the settings, with the colleague access, the default responsible, the eligibility window and the promised times](../images/rma_18_setari_acces_si_termene.png)"
+
+msgid "Blocul Retururi și garanții din setări, cu accesul colegilor, responsabilul implicit, fereastra de eligibilitate și termenele promise"
+msgstr "The Returns and Warranty Claims block in the settings, with the colleague access, the default responsible, the eligibility window and the promised times"
+
+msgid "La termenele de eligibilitate, valoarea 0 înseamnă fără limită."
+msgstr "For the eligibility periods, the value 0 means no limit."
+
+msgid "La termenele promise, valoarea 0 înseamnă că nu promiteți niciun termen."
+msgstr "For the promised times, the value 0 means that you do not promise any time."
+
+msgid "Termenele de eligibilitate se numără de la data comenzii."
+msgstr "The eligibility periods are counted from the order date."
+
+msgid "Pentru consumatori, garanția legală este de 2 ani de la livrare (OUG 140/2021). Odoo numără de la data comenzii. Setați un termen mai lung, de exemplu 25 de luni, ca să acoperiți durata livrării."
+msgstr "In Romania, for consumers, the legal warranty is 2 years from delivery (Government Emergency Ordinance, OUG 140/2021). Odoo counts from the order date. Set a longer period, for example 25 months, to cover the delivery time."
+
+msgid "Dacă debifați accesul pentru toți, acordați dreptul **Utilizator** sau **Responsabil** la **Retururi și garanții** pe fișa fiecărui utilizator."
+msgstr "If you clear the access for everyone, grant the **User** or **Responsible** right in **Returns and Warranty Claims** on the form of each user."
+
+msgid "**Responsabil** permite în plus configurarea motivelor, a etichetelor și a motivelor de închidere. Numai el poate șterge cereri."
+msgstr "**Responsible** also allows the configuration of reasons, tags and closing reasons. Only this role can delete requests."
+
+msgid "2. Configurați motivele de retur"
+msgstr "2\\. Configure the return reasons"
+
+msgid "Deschideți **Retururi → Configurare → Motive de retur**."
+msgstr "Open **Returns → Configuration → Return Reasons**."
+
+msgid "Modificați lista direct în rând. Odoo livrează motive pe trei categorii: garanție, comandă sau identificare și retur excepțional."
+msgstr "Edit the list directly in the row. Odoo delivers reasons in three categories: warranty, order or identification, and exceptional return."
+
+msgid "Coloană"
+msgstr "Column"
+
+msgid "Ce stabilește"
+msgstr "What it sets"
+
+msgid "**Taxă min (%)**, **Taxă propusă (%)**, **Taxă max (%)**"
+msgstr "**Fee min (%)**, **Fee proposed (%)**, **Fee max (%)**"
+
+msgid "intervalul taxei de manipulare și valoarea pusă automat pe linie"
+msgstr "the range of the handling fee and the value set automatically on the line"
+
+msgid "**Poze sau video obligatorii**"
+msgstr "**Photos Or Video Required**"
+
+msgid "fără poze, clientul nu poate trimite cererea"
+msgstr "without photos, the customer cannot submit the request"
+
+msgid "**Transportul de retur îl plătim noi**"
+msgstr "**We Pay The Return Carriage**"
+
+msgid "clientul vede acest lucru în formular și pe fișă"
+msgstr "the customer sees this in the form and on the slip"
+
+msgid "**Explicație pentru client**"
+msgstr "**Explanation For The Customer**"
+
+msgid "textul afișat sub motiv, în portal"
+msgstr "the text shown below the reason, in the portal"
+
+msgid "**Doar pentru colegi**"
+msgstr "**Staff Only**"
+
+msgid "motivul nu apare în portal"
+msgstr "the reason does not appear in the portal"
+
+msgid "Taxa de pe o linie se poate modifica doar în intervalul motivului."
+msgstr "The fee on a line can be changed only within the range of the reason."
+
+msgid "![Lista Motive de retur, cu cele trei categorii desfășurate](../images/rma_20_motive_de_retur.png)"
+msgstr "![The Return Reasons list, with the three categories expanded](../images/rma_20_motive_de_retur.png)"
+
+msgid "Lista Motive de retur, cu cele trei categorii desfășurate"
+msgstr "The Return Reasons list, with the three categories expanded"
+
+msgid "**Atenție:** la garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite. Lăsați taxa 0 pe motivele de garanție."
+msgstr "**Warning:** under the legal warranty for consumers, repair and replacement are free of charge. Leave the fee at 0 on warranty reasons."
+
+msgid "Opțional, completați **Retururi → Configurare → Etichete** și **Motive de închidere**, pentru raportare."
+msgstr "Optionally, fill in **Returns → Configuration → Tags** and **Closing Reasons**, for reporting."
+
+msgid "3. Excludeți produsele care nu se pot returna"
+msgstr "3\\. Exclude the products that cannot be returned"
+
+msgid "Deschideți fișa produsului, pagina **Vânzări**, grupul **Retururi**, și bifați **Nu se poate returna**."
+msgstr "Open the product form, **Sales** tab, **Returns** group, and select **Not Returnable**."
+
+msgid "![Fișa produsului, cu bifa Nu se poate returna](../images/rma_21_produs_nereturnabil.png)"
+msgstr "![The product form, with the Not Returnable checkbox](../images/rma_21_produs_nereturnabil.png)"
+
+msgid "Fișa produsului, cu bifa Nu se poate returna"
+msgstr "The product form, with the Not Returnable checkbox"
+
+msgid "Pentru o categorie întreagă, bifați același câmp pe categoria de produs."
+msgstr "For a whole category, select the same field on the product category."
+
+msgid "Produsele bifate, serviciile și linia de transport a comenzii nu apar în formularul clientului."
+msgstr "The selected products, the services and the shipping line of the order do not appear in the customer form."
+
+msgid "4. Completați marfa defectă și taxa de manipulare"
+msgstr "4\\. Fill in the defective goods and the handling fee"
+
+msgid "În blocul **Retururi și garanții**, completați **Marfă defectă** cu o locație internă. Alegeți o locație lângă stocul depozitului, nu sub el."
+msgstr "In the **Returns and Warranty Claims** block, fill in **Defective Goods** with an internal location. Choose a location next to the warehouse stock, not below it."
+
+msgid "Fără această locație, marfa defectă nu intră în stoc. Contabilul trebuie atunci să înregistreze separat marfa care a redevenit a firmei."
+msgstr "Without this location, the defective goods do not enter stock. The accountant must then record separately the goods that became the property of the company again."
+
+msgid "La **Motiv obligatoriu**, lăsați bifa dacă doriți ca fiecare linie să aibă un motiv."
+msgstr "At **Reason Required**, leave the checkbox selected if you want each line to have a reason."
+
+msgid "La **Factura taxei de manipulare**, alegeți **Produs pentru taxa de manipulare**. Produsul este un serviciu."
+msgstr "At **Handling Fee Invoice**, select **Handling Fee Product**. The product is a service."
+
+msgid "![Setările Marfă defectă, Motiv obligatoriu și Factura taxei de manipulare](../images/rma_22_setari_marfa_defecta_taxa.png)"
+msgstr "![The Defective Goods, Reason Required and Handling Fee Invoice settings](../images/rma_22_setari_marfa_defecta_taxa.png)"
+
+msgid "Setările Marfă defectă, Motiv obligatoriu și Factura taxei de manipulare"
+msgstr "The Defective Goods, Reason Required and Handling Fee Invoice settings"
+
+msgid "Dacă o cerere reține o taxă și produsul nu este setat, Odoo nu face nota de credit. Contul și TVA-ul taxei depind de clauza din termenii comerciali. Stabiliți-le cu contabilul înainte de prima cerere cu taxă."
+msgstr "If a request withholds a fee and the product is not set, Odoo does not create the credit note. The account and the VAT of the fee depend on the clause in the commercial terms. Set them with the accountant before the first request with a fee."
+
+msgid "E-mailurile de aprobare, refuz și rezolvare se pot adapta din **Setări → Tehnic → Șabloane e-mail**. Trimiteți apoi un mesaj de test."
+msgstr "The approval, refusal and resolution emails can be adapted from **Settings → Technical → Email Templates**. Then send a test message."
+
+msgid "Continuați cu"
+msgstr "Continue with"
+
+msgid "[Cererea de retur din contul clientului](02-cererea-de-retur-din-portal.md)"
+msgstr "[The return request from the customer account](02-cererea-de-retur-din-portal.md)"
+
+msgid "[Aprobarea cererii și trimiterea coletului](03-aprobarea-si-trimiterea-coletului.md)"
+msgstr "[Approving the request and sending the parcel](03-aprobarea-si-trimiterea-coletului.md)"
+
+msgid "[Recepția coletului și verificarea produselor](04-receptia-si-verificarea.md)"
+msgstr "[Receiving the parcel and checking the products](04-receptia-si-verificarea.md)"
+
+msgid "[Rezolvarea și închiderea cererii](05-rezolvarea-si-inchiderea.md)"
+msgstr "[Resolving and closing the request](05-rezolvarea-si-inchiderea.md)"
+
+msgid "[Extensii: loturi, retragerea din contract și asistența](06-extensii-loturi-retragere-asistenta.md)"
+msgstr "[Extensions: lots, withdrawal from contract and support](06-extensii-loturi-retragere-asistenta.md)"
+

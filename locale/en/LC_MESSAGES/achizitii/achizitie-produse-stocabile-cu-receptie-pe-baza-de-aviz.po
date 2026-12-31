@@ -1,0 +1,163 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Achiziție produse stocabile cu recepție pe bază de aviz"
+msgstr "Purchase of storable products with receipt on delivery notice"
+
+msgid "Uneori marfa ajunge doar cu aviz de însoțire, iar factura vine mai târziu. Recepționați marfa cu bifa de aviz, apoi înregistrați factura când o primiți."
+msgstr "Sometimes the goods arrive with a delivery notice only, and the bill comes later. Receive the goods with the delivery notice check box, then record the bill when you get it."
+
+msgid "La recepție, Odoo înregistrează marfa în contul de stoc și datoria în **408 Furnizori - facturi nesosite**. La factură, datoria trece din 408 în **Furnizori**."
+msgstr "At receipt, Odoo records the goods in the stock account and the liability in **408 Suppliers - invoices not yet received**. At the bill, the liability moves from 408 to **Suppliers**."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Firma folosește localizarea contabilă românească cu recepție pe bază de aviz."
+msgstr "The company uses the Romanian accounting localization with receipt on delivery notice."
+
+msgid "Contul 408 este completat în setări, de către contabil."
+msgstr "Account 408 is filled in by the accountant in the settings."
+
+msgid "Produsele sunt stocabile și au o categorie cu evaluare perpetuă."
+msgstr "The products are storable and have a category with perpetual valuation."
+
+msgid "Comanda de achiziție este confirmată. Pașii sunt în articolul [Achiziție integrală produse stocabile](achizitie-integrala-produse-stocabile.md)."
+msgstr "The purchase order is confirmed. The steps are in the article [Full purchase of storable products](achizitie-integrala-produse-stocabile.md)."
+
+msgid "1. Deschideți recepția"
+msgstr "1\\. Open the receipt"
+
+msgid "Pe comanda de achiziție, apăsați **Primire** sau butonul inteligent **Recepție**."
+msgstr "On the purchase order, click **Receive** or the **Receipt** smart button."
+
+msgid "2. Bifați recepția pe aviz"
+msgstr "2\\. Mark the receipt on notice"
+
+msgid "Bifați **Recepție pe aviz**."
+msgstr "Select **Reception on Notice**."
+
+msgid "În câmpul **Document sursă**, scrieți numărul avizului furnizorului."
+msgstr "In the **Source Document** field, write the number of the vendor's delivery notice."
+
+msgid "![Recepția cu bifa Recepție pe aviz și numărul avizului](images/ac003_01_receptie_pe_aviz.png)"
+msgstr "![Receipt with the Reception on Notice check box and the notice number](images/ac003_01_receptie_pe_aviz.png)"
+
+msgid "Recepția cu bifa Recepție pe aviz și numărul avizului"
+msgstr "Receipt with the Reception on Notice check box and the notice number"
+
+msgid "3. Validați recepția"
+msgstr "3\\. Validate the receipt"
+
+msgid "Verificați cantitățile primite față de aviz."
+msgstr "Check the quantities received against the delivery notice."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "Odoo adaugă marfa în stoc și generează nota contabilă de recepție: stoc (de exemplu **371 Mărfuri**) = **408**. Nota apare în jurnalul de stoc, cu mențiunea **Recepție fără factură** și numărul recepției."
+msgstr "Odoo adds the goods to stock and generates the receipt journal entry: stock (for example **371 Goods**) = **408**. The entry appears in the stock journal, with the mention **Receipt without invoice** and the receipt number."
+
+msgid "4. Tipăriți NIR-ul"
+msgstr "4\\. Print the goods receipt note (NIR)"
+
+msgid "Pe recepție, deschideți meniul de acțiuni (rotița) și selectați **Tipăriți → Recepție (NIR)**."
+msgstr "On the receipt, open the actions menu (the gear) and select **Print → Reception**."
+
+msgid "![Meniul de acțiuni al recepției, cu rapoartele de tipărit](images/ac003_02_meniu_tiparire.png)"
+msgstr "![Actions menu of the receipt, with the printable reports](images/ac003_02_meniu_tiparire.png)"
+
+msgid "Meniul de acțiuni al recepției, cu rapoartele de tipărit"
+msgstr "Actions menu of the receipt, with the printable reports"
+
+msgid "Documentul arată furnizorul, numărul avizului, produsele, cantitățile și valorile. Semnează comisia de recepție și gestionarul."
+msgstr "The document shows the vendor, the delivery notice number, the products, quantities and values. The receiving committee and the warehouse keeper sign it."
+
+msgid "![NIR cu produsele recepționate pe aviz](images/ac003_03_nir.png)"
+msgstr "![NIR with the products received on notice](images/ac003_03_nir.png)"
+
+msgid "NIR cu produsele recepționate pe aviz"
+msgstr "NIR with the products received on notice"
+
+msgid "5. Creați factura când o primiți"
+msgstr "5\\. Create the bill when you get it"
+
+msgid "Creați factura din comandă, ca în articolul [Achiziție integrală produse stocabile](achizitie-integrala-produse-stocabile.md)."
+msgstr "Create the bill from the order, as in the article [Full purchase of storable products](achizitie-integrala-produse-stocabile.md)."
+
+msgid "Completați **Data facturii** și **Referință factură**."
+msgstr "Fill in the **Bill Date** and the **Bill Reference**."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "6. Verificați nota contabilă a facturii"
+msgstr "6\\. Check the journal entry of the bill"
+
+msgid "Deschideți pagina **Elemente jurnal**."
+msgstr "Open the **Journal Items** tab."
+
+msgid "Contul **408** se închide pentru marfa facturată, TVA-ul intră pe **TVA deductibilă**, iar totalul intră pe **Furnizori**. Marfa nu mai intră a doua oară în stoc."
+msgstr "Account **408** is closed for the billed goods, VAT goes to **Deductible VAT** and the total goes to **Suppliers**. The goods do not enter stock a second time."
+
+msgid "![Elementele de jurnal ale facturii, cu linii pe contul 408](images/ac003_04_factura_408.png)"
+msgstr "![Journal items of the bill, with lines on account 408](images/ac003_04_factura_408.png)"
+
+msgid "Elementele de jurnal ale facturii, cu linii pe contul 408"
+msgstr "Journal items of the bill, with lines on account 408"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Prețul din factură diferă de cel din comandă."
+msgstr "The price on the bill differs from the price on the order."
+
+msgid "Corectați **Preț** în factură. Odoo închide 408 și pune diferența pe contul de stoc. Dacă marfa este deja vândută, anunțați contabilul."
+msgstr "Correct the **Price** on the bill. Odoo closes 408 and posts the difference to the stock account. If the goods are already sold, tell the accountant."
+
+msgid "Ați validat recepția fără bifă."
+msgstr "You validated the receipt without the check box."
+
+msgid "Nu apare nota pe 408. Dacă factura nu vine în aceeași lună, contabilul înregistrează marfa pe 408. Spuneți-i numărul recepției și valoarea."
+msgstr "No entry on 408 appears. If the bill does not arrive in the same month, the accountant records the goods on 408. Give the accountant the receipt number and the value."
+
+msgid "Toate recepțiile vin pe aviz."
+msgstr "All receipts come on delivery notice."
+
+msgid "Cereți administratorului să activeze recepția fără factură pe companie sau pe tipul de operație."
+msgstr "Ask the administrator to enable receipt without invoice on the company or on the operation type."
+
+msgid "Factura vine după închiderea lunii recepției."
+msgstr "The bill arrives after the month of the receipt is closed."
+
+msgid "Nu modificați recepția. TVA-ul se deduce pe baza facturii, nu a avizului. Contabilul stabilește luna deducerii."
+msgstr "Do not change the receipt. VAT is deducted based on the invoice, not the delivery notice. The accountant sets the month of deduction."
+
+msgid "Returnați marfa primită pe aviz."
+msgstr "You return goods received on a delivery notice."
+
+msgid "Porniți returul din recepție, cu butonul **Retur**. Odoo stornează singur nota pe **408**, fără bifă pe retur. Vedeți articolul [Retur de produse stocabile](retur-de-produse-stocabile.md)."
+msgstr "Start the return from the receipt, with the **Return** button. Odoo reverses the **408** entry itself, without a check box on the return. See the article [Return of storable products](retur-de-produse-stocabile.md)."
+
+msgid "**Proces:** AC003"
+msgstr "**Process:** AC003"
+

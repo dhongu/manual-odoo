@@ -1,0 +1,247 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Comenzi de producție"
+msgstr "Manufacturing orders"
+
+msgid "O comandă de producție consumă componentele din stoc și introduce în stoc produsul finit. Odoo creează mișcările de stoc și, pentru categoriile cu evaluare automată, notele contabile."
+msgstr "A manufacturing order consumes the components from stock and adds the finished product to stock. Odoo creates the stock moves and, for categories with automated valuation, the journal entries."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicația **Producție** este instalată."
+msgstr "The **Manufacturing** app is installed."
+
+msgid "Produsul finit are o listă de materiale (vedeți [Gestionare liste de materiale](gestionare-liste-de-materiale.md))."
+msgstr "The finished product has a bill of materials (see [Manage bills of materials](gestionare-liste-de-materiale.md))."
+
+msgid "Componentele au stoc."
+msgstr "The components are in stock."
+
+msgid "Categoriile au **Evaluare stocuri** = **Perpetuă (la facturare)** și conturile corecte: materii prime 301 și 601, produse finite 345 și 711."
+msgstr "The categories have **Inventory Valuation** = **Perpetual (at invoicing)** and the correct accounts: raw materials 301 and 601, finished products 345 and 711."
+
+msgid "În exemplu, „Masă de birou Demo” are un blat și 4 picioare metalice."
+msgstr "In the example, \"Demo Office Desk\" has a tabletop and 4 metal legs."
+
+msgid "1. Deschideți comenzile de producție"
+msgstr "1\\. Open the manufacturing orders"
+
+msgid "Deschideți **Producție → Operații → Comenzi de producție**."
+msgstr "Open **Manufacturing → Operations → Manufacturing Orders**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista comenzilor de producție, cu butonul Nou(ă) încadrat](images/cpr_01_comenzi.png)"
+msgstr "![List of manufacturing orders, with the New button highlighted](images/cpr_01_comenzi.png)"
+
+msgid "Lista comenzilor de producție, cu butonul Nou(ă) încadrat"
+msgstr "List of manufacturing orders, with the New button highlighted"
+
+msgid "2. Completați și confirmați comanda"
+msgstr "2\\. Fill in and confirm the order"
+
+msgid "Selectați **Produs**. Odoo completează **Listă de materiale**."
+msgstr "Select the **Product**. Odoo fills in the **Bill of Materials**."
+
+msgid "Introduceți **Cantitate**, de exemplu 5."
+msgstr "Enter the **Quantity**, for example 5."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "![Comandă de producție în ciornă, cu produsul, cantitatea 5 și butonul Confirmă încadrate](images/cpr_02_comanda.png)"
+msgstr "![Draft manufacturing order, with the product, quantity 5 and the Confirm button highlighted](images/cpr_02_comanda.png)"
+
+msgid "Comandă de producție în ciornă, cu produsul, cantitatea 5 și butonul Confirmă încadrate"
+msgstr "Draft manufacturing order, with the product, quantity 5 and the Confirm button highlighted"
+
+msgid "3. Verificați componentele"
+msgstr "3\\. Check the components"
+
+msgid "După confirmare, Odoo rezervă automat componentele din stoc."
+msgstr "After you confirm, Odoo automatically reserves the components from stock."
+
+msgid "Verificați **Stare componente**. Pe fiecare linie apare **Disponibil** sau **Nu e disponibil**."
+msgstr "Check the **Component Status**. Each line shows **Available** or **Not Available**."
+
+msgid "Dacă o componentă lipsește, achiziționați-o. Dacă există fizic, corectați stocul printr-o inventariere."
+msgstr "If a component is missing, purchase it. If it physically exists, correct the stock with an inventory adjustment."
+
+msgid "Pentru a relua rezervarea, selectați comanda în listă și apăsați **Rezervă**."
+msgstr "To try the reservation again, select the order in the list and click **Reserve**."
+
+msgid "4. Introduceți cantitatea produsă"
+msgstr "4\\. Enter the produced quantity"
+
+msgid "La **Cantitate**, introduceți cantitatea fabricată. Odoo recalculează coloana **Consumat**."
+msgstr "In **Quantity**, enter the manufactured quantity. Odoo recalculates the **Consumed** column."
+
+msgid "**Atenție:** **Produce** mișcă stocul și înregistrează notele contabile. Verificați cantitățile înainte."
+msgstr "**Warning:** **Produce** moves the stock and posts the journal entries. Check the quantities first."
+
+msgid "Apăsați **Produce**."
+msgstr "Click **Produce**."
+
+msgid "![Comandă confirmată, cu starea componentelor, cantitatea produsă și butonul Produce încadrate](images/cpr_03_confirmata.png)"
+msgstr "![Confirmed order, with the component status, the produced quantity and the Produce button highlighted](images/cpr_03_confirmata.png)"
+
+msgid "Comandă confirmată, cu starea componentelor, cantitatea produsă și butonul Produce încadrate"
+msgstr "Confirmed order, with the component status, the produced quantity and the Produce button highlighted"
+
+msgid "Dacă fabricați mai puțin decât cantitatea comenzii, Odoo vă întreabă ce faceți cu restul:"
+msgstr "If you manufacture less than the quantity of the order, Odoo asks you what to do with the rest:"
+
+msgid "**Creați restanță** păstrează restul într-o comandă nouă;"
+msgstr "**Create Backorder** keeps the rest in a new order;"
+
+msgid "**Închide producția** renunță la rest."
+msgstr "**Close Production** drops the rest."
+
+msgid "![Fereastra pentru producție parțială, cu butoanele Creați restanță și Închide producția încadrate](images/cpr_07_restanta.png)"
+msgstr "![Partial production window, with the Create Backorder and Close Production buttons highlighted](images/cpr_07_restanta.png)"
+
+msgid "Fereastra pentru producție parțială, cu butoanele Creați restanță și Închide producția încadrate"
+msgstr "Partial production window, with the Create Backorder and Close Production buttons highlighted"
+
+msgid "5. Verificați mișcările și costul"
+msgstr "5\\. Check the moves and the cost"
+
+msgid "Comanda trece în starea **Efectuat**."
+msgstr "The order goes to the **Done** state."
+
+msgid "![Comanda efectuată, cu butoanele Mișcări produs și Prezentare generală încadrate](images/cpr_04_efectuat.png)"
+msgstr "![Done order, with the Product Moves and Overview buttons highlighted](images/cpr_04_efectuat.png)"
+
+msgid "Comanda efectuată, cu butoanele Mișcări produs și Prezentare generală încadrate"
+msgstr "Done order, with the Product Moves and Overview buttons highlighted"
+
+msgid "Apăsați **Mișcări produs**. Componentele pleacă din stoc, iar produsul finit intră în stoc."
+msgstr "Click **Product Moves**. The components leave the stock and the finished product enters the stock."
+
+msgid "![Mișcările de stoc ale comenzii: produsul finit intră în stoc, componentele ies](images/cpr_05_miscari.png)"
+msgstr "![Stock moves of the order: the finished product enters the stock, the components leave](images/cpr_05_miscari.png)"
+
+msgid "Mișcările de stoc ale comenzii: produsul finit intră în stoc, componentele ies"
+msgstr "Stock moves of the order: the finished product enters the stock, the components leave"
+
+msgid "Reveniți la comandă și apăsați **Prezentare generală**."
+msgstr "Go back to the order and click **Overview**."
+
+msgid "Raportul arată **Costul unității** și **Cost CP** (costul comenzii de producție) pentru produs, componente și operații. La final apar totalurile pentru componente și operații."
+msgstr "The report shows the **Unit Cost** and the **MO Cost** (the cost of the manufacturing order) for the product, components and operations. The totals for components and operations appear at the end."
+
+msgid "![Prezentarea generală a comenzii, cu rândul produsului finit și rândul Operații încadrate](images/cpr_06_prezentare.png)"
+msgstr "![Overview of the order, with the finished product row and the Operations row highlighted](images/cpr_06_prezentare.png)"
+
+msgid "Prezentarea generală a comenzii, cu rândul produsului finit și rândul Operații încadrate"
+msgstr "Overview of the order, with the finished product row and the Operations row highlighted"
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "În exemplu, componentele costă 800,00 lei, iar operațiile 215,00 lei (3h 35m la 60 lei pe oră)."
+msgstr "In the example, the components cost 800.00 lei and the operations 215.00 lei (3h 35m at 60 lei per hour)."
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Sumă"
+msgstr "Amount"
+
+msgid "Consum blat"
+msgstr "Tabletop consumption"
+
+msgid "601 Cheltuieli cu materiile prime"
+msgstr "601 Raw material expenses"
+
+msgid "301 Materii prime"
+msgstr "301 Raw materials"
+
+msgid "500,00 lei"
+msgstr "500.00 lei"
+
+msgid "Consum picioare"
+msgstr "Legs consumption"
+
+msgid "300,00 lei"
+msgstr "300.00 lei"
+
+msgid "Obținere produs finit"
+msgstr "Finished product receipt"
+
+msgid "345 Produse finite"
+msgstr "345 Finished products"
+
+msgid "711 Venituri aferente costurilor stocurilor de produse"
+msgstr "711 Income related to the cost of inventories of products"
+
+msgid "1.015,00 lei"
+msgstr "1,015.00 lei"
+
+msgid "Valoarea produsului finit include costul operațiilor, calculat cu tariful pe oră al centrului de lucru. Odoo nu face notă separată pentru manoperă. Salariile și celelalte cheltuieli se înregistrează separat, în contabilitate."
+msgstr "The value of the finished product includes the cost of the operations, calculated with the hourly rate of the work center. Odoo does not create a separate entry for labor. Record salaries and other expenses separately, in accounting."
+
+msgid "**Atenție:** la sfârșitul lunii, comenzile neterminate nu au note contabile. Trimiteți contabilului lista lor, cu materialele consumate și orele lucrate, pentru producția în curs (331)."
+msgstr "**Warning:** at the end of the month, unfinished orders have no journal entries. Send your accountant the list of these orders, with the consumed materials and the worked hours, for work in progress (331)."
+
+msgid "Notele se văd în **Facturare → Contabilitate → Tranzacții → Note contabile**. Stabiliți conturile cu contabilul."
+msgstr "You can see the entries in **Invoicing → Accounting → Transactions → Journal Entries**. Agree the accounts with your accountant."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu ați pornit operațiile înainte de **Produce**."
+msgstr "You did not start the operations before **Produce**."
+
+msgid "Odoo folosește durata estimată a operațiilor la calculul costului. Verificați durata: ea intră în costul produsului."
+msgstr "Odoo uses the estimated duration of the operations to calculate the cost. Check the duration: it is part of the product cost."
+
+msgid "Ați lucrat operațiile la centrele de lucru."
+msgstr "You worked the operations at the work centers."
+
+msgid "Vedeți [Gestionare comenzi de lucru](gestionare-comenzi-de-lucru.md)."
+msgstr "See [Manage work orders](gestionare-comenzi-de-lucru.md)."
+
+msgid "Vreți să redeschideți o comandă efectuată cu **Setează în curs**."
+msgstr "You want to reopen a done order with **Set to In Progress**."
+
+msgid "Butonul afectează notele contabile. Cereți întâi acordul contabilului."
+msgstr "The button affects the journal entries. Ask your accountant for approval first."
+
+msgid "Vreți să desfaceți produsul fabricat."
+msgstr "You want to disassemble the manufactured product."
+
+msgid "Vedeți [Gestionare comenzi de dezmembrare](gestionare-comenzi-de-dezmembrare.md)."
+msgstr "See [Manage unbuild orders](gestionare-comenzi-de-dezmembrare.md)."
+
+msgid "**Proces:** PD004"
+msgstr "**Process:** PD004"
+

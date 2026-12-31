@@ -1,0 +1,229 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurare tipuri de concediu"
+msgstr "Configure time off types"
+
+msgid "Tipul de concediu stabilește cum cere angajatul zilele libere și cine le aprobă. În Odoo 20, tipurile de concediu se numesc **Tipuri de timp**."
+msgstr "The time off type sets how the employee requests days off and who approves them. In Odoo 20, time off types are called **Time Types**."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de dreptul de **Administrator** în aplicația **Concediu**."
+msgstr "You need the **Administrator** access right in the **Time Off** app."
+
+msgid "Verificați lista înainte să creați un tip nou. Odoo are deja tipurile uzuale."
+msgstr "Check the list before you create a new type. Odoo already has the usual types."
+
+msgid "1. Deschideți lista de tipuri"
+msgstr "1\\. Open the list of types"
+
+msgid "Deschideți **Concediu → Configurare → Tipuri de timp**."
+msgstr "Open **Time Off → Configuration → Time Types**."
+
+msgid "Lista conține și tipuri care nu sunt concedii, de exemplu **Loc de muncă** sau orele suplimentare."
+msgstr "The list also contains types that are not time off, for example **Work** or overtime."
+
+msgid "Alegeți tipul pentru România"
+msgstr "Choose the type for Romania"
+
+msgid "Unele tipuri apar de două ori: cu **Țară** România și fără țară. La cererea de concediu, o companie din România vede numai tipurile cu **Țară** România."
+msgstr "Some types appear twice: with **Country** Romania and without a country. In a time off request, a company in Romania sees only the types with **Country** Romania."
+
+msgid "Apăsați pictograma de coloane din dreapta sus a listei."
+msgstr "Click the columns icon at the top right of the list."
+
+msgid "Bifați **Țară**."
+msgstr "Select **Country**."
+
+msgid "Modificați tipul care are **România** în coloana **Țară**."
+msgstr "Change the type that has **Romania** in the **Country** column."
+
+msgid "![Lista de tipuri de timp cu coloana Țară, cu același tip o dată fără țară și o dată cu România](images/tip_lista.png)"
+msgstr "![The list of time types with the Country column, with the same type once without a country and once with Romania](images/tip_lista.png)"
+
+msgid "Lista de tipuri de timp cu coloana Țară, cu același tip o dată fără țară și o dată cu România"
+msgstr "The list of time types with the Country column, with the same type once without a country and once with Romania"
+
+msgid "2. Creați un tip nou"
+msgstr "2\\. Create a new type"
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "Completați numele, de exemplu „Concediu pentru studii”."
+msgstr "Fill in the name, for example \"Study leave\"."
+
+msgid "Completați **Cod**, de exemplu „STD”. Codul este obligatoriu și unic pentru o țară."
+msgstr "Fill in **Code**, for example \"STD\". The code is mandatory and unique for a country."
+
+msgid "Lăsați **Țară** pe **România**. Fără țară, tipul nu apare în cererile unei companii din România."
+msgstr "Keep **Country** as **Romania**. Without a country, the type does not appear in the requests of a company in Romania."
+
+msgid "La **Considerat drept**, selectați **Absență** pentru un concediu."
+msgstr "In **Considered as**, select **Absence** for time off."
+
+msgid "La **Unitate**, selectați **Zile**. Un tip nou are implicit **Ore**."
+msgstr "In **Unit**, select **Days**. A new type has **Hours** by default."
+
+msgid "La **Tip durată**, selectați **Zi întreagă**, **Jumătate de zi** sau **Ore Personalizate**."
+msgstr "In **Duration Type**, select **Full Day**, **Half Day** or **Custom Hours**."
+
+msgid "La **Disponibilitate**, lăsați bifat **Concediu**."
+msgstr "In **Availability**, keep **Time Off** selected."
+
+msgid "![Antetul unui tip de concediu nou, cu unitatea Zile și țara România](images/tip_antet.png)"
+msgstr "![The header of a new time off type, with the Days unit and the country Romania](images/tip_antet.png)"
+
+msgid "Antetul unui tip de concediu nou, cu unitatea Zile și țara România"
+msgstr "The header of a new time off type, with the Days unit and the country Romania"
+
+msgid "3. Stabiliți aprobarea și alocarea"
+msgstr "3\\. Set the approval and the allocation"
+
+msgid "Lucrați în pagina **Concediu** a formularului."
+msgstr "Work on the **Time Off** tab of the form."
+
+msgid "La **Aprobare**, în secțiunea **Cereri Concediu**, selectați cine aprobă cererea:"
+msgstr "In **Approval**, in the **Time Off Requests** section, select who approves the request:"
+
+msgid "Opțiune"
+msgstr "Option"
+
+msgid "Cine aprobă"
+msgstr "Who approves"
+
+msgid "**Fără**"
+msgstr "**Without**"
+
+msgid "Nimeni. Odoo aprobă cererea automat."
+msgstr "Nobody. Odoo approves the request automatically."
+
+msgid "**De către responsabilul de Resurse Umane**"
+msgstr "**By HR Responsible**"
+
+msgid "Un responsabil de concedii."
+msgstr "A time off manager."
+
+msgid "**De către aprobatorul concediilor**"
+msgstr "**By Time Off Approver**"
+
+msgid "Aprobatorul din fișa angajatului."
+msgstr "The approver on the employee form."
+
+msgid "**De către responsabilul HR și aprobatorul concediilor**"
+msgstr "**By HR Responsible and Time Off Approver**"
+
+msgid "Ambii, în două etape."
+msgstr "Both, in two steps."
+
+msgid "În secțiunea **Alocare**:"
+msgstr "In the **Allocation** section:"
+
+msgid "Bifați **Necesită alocare** dacă angajatul primește un număr de zile. Fără bifă, angajatul cere concediul fără limită."
+msgstr "Select **Requires Allocation** if the employee receives a number of days. Without it, the employee requests time off without a limit."
+
+msgid "Dacă angajatul poate cere zile suplimentare, bifați **Permite cererile angajaților**."
+msgstr "If the employee can request additional days, select **Allow Employee Requests**."
+
+msgid "Apoi selectați la **Aprobare** cine aprobă cererea de alocare."
+msgstr "Then, in **Approval**, select who approves the allocation request."
+
+msgid "![Pagina Concediu a tipului de timp, cu aprobarea, alocarea și opțiunile de configurare](images/tip_concediu.png)"
+msgstr "![The Time Off tab of the time type, with the approval, the allocation and the configuration options](images/tip_concediu.png)"
+
+msgid "Pagina Concediu a tipului de timp, cu aprobarea, alocarea și opțiunile de configurare"
+msgstr "The Time Off tab of the time type, with the approval, the allocation and the configuration options"
+
+msgid "4. Completați opțiunile și salvați"
+msgstr "4\\. Fill in the options and save"
+
+msgid "Efect"
+msgstr "Effect"
+
+msgid "**Contorizează zilele ca**"
+msgstr "**Count Days as**"
+
+msgid "**Zile lucrătoare** sau **Zile calendaristice**."
+msgstr "**Working Days** or **Calendar Days**."
+
+msgid "**Ignoră sărbătorile legale**"
+msgstr "**Ignore Public Holidays**"
+
+msgid "Sărbătorile legale intră în durata concediului."
+msgstr "Public holidays count in the duration of the time off."
+
+msgid "**Ascunde pe tabloul de bord**"
+msgstr "**Hide On Dashboard**"
+
+msgid "Soldul nu apare în tabloul angajatului."
+msgstr "The balance does not appear in the dashboard of the employee."
+
+msgid "**Se solicită document justificativ**"
+msgstr "**Supporting Document Expected**"
+
+msgid "Angajatul vede că are de atașat un document."
+msgstr "The employee sees that a document must be attached."
+
+msgid "**Permite valori negative**"
+msgstr "**Allow Negative**"
+
+msgid "Soldul poate coborî sub zero, până la limita pe care o completați."
+msgstr "The balance can go below zero, down to the limit that you fill in."
+
+msgid "**Atenție:** pentru concediul de odihnă, lăsați **Zile lucrătoare** și nu bifați **Ignoră sărbătorile legale**."
+msgstr "**Warning:** for annual leave, keep **Working Days** and do not select **Ignore Public Holidays**."
+
+msgid "Opțiunea **Permite valori negative** apare doar dacă tipul necesită alocare."
+msgstr "The **Allow Negative** option appears only if the type requires an allocation."
+
+msgid "Apoi salvați formularul."
+msgstr "Then save the form."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Angajatul nu vede tipul în cerere"
+msgstr "The employee does not see the type in the request"
+
+msgid "Verificați **Țară**, bifa **Concediu** și, dacă tipul o cere, alocarea angajatului."
+msgstr "Check **Country**, the **Time Off** checkbox and, if the type requires it, the allocation of the employee."
+
+msgid "Vedeți în formular și un câmp **Cod** cu valoarea **L**"
+msgstr "The form also shows a **Code** field with the value **L**"
+
+msgid "Este simbolul din raportul de prezență. Vedeți articolul [Export Foaie Colectivă de prezență](export-foaie-colectiva-de-prezenta.md)."
+msgstr "It is the symbol in the attendance report. See the article [Export the collective attendance sheet](export-foaie-colectiva-de-prezenta.md)."
+
+msgid "Cine este responsabilul de Resurse Umane"
+msgstr "Who the Human Resources responsible is"
+
+msgid "Fișa angajatului, pagina **Setări**, câmpul **Responsabil HR**."
+msgstr "The employee form, the **Settings** tab, the **HR Responsible** field."
+
+msgid "Vedeți și articolele [Cerere de concediu](cerere-de-concediu.md) și [Configurare plan de acumulare](configurare-plan-de-acumulare.md)."
+msgstr "See also the articles [Time off request](cerere-de-concediu.md) and [Configure an accrual plan](configurare-plan-de-acumulare.md)."
+
+msgid "**Proces:** RU003"
+msgstr "**Process:** RU003"
+

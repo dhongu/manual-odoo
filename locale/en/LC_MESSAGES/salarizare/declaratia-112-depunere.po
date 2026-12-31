@@ -1,0 +1,163 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Depunerea și plata declarației 112"
+msgstr "Submit and pay Declaration 112"
+
+msgid "După validare, generați fișierul, depuneți declarația la ANAF și pregătiți plățile. Odoo nu depune singur declarația."
+msgstr "After validation, generate the file, submit the declaration to ANAF and prepare the payments. Odoo does not submit the declaration by itself."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Declarația este verificată și validată. Vedeți [Declarația 112](declaratia-112.md)."
+msgstr "The declaration is checked and validated. See [Declaration 112](declaratia-112.md)."
+
+msgid "Aveți un certificat digital calificat."
+msgstr "You have a qualified digital certificate."
+
+msgid "1. Generați fișierul"
+msgstr "1\\. Generate the file"
+
+msgid "Apăsați **Generează XML**."
+msgstr "Click **Generate XML**."
+
+msgid "Verificați **Nume fișier XML**."
+msgstr "Check **XML Filename**."
+
+msgid "Apăsați **Descarcă XML**."
+msgstr "Click **Download XML**."
+
+msgid "**Atenție:** după **Descarcă XML**, declarația nu se mai poate modifica. Dacă depuneți PDF-ul, apăsați **Descarcă XML** numai după ce ANAF a acceptat declarația."
+msgstr "**Warning:** after **Download XML**, the declaration can no longer be changed. If you submit the PDF, click **Download XML** only after ANAF has accepted the declaration."
+
+msgid "Pentru formularul PDF al ANAF, apăsați **Descarcă PDF (Soft A)**. Butonul apare pentru declarațiile din 2026 și din anii următori."
+msgstr "For the ANAF PDF form, click **Download PDF (Soft A)**. The button appears for declarations from 2026 and the following years."
+
+msgid "![Declarația validată, cu butoanele de generare și descărcare și numele fișierului încadrate](images/d112_08_validata.png)"
+msgstr "![The validated declaration, with the generation and download buttons and the file name framed](images/d112_08_validata.png)"
+
+msgid "Declarația validată, cu butoanele de generare și descărcare și numele fișierului încadrate"
+msgstr "The validated declaration, with the generation and download buttons and the file name framed"
+
+msgid "Declarația trece în starea **Exportat**. Această stare arată că fișierul este descărcat, nu că ANAF a primit declarația."
+msgstr "The declaration moves to the **Exported** state. This state shows that the file is downloaded, not that ANAF has received the declaration."
+
+msgid "![Declarația în starea Exportat](images/d112_09_exportata.png)"
+msgstr "![The declaration in the Exported state](images/d112_09_exportata.png)"
+
+msgid "Declarația în starea Exportat"
+msgstr "The declaration in the Exported state"
+
+msgid "2. Depuneți declarația la ANAF"
+msgstr "2\\. Submit the declaration to ANAF"
+
+msgid "Deschideți PDF-ul în Adobe Reader."
+msgstr "Open the PDF in Adobe Reader."
+
+msgid "Apăsați **1.ACTUALIZEAZA ANGAJATOR**, apoi **2.VALIDARE**."
+msgstr "Click **1.ACTUALIZEAZA ANGAJATOR** (update employer), then **2.VALIDARE** (validation)."
+
+msgid "Dacă validarea are erori, corectați datele în Odoo și descărcați din nou PDF-ul."
+msgstr "If the validation has errors, correct the data in Odoo and download the PDF again."
+
+msgid "Comparați angajații și totalul de plată cu declarația din Odoo."
+msgstr "Compare the employees and the total to pay with the declaration in Odoo."
+
+msgid "Semnați formularul cu certificatul calificat și depuneți-l pe portalul ANAF."
+msgstr "Sign the form with the qualified certificate and submit it on the ANAF portal."
+
+msgid "Descărcați recipisa și verificați că nu are erori. O declarație cu erori fatale nu este preluată."
+msgstr "Download the receipt and check that it has no errors. A declaration with fatal errors is not accepted."
+
+msgid "Odoo nu primește recipisa, deci puteți atașa fișierul la declarație."
+msgstr "Odoo does not receive the receipt, so you can attach the file to the declaration."
+
+msgid "3. Pregătiți plățile"
+msgstr "3\\. Prepare the payments"
+
+msgid "Înainte de prima plată, completați în setările ANAF **D112 — Cont Trezorerie** și **D112 — Cont CAM Trezorerie**. Completați și conturile **D112** pentru CAS, CASS, contribuția pentru muncă și impozit."
+msgstr "Before the first payment, fill in **D112 — Treasury Account** and **D112 — Treasury CAM Account** in the ANAF settings. Also fill in the **D112** accounts for CAS, CASS, the labor contribution and the income tax."
+
+msgid "Pe declarația inițială, apăsați **Pregătește plăți**."
+msgstr "On the initial declaration, click **Prepare Payments**."
+
+msgid "Deschideți **Plăți** și verificați suma, contul și data fiecărei plăți."
+msgstr "Open **Payments** and check the amount, the account and the date of each payment."
+
+msgid "Confirmați plățile."
+msgstr "Confirm the payments."
+
+msgid "Odoo creează câte o plată în ciornă pentru fiecare obligație. Banca primește ordinul de plată separat."
+msgstr "Odoo creates one draft payment for each obligation. The bank receives the payment order separately."
+
+msgid "Termenul de plată din decembrie este 21 decembrie sau ultima zi lucrătoare dinainte."
+msgstr "The December payment deadline is December 21 or the last working day before it."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Mesaj sau situație"
+msgstr "Message or situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "XML-ul generat nu este valid conform schemei ANAF"
+msgstr "The generated XML is not valid according to the ANAF schema"
+
+msgid "Citiți rândul de sub mesaj. Acesta numește câmpul cu problemă."
+msgstr "Read the line under the message. It names the field with the problem."
+
+msgid "Mesajul numește atributul `D_23`"
+msgstr "The message names the attribute `D_23`"
+
+msgid "Completați codul de diagnostic, ca mai jos."
+msgstr "Fill in the diagnosis code, as below."
+
+msgid "Compania '…' nu are …"
+msgstr "The company '…' does not have …"
+
+msgid "Completați în setări sau pe firmă data numită în mesaj."
+msgstr "Fill in, in the settings or on the company, the data named in the message."
+
+msgid "Setați contul Trezoreriei…"
+msgstr "Set the Treasury account…"
+
+msgid "Completați contul în setările ANAF."
+msgstr "Fill in the account in the ANAF settings."
+
+msgid "Declarația exportată nu poate fi resetată. Creați o rectificativă."
+msgstr "The exported declaration cannot be reset. Create an amending declaration."
+
+msgid "Cereți ajutorul contabilului. Rectificativa din Odoo nu este încă descrisă în manual."
+msgstr "Ask the accountant for help. The amending declaration from Odoo is not yet described in the manual."
+
+msgid "Completați codul de diagnostic în declarație"
+msgstr "Fill in the diagnosis code in the declaration"
+
+msgid "Folosiți acești pași dacă fluturașul este validat și certificatul nu are cod."
+msgstr "Use these steps if the payslip is validated and the certificate has no code."
+
+msgid "Deschideți pagina **Concedii medicale**."
+msgstr "Open the **Medical Leave** tab."
+
+msgid "Din butonul de coloane, afișați **Cod diagnostic (D_23)**."
+msgstr "From the columns button, show **Diagnosis Code (D_23)**."
+
+msgid "Completați codul de pe certificat, salvați și apăsați din nou **Generează XML**."
+msgstr "Fill in the code from the certificate, save and click **Generate XML** again."
+

@@ -1,0 +1,163 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Îmbinare contacte"
+msgstr "Merge contacts"
+
+msgid "Îmbinarea unește contactele duplicate într-o singură fișă. Documentele fișelor absorbite trec pe fișa păstrată."
+msgstr "Merging combines duplicate contacts into a single form. The documents of the absorbed forms move to the kept form."
+
+msgid "**Atenție:** îmbinarea este definitivă. Fișele absorbite se șterg. Verificați că sunt aceeași persoană sau aceeași firmă."
+msgstr "**Warning:** merging is permanent. The absorbed forms are deleted. Make sure that they are the same person or the same company."
+
+msgid "Îmbinarea mută și facturile din lunile închise. Declarațiile și e-Facturile deja trimise nu se modifică."
+msgstr "Merging also moves the invoices from closed months. Tax returns and e-invoices that were already sent do not change."
+
+msgid "Dacă fișele au coduri fiscale sau adrese diferite, sau documente deja declarate, întrebați întâi contabilul. Atenție și la același cod scris cu și fără **RO**."
+msgstr "If the forms have different tax IDs or addresses, or documents already declared, ask the accountant first. Be careful also with the same number written with and without **RO**."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de dreptul de a crea și modifica contacte."
+msgstr "You need the access right to create and edit contacts."
+
+msgid "Dacă nu sunteți administrator, contactele trebuie să aibă același email."
+msgstr "If you are not an administrator, the contacts must have the same email."
+
+msgid "Nu îmbinați două firme cu coduri fiscale diferite, deoarece facturile ar trece de la o firmă la alta."
+msgstr "Do not merge two companies with different tax IDs, because the invoices would move from one company to the other."
+
+msgid "1. Selectați contactele"
+msgstr "1\\. Select the contacts"
+
+msgid "Deschideți **Contacte → Contacte**, în vizualizarea listă."
+msgstr "Open **Contacts → Contacts**, in the list view."
+
+msgid "Bifați cel mult trei contacte."
+msgstr "Select at most three contacts."
+
+msgid "Apăsați **Acțiuni → Îmbină**."
+msgstr "Click **Actions → Merge**."
+
+msgid "![Lista de contacte cu două rânduri bifate și meniul Acțiuni deschis](images/con_imbinare_actiuni.png)"
+msgstr "![The contact list with two rows selected and the Actions menu open](images/con_imbinare_actiuni.png)"
+
+msgid "Lista de contacte cu două rânduri bifate și meniul Acțiuni deschis"
+msgstr "The contact list with two rows selected and the Actions menu open"
+
+msgid "2. Verificați și îmbinați"
+msgstr "2\\. Check and merge"
+
+msgid "Scoateți din listă, cu **×**, contactele care nu sunt dubluri."
+msgstr "Use **×** to remove from the list the contacts that are not duplicates."
+
+msgid "La **Contact destinatar**, selectați fișa care rămâne."
+msgstr "In **Destination Contact**, select the form that remains."
+
+msgid "Apăsați **Îmbină contacte**, apoi **Închide**."
+msgstr "Click **Merge Contacts**, then **Close**."
+
+msgid "![Asistentul Îmbină, cu contactul destinatar și cele două contacte din listă](images/con_imbinare_asistent.png)"
+msgstr "![The Merge wizard, with the destination contact and the two contacts in the list](images/con_imbinare_asistent.png)"
+
+msgid "Asistentul Îmbină, cu contactul destinatar și cele două contacte din listă"
+msgstr "The Merge wizard, with the destination contact and the two contacts in the list"
+
+msgid "Fișa păstrată își păstrează valorile completate. Câmpurile ei goale, de exemplu telefonul sau codul poștal, pot primi valorile de pe fișele absorbite."
+msgstr "The kept form keeps its filled-in values. Its empty fields, for example the phone or the ZIP code, can get the values from the absorbed forms."
+
+msgid "Căutați dublurile (modul opțional)"
+msgstr "Find duplicates (optional module)"
+
+msgid "Modulul **Comasare parteneri** găsește contactele probabil duplicate. Căutarea nu modifică nimic."
+msgstr "The **Partner Merge** module finds contacts that are probably duplicates. The search does not change anything."
+
+msgid "3. Rulați o căutare"
+msgstr "3\\. Run a search"
+
+msgid "Deschideți **Comasare parteneri → Caută dubluri** și apăsați **Nou(ă)**."
+msgstr "Open **Partner Merge → Find Duplicates** and click **New**."
+
+msgid "Verificați criteriile: **Același CUI**, **Același telefon**, **Același email**, **Nume asemănător**."
+msgstr "Check the criteria: **Same VAT**, **Same phone**, **Same email**, **Similar name**."
+
+msgid "Apăsați **Caută**."
+msgstr "Click **Search**."
+
+msgid "![Formularul unei căutări de dubluri, cu criteriile de potrivire](images/con_dubluri_criterii.png)"
+msgstr "![The form of a duplicate search, with the matching criteria](images/con_dubluri_criterii.png)"
+
+msgid "Formularul unei căutări de dubluri, cu criteriile de potrivire"
+msgstr "The form of a duplicate search, with the matching criteria"
+
+msgid "4. Decideți pentru fiecare grup"
+msgstr "4\\. Decide for each group"
+
+msgid "În pagina **Grupuri**, citiți **Scor** și **Motive**."
+msgstr "On the **Groups** tab, read **Score** and **Reasons**."
+
+msgid "Apăsați **Îmbină** sau **Nu sunt dubluri**."
+msgstr "Click **Merge** or **Not duplicates**."
+
+msgid "![Rezultatul căutării: două grupuri, unul pe același email și unul pe același telefon](images/con_dubluri_grupuri.png)"
+msgstr "![The search result: two groups, one on the same email and one on the same phone](images/con_dubluri_grupuri.png)"
+
+msgid "Rezultatul căutării: două grupuri, unul pe același email și unul pe același telefon"
+msgstr "The search result: two groups, one on the same email and one on the same phone"
+
+msgid "**Îmbină** deschide același asistent ca la pasul 2. Perechile marcate **Nu sunt dubluri** nu mai sunt propuse."
+msgstr "**Merge** opens the same wizard as in step 2. Pairs marked **Not duplicates** are not proposed again."
+
+msgid "Pentru firme cu același CUI, pe volume mari, există **Loturi de comasare**, cu analiză și simulare înainte de aplicare. Folosiți-le împreună cu contabilul."
+msgstr "For companies with the same CUI (Romanian tax ID), in large volumes, there are **Merge Batches**, with analysis and simulation before they are applied. Use them together with the accountant."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Mesaj sau situație"
+msgstr "Message or situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "**Toate contactele trebuie să aibă același e-mail.**"
+msgstr "**All contacts must have the same email.**"
+
+msgid "Cereți administratorului să îmbine contactele sau corectați emailul."
+msgstr "Ask the administrator to merge the contacts, or correct the email."
+
+msgid "**Nu puteți îmbina un contact cu unul dintre părinții săi.**"
+msgstr "**You cannot merge a contact with one of his parent.**"
+
+msgid "Scoateți din listă firma sau persoana ei de contact."
+msgstr "Remove the company or its contact person from the list."
+
+msgid "**You cannot merge contacts linked to more than one user**"
+msgstr "**You cannot merge contacts linked to more than one user**"
+
+msgid "Contactele au mai mulți utilizatori. Lămuriți conturile de utilizator."
+msgstr "The contacts have several users. Sort out the user accounts."
+
+msgid "**Din motive de siguranță, nu aveți posibilitatea să îmbinați mai mult de 3 contacte împreună.**"
+msgstr "**For safety reasons, you cannot merge more than 3 contacts together.**"
+
+msgid "Îmbinați câte trei contacte."
+msgstr "Merge three contacts at a time."
+
+msgid "**Proces:** CT003"
+msgstr "**Process:** CT003"
+

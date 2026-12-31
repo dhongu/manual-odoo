@@ -1,0 +1,157 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Gestionare operații producție"
+msgstr "Manage manufacturing operations"
+
+msgid "Operațiile sunt pașii de lucru dintr-o listă de materiale. Fiecare operație are un centru de lucru și o durată. La confirmarea comenzii de producție, operațiile devin comenzi de lucru."
+msgstr "Operations are the work steps in a bill of materials. Each operation has a work center and a duration. When you confirm the manufacturing order, the operations become work orders."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Deschideți **Producție → Configurare → Setări**, bifați **Comenzi de lucru** și salvați."
+msgstr "Open **Manufacturing → Configuration → Settings**, select **Work Orders** and save."
+
+msgid "Centrele de lucru există (vedeți [Definire centre de lucru](definire-centre-de-lucru.md))."
+msgstr "The work centers exist (see [Define work centers](definire-centre-de-lucru.md))."
+
+msgid "Lista de materiale există (vedeți [Gestionare liste de materiale](gestionare-liste-de-materiale.md))."
+msgstr "The bill of materials exists (see [Manage bills of materials](gestionare-liste-de-materiale.md))."
+
+msgid "1. Deschideți lista de materiale"
+msgstr "1\\. Open the bill of materials"
+
+msgid "Deschideți **Producție → Produse → Liste de materiale**."
+msgstr "Open **Manufacturing → Products → Bills of Materials**."
+
+msgid "Deschideți lista produsului."
+msgstr "Open the list of the product."
+
+msgid "2. Adăugați o operație"
+msgstr "2\\. Add an operation"
+
+msgid "Deschideți pagina **Operații**."
+msgstr "Open the **Operations** tab."
+
+msgid "Apăsați **Adaugă Operațiune**. Dacă există deja operații, apăsați **Adăugă o linie**."
+msgstr "Click **Add Operation**. If there are already operations, click **Add a line**."
+
+msgid "![Pagina Operații a listei de materiale, cu butonul Adaugă Operațiune](images/ope_01_pagina_operatii.png)"
+msgstr "![Operations tab of the bill of materials, with the Add Operation button](images/ope_01_pagina_operatii.png)"
+
+msgid "Pagina Operații a listei de materiale, cu butonul Adaugă Operațiune"
+msgstr "Operations tab of the bill of materials, with the Add Operation button"
+
+msgid "3. Completați detaliile operației"
+msgstr "3\\. Fill in the details of the operation"
+
+msgid "Completați numele operației."
+msgstr "Fill in the name of the operation."
+
+msgid "Selectați **Centru de lucru**."
+msgstr "Select the **Work Center**."
+
+msgid "La **Cost bazat pe**, alegeți **Timp actual** (timpul înregistrat) sau **Timp teoretic** (timpul estimat)."
+msgstr "In **Cost based on**, select **Actual time** (the recorded time) or **Theoretical time** (the estimated time)."
+
+msgid "La **Durată calculată**, alegeți **Fix** și completați **Durată implicită**."
+msgstr "In **Duration Computation**, select **Fixed** and fill in **Default Duration**."
+
+msgid "![Formularul operației cu nume, centru de lucru, cost și durată](images/ope_02_detalii_operatie.png)"
+msgstr "![Operation form with name, work center, cost and duration](images/ope_02_detalii_operatie.png)"
+
+msgid "Formularul operației cu nume, centru de lucru, cost și durată"
+msgstr "Operation form with name, work center, cost and duration"
+
+msgid "Câmpul **Durată Totală** adaugă timpii de pregătire și curățare din centrul de lucru. Cu **Calculat**, Odoo estimează durata din ultimele comenzi de lucru terminate."
+msgstr "The **Total Duration** field adds the setup and cleanup times of the work center. With **Computed**, Odoo estimates the duration from the last finished work orders."
+
+msgid "Câmpul **Aplicați pe variante** apare cu **Variante** activate. Dacă îl lăsați gol, operația se aplică tuturor variantelor."
+msgstr "The **Apply on Variants** field appears when **Variants** are enabled. If you leave it empty, the operation applies to all variants."
+
+msgid "4. Adăugați instrucțiuni"
+msgstr "4\\. Add instructions"
+
+msgid "În pagina **Instrucțiuni**, apăsați **Adăugă o linie**."
+msgstr "On the **Instructions** tab, click **Add a line**."
+
+msgid "Completați titlul și **Tip**, de exemplu **Instrucțiuni**."
+msgstr "Fill in the title and the **Type**, for example **Instructions**."
+
+msgid "Scrieți textul în pagina **Instrucțiuni** sau adăugați un fișier în pagina **Atașament**."
+msgstr "Write the text on the **Instructions** tab or add a file on the **Attachment** tab."
+
+msgid "Apăsați **Salvează & Închide**."
+msgstr "Click **Save & Close**."
+
+msgid "![Fereastra instrucțiunii, cu titlu, tip, text și butonul Salvează & Închide](images/ope_03_instructiuni.png)"
+msgstr "![Instruction window, with title, type, text and the Save & Close button](images/ope_03_instructiuni.png)"
+
+msgid "Fereastra instrucțiunii, cu titlu, tip, text și butonul Salvează & Închide"
+msgstr "Instruction window, with title, type, text and the Save & Close button"
+
+msgid "Operatorul vede instrucțiunile când lucrează la comanda de lucru (vedeți [Gestionare comenzi de lucru](gestionare-comenzi-de-lucru.md))."
+msgstr "The operator sees the instructions when they work on the work order (see [Manage work orders](gestionare-comenzi-de-lucru.md))."
+
+msgid "5. Stabiliți ordinea operațiilor"
+msgstr "5\\. Set the order of the operations"
+
+msgid "Salvați operația și reveniți la lista de materiale."
+msgstr "Save the operation and go back to the bill of materials."
+
+msgid "Trageți operațiile de mânerul din stânga, în ordinea reală de execuție."
+msgstr "Drag the operations by the handle on the left, in the actual execution order."
+
+msgid "![Operațiile listei, în ordine, cu mânerul de tragere](images/ope_04_ordine.png)"
+msgstr "![Operations of the list, in order, with the drag handle](images/ope_04_ordine.png)"
+
+msgid "Operațiile listei, în ordine, cu mânerul de tragere"
+msgstr "Operations of the list, in order, with the drag handle"
+
+msgid "Toate operațiile se văd și în **Producție → Configurare → Operații**."
+msgstr "You can also see all operations in **Manufacturing → Configuration → Operations**."
+
+msgid "![Lista de operații cu lista de materiale, centrul de lucru și durata](images/ope_05_lista_operatii.png)"
+msgstr "![List of operations with the bill of materials, work center and duration](images/ope_05_lista_operatii.png)"
+
+msgid "Lista de operații cu lista de materiale, centrul de lucru și durata"
+msgstr "List of operations with the bill of materials, work center and duration"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "O operație poate începe doar după alta."
+msgstr "An operation can start only after another one."
+
+msgid "În pagina **Diverse** a listei de materiale, bifați **Dependențe personalizate între operații**. Apoi completați operațiile care o blochează."
+msgstr "On the **Miscellaneous** tab of the bill of materials, select **Custom Operation Dependencies**. Then fill in the operations that block it."
+
+msgid "Aveți operații identice în altă listă."
+msgstr "You have identical operations in another list."
+
+msgid "Apăsați **Copiază operațiile existente**."
+msgstr "Click **Copy Existing Operations**."
+
+msgid "**Proces:** PD002"
+msgstr "**Process:** PD002"
+

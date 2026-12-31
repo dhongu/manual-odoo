@@ -1,0 +1,217 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Obiecte de inventar: scoatere din gestiune și reconciliere"
+msgstr "Inventory items: removal from stock and reconciliation"
+
+msgid "Acest articol continuă articolul [Obiecte de Inventar (303/603/8035)](obiecte-de-inventar-303-603-8035.md). Arată cum scoateți un obiect dat în folosință și cum verificați contul 8035."
+msgstr "This article continues the article [Inventory Items (303/603/8035)](obiecte-de-inventar-303-603-8035.md). It shows how to remove an item that is in use and how to check account 8035."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Obiectul are fișa în starea **Dat în Folosință**."
+msgstr "The record of the item is in the **In Use** state."
+
+msgid "Aveți drepturile descrise în primul articol."
+msgstr "You have the access rights described in the first article."
+
+msgid "4. Scoateți obiectul din gestiune"
+msgstr "4\\. Remove the item from stock"
+
+msgid "Pe fișa dată în folosință, apăsați **Scoate din Gestiune**."
+msgstr "On the record in use, click **Remove from Stock**."
+
+msgid "Completați **Data Scoatere**, **Tip Scoatere** și **Motiv**."
+msgstr "Fill in **Removal Date**, **Removal Type** and **Reason**."
+
+msgid "Selectați **Comisie Inventariere**. Odoo nu o cere obligatoriu, dar procesul-verbal de casare trebuie completat de comisie."
+msgstr "Select the **Inventory Committee**. Odoo does not require it, but the committee must fill in the scrapping minutes."
+
+msgid "Apăsați **Confirmă și Tipărește PV**."
+msgstr "Click **Confirm and Print Minutes**."
+
+msgid "![Fereastra de scoatere din gestiune cu data, tipul, motivul și comisia](images/obi_08_scoatere.png)"
+msgstr "![Removal from stock window with the date, type, reason and committee](images/obi_08_scoatere.png)"
+
+msgid "Fereastra de scoatere din gestiune cu data, tipul, motivul și comisia"
+msgstr "Removal from stock window with the date, type, reason and committee"
+
+msgid "Urmarea depinde de **Tip Scoatere**:"
+msgstr "The result depends on the **Removal Type**:"
+
+msgid "Tip"
+msgstr "Type"
+
+msgid "Stare după confirmare"
+msgstr "State after confirmation"
+
+msgid "Note, pentru obiectul din exemplu"
+msgstr "Entries, for the item in the example"
+
+msgid "**Restituit în magazie**"
+msgstr "**Returned to Store**"
+
+msgid "**Recepționat (în stoc 303)**; obiectul revine în stoc."
+msgstr "**Received (in stock 303)**; the item returns to stock."
+
+msgid "603000 și 303000 cu −900 lei (storno în roșu); 803999 = 803500, 900 lei."
+msgstr "603000 and 303000 with −900 lei (reversal in red); 803999 = 803500, 900 lei."
+
+msgid "**Casată**"
+msgstr "**Scrapped**"
+
+msgid "**Scos din Gestiune**."
+msgstr "**Removed from Stock**."
+
+msgid "Numai 803999 = 803500, 900 lei."
+msgstr "Only 803999 = 803500, 900 lei."
+
+msgid "**Pierdută / Lipsă**, neimputată"
+msgstr "**Lost / Missing**, not charged"
+
+msgid "Numai ieșirea din 8035."
+msgstr "Only the issue from 8035."
+
+msgid "**Pierdută / Lipsă**, cu **Imputat**"
+msgstr "**Lost / Missing**, with **Charged to**"
+
+msgid "Ieșirea din 8035 și creanța, fără TVA: 428200 = 758800 pentru salariat; contul 461 = 758800 pentru terț."
+msgstr "The issue from 8035 and the receivable, without VAT: 428200 = 758800 for an employee; account 461 = 758800 for a third party."
+
+msgid "În tabel, primul cont este cel debitat. La casare nu apare o cheltuială nouă: costul a fost înregistrat pe 603000 la darea în folosință. Dacă rezultă materiale care se pot folosi sau vinde, anunțați contabilul; Odoo nu le înregistrează."
+msgstr "In the table, the first account is the debited one. On scrapping, no new expense appears: the cost was recorded on 603000 when the item was put in use. If materials result that can be used or sold, tell the accountant; Odoo does not record them."
+
+msgid "Fișa scoasă din gestiune păstrează tipul scoaterii, comisia, motivul și notele."
+msgstr "The removed record keeps the removal type, the committee, the reason and the entries."
+
+msgid "![Fișa unui obiect casat cu starea Scos din Gestiune, tipul scoaterii și documentele contabile](images/obi_10_fisa_scoasa.png)"
+msgstr "![Record of a scrapped item with the Removed from Stock state, the removal type and the accounting documents](images/obi_10_fisa_scoasa.png)"
+
+msgid "Fișa unui obiect casat cu starea Scos din Gestiune, tipul scoaterii și documentele contabile"
+msgstr "Record of a scrapped item with the Removed from Stock state, the removal type and the accounting documents"
+
+msgid "**Restituirea** în același an anulează cheltuiala, la valoarea fișei. Fără contabilitatea de stoc românească, nota este 303000 = 603000, în negru. Obiectul poate fi dat din nou în folosință."
+msgstr "A **return** in the same year cancels the expense, at the record value. Without Romanian stock accounting, the entry is 303000 = 603000, in black. The item can be put in use again."
+
+msgid "Pentru o lipsă imputată, selectați **Imputat**, alegeți salariat sau terț și completați **Persoana căreia i se impută**. Dacă lăsați **Sumă imputată** goală, Odoo folosește valoarea fișei. În exemplu, lipsa de 1.200 lei generează o creanță față de salariat."
+msgstr "For a charged shortage, select **Charged to**, select an employee or a third party and fill in **Person Charged**. If you leave **Charged Amount** empty, Odoo uses the record value. In the example, the shortage of 1,200 lei generates a receivable from the employee."
+
+msgid "Dacă firma a stabilit altă sumă în documentul de imputare, completați-o. Nota din Odoo nu înlocuiește documentele. Nu rețineți suma din salariu fără confirmarea responsabilului de personal."
+msgstr "If the company set another amount in the charging document, fill it in. The entry in Odoo does not replace the documents. Do not deduct the amount from the salary without the confirmation of the HR officer."
+
+msgid "**Atenție:** Odoo nu ajustează TVA-ul dedus la cumpărare. Contabilul decide, înainte de decontul lunii:"
+msgstr "**Warning:** Odoo does not adjust the VAT deducted on purchase. The accountant decides, before the monthly VAT return:"
+
+msgid "**Lipsă imputată:** suma imputată nu poartă TVA. Ajustarea TVA-ului dedus la cumpărare poate fi totuși necesară."
+msgstr "**Charged shortage:** the charged amount carries no VAT. An adjustment of the VAT deducted on purchase may still be necessary."
+
+msgid "**Lipsă neimputată:** TVA-ul dedus se ajustează de regulă, dacă firma nu dovedește distrugerea, pierderea sau furtul (Codul fiscal, art. 304). Cheltuiala poate fi nedeductibilă la impozitul pe profit."
+msgstr "**Uncharged shortage:** the deducted VAT is usually adjusted, if the company does not prove destruction, loss or theft (Tax Code, art. 304). The expense may be non-deductible for profit tax."
+
+msgid "**Casare:** păstrați procesul-verbal și dovada distrugerii. Fără dovezi, organul fiscal poate cere ajustarea TVA-ului."
+msgstr "**Scrapping:** keep the minutes and the proof of destruction. Without proof, the tax authority can ask for the VAT adjustment."
+
+msgid "Pentru obiectele deja date în folosință, cereți confirmarea consultantului contabil sau fiscal."
+msgstr "For items already put in use, ask the accounting or tax consultant for confirmation."
+
+msgid "Documente tipăribile"
+msgstr "Printable documents"
+
+msgid "În registru, selectați fișele, apăsați **Tipăriți** și alegeți documentul:"
+msgstr "In the register, select the records, click **Print** and select the document:"
+
+msgid "**Bon de Dare în Folosință**;"
+msgstr "**Issue Voucher**;"
+
+msgid "**PV Scoatere din Gestiune**;"
+msgstr "**Stock Removal Minutes**;"
+
+msgid "**Registru OI**."
+msgstr "**Inventory Item Register**."
+
+msgid "![Meniul Tipăriți din registru cu bonul, procesul-verbal și registrul](images/obi_11_tiparire.png)"
+msgstr "![Print menu in the register with the voucher, the minutes and the register](images/obi_11_tiparire.png)"
+
+msgid "Meniul Tipăriți din registru cu bonul, procesul-verbal și registrul"
+msgstr "Print menu in the register with the voucher, the minutes and the register"
+
+msgid "5. Reconciliați contul 8035"
+msgstr "5\\. Reconcile account 8035"
+
+msgid "În registru, selectați o fișă."
+msgstr "In the register, select a record."
+
+msgid "Apăsați **Verifică reconciliere 8035**."
+msgstr "Click **Check 8035 Reconciliation**."
+
+msgid "Odoo compară soldul contului 8035 cu valoarea tuturor obiectelor date în folosință. Dacă diferă, afișează o avertizare cu diferența."
+msgstr "Odoo compares the balance of account 8035 with the value of all items in use. If they differ, it shows a warning with the difference."
+
+msgid "![Mesajul de reconciliere 8035 cu sold egal cu valoarea obiectelor în folosință](images/obi_09_reconciliere.png)"
+msgstr "![8035 reconciliation message with the balance equal to the value of the items in use](images/obi_09_reconciliere.png)"
+
+msgid "Mesajul de reconciliere 8035 cu sold egal cu valoarea obiectelor în folosință"
+msgstr "8035 reconciliation message with the balance equal to the value of the items in use"
+
+msgid "Faceți verificarea periodic, de exemplu la inventarierea anuală. O diferență poate apărea dacă cineva modifică sau șterge manual note 8035 sau dacă valoarea fișei se schimbă după darea în folosință. Verificarea nu înlocuiește inventarierea fizică."
+msgstr "Do this check periodically, for example at the annual inventory. A difference can appear if someone changes or deletes 8035 entries manually, or if the record value changes after putting in use. The check does not replace the physical inventory."
+
+msgid "Casarea obiectelor vechi"
+msgstr "Scrapping old items"
+
+msgid "Deschideți **Obiecte de Inventar → Casare obiecte de inventar vechi**."
+msgstr "Open **Inventory Items → Scrap Old Inventory Items**."
+
+msgid "Verificați **În folosință de peste (luni)**; implicit sunt 12."
+msgstr "Check **In Use for More than (months)**; the default is 12."
+
+msgid "Completați **Constatările comisiei** și **Comisie Inventariere**."
+msgstr "Fill in **Committee Findings** and **Inventory Committee**."
+
+msgid "Scoateți din listă obiectele încă folosite, apoi apăsați **Casează și tipărește PV**."
+msgstr "Remove from the list the items still in use, then click **Scrap and Print Minutes**."
+
+msgid "![Fereastra de casare a obiectelor vechi cu numărul de luni, constatările și comisia](images/obi_12_casare_vechi.png)"
+msgstr "![Window for scrapping old items with the number of months, findings and committee](images/obi_12_casare_vechi.png)"
+
+msgid "Fereastra de casare a obiectelor vechi cu numărul de luni, constatările și comisia"
+msgstr "Window for scrapping old items with the number of months, findings and committee"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Scoateți mai multe obiecte odată."
+msgstr "You remove several items at once."
+
+msgid "Folosiți **Obiecte de Inventar → Scoatere din Gestiune (batch)**."
+msgstr "Use **Inventory Items → Remove from Stock (batch)**."
+
+msgid "Restituiți în alt an un obiect dat în folosință."
+msgstr "You return, in another year, an item that was put in use."
+
+msgid "Întrebați contabilul înainte de confirmare. Odoo folosește tot contul 603, deci micșorează cheltuielile anului curent."
+msgstr "Ask the accountant before you confirm. Odoo still uses account 603, so it reduces the expenses of the current year."
+
+msgid "**Proces:** ST013"
+msgstr "**Process:** ST013"
+

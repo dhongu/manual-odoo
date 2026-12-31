@@ -1,0 +1,298 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Reconcilieri extrase standard Odoo"
+msgstr "Bank statement reconciliation, standard Odoo"
+
+msgid "La reconciliere legați fiecare tranzacție din bancă de factura, plata sau contul ei. Faceți reconcilierea ori de câte ori primiți un extras de cont."
+msgstr "In the reconciliation, you link each bank transaction to its invoice, payment or account. Do the reconciliation each time you receive a bank statement."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți un jurnal de bancă și facturile sunt confirmate."
+msgstr "You have a bank journal and the invoices are confirmed."
+
+msgid "Aveți extrasul descărcat de la bancă sau introduceți tranzacțiile manual."
+msgstr "You have the statement downloaded from the bank, or you enter the transactions manually."
+
+msgid "1. Importați extrasul din fișier"
+msgstr "1\\. Import the statement from a file"
+
+msgid "Deschideți **Facturare → Tablou de bord**."
+msgstr "Open **Invoicing → Dashboard**."
+
+msgid "Pe cardul jurnalului de bancă, apăsați pictograma cu trei puncte."
+msgstr "On the card of the bank journal, click the three-dot icon."
+
+msgid "Sub **Nou**, apăsați **Importă fișier** și selectați fișierul."
+msgstr "Below **New**, click **Import File** and select the file."
+
+msgid "![Meniul cardului de bancă, cu opțiunea Importă fișier](images/rec_00_meniu_jurnal.png)"
+msgstr "![The menu of the bank card, with the Import File option](images/rec_00_meniu_jurnal.png)"
+
+msgid "Meniul cardului de bancă, cu opțiunea Importă fișier"
+msgstr "The menu of the bank card, with the Import File option"
+
+msgid "Pentru un fișier CSV sau Excel, Odoo afișează potrivirea coloanelor."
+msgstr "For a CSV or Excel file, Odoo shows the matching of the columns."
+
+msgid "La fiecare coloană din fișier, selectați **Câmp Odoo**:"
+msgstr "For each column in the file, select the **Odoo Field**:"
+
+msgid "**Dată**, pentru data tranzacției;"
+msgstr "**Date**, for the transaction date;"
+
+msgid "**Eticheta**, pentru descriere;"
+msgstr "**Label**, for the description;"
+
+msgid "**Nume partener**, pentru numele clientului sau al furnizorului;"
+msgstr "**Partner Name**, for the name of the customer or vendor;"
+
+msgid "**Valoare**, pentru sumă (plus la încasare, minus la plată)."
+msgstr "**Amount**, for the amount (plus for a receipt, minus for a payment)."
+
+msgid "Dacă numele este în două coloane, selectați **Nume partener** la ambele."
+msgstr "If the name is in two columns, select **Partner Name** for both."
+
+msgid "**Atenție:** verificați **Separator zecimal** și **Separator pentru mii**, ca să corespundă cu fișierul. Altfel, Odoo poate importa 1210.00 ca 121.000 lei, iar **Test** nu vă avertizează."
+msgstr "**Warning:** make sure that **Decimals Separator** and **Thousands Separator** agree with the file. If they do not, Odoo can import 1210.00 as 121,000 lei, and **Test** does not warn you."
+
+msgid "Apăsați **Test**. Dacă apare **Totul pare valabil.**, apăsați **Importă**."
+msgstr "Click **Test**. If **Everything seems valid.** appears, click **Import**."
+
+msgid "![Potrivirea coloanelor din fișier cu câmpurile Odoo și mesajul Totul pare valabil](images/rec_02_potrivire_coloane.png)"
+msgstr "![The matching of the file columns with the Odoo fields and the message Everything seems valid](images/rec_02_potrivire_coloane.png)"
+
+msgid "Potrivirea coloanelor din fișier cu câmpurile Odoo și mesajul Totul pare valabil"
+msgstr "The matching of the file columns with the Odoo fields and the message Everything seems valid"
+
+msgid "2. Verificați ecranul de potrivire"
+msgstr "2\\. Check the matching screen"
+
+msgid "În tabloul de bord, apăsați **de reconciliat** pe cardul băncii."
+msgstr "On the dashboard, click **to reconcile** on the bank card."
+
+msgid "![Cardul jurnalului de bancă, cu butonul 3 de reconciliat și soldul](images/rec_01_card_banca.png)"
+msgstr "![The card of the bank journal, with the 3 to reconcile button and the balance](images/rec_01_card_banca.png)"
+
+msgid "Cardul jurnalului de bancă, cu butonul 3 de reconciliat și soldul"
+msgstr "The card of the bank journal, with the 3 to reconcile button and the balance"
+
+msgid "Ecranul **Potrivire bancă** arată toate tranzacțiile. Odoo reconciliază singur tranzacțiile pe care le potrivește după numărul documentului, partener și sumă. Acestea au o bifă verde și numărul facturii."
+msgstr "The **Bank Matching** screen shows all the transactions. Odoo automatically reconciles the transactions that it matches by the document number, the partner and the amount. They have a green check mark and the invoice number."
+
+msgid "![Ecranul Potrivire bancă, cu trei tranzacții deschise și trei reconciliate](images/rec_03_potrivire_banca.png)"
+msgstr "![The Bank Matching screen, with three open transactions and three reconciled transactions](images/rec_03_potrivire_banca.png)"
+
+msgid "Ecranul Potrivire bancă, cu trei tranzacții deschise și trei reconciliate"
+msgstr "The Bank Matching screen, with three open transactions and three reconciled transactions"
+
+msgid "Verificați soldul din extras cu soldul băncii."
+msgstr "Compare the balance in the statement with the bank balance."
+
+msgid "3. Adăugați o tranzacție manuală"
+msgstr "3\\. Add a manual transaction"
+
+msgid "În ecranul **Potrivire bancă**, apăsați **Nou(ă)**."
+msgstr "On the **Bank Matching** screen, click **New**."
+
+msgid "Completați data, eticheta, **Partener** și suma."
+msgstr "Fill in the date, the label, the **Partner** and the amount."
+
+msgid "Apăsați **Adaugă și închide** sau **Adaugă și nou**."
+msgstr "Click **Add & Close** or **Add & New**."
+
+msgid "![Rândul de tranzacție manuală, cu etichetă, partener și sumă](images/rec_04_tranzactie_manuala.png)"
+msgstr "![The manual transaction row, with the label, the partner and the amount](images/rec_04_tranzactie_manuala.png)"
+
+msgid "Rândul de tranzacție manuală, cu etichetă, partener și sumă"
+msgstr "The manual transaction row, with the label, the partner and the amount"
+
+msgid "4. Reconciliați cu o factură"
+msgstr "4\\. Reconcile with an invoice"
+
+msgid "Dacă tranzacția nu are partener, apăsați **Setează partenerul**. Odoo încearcă apoi să găsească singur factura."
+msgstr "If the transaction does not have a partner, click **Set Partner**. Odoo then tries to find the invoice automatically."
+
+msgid "Dacă tranzacția rămâne deschisă, apăsați **Reconciliază**."
+msgstr "If the transaction stays open, click **Reconcile**."
+
+msgid "Selectați factura. Dacă plata acoperă mai multe facturi, selectați-le pe toate."
+msgstr "Select the invoice. If the payment covers several invoices, select all of them."
+
+msgid "Apăsați **Selectează**."
+msgstr "Click **Select**."
+
+msgid "![Fereastra cu factura deschisă a clientului](images/rec_05_alegere_factura.png)"
+msgstr "![The window with the open invoice of the customer](images/rec_05_alegere_factura.png)"
+
+msgid "Fereastra cu factura deschisă a clientului"
+msgstr "The window with the open invoice of the customer"
+
+msgid "Dacă plata este mai mică decât factura, factura rămâne cu rest de plată."
+msgstr "If the payment is smaller than the invoice, the invoice keeps an amount due."
+
+msgid "5. Tratați suma care rămâne"
+msgstr "5\\. Process the remaining amount"
+
+msgid "Dacă plata este mai mare decât factura, Odoo afișează suma rămasă sub linii. Tranzacția nu este încă reconciliată."
+msgstr "If the payment is larger than the invoice, Odoo shows the remaining amount below the lines. The transaction is not reconciled yet."
+
+msgid "![O încasare de 1.500 lei, cu 1.420 lei pe factură și 80 lei rămași](images/rec_06_suma_ramasa.png)"
+msgstr "![A receipt of 1,500 lei, with 1,420 lei on the invoice and 80 lei remaining](images/rec_06_suma_ramasa.png)"
+
+msgid "O încasare de 1.500 lei, cu 1.420 lei pe factură și 80 lei rămași"
+msgstr "A receipt of 1,500 lei, with 1,420 lei on the invoice and 80 lei remaining"
+
+msgid "Dacă restul aparține altei facturi, apăsați **⋮ → Reconciliază** și selectați factura."
+msgstr "If the rest belongs to another invoice, click **⋮ → Reconcile** and select the invoice."
+
+msgid "Dacă restul este un avans de la client, apăsați **De încasat** și anunțați contabilul. Pentru avans, firma emite o factură până în ziua 15 a lunii următoare."
+msgstr "If the rest is an advance from the customer, click **Receivable** and tell the accountant. In Romania, the company issues an invoice for the advance by the 15th day of the next month."
+
+msgid "Dacă clientul a plătit din greșeală mai mult, apăsați **De încasat**. Suma rămâne pe contul clientului până o restituiți sau o folosiți la altă factură."
+msgstr "If the customer paid more by mistake, click **Receivable**. The amount stays on the customer account until you return it or use it for another invoice."
+
+msgid "![Restul de 80 lei trecut pe contul de client](images/rec_13_rest_in_avans.png)"
+msgstr "![The rest of 80 lei moved to the customer account](images/rec_13_rest_in_avans.png)"
+
+msgid "Restul de 80 lei trecut pe contul de client"
+msgstr "The rest of 80 lei moved to the customer account"
+
+msgid "La o plată către furnizor, butonul are numele **Datorat**."
+msgstr "For a payment to a vendor, the button is named **Payable**."
+
+msgid "6. Alocați pe conturi"
+msgstr "6\\. Allocate to accounts"
+
+msgid "Folosiți un cont pentru tranzacțiile fără factură, de exemplu comisioane și dobânzi."
+msgstr "Use an account for the transactions without an invoice, for example fees and interest."
+
+msgid "Apăsați **Setează contul**."
+msgstr "Click **Set Account**."
+
+msgid "Căutați contul și apăsați pe el."
+msgstr "Search for the account and click it."
+
+msgid "![Căutarea contului 666000](images/rec_09_alegere_cont.png)"
+msgstr "![The search for account 666000](images/rec_09_alegere_cont.png)"
+
+msgid "Căutarea contului 666000"
+msgstr "The search for account 666000"
+
+msgid "Ca să împărțiți o tranzacție de 250 lei pe două conturi:"
+msgstr "To split a transaction of 250 lei between two accounts:"
+
+msgid "Alocați întâi toată suma pe primul cont, de exemplu 666000."
+msgstr "First allocate the full amount to the first account, for example 666000."
+
+msgid "Deschideți tranzacția cu săgeata din dreapta și apăsați creionul de pe linie."
+msgstr "Open the transaction with the arrow on the right and click the pencil on the line."
+
+msgid "În **Sold**, introduceți 200 și apăsați **Salvează**."
+msgstr "In **Balance**, enter 200 and click **Save**."
+
+msgid "![Fereastra Editează linia, cu suma 200 lei](images/rec_10_editare_linie.png)"
+msgstr "![The Edit Line window, with the amount of 200 lei](images/rec_10_editare_linie.png)"
+
+msgid "Fereastra Editează linia, cu suma 200 lei"
+msgstr "The Edit Line window, with the amount of 200 lei"
+
+msgid "Apăsați **Setează contul** și selectați al doilea cont, de exemplu 627000."
+msgstr "Click **Set Account** and select the second account, for example 627000."
+
+msgid "![Tranzacția reconciliată pe conturile 666000 și 627000](images/rec_11_doua_conturi.png)"
+msgstr "![The transaction reconciled on accounts 666000 and 627000](images/rec_11_doua_conturi.png)"
+
+msgid "Tranzacția reconciliată pe conturile 666000 și 627000"
+msgstr "The transaction reconciled on accounts 666000 and 627000"
+
+msgid "Pentru comisioane care se repetă, vedeți [Modele de reconciliere](modele-de-reconciliere.md)."
+msgstr "For fees that repeat, see [Reconciliation models](modele-de-reconciliere.md)."
+
+msgid "7. Anulați o reconciliere"
+msgstr "7\\. Undo a reconciliation"
+
+msgid "Deschideți tranzacția cu săgeata din dreapta."
+msgstr "Open the transaction with the arrow on the right."
+
+msgid "Pentru toate liniile, apăsați săgeata **Anulează reconcilierea**, de lângă **Reconciliat**."
+msgstr "For all the lines, click the **Undo reconciliation** arrow, next to **Reconciled**."
+
+msgid "Pentru o singură linie, apăsați **X** pe linie."
+msgstr "For a single line, click **X** on the line."
+
+msgid "![Tranzacție reconciliată, cu butoanele de anulare și de modificare](images/rec_07_linie_reconciliata.png)"
+msgstr "![A reconciled transaction, with the undo and edit buttons](images/rec_07_linie_reconciliata.png)"
+
+msgid "Tranzacție reconciliată, cu butoanele de anulare și de modificare"
+msgstr "A reconciled transaction, with the undo and edit buttons"
+
+msgid "Factura redevine neplătită sau plătită parțial. Partenerul rămâne pe tranzacție."
+msgstr "The invoice becomes unpaid or partially paid again. The partner stays on the transaction."
+
+msgid "8. Verificați factura"
+msgstr "8\\. Check the invoice"
+
+msgid "Apăsați pe numărul facturii din linia tranzacției."
+msgstr "Click the invoice number in the transaction line."
+
+msgid "Factura are panglica **Plătit** sau **Parțial**. Sub total, apăsați pictograma **i** de la plată. Fereastra arată nota din bancă și butoanele **Anulare reconciliere** și **Afișare**."
+msgstr "The invoice has the **Paid** or **Partial** ribbon. Below the total, click the **i** icon of the payment. The window shows the bank entry and the **Unreconcile** and **View** buttons."
+
+msgid "![Factură plătită parțial, cu detaliile plății din bancă](images/rec_12_factura_partiala.png)"
+msgstr "![A partially paid invoice, with the details of the bank payment](images/rec_12_factura_partiala.png)"
+
+msgid "Factură plătită parțial, cu detaliile plății din bancă"
+msgstr "A partially paid invoice, with the details of the bank payment"
+
+msgid "Tranzacțiile neînchise rămân pe contul 512500 **Sume în curs de decontare**. La sfârșitul lunii, verificați să nu rămână tranzacții deschise."
+msgstr "The transactions that are not closed stay on account 512500 **Amounts being settled**. At the end of the month, make sure that no transactions stay open."
+
+msgid "Dacă nu știți ce reprezintă o sumă, apăsați **Setează contul** și selectați contul 473000. Clarificați suma în cel mult trei luni."
+msgstr "If you do not know what an amount is, click **Set Account** and select account 473000. Clarify the amount within three months."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Sumele importate sunt de 100 de ori mai mari."
+msgstr "The imported amounts are 100 times larger."
+
+msgid "Ștergeți extrasul și importați din nou, cu separatorii corecți."
+msgstr "Delete the statement and import again, with the correct separators."
+
+msgid "Apare **Nu puteți șterge o tranzacție dintr-un extras de cont valid.**"
+msgstr "The message **You can not delete a transaction from a valid statement.** appears."
+
+msgid "Ștergeți întâi extrasul (meniul cardului → **Extrase**), apoi tranzacția din **⋮ → Șterge tranzacția**."
+msgstr "First delete the statement (the card menu → **Statements**), then the transaction from **⋮ → Delete Transaction**."
+
+msgid "Butonul de anulare lipsește."
+msgstr "The undo button is missing."
+
+msgid "Nota este securizată. Întrebați contabilul."
+msgstr "The entry is secured. Ask the accountant."
+
+msgid "**Proces:** CB004"
+msgstr "**Process:** CB004"
+

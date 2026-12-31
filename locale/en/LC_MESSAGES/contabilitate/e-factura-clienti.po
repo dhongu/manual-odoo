@@ -1,0 +1,217 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "E-factura clienți"
+msgstr "Customer E-Factura"
+
+msgid "Trimiteți factura de client în Spațiul Privat Virtual (SPV) al ANAF și urmăriți răspunsul. Odoo generează singur fișierul XML al e-Facturii."
+msgstr "Send the customer invoice to SPV (Spațiul Privat Virtual, the private virtual space of ANAF, the Romanian tax authority) and follow the response. Odoo generates the XML file of the E-Factura (the Romanian electronic invoice) automatically."
+
+msgid "Trimiteți factura în cel mult 5 zile lucrătoare de la emitere."
+msgstr "Send the invoice within 5 working days from the issue date."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Administratorul a configurat tokenul ANAF în setările de contabilitate, la **E-Factura românească**."
+msgstr "The administrator configured the ANAF token in the accounting settings, at **Romanian E-Factura**."
+
+msgid "Firma dumneavoastră are completat județul în adresă."
+msgstr "Your company has the county filled in in the address."
+
+msgid "Clientul are țara, județul, localitatea și strada. Un client firmă are și codul fiscal."
+msgstr "The customer has the country, the county, the city and the street. A business customer also has the VAT number."
+
+msgid "Factura este confirmată (starea **Postat**)."
+msgstr "The invoice is confirmed (the **Posted** state)."
+
+msgid "Dacă firma folosește controalele suplimentare de e-Factura, Odoo nu confirmă factura când lipsește o parte din adresă. Odoo nu trimite nici factura unei firme fără cod fiscal."
+msgstr "If your company uses the additional E-Factura checks, Odoo does not confirm the invoice when a part of the address is missing. Odoo also does not send the invoice of a business without a VAT number."
+
+msgid "1. Trimiteți factura"
+msgstr "1\\. Send the invoice"
+
+msgid "Deschideți **Facturare → Clienți → Facturi** și factura."
+msgstr "Open **Invoicing → Customers → Invoices** and the invoice."
+
+msgid "Apăsați **Trimite**."
+msgstr "Click **Send**."
+
+msgid "Verificați că este selectată opțiunea **Trimite E-Factura către SPV**."
+msgstr "Make sure that the **Send E-Factura to SPV** option is selected."
+
+msgid "Selectați **prin e-mail** numai dacă trimiteți factura și clientului. Clientul are nevoie de o adresă de e-mail."
+msgstr "Select **by Email** only if you also send the invoice to the customer. The customer needs an email address."
+
+msgid "![Fereastra Trimite, cu opțiunile Trimite E-Factura către SPV și prin e-mail și cu fișierul XML atașat](images/efc_01_trimitere.png)"
+msgstr "![The Send window, with the options Send E-Factura to SPV and by Email and with the XML file attached](images/efc_01_trimitere.png)"
+
+msgid "Fereastra Trimite, cu opțiunile Trimite E-Factura către SPV și prin e-mail și cu fișierul XML atașat"
+msgstr "The Send window, with the options Send E-Factura to SPV and by Email and with the XML file attached"
+
+msgid "Factura primește starea **Trimis** și un **Index E- Factură**. Pentru un client din altă țară, opțiunea de trimitere în SPV nu este selectată. Întrebați contabilul dacă factura se trimite, deoarece unele vânzări cu locul livrării în România se trimit."
+msgstr "The invoice gets the **Sent** state and an **E-Factura Index**. For a customer from another country, the option to send to SPV is not selected. Ask the accountant if the invoice must be sent, because some sales with the place of supply in Romania must be sent."
+
+msgid "2. Preluați răspunsul ANAF"
+msgstr "2\\. Get the response from ANAF"
+
+msgid "Pe factură, deschideți pagina **E- Factură**."
+msgstr "On the invoice, open the **E-Factura** tab."
+
+msgid "Apăsați **Preia starea**."
+msgstr "Click **Fetch status**."
+
+msgid "![Pagina E- Factură a unei facturi trimise, cu butoanele Preia starea și Descarcă documentul trimis](images/efc_02_preia_starea.png)"
+msgstr "![The E-Factura tab of a sent invoice, with the Fetch status and Download the document sent buttons](images/efc_02_preia_starea.png)"
+
+msgid "Pagina E- Factură a unei facturi trimise, cu butoanele Preia starea și Descarcă documentul trimis"
+msgstr "The E-Factura tab of a sent invoice, with the Fetch status and Download the document sent buttons"
+
+msgid "Stare"
+msgstr "State"
+
+msgid "Ce înseamnă"
+msgstr "What it means"
+
+msgid "**Trimis**"
+msgstr "**Sent**"
+
+msgid "ANAF prelucrează factura. Preluați starea mai târziu."
+msgstr "ANAF processes the invoice. Fetch the status later."
+
+msgid "**Validat**"
+msgstr "**Validated**"
+
+msgid "ANAF a acceptat factura în sistem."
+msgstr "ANAF accepted the invoice in the system."
+
+msgid "**Respins**"
+msgstr "**Refused**"
+
+msgid "ANAF a găsit o eroare. Motivul apare în istoricul facturii."
+msgstr "ANAF found an error. The reason is in the history of the invoice."
+
+msgid "**Neindexat**"
+msgstr "**Not indexed**"
+
+msgid "ANAF nu a răspuns la timp cu un index."
+msgstr "ANAF did not respond in time with an index."
+
+msgid "Odoo preia stările și automat, o dată pe zi. Dacă firma folosește controalele suplimentare, Odoo verifică facturile mai des."
+msgstr "Odoo also fetches the statuses automatically, once a day. If your company uses the additional checks, Odoo checks the invoices more often."
+
+msgid "**Atenție:** o factură **Trimis** sau **Validat** nu mai poate fi readusă în ciornă. Pentru o factură **Trimis**, preluați întâi starea."
+msgstr "**Warning:** you cannot reset a **Sent** or **Validated** invoice to draft. For a **Sent** invoice, fetch the status first."
+
+msgid "O factură **Validat** nu se mai modifică. Pentru o corecție, cereți contabilului să emită o notă de credit și, dacă este cazul, o factură nouă. Trimiteți-le și pe acestea în SPV."
+msgstr "You cannot change a **Validated** invoice. For a correction, ask the accountant to issue a credit note and, if necessary, a new invoice. Send these to SPV too."
+
+msgid "3. Trimiteți mai multe facturi"
+msgstr "3\\. Send several invoices"
+
+msgid "În lista **Facturi**, selectați facturile."
+msgstr "In the **Invoices** list, select the invoices."
+
+msgid "Apăsați **Trimite**. Fereastra arată câte facturi merg în SPV și câte pe e-mail."
+msgstr "Click **Send**. The window shows how many invoices go to SPV and how many by email."
+
+msgid "![Fereastra de trimitere în lot, cu numărul facturilor pentru SPV și pentru e-mail](images/efc_05_trimitere_in_lot.png)"
+msgstr "![The batch sending window, with the number of invoices for SPV and for email](images/efc_05_trimitere_in_lot.png)"
+
+msgid "Fereastra de trimitere în lot, cu numărul facturilor pentru SPV și pentru e-mail"
+msgstr "The batch sending window, with the number of invoices for SPV and for email"
+
+msgid "Odoo trimite facturile în fundal. E-mailul pleacă la clienții care au e-mailul ca metodă de trimitere."
+msgstr "Odoo sends the invoices in the background. The email goes to the customers that have email as the sending method."
+
+msgid "Dacă firma folosește trimiterea din listă, puteți trimite numai în SPV, fără e-mail:"
+msgstr "If your company uses the sending from the list, you can send only to SPV, without an email:"
+
+msgid "Selectați facturile și deschideți **Acțiuni**."
+msgstr "Select the invoices and open **Actions**."
+
+msgid "Apăsați **Trimite în SPV**. Odoo sare peste facturile clienților din alte țări."
+msgstr "Click **Trimite in SPV** (send to SPV). Odoo skips the invoices of customers from other countries."
+
+msgid "![Meniul Acțiuni cu opțiunea Trimite în SPV pentru două facturi selectate](images/efc_04_trimite_in_spv.png)"
+msgstr "![The Actions menu with the Trimite in SPV option for two selected invoices](images/efc_04_trimite_in_spv.png)"
+
+msgid "Meniul Acțiuni cu opțiunea Trimite în SPV pentru două facturi selectate"
+msgstr "The Actions menu with the Trimite in SPV option for two selected invoices"
+
+msgid "4. Urmăriți stările în listă"
+msgstr "4\\. Follow the statuses in the list"
+
+msgid "Din butonul de coloane al listei, afișați coloana **Stare E-Factura**."
+msgstr "From the columns button of the list, show the **E-Factura Status** column."
+
+msgid "Ca să grupați facturile, selectați gruparea **Stare E-Factura**."
+msgstr "To group the invoices, select the **E-Factura Status** grouping."
+
+msgid "Ca să vedeți numai respingerile, selectați filtrul **E-Factura refuzată**."
+msgstr "To see only the refused invoices, select the **Refused E-Factura** filter."
+
+msgid "![Lista facturilor cu coloana Stare E-Factura: Respins, Trimis, Validat](images/efc_03_lista_stare.png)"
+msgstr "![The list of invoices with the E-Factura Status column: Refused, Sent, Validated](images/efc_03_lista_stare.png)"
+
+msgid "Lista facturilor cu coloana Stare E-Factura: Respins, Trimis, Validat"
+msgstr "The list of invoices with the E-Factura Status column: Refused, Sent, Validated"
+
+msgid "O factură fără stare nu a fost trimisă în SPV. Pentru mai multe facturi trimise, folosiți **Acțiuni → Preia starea E-Factura**."
+msgstr "An invoice without a status was not sent to SPV. For several sent invoices, use **Actions → Fetch E-Factura Status**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare mesajul **Tokenul de acces românesc nu a fost găsit**."
+msgstr "The message **Romanian access token not found** appears."
+
+msgid "Cereți administratorului să genereze tokenul."
+msgstr "Ask the administrator to generate the token."
+
+msgid "Apare mesajul **Câmpul 'Județ' este obligatoriu**."
+msgstr "The message **The field 'State' is required** appears."
+
+msgid "Completați județul pe firma numită în mesaj."
+msgstr "Fill in the county on the company or partner named in the message."
+
+msgid "Apare mesajul **Partenerul(ii) trebuie să aibă o adresă de email**."
+msgstr "The message **Partner(s) should have an email address** appears."
+
+msgid "Completați e-mailul clientului sau deselectați **prin e-mail**."
+msgstr "Fill in the email of the customer or clear **by Email**."
+
+msgid "Factura are starea **Respins** sau **Neindexat**."
+msgstr "The invoice has the **Refused** or **Not indexed** state."
+
+msgid "Vedeți [E-factura clienți: corectare și trimitere automată](e-factura-clienti-corectare-si-trimitere-automata.md)."
+msgstr "See [Customer E-Factura: correction and automatic sending](e-factura-clienti-corectare-si-trimitere-automata.md)."
+
+msgid "Vreți să vedeți răspunsurile din SPV ca listă de mesaje."
+msgstr "You want to see the responses from SPV as a list of messages."
+
+msgid "Vedeți [Mesaje SPV](mesaje-spv.md)."
+msgstr "See [SPV messages](mesaje-spv.md)."
+
+msgid "**Proces:** CB001"
+msgstr "**Process:** CB001"
+

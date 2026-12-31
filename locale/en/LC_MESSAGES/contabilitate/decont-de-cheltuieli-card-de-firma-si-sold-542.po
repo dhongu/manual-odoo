@@ -1,0 +1,181 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Decont cu card de firmă și sold 542"
+msgstr "Expense report with a company card and 542 balance"
+
+msgid "Acest articol completează [Decont de cheltuieli din avans de trezorerie (542) și diurnă](decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md). El descrie cardul de firmă și urmărirea soldului 542 pe angajat."
+msgstr "This article completes [Expense report from a cash advance (542) and per diem](decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md). It describes the company card and the follow-up of the 542 balance for each employee."
+
+msgid "Cheltuielile plătite cu cardul companiei se pot înregistra și în aplicația **Cheltuieli**. Vedeți [Aprobarea și rambursarea cheltuielilor](../cheltuieli/aprobare-si-rambursare-cheltuieli.md)."
+msgstr "You can also record the expenses paid with the company card in the **Expenses** app. See [Approve and reimburse expenses](../cheltuieli/aprobare-si-rambursare-cheltuieli.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți un jurnal de bancă pentru cardul firmei, cu contul 5125 pe metodele de plată."
+msgstr "You have a bank journal for the company card, with account 5125 on the payment methods."
+
+msgid "Îl puteți pune pe fișa angajatului, în **Jurnal card firmă**."
+msgstr "You can set it on the employee form, in **Company Card Journal**."
+
+msgid "1. Creați și validați decontul cu card"
+msgstr "1\\. Create and validate the expense report with the card"
+
+msgid "Selectați **Mod de decontare → Card de firmă** și **Jurnal card firmă**."
+msgstr "Select **Settlement Mode → Company card** and **Company Card Journal**."
+
+msgid "Apăsați **Avans**, fără sumă. Decontul primește numărul."
+msgstr "Click **Advance**, without an amount. The expense report gets its number."
+
+msgid "Introduceți cheltuielile și apăsați **Validează**."
+msgstr "Enter the expenses and click **Validate**."
+
+msgid "**Atenție:** **Validează** postează direct notele."
+msgstr "**Warning:** **Validate** posts the entries directly."
+
+msgid "![Elementele de jurnal ale unui decont cu card de firmă](images/dct_11_card_firma_note.png)"
+msgstr "![The journal items of an expense report with a company card](images/dct_11_card_firma_note.png)"
+
+msgid "Elementele de jurnal ale unui decont cu card de firmă"
+msgstr "The journal items of an expense report with a company card"
+
+msgid "În exemplu, chitanța este 625 și 4426 = 401. Plata cu cardul este 401 = 5125, fără 542. Angajatului i se datorează doar diurna de 42,50 lei, plătită din jurnalul de plată."
+msgstr "In the example, the receipt is 625 and 4426 = 401. The card payment is 401 = 5125, without 542. The company owes the employee only the per diem of 42.50 lei, paid from the payment journal."
+
+msgid "**Atenție:** nota fără 542 se potrivește plăților făcute direct din contul firmei către furnizor. Sumele date angajatului pe card ca avans se înregistrează pe 542, într-un analitic distinct. Stabiliți varianta cu contabilul."
+msgstr "**Warning:** the entry without 542 is correct for payments made directly from the company account to the vendor. Record the amounts given to the employee on the card as an advance on 542, in a separate analytic account. Agree on the method with the accountant."
+
+msgid "O retragere de numerar cu cardul firmei se decontează separat, prin virament."
+msgstr "A cash withdrawal with the company card is settled separately, by bank transfer."
+
+msgid "2. Activați varianta fără note de plată"
+msgstr "2\\. Activate the option without payment entries"
+
+msgid "Folosiți această variantă când banii se înregistrează din casă sau din extras, iar soldul pe 542 se urmărește pe angajat."
+msgstr "Use this option when the money is recorded from the cash desk or from the bank statement, and the 542 balance is followed for each employee."
+
+msgid "**Atenție:** în această variantă, Odoo nu calculează termenul de justificare. Urmăriți-l separat. Un avans nejustificat la timp nu se reportează de la o lună la alta."
+msgstr "**Warning:** with this option, Odoo does not calculate the justification deadline. Follow it separately. An advance that is not justified in time is not carried forward from one month to the next."
+
+msgid "Deschideți jurnalul de casă, de bancă sau al cardului."
+msgstr "Open the cash, bank or card journal."
+
+msgid "În pagina **Note contabile**, bifați **Avansul și lichidarea prin extras de bancă / registru de casă**."
+msgstr "On the **Journal Entries** tab, select **Advance and Settlement via Bank Statement / Cash Register**."
+
+msgid "![Jurnalul de casă, cu pagina Note contabile și bifa variantei fără note de plată](images/dct_08_bifa_jurnal_casa.png)"
+msgstr "![The cash journal, with the Journal Entries tab and the check box for the option without payment entries](images/dct_08_bifa_jurnal_casa.png)"
+
+msgid "Jurnalul de casă, cu pagina Note contabile și bifa variantei fără note de plată"
+msgstr "The cash journal, with the Journal Entries tab and the check box for the option without payment entries"
+
+msgid "Bifa este pe jurnal. Deconturile în **Ciornă** o preiau imediat."
+msgstr "The check box is on the journal. The expense reports in **Draft** use it immediately."
+
+msgid "3. Validați un decont fără note de plată"
+msgstr "3\\. Validate an expense report without payment entries"
+
+msgid "Decontul nu are pasul **Avans** și nici câmpurile **Avans** și **Diferență**."
+msgstr "The expense report does not have the **Advance** step or the **Advance** and **Difference** fields."
+
+msgid "Completați cheltuielile în **Ciornă**."
+msgstr "Fill in the expenses in **Draft**."
+
+msgid "Verificați **Sold 542**. O valoare pozitivă înseamnă că angajatul mai are de justificat."
+msgstr "Check **Balance 542**. A positive value means that the employee still has amounts to justify."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "![Decontul în Ciornă, cu butoanele Sold 542 și Validează](images/dct_09_decont_sold_542.png)"
+msgstr "![The expense report in Draft, with the Balance 542 and Validate buttons](images/dct_09_decont_sold_542.png)"
+
+msgid "Decontul în Ciornă, cu butoanele Sold 542 și Validează"
+msgstr "The expense report in Draft, with the Balance 542 and Validate buttons"
+
+msgid "Odoo înregistrează numai cheltuielile, pe 542 cu angajatul. Nu apar note de avans sau de diferență."
+msgstr "Odoo records only the expenses, on 542 with the employee. There are no entries for the advance or for the difference."
+
+msgid "4. Înregistrați avansul și verificați soldul"
+msgstr "4\\. Record the advance and check the balance"
+
+msgid "Banii dați și restituiți se înregistrează din registrul de casă sau din extrasul de bancă."
+msgstr "Record the money given and returned from the cash register or from the bank statement."
+
+msgid "La tranzacție, selectați partenerul: contactul de lucru al angajatului."
+msgstr "On the transaction, select the partner: the work contact of the employee."
+
+msgid "Selectați contul 542. În exemplu, ridicarea de 500 lei este 542 = 5311."
+msgstr "Select account 542. In the example, the withdrawal of 500 lei is 542 = 5311."
+
+msgid "Apăsați **Sold 542** pe decont."
+msgstr "Click **Balance 542** on the expense report."
+
+msgid "Butonul deschide notele contului 542 pentru angajat. Verificați **Debit**, **Credit** și **Sold cumulat**."
+msgstr "The button opens the entries of account 542 for the employee. Check **Debit**, **Credit** and **Running Balance**."
+
+msgid "![Fișa contului 542 a angajatului, cu debit, credit și sold cumulat](images/dct_10_fisa_542.png)"
+msgstr "![The ledger of account 542 for the employee, with debit, credit and running balance](images/dct_10_fisa_542.png)"
+
+msgid "Fișa contului 542 a angajatului, cu debit, credit și sold cumulat"
+msgstr "The ledger of account 542 for the employee, with debit, credit and running balance"
+
+msgid "În exemplu, soldul final este 379 lei."
+msgstr "In the example, the final balance is 379 lei."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Folosiți ambele variante la același angajat."
+msgstr "You use both options for the same employee."
+
+msgid "Stabiliți cu contabilul un cont 542 analitic separat pentru card."
+msgstr "Agree with the accountant on a separate analytic 542 account for the card."
+
+msgid "Ați completat un avans pe un jurnal cu bifa."
+msgstr "You filled in an advance on a journal with the check box selected."
+
+msgid "Ștergeți avansul. Înregistrați banii din casă sau din extras."
+msgstr "Delete the advance. Record the money from the cash desk or from the bank statement."
+
+msgid "La 31.12 rămâne sold pe 542."
+msgstr "On December 31 there is still a balance on 542."
+
+msgid "Treceți avansurile nedecontate ale angajaților în 4282, cu contabilul."
+msgstr "Move the unsettled advances of the employees to 4282, with the accountant."
+
+msgid "Card de firmă cu avans."
+msgstr "Company card with an advance."
+
+msgid "Goliți **Avans**."
+msgstr "Clear **Advance**."
+
+msgid "Folosiți și aplicația **Cheltuieli**."
+msgstr "You also use the **Expenses** app."
+
+msgid "Cu legătura instalată, apăsați **Preia cheltuieli HR** pe decont."
+msgstr "If the link is installed, click **Get HR Expenses** on the expense report."
+
+msgid "**Proces:** CB022"
+msgstr "**Process:** CB022"
+

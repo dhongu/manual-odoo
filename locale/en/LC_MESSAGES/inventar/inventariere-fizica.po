@@ -1,0 +1,265 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Inventariere fizică"
+msgstr "Physical inventory"
+
+msgid "La inventariere numărați marfa din depozit și comparați rezultatul cu stocul din Odoo. Apoi aplicați diferențele, ca stocul din sistem să corespundă cu realitatea."
+msgstr "During a physical inventory you count the goods in the warehouse and compare the result with the stock in Odoo. Then you apply the differences so that the stock in the system matches reality."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Ca să numărați pe locații, opțiunea **Locații de stocare** este selectată în setările aplicației **Inventar**."
+msgstr "To count by location, the **Storage Locations** option is selected in the settings of the **Inventory** app."
+
+msgid "Pentru numărarea cu telefonul sau cu un terminal mobil, aplicația **Cod de bare** este instalată."
+msgstr "To count with a phone or a mobile terminal, the **Barcode** app is installed."
+
+msgid "Terminați și validați transferurile începute pentru locațiile pe care le numărați."
+msgstr "Finish and validate the transfers started for the locations that you count."
+
+msgid "Numai un administrator de stoc vede butonul **Solicită inventarierea**."
+msgstr "Only a stock administrator sees the **Request a Count** button."
+
+msgid "În exemplu, numărați produsele de pe **Raft C**."
+msgstr "In the example, you count the products on **Rack C**."
+
+msgid "1. Deschideți lista de stoc"
+msgstr "1\\. Open the stock list"
+
+msgid "Deschideți **Inventar → Operații → Ajustări → Inventariere fizică**."
+msgstr "Open **Inventory → Operations → Adjustments → Physical Inventory**."
+
+msgid "În bara de căutare, deschideți lista de opțiuni și grupați după **Locație**."
+msgstr "In the search bar, open the options list and group by **Location**."
+
+msgid "Apăsați pe numele locației, ca să vedeți produsele ei."
+msgstr "Click the location name to see its products."
+
+msgid "2. Solicitați numărarea"
+msgstr "2\\. Request the count"
+
+msgid "Selectați liniile de numărat."
+msgstr "Select the lines to count."
+
+msgid "Apăsați **Solicită inventarierea**."
+msgstr "Click **Request a Count**."
+
+msgid "![Liniile de pe Raft C selectate, cu butoanele Aplică, Golește și Solicită inventarierea](images/inv_01_selectare_linii.png)"
+msgstr "![Selected lines on Rack C, with the Apply, Clear and Request a Count buttons](images/inv_01_selectare_linii.png)"
+
+msgid "Liniile de pe Raft C selectate, cu butoanele Aplică, Golește și Solicită inventarierea"
+msgstr "Selected lines on Rack C, with the Apply, Clear and Request a Count buttons"
+
+msgid "În **Alocat la**, selectați persoana care numără."
+msgstr "In **Assign to**, select the person who counts."
+
+msgid "În **Programat la**, completați data numărării."
+msgstr "In **Scheduled at**, fill in the date of the count."
+
+msgid "Selectați **Afișează cantitatea așteptată** numai dacă persoana care numără poate vedea stocul din Odoo."
+msgstr "Select **Show Expected Quantity** only if the person who counts is allowed to see the stock in Odoo."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "![Fereastra Cerere inventar](images/inv_02_cerere_inventar.png)"
+msgstr "![Inventory Request window](images/inv_02_cerere_inventar.png)"
+
+msgid "Fereastra Cerere inventar"
+msgstr "Inventory Request window"
+
+msgid "Odoo completează pe linii persoana și data programată."
+msgstr "Odoo fills in the person and the scheduled date on the lines."
+
+msgid "3. Numărați cu telefonul sau cu terminalul"
+msgstr "3\\. Count with a phone or a terminal"
+
+msgid "Deschideți aplicația **Cod de bare**."
+msgstr "Open the **Barcode** app."
+
+msgid "Apăsați **Inventariere**. Cifra de pe buton arată câte linii aveți de numărat."
+msgstr "Tap **Count Inventory**. The number on the button shows how many lines you have to count."
+
+msgid "![Ecranul aplicației Cod de bare, cu butonul Inventariere](images/inv_03_cod_de_bare.png)"
+msgstr "![Barcode app screen, with the Count Inventory button](images/inv_03_cod_de_bare.png)"
+
+msgid "Ecranul aplicației Cod de bare, cu butonul Inventariere"
+msgstr "Barcode app screen, with the Count Inventory button"
+
+msgid "Scanați fiecare produs. Dacă produsul nu are cod de bare, apăsați creionul de pe linie."
+msgstr "Scan each product. If the product has no barcode, tap the pencil on the line."
+
+msgid "Introduceți cantitatea numărată și apăsați **Confirmă**."
+msgstr "Enter the counted quantity and tap **Confirm**."
+
+msgid "![Lista de numărare din aplicația Cod de bare, cu semnul întrebării în locul cantității](images/inv_04_lista_numarare_telefon.png)"
+msgstr "![Count list in the Barcode app, with a question mark instead of the quantity](images/inv_04_lista_numarare_telefon.png)"
+
+msgid "Lista de numărare din aplicația Cod de bare, cu semnul întrebării în locul cantității"
+msgstr "Count list in the Barcode app, with a question mark instead of the quantity"
+
+msgid "Semnul întrebării arată că linia nu este încă numărată."
+msgstr "The question mark shows that the line is not counted yet."
+
+msgid "Adăugați un produs care nu este în listă"
+msgstr "Add a product that is not on the list"
+
+msgid "Dacă găsiți un produs care nu apare în listă, adăugați-l."
+msgstr "If you find a product that does not appear on the list, add it."
+
+msgid "Apăsați **Adaugă produs**."
+msgstr "Tap **Add Product**."
+
+msgid "Selectați produsul și introduceți cantitatea."
+msgstr "Select the product and enter the quantity."
+
+msgid "Verificați câmpul **Locație** și selectați locația numărată."
+msgstr "Check the **Location** field and select the counted location."
+
+msgid "**Atenție:** dacă nu schimbați locația, produsul poate ajunge pe altă locație decât cea numărată."
+msgstr "**Warning:** if you do not change the location, the product can end up on a location other than the counted one."
+
+msgid "![Adăugarea unui produs găsit pe raft, cu locația Raft C](images/inv_05_adaugare_produs.png)"
+msgstr "![Adding a product found on the shelf, with location Rack C](images/inv_05_adaugare_produs.png)"
+
+msgid "Adăugarea unui produs găsit pe raft, cu locația Raft C"
+msgstr "Adding a product found on the shelf, with location Rack C"
+
+msgid "4. Trimiteți numărarea"
+msgstr "4\\. Submit the count"
+
+msgid "După ultima linie, apăsați butonul **Confirmă** din josul ecranului."
+msgstr "After the last line, tap the **Confirm** button at the bottom of the screen."
+
+msgid "![Fereastra Confirmare ajustare inventar](images/inv_06_confirmare.png)"
+msgstr "![Confirm Inventory Adjustment window](images/inv_06_confirmare.png)"
+
+msgid "Fereastra Confirmare ajustare inventar"
+msgstr "Confirm Inventory Adjustment window"
+
+msgid "Apăsați **Așteptați o revizuire** dacă altcineva verifică diferențele. Stocul nu se schimbă încă."
+msgstr "Tap **Wait a Review** if someone else checks the differences. The stock does not change yet."
+
+msgid "Apăsați **Aplicați acum** dacă puteți corecta stocul imediat. Completați întâi **Motiv inventar**."
+msgstr "Tap **Apply Now** if you can correct the stock immediately. First fill in the **Inventory Reason**."
+
+msgid "5. Numărați fără telefon"
+msgstr "5\\. Count without a phone"
+
+msgid "Puteți introduce cantitățile și direct în lista de la pasul 1."
+msgstr "You can also enter the quantities directly in the list from step 1."
+
+msgid "În coloana **Faptic**, completați cantitatea numărată pe fiecare linie."
+msgstr "In the **Counted** column, fill in the counted quantity on each line."
+
+msgid "Dacă firma folosește navigarea rapidă la numărare, **Enter** sau **Tab** mută cursorul pe coloana **Faptic** a liniei următoare."
+msgstr "If the company uses fast navigation during counting, **Enter** or **Tab** moves the cursor to the **Counted** column of the next line."
+
+msgid "6. Verificați diferențele"
+msgstr "6\\. Check the differences"
+
+msgid "Deschideți din nou **Inventariere fizică** și locația numărată."
+msgstr "Open **Physical Inventory** again, and the counted location."
+
+msgid "Verificați coloana **Diferență**. Minusurile sunt cu roșu, iar plusurile cu verde."
+msgstr "Check the **Difference** column. Shortages are red and surpluses are green."
+
+msgid "Numărați încă o dată produsele cu diferențe mari."
+msgstr "Count the products with large differences once more."
+
+msgid "![Liniile numărate, cu coloanele În stoc, Faptic și Diferență](images/inv_07_diferente.png)"
+msgstr "![Counted lines, with the On Hand, Counted and Difference columns](images/inv_07_diferente.png)"
+
+msgid "Liniile numărate, cu coloanele În stoc, Faptic și Diferență"
+msgstr "Counted lines, with the On Hand, Counted and Difference columns"
+
+msgid "Ca să anulați numărarea unei linii, apăsați **Golește**."
+msgstr "To cancel the count of a line, click **Clear**."
+
+msgid "7. Aplicați diferențele"
+msgstr "7\\. Apply the differences"
+
+msgid "Selectați liniile verificate și apăsați **Aplică**."
+msgstr "Select the checked lines and click **Apply**."
+
+msgid "În **Motiv inventar**, scrieți un motiv ușor de recunoscut."
+msgstr "In **Inventory Reason**, write a reason that is easy to recognize."
+
+msgid "Verificați **Data inventarierii**."
+msgstr "Check the **Counting Date**."
+
+msgid "Apăsați **Actualizați Cantitățile**."
+msgstr "Click **Update Quantities**."
+
+msgid "![Fereastra Inventariere fizică, cu motivul și data inventarierii](images/inv_08_aplicare.png)"
+msgstr "![Physical Inventory window, with the reason and the counting date](images/inv_08_aplicare.png)"
+
+msgid "Fereastra Inventariere fizică, cu motivul și data inventarierii"
+msgstr "Physical Inventory window, with the reason and the counting date"
+
+msgid "Odoo aduce stocul la cantitatea numărată. Pentru o singură linie, apăsați **Aplică** pe rândul ei."
+msgstr "Odoo brings the stock to the counted quantity. For a single line, click **Apply** on its row."
+
+msgid "Dacă firma folosește documentele de inventariere, Odoo creează și un document cu numele din **Motiv inventar**. În acest caz, numai utilizatorii cu dreptul **Poate actualiza cantitățile** pot aplica diferențe."
+msgstr "If the company uses inventory documents, Odoo also creates a document named after the **Inventory Reason**. In this case, only users with the **Can update quantities** right can apply differences."
+
+msgid "Efectul în contabilitate"
+msgstr "Accounting effect"
+
+msgid "Aplicarea diferențelor schimbă cantitatea și valoarea stocului. Un minus scade valoarea stocului, un plus o crește. În funcție de configurarea firmei, Odoo creează nota contabilă la aplicare. Altfel, diferența se înregistrează la închiderea stocului."
+msgstr "Applying the differences changes the quantity and the value of the stock. A shortage decreases the stock value and a surplus increases it. Depending on the company configuration, Odoo creates the journal entry when you apply. Otherwise, the difference is recorded at the stock closing."
+
+msgid "**Atenție:** nota creată la aplicare are data zilei în care aplicați, nu **Data inventarierii**. Aplicați diferențele în luna la care se referă inventarul. Înainte de aplicare, trimiteți contabilului lista diferențelor."
+msgstr "**Warning:** the entry created on applying has the date of the day you apply, not the **Counting Date**. Apply the differences in the month that the inventory refers to. Before you apply, send the list of differences to the accountant."
+
+msgid "Dacă firma folosește închiderea de inventar pentru România, nu apăsați **Generare note contabile** pe documentul creat din această listă. Diferența poate fi deja înregistrată, iar butonul o poate înregistra a doua oară. Anunțați contabilul."
+msgstr "If the company uses the inventory closing for Romania, do not click **Generate Accounting Entries** on the document created from this list. The difference may already be recorded, and the button can record it a second time. Tell the accountant."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare mesajul **Utilizatorul dumneavoastră nu poate actualiza cantitățile produselor**."
+msgstr "The message **Your user cannot update product quantities** appears."
+
+msgid "Cereți administratorului dreptul **Poate actualiza cantitățile**."
+msgstr "Ask the administrator for the **Can update quantities** right."
+
+msgid "Raftul este gol, dar Odoo arată stoc."
+msgstr "The shelf is empty, but Odoo shows stock."
+
+msgid "Introduceți cantitatea 0 și aplicați linia."
+msgstr "Enter the quantity 0 and apply the line."
+
+msgid "Vreți liste tipărite pentru comisie, valori sau proces-verbal."
+msgstr "You want printed lists for the committee, values or inventory minutes."
+
+msgid "Vedeți articolul [Inventariere pe document](inventariere-fizica-pe-document.md)."
+msgstr "See the article [Inventory by document](inventariere-fizica-pe-document.md)."
+
+msgid "Dacă firma folosește documentele de inventariere, citiți și [Inventariere pe document](inventariere-fizica-pe-document.md)."
+msgstr "If the company uses inventory documents, also read [Inventory by document](inventariere-fizica-pe-document.md)."
+
+msgid "**Proces:** ST005"
+msgstr "**Process:** ST005"
+

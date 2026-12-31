@@ -1,0 +1,178 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Gestionare echipe de vânzări"
+msgstr "Managing sales teams"
+
+msgid "O echipă de vânzări grupează agenții care lucrează pe aceleași oportunități și oferte. Fiecare echipă are un lider și membri."
+msgstr "A sales team groups the salespersons who work on the same opportunities and quotations. Each team has a leader and members."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicația **CRM** este instalată."
+msgstr "The **CRM** app is installed."
+
+msgid "Aveți drepturi de administrator de vânzări."
+msgstr "You have sales administrator access rights."
+
+msgid "Agenții au deja un cont de utilizator în Odoo."
+msgstr "The salespersons already have a user account in Odoo."
+
+msgid "1. Deschideți lista echipelor"
+msgstr "1\\. Open the list of teams"
+
+msgid "Deschideți **CRM → Configurare → Echipe de vânzări**."
+msgstr "Open **CRM → Configuration → Sales Teams**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista echipelor de vânzări, cu butonul Nou(ă)](images/ech_01_lista.png)"
+msgstr "![The list of sales teams, with the New button](images/ech_01_lista.png)"
+
+msgid "Lista echipelor de vânzări, cu butonul Nou(ă)"
+msgstr "The list of sales teams, with the New button"
+
+msgid "2. Completați detaliile echipei"
+msgstr "2\\. Fill in the team details"
+
+msgid "La **Echipa de vânzări**, introduceți numele echipei."
+msgstr "At **Sales Team**, enter the team name."
+
+msgid "La **Lider de echipă**, selectați persoana responsabilă."
+msgstr "At **Team Leader**, select the responsible person."
+
+msgid "Dacă apare câmpul **Depozit implicit**, selectați depozitul echipei."
+msgstr "If the **Default Warehouse** field appears, select the warehouse of the team."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "![Fișa echipei Vânzări magazin, cu numele, liderul, depozitul implicit și un membru](images/ech_02_echipa.png)"
+msgstr "![The Store sales team form, with the name, leader, default warehouse and one member](images/ech_02_echipa.png)"
+
+msgid "Fișa echipei Vânzări magazin, cu numele, liderul, depozitul implicit și un membru"
+msgstr "The Store sales team form, with the name, leader, default warehouse and one member"
+
+msgid "3. Adăugați membrii"
+msgstr "3\\. Add the members"
+
+msgid "În pagina **Membri**, apăsați **Adaugăți Agenți vânzări**."
+msgstr "On the **Members** tab, click **Add Salespersons**."
+
+msgid "Bifați utilizatorii echipei."
+msgstr "Select the users of the team."
+
+msgid "Apăsați **Selectează**, apoi salvați echipa."
+msgstr "Click **Select**, then save the team."
+
+msgid "![Fereastra Adaugă: Agenți vânzări, cu un utilizator bifat și butonul Selectează](images/ech_03_membri.png)"
+msgstr "![The Add: Salespersons window, with one user selected and the Select button](images/ech_03_membri.png)"
+
+msgid "Fereastra Adaugă: Agenți vânzări, cu un utilizator bifat și butonul Selectează"
+msgstr "The Add: Salespersons window, with one user selected and the Select button"
+
+msgid "În mod implicit, un agent face parte dintr-o singură echipă. Dacă agentul este deja în altă echipă, Odoo afișează un avertisment și îl mută."
+msgstr "By default, a salesperson belongs to only one team. If the salesperson is already in another team, Odoo shows a warning and moves them."
+
+msgid "4. Permiteți mai multe echipe pentru un agent"
+msgstr "4\\. Allow several teams for a salesperson"
+
+msgid "Faceți acest pas doar dacă un agent lucrează în mai multe echipe."
+msgstr "Do this step only if a salesperson works in several teams."
+
+msgid "Deschideți **CRM → Configurare → Setări**."
+msgstr "Open **CRM → Configuration → Settings**."
+
+msgid "Bifați **Echipe multiple**."
+msgstr "Select **Multi Teams**."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Setările CRM cu opțiunea Echipe multiple și butonul Salvează](images/ech_04_echipe_multiple.png)"
+msgstr "![The CRM settings with the Multi Teams option and the Save button](images/ech_04_echipe_multiple.png)"
+
+msgid "Setările CRM cu opțiunea Echipe multiple și butonul Salvează"
+msgstr "The CRM settings with the Multi Teams option and the Save button"
+
+msgid "5. Setați adresa de e-mail a echipei"
+msgstr "5\\. Set the email address of the team"
+
+msgid "Pasul este opțional. Aliasul funcționează doar dacă administratorul a configurat domeniul de e-mail al firmei."
+msgstr "The step is optional. The alias works only if the administrator has configured the email domain of the company."
+
+msgid "La **Email Alias**, introduceți numele adresei și selectați domeniul."
+msgstr "At **Email Alias**, enter the address name and select the domain."
+
+msgid "La **Acceptă emailuri de la**, selectați cine poate scrie: **Toți**, **Parteneri autentificați** sau **Numai cei interesați**."
+msgstr "At **Accept Emails From**, select who can write: **Everyone**, **Authenticated Partners** or **Followers only**."
+
+msgid "Un mesaj trimis la această adresă creează automat o oportunitate pentru echipă. Dacă folosiți pistele, mesajul poate crea o pistă."
+msgstr "A message sent to this address automatically creates an opportunity for the team. If you use leads, the message can create a lead."
+
+msgid "6. Folosiți echipa pe ofertă"
+msgstr "6\\. Use the team on a quotation"
+
+msgid "Câmpul **Depozit implicit** apare numai dacă funcția de acces pe echipe este instalată la client."
+msgstr "The **Default Warehouse** field appears only if the team access feature is installed for the customer."
+
+msgid "Pe ofertă, deschideți pagina **Alte informații**."
+msgstr "On the quotation, open the **Other Info** tab."
+
+msgid "La **Echipa de vânzări**, selectați echipa."
+msgstr "At **Sales Team**, select the team."
+
+msgid "Odoo completează câmpul **Depozit** cu depozitul echipei. Verificați depozitul înainte să confirmați oferta."
+msgstr "Odoo fills in the **Warehouse** field with the warehouse of the team. Check the warehouse before you confirm the quotation."
+
+msgid "![Pagina Alte informații a unei oferte, cu echipa selectată și depozitul completat automat](images/ech_05_oferta_depozit.png)"
+msgstr "![The Other Info tab of a quotation, with the team selected and the warehouse filled in automatically](images/ech_05_oferta_depozit.png)"
+
+msgid "Pagina Alte informații a unei oferte, cu echipa selectată și depozitul completat automat"
+msgstr "The Other Info tab of a quotation, with the team selected and the warehouse filled in automatically"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Echipa nu are depozit implicit."
+msgstr "The team has no default warehouse."
+
+msgid "Odoo păstrează depozitul existent pe ofertă."
+msgstr "Odoo keeps the warehouse already on the quotation."
+
+msgid "Comanda vine din import sau dintr-o integrare."
+msgstr "The order comes from an import or from an integration."
+
+msgid "Odoo nu aplică depozitul echipei. Verificați depozitul pe comandă."
+msgstr "Odoo does not apply the warehouse of the team. Check the warehouse on the order."
+
+msgid "Un șef de echipă trebuie să vadă doar documentele echipei lui."
+msgstr "A team leader must see only the documents of their team."
+
+msgid "Cu aceeași funcție instalată, cereți administratorului grupul **Team Manager**."
+msgstr "With the same feature installed, ask the administrator for the **Team Manager** group."
+
+msgid "**Proces:** CR001"
+msgstr "**Process:** CR001"
+

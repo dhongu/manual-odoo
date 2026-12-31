@@ -1,0 +1,199 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurare plan de acumulare"
+msgstr "Configure an accrual plan"
+
+msgid "Cu un plan de acumulare, angajatul primește zilele libere treptat, de exemplu în fiecare lună."
+msgstr "With an accrual plan, the employee receives days off gradually, for example every month."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de dreptul de **Administrator** în aplicația **Concediu**."
+msgstr "You need the **Administrator** access right in the **Time Off** app."
+
+msgid "Planul se leagă de un tip de concediu care necesită alocare."
+msgstr "The plan is linked to a time off type that requires an allocation."
+
+msgid "Stabiliți ritmul și plafoanele după contractele și regulamentul firmei."
+msgstr "Set the rhythm and the limits according to the contracts and the internal regulations of the company."
+
+msgid "Pentru concediul de odihnă, respectați minimul legal de 20 de zile lucrătoare pe an și reportul de 18 luni."
+msgstr "For annual leave, respect the legal minimum of 20 working days a year and the carry-over of 18 months."
+
+msgid "1. Creați planul"
+msgstr "1\\. Create the plan"
+
+msgid "Deschideți **Concediu → Configurare → Planuri de acumulare**."
+msgstr "Open **Time Off → Configuration → Accrual Plans**."
+
+msgid "![Lista planurilor de acumulare](images/acu_lista.png)"
+msgstr "![The list of accrual plans](images/acu_lista.png)"
+
+msgid "Lista planurilor de acumulare"
+msgstr "The list of accrual plans"
+
+msgid "Pachetul pentru România adaugă un plan cu nume în engleză. Planul acordă 20 de zile pe an, cu report valabil 18 luni. Modificați numărul dacă angajatul are dreptul la mai multe zile."
+msgstr "The package for Romania adds a plan with an English name. The plan grants 20 days a year, with a carry-over valid for 18 months. Change the number if the employee is entitled to more days."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "Completați **Titlu** și selectați **Tip timp**."
+msgstr "Fill in **Title** and select **Time Type**."
+
+msgid "2. Configurați planul"
+msgstr "2\\. Configure the plan"
+
+msgid "La **Când este acumulat timpul?**, selectați începutul sau sfârșitul perioadei."
+msgstr "In **When the time is accrued?**, select the start or the end of the period."
+
+msgid "Dacă ați ales sfârșitul, răspundeți la **Se bazează pe timpul lucrat?**."
+msgstr "If you chose the end, answer **It is based on worked time?**."
+
+msgid "La întrebarea despre timpul neutilizat, selectați reportul sau pierderea."
+msgstr "In the question about unused time, select carry-over or loss."
+
+msgid "Selectați când are loc reportul sau resetarea."
+msgstr "Select when the carry-over or the reset takes place."
+
+msgid "**Atenție:** pentru concediul de odihnă, selectați reportul, nu pierderea. Nu activați calculul după timpul lucrat: concediul medical și maternitatea se consideră perioade lucrate."
+msgstr "**Warning:** for annual leave, select carry-over, not loss. Do not enable the calculation based on worked time: sick leave and maternity leave count as worked periods."
+
+msgid "Data poate fi **La începutul anului**, **La data alocării** sau o **Dată personalizată**."
+msgstr "The date can be **At the start of the year**, **At the allocation date** or a **Custom date**."
+
+msgid "![Planul nou cu acumulare la sfârșitul perioadei și report la începutul anului](images/acu_plan.png)"
+msgstr "![The new plan with accrual at the end of the period and carry-over at the start of the year](images/acu_plan.png)"
+
+msgid "Planul nou cu acumulare la sfârșitul perioadei și report la începutul anului"
+msgstr "The new plan with accrual at the end of the period and carry-over at the start of the year"
+
+msgid "3. Adăugați un reper"
+msgstr "3\\. Add a milestone"
+
+msgid "Reperul (nivelul) spune cât acumulează angajatul și de când."
+msgstr "The milestone (level) says how much the employee accrues and from when."
+
+msgid "Apăsați **Creează un reper**."
+msgstr "Click **Create a milestone**."
+
+msgid "La frecvența de acumulare, completați cantitatea, de exemplu 1,75 zile."
+msgstr "In the accrual frequency, fill in the quantity, for example 1.75 days."
+
+msgid "Selectați ritmul, de exemplu **Lunar**, și ziua din lună."
+msgstr "Select the rhythm, for example **Monthly**, and the day of the month."
+
+msgid "La **Acest reper va fi atins**, selectați **La crearea alocării** sau **După** un număr de zile, luni ori ani."
+msgstr "In **This milestone will be reached**, select **At allocation creation** or **After** a number of days, months or years."
+
+msgid "**Atenție:** fiecare reper are propria regulă de report, implicit **Pierdut (resetat)**. Pentru report, selectați **Reportat** la fiecare reper."
+msgstr "**Warning:** each milestone has its own carry-over rule, by default **Lost (Reset)**. For carry-over, select **Carried over** on each milestone."
+
+msgid "La **Reportat**, puteți limita numărul de zile și valabilitatea zilelor reportate."
+msgstr "In **Carried over**, you can limit the number of days and the validity of the carried-over days."
+
+msgid "Dacă este nevoie, definiți un plafon anual sau un plafon de sold."
+msgstr "If necessary, define an annual limit or a balance limit."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Fereastra reperului cu 1,75 zile lunar și report nelimitat](images/acu_reper.png)"
+msgstr "![The milestone window with 1.75 days monthly and unlimited carry-over](images/acu_reper.png)"
+
+msgid "Fereastra reperului cu 1,75 zile lunar și report nelimitat"
+msgstr "The milestone window with 1.75 days monthly and unlimited carry-over"
+
+msgid "4. Adăugați repere pentru vechime"
+msgstr "4\\. Add milestones for seniority"
+
+msgid "Apăsați **Adăugați un reper**, de exemplu 2 zile lunar după 3 ani."
+msgstr "Click **Add a milestone**, for example 2 days monthly after 3 years."
+
+msgid "De la al doilea reper, selectați în plan când trece angajatul la noul nivel."
+msgstr "From the second milestone on, select in the plan when the employee moves to the new level."
+
+msgid "Opțiunile sunt **Imediat** și **După această perioadă de acumulare**. Valorile din exemplu nu sunt o regulă: durata concediului este cea din contractul de muncă."
+msgstr "The options are **Immediately** and **After this accrual's period**. The values in the example are not a rule: the duration of the leave is the one in the employment contract."
+
+msgid "![Planul cu două repere: unul imediat și unul după 3 ani](images/acu_repere.png)"
+msgstr "![The plan with two milestones: one immediate and one after 3 years](images/acu_repere.png)"
+
+msgid "Planul cu două repere: unul imediat și unul după 3 ani"
+msgstr "The plan with two milestones: one immediate and one after 3 years"
+
+msgid "5. Alocați planul unui angajat"
+msgstr "5\\. Allocate the plan to an employee"
+
+msgid "Deschideți **Concediu → Management → Alocări** și apăsați **Nou(ă)**."
+msgstr "Open **Time Off → Management → Allocations** and click **New**."
+
+msgid "Selectați **Angajat**, **Tip timp** și **Plan de acumulare**."
+msgstr "Select **Employee**, **Time Type** and **Accrual Plan**."
+
+msgid "Completați **Dată început**. Lăsați **Rulează până la** necompletat pentru o alocare fără sfârșit."
+msgstr "Fill in **Start Date**. Leave **Run until** empty for an allocation without an end."
+
+msgid "Salvați și apăsați **Validează**."
+msgstr "Save and click **Validate**."
+
+msgid "![Alocare în starea De aprobat, cu butonul Validează încadrat](images/acu_validare.png)"
+msgstr "![Allocation in the To Approve state, with the Validate button framed](images/acu_validare.png)"
+
+msgid "Alocare în starea De aprobat, cu butonul Validează încadrat"
+msgstr "Allocation in the To Approve state, with the Validate button framed"
+
+msgid "Odoo actualizează zilele acumulate printr-o sarcină automată, o dată pe zi. Numărul poate fi zero imediat după validare."
+msgstr "Odoo updates the accrued days with an automatic job, once a day. The number can be zero immediately after validation."
+
+msgid "![Alocare aprobată cu plan de acumulare și 19,02 zile acumulate](images/acu_alocare.png)"
+msgstr "![Approved allocation with an accrual plan and 19.02 days accrued](images/acu_alocare.png)"
+
+msgid "Alocare aprobată cu plan de acumulare și 19,02 zile acumulate"
+msgstr "Approved allocation with an accrual plan and 19.02 days accrued"
+
+msgid "Prima perioadă se calculează proporțional dacă alocarea începe în mijlocul ei."
+msgstr "The first period is calculated proportionally if the allocation starts in the middle of it."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Mai mulți angajați folosesc același plan"
+msgstr "Several employees use the same plan"
+
+msgid "Folosiți **Alocare de grup nouă** și selectați planul."
+msgstr "Use **New Group Allocation** and select the plan."
+
+msgid "Nu puteți șterge planul"
+msgstr "You cannot delete the plan"
+
+msgid "Ștergeți sau anulați întâi alocările care îl folosesc."
+msgstr "First delete or cancel the allocations that use it."
+
+msgid "Vedeți și articolele [Configurare tipuri de concediu](configurare-tipuri-de-concediu.md) și [Aprobare cerere de concediu](aprobare-cerere-de-concediu.md)."
+msgstr "See also the articles [Configure time off types](configurare-tipuri-de-concediu.md) and [Approve a time off request](aprobare-cerere-de-concediu.md)."
+
+msgid "**Proces:** RU006"
+msgstr "**Process:** RU006"
+

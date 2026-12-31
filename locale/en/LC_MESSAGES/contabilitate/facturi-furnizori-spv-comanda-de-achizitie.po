@@ -1,0 +1,211 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Facturi din SPV și comanda de achiziție"
+msgstr "Bills from SPV and the purchase order"
+
+msgid "Pentru produsele care intră în stoc, factura din SPV trece prin comanda de achiziție și prin recepție. Aici legați mesajul de comandă și creați factura."
+msgstr "For products that go into stock, the bill from SPV goes through the purchase order and the receipt. Here you link the message to the order and create the bill."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicațiile **Achiziții** și **Inventar** sunt instalate."
+msgstr "The **Purchase** and **Inventory** apps are installed."
+
+msgid "Produsele există în Odoo, ideal cu codul furnizorului sau codul de bare."
+msgstr "The products exist in Odoo, ideally with the vendor code or the barcode."
+
+msgid "Dacă firma folosește importul facturii pe comandă, citiți și [Importul facturii pe comanda de achiziție](importul-facturii-pe-comanda-de-achizitie.md). Acolo comanda se completează din factură."
+msgstr "If your company uses the import of the bill on the order, also read [Import of the bill on the purchase order](importul-facturii-pe-comanda-de-achizitie.md). There, the order is filled in from the bill."
+
+msgid "Mesajul este descărcat. Vedeți [Gestionare facturi furnizori prin Mesaje SPV](gestionare-facturi-furnizori-prin-mesaje-spv.md)."
+msgstr "The message is downloaded. See [Manage vendor bills with SPV messages](gestionare-facturi-furnizori-prin-mesaje-spv.md)."
+
+msgid "Deschideți mesajul în formularul complet. Acolo sunt butoanele pentru comandă."
+msgstr "Open the message in the full form. The buttons for the order are there."
+
+msgid "1. Găsiți comanda"
+msgstr "1\\. Find the order"
+
+msgid "Apăsați **Găsește Comanda**."
+msgstr "Click **Găsește Comanda** (find the order)."
+
+msgid "Odoo folosește **Referință achiziție**, dacă furnizorul a trecut-o în XML. Altfel folosește numărul facturii, din **Referință**. Caută între comenzile furnizorului care nu sunt facturate complet."
+msgstr "Odoo uses the **Purchase Reference**, if the vendor included it in the XML. If not, it uses the invoice number, from **Reference**. It searches the orders of the vendor that are not fully invoiced."
+
+msgid "Valoarea poate fi egală cu **Referință furnizor**, cu numărul comenzii sau cu documentul sursă. Dacă are doar cifre, se potrivește și cu cifrele din numărul comenzii."
+msgstr "The value can be equal to the **Vendor Reference**, to the order number or to the source document. If it has only digits, it is also matched with the digits of the order number."
+
+msgid "Odoo leagă comanda de mesaj și o deschide. În istoricul comenzii apare o notă cu fișierul XML."
+msgstr "Odoo links the order to the message and opens it. A note with the XML file appears in the history of the order."
+
+msgid "![Comanda găsită, cu nota și fișierul XML în istoric](images/fsp_10_comanda_gasita.png)"
+msgstr "![The order found, with the note and the XML file in the history](images/fsp_10_comanda_gasita.png)"
+
+msgid "Comanda găsită, cu nota și fișierul XML în istoric"
+msgstr "The order found, with the note and the XML file in the history"
+
+msgid "2. Selectați comanda manual"
+msgstr "2\\. Select the order manually"
+
+msgid "Dacă Odoo nu găsește comanda, afișează mesajul **Nu a fost găsită nicio comandă de achiziție după referința**."
+msgstr "If Odoo does not find the order, it shows the message **Nu a fost găsită nicio comandă de achiziție după referința** (no purchase order was found for the reference)."
+
+msgid "Pe mesaj, deschideți lista din câmpul **Comandă de achiziție**."
+msgstr "On the message, open the list in the **Purchase Order** field."
+
+msgid "Selectați comanda. Dacă nu o vedeți, apăsați **Caută mai mult ...**."
+msgstr "Select the order. If you do not see it, click **Search more...**."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "![Lista de comenzi din câmpul Comandă de achiziție](images/fsp_13_alegere_comanda.png)"
+msgstr "![The list of orders in the Purchase Order field](images/fsp_13_alegere_comanda.png)"
+
+msgid "Lista de comenzi din câmpul Comandă de achiziție"
+msgstr "The list of orders in the Purchase Order field"
+
+msgid "3. Creați comanda, dacă nu există"
+msgstr "3\\. Create the order, if it does not exist"
+
+msgid "Verificați câmpul **Partener**. Dacă furnizorul este nou, creați întâi contactul în acest câmp."
+msgstr "Check the **Partner** field. If the vendor is new, first create the contact in this field."
+
+msgid "Apăsați **Creează Comanda**."
+msgstr "Click **Creează Comanda** (create the order)."
+
+msgid "Odoo caută întâi o comandă. Dacă nu găsește, creează o cerere de ofertă cu furnizorul și cu **Referință furnizor**. Atașează XML-ul. Fără importul facturii pe comandă, nu adaugă linii."
+msgstr "Odoo first searches for an order. If it does not find one, it creates a request for quotation with the vendor and the **Vendor Reference**. It attaches the XML. Without the import of the bill on the order, it does not add lines."
+
+msgid "![Comanda nouă, fără linii, cu fișierul XML în istoric](images/fsp_14_comanda_noua.png)"
+msgstr "![The new order, without lines, with the XML file in the history](images/fsp_14_comanda_noua.png)"
+
+msgid "Comanda nouă, fără linii, cu fișierul XML în istoric"
+msgstr "The new order, without lines, with the XML file in the history"
+
+msgid "Adăugați produsele, cu cantitățile și prețurile din factură."
+msgstr "Add the products, with the quantities and prices from the bill."
+
+msgid "Apăsați **Confirmă comanda**."
+msgstr "Click **Confirm Order**."
+
+msgid "4. Recepționați marfa"
+msgstr "4\\. Receive the goods"
+
+msgid "**Atenție:** recepționați marfa înainte de a crea factura. Altfel factura are cantități zero sau nu se leagă de comandă."
+msgstr "**Warning:** receive the goods before you create the bill. If you do not, the bill has zero quantities or is not linked to the order."
+
+msgid "Pe comandă, apăsați **Primire**."
+msgstr "On the order, click **Receive**."
+
+msgid "Verificați cantitățile primite și apăsați **Validează**."
+msgstr "Check the received quantities and click **Validate**."
+
+msgid "![Recepția pregătită pentru validare](images/fsp_11_receptie.png)"
+msgstr "![The receipt ready for validation](images/fsp_11_receptie.png)"
+
+msgid "Recepția pregătită pentru validare"
+msgstr "The receipt ready for validation"
+
+msgid "5. Creați factura din mesaj"
+msgstr "5\\. Create the bill from the message"
+
+msgid "Reveniți la mesaj și apăsați **Creează factură**."
+msgstr "Go back to the message and click **Create Invoice**."
+
+msgid "Apăsați butonul **Factură** de pe mesaj."
+msgstr "Click the **Invoice** button on the message."
+
+msgid "Odoo leagă factura de comandă. Pe factură apar butonul **Achiziții** și liniile comenzii."
+msgstr "Odoo links the bill to the order. The **Purchases** button and the order lines appear on the bill."
+
+msgid "![Factura ciornă legată de comanda de achiziție](images/fsp_12_factura_legata.png)"
+msgstr "![The draft bill linked to the purchase order](images/fsp_12_factura_legata.png)"
+
+msgid "Factura ciornă legată de comanda de achiziție"
+msgstr "The draft bill linked to the purchase order"
+
+msgid "Verificați cantitățile, prețurile și totalul."
+msgstr "Check the quantities, the prices and the total."
+
+msgid "Verificați coloanele **Cont** și **Taxe**. Contul vine din categoria produsului."
+msgstr "Check the **Account** and **Taxes** columns. The account comes from the product category."
+
+msgid "**Atenție:** nu apăsați **Încarcă factură** pe comandă pentru aceeași factură, ca să nu o înregistrați de două ori."
+msgstr "**Warning:** do not click **Upload Bill** on the order for the same bill, so that you do not record it twice."
+
+msgid "6. Confirmați factura și închideți mesajul"
+msgstr "6\\. Confirm the bill and close the message"
+
+msgid "Pe factură, apăsați **Confirmă**."
+msgstr "On the bill, click **Confirm**."
+
+msgid "Deschideți mesajul și apăsați **Găsește factură**."
+msgstr "Open the message and click **Get Invoice**."
+
+msgid "Mesajul trece în starea **Efectuat**."
+msgstr "The message moves to the **Done** state."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Factura creată nu are butonul **Achiziții**."
+msgstr "The created bill does not have the **Purchases** button."
+
+msgid "Verificați recepția și prețurile din comandă. Corectați-le, apoi apăsați **Reîncarcă datele** pe factură."
+msgstr "Check the receipt and the prices in the order. Correct them, then click **Reload Data** on the bill."
+
+msgid "Factura are cantități zero."
+msgstr "The bill has zero quantities."
+
+msgid "Validați recepția, apoi apăsați **Reîncarcă datele** pe factură."
+msgstr "Validate the receipt, then click **Reload Data** on the bill."
+
+msgid "Ați primit marfa, dar factura nu a sosit până la sfârșitul lunii."
+msgstr "You received the goods, but the bill did not arrive by the end of the month."
+
+msgid "Anunțați contabilul înainte de închiderea lunii. Recepția nu creează întotdeauna singură nota contabilă."
+msgstr "Tell the accountant before the month closing. The receipt does not always create the journal entry automatically."
+
+msgid "Factura conține doar o parte din cantitate."
+msgstr "The bill contains only a part of the quantity."
+
+msgid "Confirmați factura. Comanda rămâne de facturat pentru rest."
+msgstr "Confirm the bill. The order stays to be invoiced for the rest."
+
+msgid "Apare mesajul **Nu există un partener setat pe mesaj**."
+msgstr "The message **Nu există un partener setat pe mesaj** (no partner is set on the message) appears."
+
+msgid "Completați câmpul **Partener** și apăsați din nou **Creează Comanda**."
+msgstr "Fill in the **Partner** field and click **Creează Comanda** again."
+
+msgid "Apare un mesaj că comanda este **deja facturată complet**."
+msgstr "A message says that the order is **deja facturată complet** (already fully invoiced)."
+
+msgid "Verificați dacă factura din mesaj este un duplicat."
+msgstr "Check if the bill in the message is a duplicate."
+
+msgid "**Proces:** CB003"
+msgstr "**Process:** CB003"
+

@@ -1,0 +1,166 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Închiderea casei: raportul Z în Odoo"
+msgstr "Cash register closing: the Z report in Odoo"
+
+msgid "Raportul Z din Odoo compară totalurile de pe casa de marcat cu comenzile din sesiune. Jurnalul electronic exportat din casă compară apoi bon cu bon."
+msgstr "The Z report in Odoo compares the totals on the cash register with the orders in the session. The electronic journal exported from the cash register then compares receipt by receipt."
+
+msgid "**Atenție:** raportul Z din Odoo este doar o comparație. Vânzările sunt deja înregistrate la închiderea sesiunii. Nu le mai înregistrați o dată după raportul Z."
+msgstr "**Warning:** the Z report in Odoo is only a comparison. The sales are already recorded when the session is closed. Do not record them a second time from the Z report."
+
+msgid "Retururile nu apar pe raportul Z al casei."
+msgstr "Returns do not appear on the Z report of the cash register."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Sesiunea este închisă."
+msgstr "The session is closed."
+
+msgid "Aveți raportul Z tipărit de casă."
+msgstr "You have the Z report printed by the cash register."
+
+msgid "1. Creați raportul Z"
+msgstr "1\\. Create the Z report"
+
+msgid "Deschideți **Punct de vânzare → Fiscalizare AMEF → Rapoarte Z** și apăsați **Nou(ă)**."
+msgstr "Open **Point of Sale → AMEF Fiscalization → Z Reports** and click **New**."
+
+msgid "Alegeți **Punct de lucru** și **Sesiune POS**, apoi completați **Număr raport Z (AMEF)**."
+msgstr "Select the **Point of Sale** and the **POS Session**, then fill in **Z Report Number (AMEF)**."
+
+msgid "Apăsați **Calculează din sesiune**."
+msgstr "Click **Compute from Session**."
+
+msgid "Odoo completează **Bonuri**, **Total calculat (POS)** și defalcarea pe cote de TVA și pe tipuri de plată."
+msgstr "Odoo fills in **Receipts**, **Computed Total (POS)** and the breakdown by VAT rates and by payment types."
+
+msgid "2. Treceți cifrele casei"
+msgstr "2\\. Enter the figures of the cash register"
+
+msgid "Completați **Total declarat (raport Z)** cu totalul de pe raportul casei."
+msgstr "Fill in **Declared Total (Z Report)** with the total on the report of the cash register."
+
+msgid "În fila **Defalcare pe tipuri de plată**, completați suma declarată pentru fiecare tip."
+msgstr "On the **Payment Type Breakdown** tab, fill in the declared amount for each type."
+
+msgid "![Raportul Z cu totalul calculat, totalul declarat și sumele pe numerar și card](images/z_05_raport_z.png)"
+msgstr "![Z report with the computed total, the declared total and the cash and card amounts](images/z_05_raport_z.png)"
+
+msgid "Raportul Z cu totalul calculat, totalul declarat și sumele pe numerar și card"
+msgstr "Z report with the computed total, the declared total and the cash and card amounts"
+
+msgid "3. Reconciliați și închideți raportul"
+msgstr "3\\. Reconcile and close the report"
+
+msgid "Apăsați **Reconciliază**."
+msgstr "Click **Reconcile**."
+
+msgid "Starea devine **Reconciliat** când sumele se potrivesc și **Diferențe** în caz contrar."
+msgstr "The state becomes **Matched** when the amounts match and **Discrepancy** otherwise."
+
+msgid "Lămuriți diferențele, apoi apăsați **Închide**."
+msgstr "Clear the differences, then click **Close**."
+
+msgid "4. Importați jurnalul electronic al casei"
+msgstr "4\\. Import the electronic journal of the cash register"
+
+msgid "Folosiți acest pas dacă aveți exportul casei de marcat, ca arhivă `.zip` sau fișier `.p7b`."
+msgstr "Use this step if you have the export of the cash register, as a `.zip` archive or a `.p7b` file."
+
+msgid "Deschideți **Punct de vânzare → Fiscalizare AMEF → Jurnale electronice AMEF** și apăsați **Nou(ă)**."
+msgstr "Open **Point of Sale → AMEF Fiscalization → AMEF Electronic Journals** and click **New**."
+
+msgid "Alegeți **Punct de lucru** și completați **Perioadă de la** și **Perioadă până la**."
+msgstr "Select the **Point of Sale** and fill in **Period From** and **Period To**."
+
+msgid "Încărcați fișierul la **Arhivă (.zip sau .p7b)** și apăsați **Importă arhiva**."
+msgstr "Upload the file in **Archive (.zip or .p7b)** and click **Import Archive**."
+
+msgid "Odoo citește bonurile, le potrivește cu comenzile și actualizează raportul Z al zilei cu cifrele casei."
+msgstr "Odoo reads the receipts, matches them with the orders and updates the Z report of the day with the figures of the cash register."
+
+msgid "![Jurnalul electronic importat, cu două bonuri reconciliate și unul lipsă](images/z_06_jurnal_casa.png)"
+msgstr "![Imported electronic journal, with two matched receipts and one missing receipt](images/z_06_jurnal_casa.png)"
+
+msgid "Jurnalul electronic importat, cu două bonuri reconciliate și unul lipsă"
+msgstr "Imported electronic journal, with two matched receipts and one missing receipt"
+
+msgid "Deschideți butonul **Discrepanțe** și lămuriți fiecare rând."
+msgstr "Open the **Discrepancies** button and clear each row."
+
+msgid "Stare"
+msgstr "State"
+
+msgid "Ce înseamnă"
+msgstr "What it means"
+
+msgid "**Reconciliat**"
+msgstr "**Matched**"
+
+msgid "Bonul este în casă și în Odoo, cu aceleași sume."
+msgstr "The receipt is in the cash register and in Odoo, with the same amounts."
+
+msgid "**Sumă diferită** sau **TVA diferit**"
+msgstr "**Amount Mismatch** or **VAT Mismatch**"
+
+msgid "Bonul există în ambele, dar cifrele diferă."
+msgstr "The receipt exists in both, but the figures differ."
+
+msgid "**Lipsă în Odoo**"
+msgstr "**Missing in Odoo**"
+
+msgid "Bonul este în casă, dar nu are comandă în Odoo. Anunțați contabilul: vânzarea lipsește din contabilitate."
+msgstr "The receipt is in the cash register but has no order in Odoo. Tell the accountant: the sale is missing from accounting."
+
+msgid "**Lipsă în arhiva fiscală**"
+msgstr "**Missing in Fiscal Archive**"
+
+msgid "Comanda este în Odoo, dar bonul nu este în exportul casei. Anunțați contabilul: vânzarea poate să nu aibă bon fiscal."
+msgstr "The order is in Odoo but the receipt is not in the export of the cash register. Tell the accountant: the sale may have no fiscal receipt."
+
+msgid "**Atenție:** importul actualizează și un raport Z deja închis. După import, verificați din nou starea raportului."
+msgstr "**Warning:** the import also updates a Z report that is already closed. After the import, check the state of the report again."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Fișierele sunt de la altă casă"
+msgstr "The files are from another cash register"
+
+msgid "Alegeți punctul de vânzare cu NUI-ul casei respective."
+msgstr "Select the point of sale with the NUI of that cash register."
+
+msgid "Arhiva are fișiere de la mai multe case"
+msgstr "The archive has files from several cash registers"
+
+msgid "Importați fiecare casă separat."
+msgstr "Import each cash register separately."
+
+msgid "Totaluri de TVA pe casă de marcat"
+msgstr "VAT totals by cash register"
+
+msgid "Deschideți **Fiscalizare AMEF → Vânzări TVA pe casă de marcat**."
+msgstr "Open **AMEF Fiscalization → VAT Sales by Fiscal Device**."
+

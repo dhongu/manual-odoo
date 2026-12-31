@@ -1,0 +1,187 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Creare fișă angajat"
+msgstr "Create an employee form"
+
+msgid "Fișa de angajat adună datele unui angajat: locul de muncă, CV-ul, datele personale și datele de salarizare. Acest articol descrie crearea fișei și datele de bază."
+msgstr "The employee form gathers the data of an employee: the job, the resume, the personal data and the payroll data. This article describes how to create the form and the basic data."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de dreptul **Ofițer: Gestionează toți angajații** sau **Administrator** în aplicația **Angajați**."
+msgstr "You need the **Officer: Manage all employees** or **Administrator** access right in the **Employees** app."
+
+msgid "Creați mai întâi departamentele. Vedeți articolul [Creare departamente](creare-departamente.md)."
+msgstr "First create the departments. See the article [Create departments](creare-departamente.md)."
+
+msgid "1. Deschideți o fișă nouă"
+msgstr "1\\. Open a new form"
+
+msgid "Deschideți **Angajați → Management**."
+msgstr "Open **Employees → Management**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista angajaților, cu butonul Nou(ă) și departamentele în stânga](images/ang_01_lista.png)"
+msgstr "![The list of employees, with the New button and the departments on the left](images/ang_01_lista.png)"
+
+msgid "Lista angajaților, cu butonul Nou(ă) și departamentele în stânga"
+msgstr "The list of employees, with the New button and the departments on the left"
+
+msgid "2. Completați informațiile generale"
+msgstr "2\\. Fill in the general information"
+
+msgid "Completați numele angajatului. Numele este obligatoriu."
+msgstr "Fill in the name of the employee. The name is mandatory."
+
+msgid "Pentru fotografie, apăsați caseta cu aparat foto și selectați imaginea."
+msgstr "For the photo, click the box with the camera and select the image."
+
+msgid "Completați **Email serviciu**, **Telefon la serviciu** și **Mobil serviciu**, dacă le aveți."
+msgstr "Fill in **Work Email**, **Work Phone** and **Work Mobile**, if you have them."
+
+msgid "În câmpul **Etichete**, selectați etichetele angajatului. O etichetă nouă se creează scriind numele ei în câmp."
+msgstr "In the **Tags** field, select the tags of the employee. To create a new tag, type its name in the field."
+
+msgid "3. Completați pagina Loc de muncă"
+msgstr "3\\. Fill in the Work tab"
+
+msgid "Deschideți pagina **Loc de muncă**."
+msgstr "Open the **Work** tab."
+
+msgid "Selectați **Departament**."
+msgstr "Select **Department**."
+
+msgid "Completați primul câmp **Funcție**, cu postul din listă. Odoo copiază numele în al doilea câmp **Funcție**, pe care îl puteți modifica."
+msgstr "Fill in the first **Job Position** field with the position from the list. Odoo copies the name to the **Job Title** field, which you can change."
+
+msgid "Selectați **Manager**. Odoo nu îl completează singur din departament."
+msgstr "Select **Manager**. Odoo does not fill it in from the department by itself."
+
+msgid "Verificați **Locul de muncă obișnuit**. Puteți indica și un loc diferit pentru fiecare zi a săptămânii."
+msgstr "Check the **Usual Work Location**. You can also set a different location for each day of the week."
+
+msgid "![Fișa lui Radu Ionescu, cu eticheta, departamentul Marketing și funcția Specialist marketing](images/ang_02_loc_de_munca.png)"
+msgstr "![The form of Radu Ionescu, with the tag, the Marketing department and the job Marketing specialist](images/ang_02_loc_de_munca.png)"
+
+msgid "Fișa lui Radu Ionescu, cu eticheta, departamentul Marketing și funcția Specialist marketing"
+msgstr "The form of Radu Ionescu, with the tag, the Marketing department and the job Marketing specialist"
+
+msgid "4. Completați pagina Setări"
+msgstr "4\\. Fill in the Settings tab"
+
+msgid "Deschideți pagina **Setări**."
+msgstr "Open the **Settings** tab."
+
+msgid "Dacă angajatul lucrează în Odoo, selectați utilizatorul lui în câmpul **Operator**."
+msgstr "If the employee works in Odoo, select their user in the **User** field."
+
+msgid "Verificați **Fus orar**."
+msgstr "Check **Timezone**."
+
+msgid "La **Aprobatori**, selectați **Responsabil HR**, **Concediu** și **Prezență**, dacă este cazul."
+msgstr "In **Approvers**, select **HR Responsible**, **Time Off** and **Attendance**, if applicable."
+
+msgid "Pentru pontaj la terminal sau casierie, completați **Cod PIN** și **Număr RFID/badge**. **Cod PIN** acceptă numai cifre."
+msgstr "For check-in at the terminal or the point of sale, fill in **PIN Code** and **RFID/Badge Number**. **PIN Code** accepts only digits."
+
+msgid "![Pagina Setări a fișei, cu operatorul, fusul orar, aprobatorii și codul PIN](images/ang_03_setari.png)"
+msgstr "![The Settings tab of the form, with the user, the time zone, the approvers and the PIN code](images/ang_03_setari.png)"
+
+msgid "Pagina Setări a fișei, cu operatorul, fusul orar, aprobatorii și codul PIN"
+msgstr "The Settings tab of the form, with the user, the time zone, the approvers and the PIN code"
+
+msgid "5. Salvați fișa"
+msgstr "5\\. Save the form"
+
+msgid "Salvați cu pictograma de nor de lângă titlu."
+msgstr "Save with the cloud icon next to the title."
+
+msgid "Odoo creează fișa și adaugă **Schema de organizare** în pagina **Loc de muncă**. Butonul **Istoric** și data din partea de sus arată versiunile fișei."
+msgstr "Odoo creates the form and adds the **Organization Chart** on the **Work** tab. The **History** button and the date at the top show the versions of the form."
+
+msgid "![Fișa salvată, cu managerul Ana Marin și schema de organizare](images/ang_04_salvat.png)"
+msgstr "![The saved form, with the manager Ana Marin and the organization chart](images/ang_04_salvat.png)"
+
+msgid "Fișa salvată, cu managerul Ana Marin și schema de organizare"
+msgstr "The saved form, with the manager Ana Marin and the organization chart"
+
+msgid "6. Dați acces angajatului, dacă este cazul"
+msgstr "6\\. Give the employee access, if applicable"
+
+msgid "Un angajat nu trebuie să fie utilizator. Pentru efectul asupra abonamentului, verificați contractul Odoo sau întrebați consultantul."
+msgstr "An employee does not have to be a user. For the effect on the subscription, check the Odoo contract or ask your consultant."
+
+msgid "Completați **Email serviciu** și salvați fișa."
+msgstr "Fill in **Work Email** and save the form."
+
+msgid "Apăsați **Invită**."
+msgstr "Click **Invite**."
+
+msgid "![Fișa angajatului, cu câmpul pentru e-mailul de serviciu și butonul Invită încadrate](images/ang_15_invita.png)"
+msgstr "![The employee form, with the work email field and the Invite button framed](images/ang_15_invita.png)"
+
+msgid "Fișa angajatului, cu câmpul pentru e-mailul de serviciu și butonul Invită încadrate"
+msgstr "The employee form, with the work email field and the Invite button framed"
+
+msgid "Odoo creează un utilizator cu acces limitat și trimite pe e-mail linkul de înregistrare. Dacă există deja un utilizator potrivit, Odoo îl folosește."
+msgstr "Odoo creates a user with limited access and sends the registration link by email. If a suitable user already exists, Odoo uses it."
+
+msgid "**Atenție:** butonul **Invită** trimite un e-mail. Verificați adresa înainte. Butonul este vizibil numai cu dreptul de administrare **Drepturi de acces**."
+msgstr "**Warning:** the **Invite** button sends an email. Check the address first. The button is visible only with the **Access Rights** administration right."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce se întâmplă sau ce faceți"
+msgstr "What happens or what to do"
+
+msgid "Apăsați **Invită** fără e-mail"
+msgstr "You click **Invite** without an email"
+
+msgid "Odoo refuză, cu mesajul „Cannot create light user for an employee without login…”."
+msgstr "Odoo refuses, with the message \"Cannot create light user for an employee without login…\"."
+
+msgid "Se schimbă funcția sau salariul de la o dată"
+msgstr "The job or the salary changes from a date on"
+
+msgid "Apăsați **+** lângă data din partea de sus și selectați data noii versiuni."
+msgstr "Click **+** next to the date at the top and select the date of the new version."
+
+msgid "Lipsește pagina **Stat de plată**"
+msgstr "The **Payroll** tab is missing"
+
+msgid "Aveți nevoie de drept în aplicația **Stat de plată**."
+msgstr "You need an access right in the **Payroll** app."
+
+msgid "Continuați cu articolele:"
+msgstr "Continue with the articles:"
+
+msgid "[Creare fișă angajat: CV, competențe și certificări](creare-fisa-angajat-cv-certificari.md);"
+msgstr "[Create an employee form: resume, skills and certifications](creare-fisa-angajat-cv-certificari.md);"
+
+msgid "[Creare fișă angajat: date personale și salarizare](creare-fisa-angajat-date-personale-salarizare.md)."
+msgstr "[Create an employee form: personal data and payroll](creare-fisa-angajat-date-personale-salarizare.md)."
+
+msgid "**Proces:** RU002"
+msgstr "**Process:** RU002"
+

@@ -1,0 +1,166 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Cererea de retur din contul clientului"
+msgstr "The return request from the customer account"
+
+msgid "Clientul cere returul sau garanția din contul lui de pe site, în trei pași pe aceeași pagină."
+msgstr "The customer requests a return or a warranty claim from their account on the website, in three steps on the same page."
+
+msgid "1. Clientul deschide formularul"
+msgstr "1\\. The customer opens the form"
+
+msgid "Clientul are trei căi:"
+msgstr "The customer has three ways:"
+
+msgid "cardul **Retururi și garanții** din **Contul meu**, apoi **Cerere nouă**;"
+msgstr "the **Returns and Warranty Claims** card in **My Account**, then **New Request**;"
+
+msgid "meniul contului, opțiunea **Cere retur sau garanție**;"
+msgstr "the account menu, the **Ask for a return** option;"
+
+msgid "butonul **Cere retur sau garanție pentru un produs**, de pe pagina unei comenzi confirmate."
+msgstr "the **Ask for a return or a warranty claim** button, on the page of a confirmed order."
+
+msgid "![Contul meu al clientului, cu cardul Retururi și garanții evidențiat](../images/rma_01_portal_cont.png)"
+msgstr "![The My Account page of the customer, with the Returns and Warranty Claims card highlighted](../images/rma_01_portal_cont.png)"
+
+msgid "Contul meu al clientului, cu cardul Retururi și garanții evidențiat"
+msgstr "The My Account page of the customer, with the Returns and Warranty Claims card highlighted"
+
+msgid "![Pagina unei comenzi din portal, cu butonul Cere retur sau garanție pentru un produs](../images/rma_02_portal_buton_comanda.png)"
+msgstr "![The page of an order in the portal, with the Ask for a return or a warranty claim button](../images/rma_02_portal_buton_comanda.png)"
+
+msgid "Pagina unei comenzi din portal, cu butonul Cere retur sau garanție pentru un produs"
+msgstr "The page of an order in the portal, with the Ask for a return or a warranty claim button"
+
+msgid "Meniul contului mai are opțiunea **Retururile mele**, cu lista cererilor. Butonul de pe comandă duce direct la produse."
+msgstr "The account menu also has the **My returns** option, with the list of requests. The button on the order goes directly to the products."
+
+msgid "2. Clientul alege ce s-a întâmplat"
+msgstr "2\\. The customer selects what happened"
+
+msgid "Clientul alege **Produsul s-a stricat**, **Nu e produsul potrivit** sau **Vreau să renunț la el**."
+msgstr "The customer selects **The product is faulty**, **This is not the right product** or **I want to give it back**."
+
+msgid "Sub fiecare opțiune vede cine plătește transportul, ce taxă se poate reține și motivele incluse."
+msgstr "Below each option, the customer sees who pays the transport, what fee can be withheld and the included reasons."
+
+msgid "![Primul pas al formularului, cu trei opțiuni și regulile fiecăreia](../images/rma_03_portal_tip_cerere.png)"
+msgstr "![The first step of the form, with three options and the rules of each](../images/rma_03_portal_tip_cerere.png)"
+
+msgid "Primul pas al formularului, cu trei opțiuni și regulile fiecăreia"
+msgstr "The first step of the form, with three options and the rules of each"
+
+msgid "3. Clientul alege comanda"
+msgstr "3\\. The customer selects the order"
+
+msgid "Odoo afișează doar comenzile confirmate ale clientului și ale firmei lui, din fereastra de eligibilitate."
+msgstr "Odoo shows only the confirmed orders of the customer and their company, within the eligibility window."
+
+msgid "![Al doilea pas, cu lista comenzilor eligibile](../images/rma_04_portal_comanda.png)"
+msgstr "![The second step, with the list of eligible orders](../images/rma_04_portal_comanda.png)"
+
+msgid "Al doilea pas, cu lista comenzilor eligibile"
+msgstr "The second step, with the list of eligible orders"
+
+msgid "4. Clientul completează produsele și trimite cererea"
+msgstr "4\\. The customer fills in the products and submits the request"
+
+msgid "Clientul bifează produsele și completează **Cantitate**, **Motiv** și **Descrie pe scurt ce nu merge**."
+msgstr "The customer selects the products and fills in **Quantity**, **Reason** and **Describe briefly what is wrong**."
+
+msgid "Adaugă **Poze cu problema** și un număr în **Telefon**, valabil doar pentru cererea aceasta."
+msgstr "The customer adds **Photos of the problem** and a number in **Phone**, valid only for this request."
+
+msgid "Apasă **Trimite cererea**."
+msgstr "The customer clicks **Send the request**."
+
+msgid "![Al treilea pas, cu produsul, cantitatea, motivul, pozele și telefonul](../images/rma_05_portal_produse.png)"
+msgstr "![The third step, with the product, quantity, reason, photos and phone](../images/rma_05_portal_produse.png)"
+
+msgid "Al treilea pas, cu produsul, cantitatea, motivul, pozele și telefonul"
+msgstr "The third step, with the product, quantity, reason, photos and phone"
+
+msgid "Reguli pe care formularul le aplică:"
+msgstr "Rules that the form applies:"
+
+msgid "Cantitatea nu poate depăși cantitatea cumpărată, minus ce s-a cerut deja."
+msgstr "The quantity cannot exceed the purchased quantity, minus what was already requested."
+
+msgid "La garanție, clientul scrie la fiecare produs bifat ce nu merge."
+msgstr "For a warranty, the customer writes for each selected product what does not work."
+
+msgid "La motivele care cer poze, cererea nu pleacă fără cel puțin o poză."
+msgstr "For the reasons that require photos, the request is not sent without at least one photo."
+
+msgid "Se pot atașa cel mult 8 poze, de cel mult 10 MB fiecare."
+msgstr "At most 8 photos can be attached, at most 10 MB each."
+
+msgid "![Formularul oprit, fiindcă motivul ales cere poze](../images/rma_05a_portal_fara_poze.png)"
+msgstr "![The form stopped, because the selected reason requires photos](../images/rma_05a_portal_fara_poze.png)"
+
+msgid "Formularul oprit, fiindcă motivul ales cere poze"
+msgstr "The form stopped, because the selected reason requires photos"
+
+msgid "La **Nu e produsul potrivit** și **Vreau să renunț la el**, formularul are și câmpul **IBAN pentru banii înapoi**. Câmpul este opțional, iar Odoo respinge un IBAN greșit."
+msgstr "For **This is not the right product** and **I want to give it back**, the form also has the **IBAN for the refund** field. The field is optional, and Odoo rejects a wrong IBAN."
+
+msgid "![Formularul cu câmpul IBAN pentru banii înapoi](../images/rma_05b_portal_iban.png)"
+msgstr "![The form with the IBAN for the refund field](../images/rma_05b_portal_iban.png)"
+
+msgid "Formularul cu câmpul IBAN pentru banii înapoi"
+msgstr "The form with the IBAN for the refund field"
+
+msgid "5. Clientul urmărește cererea"
+msgstr "5\\. The customer follows the request"
+
+msgid "Pagina cererii arată etapele. Cât timp cererea este trimisă, clientul vede că nu trebuie să trimită încă coletul."
+msgstr "The request page shows the stages. While the request is submitted, the customer sees that they must not send the parcel yet."
+
+msgid "![Pagina cererii trimise, cu etapele și mesajul de a nu trimite încă coletul](../images/rma_06_portal_trimis.png)"
+msgstr "![The page of the submitted request, with the stages and the message not to send the parcel yet](../images/rma_06_portal_trimis.png)"
+
+msgid "Pagina cererii trimise, cu etapele și mesajul de a nu trimite încă coletul"
+msgstr "The page of the submitted request, with the stages and the message not to send the parcel yet"
+
+msgid "Clientul poate scrie mesaje pe pagina cererii. Vede doar cererile lui și ale firmei lui."
+msgstr "The customer can write messages on the request page. They see only their own requests and those of their company."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce se întâmplă"
+msgstr "What happens"
+
+msgid "Comanda nu are produse de returnat"
+msgstr "The order has no products to return"
+
+msgid "clientul alege altă comandă sau vă scrie"
+msgstr "the customer selects another order or writes to you"
+
+msgid "Comanda vine dintr-un marketplace, cu modulul de legătură instalat"
+msgstr "The order comes from a marketplace, with the connector module installed"
+
+msgid "clientul cere returul în contul de marketplace"
+msgstr "the customer requests the return in the marketplace account"
+
+msgid "Următorul articol: [Aprobarea cererii și trimiterea coletului](03-aprobarea-si-trimiterea-coletului.md)."
+msgstr "Next article: [Approving the request and sending the parcel](03-aprobarea-si-trimiterea-coletului.md)."
+

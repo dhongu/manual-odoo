@@ -1,0 +1,244 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Variante și atribute"
+msgstr "Variants and attributes"
+
+msgid "Un atribut este o caracteristică a produsului, de exemplu tapițeria sau mărimea. Valorile atributului sunt opțiunile ei. Din combinațiile valorilor, Odoo creează variante de produs, fiecare cu stocul ei."
+msgstr "An attribute is a characteristic of a product, for example the upholstery or the size. The attribute values are its options. From combinations of values, Odoo creates product variants, each with its own stock."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Funcția **Variante** este activată: în setările aplicației **Vânzări**, **Inventar** sau **Achiziții**."
+msgstr "The **Variants** feature is enabled: in the settings of the **Sales**, **Inventory** or **Purchase** app."
+
+msgid "Aveți dreptul de a configura produse."
+msgstr "You have the access right to configure products."
+
+msgid "Planificați atributele înainte de a importa sau de a folosi produsele."
+msgstr "Plan the attributes before you import or use the products."
+
+msgid "1. Deschideți lista de atribute"
+msgstr "1\\. Open the attribute list"
+
+msgid "Deschideți **Inventar → Configurare → Produse → Atribute**."
+msgstr "Open **Inventory → Configuration → Products → Attributes**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "2. Definiți atributul"
+msgstr "2\\. Define the attribute"
+
+msgid "Completați numele atributului."
+msgstr "Fill in the attribute name."
+
+msgid "Selectați **Tipul de afișare**, adică modul în care apar valorile:"
+msgstr "Select the **Display Type**, that is, how the values appear:"
+
+msgid "**Radio**: butoane radio, bune pentru puține valori;"
+msgstr "**Radio**: radio buttons, good for few values;"
+
+msgid "**Pastile**: etichete care se apasă;"
+msgstr "**Pills**: labels that you click;"
+
+msgid "**Selectează**: listă derulantă;"
+msgstr "**Select**: drop-down list;"
+
+msgid "**Color**: mostre de culoare;"
+msgstr "**Color**: color swatches;"
+
+msgid "**Multi-bifă**: mai multe valori deodată, numai cu **Creare variantă** pe **Niciodată**;"
+msgstr "**Multi-checkbox**: several values at once, only with **Variant Creation** set to **Never**;"
+
+msgid "**Imagine**: o imagine pentru fiecare valoare;"
+msgstr "**Image**: an image for each value;"
+
+msgid "**Limita**: un interval, folosit la filtrul din magazinul online."
+msgstr "**Range**: an interval, used for the filter in the online store."
+
+msgid "3. Alegeți crearea variantelor"
+msgstr "3\\. Select the variant creation"
+
+msgid "La **Creare variantă**, selectați:"
+msgstr "In **Variant Creation**, select:"
+
+msgid "**Imediat**: Odoo creează toate combinațiile când adăugați atributul pe produs;"
+msgstr "**Instantly**: Odoo creates all combinations when you add the attribute to the product;"
+
+msgid "**Dinamic**: Odoo creează varianta doar când o adăugați într-o comandă de vânzare;"
+msgstr "**Dynamically**: Odoo creates the variant only when you add it to a sales order;"
+
+msgid "**Niciodată**: atributul nu creează variante. Valoarea se alege pe comandă și nu are stoc separat."
+msgstr "**Never**: the attribute does not create variants. The value is selected on the order and has no separate stock."
+
+msgid "**Atenție:** după ce atributul este folosit pe un produs, nu mai puteți schimba **Creare variantă**."
+msgstr "**Warning:** after the attribute is used on a product, you can no longer change **Variant Creation**."
+
+msgid "4. Adăugați valorile"
+msgstr "4\\. Add the values"
+
+msgid "În pagina **Valori atribute**, apăsați **Adăugă o linie** pentru fiecare valoare."
+msgstr "On the **Attribute Values** tab, click **Add a line** for each value."
+
+msgid "Dacă o valoare costă în plus, completați **Preț suplimentar implicit**."
+msgstr "If a value costs extra, fill in **Default Extra Price**."
+
+msgid "Bifați **Text liber** dacă clientul poate scrie un text la alegerea valorii."
+msgstr "Select **Free text** if the customer can write a text when selecting the value."
+
+msgid "Trageți liniile pentru a stabili ordinea și salvați."
+msgstr "Drag the lines to set the order and save."
+
+msgid "![Atribut cu trei valori și preț suplimentar pe valoarea Negru](images/var_01_atribut.png)"
+msgstr "![Attribute with three values and an extra price on the value Black](images/var_01_atribut.png)"
+
+msgid "Atribut cu trei valori și preț suplimentar pe valoarea Negru"
+msgstr "Attribute with three values and an extra price on the value Black"
+
+msgid "5. Adăugați atributele pe produs"
+msgstr "5\\. Add the attributes to the product"
+
+msgid "Deschideți produsul și pagina **Atribute & variante**."
+msgstr "Open the product and the **Attributes & Variants** tab."
+
+msgid "Apăsați **Adăugă o linie**, selectați atributul și valorile lui."
+msgstr "Click **Add a line**, select the attribute and its values."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "Puteți alege doar unele valori ale atributului. Odoo afișează numărul de variante pe butonul **Variante**."
+msgstr "You can select only some of the attribute values. Odoo shows the number of variants on the **Variants** button."
+
+msgid "**Atenție:** dacă adăugați un atribut pe un produs deja folosit, Odoo creează variante noi. Variantele vechi se arhivează, cu stocul lor, sau se șterg dacă nu au fost folosite. Mutați sau inventariați stocul înainte."
+msgstr "**Warning:** if you add an attribute to a product already in use, Odoo creates new variants. The old variants are archived, with their stock, or deleted if they were not used. Move or count the stock first."
+
+msgid "![Produs cu două atribute și șase variante](images/var_02_produs_atribute.png)"
+msgstr "![Product with two attributes and six variants](images/var_02_produs_atribute.png)"
+
+msgid "Produs cu două atribute și șase variante"
+msgstr "Product with two attributes and six variants"
+
+msgid "6. Modificați prețul suplimentar și excludeți combinații"
+msgstr "6\\. Change the extra price and exclude combinations"
+
+msgid "Pe linia atributului, apăsați **Configurare**."
+msgstr "On the attribute line, click **Configure**."
+
+msgid "În coloana **Preț suplimentar**, introduceți diferența de preț pentru acest produs."
+msgstr "In the **Extra Price** column, enter the price difference for this product."
+
+msgid "În coloana **Exclude pentru**, selectați valorile care nu se combină cu valoarea din rând."
+msgstr "In the **Exclude For** column, select the values that do not combine with the value of the row."
+
+msgid "Odoo nu creează combinațiile excluse și scoate variantele care există deja."
+msgstr "Odoo does not create the excluded combinations and removes the variants that already exist."
+
+msgid "![Valorile atributului pe produs: Negru exclude mărimea Mic a spătarului](images/var_03_exclude.png)"
+msgstr "![Attribute values on the product: Black excludes the Small back size](images/var_03_exclude.png)"
+
+msgid "Valorile atributului pe produs: Negru exclude mărimea Mic a spătarului"
+msgstr "Attribute values on the product: Black excludes the Small back size"
+
+msgid "7. Gestionați variantele"
+msgstr "7\\. Manage the variants"
+
+msgid "Pe produs, apăsați butonul **Variante**."
+msgstr "On the product, click the **Variants** button."
+
+msgid "Lista arată atributele, prețul, costul și stocul fiecărei variante. Prețul variantei este prețul produsului plus prețurile suplimentare."
+msgstr "The list shows the attributes, price, cost and stock of each variant. The variant price is the product price plus the extra prices."
+
+msgid "![Lista variantelor: cinci variante, cu preț mai mare la tapițeria Negru](images/var_04_variante.png)"
+msgstr "![Variant list: five variants, with a higher price for the Black upholstery](images/var_04_variante.png)"
+
+msgid "Lista variantelor: cinci variante, cu preț mai mare la tapițeria Negru"
+msgstr "Variant list: five variants, with a higher price for the Black upholstery"
+
+msgid "Apăsați **Afișare** pe rândul variantei."
+msgstr "Click **View** on the variant row."
+
+msgid "Completați **Referință internă**, **Cod de bare** și imaginea variantei."
+msgstr "Fill in **Internal Reference**, **Barcode** and the variant image."
+
+msgid "![Fișa unei variante, cu valorile atributelor sub nume](images/var_05_varianta.png)"
+msgstr "![Form of a variant, with the attribute values under the name](images/var_05_varianta.png)"
+
+msgid "Fișa unei variante, cu valorile atributelor sub nume"
+msgstr "Form of a variant, with the attribute values under the name"
+
+msgid "**Atenție:** un preț introdus manual pe variantă se pierde când modificați prețul produsului sau prețul suplimentar. Pentru diferențe stabile, folosiți prețul suplimentar."
+msgstr "**Warning:** a price entered manually on a variant is lost when you change the product price or the extra price. For stable differences, use the extra price."
+
+msgid "Pentru o variantă care nu se mai vinde, arhivați-o, nu o ștergeți. Astfel păstrați istoricul."
+msgstr "For a variant that is no longer sold, archive it, do not delete it. This keeps the history."
+
+msgid "Recomandări"
+msgstr "Recommendations"
+
+msgid "Folosiți nume clare și unice pentru atribute: nu și „Culoare”, și „Color”."
+msgstr "Use clear and unique names for attributes: not both “Culoare” and “Color”."
+
+msgid "Limitați la 3-4 atribute cu variante pe produs, pentru un număr rezonabil de variante."
+msgstr "Limit yourself to 3-4 attributes with variants per product, for a reasonable number of variants."
+
+msgid "Folosiți coduri de bare diferite pe variante, pentru scanare la recepție și la livrare."
+msgstr "Use different barcodes on variants, for scanning at receipt and delivery."
+
+msgid "Glosar"
+msgstr "Glossary"
+
+msgid "Termen"
+msgstr "Term"
+
+msgid "Descriere"
+msgstr "Description"
+
+msgid "**Atribut**"
+msgstr "**Attribute**"
+
+msgid "Caracteristică a produsului cu mai multe valori, de exemplu culoarea."
+msgstr "Product characteristic with several values, for example color."
+
+msgid "**Valoare**"
+msgstr "**Value**"
+
+msgid "O opțiune a atributului, de exemplu Gri."
+msgstr "An option of the attribute, for example Gray."
+
+msgid "**Variantă**"
+msgstr "**Variant**"
+
+msgid "Produsul rezultat dintr-o combinație de valori."
+msgstr "The product that results from a combination of values."
+
+msgid "**Produs**"
+msgstr "**Product**"
+
+msgid "Fișa comună a tuturor variantelor, pe care configurați atributele."
+msgstr "The form shared by all variants, on which you configure the attributes."
+
+msgid "Reguli și căutare"
+msgstr "Rules and search"
+
+msgid "Grupurile de atribute, atributele Da/Nu, atributele obligatorii și căutarea după valori sunt descrise în **Variante și atribute: reguli și căutare**."
+msgstr "Attribute groups, Yes/No attributes, required attributes and search by values are described in **Variants and attributes: rules and search**."
+
+msgid "**Proces:** ST002"
+msgstr "**Process:** ST002"
+

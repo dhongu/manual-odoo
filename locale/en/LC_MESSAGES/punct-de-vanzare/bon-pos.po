@@ -1,0 +1,220 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Bon fiscal din punctul de vânzare"
+msgstr "Fiscal receipt from the point of sale"
+
+msgid "La vânzarea în magazin, Odoo pregătește bonul fiscal pentru casa de marcat odată cu validarea plății. Casierul vinde, încasează și verifică bonul fără să tasteze din nou produsele pe casă."
+msgstr "For in-store sales, Odoo prepares the fiscal receipt for the cash register when you validate the payment. The cashier sells, takes the payment and checks the receipt without typing the products again on the cash register."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Casa de marcat este configurată în Odoo (vedeți [Bon fiscal din punctul de vânzare: configurare](bon-pos-configurare.md))."
+msgstr "The cash register is configured in Odoo (see [Fiscal receipt from the point of sale: configuration](bon-pos-configurare.md))."
+
+msgid "Sesiunea este deschisă (vedeți [Închiderea casei și raportul Z](inchidere-casa.md))."
+msgstr "The session is open (see [Cash register closing and the Z report](inchidere-casa.md))."
+
+msgid "Programul casei de marcat de pe calculator este pornit, pentru transportul prin fișier."
+msgstr "The program of the cash register on the computer is running, for the file transport."
+
+msgid "1. Adăugați produsele"
+msgstr "1\\. Add the products"
+
+msgid "Deschideți punctul de vânzare și apăsați pe produsele cumpărate."
+msgstr "Open the point of sale and click the purchased products."
+
+msgid "Odoo adună produsele pe bon și calculează **Total**."
+msgstr "Odoo adds the products to the receipt and calculates the **Total**."
+
+msgid "![Ecranul de vânzare cu două căni și o agendă pe bon, totalul și butonul Plată](images/bon_01_vanzare.png)"
+msgstr "![Sales screen with two mugs and a notebook on the receipt, the total and the Payment button](images/bon_01_vanzare.png)"
+
+msgid "Ecranul de vânzare cu două căni și o agendă pe bon, totalul și butonul Plată"
+msgstr "Sales screen with two mugs and a notebook on the receipt, the total and the Payment button"
+
+msgid "Apăsați **Plată**."
+msgstr "Click **Payment**."
+
+msgid "2. Încasați și validați"
+msgstr "2\\. Take the payment and validate"
+
+msgid "Alegeți metoda de plată, de exemplu **Numerar** sau **Card**, și verificați suma."
+msgstr "Select the payment method, for example **Cash** or **Card**, and check the amount."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "Odoo afișează ecranul **Valoare plătită**."
+msgstr "Odoo shows the **Amount Paid** screen."
+
+msgid "![Ecranul de plată cu metoda Numerar aleasă și butoanele Client, Factură și Validează](images/bon_02_plata.png)"
+msgstr "![Payment screen with the Cash method selected and the Customer, Invoice and Validate buttons](images/bon_02_plata.png)"
+
+msgid "Ecranul de plată cu metoda Numerar aleasă și butoanele Client, Factură și Validează"
+msgstr "Payment screen with the Cash method selected and the Customer, Invoice and Validate buttons"
+
+msgid "Cu transportul prin fișier, browserul descarcă fișierul bonului, iar programul casei îl preia. Cu agentul local, comanda ajunge direct la casă."
+msgstr "With the file transport, the browser downloads the receipt file and the program of the cash register takes it. With the local agent, the order goes directly to the cash register."
+
+msgid "**Atenție:** documentul tipărit cu butonul **Tipăriți** nu este bon fiscal. Nu îl dați clientului în locul bonului."
+msgstr "**Warning:** the document printed with the **Print** button is not a fiscal receipt. Do not give it to the customer instead of the receipt."
+
+msgid "Verificați că bonul a ieșit din casă, apoi apăsați **Continuați**."
+msgstr "Make sure that the receipt came out of the cash register, then click **Continue**."
+
+msgid "3. Verificați bonul în Odoo"
+msgstr "3\\. Check the receipt in Odoo"
+
+msgid "Deschideți **Punct de vânzare → Comenzi → Comenzi** și apoi comanda."
+msgstr "Open **Point of Sale → Orders → Orders** and then the order."
+
+msgid "Deschideți fila **Fiscalizare AMEF**."
+msgstr "Open the **AMEF Fiscalization** tab."
+
+msgid "Cu agentul sau driverul local, casa răspunde, iar **Stare fiscalizare** arată **Bon emis**. Odoo păstrează **Serie bon fiscal** și **Număr bon fiscal**. Fila **Date ECR** păstrează conținutul fișierului trimis casei."
+msgstr "With the local agent or driver, the cash register replies and **Fiscal State** shows **Receipt Issued**. Odoo keeps the **Fiscal Receipt Series** and the **Fiscal Receipt Number**. The **ECR data** tab keeps the content of the file sent to the cash register."
+
+msgid "![Comanda cu fila Fiscalizare AMEF, starea Bon emis, seria și numărul bonului](images/bon_03_bon_emis.png)"
+msgstr "![Order with the AMEF Fiscalization tab, the Receipt Issued state, the series and the number of the receipt](images/bon_03_bon_emis.png)"
+
+msgid "Comanda cu fila Fiscalizare AMEF, starea Bon emis, seria și numărul bonului"
+msgstr "Order with the AMEF Fiscalization tab, the Receipt Issued state, the series and the number of the receipt"
+
+msgid "Cu transportul prin fișier, Odoo nu primește răspuns de la casă, iar **Stare fiscalizare** rămâne goală. Verificați bonul tipărit și, pentru evidență, înregistrați numărul lui (pasul 5)."
+msgstr "With the file transport, Odoo gets no reply from the cash register and **Fiscal State** stays empty. Check the printed receipt and, for your records, register its number (step 5)."
+
+msgid "4. Rezolvați eroarea casei de marcat"
+msgstr "4\\. Solve the cash register error"
+
+msgid "Dialogul **Eroare casă de marcat** apare când casa sau agentul răspunde cu o eroare, de exemplu „Lipsă hârtie”."
+msgstr "The **Cash register error** dialog appears when the cash register or the agent replies with an error, for example \"Out of paper\"."
+
+msgid "![Dialogul Eroare casă de marcat cu mesajul Lipsă hârtie și butoanele de reluare](images/bon_04_eroare.png)"
+msgstr "![Cash register error dialog with the Out of paper message and the retry buttons](images/bon_04_eroare.png)"
+
+msgid "Dialogul Eroare casă de marcat cu mesajul Lipsă hârtie și butoanele de reluare"
+msgstr "Cash register error dialog with the Out of paper message and the retry buttons"
+
+msgid "Remediați cauza, de exemplu puneți hârtie în casă."
+msgstr "Remove the cause, for example put paper in the cash register."
+
+msgid "Verificați dacă bonul a ieșit deja din casă."
+msgstr "Check whether the receipt has already come out of the cash register."
+
+msgid "Apăsați **Reîncearcă** doar dacă bonul nu a ieșit."
+msgstr "Click **Retry** only if the receipt did not come out."
+
+msgid "**Atenție:** reluarea unui bon deja tipărit dublează vânzarea pe casă."
+msgstr "**Warning:** if you retry a receipt that was already printed, you double the sale on the cash register."
+
+msgid "Dacă bonul nu a ieșit, butonul **Descarcă și procesează manual** descarcă fișierul bonului, pentru a-l prelua cu programul casei."
+msgstr "If the receipt did not come out, the **Download & handle manually** button downloads the receipt file, so that you can load it with the program of the cash register."
+
+msgid "5. Înregistrați numărul unui bon emis de casă"
+msgstr "5\\. Register the number of a receipt issued by the cash register"
+
+msgid "Folosiți acest pas când bonul a ieșit din casă, dar Odoo nu are numărul lui. Așa este mereu la transportul prin fișier."
+msgstr "Use this step when the receipt came out of the cash register but Odoo does not have its number. This always happens with the file transport."
+
+msgid "Deschideți comanda, fila **Fiscalizare AMEF**."
+msgstr "Open the order, the **AMEF Fiscalization** tab."
+
+msgid "Completați **Serie bon fiscal** cu seria fiscală a casei și **Număr bon fiscal** cu numărul de pe bon."
+msgstr "Fill in **Fiscal Receipt Series** with the fiscal series of the cash register and **Fiscal Receipt Number** with the number on the receipt."
+
+msgid "Apăsați **Înregistrează bon fiscal**."
+msgstr "Click **Register Fiscal Receipt**."
+
+msgid "**Stare fiscalizare** devine **Bon emis**."
+msgstr "**Fiscal State** becomes **Receipt Issued**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Fișierul bonului nu ajunge la casă"
+msgstr "The receipt file does not reach the cash register"
+
+msgid "Verificați că bonul nu a ieșit, apoi deschideți comanda și apăsați **Descarcă bonul**."
+msgstr "Make sure that the receipt did not come out, then open the order and click **Download Receipt**."
+
+msgid "Bonul nu a ieșit din casă"
+msgstr "The receipt did not come out of the cash register"
+
+msgid "Verificați pe casă, apoi apăsați **Retipărește bonul fiscal** pe comandă."
+msgstr "Check on the cash register, then click **Reprint Fiscal Receipt** on the order."
+
+msgid "Clientul vrea încă un exemplar al bonului"
+msgstr "The customer wants one more copy of the receipt"
+
+msgid "Casa nu emite copii ale bonului. Nu folosiți **Retipărește bonul fiscal**: butonul emite un bon nou și dublează vânzarea. La cerere, emiteți factură."
+msgstr "The cash register does not issue copies of the receipt. Do not use **Reprint Fiscal Receipt**: the button issues a new receipt and doubles the sale. On request, issue an invoice."
+
+msgid "Casa de marcat este defectă"
+msgstr "The cash register is broken"
+
+msgid "Anunțați imediat service-ul. Până la reparare, treceți vânzările în registrul special și dați clientului chitanță, iar la cerere factură."
+msgstr "Tell the service company immediately. Until the repair, write the sales in the special register and give the customer a hand-written cash receipt, and an invoice on request."
+
+msgid "Clientul firmă cere codul fiscal pe bon"
+msgstr "The business customer asks for the tax ID on the receipt"
+
+msgid "Unele case îl tipăresc. Vedeți setarea **Tipărește codul fiscal al clientului pe bon**. Peste 100 euro cu TVA, emiteți factură."
+msgstr "Some cash registers print it. See the **Print customer VAT on receipt** setting. Over 100 euros including VAT, issue an invoice."
+
+msgid "Clientul cere factură"
+msgstr "The customer asks for an invoice"
+
+msgid "Alegeți clientul și activați **Factură** pe ecranul de plată."
+msgstr "Select the customer and enable **Invoice** on the payment screen."
+
+msgid "Clientul returnează marfa"
+msgstr "The customer returns the goods"
+
+msgid "Vedeți [Retururi în magazin](retururi-pos.md)."
+msgstr "See [In-store returns](retururi-pos.md)."
+
+msgid "Clientul schimbă marfa"
+msgstr "The customer exchanges the goods"
+
+msgid "Faceți returul și vânzarea nouă ca două operațiuni separate."
+msgstr "Do the return and the new sale as two separate operations."
+
+msgid "Plată cu cardul sau online"
+msgstr "Card or online payment"
+
+msgid "Vedeți **Plata cu cardul și plata online la vânzare**."
+msgstr "See **Card and online payment on sale**."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Bon fiscal din punctul de vânzare: configurare](bon-pos-configurare.md)"
+msgstr "[Fiscal receipt from the point of sale: configuration](bon-pos-configurare.md)"
+
+msgid "[Închiderea casei și raportul Z](inchidere-casa.md)"
+msgstr "[Cash register closing and the Z report](inchidere-casa.md)"
+
+msgid "[Retururi în magazin](retururi-pos.md)"
+msgstr "[In-store returns](retururi-pos.md)"
+

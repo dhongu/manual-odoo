@@ -1,0 +1,344 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Declarația vamală de import (DVI) în Odoo"
+msgstr "The import customs declaration (DVI) in Odoo"
+
+msgid "La importul din afara Uniunii Europene, vama stabilește prin DVI taxa vamală și TVA-ul. Aceste sume nu apar pe factura furnizorului extern. Odoo le înregistrează printr-un cost adițional legat de recepție. Taxa vamală intră în costul mărfii. TVA-ul la import devine TVA deductibilă și nu schimbă costul, dacă firma are drept de deducere integral."
+msgstr "For an import from outside the European Union, customs sets the customs duty and the VAT with the DVI (the Romanian import customs declaration). These amounts do not appear on the bill of the foreign vendor. Odoo records them with a landed cost linked to the receipt. The customs duty is included in the cost of the goods. The import VAT becomes deductible VAT and does not change the cost, if the company has the full right of deduction."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Butonul **DVI** apare numai dacă funcția pentru declarația vamală de import este instalată."
+msgstr "The **DVI** button appears only if the function for the import customs declaration is installed."
+
+msgid "Completați **țara** în fișa furnizorului extern."
+msgstr "Fill in the **country** on the form of the foreign vendor."
+
+msgid "Folosiți produse stocabile și treceți marfa prin recepție. Livrarea directă de la furnizor la client (dropship) nu permite DVI."
+msgstr "Use storable products and move the goods through a receipt. Direct delivery from the vendor to the customer (dropship) does not allow a DVI."
+
+msgid "Verificați categoria produselor în **Inventar → Configurare → Categorii de produse**:"
+msgstr "Check the product category in **Inventory → Configuration → Product Categories**:"
+
+msgid "**Metodă de cost**: **Cost mediu ponderat (CMP)** sau **Primul intrat primul ieșit (FIFO)**;"
+msgstr "**Costing Method**: **Average Cost (AVCO)** or **First In First Out (FIFO)**;"
+
+msgid "**Evaluare stocuri**: **Perpetuă (la facturare)**;"
+msgstr "**Inventory Valuation**: **Perpetual (at invoicing)**;"
+
+msgid "**Cont stoc**: contul mărfii, de exemplu 371000."
+msgstr "**Stock Account**: the account of the goods, for example 371000."
+
+msgid "**Atenție:** cu **Periodic (la închidere)**, DVI-ul se salvează, dar nu apare nicio notă contabilă. Costul nu crește și Odoo nu afișează niciun mesaj."
+msgstr "**Warning:** with **Periodic (at closing)**, the DVI is saved, but no journal entry appears. The cost does not increase and Odoo does not show any message."
+
+msgid "![Categoria de produse cu cost mediu ponderat și evaluare perpetuă](images/dvi_01_categorie.png)"
+msgstr "![The product category with average cost and perpetual valuation](images/dvi_01_categorie.png)"
+
+msgid "Categoria de produse cu cost mediu ponderat și evaluare perpetuă"
+msgstr "The product category with average cost and perpetual valuation"
+
+msgid "1. Creați comanda de achiziție"
+msgstr "1\\. Create the purchase order"
+
+msgid "Deschideți **Achiziții → Comenzi → Comenzi de achiziție** și apăsați **Nou(ă)**."
+msgstr "Open **Purchase → Orders → Purchase Orders** and click **New**."
+
+msgid "Alegeți furnizorul extern, adăugați produsele, cantitățile și prețurile."
+msgstr "Select the foreign vendor and add the products, the quantities and the prices."
+
+#, python-format
+msgid "Verificați coloana **Taxe**: pentru marfă din afara UE folosiți **0% EX G**."
+msgstr "Check the **Taxes** column: for goods from outside the EU, use **0% EX G**."
+
+msgid "Confirmați comanda."
+msgstr "Confirm the order."
+
+msgid "Dacă apare o taxă de 21%, verificați **Poziție fiscală** în pagina **Alte informații**."
+msgstr "If a 21% tax appears, check **Fiscal Position** on the **Other Information** tab."
+
+#, python-format
+msgid "![Comanda către furnizorul extern, cu taxa 0% EX G și butonul Recepție](images/dvi_02_comanda.png)"
+msgstr "![The order to the foreign vendor, with the 0% EX G tax and the Receipt button](images/dvi_02_comanda.png)"
+
+#, python-format
+msgid "Comanda către furnizorul extern, cu taxa 0% EX G și butonul Recepție"
+msgstr "The order to the foreign vendor, with the 0% EX G tax and the Receipt button"
+
+msgid "2. Validați recepția"
+msgstr "2\\. Validate the receipt"
+
+msgid "Din comandă, apăsați **Recepție** (sau **Primire**)."
+msgstr "From the order, click **Receipt** (or **Receive**)."
+
+msgid "Verificați cantitățile și apăsați **Validează**."
+msgstr "Check the quantities and click **Validate**."
+
+msgid "Acum stocul are numai prețul furnizorului, fără taxa vamală."
+msgstr "Now the stock has only the vendor price, without the customs duty."
+
+msgid "3. Înregistrați factura furnizorului extern"
+msgstr "3\\. Record the bill of the foreign vendor"
+
+msgid "Din comandă, creați factura furnizorului."
+msgstr "From the order, create the vendor bill."
+
+msgid "Completați **Data facturii** și **Referință factură**, apoi confirmați."
+msgstr "Fill in the **Bill Date** and the **Bill Reference**, then confirm."
+
+msgid "Butonul **DVI** apare numai pe facturile furnizor în starea **Postat**."
+msgstr "The **DVI** button appears only on vendor bills in the **Posted** state."
+
+msgid "![Factura furnizorului extern, confirmată, cu butonul DVI](images/dvi_03_factura.png)"
+msgstr "![The confirmed bill of the foreign vendor, with the DVI button](images/dvi_03_factura.png)"
+
+msgid "Factura furnizorului extern, confirmată, cu butonul DVI"
+msgstr "The confirmed bill of the foreign vendor, with the DVI button"
+
+msgid "4. Completați DVI-ul"
+msgstr "4\\. Fill in the DVI"
+
+msgid "Pe factură, apăsați **DVI**."
+msgstr "On the bill, click **DVI**."
+
+msgid "Transcrieți sumele din declarație. Nu le calculați din factură."
+msgstr "Copy the amounts from the declaration. Do not calculate them from the bill."
+
+msgid "Câmp"
+msgstr "Field"
+
+msgid "Ce completați"
+msgstr "What to fill in"
+
+msgid "Unde găsiți în declarație"
+msgstr "Where to find it in the declaration"
+
+msgid "**Număr DVI**"
+msgstr "**DVI Number**"
+
+msgid "codul MRN, nu LRN"
+msgstr "the MRN code, not the LRN"
+
+msgid "antet"
+msgstr "header"
+
+msgid "**Data DVI**"
+msgstr "**DVI Date**"
+
+msgid "data acceptării"
+msgstr "the acceptance date"
+
+msgid "**Regim vamal**"
+msgstr "**Customs Regime**"
+
+msgid "4000 pentru TVA datorat la import"
+msgstr "4000 for VAT due on import"
+
+msgid "codul de regim, primele 4 cifre"
+msgstr "the regime code, the first 4 digits"
+
+msgid "**TVA la import**"
+msgstr "**Import VAT**"
+
+msgid "cota și regimul de plată"
+msgstr "the rate and the payment regime"
+
+msgid "cota: poziția B00; regimul: documentul de plată sau certificatul de amânare"
+msgstr "the rate: item B00; the regime: the payment document or the deferment certificate"
+
+msgid "**Bază de impozitare**"
+msgstr "**Tax Base**"
+
+msgid "baza pe care vama a calculat TVA-ul"
+msgstr "the base on which customs calculated the VAT"
+
+msgid "poziția B00"
+msgstr "item B00"
+
+msgid "**Valoare TVA la import**"
+msgstr "**Import VAT Amount**"
+
+msgid "TVA-ul datorat"
+msgstr "the VAT due"
+
+msgid "**Taxă vamală**"
+msgstr "**Customs Duty**"
+
+msgid "taxa vamală datorată"
+msgstr "the customs duty due"
+
+msgid "poziția A00"
+msgstr "item A00"
+
+msgid "Apăsați **Aplică**."
+msgstr "Click **Apply**."
+
+msgid "**Atenție:** baza propusă este netul facturii, nu baza din declarație. Valoarea TVA nu se recalculează când schimbați baza sau cota. Corectați ambele sume."
+msgstr "**Warning:** the proposed base is the net amount of the bill, not the base in the declaration. The VAT amount is not recalculated when you change the base or the rate. Correct both amounts."
+
+msgid "Dacă **Taxă vamală** rămâne 0, costul mărfii nu crește."
+msgstr "If **Customs Duty** stays 0, the cost of the goods does not increase."
+
+msgid "![Fereastra DVI completată cu datele din declarație](images/dvi_04_wizard.png)"
+msgstr "![The DVI window filled in with the data from the declaration](images/dvi_04_wizard.png)"
+
+msgid "Fereastra DVI completată cu datele din declarație"
+msgstr "The DVI window filled in with the data from the declaration"
+
+msgid "Alegeți **TVA la import** după modul de plată:"
+msgstr "Select **Import VAT** according to the payment method:"
+
+#, python-format
+msgid "TVA plătit în vamă: taxa obișnuită, de exemplu **21% G**;"
+msgstr "VAT paid at customs: the usual tax, for example **21% G**;"
+
+msgid "TVA neplătit în vamă, de exemplu cu certificat de amânare valabil la data importului: **21% IMP AM** sau **11% IMP AM**."
+msgstr "VAT not paid at customs, for example with a deferment certificate valid on the import date: **21% IMP AM** or **11% IMP AM**."
+
+msgid "5. Validați costul adițional"
+msgstr "5\\. Validate the landed cost"
+
+msgid "Odoo deschide un cost adițional în ciornă, cu recepția în **Transferuri** și o linie **Taxă vamală**."
+msgstr "Odoo opens a draft landed cost, with the receipt in **Transfers** and a **Custom Duty** line."
+
+msgid "Apăsați **Calculează**."
+msgstr "Click **Compute**."
+
+msgid "În pagina **Cont evaluare stoc**, verificați repartizarea pe produse."
+msgstr "On the **Valuation Adjustments** tab, check the split by product."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "**Aplică** doar creează costul adițional. Nota contabilă apare la **Validează**."
+msgstr "**Apply** only creates the landed cost. The journal entry appears when you click **Validate**."
+
+msgid "![Costul adițional DVI cu numărul declarației, recepția și butoanele Calculează și Validează](images/dvi_05_cost_aditional.png)"
+msgstr "![The DVI landed cost with the declaration number, the receipt and the Compute and Validate buttons](images/dvi_05_cost_aditional.png)"
+
+msgid "Costul adițional DVI cu numărul declarației, recepția și butoanele Calculează și Validează"
+msgstr "The DVI landed cost with the declaration number, the receipt and the Compute and Validate buttons"
+
+msgid "6. Verificați nota contabilă și costul"
+msgstr "6\\. Check the journal entry and the cost"
+
+msgid "Pe costul adițional, deschideți nota din **Notă contabilă**. **Referință** este numărul DVI, iar **Tip document** este **Import (DVI)**."
+msgstr "On the landed cost, open the entry in **Journal Entry**. **Reference** is the DVI number, and **Document Type** is **Import (DVI)**."
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "371000 Mărfuri"
+msgstr "371000 Goods for resale"
+
+msgid "500,00"
+msgstr "500.00"
+
+msgid "446200 Taxe și vărsăminte asimilate (până la un an)"
+msgstr "446200 Taxes and similar charges (up to one year)"
+
+msgid "442600 TVA deductibilă"
+msgstr "442600 Deductible VAT"
+
+msgid "2.205,00"
+msgstr "2,205.00"
+
+msgid "446200"
+msgstr "446200"
+
+msgid "473000 (baza TVA la import)"
+msgstr "473000 (the import VAT base)"
+
+msgid "10.500,00"
+msgstr "10,500.00"
+
+msgid "Contul 473 se închide pe aceeași notă. El duce baza importului în decontul de TVA: rândul 24 pentru cota de 21% plătită în vamă."
+msgstr "Account 473 is closed in the same entry. It carries the import base to the VAT return: row 24 for the 21% rate paid at customs."
+
+msgid "Cu **21% IMP AM**, linia de TVA este 4426 = 4427. Nu apare datorie la buget pentru TVA, dar taxa vamală rămâne de plată. În decont, TVA apare pe rândurile 7 și 22."
+msgstr "With **21% IMP AM**, the VAT line is 4426 = 4427. No VAT debt to the budget appears, but the customs duty is still to be paid. In the VAT return, the VAT appears on rows 7 and 22."
+
+msgid "![Nota contabilă cu numărul DVI ca referință și liniile de taxă vamală și TVA](images/dvi_06_nota.png)"
+msgstr "![The journal entry with the DVI number as reference and the lines for customs duty and VAT](images/dvi_06_nota.png)"
+
+msgid "Nota contabilă cu numărul DVI ca referință și liniile de taxă vamală și TVA"
+msgstr "The journal entry with the DVI number as reference and the lines for customs duty and VAT"
+
+msgid "În exemplu, costul unitar crește de la 100 la 105 lei (100 de bucăți, taxă vamală 500 lei). La plata către vamă, reconciliați pe contul 446200, după numărul DVI."
+msgstr "In the example, the unit cost increases from 100 to 105 lei (100 pieces, customs duty 500 lei). When you pay customs, reconcile on account 446200, by the DVI number."
+
+msgid "Pentru deducere, păstrați DVI-ul pe numele firmei. Dacă TVA s-a plătit în vamă, păstrați și dovada plății."
+msgstr "For the deduction, keep the DVI issued in the name of the company. If the VAT was paid at customs, also keep the proof of payment."
+
+msgid "Continuarea, cu pașii 7–8, este în [Onorariul comisionarului și urmărirea declarațiilor](dvi-comisionar-vamal-si-urmarire.md)."
+msgstr "The continuation, with steps 7–8, is in [The customs broker fee and the follow-up of declarations](dvi-comisionar-vamal-si-urmarire.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu apare butonul **DVI**."
+msgstr "The **DVI** button does not appear."
+
+msgid "Confirmați factura. Verificați că funcția este instalată."
+msgstr "Confirm the bill. Check that the function is installed."
+
+msgid "Nu apare nicio notă contabilă."
+msgstr "No journal entry appears."
+
+msgid "Verificați **Evaluare stocuri** pe categoria produsului."
+msgstr "Check **Inventory Valuation** on the product category."
+
+msgid "Taxa vamală ajunge pe alt cont decât 371."
+msgstr "The customs duty goes to an account other than 371."
+
+msgid "Corectați **Cont stoc** pe categorie înainte de următorul DVI."
+msgstr "Correct the **Stock Account** on the category before the next DVI."
+
+msgid "Factura este în valută."
+msgstr "The bill is in a foreign currency."
+
+msgid "Transcrieți din DVI sumele în lei. Vama folosește cursul vamal, iar factura se înregistrează la cursul BNR. Nu corectați diferența dintre ele."
+msgstr "Copy the amounts in lei from the DVI. Customs uses the customs exchange rate, and the bill is recorded at the rate of the National Bank of Romania (BNR). Do not correct the difference between them."
+
+msgid "Ați greșit sumele și ați validat."
+msgstr "You entered wrong amounts and validated."
+
+msgid "Costul validat nu se anulează. Stabiliți corecția cu contabilul."
+msgstr "The validated cost cannot be cancelled. Decide on the correction with the accountant."
+
+msgid "Importul este scutit, urmat de livrare în alt stat UE."
+msgstr "The import is exempt, followed by a supply to another EU state."
+
+msgid "La **Regim vamal**, alegeți 4200 și confirmați tratamentul cu contabilul."
+msgstr "In **Customs Regime**, select 4200 and confirm the treatment with the accountant."
+
+msgid "**Proces:** CB027"
+msgstr "**Process:** CB027"
+

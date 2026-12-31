@@ -1,0 +1,277 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Crearea unui e-mail"
+msgstr "Create an email"
+
+msgid "Acest articol arată cum pregătiți o trimitere de e-mail către o listă, cum o testați și cum o trimiteți."
+msgstr "This article shows how to prepare an email mailing to a list, how to test it, and how to send it."
+
+msgid "Vedeți și [documentația standard Odoo 20](https://www.odoo.com/documentation/20.0/ro/applications/marketing/email_marketing.html)."
+msgstr "Also see the [standard Odoo 20 documentation](https://www.odoo.com/documentation/20.0/ro/applications/marketing/email_marketing.html)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți o listă de e-mail cu contacte. Vedeți [Creare liste e-mail](creare-liste-e-mail.md)."
+msgstr "You have a mailing list with contacts. See [Create mailing lists](creare-liste-e-mail.md)."
+
+msgid "Destinatarii și-au dat acordul să primească mesajele dumneavoastră."
+msgstr "The recipients agreed to receive your messages."
+
+msgid "Trimiterea reală cere un server de e-mail configurat de administrator."
+msgstr "The real sending requires an email server that the administrator configured."
+
+msgid "1. Creați trimiterea"
+msgstr "1\\. Create the mailing"
+
+msgid "Deschideți **Marketing E-mail → Corespondenta**."
+msgstr "Open **Email Marketing → Mailings**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista de trimiteri, cu butonul Nou(ă)](images/mem_01_corespondenta.png)"
+msgstr "![The list of mailings, with the New button](images/mem_01_corespondenta.png)"
+
+msgid "Lista de trimiteri, cu butonul Nou(ă)"
+msgstr "The list of mailings, with the New button"
+
+msgid "2. Completați subiectul și destinatarii"
+msgstr "2\\. Fill in the subject and the recipients"
+
+msgid "În **Subiect**, scrieți textul pe care destinatarul îl vede în căsuța de e-mail."
+msgstr "In **Subject**, write the text that the recipient sees in the inbox."
+
+msgid "În **Destinatari**, selectați publicul. Valoarea implicită este **Listă de discuții**."
+msgstr "In **Recipients**, select the audience. The default value is **Mailing List**."
+
+msgid "![Subiectul completat și lista derulantă cu tipurile de destinatari](images/mem_02_subiect_destinatari.png)"
+msgstr "![The subject filled in and the drop-down list with the recipient types](images/mem_02_subiect_destinatari.png)"
+
+msgid "Subiectul completat și lista derulantă cu tipurile de destinatari"
+msgstr "The subject filled in and the drop-down list with the recipient types"
+
+msgid "Opțiune"
+msgstr "Option"
+
+msgid "Cui trimiteți"
+msgstr "Who you send to"
+
+msgid "**Listă de discuții**"
+msgstr "**Mailing List**"
+
+msgid "contactelor dintr-o listă de e-mail"
+msgstr "the contacts of a mailing list"
+
+msgid "**Contact Corespondență**"
+msgstr "**Mailing Contact**"
+
+msgid "contactelor de corespondență, după un filtru"
+msgstr "the mailing contacts, by a filter"
+
+msgid "**Contact**"
+msgstr "**Contact**"
+
+msgid "fișelor din aplicația Contacte"
+msgstr "the records in the Contacts app"
+
+msgid "**Comandă de vânzare**"
+msgstr "**Sales Order**"
+
+msgid "clienților din comenzi"
+msgstr "the customers from orders"
+
+msgid "Apar și alte opțiuni, după aplicațiile instalate. Pentru ele, câmpul **Domeniu** filtrează destinatarii."
+msgstr "Other options also appear, depending on the installed apps. For these, the **Domain** field filters the recipients."
+
+msgid "3. Alegeți lista și șablonul"
+msgstr "3\\. Choose the list and the template"
+
+msgid "În **Liste corespondență**, selectați lista."
+msgstr "In **Mailing Lists**, select the list."
+
+msgid "În pagina **Cuprins e-mail**, apăsați un șablon."
+msgstr "On the **Mail Body** tab, click a template."
+
+msgid "Șablonul **Text Simplu** oferă un corp gol. Șablonul **Începe De La Zero** și celelalte au blocuri pe care le mutați și le modificați."
+msgstr "The **Plain Text** template gives an empty body. The **Start From Scratch** template and the others have blocks that you move and edit."
+
+msgid "![Lista selectată și galeria de șabloane, cu șablonul Text Simplu încadrat](images/mem_03_sablon.png)"
+msgstr "![The selected list and the template gallery, with the Plain Text template highlighted](images/mem_03_sablon.png)"
+
+msgid "Lista selectată și galeria de șabloane, cu șablonul Text Simplu încadrat"
+msgstr "The selected list and the template gallery, with the Plain Text template highlighted"
+
+msgid "4. Scrieți conținutul"
+msgstr "4\\. Write the content"
+
+msgid "Scrieți mesajul în corpul e-mailului. În textul simplu, tastați „/” pentru comenzi."
+msgstr "Write the message in the email body. In plain text, type \"/\" for commands."
+
+msgid "Păstrați linkul **Dezabonare**, ca destinatarul să se poată dezabona."
+msgstr "Keep the **Unsubscribe** link, so that the recipient can unsubscribe."
+
+msgid "Apăsați **Previzualizare** ca să vedeți cum arată mesajul."
+msgstr "Click **Preview** to see how the message looks."
+
+msgid "![Mesajul scris, cu linkul Dezabonare și butonul Previzualizare](images/mem_04_continut.png)"
+msgstr "![The written message, with the Unsubscribe link and the Preview button](images/mem_04_continut.png)"
+
+msgid "Mesajul scris, cu linkul Dezabonare și butonul Previzualizare"
+msgstr "The written message, with the Unsubscribe link and the Preview button"
+
+msgid "5. Completați setările"
+msgstr "5\\. Fill in the settings"
+
+msgid "Deschideți pagina **Setări**."
+msgstr "Open the **Settings** tab."
+
+msgid "Completați **Previzualizare Text**, propoziția care apare lângă subiect."
+msgstr "Fill in **Preview Text**, the sentence that appears next to the subject."
+
+msgid "Verificați **Trimite de la** și **Răspunde la**. Amândouă au nevoie de o adresă."
+msgstr "Check **Send From** and **Reply To**. Both need an address."
+
+msgid "Cu butonul **Atașamente**, adăugați fișiere."
+msgstr "With the **Attachments** button, add files."
+
+msgid "În **Responsabil**, selectați colegul care urmărește trimiterea."
+msgstr "In **Responsible**, select the colleague who follows the mailing."
+
+msgid "![Pagina Setări, cu textul de previzualizare, expeditorul, adresa de răspuns, atașamentele și responsabilul](images/mem_05_setari.png)"
+msgstr "![The Settings tab, with the preview text, the sender, the reply address, the attachments, and the responsible user](images/mem_05_setari.png)"
+
+msgid "Pagina Setări, cu textul de previzualizare, expeditorul, adresa de răspuns, atașamentele și responsabilul"
+msgstr "The Settings tab, with the preview text, the sender, the reply address, the attachments, and the responsible user"
+
+msgid "6. Trimiteți un test"
+msgstr "6\\. Send a test"
+
+msgid "Apăsați **Test**."
+msgstr "Click **Test**."
+
+msgid "În **Destinatari**, scrieți adresa dumneavoastră."
+msgstr "In **Recipients**, type your address."
+
+msgid "Apăsați **Trimite test**."
+msgstr "Click **Send test**."
+
+msgid "**Atenție:** testul trimite un e-mail real la adresele din câmp."
+msgstr "**Warning:** the test sends a real email to the addresses in the field."
+
+msgid "![Fereastra Test mail, cu adresa completată și butonul Trimite test](images/mem_06_test.png)"
+msgstr "![The Test mail window, with the address filled in and the Send test button](images/mem_06_test.png)"
+
+msgid "Fereastra Test mail, cu adresa completată și butonul Trimite test"
+msgstr "The Test mail window, with the address filled in and the Send test button"
+
+msgid "7. Programați sau trimiteți"
+msgstr "7\\. Schedule or send"
+
+msgid "Pentru o trimitere la o dată viitoare:"
+msgstr "To send at a future date:"
+
+msgid "Apăsați **Programare**."
+msgstr "Click **Schedule**."
+
+msgid "În **Trimite la**, alegeți data și ora."
+msgstr "In **Send on**, choose the date and time."
+
+msgid "![Fereastra de programare, cu data și butonul Programare](images/mem_07_programare.png)"
+msgstr "![The scheduling window, with the date and the Schedule button](images/mem_07_programare.png)"
+
+msgid "Fereastra de programare, cu data și butonul Programare"
+msgstr "The scheduling window, with the date and the Schedule button"
+
+msgid "Pentru trimiterea imediată:"
+msgstr "To send immediately:"
+
+msgid "Apăsați **Trimite**."
+msgstr "Click **Send**."
+
+msgid "Citiți fereastra de confirmare."
+msgstr "Read the confirmation window."
+
+msgid "Apăsați **Trimite la toți** sau **Abandonează**."
+msgstr "Click **Send to all** or **Discard**."
+
+msgid "**Atenție:** un e-mail trimis nu mai poate fi retras. Verificați lista, subiectul și textul."
+msgstr "**Warning:** you cannot take back a sent email. Check the list, the subject, and the text."
+
+msgid "![Fereastra de confirmare, cu butoanele Trimite la toți și Abandonează](images/mem_08_confirmare_trimitere.png)"
+msgstr "![The confirmation window, with the Send to all and Discard buttons](images/mem_08_confirmare_trimitere.png)"
+
+msgid "Fereastra de confirmare, cu butoanele Trimite la toți și Abandonează"
+msgstr "The confirmation window, with the Send to all and Discard buttons"
+
+msgid "Odoo pune mesajele în coadă și le trimite în fundal. Cât trimiterea este în coadă, o puteți anula din formular."
+msgstr "Odoo puts the messages in the queue and sends them in the background. While the mailing is in the queue, you can cancel it from the form."
+
+msgid "8. Urmăriți rezultatele"
+msgstr "8\\. Track the results"
+
+msgid "Lista **Corespondenta** arată coloanele **Dată**, **Subiect**, **Responsabil**, **Trimis**, **Livrat**, **Deschis(a)**, **Clic**, **Răspuns** și **Stare**."
+msgstr "The **Mailings** list shows the columns **Date**, **Subject**, **Responsible**, **Sent**, **Delivered**, **Opened**, **Clicked**, **Replied**, and **Status**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul **Test** nu apare."
+msgstr "The **Test** button does not appear."
+
+msgid "Alegeți un șablon și scrieți un mesaj."
+msgstr "Choose a template and write a message."
+
+msgid "Vreți să refolosiți un mesaj."
+msgstr "You want to reuse a message."
+
+msgid "În meniul ⋮, selectați **Salvare ca Șablon**."
+msgstr "In the ⋮ menu, select **Save as Template**."
+
+msgid "Trimiteți către contacte sau comenzi."
+msgstr "You send to contacts or orders."
+
+msgid "Activați **Exclude destinatarii de pe lista neagră**."
+msgstr "Enable **Exclude Blacklisted Recipients**."
+
+msgid "Vreți să comparați două variante."
+msgstr "You want to compare two versions."
+
+msgid "În pagina **Setări**, bifați **Permite testare A / B**."
+msgstr "On the **Settings** tab, select **Allow A/B Testing**."
+
+msgid "Trimiteți prin SMS."
+msgstr "You send by SMS."
+
+msgid "Este nevoie de aplicația de marketing prin SMS."
+msgstr "The SMS marketing app is required."
+
+msgid "Vreți să legați trimiterea de o campanie."
+msgstr "You want to link the mailing to a campaign."
+
+msgid "Activați **Campanii Corespondență**, apoi completați **Campanie** în pagina **Setări**."
+msgstr "Enable **Mailing Campaigns**, then fill in **Campaign** on the **Settings** tab."
+
+msgid "**Proces:** MKT002"
+msgstr "**Process:** MKT002"
+

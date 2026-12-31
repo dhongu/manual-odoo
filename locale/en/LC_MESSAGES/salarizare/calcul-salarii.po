@@ -1,0 +1,248 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Calculul salariilor și sporurilor"
+msgstr "Calculate salaries and bonuses"
+
+msgid "Calculați salariile unei luni cu un lot de plată. Odoo adaugă sporurile, calculează contribuțiile și impozitul, apoi pregătește fluturașul fiecărui angajat."
+msgstr "Calculate the salaries of a month with a pay run. Odoo adds the bonuses, calculates the contributions and the income tax, then prepares the payslip of each employee."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți acces la aplicația **Stat de plată**."
+msgstr "You have access to the **Payroll** app."
+
+msgid "Fiecare angajat are un contract cu structura **România: Plată obișnuită** și un salariu."
+msgstr "Each employee has a contract with the **Romania: Regular Pay** structure and a wage."
+
+msgid "Concediile aprobate, pontajul și certificatele medicale ale lunii sunt introduse înainte de calcul."
+msgstr "The approved time off, the timesheet and the medical certificates of the month are entered before the calculation."
+
+msgid "1. Verificați sporurile firmei"
+msgstr "1\\. Check the bonuses of the company"
+
+msgid "Deschideți **Stat de plată → Configurare → Sporuri salariale**."
+msgstr "Open **Payroll → Configuration → Salary Supplements**."
+
+msgid "Verificați procentele pentru ore suplimentare, muncă de noapte și sărbători legale."
+msgstr "Check the percentages for overtime, night work and public holidays."
+
+msgid "Creați cu **Nou(ă)** sporurile permanente ale firmei, de exemplu sporul de vechime."
+msgstr "With **New**, create the permanent bonuses of the company, for example the seniority bonus."
+
+msgid "Sporurile pentru ore suplimentare (75%), noapte (25%) și sărbători legale (100%) au minime legale. Odoo nu permite un procent mai mic."
+msgstr "The bonuses for overtime (75%), night work (25%) and public holidays (100%) have legal minimums. Odoo does not allow a lower percentage."
+
+msgid "Sporul de ore suplimentare se plătește dacă orele nu se compensează cu timp liber în 90 de zile."
+msgstr "The overtime bonus is paid if the hours are not compensated with time off within 90 days."
+
+msgid "Sporul de noapte se acordă pentru cel puțin 3 ore de noapte din timpul normal de lucru."
+msgstr "The night bonus is granted for at least 3 night hours of the normal working time."
+
+msgid "Sporul de sărbătoare se plătește dacă nu se acordă timp liber în următoarele 30 de zile."
+msgstr "The public holiday bonus is paid if no time off is granted in the following 30 days."
+
+msgid "![Lista Sporuri salariale, cu sporul de vechime de 10% încadrat](images/calc_01_sporuri_nomenclator.png)"
+msgstr "![The Salary Supplements list, with the 10% seniority bonus framed](images/calc_01_sporuri_nomenclator.png)"
+
+msgid "Lista Sporuri salariale, cu sporul de vechime de 10% încadrat"
+msgstr "The Salary Supplements list, with the 10% seniority bonus framed"
+
+msgid "2. Completați datele de salarizare ale angajatului"
+msgstr "2\\. Fill in the payroll data of the employee"
+
+msgid "Deschideți **Stat de plată → Angajați → Angajați**, apoi fișa angajatului și pagina **Stat de plată**."
+msgstr "Open **Payroll → Employees → Employees**, then the employee form and the **Payroll** tab."
+
+msgid "Verificați bifa **Funcție de bază**. Dacă angajatul primește tichete, selectați **Tichete de masă**."
+msgstr "Check the **Main Job** checkbox. If the employee receives meal tickets, select **Meal Tickets**."
+
+msgid "În **Sporuri permanente (RO)**, apăsați **Adaugă o linie** și selectați sporul, procentul sau suma și data de început."
+msgstr "In **Permanent Supplements (RO)**, click **Add a line** and select the bonus, the percentage or the amount and the start date."
+
+msgid "În **Persoane în întreținere (RO)**, adăugați persoanele, cu perioada fiecăreia."
+msgstr "In **Dependent Persons (RO)**, add the persons, with the period of each one."
+
+msgid "Deducerea personală de bază se acordă doar pe funcția de bază și scade când venitul crește. Peste 6.325 lei brut, nu se mai acordă."
+msgstr "The basic personal deduction is granted only at the main job and decreases as the income increases. Above 6,325 lei gross, it is no longer granted."
+
+msgid "Pentru un copil la școală, sub 18 ani, deducerea este 100 lei pe lună, la orice venit. Cereți dovada înscrierii și declarația părintelui. Completați și CNP-ul copilului."
+msgstr "For a child in school, under 18, the deduction is 100 lei per month, at any income. Ask for the proof of enrollment and the statement of the parent. Also fill in the CNP of the child."
+
+msgid "![Secțiunea Salarizare România din fișa Anei Marin, cu sporul de vechime și lista persoanelor în întreținere](images/calc_02_angajat_salarizare.png)"
+msgstr "![The Romania Payroll section on the form of Ana Marin, with the seniority bonus and the list of dependent persons](images/calc_02_angajat_salarizare.png)"
+
+msgid "Secțiunea Salarizare România din fișa Anei Marin, cu sporul de vechime și lista persoanelor în întreținere"
+msgstr "The Romania Payroll section on the form of Ana Marin, with the seniority bonus and the list of dependent persons"
+
+msgid "3. Creați lotul de plată"
+msgstr "3\\. Create the pay run"
+
+msgid "Deschideți **Stat de plată → Fluturași de salariu → Loturi de plată** și apăsați **Nou(ă)**."
+msgstr "Open **Payroll → Payslips → Pay Runs** and click **New**."
+
+msgid "Verificați **Structură salarială** și **Perioadă**, apoi apăsați **Continuați**."
+msgstr "Check **Pay Structure** and **Period**, then click **Continue**."
+
+msgid "![Fereastra Lot nou de plată, cu structura România și perioada 1–31 decembrie](images/calc_04_lot_nou.png)"
+msgstr "![The New pay run window, with the Romania structure and the period December 1–31](images/calc_04_lot_nou.png)"
+
+msgid "Fereastra Lot nou de plată, cu structura România și perioada 1–31 decembrie"
+msgstr "The New pay run window, with the Romania structure and the period December 1–31"
+
+msgid "Selectați angajații din listă și apăsați **Selectează**."
+msgstr "Select the employees from the list and click **Select**."
+
+msgid "![Lista de angajați, cu trei angajați selectați](images/calc_05_selectare_angajati.png)"
+msgstr "![The list of employees, with three employees selected](images/calc_05_selectare_angajati.png)"
+
+msgid "Lista de angajați, cu trei angajați selectați"
+msgstr "The list of employees, with three employees selected"
+
+msgid "Odoo creează câte un fluturaș pentru fiecare angajat și îl calculează."
+msgstr "Odoo creates one payslip for each employee and calculates it."
+
+msgid "4. Adăugați intrările lunii"
+msgstr "4\\. Add the inputs of the month"
+
+msgid "Orele de noapte, primele și alte sume speciale se introduc pe fluturaș. De exemplu, pentru 16 ore de noapte:"
+msgstr "Night hours, premiums and other special amounts are entered on the payslip. For example, for 16 night hours:"
+
+msgid "Deschideți fluturașul angajatului și apăsați **Adaugă intrări**."
+msgstr "Open the payslip of the employee and click **Add Inputs**."
+
+msgid "La **Regula salarială**, selectați **Ore de noapte**, apoi completați **Valoare** cu 16."
+msgstr "In **Salary Rule**, select **Night Hours**, then fill in **Amount** with 16."
+
+msgid "Apăsați **Salvează & Închide**, apoi salvați fluturașul."
+msgstr "Click **Save & Close**, then save the payslip."
+
+msgid "Odoo recalculează fluturașul. Odoo calculează sporul de noapte: ore × tarif orar × procentul sporului. Tariful orar include sporurile permanente marcate în baza orelor suplimentare."
+msgstr "Odoo recalculates the payslip. Odoo calculates the night bonus: hours × hourly rate × the percentage of the bonus. The hourly rate includes the permanent bonuses marked in the overtime base."
+
+msgid "![Fereastra de intrare, cu regula Ore de noapte și valoarea 16](images/calc_07_intrare_ore_noapte.png)"
+msgstr "![The input window, with the Night Hours rule and the value 16](images/calc_07_intrare_ore_noapte.png)"
+
+msgid "Fereastra de intrare, cu regula Ore de noapte și valoarea 16"
+msgstr "The input window, with the Night Hours rule and the value 16"
+
+msgid "Orele suplimentare vin din pontaj și apar la zilele lucrate. Nu le introduceți ca intrare."
+msgstr "Overtime comes from the timesheet and appears in the worked days. Do not enter it as an input."
+
+msgid "5. Verificați fluturașul"
+msgstr "5\\. Check the payslip"
+
+msgid "Deschideți fluturașul și pagina **Calcul Salariu**."
+msgstr "Open the payslip and the **Salary Computation** tab."
+
+msgid "Verificați sporurile, **Salariu brut**, **Tichete de masă** și **Salariu net**."
+msgstr "Check the bonuses, **Gross Salary**, **Meal Tickets** and **Net Salary**."
+
+msgid "Citiți avertizările din partea de sus a fluturașului."
+msgstr "Read the warnings at the top of the payslip."
+
+msgid "Pentru Ana Marin, sporul de vechime de 800 lei ridică brutul de la 8.000 la 8.800 lei. CAS este 2.200, CASS 975, impozitul 657, iar netul 4.968 lei. Tichetele de 945 lei nu intră în net."
+msgstr "For Ana Marin, the seniority bonus of 800 lei raises the gross salary from 8,000 to 8,800 lei. CAS is 2,200, CASS 975, the income tax 657 and the net salary 4,968 lei. The meal tickets of 945 lei are not part of the net salary."
+
+msgid "![Fluturașul Anei Marin, cu sporul de vechime, brutul, tichetele și netul încadrate](images/calc_08_fluturas_spor.png)"
+msgstr "![The payslip of Ana Marin, with the seniority bonus, the gross salary, the meal tickets and the net salary framed](images/calc_08_fluturas_spor.png)"
+
+msgid "Fluturașul Anei Marin, cu sporul de vechime, brutul, tichetele și netul încadrate"
+msgstr "The payslip of Ana Marin, with the seniority bonus, the gross salary, the meal tickets and the net salary framed"
+
+msgid "Avertizarea **CNP lipsă: salariatul nu poate fi declarat în D112.** se corectează pe fișa angajatului. După o corectură, deschideți meniul ⋮ al fluturașului și apăsați **Calculează**."
+msgstr "Correct the warning **Missing CNP: the employee cannot be declared in D112.** on the employee form. After a correction, open the ⋮ menu of the payslip and click **Compute**."
+
+#, python-format
+msgid "CAS este 25% din brut. CASS este 10% din brut plus tichete. Impozitul este 10% din brut plus tichete, minus CAS, CASS și deduceri."
+msgstr "CAS is 25% of the gross salary. CASS is 10% of the gross salary plus meal tickets. The income tax is 10% of the gross salary plus meal tickets, minus CAS, CASS and deductions."
+
+msgid "Contribuția asiguratorie pentru muncă este 2,25% și o plătește angajatorul. Valoarea implicită a unui tichet este 45 lei, maximul legal până în martie 2027. Firma poate acorda o valoare mai mică."
+msgstr "The labor insurance contribution is 2.25% and the employer pays it. The default value of a meal ticket is 45 lei, the legal maximum until March 2027. The company can grant a lower value."
+
+msgid "6. Validați lotul"
+msgstr "6\\. Validate the pay run"
+
+msgid "Deschideți lotul de plată și apăsați **Validează**."
+msgstr "Open the pay run and click **Validate**."
+
+msgid "În fereastra de confirmare, apăsați **Ok**."
+msgstr "In the confirmation window, click **OK**."
+
+msgid "![Lotul decembrie 2026, cu butonul Validează încadrat](images/calc_06_lot_fluturasi.png)"
+msgstr "![The December 2026 pay run, with the Validate button framed](images/calc_06_lot_fluturasi.png)"
+
+msgid "Lotul decembrie 2026, cu butonul Validează încadrat"
+msgstr "The December 2026 pay run, with the Validate button framed"
+
+msgid "Fluturașii trec în starea **Validat**, iar Odoo creează nota contabilă în ciornă. Continuați cu [Contabilizarea salariilor](contabilizare-salarii.md)."
+msgstr "The payslips move to the **Validated** state and Odoo creates the journal entry in draft. Continue with [Post the salaries](contabilizare-salarii.md)."
+
+msgid "7. Simulați un salariu"
+msgstr "7\\. Simulate a salary"
+
+msgid "Simulatorul calculează netul fără să creeze un fluturaș."
+msgstr "The simulator calculates the net salary without creating a payslip."
+
+msgid "Deschideți **Stat de plată → Raportare → Simulator brut / net (RO)**."
+msgstr "Open **Payroll → Reporting → Gross / Net Simulator (RO)**."
+
+msgid "Selectați **Brut → net** sau **Net → brut** și completați suma."
+msgstr "Select **Gross to Net** or **Net to Gross** and fill in the amount."
+
+msgid "Apăsați **Simulează**. Pentru un document, apăsați **Tipărește**."
+msgstr "Click **Simulate**. For a document, click **Print**."
+
+msgid "![Simulatorul cu brut 6.000 lei și net 3.523 lei](images/calc_10_simulator.png)"
+msgstr "![The simulator with a gross salary of 6,000 lei and a net salary of 3,523 lei](images/calc_10_simulator.png)"
+
+msgid "Simulatorul cu brut 6.000 lei și net 3.523 lei"
+msgstr "The simulator with a gross salary of 6,000 lei and a net salary of 3,523 lei"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Secțiunea **Sporuri permanente (RO)** lipsește"
+msgstr "The **Permanent Supplements (RO)** section is missing"
+
+msgid "Verificați dreptul de salarizare și țara firmei (România)."
+msgstr "Check the payroll access right and the country of the company (Romania)."
+
+msgid "Tichetele nu apar pe fluturaș"
+msgstr "The meal tickets do not appear on the payslip"
+
+msgid "Bifați **Tichete de masă** pe contract, apoi apăsați **Calculează**."
+msgstr "Select **Meal Tickets** on the contract, then click **Compute**."
+
+msgid "Firma dă tichetele pentru luna anterioară"
+msgstr "The company gives the meal tickets for the previous month"
+
+msgid "În **Stat de plată → Configurare → Setări**, la **Tichete de masă pentru (România)**, selectați **Luna anterioară**."
+msgstr "In **Payroll → Configuration → Settings**, in **Meal Tickets For (Romania)**, select **Previous month**."
+
+msgid "Fluturașul este deja validat"
+msgstr "The payslip is already validated"
+
+msgid "Verificați cu contabilul corecția, mai ales dacă D112 este depusă."
+msgstr "Check the correction with the accountant, especially if D112 is already submitted."
+

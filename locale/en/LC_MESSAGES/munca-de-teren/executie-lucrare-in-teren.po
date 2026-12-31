@@ -1,0 +1,250 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Execuție lucrare în teren"
+msgstr "Carry out field work"
+
+msgid "Pe Odoo 20, munca de teren se face din aplicația **Planificare** (setarea **Munca de teren**). Intervenția păstrează timpul, produsele, fișa de lucru și semnătura clientului."
+msgstr "In Odoo 20, field service is done from the **Planning** app (the **Field Service** setting). The intervention keeps the time, the products, the worksheet and the signature of the customer."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Intervenția are client și este publicată (**Programat**)."
+msgstr "The intervention has a customer and is published (**Scheduled**)."
+
+msgid "Tehnicianul are depozit de vehicul (vedeți [Gestionare produse tehnicieni](gestionare-produse-tehnicieni.md))."
+msgstr "The technician has a vehicle warehouse (see [Manage technician products](gestionare-produse-tehnicieni.md))."
+
+msgid "1. Deschideți planificarea dumneavoastră"
+msgstr "1\\. Open your schedule"
+
+msgid "Deschideți **Planificare → Planificare → Ale mele → Planificare**."
+msgstr "Open **Planning → Planning → My → Planning**."
+
+msgid "Apăsați pe intervenție. Implicit vedeți **Turele Mele**, de la data curentă."
+msgstr "Click the intervention. By default you see **My Shifts**, from the current date."
+
+msgid "![Planificarea mea, cu intervenția de astăzi](images/tex_01_planificarea_mea.png)"
+msgstr "![My schedule, with today's intervention](images/tex_01_planificarea_mea.png)"
+
+msgid "Planificarea mea, cu intervenția de astăzi"
+msgstr "My schedule, with today's intervention"
+
+msgid "2. Porniți lucrarea"
+msgstr "2\\. Start the work"
+
+msgid "Apăsați **Pornește**, când plecați de la depozit sau când ajungeți la client, după regula firmei."
+msgstr "Click **Start**, when you leave the warehouse or when you arrive at the customer, according to the rule of the company."
+
+msgid "Starea devine **În desfășurare** și ora de început se modifică în ora curentă."
+msgstr "The state becomes **In Progress** and the start time changes to the current time."
+
+msgid "![Intervenție programată cu butonul Pornește](images/tex_02_porneste.png)"
+msgstr "![Scheduled intervention with the Start button](images/tex_02_porneste.png)"
+
+msgid "Intervenție programată cu butonul Pornește"
+msgstr "Scheduled intervention with the Start button"
+
+msgid "3. Adăugați produsele folosite"
+msgstr "3\\. Add the used products"
+
+msgid "Apăsați **Produse** și adăugați materialele (vedeți [Gestionare produse tehnicieni](gestionare-produse-tehnicieni.md))."
+msgstr "Click **Products** and add the materials (see [Manage technician products](gestionare-produse-tehnicieni.md))."
+
+msgid "4. Completați fișa de lucru"
+msgstr "4\\. Fill in the worksheet"
+
+msgid "În pagina **Fișă de lucru**, bifați și completați câmpurile, apoi salvați."
+msgstr "On the **Worksheet** tab, select and fill in the fields, then save."
+
+msgid "![Fișa de lucru completată](images/tex_04_fisa_de_lucru.png)"
+msgstr "![Filled-in worksheet](images/tex_04_fisa_de_lucru.png)"
+
+msgid "Fișa de lucru completată"
+msgstr "Filled-in worksheet"
+
+msgid "5. Finalizați intervenția"
+msgstr "5\\. Complete the intervention"
+
+msgid "**Atenție:** **Completat** validează livrarea produselor și generează nota contabilă. Verificați cantitățile înainte."
+msgstr "**Warning:** **Complete** validates the delivery of the products and generates the journal entry. Check the quantities first."
+
+msgid "Apăsați **Completat** imediat când terminați."
+msgstr "Click **Complete** as soon as you finish."
+
+msgid "![Intervenție în desfășurare cu butonul Completat](images/tex_05_completat.png)"
+msgstr "![Intervention in progress with the Complete button](images/tex_05_completat.png)"
+
+msgid "Intervenție în desfășurare cu butonul Completat"
+msgstr "Intervention in progress with the Complete button"
+
+msgid "Odoo calculează **Timp Alocat** din intervalul de la **Pornește** la **Completat**, după programul de lucru. Apoi creează fișa de pontaj pentru fiecare tehnician, rotunjită la 15 minute."
+msgstr "Odoo calculates the **Allocated Time** from the period from **Start** to **Complete**, according to the working hours. Then it creates the timesheet for each technician, rounded to 15 minutes."
+
+msgid "Cu mai mulți tehnicieni, fiecare primește o fișă de pontaj cu aceeași durată. Nu mai este nevoie ca fiecare să pornească separat."
+msgstr "With several technicians, each one gets a timesheet with the same duration. Each technician no longer needs to start separately."
+
+msgid "6. Semnați raportul cu clientul"
+msgstr "6\\. Sign the report with the customer"
+
+msgid "Semnați după **Completat**, ca raportul să cuprindă și orele."
+msgstr "Sign after **Complete**, so that the report also includes the hours."
+
+msgid "**Atenție:** semnarea trimite automat clientului raportul semnat, prin e-mail. Verificați adresa și datele înainte."
+msgstr "**Warning:** signing automatically sends the signed report to the customer by email. Check the address and the data first."
+
+msgid "Apăsați **Semnează raportul** pe intervenție. Se deschide raportul clientului."
+msgstr "Click **Sign Report** on the intervention. The customer report opens."
+
+msgid "![Intervenție finalizată cu butonul Semnează raportul](images/tex_06_semneaza_raportul.png)"
+msgstr "![Completed intervention with the Sign Report button](images/tex_06_semneaza_raportul.png)"
+
+msgid "Intervenție finalizată cu butonul Semnează raportul"
+msgstr "Completed intervention with the Sign Report button"
+
+msgid "Apăsați din nou **Semnează raportul** și dați telefonul clientului."
+msgstr "Click **Sign Report** again and give the phone to the customer."
+
+msgid "Clientul alege **Desenați** (sau **Încarcă**) și apasă **Semnează raportul**."
+msgstr "The customer selects **Draw** (or **Upload**) and clicks **Sign Report**."
+
+msgid "![Fereastra de semnătură cu Desenați și Semnează raportul](images/tex_07_semnatura.png)"
+msgstr "![Signature window with Draw and Sign Report](images/tex_07_semnatura.png)"
+
+msgid "Fereastra de semnătură cu Desenați și Semnează raportul"
+msgstr "Signature window with Draw and Sign Report"
+
+msgid "Apăsați **Înapoi la schimb**."
+msgstr "Click **Back to Shift**."
+
+msgid "Butonul apare când intervenția are produse, ore sau o fișă de lucru completată."
+msgstr "The button appears when the intervention has products, hours or a filled-in worksheet."
+
+msgid "7. Trimiteți raportul fără semnătură (opțional)"
+msgstr "7\\. Send the report without a signature (optional)"
+
+msgid "Apăsați pictograma ⋮ și selectați **Trimite raport**."
+msgstr "Click the ⋮ icon and select **Send Report**."
+
+msgid "![Meniul de acțiuni cu Trimite raport](images/tex_08_trimite_raport.png)"
+msgstr "![Actions menu with Send Report](images/tex_08_trimite_raport.png)"
+
+msgid "Meniul de acțiuni cu Trimite raport"
+msgstr "Actions menu with Send Report"
+
+msgid "Verificați destinatarul și fișierul atașat, apoi apăsați **Trimite**."
+msgstr "Check the recipient and the attached file, then click **Send**."
+
+msgid "Raportul cuprinde fișa de lucru, materialele, orele și semnătura, dacă există. **Previzualizare client** arată ce vede clientul."
+msgstr "The report includes the worksheet, the materials, the hours and the signature, if there is one. **Customer Preview** shows what the customer sees."
+
+msgid "8. Facturați"
+msgstr "8\\. Invoice"
+
+msgid "Factura o creează utilizatorii cu drept de facturare. Deschideți comanda de vânzare din butonul **Comandă de vânzare** de pe intervenție."
+msgstr "Users with invoicing rights create the invoice. Open the sales order from the **Sales Order** button on the intervention."
+
+msgid "Verificați coloana **Livrat**, apoi apăsați **Crează factura**."
+msgstr "Check the **Delivered** column, then click **Create Invoice**."
+
+msgid "![Comanda cu orele și produsele livrate și butonul Crează factura](images/tex_09_comanda.png)"
+msgstr "![Order with the delivered hours and products and the Create Invoice button](images/tex_09_comanda.png)"
+
+msgid "Comanda cu orele și produsele livrate și butonul Crează factura"
+msgstr "Order with the delivered hours and products and the Create Invoice button"
+
+msgid "Apăsați **Creează ciornă**. Verificați liniile, apoi apăsați **Confirmă**. **Confirmă** postează factura."
+msgstr "Click **Create Draft**. Check the lines, then click **Confirm**. **Confirm** posts the invoice."
+
+msgid "![Factura în ciornă cu serviciul și produsul](images/tex_10_factura.png)"
+msgstr "![Draft invoice with the service and the product](images/tex_10_factura.png)"
+
+msgid "Factura în ciornă cu serviciul și produsul"
+msgstr "Draft invoice with the service and the product"
+
+msgid "Operațiune observată"
+msgstr "Observed operation"
+
+msgid "Notă contabilă"
+msgstr "Journal entry"
+
+msgid "Descărcarea produsului"
+msgstr "Issuing the product from stock"
+
+msgid "607 = 371"
+msgstr "607 = 371"
+
+msgid "Factura"
+msgstr "Invoice"
+
+msgid "4111 = 704 (servicii), 4111 = 707 (marfă), 4111 = 4427 (TVA 21%)"
+msgstr "4111 = 704 (services), 4111 = 707 (goods), 4111 = 4427 (VAT 21%)"
+
+msgid "Notele sunt pentru piese facturate separat. Pentru piese incluse în prețul serviciului sau folosite în garanție, stabiliți conturile cu contabilul."
+msgstr "The entries are for parts invoiced separately. For parts included in the price of the service or used under warranty, agree the accounts with your accountant."
+
+msgid "Facturați în aceeași lună cu lucrarea. Dacă factura rămâne pentru luna următoare, anunțați contabilul: venitul se înregistrează prin contul 418."
+msgstr "Invoice in the same month as the work. If the invoice is left for the next month, tell your accountant: the revenue is recorded through account 418."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați apăsat **Pornește** sau **Completat** cu întârziere."
+msgstr "You clicked **Start** or **Complete** late."
+
+msgid "Orele pot fi greșite. Corectați-le din **Înregistrat** înainte de facturare."
+msgstr "The hours can be wrong. Correct them from **Recorded** before invoicing."
+
+msgid "Intervenția este **În garanție**."
+msgstr "The intervention is **Under Warranty**."
+
+msgid "Odoo pune prețul 0 pe comandă. Piesele se scad totuși din stoc la **Completat**. Bifați **În garanție** înainte de facturare și păstrați documentele garanției."
+msgstr "Odoo sets the price to 0 on the order. The parts are still removed from stock on **Complete**. Select **Under Warranty** before invoicing and keep the warranty documents."
+
+msgid "Orele depășesc oferta."
+msgstr "The hours exceed the quotation."
+
+msgid "Verificați **Livrat** pe comandă. Factura urmează orele lucrate."
+msgstr "Check **Delivered** on the order. The invoice follows the worked hours."
+
+msgid "Intervenția nu are comandă de vânzare."
+msgstr "The intervention has no sales order."
+
+msgid "La **Completat**, Odoo creează una. Serviciul vine din **Serviciu de facturat** de pe angajat, altfel din serviciul implicit pe pontaj."
+msgstr "On **Complete**, Odoo creates one. The service comes from **Service to Bill** on the employee, otherwise from the default timesheet service."
+
+msgid "Clientul nu este de față."
+msgstr "The customer is not present."
+
+msgid "Trimiteți raportul cu **Trimite raport**, după **Completat**."
+msgstr "Send the report with **Send Report**, after **Complete**."
+
+msgid "Clientul semnează înainte de **Completat**."
+msgstr "The customer signs before **Complete**."
+
+msgid "Butonul apare și atunci, dar raportul semnat nu conține orele."
+msgstr "The button appears also then, but the signed report does not contain the hours."
+
+msgid "**Proces:** FS003"
+msgstr "**Process:** FS003"
+
