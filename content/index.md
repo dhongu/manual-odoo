@@ -7,5 +7,6 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „decont” 
 ```{toctree}
 :maxdepth: 3
 
+contacte
 contabilitate
 ```
