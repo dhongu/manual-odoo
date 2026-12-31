@@ -11,10 +11,24 @@ Codul este cel din lista de procese a proiectului dumneavoastră. Dacă numele p
 :hidden:
 
 procese/ac001
+procese/ac002
+procese/ac003
+procese/ac004
+procese/ac005
+procese/ac006
+procese/ac008
+procese/ac010
 procese/cb044
 procese/pd004
 procese/vz001
+procese/vz002
+procese/vz003
 procese/vz004
+procese/vz005
+procese/vz007
+procese/vz008
+procese/vz017
+procese/vz020
 ```
 
 ## Abonamente
@@ -30,14 +44,14 @@ procese/vz004
 | Cod | Proces | Articole |
 |---|---|---|
 | AC001 | [Achiziție integrală produse stocabile](procese/ac001.md) | [Achiziție integrală produse stocabile](achizitii/achizitie-integrala-produse-stocabile.md) |
-| AC002 | Retur de produse stocabile | [Retur de produse stocabile](achizitii/retur-de-produse-stocabile.md) |
-| AC003 | Achiziție produse stocabile cu recepție pe bază de aviz | [Achiziție produse stocabile cu recepție pe bază de aviz](achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md) |
-| AC004 | Achiziție produse în altă monedă | [Achiziție produse în altă monedă](achizitii/achizitie-produse-in-alta-moneda.md) |
-| AC005 | Achiziție de servicii | [Achiziție de servicii](achizitii/achizitie-de-servicii.md) |
-| AC006 | Adăugare cost adițional | [Adăugare cost adițional](achizitii/adaugare-cost-aditional.md) |
-| AC007 | Reaprovizionare la comandă (MTO) | [Aprovizionare la comandă (MTO)](achizitii/aprovizionare-la-comanda-mto.md) |
-| AC008 | Recepție produse cu terminalul mobil (scanare) | [Recepție produse cu terminal mobil (scanare)](achizitii/receptie-produse-cu-terminal-mobil-scanare.md) |
-| AC010 | Cerere de ofertă comparativă (oferte alternative) | [Cerere de ofertă comparativă (oferte alternative)](achizitii/cerere-de-oferta-comparativa-oferte-alternative.md) |
+| AC002 | [Retur de produse stocabile](procese/ac002.md) | [Retur de produse stocabile](achizitii/retur-de-produse-stocabile.md) |
+| AC003 | [Achiziție produse stocabile cu recepție pe bază de aviz](procese/ac003.md) | [Achiziție produse stocabile cu recepție pe bază de aviz](achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md) |
+| AC004 | [Achiziție produse în altă monedă](procese/ac004.md) | [Achiziție produse în altă monedă](achizitii/achizitie-produse-in-alta-moneda.md) |
+| AC005 | [Achiziție de servicii](procese/ac005.md) | [Achiziție de servicii](achizitii/achizitie-de-servicii.md) |
+| AC006 | [Adăugare cost adițional](procese/ac006.md) | [Adăugare cost adițional](achizitii/adaugare-cost-aditional.md) |
+| AC007 | [Reaprovizionare la comandă (MTO)](procese/vz020.md) | [Aprovizionare la comandă (MTO)](achizitii/aprovizionare-la-comanda-mto.md) |
+| AC008 | [Recepție produse cu terminalul mobil (scanare)](procese/ac008.md) | [Recepție produse cu terminal mobil (scanare)](achizitii/receptie-produse-cu-terminal-mobil-scanare.md) |
+| AC010 | [Cerere de ofertă comparativă (oferte alternative)](procese/ac010.md) | [Cerere de ofertă comparativă (oferte alternative)](achizitii/cerere-de-oferta-comparativa-oferte-alternative.md) |
 | AC015 | Import prețuri de furnizor pe produse | [Import prețuri de furnizor pe produse](achizitii/import-preturi-de-furnizor-pe-produse.md) |
 
 ## CRM
@@ -251,15 +265,17 @@ procese/vz004
 | Cod | Proces | Articole |
 |---|---|---|
 | VZ001 | [Comenzi de vânzare - livrare integrală](procese/vz001.md) | [Comandă de vânzare - livrare integrală](vanzari/comanda-de-vanzare-livrare-integrala.md) |
-| VZ002 | Comandă de vânzare - livrare cu restanță | [Comandă de vânzare - livrare cu restanță](vanzari/comanda-de-vanzare-livrare-cu-restanta.md) |
-| VZ003 | Comandă de vânzare - servicii | [Comandă de vânzare - servicii](vanzari/comanda-de-vanzare-servicii.md) |
+| VZ002 | [Comandă de vânzare - livrare cu restanță](procese/vz002.md) | [Comandă de vânzare - livrare cu restanță](vanzari/comanda-de-vanzare-livrare-cu-restanta.md) |
+| VZ003 | [Comandă de vânzare - servicii](procese/vz003.md) | [Comandă de vânzare - servicii](vanzari/comanda-de-vanzare-servicii.md) |
 | VZ004 | [Retur produse stocabile](procese/vz004.md) | [Retur produse stocabile](vanzari/retur-produse-stocabile.md) |
-| VZ005 | Comandă de vânzare cu reducere | [Comandă de vânzare cu reducere](vanzari/comanda-de-vanzare-cu-reducere.md) |
+| VZ005 | [Comandă de vânzare cu reducere](procese/vz005.md) | [Comandă de vânzare cu reducere](vanzari/comanda-de-vanzare-cu-reducere.md) |
 | VZ006 | Configurare liste de preț | [Configurare liste de preț](vanzari/configurare-liste-de-pret.md) |
-| VZ007 | Vânzare cu factură de avans | [Comandă de vânzare cu factură de avans](vanzari/comanda-de-vanzare-cu-factura-de-avans.md) |
-| VZ008 | Generare AWB curieri | [Generare AWB curieri](vanzari/generare-awb-curieri.md)<br>[Generare AWB curieri: configurare](vanzari/generare-awb-curieri-configurare.md) |
+| VZ007 | [Vânzare cu factură de avans](procese/vz007.md) | [Comandă de vânzare cu factură de avans](vanzari/comanda-de-vanzare-cu-factura-de-avans.md) |
+| VZ008 | [Generare AWB curieri](procese/vz008.md) | [Generare AWB curieri](vanzari/generare-awb-curieri.md)<br>[Generare AWB curieri: configurare](vanzari/generare-awb-curieri-configurare.md) |
 | VZ009 | Formular de ofertă | [Formular de ofertă](vanzari/formular-de-oferta.md) |
-| VZ020 | Vânzare de produse făcute la comandă (MTO) | [Vânzare de produse făcute la comandă (MTO)](vanzari/vanzare-de-produse-facute-la-comanda-mto.md) |
+| VZ017 | [Livrare directă (dropshipping)](procese/vz017.md) | [Livrare directă de la furnizor la client](vanzari/livrare-directa-de-la-furnizor.md) |
+| VZ020 | [Vânzare de produse făcute la comandă (MTO)](procese/vz020.md) | [Vânzare de produse făcute la comandă (MTO)](vanzari/vanzare-de-produse-facute-la-comanda-mto.md) |
+| VZ021 | [Comandă de vânzare - livrare parțială fără restanță](procese/vz002.md) | [Comandă de vânzare - livrare cu restanță](vanzari/comanda-de-vanzare-livrare-cu-restanta.md) |
 
 ## Website
 
