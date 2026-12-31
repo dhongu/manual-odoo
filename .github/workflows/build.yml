@@ -2,7 +2,7 @@ name: Verificare manual
 on:
   pull_request:
   push:
-    branches: ["20.0"]
+    branches: ["19.0"]
 permissions:
   contents: read
 jobs:
@@ -17,4 +17,43 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Fără note interne în articole
         run: "! grep -rnE '^(de_confirmat|surse|stare|verificat_pacioli):' content"
-      - run: sphinx-build -c . -W --keep-going -n -b html content _build/html
+      - name: Traduceri
+        run: python tools/traduceri.py verifica
+      - name: Site în română
+        run: sphinx-build -c . -d _build/doctrees -W --keep-going -n -b html content _build/html
+      - name: Site în engleză
+        run: sphinx-build -c . -d _build/doctrees-en -W --keep-going -n -b html content _build/html/en
+        env:
+          MANUAL_LIMBA: en
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push'
+        with:
+          name: site
+          path: _build/html
+
+  publicare:
+    if: github.event_name == 'push'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: gh-pages
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+      - name: Golește doar folderul acestei versiuni
+        run: rm -rf "./$GITHUB_REF_NAME"
+      - uses: actions/download-artifact@v4
+        with:
+          name: site
+          path: ${{ github.ref_name }}
+      - name: Trimite site-ul
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$GITHUB_REF_NAME"
+          git diff --cached --quiet && exit 0
+          git commit -m "Publică $GITHUB_REF_NAME din $GITHUB_SHA"
+          git push
