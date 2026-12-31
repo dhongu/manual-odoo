@@ -2,7 +2,7 @@
 
 Manualele Terrabit Solutions pentru Odoo, în limba română, cu traducere în engleză. Fiecare versiune Odoo are ramura ei; aceasta este `19.0`.
 
-Repo-ul este în lucru: conține primele cincisprezece articole din capitolul Contabilitate.
+Repo-ul este în lucru: conține primele douăzeci de articole din capitolul Contabilitate.
 
 Site-ul: <https://dhongu.github.io/manual-odoo/19.0/>. Versiunea în engleză este în subfolderul [`en/`](https://dhongu.github.io/manual-odoo/19.0/en/). Ambele se actualizează automat după fiecare merge în `19.0`.
 
