@@ -10,6 +10,7 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „decont” 
 productie
 contabilitate
 planificare
+helpdesk
 munca-de-teren
 flota
 ```
