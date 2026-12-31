@@ -8,10 +8,18 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „decont” 
 :maxdepth: 3
 
 crm
+vanzari
+productie
 contabilitate
 resurse-umane
 prezente
+punct-de-vanzare
 cheltuieli
+abonamente
 proiecte
 fise-de-pontaj
+planificare
+helpdesk
+munca-de-teren
+flota
 ```
