@@ -11,5 +11,6 @@ procese-esentiale
 contacte
 contabilitate
 website
+marketing-e-mail
 documente
 ```
