@@ -27,7 +27,7 @@ Lista afișează cheltuielile în starea **Trimis**.
 
 Altfel, ștergeți taxa înainte de aprobare. Peste 100 euro, cereți factură. La cheltuielile cu mașini folosite și în interes personal, TVA se deduce de regulă 50%.
 
-Dacă deduceți TVA, cereți contabilului să verifice furnizorul înregistrat, deoarece Odoo trece angajatul.
+Dacă deduceți TVA, documentul trebuie înregistrat pe furnizorul de pe bon, cu codul lui de TVA. Odoo trece angajatul, deci cereți contabilului corecția înainte de declarații.
 
 ![Cheltuiala de aprobat, cu taxa inclusă, angajatul, contul și butoanele Aprobă și Refuzați](images/ch_07_de_aprobat.png)
 
@@ -54,7 +54,12 @@ Acești pași îi face contabilul. Lista **Cheltuieli de proces** arată implici
 
 Dacă luna cheltuielii este închisă, întrebați contabilul.
 
-Odoo creează o chitanță de cumpărare confirmată, cu angajatul la **Furnizor**. Pentru suma de rambursat folosește contul de datorii din fișa de contact a angajatului, implicit 401. Cereți contabilului să stabilească alt cont înainte de prima cheltuială.
+Odoo creează o chitanță de cumpărare confirmată, cu angajatul la **Furnizor**. Pentru suma de rambursat, Odoo folosește contul de datorii din fișa de contact a angajatului.
+
+**Atenție:** contul implicit este 401, pentru furnizori. Datoria față de angajat se ține pe 4281. Înainte de prima cheltuială, contabilul face o dată această setare:
+
+- creează un analitic 4281 de tip **De plătit**, cu reconciliere;
+- îl pune pe contactul angajatului, la contul de datorii.
 
 - Apăsați **Plătește**.
 
@@ -80,7 +85,7 @@ Odoo creează plata cu nota contabilă și trece cheltuiala în starea **Plătit
 
 ![Cheltuiala în starea Plătit, cu butonul Înregistrare jurnal](images/ch_12_plata_card.png)
 
-Până la extrasul bancar, suma stă într-un cont de așteptare stabilit de contabil. Plata se reconciliază apoi cu extrasul. Angajatul nu primește nicio rambursare.
+Până la extrasul bancar, suma trebuie să stea în 5125 „Sume în curs de decontare”. Contabilul activează reconcilierea pe cont și îl pune pe metoda de plată, în locul celui implicit. Plata se reconciliază apoi cu extrasul. Angajatul nu primește nicio rambursare.
 
 Pentru decontul cu soldul 542 urmărit pe angajat, vedeți [Decont cu card de firmă și sold 542](../contabilitate/decont-de-cheltuieli-card-de-firma-si-sold-542.md).
 

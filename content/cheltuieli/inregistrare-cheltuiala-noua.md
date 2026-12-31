@@ -43,7 +43,9 @@ Sus, Odoo afișează totalurile **De Depus**, **Asteapta aprobare** și **În a�
 
 Unele câmpuri, de exemplu **Cont** și **Manager**, apar numai pentru cine are drepturile potrivite. Dacă firma folosește mai multe valute, puteți selecta valuta lângă **Total**.
 
-Dacă alegeți **Companie** (plată cu cardul sau din banii firmei), verificați **Metodă de plată** și completați **Furnizor**, dacă îl cunoașteți. Cu **Clienți de Refacturat** legați cheltuiala de clientul căruia i-o facturați.
+Dacă alegeți **Companie** (plată cu cardul sau din banii firmei), verificați **Metodă de plată** și completați **Furnizor**. Este necesar dacă se deduce TVA.
+
+Dacă aveți factură, contabilul înregistrează factura furnizorului și plata ei, nu și cheltuiala. Altfel, aceeași factură ajunge de două ori în contabilitate. Cu **Clienți de Refacturat** legați cheltuiala de clientul căruia i-o facturați.
 
 ![Cheltuială plătită de companie, cu metoda de plată și furnizorul](images/ch_04_card_companie.png)
 
