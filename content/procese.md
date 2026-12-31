@@ -13,6 +13,7 @@ Codul este cel din lista de procese a proiectului dumneavoastră. Dacă numele p
 procese/achizitii
 procese/contabilitate
 procese/productie
+procese/stoc
 procese/vanzari
 ```
 
@@ -185,14 +186,14 @@ procese/vanzari
 
 | Cod | Proces | Articole |
 |---|---|---|
-| PD001 | Gestionare liste de materiale | [Gestionare liste de materiale](productie/gestionare-liste-de-materiale.md) |
-| PD002 | Gestionare operații producție | [Gestionare operații producție](productie/gestionare-operatii-productie.md) |
-| PD003 | Definire centre de lucru | [Definire centre de lucru](productie/definire-centre-de-lucru.md) |
+| PD001 | [Gestionare liste de materiale](procese/pd001.md) | [Gestionare liste de materiale](productie/gestionare-liste-de-materiale.md) |
+| PD002 | [Gestionare operații producție](procese/pd001.md) | [Gestionare operații producție](productie/gestionare-operatii-productie.md) |
+| PD003 | [Definire centre de lucru](procese/pd001.md) | [Definire centre de lucru](productie/definire-centre-de-lucru.md) |
 | PD004 | [Comenzi de producție](procese/pd004.md) | [Comenzi de producție](productie/comenzi-de-productie.md) |
-| PD005 | Gestionare comenzi de lucru | [Gestionare comenzi de lucru](productie/gestionare-comenzi-de-lucru.md) |
-| PD008 | Gestionare comenzi de dezmembrare | [Gestionare comenzi de dezmembrare](productie/gestionare-comenzi-de-dezmembrare.md) |
+| PD005 | [Gestionare comenzi de lucru](procese/pd004.md) | [Gestionare comenzi de lucru](productie/gestionare-comenzi-de-lucru.md) |
+| PD008 | [Gestionare comenzi de dezmembrare](procese/pd008.md) | [Gestionare comenzi de dezmembrare](productie/gestionare-comenzi-de-dezmembrare.md) |
 | PD009 | Rapoarte de producție standard | [Rapoarte de producție standard](productie/rapoarte-de-productie-standard.md) |
-| PD015 | Vânzare de produse de tip kit | [Produs de tip set](productie/produs-de-tip-set.md) |
+| PD015 | [Vânzare de produse de tip kit](procese/pd015.md) | [Produs de tip set](productie/produs-de-tip-set.md) |
 
 ## Proiect
 
@@ -229,14 +230,14 @@ procese/vanzari
 |---|---|---|
 | ST001 | Gestionare produse | [Gestionare produse](inventar/gestionare-produse.md) |
 | ST002 | Variante și atribute | [Variante și atribute](inventar/variante-si-atribute.md) |
-| ST003 | Definire reguli de comandare | [Definire reguli de comandare](inventar/definire-reguli-de-comandare.md) |
-| ST004 | Transferuri interne de stoc | [Transferuri interne de stoc](inventar/transferuri-interne-de-stoc.md) |
-| ST005 | Inventariere fizică | [Inventariere fizică](inventar/inventariere-fizica.md) |
-| ST007 | Fișa de Magazie și Balanța Analitică a Stocurilor | [Fișa de magazie și balanța analitică a stocurilor](inventar/fisa-de-magazie-si-balanta-analitica-a-stocurilor.md) |
+| ST003 | [Definire reguli de comandare](procese/st003.md) | [Definire reguli de comandare](inventar/definire-reguli-de-comandare.md) |
+| ST004 | [Transferuri interne de stoc](procese/st004.md) | [Transferuri interne de stoc](inventar/transferuri-interne-de-stoc.md) |
+| ST005 | [Inventariere fizică](procese/st005.md) | [Inventariere fizică](inventar/inventariere-fizica.md) |
+| ST007 | [Fișa de Magazie și Balanța Analitică a Stocurilor](procese/st007.md) | [Fișa de magazie și balanța analitică a stocurilor](inventar/fisa-de-magazie-si-balanta-analitica-a-stocurilor.md) |
 | ST011 | Configurare produs cost adițional | [Configurare produs preț adițional](inventar/configurare-produs-pret-aditional.md) |
-| ST012 | Bon de consum | [Bon de consum](inventar/bon-de-consum.md) |
-| ST013 | Obiecte de Inventar (303/603/8035) | [Obiecte de Inventar (303/603/8035)](inventar/obiecte-de-inventar-303-603-8035.md)<br>[Obiecte de inventar: scoatere din gestiune și reconciliere](inventar/obiecte-de-inventar-scoatere-si-reconciliere.md) |
-| ST014 | Configurare produs de tip set | [Configurare produs de tip set](inventar/configurare-produs-de-tip-set.md) |
+| ST012 | [Bon de consum](procese/st012.md) | [Bon de consum](inventar/bon-de-consum.md) |
+| ST013 | [Obiecte de Inventar (303/603/8035)](procese/st013.md) | [Obiecte de Inventar (303/603/8035)](inventar/obiecte-de-inventar-303-603-8035.md)<br>[Obiecte de inventar: scoatere din gestiune și reconciliere](inventar/obiecte-de-inventar-scoatere-si-reconciliere.md) |
+| ST014 | [Configurare produs de tip set](procese/pd015.md) | [Configurare produs de tip set](inventar/configurare-produs-de-tip-set.md) |
 
 ## Vânzare din magazin
 
