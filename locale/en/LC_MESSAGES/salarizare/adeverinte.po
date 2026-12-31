@@ -1,0 +1,322 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Adeverințe salariale"
+msgstr "Salary certificates"
+
+msgid "Odoo pregătește adeverința din fluturașii validați sau plătiți, deci nu copiați sumele de mână. Adeverința primește număr, două semnături și un PDF."
+msgstr "Odoo prepares the certificate from the validated or paid payslips, so you do not copy amounts by hand. The certificate receives a number, two signatures and a PDF."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drepturi de utilizator în Stat de plată."
+msgstr "You have user rights in Payroll."
+
+msgid "Fluturașii lunilor adeverite sunt validați sau plătiți."
+msgstr "The payslips of the certified months are validated or paid."
+
+msgid "Compania are completate denumirea, adresa și CUI-ul."
+msgstr "The company has its name, address and CUI (tax identification code) filled in."
+
+msgid "Eliberați adeverința când o cere salariatul sau fostul salariat."
+msgstr "Issue the certificate when the employee or former employee asks for it."
+
+msgid "Alegeți tipul adeverinței"
+msgstr "Choose the certificate type"
+
+msgid "Tip"
+msgstr "Type"
+
+msgid "Ce cuprinde"
+msgstr "What it contains"
+
+msgid "Luni"
+msgstr "Months"
+
+msgid "Venit"
+msgstr "Income"
+
+msgid "venit brut, contribuții, impozit, venit net"
+msgstr "gross income, contributions, income tax, net income"
+
+msgid "6, se poate schimba"
+msgstr "6, can be changed"
+
+msgid "Bază de calcul pentru concediul medical"
+msgstr "Calculation base for sick leave"
+
+msgid "zile de stagiu și venituri"
+msgstr "days of contribution period and incomes"
+
+msgid "ultimele 12, fix"
+msgstr "the last 12, fixed"
+
+msgid "Asigurat (sănătate)"
+msgstr "Insured person (health)"
+
+msgid "CASS reținută pe luni"
+msgstr "CASS withheld per month"
+
+msgid "Șomaj"
+msgstr "Unemployment"
+
+msgid "formularul oficial din Normele Legii 76/2002"
+msgstr "the official form from the Norms of Law 76/2002"
+
+msgid "cel mult 12, cu stagiu"
+msgstr "at most 12, with contribution period"
+
+msgid "Concediu pentru creșterea copilului"
+msgstr "Child-raising leave"
+
+msgid "formularul oficial Anexa 2"
+msgstr "the official form Annex 2"
+
+msgid "24, plus luna nașterii"
+msgstr "24, plus the month of birth"
+
+msgid "Odoo numără lunile încheiate dinaintea datei emiterii. La șomaj și la creșterea copilului, reperul este încetarea contractului, respectiv luna nașterii."
+msgstr "Odoo counts the months completed before the issue date. For unemployment and child raising, the reference is the termination of the contract and the month of birth, respectively."
+
+msgid "Creați adeverința"
+msgstr "Create the certificate"
+
+msgid "Deschideți **Stat de plată → Angajați → Adeverințe salariale (RO)**."
+msgstr "Open **Payroll → Employees → Payroll Certificates (RO)**."
+
+msgid "Apăsați **Nou**."
+msgstr "Click **New**."
+
+msgid "![Lista adeverințelor, cu butonul Nou încadrat](images/adv_lista.png)"
+msgstr "![The list of certificates, with the New button framed](images/adv_lista.png)"
+
+msgid "Lista adeverințelor, cu butonul Nou încadrat"
+msgstr "The list of certificates, with the New button framed"
+
+msgid "Alegeți **Angajat** și **Tip adeverință**."
+msgstr "Choose **Employee** and **Certificate Type**."
+
+msgid "Verificați **Luni** și **Data emiterii**."
+msgstr "Check **Months** and **Issue Date**."
+
+msgid "La **Se eliberează pentru**, scrieți destinatarul. Textul lui apare în adeverință."
+msgstr "In **Issued For**, write the recipient. Its text appears in the certificate."
+
+msgid "Completați **Primul semnatar** și **Al doilea semnatar**, cu funcțiile lor."
+msgstr "Fill in **First Signatory** and **Second Signatory**, with their roles."
+
+msgid "![Formularul adeverinței de venit, cu angajatul, tipul, lunile, data, destinatarul și semnatarii încadrați](images/adv_formular.png)"
+msgstr "![The form of the income certificate, with the employee, the type, the months, the date, the recipient and the signatories framed](images/adv_formular.png)"
+
+msgid "Formularul adeverinței de venit, cu angajatul, tipul, lunile, data, destinatarul și semnatarii încadrați"
+msgstr "The form of the income certificate, with the employee, the type, the months, the date, the recipient and the signatories framed"
+
+msgid "Fila **Text** se completează singură din fișa angajatului."
+msgstr "The **Text** tab is filled in by itself from the employee form."
+
+msgid "**Atenție:** dacă schimbați un câmp din formular, Odoo rescrie textul și pierdeți modificările voastre. Completați întâi câmpurile și editați textul la sfârșit."
+msgstr "**Warning:** if you change a field on the form, Odoo rewrites the text and you lose your changes. Fill in the fields first and edit the text at the end."
+
+msgid "Verificați datele"
+msgstr "Check the data"
+
+msgid "Deschideți fila **Date** și verificați tabelul, lună cu lună."
+msgstr "Open the **Data** tab and check the table, month by month."
+
+msgid "Citiți avertismentul galben, dacă apare. El arată că lipsesc luni."
+msgstr "Read the yellow warning, if it appears. It shows that months are missing."
+
+msgid "![Fila Date a adeverinței de venit, cu tabelul și butonul Emite încadrate](images/adv_date.png)"
+msgstr "![The Data tab of the income certificate, with the table and the Issue button framed](images/adv_date.png)"
+
+msgid "Fila Date a adeverinței de venit, cu tabelul și butonul Emite încadrate"
+msgstr "The Data tab of the income certificate, with the table and the Issue button framed"
+
+msgid "**Atenție:** tabelul unei ciorne nu se actualizează când validați un fluturaș. Schimbați **Luni** sau **Data emiterii**, apoi reveniți la valoarea dorită."
+msgstr "**Warning:** the table of a draft does not update when you validate a payslip. Change **Months** or **Issue Date**, then return to the value you want."
+
+msgid "La adeverința de venit, venitul net este brutul minus CAS, CASS și impozit. Tichetele de masă, popririle și indemnizațiile medicale au coloane separate, când există."
+msgstr "In the income certificate, the net income is the gross income minus CAS, CASS and income tax. Meal tickets, garnishments and medical allowances have separate columns, when they exist."
+
+msgid "Emiteți și tipăriți"
+msgstr "Issue and print"
+
+msgid "Apăsați **Emite**. Adeverința primește un număr de forma ADV/an/număr și trece în starea **Emisă**."
+msgstr "Click **Issue**. The certificate receives a number of the form ADV/year/number and moves to the **Issued** state."
+
+msgid "Deschideți fișierul din câmpul **PDF** sau apăsați **Tipărește**."
+msgstr "Open the file in the **PDF** field or click **Print**."
+
+msgid "![Adeverința emisă, cu PDF-ul și butoanele Tipărește și Anulează încadrate](images/adv_emisa.png)"
+msgstr "![The issued certificate, with the PDF and the Print and Cancel buttons framed](images/adv_emisa.png)"
+
+msgid "Adeverința emisă, cu PDF-ul și butoanele Tipărește și Anulează încadrate"
+msgstr "The issued certificate, with the PDF and the Print and Cancel buttons framed"
+
+msgid "PDF-ul rămâne atașat și pe fișa angajatului. Tipăriți-l și semnați-l."
+msgstr "The PDF also stays attached to the employee form. Print it and sign it."
+
+msgid "![Adeverința de venit tipărită](images/adv_pdf_venit.png)"
+msgstr "![The printed income certificate](images/adv_pdf_venit.png)"
+
+msgid "Adeverința de venit tipărită"
+msgstr "The printed income certificate"
+
+msgid "O adeverință emisă nu se mai modifică și nu se șterge."
+msgstr "An issued certificate can no longer be changed or deleted."
+
+msgid "Pentru o corectură:"
+msgstr "For a correction:"
+
+msgid "Apăsați **Anulează** pe adeverința greșită."
+msgstr "Click **Cancel** on the wrong certificate."
+
+msgid "Apăsați **Nou** și creați altă adeverință."
+msgstr "Click **New** and create another certificate."
+
+msgid "**Atenție:** nu refolosiți adeverința anulată prin **Setează ca ciornă**. Ea păstrează textul și tabelul vechi, iar formularele oficiale păstrează și numărul vechi."
+msgstr "**Warning:** do not reuse the cancelled certificate with **Set to Draft**. It keeps the old text and table, and the official forms also keep the old number."
+
+msgid "Baza pentru concediul medical"
+msgstr "The base for sick leave"
+
+msgid "**Atenție:** aceasta nu este adeverința cerută de medic. Medicul cere modelul din Anexa nr. 7 la Normele OUG 158/2005. Odoo nu îl generează prin acest tip."
+msgstr "**Warning:** this is not the certificate requested by the doctor. The doctor requires the template from Annex no. 7 to the Norms of OUG 158/2005. Odoo does not generate it through this type."
+
+msgid "Adeverința cuprinde cele 12 luni dinaintea lunii emiterii. Venitul realizat este baza contribuției asiguratorii pentru muncă, fără suma neimpozabilă. La ea se adaugă indemnizațiile de concediu medical plătite din FNUASS."
+msgstr "The certificate contains the 12 months before the month of issue. The realized income is the base of the labor insurance contribution, without the non-taxable amount. The sick leave allowances paid from FNUASS are added to it."
+
+msgid "Noul angajator calculează baza din ultimele 6 luni ale stagiului, la data concediului."
+msgstr "The new employer calculates the base from the last 6 months of the contribution period, at the date of the leave."
+
+msgid "Această adeverință are mereu 12 luni. O lună fără fluturaș în Odoo apare cu celule goale și o observație. Această situație este frecventă pentru lunile dinaintea pornirii salarizării în Odoo."
+msgstr "This certificate always has 12 months. A month without a payslip in Odoo appears with empty cells and a note. This situation is common for the months before payroll started in Odoo."
+
+msgid "![Fila Date a bazei pentru concediul medical, cu avertismentul și tabelul încadrate](images/adv_date_cm.png)"
+msgstr "![The Data tab of the sick leave base, with the warning and the table framed](images/adv_date_cm.png)"
+
+msgid "Fila Date a bazei pentru concediul medical, cu avertismentul și tabelul încadrate"
+msgstr "The Data tab of the sick leave base, with the warning and the table framed"
+
+msgid "Completați lunile goale în fila **Text**, din statele de plată vechi."
+msgstr "Fill in the empty months on the **Text** tab, from the old payroll statements."
+
+msgid "Verificați al doilea tabel, cu concediile medicale, dacă apare."
+msgstr "Check the second table, with the sick leaves, if it appears."
+
+msgid "Media zilnică din fila **Date** este doar informativă și nu se tipărește. Concediile de la un alt angajator nu apar."
+msgstr "The daily average on the **Data** tab is only informative and is not printed. Leaves from another employer do not appear."
+
+msgid "![Adeverința tipărită pentru baza concediului medical](images/adv_pdf_baza_cm.png)"
+msgstr "![The printed certificate for the sick leave base](images/adv_pdf_baza_cm.png)"
+
+msgid "Adeverința tipărită pentru baza concediului medical"
+msgstr "The printed certificate for the sick leave base"
+
+msgid "Adeverința de asigurat"
+msgstr "The certificate of insured person"
+
+msgid "Ea arată CASS reținută pe luni. Nu atestă calitatea de asigurat, pe care o stabilește casa de asigurări."
+msgstr "It shows the CASS withheld per month. It does not certify the insured status, which is established by the health insurance house."
+
+msgid "Șomaj și creșterea copilului"
+msgstr "Unemployment and child raising"
+
+msgid "Aceste două tipuri urmează formularele oficiale. Antetul și semnăturile fac parte din text. Formularul pentru creșterea copilului are o singură semnătură, a reprezentantului legal."
+msgstr "These two types follow the official forms. The header and the signatures are part of the text. The child-raising form has a single signature, of the legal representative."
+
+msgid "La șomaj, formularul este Anexa nr. 26 la Normele Legii 76/2002. În antet apare și ca Anexa nr. 7."
+msgstr "For unemployment, the form is Annex no. 26 to the Norms of Law 76/2002. The header also shows it as Annex no. 7."
+
+msgid "Eliberați adeverința de șomaj la încetarea contractului; este obligatorie. Neeliberarea se sancționează cu amendă. Data emiterii trebuie să fie ulterioară datei încetării."
+msgstr "Issue the unemployment certificate at the termination of the contract. It is mandatory. Failure to issue it is fined. The issue date must be later than the termination date."
+
+msgid "Pentru șomaj, completați în fișa angajatului actul de identitate, iar în contract numărul și temeiul încetării."
+msgstr "For unemployment, fill in the identity document on the employee form, and the number and the basis of the termination in the contract."
+
+msgid "Pentru creșterea copilului, completați **Data nașterii copilului** și câmpurile din **Secțiunea I (Anexa 2)**."
+msgstr "For child raising, fill in **Child's Birth Date** and the fields in **Section I (Annex 2)**."
+
+msgid "Comparați adeverința cu modelul cerut acum de instituție (AJOFM sau AJPIS)."
+msgstr "Compare the certificate with the template currently required by the institution (AJOFM or AJPIS)."
+
+msgid "Bifați **Model verificat**, apoi apăsați **Emite**. Fără bifă, Odoo refuză emiterea."
+msgstr "Select **Model Checked**, then click **Issue**. Without the checkbox, Odoo refuses to issue."
+
+msgid "![Adeverința de șomaj, cu avertismentul, bifa Model verificat și butonul Emite încadrate](images/adv_somaj.png)"
+msgstr "![The unemployment certificate, with the warning, the Model Checked checkbox and the Issue button framed](images/adv_somaj.png)"
+
+msgid "Adeverința de șomaj, cu avertismentul, bifa Model verificat și butonul Emite încadrate"
+msgstr "The unemployment certificate, with the warning, the Model Checked checkbox and the Issue button framed"
+
+msgid "La șomaj, tabelul cuprinde cel mult 12 luni cu venit, din ultimele 24, de la cea mai nouă. Dacă există D112 validată sau exportată pentru o lună, sumele vin din ea. Fără D112 în Odoo, comparați sumele cu declarația depusă la ANAF."
+msgstr "For unemployment, the table contains at most 12 months with income, from the last 24, starting with the most recent. If there is a validated or exported D112 for a month, the amounts come from it. Without a D112 in Odoo, compare the amounts with the declaration submitted to ANAF."
+
+msgid "Completați în fila **Text** numărul de înregistrare al declarației D112. Odoo lasă coloana goală."
+msgstr "On the **Text** tab, fill in the registration number of the D112 declaration. Odoo leaves the column empty."
+
+msgid "![Începutul adeverinței de șomaj tipărite, formularul de șomaj](images/adv_pdf_somaj.png)"
+msgstr "![The beginning of the printed unemployment certificate, the unemployment form](images/adv_pdf_somaj.png)"
+
+msgid "Începutul adeverinței de șomaj tipărite, formularul de șomaj"
+msgstr "The beginning of the printed unemployment certificate, the unemployment form"
+
+msgid "Probleme frecvente"
+msgstr "Common problems"
+
+msgid "Ce vedeți"
+msgstr "What you see"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu există fluturași validați de adeverit"
+msgstr "There are no validated payslips to certify"
+
+msgid "Validați fluturașii sau schimbați perioada."
+msgstr "Validate the payslips or change the period."
+
+msgid "Doar unele luni au venit"
+msgstr "Only some months have income"
+
+msgid "Validați fluturașii lipsă sau completați lunile în text."
+msgstr "Validate the missing payslips or fill in the months in the text."
+
+msgid "Confirmați că ați verificat textul și coloanele"
+msgstr "Confirm that you checked the text and columns"
+
+msgid "Bifați **Model verificat** după comparare."
+msgstr "Select **Model Checked** after the comparison."
+
+msgid "Data nașterii copilului este obligatorie"
+msgstr "The child's birth date is required"
+
+msgid "Completați data."
+msgstr "Fill in the date."
+
+msgid "Dacă banca sau casa de asigurări cere modelul propriu, folosiți modelul lor."
+msgstr "If the bank or the insurance house requires its own template, use their template."
+
+msgid "Vezi și"
+msgstr "See also"
+
+msgid "[Declarația 112](declaratia-112.md)"
+msgstr "[Declaration 112](declaratia-112.md)"
+
+msgid "[Statul de plată și plata salariilor](stat-si-plata.md)"
+msgstr "[Payroll statement and salary payment](stat-si-plata.md)"
+

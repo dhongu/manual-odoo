@@ -1,0 +1,313 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Urmărire plăți facturi scadente"
+msgstr "Follow up on payments of due invoices"
+
+msgid "Aici vedeți ce facturi sunt neîncasate, trimiteți mementouri clienților și le transmiteți extrasul de cont."
+msgstr "Here you see which invoices are unpaid, send reminders to the customers and send them the account statement."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drepturi de facturare. Pentru niveluri, aveți drepturi de administrator de contabilitate."
+msgstr "You have invoicing access rights. For the levels, you have accounting administrator access rights."
+
+msgid "Pentru trimitere, clientul are adresă de e-mail și firma are un server de e-mail configurat."
+msgstr "For the sending, the customer has an email address and your company has an email server configured."
+
+msgid "Facturile sunt validate, iar plățile sunt reconciliate. Vedeți [Reconcilieri extrase standard Odoo](reconcilieri-extrase-standard-odoo.md)."
+msgstr "The invoices are validated and the payments are reconciled. See [Bank statement reconciliation, standard Odoo](reconcilieri-extrase-standard-odoo.md)."
+
+msgid "1. Vedeți restanțele"
+msgstr "1\\. See the overdue amounts"
+
+msgid "Deschideți **Facturare → Raportare → Rapoarte partener → Restanțe încasări**."
+msgstr "Open **Invoicing → Reporting → Partner Reports → Aged Receivable**."
+
+msgid "Apăsați **Parteneri** pentru a filtra un client."
+msgstr "Click **Partners** to filter by a customer."
+
+msgid "![Restanțele unui client, pe intervale de zile](images/urm_10_restante.png)"
+msgstr "![The overdue amounts of a customer, by intervals of days](images/urm_10_restante.png)"
+
+msgid "Restanțele unui client, pe intervale de zile"
+msgstr "The overdue amounts of a customer, by intervals of days"
+
+msgid "Coloana **La zi** arată sumele nescadente. Celelalte coloane arată vechimea restanței."
+msgstr "The **At Date** column shows the amounts that are not due yet. The other columns show the age of the overdue amount."
+
+msgid "2. Deschideți pozițiile clientului"
+msgstr "2\\. Open the open items of the customer"
+
+msgid "Dacă firma folosește urmărirea după sumele rămase, aveți butoanele și coloanele de mai jos. Altfel, butonul se numește **Poziții deschise**."
+msgstr "If your company uses the follow-up by remaining amounts, you have the buttons and columns below. If not, the button is named **Open Items**."
+
+msgid "Deschideți clientul din **Facturare → Clienți → Clienți**."
+msgstr "Open the customer from **Invoicing → Customers → Customers**."
+
+msgid "Apăsați **Urmărire**."
+msgstr "Click **Follow-up**."
+
+msgid "![Butoanele de sume de pe fișa clientului](images/urm_05_butoane_partener.png)"
+msgstr "![The amount buttons on the customer form](images/urm_05_butoane_partener.png)"
+
+msgid "Butoanele de sume de pe fișa clientului"
+msgstr "The amount buttons on the customer form"
+
+msgid "![Pozițiile deschise: valoare inițială, sumă stinsă și rest](images/urm_08_pozitii.png)"
+msgstr "![The open items: original amount, settled amount and remaining amount](images/urm_08_pozitii.png)"
+
+msgid "Pozițiile deschise: valoare inițială, sumă stinsă și rest"
+msgstr "The open items: original amount, settled amount and remaining amount"
+
+msgid "**Valoare inițială** este suma documentului."
+msgstr "**Original Amount** is the amount of the document."
+
+msgid "**Stins / aplicat** cuprinde plățile și notele de credit aplicate."
+msgstr "**Settled / Applied** contains the payments and the credit notes applied."
+
+msgid "**Rest** este suma neîncasată."
+msgstr "**Remaining** is the unpaid amount."
+
+msgid "Pozițiile apar în grupele **Depășit** și **Datorat** (încă nescadent)."
+msgstr "The items appear in the groups **Overdue** and **Due** (not due yet)."
+
+msgid "Pentru o factură contestată, activați **Fără memento**. Suma iese din butonul **Urmărire**, dar rămâne pe ecran."
+msgstr "For a disputed invoice, activate **No Reminder**. The amount is removed from the **Follow-up** button, but stays on the screen."
+
+msgid "3. Trimiteți situația din raport"
+msgstr "3\\. Send the open items from the report"
+
+msgid "În raportul de poziții deschise, apăsați **Trimite**."
+msgstr "In the open items report, click **Send**."
+
+msgid "Verificați **Destinatari**, **Subiect**, textul și fișierul atașat."
+msgstr "Check **Recipients**, **Subject**, the text and the attached file."
+
+msgid "Apăsați **Printează și trimite**. Pentru renunțare, apăsați **Abandonează**."
+msgstr "Click **Print & Send**. To cancel, click **Discard**."
+
+msgid "![Fereastra de trimitere a mementoului](images/urm_09_trimite.png)"
+msgstr "![The window to send the reminder](images/urm_09_trimite.png)"
+
+msgid "Fereastra de trimitere a mementoului"
+msgstr "The window to send the reminder"
+
+msgid "Pentru PDF fără trimitere, apăsați **Tipăriți**."
+msgstr "For a PDF without sending, click **Print**."
+
+msgid "4. Trimiteți memento din lista de facturi"
+msgstr "4\\. Send a reminder from the list of invoices"
+
+msgid "Deschideți **Facturare → Clienți → Facturi** și selectați facturile restante."
+msgstr "Open **Invoicing → Customers → Invoices** and select the overdue invoices."
+
+msgid "Apăsați **Trimiteți memento**."
+msgstr "Click **Send Reminder**."
+
+msgid "![Facturi restante selectate în listă](images/urm_06_lista_facturi.png)"
+msgstr "![Overdue invoices selected in the list](images/urm_06_lista_facturi.png)"
+
+msgid "Facturi restante selectate în listă"
+msgstr "Overdue invoices selected in the list"
+
+msgid "Selectați **Șablon Email** și citiți previzualizarea."
+msgstr "Select the **Email Template** and read the preview."
+
+msgid "Apăsați **Trimite**."
+msgstr "Click **Send**."
+
+msgid "![Previzualizarea mementoului](images/urm_07_memento.png)"
+msgstr "![The preview of the reminder](images/urm_07_memento.png)"
+
+msgid "Previzualizarea mementoului"
+msgstr "The preview of the reminder"
+
+msgid "Suma din mesaj este tot restul scadent al clientului, nu doar al facturilor bifate."
+msgstr "The amount in the message is the full overdue amount of the customer, not only of the selected invoices."
+
+msgid "**Atenție:** citiți tot textul înainte de trimitere. Numele firmei poate lipsi din șablonul standard. Cereți administratorului să corecteze șablonul."
+msgstr "**Warning:** read the full text before you send it. The company name can be missing from the standard template. Ask the administrator to correct the template."
+
+msgid "5. Activați mementourile automate"
+msgstr "5\\. Activate the automatic reminders"
+
+msgid "Deschideți **Facturare → Configurare → Setări**."
+msgstr "Open **Invoicing → Configuration → Settings**."
+
+msgid "Selectați **Mementouri automate pentru facturi**."
+msgstr "Select **Automatic Invoice Reminders**."
+
+msgid "Dacă opțiunea există, puteți selecta și **Reamintire înainte de scadență**."
+msgstr "If the option exists, you can also select **Reminder Before Due Date**."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Setările pentru mementouri](images/urm_01_setari.png)"
+msgstr "![The settings for the reminders](images/urm_01_setari.png)"
+
+msgid "Setările pentru mementouri"
+msgstr "The settings for the reminders"
+
+msgid "**Atenție:** după salvare, Odoo trimite zilnic mementouri clienților, fără să vă mai întrebe. Verificați întâi nivelurile și șabloanele."
+msgstr "**Warning:** after you save, Odoo sends reminders to the customers every day, without asking you again. First check the levels and the templates."
+
+msgid "6. Configurați nivelurile"
+msgstr "6\\. Configure the levels"
+
+msgid "Deschideți **Facturare → Configurare → Contabilitate → Mementouri pentru facturi**."
+msgstr "Open **Invoicing → Configuration → Accounting → Invoice Reminders**."
+
+msgid "Deschideți un nivel sau apăsați **Nou(ă)**."
+msgstr "Open a level or click **New**."
+
+msgid "![Lista nivelurilor de memento](images/urm_02_niveluri.png)"
+msgstr "![The list of reminder levels](images/urm_02_niveluri.png)"
+
+msgid "Lista nivelurilor de memento"
+msgstr "The list of reminder levels"
+
+msgid "La **Amintește**, completați numărul de zile și selectați **zile înainte** sau **zile după**."
+msgstr "In **Remind**, fill in the number of days and select **day(s) before** or **day(s) after**."
+
+msgid "În pagina **Notificare**, selectați **Email** sau **SMS** și selectați șablonul."
+msgstr "On the **Notification** tab, select **Email** or **SMS** and select the template."
+
+msgid "În pagina **Activitate**, puteți programa o sarcină pentru un coleg."
+msgstr "On the **Activity** tab, you can schedule a task for a colleague."
+
+msgid "![Formularul unui nivel](images/urm_03_nivel.png)"
+msgstr "![The form of a level](images/urm_03_nivel.png)"
+
+msgid "Formularul unui nivel"
+msgstr "The form of a level"
+
+msgid "Nivelurile la 7, 15 și 30 de zile există deja. Opțiunea **Reamintire înainte de scadență** creează un nivel cu o zi **înainte**, cu e-mail și SMS. SMS-ul se trimite contra cost."
+msgstr "The levels at 7, 15 and 30 days already exist. The **Reminder Before Due Date** option creates a level one day **before**, with email and SMS. A charge applies to each SMS."
+
+msgid "**Atenție:** Odoo începe cu cel mai mic nivel, și pentru facturile deja restante. Un client cu restanțe vechi poate primi întâi textul „înainte de scadență”."
+msgstr "**Warning:** Odoo starts with the lowest level, also for invoices that are already overdue. A customer with old overdue amounts can first receive the “before due date” text."
+
+msgid "7. Setați comportamentul pentru un client"
+msgstr "7\\. Set the behavior for a customer"
+
+msgid "Deschideți clientul, pagina **Facturare**, secțiunea **Urmăriri facturi**."
+msgstr "Open the customer, the **Invoicing** tab, the **Invoice Follow-ups** section."
+
+msgid "La **Memento-uri**, selectați **Manual** pentru a opri mementourile automate."
+msgstr "In **Reminders**, select **Manual** to stop the automatic reminders."
+
+msgid "Completați **Următorul memento** pentru a amâna trimiterea automată până la acea dată."
+msgstr "Fill in **Next Reminder** to postpone the automatic sending until that date."
+
+msgid "Selectați **Responsabil** pentru activități."
+msgstr "Select the **Responsible** for the activities."
+
+msgid "![Secțiunea de urmărire de pe client](images/urm_04_partener.png)"
+msgstr "![The follow-up section on the customer](images/urm_04_partener.png)"
+
+msgid "Secțiunea de urmărire de pe client"
+msgstr "The follow-up section on the customer"
+
+msgid "Secțiunea apare doar cu mementourile automate activate."
+msgstr "The section appears only when the automatic reminders are activated."
+
+msgid "8. Trimiteți extrasul de client"
+msgstr "8\\. Send the customer statement"
+
+msgid "Extrasul arată mișcările dintr-o perioadă, nu doar facturile neîncasate."
+msgstr "The statement shows the movements in a period, not only the unpaid invoices."
+
+msgid "În **Facturare → Clienți → Clienți**, selectați clientul în listă."
+msgstr "In **Invoicing → Customers → Customers**, select the customer in the list."
+
+msgid "Apăsați **Acțiuni → Deschideți extrasele de client**."
+msgstr "Click **Actions → Open Customer Statements**."
+
+msgid "Apăsați perioada din bara de sus și selectați luna, trimestrul sau anul."
+msgstr "Click the period in the top bar and select the month, the quarter or the year."
+
+msgid "**Atenție:** perioada propusă este luna trecută."
+msgstr "**Warning:** the proposed period is the last month."
+
+msgid "Extrasul trimis nu înlocuiește confirmarea soldului. Pentru inventariere, cereți clientului un răspuns scris."
+msgstr "The statement that you send does not replace the balance confirmation. For the inventory, ask the customer for a written reply."
+
+msgid "![Extrasul de client pe un an](images/urm_11_extras.png)"
+msgstr "![The customer statement for one year](images/urm_11_extras.png)"
+
+msgid "Extrasul de client pe un an"
+msgstr "The customer statement for one year"
+
+msgid "Apăsați **Trimite**, verificați fereastra, apoi **Printează și trimite**."
+msgstr "Click **Send**, check the window, then click **Print & Send**."
+
+msgid "![Fereastra de trimitere a extrasului](images/urm_12_trimite_extras.png)"
+msgstr "![The window to send the statement](images/urm_12_trimite_extras.png)"
+
+msgid "Fereastra de trimitere a extrasului"
+msgstr "The window to send the statement"
+
+msgid "Rezultat"
+msgstr "Result"
+
+msgid "Știți ce sume sunt restante. Clientul primește mementoul sau extrasul, cu documentul atașat."
+msgstr "You know which amounts are overdue. The customer receives the reminder or the statement, with the document attached."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul **Urmărire** arată mai mult decât restanța"
+msgstr "The **Follow-up** button shows more than the overdue amount"
+
+msgid "Suma include și facturile nescadente."
+msgstr "The amount also includes the invoices that are not due yet."
+
+msgid "Clientul nu are e-mail"
+msgstr "The customer does not have an email address"
+
+msgid "Completați adresa pe client, apoi reluați trimiterea."
+msgstr "Fill in the address on the customer, then send again."
+
+msgid "Vreți doar clienții cu facturi scadente"
+msgstr "You want only the customers with overdue invoices"
+
+msgid "În lista de clienți, folosiți filtrul **Facturi scadente**."
+msgstr "In the list of customers, use the **Overdue Invoices** filter."
+
+msgid "Vreți să trimiteți acum mementourile automate"
+msgstr "You want to send the automatic reminders now"
+
+msgid "Selectați clienții, apoi **Acțiuni → Procesează mementourile automate**. Trimiterea pornește imediat."
+msgstr "Select the customers, then **Actions → Process Automatic Reminders**. The sending starts immediately."
+
+msgid "Extrasul arată prea puține rânduri"
+msgstr "The statement shows too few rows"
+
+msgid "Selectați o perioadă mai lungă."
+msgstr "Select a longer period."
+
+msgid "**Proces:** CB009"
+msgstr "**Process:** CB009"
+

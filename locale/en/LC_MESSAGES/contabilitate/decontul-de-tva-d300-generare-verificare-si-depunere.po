@@ -1,0 +1,277 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Decontul de TVA (D300) – generare, verificare și depunere"
+msgstr "The VAT return (D300) – generation, checking and submission"
+
+msgid "Decontul de TVA (formularul 300) se depune pentru fiecare lună sau trimestru, după perioada de TVA a firmei. Odoo calculează rândurile din taxele de pe facturi și note."
+msgstr "The VAT return (form 300) is submitted for each month or quarter, according to the VAT period of the company. Odoo calculates the rows from the taxes on invoices and entries."
+
+msgid "Termenul este 25 inclusiv a lunii următoare perioadei. **Excepție:** decontul pe noiembrie se depune până la 21 decembrie. Dacă 21 decembrie este zi nelucrătoare, termenul este ultima zi lucrătoare dinainte."
+msgstr "The deadline is the 25th of the month after the period, inclusive. **Exception:** the return for November is submitted by December 21. If December 21 is a non-working day, the deadline is the last working day before it."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Confirmați toate facturile și notele cu TVA ale perioadei."
+msgstr "Confirm all the invoices and entries with VAT of the period."
+
+msgid "Verificați jurnalele de TVA."
+msgstr "Check the VAT journals."
+
+msgid "În **Setări → Contabilitate → Declarații ANAF România**, completați **Cod CAEN** și **Întocmit de**. Dacă semnează altă persoană, completați și **Reprezentant legal**."
+msgstr "In **Settings → Accounting → Romanian ANAF Declarations**, fill in **CAEN Code** and **Person responsible for declarations**. If another person signs, also fill in **Legal Representative**."
+
+msgid "Pe companie completați CUI-ul, județul și adresa."
+msgstr "On the company, fill in the CUI (tax identification number), the county and the address."
+
+msgid "1. Deschideți raportul"
+msgstr "1\\. Open the report"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Declarație 300**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → D300 Declaration**."
+
+msgid "Apăsați butonul cu data ① și selectați perioada."
+msgstr "Click the date button ① and select the period."
+
+msgid "Verificați totalurile ② și ③."
+msgstr "Check the totals ② and ③."
+
+msgid "![Declarația 300 pe noiembrie 2026, cu totalurile de TVA colectată și dedusă](images/d300_01_raport.png)"
+msgstr "![Declaration 300 for November 2026, with the totals of output VAT and deducted VAT](images/d300_01_raport.png)"
+
+msgid "Declarația 300 pe noiembrie 2026, cu totalurile de TVA colectată și dedusă"
+msgstr "Declaration 300 for November 2026, with the totals of output VAT and deducted VAT"
+
+msgid "Raportul are coloanele **Bază** și **TVA**. TVA de plată este diferența dintre rd. 19 și rd. 35. În exemplu: 3.433,00 − 2.168,00 = 1.265,00 lei. Aceasta este taxa perioadei. Soldul final cuprinde și soldurile din decontul precedent: rd. 38 (TVA de plată neachitată) și rd. 41 (sumă negativă nerambursată). Verificați-le în fișierul generat."
+msgstr "The report has the **Base** and **VAT** columns. The VAT to pay is the difference between row 19 and row 35. In the example: 3,433.00 − 2,168.00 = 1,265.00 lei. This is the tax for the period. The final balance also includes the balances from the previous return: row 38 (unpaid VAT to pay) and row 41 (negative amount not refunded). Check them in the generated file."
+
+msgid "2. Verificați taxa colectată"
+msgstr "2\\. Check the output VAT"
+
+msgid "Apăsați pe grupele din secțiunea I, ca să vedeți rândurile."
+msgstr "Click the groups in section I to see the rows."
+
+msgid "Verificați rândurile pe cote, de exemplu rd. 9 ① și rd. 10 ②."
+msgstr "Check the rows by rate, for example row 9 ① and row 10 ②."
+
+msgid "![Secțiunea TVA colectată, cu rândurile 9 și 10 încadrate](images/d300_02_colectata.png)"
+msgstr "![The output VAT section, with rows 9 and 10 highlighted](images/d300_02_colectata.png)"
+
+msgid "Secțiunea TVA colectată, cu rândurile 9 și 10 încadrate"
+msgstr "The output VAT section, with rows 9 and 10 highlighted"
+
+msgid "Livrările intracomunitare sunt la rd. 1, serviciile intracomunitare la rd. 3 și 3.1. Vânzările cu taxare inversă sunt la rd. 13."
+msgstr "The intra-Community supplies of goods are on row 1, and the intra-Community services are on rows 3 and 3.1. The sales with reverse charge are on row 13."
+
+msgid "3. Verificați taxa deductibilă"
+msgstr "3\\. Check the deductible VAT"
+
+msgid "Deschideți grupele din secțiunea II."
+msgstr "Open the groups in section II."
+
+msgid "Verificați rândurile achizițiilor, de exemplu rd. 25 ①, apoi rd. 35 ②."
+msgstr "Check the rows for acquisitions, for example row 25 ①, then row 35 ②."
+
+msgid "![Secțiunea TVA deductibilă, cu rândurile 25 și 35 încadrate](images/d300_03_deductibila.png)"
+msgstr "![The deductible VAT section, with rows 25 and 35 highlighted](images/d300_03_deductibila.png)"
+
+msgid "Secțiunea TVA deductibilă, cu rândurile 25 și 35 încadrate"
+msgstr "The deductible VAT section, with rows 25 and 35 highlighted"
+
+msgid "La achizițiile cu taxare inversă, aceeași sumă apare la colectată și la deductibilă: rd. 5 și 20, rd. 7 și 22, rd. 12 și 26."
+msgstr "For acquisitions with reverse charge, the same amount appears in output VAT and in deductible VAT: rows 5 and 20, rows 7 and 22, rows 12 and 26."
+
+msgid "Comparați cu jurnalele de TVA. Dacă un rând diferă, verificați documentul înainte de export."
+msgstr "Compare with the VAT journals. If a row is different, check the document before the export."
+
+msgid "4. Generați fișierul ANAF"
+msgstr "4\\. Generate the ANAF file"
+
+msgid "Pentru fișierul de validare, apăsați **D300 file XML (Soft J)** ①."
+msgstr "For the validation file, click **D300 file XML (Soft J)** ①."
+
+msgid "Pentru formularul PDF ANAF, apăsați **D300 file XDP (Soft A)** ②."
+msgstr "For the ANAF PDF form, click **D300 file XDP (Soft A)** ②."
+
+msgid "![Butoanele de export XML și XDP](images/d300_04_export.png)"
+msgstr "![The XML and XDP export buttons](images/d300_04_export.png)"
+
+msgid "Butoanele de export XML și XDP"
+msgstr "The XML and XDP export buttons"
+
+msgid "Validați fișierul în programul ANAF DUKIntegrator. Corectați erorile în Odoo și generați din nou."
+msgstr "Validate the file in the ANAF program DUKIntegrator. Correct the errors in Odoo and generate the file again."
+
+msgid "Semnați și depuneți declarația în portalul ANAF. Odoo nu o trimite singur."
+msgstr "Sign the declaration and submit it on the ANAF portal. Odoo does not send it automatically."
+
+msgid "5. Deschideți declarația perioadei"
+msgstr "5\\. Open the return of the period"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Închidere → Declarații fiscale**."
+msgstr "Open **Accounting → Accounting → Closing → Tax Returns**."
+
+msgid "Pe cardul **D300** al lunii, apăsați **Revizuire** ①."
+msgstr "On the **D300** card of the month, click **Review** ①."
+
+msgid "![Cardurile declarațiilor lunii noiembrie 2026](images/d300_05_declaratii.png)"
+msgstr "![The cards of the returns for November 2026](images/d300_05_declaratii.png)"
+
+msgid "Cardurile declarațiilor lunii noiembrie 2026"
+msgstr "The cards of the returns for November 2026"
+
+msgid "**Atenție:** Odoo afișează termenul 25 decembrie. Pentru noiembrie respectați 21 decembrie."
+msgstr "**Warning:** Odoo shows December 25 as the deadline. For November, comply with December 21."
+
+msgid "6. Parcurgeți verificările"
+msgstr "6\\. Go through the checks"
+
+msgid "La **Atașează D300 (XML semnat)** ①, apăsați **Încarcă fișier** și atașați fișierul depus."
+msgstr "In **Attach D300 (Signed XML)** ①, click **Upload File** and attach the submitted file."
+
+msgid "Verificați **Facturi și bonuri fără taxe** ②. Documentele fără taxă nu intră în decont. Pentru operațiuni scutite, neimpozabile sau cu furnizori neplătitori, folosiți taxa 0% potrivită."
+msgstr "Check **Invoices and Receipts without Taxes** ②. Documents without a tax are not included in the VAT return. For operations that are exempt, non-taxable or with vendors that do not pay VAT, use the appropriate 0% tax."
+
+msgid "Din **Generează D300 (TVA)** ③ deschideți raportul perioadei."
+msgstr "From **Generate D300 (VAT)** ③, open the report of the period."
+
+msgid "![Verificările declarației D300](images/d300_06_verificari.png)"
+msgstr "![The checks of the D300 return](images/d300_06_verificari.png)"
+
+msgid "Verificările declarației D300"
+msgstr "The checks of the D300 return"
+
+msgid "Cardul **Opțiuni decont D300** servește pentru cererea de rambursare. Completați-l înainte de generare."
+msgstr "The **D300 Return Options** card is for the refund request. Fill it in before you generate the file."
+
+msgid "7. Închideți TVA"
+msgstr "7\\. Close the VAT"
+
+msgid "**Atenție:** **Validează** postează direct nota de închidere a TVA și blochează perioada pentru taxe. Apăsați numai după ce ați verificat rândurile."
+msgstr "**Warning:** **Validate** directly posts the VAT closing entry and locks the period for taxes. Click it only after you check the rows."
+
+msgid "Apăsați **Validează**. Odoo afișează suma de plată ①."
+msgstr "Click **Validate**. Odoo shows the amount to pay ①."
+
+msgid "![Declarația D300 validată, cu suma de 1.265,00 lei și butonul Depune](images/d300_07_dupa_validare.png)"
+msgstr "![The validated D300 return, with the amount of 1,265.00 lei and the Submit button](images/d300_07_dupa_validare.png)"
+
+msgid "Declarația D300 validată, cu suma de 1.265,00 lei și butonul Depune"
+msgstr "The validated D300 return, with the amount of 1,265.00 lei and the Submit button"
+
+msgid "Nota din exemplu este în jurnalul **Declarații fiscale**, cu data 30.11.2026:"
+msgstr "The entry in the example is in the **Tax Returns** journal, dated 11/30/2026:"
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "442700 TVA colectată"
+msgstr "442700 Output VAT"
+
+msgid "3.433,00"
+msgstr "3,433.00"
+
+msgid "442600 TVA deductibilă"
+msgstr "442600 Deductible VAT"
+
+msgid "2.168,00"
+msgstr "2,168.00"
+
+msgid "442310 TVA de plată (analitic al contului 4423)"
+msgstr "442310 VAT payable (sub-account of 4423)"
+
+msgid "1.265,00"
+msgstr "1,265.00"
+
+msgid "Apăsați **Depune** ② numai după depunerea la ANAF."
+msgstr "Click **Submit** ② only after the submission to ANAF."
+
+msgid "Dacă ați greșit și decontul **nu este depus la ANAF**, apăsați meniul **⋮** și **Resetare**. Odoo șterge nota de închidere și mută blocarea la sfârșitul lunii anterioare. După depunere, nu resetați fără acordul contabilului."
+msgstr "If you made a mistake and the return **is not submitted to ANAF**, click the **⋮** menu and **Reset**. Odoo deletes the closing entry and moves the lock to the end of the previous month. After submission, do not reset without the agreement of the accountant."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Factură de furnizor primită la timp, dar omisă dintr-un decont depus."
+msgstr "A vendor bill received on time, but omitted from a submitted return."
+
+msgid "Folosiți **21% REG D** sau **11% REG D** (rd. 33)."
+msgstr "Use **21% REG D** or **11% REG D** (row 33)."
+
+msgid "Factură de furnizor primită după perioada ei."
+msgstr "A vendor bill received after its period."
+
+msgid "TVA se deduce în perioada primirii sau într-un decont ulterior. Stabiliți cu contabilul rândul: rd. 33 (taxele **REG D**) sau rd. 24 / 25 (taxa normală)."
+msgstr "The VAT is deducted in the period when the bill is received or in a later return. Decide on the row with the accountant: row 33 (the **REG D** taxes) or row 24 / 25 (the normal tax)."
+
+msgid "Factură emisă omisă dintr-o perioadă declarată."
+msgstr "An issued invoice omitted from a declared period."
+
+msgid "Folosiți **21% REG C** sau **11% REG C** (rd. 16). Un storno curent la aceste cote rămâne la rd. 9 sau 10."
+msgstr "Use **21% REG C** or **11% REG C** (row 16). A current reversal at these rates stays on row 9 or 10."
+
+msgid "Cheltuială cu vehicul, deductibilă 50%."
+msgstr "A vehicle expense, 50% deductible."
+
+msgid "Folosiți taxa **21% ND 50%**. TVA integrală apare la rd. 24, iar partea dedusă la rd. 31. La cumpărarea vehiculului, stabiliți înregistrarea cu contabilul."
+msgstr "Use the **21% ND 50%** tax. The full VAT appears on row 24, and the deducted part on row 31. For the purchase of the vehicle, decide on the recording with the accountant."
+
+msgid "Cheltuială fără drept de deducere."
+msgstr "An expense without the right of deduction."
+
+msgid "Folosiți **21% ND 100%** sau **11% ND 100%**."
+msgstr "Use **21% ND 100%** or **11% ND 100%**."
+
+msgid "TVA la încasare."
+msgstr "Cash basis VAT."
+
+msgid "TVA intră în decont la încasare sau la plată. Rândurile A, A1, B și B1 arată TVA rămasă neexigibilă sau nededusă și se completează în fișierul ANAF. B și B1 cuprind și facturile primite de la furnizori cu TVA la încasare."
+msgstr "The VAT is included in the return on collection or on payment. Rows A, A1, B and B1 show the VAT that is still not chargeable or not deducted, and they are completed in the ANAF file. B and B1 also include the bills received from vendors that apply cash basis VAT."
+
+msgid "Sold negativ de TVA."
+msgstr "Negative VAT balance."
+
+msgid "Soldul se reportează în decontul următor. Rambursarea se poate cere numai peste 5.000 lei, din **Opțiuni decont D300**, înainte de generare."
+msgstr "The balance is carried forward to the next return. A refund can be requested only over 5,000 lei, from **D300 Return Options**, before you generate the file."
+
+msgid "Perioada este blocată și trebuie corectat un document."
+msgstr "The period is locked and a document must be corrected."
+
+msgid "Stabiliți corecția cu contabilul. Pentru un decont depus nu se face decont rectificativ. Corecția intră în decontul unei perioade următoare, la rândurile de regularizări."
+msgstr "Decide on the correction with the accountant. There is no corrective return for a submitted VAT return. The correction is included in the return of a following period, on the adjustment rows."
+
+msgid "Dacă exportul se oprește din cauza codului CAEN, completați un cod real de 4 cifre."
+msgstr "If the export stops because of the CAEN code, enter a real 4-digit code."
+
+msgid "Mai departe: [D390 — Declarație recapitulativă UE](d390-declaratie-recapitulativa-ue.md)."
+msgstr "Next: [D390 — EU recapitulative statement](d390-declaratie-recapitulativa-ue.md)."
+
+msgid "**Procese:** CB014, CB044"
+msgstr "**Processes:** CB014, CB044"
+

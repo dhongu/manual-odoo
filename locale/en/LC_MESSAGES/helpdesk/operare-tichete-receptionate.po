@@ -1,0 +1,205 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Operare tichete recepționate"
+msgstr "Handle received tickets"
+
+msgid "Acest articol arată cum preluați un tichet, îl rezolvați și, dacă este cazul, îl trimiteți la teren sau la vânzări."
+msgstr "This article shows how you take over a ticket, solve it and, if needed, send it to the field or to sales."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drepturi de utilizator în **Serviciu de asistenta tehnica**."
+msgstr "You have user rights in **Helpdesk**."
+
+msgid "Butonul **Plan de intervenție** apare numai cu opțiunea **Munca de teren** activată pe echipă și cu drepturi de planificare."
+msgstr "The **Plan Intervention** button appears only with the **Field Service** option enabled on the team and with planning rights."
+
+msgid "Transformarea în oportunitate apare numai dacă aveți instalată legătura cu **CRM**."
+msgstr "Conversion to an opportunity appears only if you have the connection with **CRM** installed."
+
+msgid "1. Găsiți tichetele neatribuite"
+msgstr "1\\. Find the unassigned tickets"
+
+msgid "Deschideți **Serviciu de asistenta tehnica → Tichete → Toate tichetele**."
+msgstr "Open **Helpdesk → Tickets → All Tickets**."
+
+msgid "Căutați rândurile cu **Atribuit lui** gol."
+msgstr "Look for the rows with an empty **Assigned to**."
+
+msgid "Deschideți tichetul."
+msgstr "Open the ticket."
+
+msgid "Implicit, filtrul **Afișare** ascunde tichetele din etapele pliate, de exemplu cele închise."
+msgstr "By default, the **Open** filter hides the tickets in the folded stages, for example the closed ones."
+
+msgid "![Lista de tichete cu un tichet neatribuit](images/opt_01_neatribuit.png)"
+msgstr "![List of tickets with one unassigned ticket](images/opt_01_neatribuit.png)"
+
+msgid "Lista de tichete cu un tichet neatribuit"
+msgstr "List of tickets with one unassigned ticket"
+
+msgid "2. Preluați tichetul"
+msgstr "2\\. Take over the ticket"
+
+msgid "La **Atribuit lui**, alegeți persoana."
+msgstr "In **Assigned to**, select the person."
+
+msgid "Ajustați **Prioritate** și **Etichete**, dacă este cazul."
+msgstr "Adjust **Priority** and **Tags**, if needed."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "![Persoana atribuită, prioritatea și etichetele](images/opt_02_atribuire.png)"
+msgstr "![Assignee, priority and tags](images/opt_02_atribuire.png)"
+
+msgid "Persoana atribuită, prioritatea și etichetele"
+msgstr "Assignee, priority and tags"
+
+msgid "3. Actualizați etapa și comunicați"
+msgstr "3\\. Update the stage and communicate"
+
+msgid "Apăsați etapa dorită în bara de etape."
+msgstr "Click the stage that you want in the stage bar."
+
+msgid "Pentru client, apăsați **Trimiteți un mesaj**. Mesajul pleacă prin e-mail."
+msgstr "For the customer, click **Send message**. The message is sent by email."
+
+msgid "Pentru colegi, apăsați **Scrie notă**. Clientul nu vede nota."
+msgstr "For colleagues, click **Log note**. The customer does not see the note."
+
+msgid "![Bara de etape și butoanele de mesaj și notă](images/opt_03_etapa_mesaj.png)"
+msgstr "![Stage bar and the message and note buttons](images/opt_03_etapa_mesaj.png)"
+
+msgid "Bara de etape și butoanele de mesaj și notă"
+msgstr "Stage bar and the message and note buttons"
+
+msgid "**Atenție:** unele etape trimit un e-mail automat la mutare."
+msgstr "**Warning:** some stages send an email automatically when you move the ticket."
+
+msgid "4. Planificați o intervenție"
+msgstr "4\\. Plan an intervention"
+
+msgid "Pe tichet, apăsați **Plan de intervenție**. Se deschide planificarea."
+msgstr "On the ticket, click **Plan Intervention**. The planning opens."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Butonul Plan de intervenție](images/opt_04_plan_interventie.png)"
+msgstr "![Plan Intervention button](images/opt_04_plan_interventie.png)"
+
+msgid "Butonul Plan de intervenție"
+msgstr "Plan Intervention button"
+
+msgid "La **Resurse**, alegeți tehnicianul."
+msgstr "In **Resources**, select the technician."
+
+msgid "La **Dată**, stabiliți intervalul."
+msgstr "In **Date**, set the time slot."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "**Atenție:** **Publică** anunță tehnicianul despre intervenție. Folosiți-l când programarea este sigură."
+msgstr "**Warning:** **Publish** informs the technician about the intervention. Use it when the schedule is certain."
+
+msgid "![Fereastra Adaugă schimb pentru intervenție](images/opt_05_schimb.png)"
+msgstr "![Add Shift window for the intervention](images/opt_05_schimb.png)"
+
+msgid "Fereastra Adaugă schimb pentru intervenție"
+msgstr "Add Shift window for the intervention"
+
+msgid "Pe tichet apare butonul **Ture**. El deschide intervențiile planificate și arată câte sunt efectuate."
+msgstr "The **Shifts** button appears on the ticket. It opens the planned interventions and shows how many are done."
+
+msgid "![Butonul Ture de pe tichet](images/opt_06_buton_ture.png)"
+msgstr "![Shifts button on the ticket](images/opt_06_buton_ture.png)"
+
+msgid "Butonul Ture de pe tichet"
+msgstr "Shifts button on the ticket"
+
+msgid "5. Transformați tichetul în oportunitate"
+msgstr "5\\. Turn the ticket into an opportunity"
+
+msgid "Dacă cererea ține de vânzări, trimiteți-o la CRM."
+msgstr "If the request is about sales, send it to CRM."
+
+msgid "Pe tichet, apăsați pictograma ⋮ și alegeți **Transformă în oportunitate/pistă**."
+msgstr "On the ticket, click the ⋮ icon and select **Convert to Opportunity/Lead**."
+
+msgid "![Meniul de acțiuni al tichetului](images/opt_07_actiuni.png)"
+msgstr "![Actions menu of the ticket](images/opt_07_actiuni.png)"
+
+msgid "Meniul de acțiuni al tichetului"
+msgstr "Actions menu of the ticket"
+
+msgid "Alegeți cum legați clientul."
+msgstr "Select how to link the customer."
+
+msgid "Completați **Echipa de vânzări** și **Agent de vânzări**."
+msgstr "Fill in **Sales Team** and **Salesperson**."
+
+msgid "Apăsați **Transformă în oportunitate**."
+msgstr "Click **Convert to Opportunity**."
+
+msgid "![Fereastra de transformare în oportunitate](images/opt_08_transformare.png)"
+msgstr "![Window for conversion to opportunity](images/opt_08_transformare.png)"
+
+msgid "Fereastra de transformare în oportunitate"
+msgstr "Window for conversion to opportunity"
+
+msgid "Odoo creează oportunitatea și mută acolo conversația și atașamentele. Tichetul se arhivează."
+msgstr "Odoo creates the opportunity and moves the conversation and the attachments there. The ticket is archived."
+
+msgid "![Oportunitatea creată din tichet](images/opt_09_oportunitate.png)"
+msgstr "![Opportunity created from the ticket](images/opt_09_oportunitate.png)"
+
+msgid "Oportunitatea creată din tichet"
+msgstr "Opportunity created from the ticket"
+
+msgid "Dacă firma folosește piste în CRM, Odoo creează o pistă în locul oportunității."
+msgstr "If the company uses leads in CRM, Odoo creates a lead instead of an opportunity."
+
+msgid "6. Urmăriți imaginea de ansamblu"
+msgstr "6\\. Follow the overview"
+
+msgid "Deschideți **Imagine de ansamblu**."
+msgstr "Open **Overview**."
+
+msgid "În **Tichetele mele** vedeți tichetele deschise, pe cele cu prioritate și pe cele eșuate."
+msgstr "In **My Tickets** you see the open tickets, those with priority and the failed ones."
+
+msgid "Pe cardul echipei vedeți **Deschis**, **Neatribuit**, **Urgent** și **Eșuat**."
+msgstr "On the card of the team you see **Open**, **Unassigned**, **Urgent** and **Failed**."
+
+msgid "„Eșuat” înseamnă că termenul SLA nu a fost respectat."
+msgstr "\"Failed\" means that the SLA deadline was not met."
+
+msgid "![Imaginea de ansamblu a echipelor](images/opt_10_imagine_ansamblu.png)"
+msgstr "![Overview of the teams](images/opt_10_imagine_ansamblu.png)"
+
+msgid "Imaginea de ansamblu a echipelor"
+msgstr "Overview of the teams"
+
+msgid "Lista tichetelor dumneavoastră este în **Tichete → Tichetele mele**. Pentru a vedea și tichetele închise, ștergeți filtrul **Afișare**."
+msgstr "Your list of tickets is in **Tickets → My Tickets**. To also see the closed tickets, remove the **Open** filter."
+
+msgid "**Proces:** HP005"
+msgstr "**Process:** HP005"
+

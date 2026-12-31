@@ -1,0 +1,128 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurare produse"
+msgstr "Product setup"
+
+msgid "Un produs de abonament se facturează repetat, după un plan recurent. Îl puteți crea din **Abonamente**."
+msgstr "A subscription product is invoiced repeatedly, according to a recurring plan. You can create it from **Subscriptions**."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Planurile recurente există (vedeți [Configurare plan recurent](configurare-plan-recurent.md))."
+msgstr "The recurring plans exist (see [Recurring plan setup](configurare-plan-recurent.md))."
+
+msgid "Aveți dreptul de a crea produse."
+msgstr "You have the access right to create products."
+
+msgid "1. Creați produsul"
+msgstr "1\\. Create the product"
+
+msgid "Deschideți **Abonamente → Produse → Produse**."
+msgstr "Open **Subscriptions → Products → Products**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Meniul Produse și butonul Nou(ă)](images/apr_01_meniu.png)"
+msgstr "![The Products menu and the New button](images/apr_01_meniu.png)"
+
+msgid "Meniul Produse și butonul Nou(ă)"
+msgstr "The Products menu and the New button"
+
+msgid "Scrieți numele produsului."
+msgstr "Enter the product name."
+
+msgid "Verificați că bifa **Abonamente** este activă."
+msgstr "Check that the **Subscriptions** checkbox is selected."
+
+msgid "![Numele produsului și bifa Abonamente](images/apr_02_nume.png)"
+msgstr "![The product name and the Subscriptions checkbox](images/apr_02_nume.png)"
+
+msgid "Numele produsului și bifa Abonamente"
+msgstr "The product name and the Subscriptions checkbox"
+
+msgid "2. Completați informațiile generale"
+msgstr "2\\. Fill in the general information"
+
+msgid "La **Tip produs**, alegeți **Service**, **Bunuri** sau **Combo**."
+msgstr "At **Product Type**, select **Service**, **Goods** or **Combo**."
+
+msgid "La **Politica de facturare**, alegeți când se facturează."
+msgstr "At **Invoicing Policy**, select when to invoice."
+
+msgid "Completați **Preț vânzare**."
+msgstr "Fill in the **Sales Price**."
+
+#, python-format
+msgid "Verificați **Taxe pe vânzări**. Odoo propune taxa pentru bunuri, **21% G**. Pentru servicii cu cota standard, alegeți **21% S**."
+msgstr "Check **Sales Taxes**. Odoo proposes the tax for goods, **21% G**. For services at the standard rate, select **21% S**."
+
+msgid "![Tipul, politica de facturare, prețul și taxa](images/apr_03_informatii.png)"
+msgstr "![The type, invoicing policy, price and tax](images/apr_03_informatii.png)"
+
+msgid "Tipul, politica de facturare, prețul și taxa"
+msgstr "The type, invoicing policy, price and tax"
+
+msgid "Politica **Preplătit/Preț fix** facturează la începutul perioadei. Celelalte politici depind de livrare, de pontaje sau de jaloane de proiect."
+msgstr "The **Prepaid/Fixed Price** policy invoices at the start of the period. The other policies depend on delivery, timesheets or project milestones."
+
+msgid "În pagina **Contabilitate** a produsului verificați contul de venituri. Fără un cont ales, Odoo folosește 707, contul pentru mărfuri. Pentru servicii, alegeți 704. Pentru chirii și redevențe, contul este 706. Confirmați contul cu contabilul."
+msgstr "On the **Accounting** tab of the product, check the income account. Without a selected account, Odoo uses 707, the account for merchandise. For services, select 704. For rents and royalties, the account is 706. Confirm the account with the accountant."
+
+msgid "3. Setați opțiunile de abonament"
+msgstr "3\\. Set the subscription options"
+
+msgid "În pagina **Vânzări**, secțiunea **Abonamente**:"
+msgstr "On the **Sales** tab, **Subscriptions** section:"
+
+msgid "**Aceptă vânzare unică**: produsul se poate vinde și o singură dată."
+msgstr "**Accept One-Time**: the product can also be sold only once."
+
+msgid "**Preț proporțional**: Odoo calculează prețul proporțional pentru perioadele incomplete. Pentru sume deja facturate, Odoo nu face singur o notă de credit."
+msgstr "**Prorated Price**: Odoo calculates a prorated price for incomplete periods. For amounts already invoiced, Odoo does not create a credit note on its own."
+
+msgid "![Opțiunile de abonament din pagina Vânzări](images/apr_04_vanzari.png)"
+msgstr "![The subscription options on the Sales tab](images/apr_04_vanzari.png)"
+
+msgid "Opțiunile de abonament din pagina Vânzări"
+msgstr "The subscription options on the Sales tab"
+
+msgid "4. Introduceți prețurile pe planuri"
+msgstr "4\\. Enter the prices per plan"
+
+msgid "În pagina **Prețuri**, apăsați **Adăugare preț**."
+msgstr "On the **Pricing** tab, click **Add a price**."
+
+msgid "Alegeți **Plan** și completați **Preț unitar**."
+msgstr "Select the **Plan** and fill in the **Unit Price**."
+
+msgid "Opțional, alegeți o **Listă de prețuri**."
+msgstr "Optionally, select a **Pricelist**."
+
+msgid "Repetați pentru fiecare plan și salvați."
+msgstr "Repeat for each plan and save."
+
+msgid "![Prețurile lunar și anual ale produsului](images/apr_05_preturi_recurente.png)"
+msgstr "![The monthly and yearly prices of the product](images/apr_05_preturi_recurente.png)"
+
+msgid "Prețurile lunar și anual ale produsului"
+msgstr "The monthly and yearly prices of the product"
+
+msgid "**Proces:** AB002"
+msgstr "**Process:** AB002"
+

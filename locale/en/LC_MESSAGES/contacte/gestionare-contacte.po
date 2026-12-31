@@ -1,0 +1,178 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Gestionare contacte"
+msgstr "Manage contacts"
+
+msgid "În Odoo, un contact poate fi client, furnizor, angajat sau o adresă a unei firme. Acest articol arată cum creați un contact și cum îi adăugați adrese și persoane."
+msgstr "In Odoo, a contact can be a customer, a vendor, an employee, or an address of a company. This article shows how to create a contact and how to add addresses and people to it."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de aplicația **Contacte** și de dreptul de a crea contacte."
+msgstr "You need the **Contacts** app and the access right to create contacts."
+
+msgid "Verificați mai întâi în listă dacă firma există deja, ca să nu o creați de două ori."
+msgstr "First check in the list whether the company already exists, so that you do not create it twice."
+
+msgid "1. Creați contactul"
+msgstr "1\\. Create the contact"
+
+msgid "Deschideți **Contacte → Contacte** și apăsați **Nou(ă)**."
+msgstr "Open **Contacts → Contacts** and click **New**."
+
+msgid "Completați **Nume (companie sau persoană)**. Numele este obligatoriu."
+msgstr "Fill in **Name (company or person)**. The name is required."
+
+msgid "Completați **Email** și **Telefon**."
+msgstr "Fill in **Email** and **Phone**."
+
+msgid "Dacă este nevoie, completați **Funcție**, **Pagină web** și **Etichete**."
+msgstr "If needed, fill in **Job Position**, **Website**, and **Tags**."
+
+msgid "![Formular de contact nou, cu câmpurile pentru nume, adresă, cod fiscal și paginile din partea de jos](images/con_contact_nou.png)"
+msgstr "![A new contact form, with the fields for name, address, tax ID, and the tabs at the bottom](images/con_contact_nou.png)"
+
+msgid "Formular de contact nou, cu câmpurile pentru nume, adresă, cod fiscal și paginile din partea de jos"
+msgstr "A new contact form, with the fields for name, address, tax ID, and the tabs at the bottom"
+
+msgid "Firmă sau persoană"
+msgstr "Company or person"
+
+msgid "Formularul nu are un comutator între firmă și persoană. Odoo consideră firmă un contact care are cod fiscal în **TVA** și nu are **Angajator (companie)**. Restul contactelor sunt persoane."
+msgstr "The form has no switch between company and person. Odoo treats as a company a contact that has a tax ID in **VAT** and has no **Company Employer**. All other contacts are people."
+
+msgid "**Atenție:** o firmă fără cod fiscal apare la filtrul **Persoane**, nu la **Companii**. Completați codul fiscal la toate firmele."
+msgstr "**Warning:** a company without a tax ID appears under the **Persons** filter, not under **Companies**. Fill in the tax ID for all companies."
+
+msgid "Pentru o persoană angajată a unei firme, selectați firma în câmpul **Angajator (companie)**."
+msgstr "For a person employed by a company, select the company in the **Company Employer** field."
+
+msgid "2. Completați codul fiscal și adresa"
+msgstr "2\\. Fill in the tax ID and the address"
+
+msgid "În **TVA**, introduceți codul fiscal. La o firmă plătitoare de TVA, scrieți codul cu prefixul **RO**. La o firmă neplătitoare, scrieți doar cifrele."
+msgstr "In **VAT**, enter the tax ID. For a company registered for VAT, type the number with the **RO** prefix. For a company not registered for VAT, type only the digits."
+
+msgid "În **NRC**, introduceți numărul de la registrul comerțului."
+msgstr "In **NRC**, enter the trade register number."
+
+msgid "Completați strada, **Localitate**, **Județ**, **Cod poștal** și **Țară**."
+msgstr "Fill in the street, **City**, **State**, **ZIP**, and **Country**."
+
+msgid "Pentru e-Factura, adresa are nevoie de stradă, localitate și județ. La București, localitatea este sectorul, de exemplu **Sector 3**."
+msgstr "For e-Factura (Romanian e-invoicing), the address needs a street, city, and state. In Bucharest, the city is the sector, for example **Sector 3**."
+
+msgid "![Fișa unei firme cu adresă, etichete și două contacte asociate](images/con_fisa_firma.png)"
+msgstr "![The form of a company with address, tags, and two related contacts](images/con_fisa_firma.png)"
+
+msgid "Fișa unei firme cu adresă, etichete și două contacte asociate"
+msgstr "The form of a company with address, tags, and two related contacts"
+
+msgid "Preluarea datelor din ANAF"
+msgstr "Getting data from ANAF (Romanian tax authority)"
+
+msgid "Cu modulele de preluare din ANAF instalate, scrieți CUI-ul în **TVA** sau în nume și alegeți sugestia. Odoo completează denumirea, adresa și numărul de la registrul comerțului. Butonul de actualizare de lângă **TVA** reîncarcă datele unei firme din România."
+msgstr "With the ANAF data modules installed, type the CUI (Romanian tax ID) in **VAT** or in the name and choose the suggestion. Odoo fills in the company name, the address, and the trade register number. The update button next to **VAT** reloads the data of a Romanian company."
+
+msgid "Verificați datele preluate înainte de a emite documente."
+msgstr "Check the retrieved data before you issue documents."
+
+msgid "3. Adăugați adrese și persoane"
+msgstr "3\\. Add addresses and people"
+
+msgid "În fișa firmei, pagina **Contacte**, apăsați **Adaugăți Contacte Asociate**."
+msgstr "On the company form, on the **Contacts** tab, click **Add Related Contacts**."
+
+msgid "Selectați tipul: **Contact**, **Factură**, **Livrare** sau **Altul**."
+msgstr "Select the type: **Contact**, **Invoice**, **Delivery**, or **Other**."
+
+msgid "Completați datele și apăsați **Salvează & Închide**."
+msgstr "Fill in the data and click **Save & Close**."
+
+msgid "Tip"
+msgstr "Type"
+
+msgid "Când îl folosiți"
+msgstr "When to use it"
+
+msgid "**Contact**"
+msgstr "**Contact**"
+
+msgid "O persoană din firmă."
+msgstr "A person in the company."
+
+msgid "**Factură**"
+msgstr "**Invoice**"
+
+msgid "Adresa pe care o folosiți pentru facturi."
+msgstr "The address that you use for invoices."
+
+msgid "**Livrare**"
+msgstr "**Delivery**"
+
+msgid "Adresa unde livrați marfa."
+msgstr "The address where you deliver the goods."
+
+msgid "**Altul**"
+msgstr "**Other**"
+
+msgid "Orice altă adresă."
+msgstr "Any other address."
+
+msgid "![Fereastra de adresă nouă, cu tipul Livrare selectat și adresa preluată de la firmă](images/con_adresa_noua.png)"
+msgstr "![The new address window, with the Delivery type selected and the address taken from the company](images/con_adresa_noua.png)"
+
+msgid "Fereastra de adresă nouă, cu tipul Livrare selectat și adresa preluată de la firmă"
+msgstr "The new address window, with the Delivery type selected and the address taken from the company"
+
+msgid "O adresă nouă pornește cu adresa firmei. Modificați-o înainte de salvare."
+msgstr "A new address starts with the address of the company. Change it before you save."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați creat deja contactul de două ori"
+msgstr "You already created the contact twice"
+
+msgid "Vedeți articolul [Îmbinare contacte](imbinare-contacte.md)."
+msgstr "See the article [Merge contacts](imbinare-contacte.md)."
+
+msgid "Contactul nu mai este folosit"
+msgstr "The contact is no longer used"
+
+msgid "Vedeți articolul [Arhivare contacte](arhivare-contacte.md)."
+msgstr "See the article [Archive contacts](arhivare-contacte.md)."
+
+msgid "Nu vedeți pagina **Facturare**"
+msgstr "You do not see the **Invoicing** tab"
+
+msgid "Aveți nevoie de drept în aplicația de facturare sau contabilitate."
+msgstr "You need access rights in the invoicing or accounting app."
+
+msgid "Vedeți și articolele [Datele comerciale și de facturare ale contactului](date-comerciale-contact.md) și [Datele personale și partenerul generic](date-personale-si-partener-generic.md)."
+msgstr "Also see the articles [Commercial and invoicing data of a contact](date-comerciale-contact.md) and [Personal data and the generic partner](date-personale-si-partener-generic.md)."
+
+msgid "**Proces:** CT001"
+msgstr "**Process:** CT001"
+

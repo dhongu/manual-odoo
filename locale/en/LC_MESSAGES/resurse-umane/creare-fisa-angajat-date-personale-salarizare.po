@@ -1,0 +1,184 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Creare fișă angajat: date personale și salarizare"
+msgstr "Create an employee form: personal data and payroll"
+
+msgid "Completați datele private ale angajatului și datele din care Odoo calculează salariul."
+msgstr "Fill in the private data of the employee and the data from which Odoo calculates the salary."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Fișa angajatului este salvată. Vedeți articolul [Creare fișă angajat](creare-fisa-angajat.md)."
+msgstr "The employee form is saved. See the article [Create an employee form](creare-fisa-angajat.md)."
+
+msgid "Pagina **Personal** cere dreptul **Ofițer: Gestionează toți angajații** în **Angajați**."
+msgstr "The **Personal** tab requires the **Officer: Manage all employees** access right in **Employees**."
+
+msgid "Pagina **Stat de plată** cere cel puțin dreptul **Asistent** în **Stat de plată**."
+msgstr "The **Payroll** tab requires at least the **Assistant** access right in **Payroll**."
+
+msgid "1. Completați pagina Personal"
+msgstr "1\\. Fill in the Personal tab"
+
+msgid "Niciun câmp din această pagină nu este necesar pentru salvarea fișei. Salarizarea folosește unele dintre ele."
+msgstr "No field on this tab is necessary to save the form. Payroll uses some of them."
+
+msgid "La **Contact Privat**, completați e-mailul, telefonul și conturile bancare."
+msgstr "In **Private Contact**, fill in the email, the phone and the bank accounts."
+
+msgid "La **Informații Personale**, completați data și locul nașterii, **Gen** și limba fluturașului de salariu."
+msgstr "In **Personal Information**, fill in the date and place of birth, **Sex** and the language of the payslip."
+
+msgid "La **Naționalitate**, completați țara și, în **Nr de identificare**, codul numeric personal (CNP)."
+msgstr "In **Nationality**, fill in the country and, in **Identification No**, the personal numeric code (CNP)."
+
+msgid "Completați viza, permisul de muncă, contactul de urgență și adresa privată, dacă este cazul."
+msgstr "Fill in the visa, the work permit, the emergency contact and the private address, if applicable."
+
+msgid "Mai jos în pagină, completați familia, studiile și copiile documentelor."
+msgstr "Lower on the tab, fill in the family, the education and the copies of the documents."
+
+msgid "![Pagina Personal, cu grupurile de date private ale angajatului](images/ang_12_personal.png)"
+msgstr "![The Personal tab, with the groups of private data of the employee](images/ang_12_personal.png)"
+
+msgid "Pagina Personal, cu grupurile de date private ale angajatului"
+msgstr "The Personal tab, with the groups of private data of the employee"
+
+msgid "Salarizarea și declarația D112 citesc CNP-ul din **Nr de identificare**."
+msgstr "Payroll and the D112 declaration read the CNP from **Identification No**."
+
+msgid "2. Completați contractul"
+msgstr "2\\. Fill in the contract"
+
+msgid "Deschideți pagina **Stat de plată**."
+msgstr "Open the **Payroll** tab."
+
+msgid "Selectați **Tip Angajat**."
+msgstr "Select **Employee Type**."
+
+msgid "La **Contract**, completați data de început. Data de sfârșit rămâne goală pentru un contract fără termen."
+msgstr "In **Contract**, fill in the start date. The end date stays empty for a contract of indefinite duration."
+
+msgid "Selectați **Tip Salariu**. Completați **Salariu** cu salariul de bază brut din contract, fără sporuri."
+msgstr "Select **Wage Type**. Fill in **Wage** with the gross basic salary from the contract, without bonuses."
+
+msgid "Verificați **Categorie de plată** și **Program de lucru**."
+msgstr "Check **Pay Category** and **Working Schedule**."
+
+msgid "![Prezentarea contractului, cu data de început și salariul](images/ang_13_contract.png)"
+msgstr "![The contract overview, with the start date and the wage](images/ang_13_contract.png)"
+
+msgid "Prezentarea contractului, cu data de început și salariul"
+msgstr "The contract overview, with the start date and the wage"
+
+msgid "![Grupul Programare din pagina Stat de plată, cu câmpul Program de lucru](images/ang_16_program.png)"
+msgstr "![The Schedule group on the Payroll tab, with the Working Schedule field](images/ang_16_program.png)"
+
+msgid "Grupul Programare din pagina Stat de plată, cu câmpul Program de lucru"
+msgstr "The Schedule group on the Payroll tab, with the Working Schedule field"
+
+msgid "Fără **Categorie de plată**, angajatul nu intră în calculul salariilor. Cu **Încarcă un șablon** preluați valorile dintr-un model de contract."
+msgstr "Without **Pay Category**, the employee is not included in the payroll calculation. With **Load a Template**, you take over the values from a contract template."
+
+msgid "3. Completați datele pentru România"
+msgstr "3\\. Fill in the data for Romania"
+
+msgid "La **Salarizare România**, verificați următoarele câmpuri:"
+msgstr "In **Romania Payroll**, check the following fields:"
+
+msgid "**Funcție de bază**: bifați dacă firma este locul funcției de bază; deducerea personală se acordă numai acolo."
+msgstr "**Main Job**: select it if the company is the place of the main job. The personal deduction is granted only there."
+
+msgid "**Persoane în întreținere**: numărați numai persoanele care îndeplinesc condițiile din Codul fiscal, inclusiv limita de venit. Odoo nu le verifică."
+msgstr "**Dependent Persons**: count only the persons who meet the conditions of the Fiscal Code, including the income limit. Odoo does not check them."
+
+msgid "**Deducere sub 26 de ani**: bifați pentru un angajat sub 26 de ani. Odoo acordă deducerea numai la funcția de bază și până la plafonul de venit."
+msgstr "**Under 26 Deduction**: select it for an employee under 26. Odoo grants the deduction only at the main job and up to the income limit."
+
+msgid "**Pensionar**: bifați dacă angajatul primește pensie."
+msgstr "**Pensioner**: select it if the employee receives a pension."
+
+msgid "**Exceptare de la baza minimă CAS/CASS**: selectați motivul prevăzut de lege și păstrați dovada. Odoo calculează CAS și CASS la venitul real, chiar sub salariul minim."
+msgstr "**Minimum CAS/CASS Base Exemption**: select the reason provided by law and keep the proof. Odoo calculates CAS and CASS on the actual income, even below the minimum wage."
+
+msgid "**Tichete de masă**: bifați dacă angajatul primește tichete."
+msgstr "**Meal Tickets**: select it if the employee receives meal tickets."
+
+msgid "**Valoare tichet de masă**: completați numai dacă diferă de valoarea firmei."
+msgstr "**Meal Ticket Value**: fill it in only if it differs from the value of the company."
+
+msgid "**Scutire de impozit pe venit**: selectați motivul numai cu documente doveditoare, pentru handicap grav sau accentuat ori pentru cercetare. Odoo nu mai calculează impozit pe tot salariul. Pentru cercetare cu alte venituri în aceeași lună, întrebați consultantul."
+msgstr "**Income Tax Exemption**: select the reason only with supporting documents, for severe or marked disability or for research. Odoo then does not calculate tax on the whole salary. For research with other income in the same month, ask your consultant."
+
+msgid "**Tip salariu minim**: **S1 — salariu minim general** sau **S2 — salariu minim construcții**. Câmpul servește la comparația cu salariul minim; verificați nivelul potrivit cu consultantul."
+msgstr "**Minimum Wage Tier**: **S1 — general minimum wage** or **S2 — construction minimum wage**. The field is used for the comparison with the minimum wage. Check the appropriate level with your consultant."
+
+msgid "4. Adăugați persoanele în întreținere"
+msgstr "4\\. Add the dependent persons"
+
+msgid "La **Persoane în întreținere (RO)**, apăsați **Adăugă o linie**."
+msgstr "In **Dependent Persons (RO)**, click **Add a line**."
+
+msgid "Selectați **Relația** și completați **Nume**, **Prenume** și **Din data**."
+msgstr "Select the **Relation** and fill in **Last Name**, **First Name** and **Dependent Since**."
+
+msgid "Completați **CNP** sau **Data nașterii**."
+msgstr "Fill in **CNP** or **Birth Date**."
+
+msgid "Bifați **Școală** pentru un copil sub 18 ani, înscris în învățământ. Dacă îl întrețin ambii părinți, deducerea o primește numai unul, cu declarație."
+msgstr "Select **Enrolled in Education** for a child under 18 who is enrolled in education. If both parents support the child, only one of them receives the deduction, with a statement."
+
+msgid "Salvați fișa."
+msgstr "Save the form."
+
+msgid "![Datele de salarizare pentru România și o persoană în întreținere](images/ang_14_salarizare_ro.png)"
+msgstr "![The payroll data for Romania and a dependent person](images/ang_14_salarizare_ro.png)"
+
+msgid "Datele de salarizare pentru România și o persoană în întreținere"
+msgstr "The payroll data for Romania and a dependent person"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce se întâmplă sau ce faceți"
+msgstr "What happens or what to do"
+
+msgid "Lista **Persoane în întreținere (RO)** are linii"
+msgstr "The **Dependent Persons (RO)** list has lines"
+
+msgid "Odoo folosește lista și ignoră numărul din câmpul **Persoane în întreținere**."
+msgstr "Odoo uses the list and ignores the number in the **Dependent Persons** field."
+
+msgid "Data nașterii diferă de cea din CNP"
+msgstr "The date of birth differs from the one in the CNP"
+
+msgid "Odoo afișează un avertisment și folosește câmpul **Data nașterii**."
+msgstr "Odoo shows a warning and uses the **Birth Date** field."
+
+msgid "Rețineri sau sporuri repetate"
+msgstr "Repeated deductions or bonuses"
+
+msgid "Folosiți pagina **Ajustări ale fluturașilor de salariu**."
+msgstr "Use the **Payslip Adjustments** tab."
+
+msgid "**Proces:** RU002"
+msgstr "**Process:** RU002"
+

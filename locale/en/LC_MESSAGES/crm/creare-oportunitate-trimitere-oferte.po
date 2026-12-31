@@ -1,0 +1,172 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Creare oportunitate și trimitere oferte"
+msgstr "Create an opportunity and send quotations"
+
+msgid "O oportunitate este o vânzare posibilă pe care o urmăriți pe etape. Din oportunitate creați oferta, o trimiteți clientului și apoi închideți oportunitatea."
+msgstr "An opportunity is a possible sale that you follow through stages. From the opportunity you create the quotation, send it to the customer and then close the opportunity."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicațiile **CRM** și **Vânzări** sunt instalate. Fără **Vânzări**, nu puteți crea oferte din CRM."
+msgstr "The **CRM** and **Sales** apps are installed. Without **Sales**, you cannot create quotations from CRM."
+
+msgid "Produsele pe care le ofertați există în Odoo."
+msgstr "The products that you quote exist in Odoo."
+
+msgid "1. Creați oportunitatea"
+msgstr "1\\. Create the opportunity"
+
+msgid "Deschideți **CRM → Vânzări → Oportunitățile mele**."
+msgstr "Open **CRM → Sales → My Pipeline**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "La **Contact**, selectați compania sau persoana. Puteți crea contactul pe loc."
+msgstr "At **Contact**, select the company or the person. You can create the contact on the spot."
+
+msgid "Completați **Numele oportunității** și venitul estimat."
+msgstr "Fill in the **Opportunity's Name** and the expected revenue."
+
+msgid "Verificați **Email Contact** și, dacă aveți, **Telefon Contact**."
+msgstr "Check the **Contact Email** and, if you have it, the **Contact Phone**."
+
+msgid "Apăsați **Adaugă**."
+msgstr "Click **Add**."
+
+msgid "![Fluxul de oportunități, cu formularul rapid completat și butonul Adaugă](images/opo_01_creare.png)"
+msgstr "![The opportunity pipeline, with the quick form filled in and the Add button](images/opo_01_creare.png)"
+
+msgid "Fluxul de oportunități, cu formularul rapid completat și butonul Adaugă"
+msgstr "The opportunity pipeline, with the quick form filled in and the Add button"
+
+msgid "2. Creați oferta"
+msgstr "2\\. Create the quotation"
+
+msgid "Deschideți oportunitatea."
+msgstr "Open the opportunity."
+
+msgid "Apăsați **Ofertă nouă**."
+msgstr "Click **New Quotation**."
+
+msgid "![Formularul oportunității, cu butonul Ofertă nouă](images/opo_02_oportunitate.png)"
+msgstr "![The opportunity form, with the New Quotation button](images/opo_02_oportunitate.png)"
+
+msgid "Formularul oportunității, cu butonul Ofertă nouă"
+msgstr "The opportunity form, with the New Quotation button"
+
+msgid "Odoo deschide o ofertă cu clientul deja completat."
+msgstr "Odoo opens a quotation with the customer already filled in."
+
+msgid "3. Completați și trimiteți oferta"
+msgstr "3\\. Fill in and send the quotation"
+
+msgid "În **Linii comandă**, apăsați **Adaugă linie** pentru fiecare produs. Completați cantitatea și verificați prețul."
+msgstr "In **Order Lines**, click **Add Line** for each product. Fill in the quantity and check the price."
+
+msgid "La **Expirare**, verificați până când este valabilă oferta."
+msgstr "At **Expiration**, check how long the quotation is valid."
+
+msgid "Apăsați **Trimite**."
+msgstr "Click **Send**."
+
+msgid "![Oferta cu două linii, data de expirare și butonul Trimite](images/opo_03_oferta.png)"
+msgstr "![The quotation with two lines, the expiration date and the Send button](images/opo_03_oferta.png)"
+
+msgid "Oferta cu două linii, data de expirare și butonul Trimite"
+msgstr "The quotation with two lines, the expiration date and the Send button"
+
+msgid "Odoo deschide un mesaj cu oferta atașată în format PDF. Verificați destinatarul și textul. Apoi apăsați **Trimite** în fereastră."
+msgstr "Odoo opens a message with the quotation attached as a PDF. Check the recipient and the text. Then click **Send** in the window."
+
+msgid "**Atenție:** butonul **Trimite** din fereastră trimite e-mailul clientului. Un e-mail trimis nu mai poate fi retras."
+msgstr "**Warning:** the **Send** button in the window sends the email to the customer. A sent email cannot be taken back."
+
+msgid "Pentru detalii despre ofertă, vedeți [Formular de ofertă](../vanzari/formular-de-oferta.md) și [Formular de ofertă - tipărire și trimitere](../vanzari/formular-de-oferta-tiparire.md)."
+msgstr "For details about the quotation, see [Quotation template](../vanzari/formular-de-oferta.md) and [Quotation template - printing and sending](../vanzari/formular-de-oferta-tiparire.md)."
+
+msgid "4. Confirmați oferta"
+msgstr "4\\. Confirm the quotation"
+
+msgid "După acceptul clientului, apăsați **Confirmă**. Oferta devine comandă de vânzare."
+msgstr "After the customer accepts, click **Confirm**. The quotation becomes a sales order."
+
+msgid "![Antetul ofertei, cu butonul Confirmă](images/opo_04_confirmare.png)"
+msgstr "![The quotation header, with the Confirm button](images/opo_04_confirmare.png)"
+
+msgid "Antetul ofertei, cu butonul Confirmă"
+msgstr "The quotation header, with the Confirm button"
+
+msgid "Pentru livrare și facturare, vedeți [Comandă de vânzare - livrare integrală](../vanzari/comanda-de-vanzare-livrare-integrala.md)."
+msgstr "For delivery and invoicing, see [Sales order - full delivery](../vanzari/comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "5. Închideți oportunitatea"
+msgstr "5\\. Close the opportunity"
+
+msgid "Confirmarea comenzii nu marchează singură oportunitatea ca fiind câștigată."
+msgstr "Confirming the order does not mark the opportunity as won on its own."
+
+msgid "Reveniți pe oportunitate."
+msgstr "Go back to the opportunity."
+
+msgid "Apăsați **Câștigat(ă)**."
+msgstr "Click **Won**."
+
+msgid "![Oportunitatea cu butonul inteligent Comenzi și butonul Câștigat(ă)](images/opo_05_castigata.png)"
+msgstr "![The opportunity with the Orders smart button and the Won button](images/opo_05_castigata.png)"
+
+msgid "Oportunitatea cu butonul inteligent Comenzi și butonul Câștigat(ă)"
+msgstr "The opportunity with the Orders smart button and the Won button"
+
+msgid "Odoo afișează banda verde **Câștigat(ă)**, mută oportunitatea în etapa **Câștigat(ă)** și pune probabilitatea la 100%."
+msgstr "Odoo shows the green **Won** ribbon, moves the opportunity to the **Won** stage and sets the probability to 100%."
+
+msgid "![Oportunitatea câștigată, cu banda verde și etapa finală](images/opo_06_rezultat.png)"
+msgstr "![The won opportunity, with the green ribbon and the final stage](images/opo_06_rezultat.png)"
+
+msgid "Oportunitatea câștigată, cu banda verde și etapa finală"
+msgstr "The won opportunity, with the green ribbon and the final stage"
+
+msgid "Dacă vânzarea se pierde, apăsați **Pierdut(ă)**. Vedeți [Gestionare oportunități pierdute](gestionare-oportunitati-pierdute.md)."
+msgstr "If the sale is lost, click **Lost**. See [Managing lost opportunities](gestionare-oportunitati-pierdute.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu vedeți butonul **Ofertă nouă**."
+msgstr "You do not see the **New Quotation** button."
+
+msgid "Verificați că aplicația **Vânzări** este instalată și că aveți drept de acces la vânzări."
+msgstr "Check that the **Sales** app is installed and that you have access rights to sales."
+
+msgid "Comanda are o valoare mai mare decât venitul estimat."
+msgstr "The order has a higher value than the expected revenue."
+
+msgid "La confirmare, Odoo actualizează venitul estimat al oportunității."
+msgstr "On confirmation, Odoo updates the expected revenue of the opportunity."
+
+msgid "**Proces:** CR004"
+msgstr "**Process:** CR004"
+

@@ -1,0 +1,187 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Gestionare produse tehnicieni"
+msgstr "Manage technician products"
+
+msgid "Pe Odoo 20, munca de teren se face din aplicația **Planificare** (setarea **Munca de teren**). Tehnicienii adaugă produsele folosite direct din intervenție."
+msgstr "In Odoo 20, field service is done from the **Planning** app (the **Field Service** setting). Technicians add the used products directly from the intervention."
+
+msgid "Odoo ia produsele din depozitul tehnicianului și le adaugă pe comanda de vânzare, deci și pe factură."
+msgstr "Odoo takes the products from the warehouse of the technician and adds them to the sales order, so also to the invoice."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicațiile **Planificare**, **Inventar** și **Vânzări** sunt instalate."
+msgstr "The **Planning**, **Inventory** and **Sales** apps are installed."
+
+msgid "Produsele sunt de tip **Bunuri**, cu **Urmărește stocul** activat."
+msgstr "The products are of type **Goods**, with **Track Inventory** enabled."
+
+msgid "Fiecare vehicul are un depozit propriu, creat în **Inventar → Configurare → Depozite**, cu nume unic și nume scurt."
+msgstr "Each vehicle has its own warehouse, created in **Inventory → Configuration → Warehouses**, with a unique name and short name."
+
+msgid "Depozitul vehiculului are stoc, adus prin transfer din depozitul central. Pentru transport, întocmiți avizul de însoțire a mărfii, cu mențiunea „Fără factură”."
+msgstr "The warehouse of the vehicle has stock, brought by transfer from the central warehouse. For the transport, issue the delivery notice for the goods, with the mention \"Fără factură\" (Without invoice)."
+
+msgid "1. Atribuiți depozitul tehnicianului"
+msgstr "1\\. Assign the warehouse to the technician"
+
+msgid "Deschideți **Planificare → Configurare → Setări**."
+msgstr "Open **Planning → Configuration → Settings**."
+
+msgid "La **Stoc pe vehicul**, apăsați **Configurează depozitele vehiculelor**."
+msgstr "In **Stock by Vehicle**, click **Set up vehicle warehouses**."
+
+msgid "![Setările Planificare, cu legătura spre depozitele vehiculelor](images/tpr_01_setari_stoc_pe_vehicul.png)"
+msgstr "![Planning settings, with the link to the vehicle warehouses](images/tpr_01_setari_stoc_pe_vehicul.png)"
+
+msgid "Setările Planificare, cu legătura spre depozitele vehiculelor"
+msgstr "Planning settings, with the link to the vehicle warehouses"
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "În **Depozit (vehicul)**, selectați depozitul. În **Atribuit lui**, selectați tehnicianul."
+msgstr "In **Warehouse (Vehicle)**, select the warehouse. In **Assigned to**, select the technician."
+
+msgid "Un tehnician poate avea un singur vehicul în aceeași firmă."
+msgstr "A technician can have only one vehicle in the same company."
+
+msgid "![Lista Depozite vehicule cu vehiculul și tehnicianul atribuit](images/tpr_02_depozite_vehicule.png)"
+msgstr "![Vehicle Warehouses list with the vehicle and the assigned technician](images/tpr_02_depozite_vehicule.png)"
+
+msgid "Lista Depozite vehicule cu vehiculul și tehnicianul atribuit"
+msgstr "Vehicle Warehouses list with the vehicle and the assigned technician"
+
+msgid "Odoo completează automat **Depozit implicit** în preferințele tehnicianului. Tehnicianul îl vede în **Preferințele mele**."
+msgstr "Odoo automatically fills in **Default Warehouse** in the preferences of the technician. The technician sees it in **My Preferences**."
+
+msgid "![Preferințele tehnicianului, cu depozitul implicit](images/tpr_09_preferinte_depozit.png)"
+msgstr "![Preferences of the technician, with the default warehouse](images/tpr_09_preferinte_depozit.png)"
+
+msgid "Preferințele tehnicianului, cu depozitul implicit"
+msgstr "Preferences of the technician, with the default warehouse"
+
+msgid "2. Adăugați produsele în intervenție"
+msgstr "2\\. Add the products in the intervention"
+
+msgid "Butonul apare după ce intervenția a fost pornită (starea **În desfășurare**) sau finalizată."
+msgstr "The button appears after the intervention is started (state **In Progress**) or completed."
+
+msgid "Deschideți intervenția și apăsați **Produse**."
+msgstr "Open the intervention and click **Products**."
+
+msgid "![Intervenție în desfășurare cu butonul Produse](images/tpr_03_buton_produse.png)"
+msgstr "![Intervention in progress with the Products button](images/tpr_03_buton_produse.png)"
+
+msgid "Intervenție în desfășurare cu butonul Produse"
+msgstr "Intervention in progress with the Products button"
+
+msgid "Catalogul arată toate produsele, cu cantitatea disponibilă în depozitul dumneavoastră la **În stoc**."
+msgstr "The catalog shows all products, with the quantity available in your warehouse under **In Stock**."
+
+msgid "Apăsați **Adaugă** pe produs."
+msgstr "Click **Add** on the product."
+
+msgid "![Catalogul de produse, cu stocul din vehicul și butonul Adaugă](images/tpr_04_catalog.png)"
+msgstr "![Product catalog, with the stock in the vehicle and the Add button](images/tpr_04_catalog.png)"
+
+msgid "Catalogul de produse, cu stocul din vehicul și butonul Adaugă"
+msgstr "Product catalog, with the stock in the vehicle and the Add button"
+
+msgid "Stabiliți cantitatea cu **-**, **+** sau scrieți numărul."
+msgstr "Set the quantity with **-**, **+** or type the number."
+
+msgid "Apăsați **Înapoi la schimb**."
+msgstr "Click **Back to Shift**."
+
+msgid "![Produs cu cantitatea 3 și butonul Înapoi la schimb](images/tpr_05_cantitate.png)"
+msgstr "![Product with quantity 3 and the Back to Shift button](images/tpr_05_cantitate.png)"
+
+msgid "Produs cu cantitatea 3 și butonul Înapoi la schimb"
+msgstr "Product with quantity 3 and the Back to Shift button"
+
+msgid "**Atenție:** Odoo ia stocul din depozitul utilizatorului care adaugă produsul. Produsele se adaugă de către tehnician, nu de altă persoană."
+msgstr "**Warning:** Odoo takes the stock from the warehouse of the user who adds the product. The technician adds the products, not another person."
+
+msgid "3. Verificați scăderea stocului"
+msgstr "3\\. Check the stock decrease"
+
+msgid "La **Completat**, Odoo validează livrarea din depozitul vehiculului. Până atunci, produsul este doar rezervat."
+msgstr "On **Complete**, Odoo validates the delivery from the warehouse of the vehicle. Until then, the product is only reserved."
+
+msgid "Pe comanda de vânzare, apăsați **Livrare**."
+msgstr "On the sales order, click **Delivery**."
+
+msgid "![Comanda de vânzare cu butonul Livrare](images/tpr_06_comanda_livrare.png)"
+msgstr "![Sales order with the Delivery button](images/tpr_06_comanda_livrare.png)"
+
+msgid "Comanda de vânzare cu butonul Livrare"
+msgstr "Sales order with the Delivery button"
+
+msgid "Verificați **Locația sursă** (depozitul vehiculului) și starea **Efectuat**."
+msgstr "Check the **Source Location** (the warehouse of the vehicle) and the **Done** state."
+
+msgid "![Livrarea efectuată din locația vehiculului](images/tpr_07_livrare_efectuata.png)"
+msgstr "![Done delivery from the location of the vehicle](images/tpr_07_livrare_efectuata.png)"
+
+msgid "Livrarea efectuată din locația vehiculului"
+msgstr "Done delivery from the location of the vehicle"
+
+msgid "Deschideți fișa produsului și apăsați cantitatea în stoc."
+msgstr "Open the product form and click the quantity in stock."
+
+msgid "![Stocul produsului pe locații, cu 12 bucăți în vehicul](images/tpr_08_stoc_pe_locatie.png)"
+msgstr "![Stock of the product by location, with 12 pieces in the vehicle](images/tpr_08_stoc_pe_locatie.png)"
+
+msgid "Stocul produsului pe locații, cu 12 bucăți în vehicul"
+msgstr "Stock of the product by location, with 12 pieces in the vehicle"
+
+msgid "La descărcarea mărfurilor, Odoo generează nota contabilă **607 = 371**, la cost. Nota apare și când piesa nu se facturează. Stabiliți conturile cu contabilul."
+msgstr "When the goods are issued from stock, Odoo generates the journal entry **607 = 371**, at cost. The entry also appears when the part is not invoiced. Agree the accounts with your accountant."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Tehnicianul nu are vehicul atribuit."
+msgstr "The technician has no assigned vehicle."
+
+msgid "Odoo folosește depozitul implicit al utilizatorului. Atribuiți un depozit vehicul."
+msgstr "Odoo uses the default warehouse of the user. Assign a vehicle warehouse."
+
+msgid "Produsul nu trebuie livrat."
+msgstr "The product must not be delivered."
+
+msgid "Reduceți cantitatea la 0 înainte de **Completat**."
+msgstr "Reduce the quantity to 0 before **Complete**."
+
+msgid "Ați finalizat cu o cantitate greșită."
+msgstr "You completed with a wrong quantity."
+
+msgid "Faceți un retur din livrare."
+msgstr "Make a return from the delivery."
+
+msgid "**Proces:** FS002"
+msgstr "**Process:** FS002"
+

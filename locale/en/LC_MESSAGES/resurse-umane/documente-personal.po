@@ -1,0 +1,211 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Documente de personal"
+msgstr "Personnel documents"
+
+msgid "Odoo întocmește documentele de personal din fișa angajatului: contractul, actul adițional, deciziile, cererea de demisie și adeverința de vechime. Fiecare document primește număr și PDF."
+msgstr "Odoo prepares the personnel documents from the employee form: the contract, the addendum, the decisions, the resignation request and the length of service certificate. Each document receives a number and a PDF."
+
+msgid "**Atenție:** modelul de contract nu cuprinde toate elementele obligatorii din Ordinul 2.171/2022. Completați-l și cereți verificarea consilierului juridic înainte de folosire."
+msgstr "**Warning:** the contract template does not include all the mandatory elements from Order 2.171/2022. Complete it and ask the legal advisor to check it before use."
+
+msgid "Acest articol arată contractul individual de muncă. Celelalte documente sunt în [Acte adiționale, decizii și adeverințe](documente-personal-decizii.md)."
+msgstr "This article shows the individual employment contract. The other documents are in [Addenda, decisions and certificates](documente-personal-decizii.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de dreptul **Ofițer: Gestionează toți angajații** sau **Administrator** în aplicația **Angajați**."
+msgstr "You need the **Officer: Manage all employees** or **Administrator** access right in the **Employees** app."
+
+msgid "Completați denumirea și adresa firmei, plus CUI și numărul de la Registrul Comerțului."
+msgstr "Fill in the name and address of the company, plus the CUI (tax identification code) and the Trade Register number."
+
+msgid "În fișa angajatului, completați adresa privată și datele actului de identitate, în pagina **Personal**."
+msgstr "On the employee form, fill in the private address and the data of the identity document, on the **Personal** tab."
+
+msgid "Completați CNP-ul în pagina **REGES** a fișei angajatului."
+msgstr "Fill in the CNP on the **REGES** tab of the employee form."
+
+msgid "În pagina **Stat de plată**, completați perioada contractului, **Număr contract**, funcția și salariul."
+msgstr "On the **Payroll** tab, fill in the contract period, **Contract Number**, the job and the wage."
+
+msgid "Odoo preia codul COR din versiunea de contract. Cum completați codul COR: [Contracte în REGES-Online](reges-contracte.md)."
+msgstr "Odoo takes the COR code from the contract version. How to fill in the COR code: [Contracts in REGES-Online](reges-contracte.md)."
+
+msgid "1. Deschideți lista de documente"
+msgstr "1\\. Open the list of documents"
+
+msgid "Deschideți **Angajați → Documente HR (RO)**."
+msgstr "Open **Employees → HR Documents (RO)**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista documentelor de personal, cu butonul Nou încadrat](images/doc_01_lista.png)"
+msgstr "![The list of personnel documents, with the New button framed](images/doc_01_lista.png)"
+
+msgid "Lista documentelor de personal, cu butonul Nou încadrat"
+msgstr "The list of personnel documents, with the New button framed"
+
+msgid "2. Completați contractul"
+msgstr "2\\. Fill in the contract"
+
+msgid "În câmpul **Angajat**, selectați angajatul."
+msgstr "In the **Employee** field, select the employee."
+
+msgid "Lăsați în **Tipul documentului** valoarea **Contract individual de muncă**."
+msgstr "In **Document Type**, keep the value **Individual Employment Contract**."
+
+msgid "Completați **Perioadă de probă (zile calendaristice)**, de exemplu 30, dacă există."
+msgstr "Fill in **Probation (calendar days)**, for example 30, if there is a probation period."
+
+msgid "Completați **Primul semnatar** cu numele persoanei care semnează pentru firmă."
+msgstr "Fill in **First Signatory** with the name of the person who signs for the company."
+
+msgid "![Formularul contractului, cu angajatul, tipul, perioada de probă și primul semnatar încadrate](images/doc_02_contract.png)"
+msgstr "![The contract form, with the employee, the type, the probation period and the first signatory framed](images/doc_02_contract.png)"
+
+msgid "Formularul contractului, cu angajatul, tipul, perioada de probă și primul semnatar încadrate"
+msgstr "The contract form, with the employee, the type, the probation period and the first signatory framed"
+
+msgid "Odoo completează singur **Data producerii efectelor** și **Versiune contract**. Versiunea implicită este prima, cu condițiile de la angajare. Al doilea semnatar este salariatul."
+msgstr "Odoo fills in **Effective Date** and **Contract Version** by itself. The default version is the first one, with the conditions from hiring. The second signatory is the employee."
+
+msgid "Verificați și aceste câmpuri:"
+msgstr "Also check these fields:"
+
+msgid "**Funcție de conducere**: bifați-l dacă funcția este de conducere;"
+msgstr "**Management Position**: select it if the job is a management position;"
+
+msgid "**Preaviz (zile lucrătoare)** și **Concediu de odihnă (zile lucrătoare)**;"
+msgstr "**Notice (working days)** and **Annual Leave (working days)**;"
+
+msgid "**Atribuții**: textul despre atribuțiile postului."
+msgstr "**Duties**: the text about the duties of the job."
+
+msgid "Regulile verificate de Odoo:"
+msgstr "The rules that Odoo checks:"
+
+msgid "La durată nedeterminată, proba este de cel mult 90 de zile calendaristice la execuție și 120 la conducere."
+msgstr "For a contract of indefinite duration, the probation is at most 90 calendar days for execution positions and 120 for management positions."
+
+msgid "Preavizul la demisie, scris în contract, este de cel mult 20 de zile lucrătoare la execuție și 45 la conducere."
+msgstr "The notice for resignation written in the contract is at most 20 working days for execution positions and 45 for management positions."
+
+msgid "La durată determinată, proba este între 5 și 45 de zile lucrătoare (art. 85). La persoanele cu handicap, cel mult 30 de zile calendaristice. Odoo nu verifică aceste două limite."
+msgstr "For a fixed-term contract, the probation is between 5 and 45 working days (art. 85). For persons with disabilities, at most 30 calendar days. Odoo does not check these two limits."
+
+msgid "Concediul de odihnă este de cel puțin 20 de zile lucrătoare. Odoo nu verifică această limită."
+msgstr "Annual leave is at least 20 working days. Odoo does not check this limit."
+
+msgid "3. Verificați textul și emiteți documentul"
+msgstr "3\\. Check the text and issue the document"
+
+msgid "În pagina **Text**, verificați numele, funcția, salariul și datele contractului. Corectați textul direct, dacă este cazul."
+msgstr "On the **Text** tab, check the name, the job, the wage and the data of the contract. Correct the text directly, if necessary."
+
+msgid "Adăugați manual clauzele pe care modelul nu le are, de exemplu programul de lucru, orele suplimentare, data plății salariului și sporurile."
+msgstr "Add by hand the clauses that the template does not have, for example the working hours, overtime, the salary payment date and the bonuses."
+
+msgid "La timp parțial, treceți repartizarea programului și interdicția orelor suplimentare."
+msgstr "For part-time work, state the distribution of the hours and the ban on overtime."
+
+msgid "Pentru un cetățean străin, încheiați contractul și într-o limbă pe care o înțelege."
+msgstr "For a foreign citizen, also conclude the contract in a language that they understand."
+
+msgid "Apăsați **Emite**."
+msgstr "Click **Issue**."
+
+msgid "![Contractul în ciornă, cu butonul Emite încadrat](images/doc_03_emite.png)"
+msgstr "![The draft contract, with the Issue button framed](images/doc_03_emite.png)"
+
+msgid "Contractul în ciornă, cu butonul Emite încadrat"
+msgstr "The draft contract, with the Issue button framed"
+
+msgid "Atenție: dacă modificați o dată sau o valoare care intră în text, după ce ați corectat textul, Odoo reface textul. Corectați textul la sfârșit."
+msgstr "Warning: if you change a date or a value that is part of the text after you corrected the text, Odoo rebuilds the text. Correct the text at the end."
+
+msgid "4. Tipăriți documentul"
+msgstr "4\\. Print the document"
+
+msgid "După emitere, documentul primește un număr de forma **HR/2026/00001** și starea **Emis**. Odoo atașează PDF-ul la fișa angajatului."
+msgstr "After issue, the document receives a number of the form **HR/2026/00001** and the **Issued** state. Odoo attaches the PDF to the employee form."
+
+msgid "Apăsați **Tipărește** pentru a obține documentul."
+msgstr "Click **Print** to get the document."
+
+msgid "Deschideți fișierul din câmpul **PDF** pentru a vedea varianta arhivată."
+msgstr "Open the file in the **PDF** field to see the archived version."
+
+msgid "![Documentul emis, cu butonul Tipărește și fișierul PDF încadrate](images/doc_04_emis.png)"
+msgstr "![The issued document, with the Print button and the PDF file framed](images/doc_04_emis.png)"
+
+msgid "Documentul emis, cu butonul Tipărește și fișierul PDF încadrate"
+msgstr "The issued document, with the Print button and the PDF file framed"
+
+msgid "Tipăriți două exemplare ale contractului și semnați-le. Dați salariatului exemplarul lui înainte de începerea activității."
+msgstr "Print two copies of the contract and sign them. Give the employee their copy before the work starts."
+
+msgid "![Contractul tipărit, cu antetul firmei, numărul, clauzele și locurile de semnătură](images/doc_05_pdf.png)"
+msgstr "![The printed contract, with the company header, the number, the clauses and the signature places](images/doc_05_pdf.png)"
+
+msgid "Contractul tipărit, cu antetul firmei, numărul, clauzele și locurile de semnătură"
+msgstr "The printed contract, with the company header, the number, the clauses and the signature places"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce se întâmplă sau ce faceți"
+msgstr "What happens or what to do"
+
+msgid "**Angajatul nu are CNP: e necesar în document.**"
+msgstr "**The employee has no CNP: it is needed in the document.**"
+
+msgid "Completați CNP-ul în pagina **REGES** a fișei. Documentul se poate emite și fără el, dar textul nu îl conține."
+msgstr "Fill in the CNP on the **REGES** tab of the form. The document can also be issued without it, but the text does not contain it."
+
+msgid "**Contractul trebuie încheiat în scris cel târziu în ziua anterioară începerii activității (art. 16).**"
+msgstr "**The contract must be concluded in writing at the latest the day before the work starts (art. 16).**"
+
+msgid "Verificați **Data documentului** și **Data producerii efectelor**."
+msgstr "Check **Document Date** and **Effective Date**."
+
+msgid "Avertismentul despre CNP este afișat"
+msgstr "The CNP warning is shown"
+
+msgid "Celelalte avertismente nu apar până nu completați CNP-ul. Verificați singuri datele."
+msgstr "The other warnings do not appear until you fill in the CNP. Check the data yourself."
+
+msgid "Ștergeți un document emis"
+msgstr "You delete an issued document"
+
+msgid "Odoo refuză: **Un document emis nu poate fi șters; anulați-l.**"
+msgstr "Odoo refuses: **An issued document cannot be deleted; cancel it instead.**"
+
+msgid "Corectați un document emis"
+msgstr "You correct an issued document"
+
+msgid "Numai pentru un document nesemnat: **Anulează**, apoi **Setează ca ciornă**. Un contract semnat se modifică prin act adițional. La reemitere, documentul păstrează numărul, iar PDF-ul se înlocuiește."
+msgstr "Only for an unsigned document: **Cancel**, then **Set to Draft**. A signed contract is changed by an addendum. When you issue it again, the document keeps its number and the PDF is replaced."
+
+msgid "După semnare, raportați contractul, cel târziu în ziua anterioară începerii activității: [Raportarea salariaților în REGES-Online](reges.md)."
+msgstr "After signing, report the contract at the latest the day before the work starts: [Report employees in REGES-Online](reges.md)."
+

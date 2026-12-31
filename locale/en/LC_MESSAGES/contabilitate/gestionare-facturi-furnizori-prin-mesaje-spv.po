@@ -1,0 +1,256 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Gestionare facturi furnizori prin Mesaje SPV"
+msgstr "Manage vendor bills with SPV messages"
+
+msgid "În [Mesaje SPV](mesaje-spv.md) vedeți facturile primite de la furnizori prin SPV. Pentru fiecare factură, legați mesajul de o factură din Odoo sau creați factura din mesaj."
+msgstr "In [SPV messages](mesaje-spv.md) you see the bills received from vendors through SPV. For each bill, link the message to a bill in Odoo or create the bill from the message."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Conexiunea firmei cu SPV este configurată."
+msgstr "The connection of your company to SPV is configured."
+
+msgid "Utilizatorul are drepturi de contabil și vede meniul **SPV**."
+msgstr "The user has accountant access rights and sees the **SPV** menu."
+
+msgid "Pentru produsele care intră în stoc, citiți întâi [Facturi din SPV și comanda de achiziție](facturi-furnizori-spv-comanda-de-achizitie.md)."
+msgstr "For products that go into stock, first read [Bills from SPV and the purchase order](facturi-furnizori-spv-comanda-de-achizitie.md)."
+
+msgid "Despre ecranul mesajelor citiți și [Mesaje SPV](mesaje-spv.md)."
+msgstr "For the messages screen, also read [SPV messages](mesaje-spv.md)."
+
+msgid "1. Deschideți lista de mesaje"
+msgstr "1\\. Open the list of messages"
+
+msgid "Deschideți **Contabilitate → SPV → Mesaje SPV**, din aplicația **Facturare** sau **Contabilitate**."
+msgstr "Open **Accounting → SPV → Messages SPV**, from the **Invoicing** or **Accounting** app."
+
+msgid "Dacă firma folosește vederea împărțită, apăsați pictograma listei, din dreapta sus."
+msgstr "If your company uses the split view, click the list icon at the top right."
+
+msgid "Din lista de filtre, selectați **Facturi achiziție**."
+msgstr "From the list of filters, select **In Invoices**."
+
+msgid "![Lista mesajelor SPV filtrată după Facturi achiziție](images/fsp_01_lista_facturi_achizitie.png)"
+msgstr "![The list of SPV messages filtered by In Invoices](images/fsp_01_lista_facturi_achizitie.png)"
+
+msgid "Lista mesajelor SPV filtrată după Facturi achiziție"
+msgstr "The list of SPV messages filtered by In Invoices"
+
+msgid "Ca să vedeți separat facturile cu bon, grupați lista după **Tip**. Acestea apar în grupul **Factură achiziție cu bon**. Înainte de a crea factura, verificați dacă bonul este deja înregistrat, de exemplu într-un decont."
+msgstr "To see the invoices with a receipt separately, group the list by **Type**. They appear in the **In Receipt** group. Before you create the bill, check if the receipt is already recorded, for example in an expense report."
+
+msgid "![Mesajele grupate după Tip, cu grupul Factură achiziție cu bon](images/fsp_03_grupare_tip.png)"
+msgstr "![The messages grouped by Type, with the In Receipt group](images/fsp_03_grupare_tip.png)"
+
+msgid "Mesajele grupate după Tip, cu grupul Factură achiziție cu bon"
+msgstr "The messages grouped by Type, with the In Receipt group"
+
+msgid "2. Descărcați mesajele"
+msgstr "2\\. Download the messages"
+
+msgid "Apăsați **Actualizare**, ca Odoo să aducă mesajele noi din SPV."
+msgstr "Click **Refresh**, so that Odoo gets the new messages from SPV."
+
+msgid "Selectați filtrul **Ciornă** și selectați mesajele."
+msgstr "Select the **Draft** filter and select the messages."
+
+msgid "Apăsați **Descarcă**."
+msgstr "Click **Download**."
+
+msgid "![Două mesaje ciornă selectate, cu butonul Descarcă](images/fsp_02_descarcare.png)"
+msgstr "![Two draft messages selected, with the Download button](images/fsp_02_descarcare.png)"
+
+msgid "Două mesaje ciornă selectate, cu butonul Descarcă"
+msgstr "Two draft messages selected, with the Download button"
+
+msgid "Odoo citește din fișierul primit referința, datele, sumele și denumirea furnizorului. Mesajul trece în starea **Descărcat**."
+msgstr "Odoo reads from the received file the reference, the dates, the amounts and the name of the vendor. The message moves to the **Downloaded** state."
+
+msgid "Dacă furnizorul nu există în Odoo, mesajul arată doar denumirea lui. Odoo creează contactul abia când creați factura."
+msgstr "If the vendor does not exist in Odoo, the message shows only the vendor name. Odoo creates the contact only when you create the bill."
+
+msgid "În formularul complet, butoanele **ZIP** și **XML** descarcă fișierele primite. **PDF** descarcă factura atașată de furnizor, dacă există. **PDF ANAF** cere la ANAF un PDF generat din XML."
+msgstr "In the full form, the **ZIP** and **XML** buttons download the received files. **PDF** downloads the invoice attached by the vendor, if there is one. **PDF ANAF** asks ANAF for a PDF generated from the XML."
+
+msgid "Dacă firma folosește vederea împărțită, un clic pe mesaj deschide panoul din dreapta. Panoul nu are butonul **Găsește factură**, deci deschideți formularul complet."
+msgstr "If your company uses the split view, a click on the message opens the panel on the right. The panel does not have the **Get Invoice** button, so open the full form."
+
+msgid "Apăsați pictograma **Deschide formularul complet**, de deasupra panoului."
+msgstr "Click the **Open the full form** icon, above the panel."
+
+msgid "![Panoul mesajului, cu butoanele și factura citită din XML](images/fsp_15_panou.png)"
+msgstr "![The message panel, with the buttons and the invoice read from the XML](images/fsp_15_panou.png)"
+
+msgid "Panoul mesajului, cu butoanele și factura citită din XML"
+msgstr "The message panel, with the buttons and the invoice read from the XML"
+
+msgid "3. Legați o factură care există deja"
+msgstr "3\\. Link a bill that already exists"
+
+msgid "Folosiți acest pas dacă factura furnizorului este deja în Odoo."
+msgstr "Use this step if the vendor bill is already in Odoo."
+
+msgid "Deschideți mesajul și apăsați **Găsește factură**."
+msgstr "Open the message and click **Get Invoice**."
+
+msgid "Odoo caută factura aceluiași furnizor cu **Referință factură** egală cu numărul din mesaj. Câmpul **Factură** se completează. Starea este **Factură** pentru o ciornă și **Efectuat** pentru o factură confirmată."
+msgstr "Odoo looks for the bill of the same vendor with the **Bill Reference** equal to the number in the message. The **Invoice** field is filled in. The state is **Invoice** for a draft and **Done** for a confirmed bill."
+
+msgid "![Mesaj legat de o factură ciornă, în starea Factură](images/fsp_04_gaseste_factura.png)"
+msgstr "![Message linked to a draft bill, in the Invoice state](images/fsp_04_gaseste_factura.png)"
+
+msgid "Mesaj legat de o factură ciornă, în starea Factură"
+msgstr "Message linked to a draft bill, in the Invoice state"
+
+msgid "Puteți selecta și mai multe mesaje în listă, apoi apăsați **Găsește factură**."
+msgstr "You can also select several messages in the list, then click **Get Invoice**."
+
+msgid "4. Verificați diferențele de sumă"
+msgstr "4\\. Check the differences in the amounts"
+
+msgid "Dacă totalul din mesaj diferă de totalul facturii legate, Odoo afișează totalul cu roșu. Comparația se face la **Găsește factură**."
+msgstr "If the total in the message is different from the total of the linked bill, Odoo shows the total in red. The comparison is made at **Get Invoice**."
+
+msgid "![Lista cu un total afișat cu roșu](images/fsp_05_total_rosu.png)"
+msgstr "![The list with a total shown in red](images/fsp_05_total_rosu.png)"
+
+msgid "Lista cu un total afișat cu roșu"
+msgstr "The list with a total shown in red"
+
+msgid "Deschideți factura din butonul **Factură** de pe mesaj."
+msgstr "Open the bill with the **Invoice** button on the message."
+
+msgid "Comparați liniile cu factura furnizorului și corectați cantitatea, prețul sau taxa greșită."
+msgstr "Compare the lines with the bill of the vendor and correct the wrong quantity, price or tax."
+
+msgid "Dacă diferă doar TVA-ul, cu câțiva bani din rotunjiri, apăsați creionul din dreptul TVA-ului. Introduceți TVA-ul din factura furnizorului."
+msgstr "If only the VAT is different, by a few bani from rounding, click the pencil next to the VAT. Enter the VAT from the bill of the vendor."
+
+msgid "Pentru o diferență mai mare, verificați taxa și prețurile. Dacă factura furnizorului este greșită, cereți-i corectarea."
+msgstr "For a larger difference, check the tax and the prices. If the bill of the vendor is wrong, ask the vendor for a correction."
+
+msgid "Reveniți la mesaj și apăsați din nou **Găsește factură**."
+msgstr "Go back to the message and click **Get Invoice** again."
+
+msgid "![Factura ciornă cu un preț greșit și creionul din dreptul TVA-ului](images/fsp_06_factura_diferenta.png)"
+msgstr "![The draft bill with a wrong price and the pencil next to the VAT](images/fsp_06_factura_diferenta.png)"
+
+msgid "Factura ciornă cu un preț greșit și creionul din dreptul TVA-ului"
+msgstr "The draft bill with a wrong price and the pencil next to the VAT"
+
+msgid "5. Creați factura din mesaj"
+msgstr "5\\. Create the bill from the message"
+
+msgid "Folosiți acest pas pentru servicii și pentru alte cheltuieli care nu intră în stoc."
+msgstr "Use this step for services and for other expenses that do not go into stock."
+
+msgid "Deschideți mesajul și apăsați **Creează factură**. În panou, butonul este **Creează factura**."
+msgstr "Open the message and click **Create Invoice**. In the panel, the button is also **Create Invoice**."
+
+msgid "Odoo creează o factură furnizor ciornă cu liniile din XML și atașează fișierul. Dacă furnizorul lipsește, Odoo creează contactul cu datele din XML. Dacă factura există deja, Odoo leagă mesajul de ea și nu creează alta."
+msgstr "Odoo creates a draft vendor bill with the lines from the XML and attaches the file. If the vendor is missing, Odoo creates the contact with the data from the XML. If the bill already exists, Odoo links the message to it and does not create another one."
+
+msgid "6. Verificați liniile facturii"
+msgstr "6\\. Check the lines of the bill"
+
+msgid "Apăsați butonul **Factură** de pe mesaj."
+msgstr "Click the **Invoice** button on the message."
+
+msgid "Verificați pe fiecare linie produsul, coloana **Cont** și coloana **Taxe**."
+msgstr "On each line, check the product, the **Account** column and the **Taxes** column."
+
+msgid "Verificați câmpul **Dată contabilă**. Odoo propune ziua în care creați factura, nu data facturii."
+msgstr "Check the **Accounting Date** field. Odoo proposes the day when you create the bill, not the invoice date."
+
+msgid "Dacă factura este dintr-o lună anterioară, întrebați contabilul ce dată folosiți."
+msgstr "If the bill is from a previous month, ask the accountant which date to use."
+
+msgid "![Factura creată din mesaj, cu contul și taxa propuse de Odoo](images/fsp_07_factura_creata.png)"
+msgstr "![The bill created from the message, with the account and the tax proposed by Odoo](images/fsp_07_factura_creata.png)"
+
+msgid "Factura creată din mesaj, cu contul și taxa propuse de Odoo"
+msgstr "The bill created from the message, with the account and the tax proposed by Odoo"
+
+msgid "**Atenție:** Odoo poate propune pentru un serviciu un cont de mărfuri și o taxă pentru bunuri. În exemplu, schimbați contul în **628000** și taxa în **21% S**."
+msgstr "**Warning:** for a service, Odoo can propose an account for goods and a tax for goods. In the example, change the account to **628000** and the tax to **21% S**."
+
+msgid "Odoo caută produsul de pe linie după codul furnizorului, codul de bare, codul intern și denumire. Dacă nu îl găsește, linia rămâne fără produs. Pe o linie cu produs, contul vine din categoria produsului."
+msgstr "Odoo looks for the product on the line by the vendor code, the barcode, the internal code and the name. If it does not find it, the line stays without a product. On a line with a product, the account comes from the product category."
+
+msgid "7. Confirmați factura"
+msgstr "7\\. Confirm the invoice"
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "![Factura furnizor confirmată, cu contul de servicii](images/fsp_08_factura_confirmata.png)"
+msgstr "![The confirmed vendor bill, with the account for services](images/fsp_08_factura_confirmata.png)"
+
+msgid "Factura furnizor confirmată, cu contul de servicii"
+msgstr "The confirmed vendor bill, with the account for services"
+
+msgid "8. Închideți mesajul"
+msgstr "8\\. Close the message"
+
+msgid "Dacă mesajul era deja legat de factura ciornă, starea lui nu se schimbă singură la confirmare."
+msgstr "If the message was already linked to the draft bill, its state does not change automatically at the confirmation."
+
+msgid "Mesajul trece în starea **Efectuat**."
+msgstr "The message moves to the **Done** state."
+
+msgid "![Mesaj în starea Efectuat](images/fsp_09_efectuat.png)"
+msgstr "![Message in the Done state](images/fsp_09_efectuat.png)"
+
+msgid "Mesaj în starea Efectuat"
+msgstr "Message in the Done state"
+
+msgid "Dacă mesajul nu era legat, Odoo îl leagă singur la confirmare. Factura are în acest caz același număr și același furnizor."
+msgstr "If the message was not linked, Odoo links it automatically at the confirmation. In this case, the bill has the same number and the same vendor."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Mesajul este în starea **Eroare**."
+msgstr "The message is in the **Error** state."
+
+msgid "Citiți textul erorii de pe mesaj. Dacă fișierul nu este descărcat, apăsați din nou **Descarcă**."
+msgstr "Read the error text on the message. If the file is not downloaded, click **Download** again."
+
+msgid "Firma cere verificarea facturilor primite."
+msgstr "Your company requires a review of the received bills."
+
+msgid "Apăsați **Acceptă** înainte de **Creează factură**."
+msgstr "Click **Accept** before **Create Invoice**."
+
+msgid "Factura este pentru produse care intră în stoc."
+msgstr "The bill is for products that go into stock."
+
+msgid "Citiți [Facturi din SPV și comanda de achiziție](facturi-furnizori-spv-comanda-de-achizitie.md)."
+msgstr "Read [Bills from SPV and the purchase order](facturi-furnizori-spv-comanda-de-achizitie.md)."
+
+msgid "**Proces:** CB003"
+msgstr "**Process:** CB003"
+

@@ -1,0 +1,220 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Declarația 112: generare și verificare"
+msgstr "Declaration 112: generate and check"
+
+msgid "Declarația 112 raportează contribuțiile, impozitul pe salarii și fiecare persoană asigurată. Odoo o completează din fluturașii lunii. Dumneavoastră o verificați, generați fișierul și o depuneți la ANAF."
+msgstr "Declaration 112 reports the contributions, the income tax on salaries and each insured person. Odoo fills it in from the payslips of the month. You check it, generate the file and submit it to ANAF."
+
+msgid "După verificare, continuați cu [Depunerea și plata declarației 112](declaratia-112-depunere.md)."
+msgstr "After the check, continue with [Submit and pay Declaration 112](declaratia-112-depunere.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Fluturașii lunii sunt în starea **Validat** sau **Plătit**. Vedeți [Calculul salariilor](calcul-salarii.md)."
+msgstr "The payslips of the month are in the **Validated** or **Paid** state. See [Calculate salaries](calcul-salarii.md)."
+
+msgid "Aveți dreptul de **Administrator** la **Contabilitate**."
+msgstr "You have the **Administrator** access right in **Accounting**."
+
+msgid "Firma are CUI, adresă completă și județ."
+msgstr "The company has a CUI (tax identification code), a complete address and a county."
+
+msgid "Fiecare angajat are CNP pe fișa lui."
+msgstr "Each employee has a CNP (personal numeric code) on their form."
+
+msgid "CNP-ul se completează pe fișă, la pagina **REGES**, câmpul **CNP**, sau la pagina **Personal**, câmpul **Nr de identificare**. Pe pagina **Personal** este și câmpul **Casa de asigurări de sănătate**. Completați casa la care este înscris angajatul. Dacă lăsați câmpul gol, Odoo declară casa din județul firmei."
+msgstr "The CNP is filled in on the form, on the **REGES** tab, in the **CNP** field, or on the **Personal** tab, in the **Identification No** field. The **Personal** tab also has the **Health insurance house** field. Fill in the insurance house where the employee is registered. If you leave the field empty, Odoo declares the insurance house of the county of the company."
+
+msgid "Dacă un angajat are concediu medical, completați **Cod diagnostic (D_23)** pe certificat înainte de calculul fluturașului."
+msgstr "If an employee has sick leave, fill in **Diagnosis Code (D_23)** on the certificate before you calculate the payslip."
+
+msgid "1. Completați datele pentru ANAF"
+msgstr "1\\. Fill in the data for ANAF"
+
+msgid "Faceți acest pas o singură dată."
+msgstr "Do this step only once."
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea **Declarații ANAF România**."
+msgstr "Open **Accounting → Configuration → Settings**, the **Romanian ANAF Declarations** section."
+
+msgid "Completați **Cod CAEN**, cu 4 cifre."
+msgstr "Fill in **CAEN Code**, with 4 digits."
+
+msgid "La **Întocmit de**, selectați persoana care întocmește declarația, apoi salvați."
+msgstr "In **Declarations Contact**, select the person who prepares the declaration, then save."
+
+msgid "Pe contactul acelei persoane, completați funcția, adresa de e-mail și telefonul."
+msgstr "On the contact of that person, fill in the job, the email address and the phone."
+
+msgid "![Setările Declarații ANAF România, cu câmpurile Cod CAEN și Întocmit de încadrate](images/d112_06_setari.png)"
+msgstr "![The Romanian ANAF Declarations settings, with the CAEN Code and Declarations Contact fields framed](images/d112_06_setari.png)"
+
+msgid "Setările Declarații ANAF România, cu câmpurile Cod CAEN și Întocmit de încadrate"
+msgstr "The Romanian ANAF Declarations settings, with the CAEN Code and Declarations Contact fields framed"
+
+msgid "2. Creați declarația lunii"
+msgstr "2\\. Create the declaration of the month"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Declarația D112**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → D112 Declaration**."
+
+msgid "Apăsați **Nou** și verificați **Luna** și **Anul**. Odoo propune luna curentă."
+msgstr "Click **New** and check **Month** and **Year**. Odoo proposes the current month."
+
+msgid "La **Tip**, lăsați **Declarație inițială**."
+msgstr "In **Type**, keep **Initial Declaration**."
+
+msgid "Apăsați **Calculează**."
+msgstr "Click **Compute**."
+
+msgid "![Declarația nouă, cu Luna, Tip și butonul Calculează încadrate](images/d112_01_declaratie_noua.png)"
+msgstr "![The new declaration, with Month, Type and the Compute button framed](images/d112_01_declaratie_noua.png)"
+
+msgid "Declarația nouă, cu Luna, Tip și butonul Calculează încadrate"
+msgstr "The new declaration, with Month, Type and the Compute button framed"
+
+msgid "Odoo preia fluturașii lunii și trece declarația în starea **Calculat**. **Termen depunere** și **Termen plată** apar sub **Regim depunere**."
+msgstr "Odoo takes over the payslips of the month and moves the declaration to the **Computed** state. **Filing Deadline** and **Payment Deadline** appear under **Filing Regime**."
+
+msgid "În regim lunar, termenul este 25 a lunii următoare. Termenul de 25 decembrie devine 21 decembrie sau ultima zi lucrătoare dinainte."
+msgstr "In the monthly regime, the deadline is the 25th of the following month. The December 25 deadline becomes December 21 or the last working day before it."
+
+msgid "În regim trimestrial, depuneți câte o declarație pentru fiecare lună, până la 25 a lunii de după trimestru."
+msgstr "In the quarterly regime, you submit one declaration for each month, by the 25th of the month after the quarter."
+
+msgid "Dacă un angajat are concediu medical, depuneți declarația acelei luni până la 25 a lunii următoare. Același termen se aplică atunci când un angajat pierde calitatea de asigurat. Dacă încetarea este în luna a doua, depuneți atunci și declarația primei luni."
+msgstr "If an employee has sick leave, submit the declaration of that month by the 25th of the following month. The same deadline applies when an employee stops being insured. If the termination is in the second month, also submit then the declaration of the first month."
+
+msgid "3. Verificați totalurile și angajații"
+msgstr "3\\. Check the totals and the employees"
+
+msgid "La **Totaluri**, comparați numărul de angajați și sumele cu statul de plată."
+msgstr "In **Totals**, compare the number of employees and the amounts with the payroll statement."
+
+msgid "Pe pagina **Angajați**, comparați pe fiecare linie zilele, venitul brut, contribuțiile și impozitul cu fluturașul."
+msgstr "On the **Employees** tab, compare on each line the days, the gross income, the contributions and the income tax with the payslip."
+
+msgid "**Total Venit Brut** nu cuprinde indemnizația din FNUASS."
+msgstr "**Total Gross** does not include the allowance from FNUASS."
+
+msgid "![Declarația calculată, cu totalurile și lista angajaților încadrate](images/d112_02_calculata.png)"
+msgstr "![The calculated declaration, with the totals and the list of employees framed](images/d112_02_calculata.png)"
+
+msgid "Declarația calculată, cu totalurile și lista angajaților încadrate"
+msgstr "The calculated declaration, with the totals and the list of employees framed"
+
+msgid "În exemplu, declarația din decembrie 2026 are 3 angajați."
+msgstr "In the example, the December 2026 declaration has 3 employees."
+
+msgid "**Atenție:** un nou calcul nu actualizează liniile existente. Dacă modificați un fluturaș, apăsați **Resetează** și ștergeți linia angajatului. Apoi apăsați **Calculează**."
+msgstr "**Warning:** a new calculation does not update the existing lines. If you change a payslip, click **Reset** and delete the line of the employee. Then click **Compute**."
+
+msgid "4. Căutați erorile fiscale"
+msgstr "4\\. Look for the tax errors"
+
+msgid "Apăsați **Verifică**."
+msgstr "Click **Check**."
+
+msgid "Citiți numărul constatărilor în istoricul din dreapta."
+msgstr "Read the number of findings in the history on the right."
+
+msgid "![Butonul Verifică și mesajul cu 0 constatări, încadrate](images/d112_03_verificare.png)"
+msgstr "![The Check button and the message with 0 findings, framed](images/d112_03_verificare.png)"
+
+msgid "Butonul Verifică și mesajul cu 0 constatări, încadrate"
+msgstr "The Check button and the message with 0 findings, framed"
+
+msgid "Dacă există constatări, ele apar pe pagina **Verificare**. Corectați linia și apăsați din nou **Verifică**. Verificarea nu blochează exportul."
+msgstr "If there are findings, they appear on the **Checks** tab. Correct the line and click **Check** again. The check does not block the export."
+
+msgid "5. Comparați declarația cu contabilitatea"
+msgstr "5\\. Compare the declaration with the accounting"
+
+msgid "Înainte de acest pas, postați notele contabile ale salariilor. Vedeți [Contabilizarea salariilor](contabilizare-salarii.md)."
+msgstr "Before this step, post the salary journal entries. See [Post the salaries](contabilizare-salarii.md)."
+
+msgid "Apăsați **Reconciliază contabil**."
+msgstr "Click **Reconcile Accounting**."
+
+msgid "Deschideți pagina **Reconciliere contabilă**."
+msgstr "Open the **Accounting Reconciliation** tab."
+
+msgid "Verificați coloana cu diferența pentru fiecare obligație."
+msgstr "Check the difference column for each obligation."
+
+msgid "![Pagina Reconciliere contabilă, cu butonul, pagina și lista obligațiilor încadrate](images/d112_04_reconciliere.png)"
+msgstr "![The Accounting Reconciliation tab, with the button, the tab and the list of obligations framed](images/d112_04_reconciliere.png)"
+
+msgid "Pagina Reconciliere contabilă, cu butonul, pagina și lista obligațiilor încadrate"
+msgstr "The Accounting Reconciliation tab, with the button, the tab and the list of obligations framed"
+
+msgid "Liniile în limita toleranței sunt verzi, iar celelalte sunt roșii. Toleranța implicită este 1 leu și se modifică în setările ANAF. Diferența de câțiva bani la contribuția pentru muncă vine din rotunjirea la leu. Acolo puteți bloca exportul când există diferențe."
+msgstr "The lines within the tolerance are green and the others are red. The default tolerance is 1 leu and is changed in the ANAF settings. The difference of a few bani on the labor contribution comes from rounding to the leu. There you can block the export when there are differences."
+
+msgid "6. Validați declarația"
+msgstr "6\\. Validate the declaration"
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "Odoo verifică datele angajaților și trece declarația în starea **Validat**. Dacă lipsește ceva, afișează lista problemelor."
+msgstr "Odoo checks the data of the employees and moves the declaration to the **Validated** state. If something is missing, it shows the list of problems."
+
+msgid "![Fereastra cu mesajul că trei angajați nu au CNP](images/d112_05_eroare_cnp.png)"
+msgstr "![The window with the message that three employees have no CNP](images/d112_05_eroare_cnp.png)"
+
+msgid "Fereastra cu mesajul că trei angajați nu au CNP"
+msgstr "The window with the message that three employees have no CNP"
+
+msgid "Completați CNP-ul pe linia din pagina **Angajați** și pe fișa angajatului. Apoi validați din nou."
+msgstr "Fill in the CNP on the line of the **Employees** tab and on the employee form. Then validate again."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Mesaj sau situație"
+msgstr "Message or situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Angajatul '…' nu are CNP completat."
+msgstr "The employee '…' has no CNP filled in."
+
+msgid "Completați CNP-ul pe linie și pe fișa angajatului."
+msgstr "Fill in the CNP on the line and on the employee form."
+
+msgid "Există deja o declarație D112 pentru această companie, perioadă și tip."
+msgstr "There is already a D112 declaration for this company, period and type."
+
+msgid "Deschideți declarația existentă din listă."
+msgstr "Open the existing declaration from the list."
+
+msgid "Un angajat lipsește din listă"
+msgstr "An employee is missing from the list"
+
+msgid "Verificați starea și luna fluturașului. Apoi resetați și calculați din nou."
+msgstr "Check the state and the month of the payslip. Then reset and calculate again."
+
+msgid "Ștergeți un fluturaș după calcul"
+msgstr "You delete a payslip after the calculation"
+
+msgid "Ștergeți și linia lui din declarație."
+msgstr "Also delete its line from the declaration."
+

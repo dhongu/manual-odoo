@@ -1,0 +1,115 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Închiderea casei: vânzările din magazin"
+msgstr "Cash register closing: in-store sales"
+
+msgid "Dacă magazinul vinde prin comenzi de vânzare, fără punct de vânzare, folosiți **Raport Z vânzări magazin**. Raportul adună documentele cu bon tipărit din Odoo, pentru comparația cu raportul Z al casei."
+msgstr "If the store sells through sales orders, without a point of sale, use **Store Sales Z Report**. The report collects the documents with a receipt printed from Odoo, to compare them with the Z report of the cash register."
+
+msgid "**Atenție:** comenzile din **Punct de vânzare** nu au locul aici. Pentru ele, vedeți [Închiderea casei: raportul Z în Odoo](inchidere-casa-raport-z.md)."
+msgstr "**Warning:** the orders from **Point of Sale** do not belong here. For them, see [Cash register closing: the Z report in Odoo](inchidere-casa-raport-z.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Jurnalul de vânzări al magazinului are bifa **Jurnal bon fiscal**."
+msgstr "The sales journal of the store has **Fiscal Receipts Journal** selected."
+
+msgid "Jurnalele de plată ale magazinului au **Cod ECR** completat, după programarea casei."
+msgstr "The payment journals of the store have **Cod ECR** filled in, according to the programming of the cash register."
+
+msgid "Aveți dreptul **Facturare** în Odoo."
+msgstr "You have the **Invoicing** access right in Odoo."
+
+msgid "Vânzările sunt făcute conform [Vânzarea din magazin cu factură și bon fiscal](vanzarea-din-magazin-cu-factura-si-bon-fiscal.md)."
+msgstr "The sales are made as in [In-store sale with invoice and fiscal receipt](vanzarea-din-magazin-cu-factura-si-bon-fiscal.md)."
+
+msgid "1. Generați raportul"
+msgstr "1\\. Generate the report"
+
+msgid "Deschideți **Facturare → Contabilitate → Raport Z vânzări magazin**."
+msgstr "Open **Invoicing → Accounting → Store Sales Z Report**."
+
+msgid "Alegeți **Data de început**, **Data de sfârșit** și **Jurnale bonuri fiscale** ale casei."
+msgstr "Select **Start Date**, **End Date** and the **Fiscal Receipt Journals** of the cash register."
+
+msgid "Apăsați **Afișează**."
+msgstr "Click **Show**."
+
+msgid "Odoo afișează documentele și totalurile. Selecția se face după data facturii."
+msgstr "Odoo shows the documents and the totals. The selection is based on the invoice date."
+
+msgid "![Raportul Z al vânzărilor din magazin cu documentele, totalurile și diferența zero](images/z_07_raport_magazin.png)"
+msgstr "![Z report of in-store sales with the documents, the totals and zero difference](images/z_07_raport_magazin.png)"
+
+msgid "Raportul Z al vânzărilor din magazin cu documentele, totalurile și diferența zero"
+msgstr "Z report of in-store sales with the documents, the totals and zero difference"
+
+msgid "2. Comparați cu raportul Z al casei"
+msgstr "2\\. Compare with the Z report of the cash register"
+
+msgid "Verificați că **Diferență** este 0."
+msgstr "Make sure that the **Difference** is 0."
+
+msgid "Comparați **Total** și filele **Totaluri pe cote TVA** și **Totaluri pe plăți** cu raportul casei."
+msgstr "Compare **Total** and the **Tax Totals** and **Payment Totals** tabs with the report of the cash register."
+
+msgid "Dacă totalul nu se potrivește, comparați fila **Bonuri** cu banda casei."
+msgstr "If the total does not match, compare the **Receipts** tab with the journal roll of the cash register."
+
+msgid "Apăsați **Tipărește** și păstrați raportul lângă raportul Z."
+msgstr "Click **Print** and keep the report together with the Z report."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Raportul este gol"
+msgstr "The report is empty"
+
+msgid "Verificați bifa de pe jurnal, data și starea documentelor."
+msgstr "Check the checkbox on the journal, the date and the state of the documents."
+
+msgid "**Diferență** nu este 0"
+msgstr "The **Difference** is not 0"
+
+msgid "Verificați că fiecare document este încasat și plata este legată de el."
+msgstr "Make sure that each document is paid and the payment is linked to it."
+
+msgid "Factură încasată în altă zi"
+msgstr "Invoice paid on another day"
+
+msgid "Bonul se emite în ziua încasării. Raportul folosește data facturii, deci notați diferența lângă raportul Z."
+msgstr "The receipt is issued on the day of the payment. The report uses the invoice date, so note the difference next to the Z report."
+
+msgid "Bon transformat în factură"
+msgstr "Receipt turned into an invoice"
+
+msgid "Bonul rămâne în raportul Z al casei, dar lipsește din raportul Odoo. Adăugați-l manual la comparație."
+msgstr "The receipt stays in the Z report of the cash register but is missing from the Odoo report. Add it to the comparison by hand."
+
+msgid "Raportul arată retururi"
+msgstr "The report shows returns"
+
+msgid "Retururile nu apar pe raportul Z al casei."
+msgstr "Returns do not appear on the Z report of the cash register."
+

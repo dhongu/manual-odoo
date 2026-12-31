@@ -1,0 +1,160 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Generare sarcini recurente"
+msgstr "Generate recurring tasks"
+
+msgid "O sarcină recurentă se reface singură, la un interval ales: zile, săptămâni, luni sau ani. Folosiți-o pentru activități regulate, ca să nu le uitați."
+msgstr "A recurring task repeats itself at a chosen interval: days, weeks, months, or years. Use it for regular activities, so that you do not forget them."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Proiectul are etape. Vedeți articolul [Crearea și editarea etapelor sarcinii](crearea-si-editarea-etapelor-sarcinii.md)."
+msgstr "The project has stages. See the article [Create and edit task stages](crearea-si-editarea-etapelor-sarcinii.md)."
+
+msgid "În exemplu, sarcina „Verificare extinctoare” se repetă în fiecare lună."
+msgstr "In the example, the task \"Fire extinguisher check\" repeats every month."
+
+msgid "1. Activați sarcinile recurente pe proiect"
+msgstr "1\\. Enable recurring tasks on the project"
+
+msgid "Deschideți **Proiect → Proiecte**."
+msgstr "Open **Project → Projects**."
+
+msgid "Pe cardul proiectului, apăsați **⋮** și apoi **Setări**."
+msgstr "On the project card, click **⋮**, then **Settings**."
+
+msgid "Deschideți pagina **Setări**."
+msgstr "Open the **Settings** tab."
+
+msgid "La **Management sarcină**, bifați **Sarcini recurente** și salvați."
+msgstr "Under **Tasks Management**, select **Recurring Tasks** and save."
+
+msgid "![Setările proiectului, cu bifa Sarcini recurente încadrată](images/rec_01_activare.png)"
+msgstr "![The project settings, with the Recurring Tasks checkbox highlighted](images/rec_01_activare.png)"
+
+msgid "Setările proiectului, cu bifa Sarcini recurente încadrată"
+msgstr "The project settings, with the Recurring Tasks checkbox highlighted"
+
+msgid "2. Creați sarcina și stabiliți recurența"
+msgstr "2\\. Create the task and set the recurrence"
+
+msgid "Creați sarcina în proiect. Vedeți articolul [Crearea și configurarea unei sarcini](crearea-si-configurarea-unei-sarcini.md)."
+msgstr "Create the task in the project. See the article [Create and configure a task](crearea-si-configurarea-unei-sarcini.md)."
+
+msgid "Deschideți sarcina și completați **Termen limita** (1)."
+msgstr "Open the task and fill in **Deadline** (1)."
+
+msgid "Apăsați butonul cu săgeată de lângă termen (2)."
+msgstr "Click the arrow button next to the deadline (2)."
+
+msgid "La **Repetă în fiecare**, introduceți numărul (3) și selectați unitatea (4)."
+msgstr "In **Repeat Every**, enter the number (3) and select the unit (4)."
+
+msgid "Selectați **Pentru totdeauna** sau **Până la** (5) și salvați."
+msgstr "Select **Forever** or **Until** (5) and save."
+
+msgid "![Sarcina Verificare extinctoare cu termenul, butonul de recurență și setarea de repetare lunară](images/rec_02_recurenta.png)"
+msgstr "![The Fire extinguisher check task with the deadline, the recurrence button, and the monthly repeat setting](images/rec_02_recurenta.png)"
+
+msgid "Sarcina Verificare extinctoare cu termenul, butonul de recurență și setarea de repetare lunară"
+msgstr "The Fire extinguisher check task with the deadline, the recurrence button, and the monthly repeat setting"
+
+msgid "Dacă selectați **Până la**, completați și data de sfârșit. Butonul apare numai la sarcinile principale, nu la subsarcini."
+msgstr "If you select **Until**, also fill in the end date. The button appears only on main tasks, not on sub-tasks."
+
+msgid "3. Finalizați sarcina"
+msgstr "3\\. Complete the task"
+
+msgid "Odoo creează următoarea sarcină când închideți sarcina curentă."
+msgstr "Odoo creates the next task when you close the current task."
+
+msgid "Apăsați butonul stării (1)."
+msgstr "Click the status button (1)."
+
+msgid "Selectați **Efectuat** (2)."
+msgstr "Select **Done** (2)."
+
+msgid "![Meniul stării sarcinii, cu opțiunea Efectuat încadrată](images/rec_03_finalizare.png)"
+msgstr "![The task status menu, with the Done option highlighted](images/rec_03_finalizare.png)"
+
+msgid "Meniul stării sarcinii, cu opțiunea Efectuat încadrată"
+msgstr "The task status menu, with the Done option highlighted"
+
+msgid "Starea **Anulat** închide și ea sarcina și declanșează următoarea apariție."
+msgstr "The **Cancelled** status also closes the task and creates the next occurrence."
+
+msgid "4. Verificați sarcina nouă"
+msgstr "4\\. Check the new task"
+
+msgid "Pe sarcina închisă, apăsați butonul **Sarcini recurente**."
+msgstr "On the closed task, click the **Recurring Tasks** button."
+
+msgid "Deschideți sarcina deschisă din listă."
+msgstr "Open the open task from the list."
+
+msgid "![Lista sarcinilor recurente, cu apariția închisă și cea nouă](images/rec_04_lista_recurente.png)"
+msgstr "![The list of recurring tasks, with the closed occurrence and the new one](images/rec_04_lista_recurente.png)"
+
+msgid "Lista sarcinilor recurente, cu apariția închisă și cea nouă"
+msgstr "The list of recurring tasks, with the closed occurrence and the new one"
+
+msgid "Sarcina nouă preia titlul, persoana alocată, etichetele și descrierea. Termenul se mută cu un interval (1), în exemplu la 15 februarie 2027. Butonul **Sarcini recurente** (2) arată câte apariții există."
+msgstr "The new task takes the title, assignee, tags, and description. The deadline moves by one interval (1), in the example to February 15, 2027. The **Recurring Tasks** button (2) shows how many occurrences there are."
+
+msgid "![Sarcina nouă, cu termenul mutat cu o lună și butonul Sarcini recurente](images/rec_05_sarcina_noua.png)"
+msgstr "![The new task, with the deadline moved by one month and the Recurring Tasks button](images/rec_05_sarcina_noua.png)"
+
+msgid "Sarcina nouă, cu termenul mutat cu o lună și butonul Sarcini recurente"
+msgstr "The new task, with the deadline moved by one month and the Recurring Tasks button"
+
+msgid "Sarcina nouă pornește în prima etapă a proiectului, cu prioritatea cea mai mică."
+msgstr "The new task starts in the first stage of the project, with the lowest priority."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Vreți să opriți recurența"
+msgstr "You want to stop the recurrence"
+
+msgid "Pe ultima sarcină deschisă, apăsați din nou butonul cu săgeată și salvați."
+msgstr "On the last open task, click the arrow button again and save."
+
+msgid "Nu vedeți butonul cu săgeată"
+msgstr "You do not see the arrow button"
+
+msgid "Verificați bifa **Sarcini recurente** pe proiect."
+msgstr "Check the **Recurring Tasks** checkbox on the project."
+
+msgid "Sarcina nouă nu apare"
+msgstr "The new task does not appear"
+
+msgid "Verificați data de la **Până la**: după ea, Odoo nu mai creează sarcini."
+msgstr "Check the date in **Until**: after it, Odoo does not create more tasks."
+
+msgid "Documentația Odoo: [Sarcini recurente](https://www.odoo.com/documentation/20.0/ro/applications/services/project/tasks/recurring_tasks.html)."
+msgstr "Odoo documentation: [Recurring tasks](https://www.odoo.com/documentation/20.0/ro/applications/services/project/tasks/recurring_tasks.html)."
+
+msgid "**Proces:** PT005"
+msgstr "**Process:** PT005"
+

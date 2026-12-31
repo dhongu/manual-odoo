@@ -1,0 +1,109 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Confirmări de sold: trimitere și răspunsuri"
+msgstr "Balance confirmations: sending and replies"
+
+msgid "Trimiteți extrasele dintr-o campanie și urmăriți cine a răspuns. Campania o creați ca în [Confirmarea soldurilor cu partenerii](confirmarea-soldurilor-cu-partenerii-extras-de-cont.md)."
+msgstr "Send the statements from a campaign and follow who replied. To create the campaign, see [Balance confirmation with partners](confirmarea-soldurilor-cu-partenerii-extras-de-cont.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Campania este în starea **Generat** și ați verificat PDF-urile."
+msgstr "The campaign is in the **Generated** state and you checked the PDFs."
+
+msgid "Trimiterea de e-mail din Odoo este configurată."
+msgstr "The sending of emails from Odoo is configured."
+
+msgid "1. Trimiteți extrasele"
+msgstr "1\\. Send the statements"
+
+msgid "**Atenție:** e-mailurile pleacă imediat către parteneri. Trimiterea nu poate fi anulată."
+msgstr "**Warning:** the emails go to the partners immediately. You cannot undo the sending."
+
+msgid "Apăsați **Trimite email-urile**."
+msgstr "Click **Send Emails**."
+
+msgid "Liniile cu adresă trec în **Trimis** și primesc **Data trimiterii**. Când toți partenerii cu e-mail au primit extrasul, campania trece în **Finalizat**. Starea nu înseamnă că au răspuns. Mesajul cu PDF-ul rămâne în istoricul partenerului."
+msgstr "The lines with an address move to **Sent** and get a **Sent Date**. When all partners with an email address received the statement, the campaign moves to **Done**. This state does not mean that they replied. The message with the PDF stays in the history of the partner."
+
+msgid "![Campania trimisă, cu butonul Răspunsuri de verificat, butonul de trimitere și liniile](images/csp_06_trimise.png)"
+msgstr "![The sent campaign, with the Replies to Review button, the send button and the lines](images/csp_06_trimise.png)"
+
+msgid "Campania trimisă, cu butonul Răspunsuri de verificat, butonul de trimitere și liniile"
+msgstr "The sent campaign, with the Replies to Review button, the send button and the lines"
+
+msgid "Pentru o linie **Fără email**, completați adresa pe fișă și apăsați din nou **Trimite email-urile**. Liniile deja trimise nu se retrimit."
+msgstr "For a line in **No Email**, fill in the address on the partner form and click **Send Emails** again. The lines already sent are not sent again."
+
+msgid "Sau descărcați PDF-ul și trimiteți-l prin poștă sau curier."
+msgstr "Or download the PDF and send it by post or courier."
+
+msgid "Pentru o linie **Eroare**, verificați adresa și trimiteți din nou. Dacă eroarea rămâne, cereți ajutorul administratorului."
+msgstr "For a line in **Error**, check the address and send again. If the error stays, ask the administrator for help."
+
+msgid "2. Marcați răspunsurile"
+msgstr "2\\. Mark the replies"
+
+msgid "Liniile trimise sunt în **Așteaptă răspuns**. Dacă primirea e-mailurilor este configurată, un răspuns trece linia în **Răspuns primit**. Dacă partenerul trimite un e-mail nou, marcați linia manual. **Răspunsuri de verificat** arată câte linii așteaptă citirea."
+msgstr "The sent lines are in **Awaiting Response**. If the receiving of emails is configured, a reply moves the line to **Reply Received**. If the partner sends a new email, mark the line manually. **Replies to Review** shows how many lines you must read."
+
+msgid "Deschideți **Contabilitate → Clienți → Răspunsuri la confirmările de sold**."
+msgstr "Open **Accounting → Customers → Balance Confirmation Responses**."
+
+msgid "Citiți răspunsul cu butonul de mesaje de la capătul liniei."
+msgstr "Read the reply with the messages button at the end of the line."
+
+msgid "Apăsați bifa pentru **Confirmat** sau X pentru **Neconfirmat**."
+msgstr "Click the check mark for **Confirmed** or X for **Not Confirmed**."
+
+msgid "Păstrați răspunsul semnat la documentele inventarierii. Bifa din Odoo nu îl înlocuiește."
+msgstr "Keep the signed reply with the inventory documents. The check mark in Odoo does not replace it."
+
+msgid "Dacă partenerul nu răspunde, soldul nu este confirmat. Reveniți cu o solicitare sau faceți un punctaj scris cu partenerul. Stabiliți cu contabilul ce documente păstrați."
+msgstr "If the partner does not reply, the balance is not confirmed. Send a new request or make a written reconciliation with the partner. Agree with the accountant which documents to keep."
+
+msgid "3. Notați diferențele"
+msgstr "3\\. Record the differences"
+
+msgid "Pentru un răspuns **Neconfirmat**, completați direct în listă:"
+msgstr "For a **Not Confirmed** reply, fill in directly in the list:"
+
+msgid "**Soldul partenerului**, din răspunsul lui;"
+msgstr "**Partner's Balance**, from the reply of the partner;"
+
+msgid "**Observații răspuns**, adică motivul diferenței."
+msgstr "**Response Notes**, which is the reason for the difference."
+
+msgid "![Lista răspunsurilor, cu răspunsul Neconfirmat, soldul partenerului, diferența și butoanele](images/csp_07_raspunsuri.png)"
+msgstr "![The list of replies, with the Not Confirmed reply, the balance of the partner, the difference and the buttons](images/csp_07_raspunsuri.png)"
+
+msgid "Lista răspunsurilor, cu răspunsul Neconfirmat, soldul partenerului, diferența și butoanele"
+msgstr "The list of replies, with the Not Confirmed reply, the balance of the partner, the difference and the buttons"
+
+msgid "Odoo calculează **Diferență**. În exemplu: 94.940,90 lei minus 94.000,00 lei înseamnă 940,90 lei. După ce aflați cauza, corectați înregistrările sau cereți partenerului să le corecteze pe ale lui."
+msgstr "Odoo calculates the **Difference**. In the example: 94,940.90 lei minus 94,000.00 lei is 940.90 lei. After you find the cause, correct your entries or ask the partner to correct theirs."
+
+msgid "**Atenție:** la **Neconfirmat**, completați **Soldul partenerului**. Dacă rămâne gol, diferența se calculează față de zero."
+msgstr "**Warning:** for **Not Confirmed**, fill in **Partner's Balance**. If it stays empty, the difference is calculated from zero."
+
+msgid "Lista are filtrele **Așteaptă răspuns**, **Răspuns primit**, **Confirmat** și **Neconfirmat**. Grupați după **Campanie** sau **Răspuns**."
+msgstr "The list has the filters **Awaiting Response**, **Reply Received**, **Confirmed** and **Not Confirmed**. Group by **Campaign** or **Response**."
+
+msgid "**Proces:** CB030"
+msgstr "**Process:** CB030"
+

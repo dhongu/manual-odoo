@@ -1,0 +1,355 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Controlul costului, marjei și profitului pe vânzări"
+msgstr "Control of cost, margin and profit on sales"
+
+msgid "Odoo calculează marja pe comandă, dar nu oprește vânzarea sub cost. Cu funcțiile de mai jos alegeți reacția, ascundeți costul și urmăriți profitul realizat."
+msgstr "Odoo calculates the margin on the order, but does not stop a sale below cost. With the functions below you choose the reaction, hide the cost and follow the realized profit."
+
+msgid "Articolul este pentru managerul de vânzări, pentru operatori și pentru cel care analizează profitul."
+msgstr "The article is for the sales manager, for operators and for whoever analyzes the profit."
+
+msgid "Ce face Odoo standard și ce se adaugă"
+msgstr "What standard Odoo does and what is added"
+
+msgid "Odoo standard"
+msgstr "Standard Odoo"
+
+msgid "Ce se adaugă"
+msgstr "What is added"
+
+msgid "Calculează **Marja** pe linie și pe comandă"
+msgstr "Calculates **Margin** on the line and on the order"
+
+msgid "Avertizează sau blochează vânzarea sub cost"
+msgstr "Warns about or blocks a sale below cost"
+
+msgid "Are coloanele opționale **Costul unității**, **Marja** și **Marjă (%)**"
+msgstr "Has the optional **Unit Cost**, **Margin** and **Margin (%)** columns"
+
+msgid "Arată aceste coloane doar persoanelor cu drept"
+msgstr "Shows these columns only to people with the right"
+
+msgid "Păstrează pe linie costul din momentul adăugării ei"
+msgstr "Keeps on the line the cost from the moment it was added"
+
+msgid "Poate aduce la zi costul liniilor nelivrate (opțional)"
+msgstr "Can update the cost of undelivered lines (optional)"
+
+msgid "Are măsura **Marja** în raportul **Vânzări → Raportare → Vânzări**"
+msgstr "Has the **Margin** measure in the **Sales → Reporting → Sales** report"
+
+msgid "Adaugă **Raport analiză profit** pe facturi"
+msgstr "Adds the **Sale Margin Report** on invoices"
+
+msgid "Nu are cost total în lista de comenzi"
+msgstr "Has no total cost in the list of orders"
+
+msgid "Adaugă coloana **Costul mărfurilor**"
+msgstr "Adds the **Cost of Goods** column"
+
+msgid "Ia costul din fișa produsului pentru un kit"
+msgstr "Takes the cost from the product form for a kit"
+
+msgid "Adună costul componentelor kitului pe linie"
+msgstr "Adds up the cost of the kit components on the line"
+
+msgid "Nu pune bonurile de casă în raportul pe facturi"
+msgstr "Does not put the store receipts in the invoice report"
+
+msgid "Adaugă bonurile nefacturate în raportul de profit"
+msgstr "Adds the uninvoiced receipts to the profit report"
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de un administrator pentru setări și drepturi."
+msgstr "You need an administrator for settings and access rights."
+
+msgid "Completați câmpul **Cost** pe produse, în pagina **Informații generale**. Fără cost, Odoo nu semnalează nimic."
+msgstr "Fill in the **Cost** field on the products, on the **General Information** tab. Without a cost, Odoo flags nothing."
+
+msgid "Stabiliți cu conducerea ce se întâmplă la o vânzare sub cost. Este o decizie a conducerii."
+msgstr "Decide with management what happens at a sale below cost. It is a management decision."
+
+msgid "**Atenție:** legea (OG 99/2000, art. 17) interzice comercianților să vândă în pierdere, adică la un preț egal cu costul de achiziție sau mai mic. Există excepții, de exemplu lichidarea și soldarea. Confirmați cazurile permise cu un consultant juridic."
+msgstr "**Warning:** in Romania, the law (Government Ordinance 99/2000, art. 17) forbids traders to sell at a loss, that is at a price equal to or lower than the acquisition cost. There are exceptions, for example liquidation and clearance sales. Confirm the permitted cases with a legal adviser."
+
+msgid "1. Alegeți reacția la vânzarea sub cost"
+msgstr "1\\. Choose the reaction to a sale below cost"
+
+msgid "Deschideți **Setări → Vânzări**, secțiunea **Prețuri**."
+msgstr "Open **Settings → Sales**, **Pricing** section."
+
+msgid "La **Vânzare sub cost**, selectați un mod. Apoi salvați."
+msgstr "At **Selling below cost**, select a mode. Then save."
+
+msgid "Mod"
+msgstr "Mode"
+
+msgid "Ce face Odoo"
+msgstr "What Odoo does"
+
+msgid "Când se potrivește"
+msgstr "When it fits"
+
+msgid "**Blochează vânzarea** (implicit)"
+msgstr "**Block the sale** (default)"
+
+msgid "refuză prețul sub cost, în momentele descrise în pasul 2"
+msgstr "refuses a price below cost, at the moments described in step 2"
+
+msgid "vânzarea sub cost este o greșeală"
+msgstr "a sale below cost is a mistake"
+
+msgid "**Doar avertisment**"
+msgstr "**Warn only**"
+
+msgid "marchează linia și lasă comanda să continue"
+msgstr "flags the line and lets the order continue"
+
+msgid "lichidări de stoc, marfă perisabilă"
+msgstr "stock liquidations, perishable goods"
+
+msgid "**Fără verificare**"
+msgstr "**No check**"
+
+msgid "nu semnalează nimic"
+msgstr "flags nothing"
+
+msgid "urmăriți marja doar în rapoarte"
+msgstr "you follow the margin only in reports"
+
+msgid "![Setări Vânzări, secțiunea Prețuri: câmpul Vânzare sub cost pe Doar avertisment și Limită de marjă](../images/mrj_01_setari_politica.png)"
+msgstr "![Sales settings, Pricing section: the Selling below cost field set to Warn only and Margin limit](../images/mrj_01_setari_politica.png)"
+
+msgid "Setări Vânzări, secțiunea Prețuri: câmpul Vânzare sub cost pe Doar avertisment și Limită de marjă"
+msgstr "Sales settings, Pricing section: the Selling below cost field set to Warn only and Margin limit"
+
+msgid "**Atenție:** modul se setează pe fiecare companie. O companie nouă pornește cu **Blochează vânzarea**."
+msgstr "**Warning:** the mode is set for each company. A new company starts with **Block the sale**."
+
+msgid "![Setările Vânzare sub cost, cu bifa Verifică marja doar la confirmare, și Costul de azi pe liniile nelivrate](../images/mrj_14_verifica_la_confirmare.png)"
+msgstr "![The Selling below cost settings, with the Check margin on confirmation only checkbox, and Today's cost on undelivered lines](../images/mrj_14_verifica_la_confirmare.png)"
+
+msgid "Setările Vânzare sub cost, cu bifa Verifică marja doar la confirmare, și Costul de azi pe liniile nelivrate"
+msgstr "The Selling below cost settings, with the Check margin on confirmation only checkbox, and Today's cost on undelivered lines"
+
+msgid "2. Stabiliți limita de marjă"
+msgstr "2\\. Set the margin limit"
+
+msgid "Completați **Limită de marjă (%)**, în același loc."
+msgstr "Fill in **Margin limit (%)**, in the same place."
+
+msgid "Valoare"
+msgstr "Value"
+
+msgid "Ce semnalează Odoo"
+msgstr "What Odoo flags"
+
+msgid "0"
+msgstr "0"
+
+msgid "doar marjele negative"
+msgstr "only negative margins"
+
+msgid "negativă, de exemplu −10"
+msgstr "negative, for example −10"
+
+msgid "pierderile mai mari de 10%"
+msgstr "losses greater than 10%"
+
+msgid "pozitivă, de exemplu 5"
+msgstr "positive, for example 5"
+
+msgid "și marjele pe plus, sub 5%"
+msgstr "also positive margins below 5%"
+
+msgid "Cu limita 0, Odoo nu semnalează vânzarea la un preț egal cu costul. Pentru a o semnala, puneți o limită pozitivă mică."
+msgstr "With limit 0, Odoo does not flag a sale at a price equal to the cost. To flag it, set a small positive limit."
+
+msgid "Pentru modul **Blochează vânzarea**, puteți bifa **Verifică marja doar la confirmare**."
+msgstr "For the **Block the sale** mode, you can select **Check margin on confirmation only**."
+
+msgid "Momentul verificării depinde de această bifă. Tabelul este pentru un utilizator fără drept de trecere."
+msgstr "The moment of the check depends on this checkbox. The table is for a user without the override right."
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Fără bifă"
+msgstr "Without the checkbox"
+
+msgid "Cu bifă"
+msgstr "With the checkbox"
+
+msgid "Ofertă nouă, copiată sau linie nouă pe ofertă"
+msgstr "New or copied quotation, or new line on a quotation"
+
+msgid "se salvează; **Confirmă** este refuzat"
+msgstr "is saved; **Confirm** is refused"
+
+msgid "Modificarea unei linii salvate"
+msgstr "Change of a saved line"
+
+msgid "refuzată la salvare"
+msgstr "refused on save"
+
+msgid "se salvează; verificarea este la **Confirmă**"
+msgstr "is saved; the check is at **Confirm**"
+
+msgid "Linie nouă sau modificată pe o comandă confirmată"
+msgstr "New or changed line on a confirmed order"
+
+msgid "acceptată, fără verificare"
+msgstr "accepted, without a check"
+
+msgid "Confirmarea compară prețul cu costul de pe linie. O scumpire a produsului după ofertă nu oprește confirmarea."
+msgstr "Confirmation compares the price with the cost on the line. A product price increase after the quotation does not stop the confirmation."
+
+msgid "Comenzile din magazinul online și din marketplace nu se verifică."
+msgstr "Orders from the online store and from the marketplace are not checked."
+
+msgid "**Atenție:** limita și bifa sunt comune tuturor companiilor. Doar modul diferă de la o companie la alta."
+msgstr "**Warning:** the limit and the checkbox are shared by all companies. Only the mode differs from one company to another."
+
+msgid "Valoarea negativă tolerează pierderea la marcarea liniei. În modul **Blochează vânzarea**, un preț sub cost este refuzat și cu limită negativă."
+msgstr "A negative value tolerates the loss when marking the line. In the **Block the sale** mode, a price below cost is refused also with a negative limit."
+
+msgid "3. Folosiți costul de azi (opțional)"
+msgstr "3\\. Use today's cost (optional)"
+
+msgid "Implicit, o ofertă păstrează costul din ziua în care ați adăugat linia."
+msgstr "By default, a quotation keeps the cost of the day when you added the line."
+
+msgid "Bifați **Costul de azi pe liniile nelivrate**. Apoi salvați."
+msgstr "Select **Today's cost on undelivered lines**. Then save."
+
+msgid "Cu bifa pusă, Odoo aduce costul la zi:"
+msgstr "With the checkbox selected, Odoo updates the cost:"
+
+msgid "la confirmarea comenzii, apoi verifică prețul în modul **Blochează vânzarea**;"
+msgstr "at order confirmation, then checks the price in the **Block the sale** mode;"
+
+msgid "cu butonul **Actualizare cost** de pe comandă;"
+msgstr "with the **Update Cost** button on the order;"
+
+msgid "prin acțiunea programată **Vânzări: actualizează costul liniilor nelivrate**."
+msgstr "through the **Sale: update the cost of the undelivered lines** scheduled action."
+
+msgid "Acțiunea programată este inactivă la instalare. Activați-o din **Setări → Tehnic → Automatizare → Acțiuni planificate**, în modul dezvoltator."
+msgstr "The scheduled action is inactive at installation. Activate it from **Settings → Technical → Automation → Scheduled Actions**, in developer mode."
+
+msgid "Acțiunea lucrează în limitele **Oferte mai noi de (zile)** (implicit 90) și **Comenzi mai noi de (zile)** (implicit 365)."
+msgstr "The action works within the limits **Quotations newer than (days)** (default 90) and **Orders newer than (days)** (default 365)."
+
+msgid "Liniile livrate complet sau facturate complet nu se modifică. Un cost scris de mână se păstrează la confirmare. Butonul **Actualizare cost** îl înlocuiește."
+msgstr "Lines fully delivered or fully invoiced do not change. A cost typed by hand is kept on confirmation. The **Update Cost** button replaces it."
+
+msgid "Setarea este separată pe fiecare companie."
+msgstr "The setting is separate for each company."
+
+msgid "4. Acordați drepturile"
+msgstr "4\\. Grant the access rights"
+
+msgid "Activați modul dezvoltator."
+msgstr "Activate the developer mode."
+
+msgid "Deschideți **Setări → Utilizatori & Companii → Grupuri**."
+msgstr "Open **Settings → Users & Companies → Groups**."
+
+msgid "Deschideți grupul și adăugați utilizatorii în pagina **Utilizatori**."
+msgstr "Open the group and add the users on the **Users** tab."
+
+msgid "![Grupul de drepturi, cu pagina Utilizatori](../images/mrj_06_grup_utilizatori.png)"
+msgstr "![The access group, with the Users tab](../images/mrj_06_grup_utilizatori.png)"
+
+msgid "Grupul de drepturi, cu pagina Utilizatori"
+msgstr "The access group, with the Users tab"
+
+msgid "Grup"
+msgstr "Group"
+
+msgid "Ce permite"
+msgstr "What it allows"
+
+msgid "Cine îl are la început"
+msgstr "Who has it at the start"
+
+msgid "**Afișează prețul de achiziție în comanda de vânzare și factura client**"
+msgstr "**Show purchase price on sale order lines and customer invoice**"
+
+msgid "vede costul și marja"
+msgstr "sees the cost and the margin"
+
+msgid "administratorul"
+msgstr "the administrator"
+
+msgid "**Vânzare sub prețul de achiziție**"
+msgstr "**Sell below the purchase price**"
+
+msgid "trece peste blocajul de cost"
+msgstr "passes the cost block"
+
+msgid "**Poate vinde sub limita de marjă**"
+msgstr "**Sell below margin limit**"
+
+msgid "trece peste blocajul de marjă"
+msgstr "passes the margin block"
+
+msgid "**Nu permite modificarea prețului în comanda de vânzare**"
+msgstr "**No change price on sale order**"
+
+msgid "nu schimbă prețul și discountul"
+msgstr "does not change the price and the discount"
+
+msgid "nimeni"
+msgstr "nobody"
+
+msgid "**Poate vedea costul mărfurilor**"
+msgstr "**Can See Cost Of Goods**"
+
+msgid "vede coloana **Costul mărfurilor**"
+msgstr "sees the **Cost of Goods** column"
+
+msgid "Pentru o vânzare sub cost în modul blocat, utilizatorul are de regulă nevoie de ambele drepturi de trecere. Cu limita 0 sau pozitivă, dreptul de cost nu ajunge singur."
+msgstr "For a sale below cost in the blocked mode, the user usually needs both override rights. With a limit of 0 or positive, the cost right alone is not enough."
+
+msgid "**Atenție:** grupul de cost ascunde cifrele pe ecranele comenzii și ale facturii. Un export le poate arăta în continuare."
+msgstr "**Warning:** the cost group hides the figures on the order and invoice screens. An export can still show them."
+
+msgid "**Sfat:** nu dați operatorilor dreptul de a vedea costul. Marcajul liniei nu dezvăluie costul."
+msgstr "**Tip:** do not give operators the right to see the cost. The line flag does not reveal the cost."
+
+msgid "Pentru **Raport analiză profit** și pentru recalcularea costului, dați rolul **Administrator** pe Vânzări."
+msgstr "For the **Sale Margin Report** and for cost recalculation, give the **Administrator** role on Sales."
+
+msgid "Continuați cu"
+msgstr "Continue with"
+
+msgid "[Marja pe comandă și vânzarea sub cost](02-marja-pe-comanda-si-vanzarea-sub-cost.md)"
+msgstr "[Margin on the order and sale below cost](02-marja-pe-comanda-si-vanzarea-sub-cost.md)"
+
+msgid "[Costul mărfii pe comandă și costul kitului](03-costul-marfii-si-costul-kitului.md)"
+msgstr "[Cost of goods on the order and kit cost](03-costul-marfii-si-costul-kitului.md)"
+
+msgid "[Costul pe factură și raportul de profit](04-costul-pe-factura-si-raportul-de-profit.md)"
+msgstr "[Cost on the invoice and the profit report](04-costul-pe-factura-si-raportul-de-profit.md)"
+
+msgid "[Vânzările din magazin în raportul de profit](05-vanzarile-din-magazin-in-raportul-de-profit.md)"
+msgstr "[Store sales in the profit report](05-vanzarile-din-magazin-in-raportul-de-profit.md)"
+

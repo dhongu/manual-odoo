@@ -1,0 +1,166 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Recepția coletului și verificarea produselor"
+msgstr "Receiving the parcel and checking the products"
+
+msgid "Depozitul primește coletul, dă un verdict pe fiecare produs și repune în stoc marfa bună."
+msgstr "The warehouse receives the parcel, gives a verdict on each product and puts the good items back in stock."
+
+msgid "1. Recepționați coletul"
+msgstr "1\\. Receive the parcel"
+
+msgid "Deschideți **Retururi → Retururi → Recepție colet (scanare)**."
+msgstr "Open **Returns → Returns → Parcel Check-in (Scan)**."
+
+msgid "Scanați codul de bare de pe fișă sau AWB-ul. Cererea se deschide singură, în starea **Primit**."
+msgstr "Scan the barcode on the slip or the tracking number. The request opens on its own, in the **Received** state."
+
+msgid "Dacă nu puteți scana, apăsați **DESCHIDE** pe coletul din listă."
+msgstr "If you cannot scan, click **OPEN** on the parcel in the list."
+
+msgid "![Fereastra de recepție, cu câmpul de scanare și lista coletelor așteptate](../images/rma_13_receptie_scanare.png)"
+msgstr "![The check-in window, with the scan field and the list of expected parcels](../images/rma_13_receptie_scanare.png)"
+
+msgid "Fereastra de recepție, cu câmpul de scanare și lista coletelor așteptate"
+msgstr "The check-in window, with the scan field and the list of expected parcels"
+
+msgid "Spațiile, cratimele și literele mari sau mici din cod nu contează."
+msgstr "Spaces, hyphens and upper or lower case letters in the code do not matter."
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce se întâmplă"
+msgstr "What happens"
+
+msgid "Același cod se potrivește la mai multe cereri"
+msgstr "The same code matches several requests"
+
+msgid "Odoo afișează lista; alegeți cererea coletului din mână"
+msgstr "Odoo shows the list; select the request of the parcel in your hand"
+
+msgid "Coletul este scanat a doua oară"
+msgstr "The parcel is scanned a second time"
+
+msgid "cererea nu își schimbă starea; rămâne o notă în istoric"
+msgstr "the request does not change state; a note remains in the history"
+
+msgid "Cererea este închisă"
+msgstr "The request is closed"
+
+msgid "Odoo nu o găsește după codul de pe fișă și refuză AWB-ul; deschideți cererea din registru și apăsați **Redeschide**"
+msgstr "Odoo does not find it by the code on the slip and refuses the tracking number; open the request from the register and click **Reopen**"
+
+msgid "Odoo nu găsește nicio cerere"
+msgstr "Odoo finds no request"
+
+msgid "căutați clientul în registrul de retururi; cererea poate fi închisă"
+msgstr "search for the customer in the return register; the request may be closed"
+
+msgid "2. Dați verdictul"
+msgstr "2\\. Give the verdict"
+
+msgid "Verificați **Cantitate primită**. Odoo o completează cu cantitatea cerută, iar **Cantitate lipsă** arată diferența."
+msgstr "Check **Quantity Received**. Odoo fills it in with the requested quantity, and **Quantity Missing** shows the difference."
+
+msgid "Selectați pe fiecare linie **Verdict**: **Bun, se repune în stoc**, **Defect confirmat**, **Nu are defectul reclamat**, **Deteriorat de client sau la transport** sau **Nu a ajuns în colet**."
+msgstr "Select on each line the **Verdict**: **Good, back to stock**, **Defect confirmed**, **No defect found**, **Damaged by the customer or in transit** or **Not in the parcel**."
+
+msgid "Apăsați **Verificat**. Dacă toate produsele sunt bune, apăsați **Toate sunt bune**."
+msgstr "Click **Inspected**. If all products are good, click **All Good**."
+
+msgid "![Cererea primită, cu butonul Toate sunt bune și coloana Verdict](../images/rma_14_verificare_verdicte.png)"
+msgstr "![The received request, with the All Good button and the Verdict column](../images/rma_14_verificare_verdicte.png)"
+
+msgid "Cererea primită, cu butonul Toate sunt bune și coloana Verdict"
+msgstr "The received request, with the All Good button and the Verdict column"
+
+msgid "Fără verdict pe fiecare produs, Odoo nu trece mai departe și afișează **Pune verdictul pe fiecare produs**."
+msgstr "Without a verdict on every product, Odoo does not go further and shows **Give a verdict on every product**."
+
+msgid "3. Repuneți marfa în stoc"
+msgstr "3\\. Put the goods back in stock"
+
+msgid "Alegeți **Rezolvare** înainte de **Repune în stoc** dacă există produse defecte și o locație pentru marfa defectă."
+msgstr "Select the **Resolution** before **Put Back In Stock** if there are defective products and a location for defective goods."
+
+msgid "Apăsați **Repune în stoc**. Odoo creează transferul de retur, legat de livrarea inițială."
+msgstr "Click **Put Back In Stock**. Odoo creates the return transfer, linked to the original delivery."
+
+msgid "Deschideți transferul cu butonul **Transferuri**."
+msgstr "Open the transfer with the **Transfers** button."
+
+msgid "Numărați marfa și apăsați **Validează**."
+msgstr "Count the goods and click **Validate**."
+
+msgid "![Transferul de retur pregătit, cu butonul Validează și documentul sursă](../images/rma_16_transfer_retur.png)"
+msgstr "![The return transfer ready, with the Validate button and the source document](../images/rma_16_transfer_retur.png)"
+
+msgid "Transferul de retur pregătit, cu butonul Validează și documentul sursă"
+msgstr "The return transfer ready, with the Validate button and the source document"
+
+msgid "**Atenție:** marfa intră în stoc abia după validarea transferului."
+msgstr "**Warning:** the goods enter stock only after the transfer is validated."
+
+msgid "**Atenție:** puteți apăsa **Repune în stoc** o singură dată. Completați întâi toate cantitățile și verdictele și nu anulați transferul creat."
+msgstr "**Warning:** you can click **Put Back In Stock** only once. Fill in all quantities and verdicts first and do not cancel the created transfer."
+
+msgid "Produsele cu verdictul **Defect confirmat** sau **Deteriorat de client sau la transport** intră printr-un transfer separat, în locația pentru marfa defectă. Acest lucru are loc doar dacă locația este setată."
+msgstr "Products with the verdict **Defect confirmed** or **Damaged by the customer or in transit** enter through a separate transfer, into the location for defective goods. This takes place only if the location is set."
+
+msgid "![Transferul separat, spre locația Marfă defectă](../images/rma_25_transfer_marfa_defecta.png)"
+msgstr "![The separate transfer, to the Defective Goods location](../images/rma_25_transfer_marfa_defecta.png)"
+
+msgid "Transferul separat, spre locația Marfă defectă"
+msgstr "The separate transfer, to the Defective Goods location"
+
+msgid "La **Reparăm și returnăm** sau **Cerere refuzată**, marfa defectă rămâne a clientului și nu intră în stoc. Țineți-o separat de marfa firmei și anunțați contabilul, care o urmărește până la restituire. După ce marfa defectă a intrat în stoc, cererea nu mai poate trece pe aceste două rezolvări."
+msgstr "With **Repair and return** or **Request refused**, the defective goods remain the property of the customer and do not enter stock. Keep them separate from the company goods and tell the accountant, who follows them until they are returned. After the defective goods have entered stock, the request can no longer move to these two resolutions."
+
+msgid "Dacă locația nu este setată, Odoo lasă o notă pe cerere. Anunțați contabilul."
+msgstr "If the location is not set, Odoo leaves a note on the request. Tell the accountant."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație sau mesaj"
+msgstr "Situation or message"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "**Nimic de repus în stoc**"
+msgstr "**Nothing to put back in stock**"
+
+msgid "verificați verdictele și dacă livrarea inițială este validată"
+msgstr "check the verdicts and whether the original delivery is validated"
+
+msgid "Returul are nevoie de intervenție manuală"
+msgstr "The return needs manual handling"
+
+msgid "o parte din cantitate nu are livrare validată; rezolvați activitatea programată"
+msgstr "part of the quantity has no validated delivery; solve the scheduled activity"
+
+msgid "Ați anulat transferul de retur"
+msgstr "You canceled the return transfer"
+
+msgid "faceți returul din livrarea inițială, cu butonul **Retur**; acest transfer nu se leagă de cerere"
+msgstr "make the return from the original delivery, with the **Return** button; this transfer is not linked to the request"
+
+msgid "Următorul articol: [Rezolvarea și închiderea cererii](05-rezolvarea-si-inchiderea.md)."
+msgstr "Next article: [Resolving and closing the request](05-rezolvarea-si-inchiderea.md)."
+

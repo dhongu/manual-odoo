@@ -1,0 +1,263 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Înregistrare plată bon fiscal cu CUI"
+msgstr "Record the payment of a fiscal receipt with the VAT number"
+
+msgid "Înregistrați un bon fiscal pe care este trecut CUI-ul firmei ca **Bon** în facturile de furnizor. Apoi îl plătiți din casă."
+msgstr "You record a fiscal receipt that has the VAT number (CUI) of your company as a **Receipt** in the vendor bills. Then you pay it from the cash desk."
+
+msgid "Bonul permite deducerea TVA dacă are cel mult 100 euro, cu TVA inclus, și codul de TVA al firmei tipărit de casa de marcat. Achiziția trebuie să fie pentru activitatea firmei. Peste 100 euro, cereți factură."
+msgstr "In Romania, the receipt allows the VAT deduction if it is 100 euro at most, VAT included, and has the VAT number of the company printed by the cash register. The purchase must be for the activity of the company. Above 100 euro, ask for an invoice."
+
+msgid "Bonul care îndeplinește aceste condiții nu se transmite în RO e-Factura."
+msgstr "A receipt that meets these conditions is not sent to RO e-Factura."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Există un furnizor pentru magazinul de pe bon."
+msgstr "There is a vendor for the store on the receipt."
+
+msgid "Există un produs care nu se urmărește în stoc, de exemplu **Consumabile de birou**, cu contul de cheltuială corect."
+msgstr "There is a product that is not tracked in stock, for example **Office Supplies**, with the correct expense account."
+
+msgid "Există un jurnal de tip **Numerar**, de exemplu **Casă**."
+msgstr "There is a journal of type **Cash**, for example **Casă** (cash desk)."
+
+msgid "În jurnalul de casă, pagina **Plăți Efectuate**, coloana **Cont Plată** are contul de casă. Fără el, plata nu are notă contabilă și bonul rămâne **În plată**."
+msgstr "In the cash journal, on the **Outgoing Payments** tab, the **Payment Account** column has the cash account. Without it, the payment has no journal entry and the receipt stays **In Payment**."
+
+msgid "Dacă doriți o evidență separată, creați un jurnal de achiziții pentru bonuri, de exemplu **Bonuri fiscale**."
+msgstr "If you want separate records, create a purchase journal for receipts, for example **Bonuri fiscale** (fiscal receipts)."
+
+msgid "1. Deschideți lista de facturi"
+msgstr "1\\. Open the list of bills"
+
+msgid "Deschideți **Contabilitate → Furnizori → Facturi**. Dacă folosiți numai facturarea, aplicația se numește **Facturare**."
+msgstr "Open **Accounting → Vendors → Bills**. If you use only invoicing, the app is named **Invoicing**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista facturilor de furnizor, cu butonul Nou(ă) încadrat](images/bfc_01_lista_facturi.png)"
+msgstr "![The list of vendor bills, with the New button highlighted](images/bfc_01_lista_facturi.png)"
+
+msgid "Lista facturilor de furnizor, cu butonul Nou(ă) încadrat"
+msgstr "The list of vendor bills, with the New button highlighted"
+
+msgid "2. Selectați opțiunea Bon"
+msgstr "2\\. Select the Receipt option"
+
+msgid "În partea de sus, selectați **Bon**."
+msgstr "At the top, select **Receipt**."
+
+msgid "Implicit este selectată **Factură achiziție**. Schimbați opțiunea înainte de a completa restul."
+msgstr "**Bill** is selected by default. Change the option before you fill in the rest."
+
+msgid "![Formularul nou, cu opțiunea Bon selectată](images/bfc_02_optiunea_bon.png)"
+msgstr "![The new form, with the Receipt option selected](images/bfc_02_optiunea_bon.png)"
+
+msgid "Formularul nou, cu opțiunea Bon selectată"
+msgstr "The new form, with the Receipt option selected"
+
+msgid "Odoo setează **Tip document D394** la **Bon fiscal**."
+msgstr "Odoo sets **D394 Document Type** to **Fiscal receipt**."
+
+msgid "3. Completați bonul"
+msgstr "3\\. Fill in the receipt"
+
+msgid "În **Furnizor**, selectați magazinul. Puteți căuta după nume sau după codul fiscal de pe bon."
+msgstr "In **Vendor**, select the store. You can search by the name or by the tax number on the receipt."
+
+msgid "În **Data facturii**, completați data de pe bon."
+msgstr "In **Bill Date**, fill in the date on the receipt."
+
+msgid "Dacă există mai multe jurnale de achiziții, selectați **Jurnal**."
+msgstr "If there are several purchase journals, select the **Journal**."
+
+msgid "Apăsați **Adăugă o linie** și selectați produsul."
+msgstr "Click **Add a line** and select the product."
+
+msgid "Bonul arată prețul cu TVA, deci apăsați **Cu taxe** și completați **Preț** cu suma de pe bon."
+msgstr "The receipt shows the price with VAT, so click **Tax Incl.** and fill in **Price** with the amount on the receipt."
+
+msgid "Verificați **Taxe** și totalul cu bonul."
+msgstr "Compare **Taxes** and the total with the receipt."
+
+msgid "![Bonul completat, cu furnizorul, data, jurnalul, linia și butonul Cu taxe încadrate](images/bfc_03_completare.png)"
+msgstr "![The receipt filled in, with the vendor, the date, the journal, the line and the Tax Incl. button highlighted](images/bfc_03_completare.png)"
+
+msgid "Bonul completat, cu furnizorul, data, jurnalul, linia și butonul Cu taxe încadrate"
+msgstr "The receipt filled in, with the vendor, the date, the journal, the line and the Tax Incl. button highlighted"
+
+msgid "În exemplu, suma de 121 lei se împarte în 100 lei bază și 21 lei TVA."
+msgstr "In the example, the amount of 121 lei is split into 100 lei base and 21 lei VAT."
+
+msgid "4. Confirmați bonul"
+msgstr "4\\. Confirm the receipt"
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "**Atenție:** confirmarea postează nota contabilă. Verificați suma, data și contul înainte de confirmare."
+msgstr "**Warning:** the confirmation posts the journal entry. Check the amount, the date and the account before the confirmation."
+
+msgid "5. Plătiți bonul"
+msgstr "5\\. Pay the receipt"
+
+msgid "Apăsați **Plătește**."
+msgstr "Click **Pay**."
+
+msgid "![Bonul confirmat, cu butonul Plătește încadrat](images/bfc_04_bon_confirmat.png)"
+msgstr "![The confirmed receipt, with the Pay button highlighted](images/bfc_04_bon_confirmat.png)"
+
+msgid "Bonul confirmat, cu butonul Plătește încadrat"
+msgstr "The confirmed receipt, with the Pay button highlighted"
+
+msgid "În **Jurnal**, selectați **Casă**."
+msgstr "In **Journal**, select **Casă**."
+
+msgid "Verificați **Valoare** și **Data plății**."
+msgstr "Check **Amount** and **Payment Date**."
+
+msgid "Apăsați **Crează plata**."
+msgstr "Click **Create Payment**."
+
+msgid "![Fereastra de plată, cu jurnalul Casă, valoarea și butonul Crează plata](images/bfc_05_plata.png)"
+msgstr "![The payment window, with the Casă journal, the amount and the Create Payment button](images/bfc_05_plata.png)"
+
+msgid "Fereastra de plată, cu jurnalul Casă, valoarea și butonul Crează plata"
+msgstr "The payment window, with the Casă journal, the amount and the Create Payment button"
+
+msgid "Bonul trece în starea **Plătit**."
+msgstr "The receipt moves to the **Paid** state."
+
+msgid "6. Verificați notele contabile"
+msgstr "6\\. Check the journal entries"
+
+msgid "Deschideți pagina **Elemente jurnal** a bonului."
+msgstr "Open the **Journal Items** tab of the receipt."
+
+msgid "Pentru nota plății, apăsați butonul **Plăți**."
+msgstr "For the payment entry, click the **Payments** button."
+
+msgid "![Elementele de jurnal ale bonului, cu butonul Plăți încadrat](images/bfc_06_elemente_jurnal.png)"
+msgstr "![The journal items of the receipt, with the Payments button highlighted](images/bfc_06_elemente_jurnal.png)"
+
+msgid "Elementele de jurnal ale bonului, cu butonul Plăți încadrat"
+msgstr "The journal items of the receipt, with the Payments button highlighted"
+
+msgid "În exemplu:"
+msgstr "In the example:"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Sumă"
+msgstr "Amount"
+
+msgid "Bonul"
+msgstr "The receipt"
+
+msgid "604000"
+msgstr "604000"
+
+msgid "401100"
+msgstr "401100"
+
+msgid "100 lei"
+msgstr "100 lei"
+
+msgid "TVA de pe bon"
+msgstr "VAT on the receipt"
+
+msgid "442600"
+msgstr "442600"
+
+msgid "21 lei"
+msgstr "21 lei"
+
+msgid "Plata în numerar"
+msgstr "The cash payment"
+
+msgid "531100"
+msgstr "531100"
+
+msgid "121 lei"
+msgstr "121 lei"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Bonul nu are CUI-ul firmei sau CUI-ul este scris de mână."
+msgstr "The receipt does not have the VAT number of the company, or the number is written by hand."
+
+msgid "Nu deduceți TVA pe baza lui. Cereți factură sau întrebați contabilul cum înregistrați cheltuiala."
+msgstr "Do not deduct VAT based on it. Ask for an invoice or ask the accountant how to record the expense."
+
+msgid "Firma nu este plătitoare de TVA."
+msgstr "The company is not registered for VAT."
+
+msgid "Înregistrați bonul fără TVA deductibilă."
+msgstr "Record the receipt without deductible VAT."
+
+msgid "Plătiți în numerar sume mari."
+msgstr "You pay large amounts in cash."
+
+msgid "Limita este de 5.000 lei pe zi către un furnizor și 10.000 lei pe zi în total. La magazinele cash and carry, limita este de 10.000 lei pe zi. Restul se plătește prin bancă sau cu cardul."
+msgstr "In Romania, the limit is 5,000 lei per day to one vendor and 10,000 lei per day in total. At cash and carry stores, the limit is 10,000 lei per day. The rest is paid through the bank or by card."
+
+msgid "Bonul este pentru combustibil sau protocol."
+msgstr "The receipt is for fuel or entertainment."
+
+#, python-format
+msgid "Deducerea poate fi limitată. De exemplu, la vehiculele folosite și personal se deduce 50% din TVA. Stabiliți contul și taxa cu contabilul."
+msgstr "The deduction can be limited. For example, for vehicles that are also used for personal purposes, 50% of the VAT is deducted. Agree on the account and the tax with the accountant."
+
+msgid "Ați plătit cu cardul firmei."
+msgstr "You paid with the company card."
+
+msgid "La plată, selectați jurnalul de bancă."
+msgstr "At the payment, select the bank journal."
+
+msgid "Un angajat a plătit din avans de trezorerie."
+msgstr "An employee paid from a cash advance."
+
+msgid "Urmați articolul despre decontul din avans de trezorerie."
+msgstr "Follow the article about the expense report from a cash advance."
+
+msgid "Bonul rămâne **În plată**."
+msgstr "The receipt stays **In Payment**."
+
+msgid "Verificați **Cont Plată** din jurnalul folosit."
+msgstr "Check the **Payment Account** in the journal that you used."
+
+msgid "**Proces:** CB011"
+msgstr "**Process:** CB011"
+

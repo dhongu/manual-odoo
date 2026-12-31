@@ -1,0 +1,199 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Costul mărfii pe comandă și costul kitului"
+msgstr "Cost of goods on the order and kit cost"
+
+msgid "Urmăriți costul mărfii pe fiecare comandă, direct din listă. Pentru produsele vândute ca set, costul se adună din componente."
+msgstr "Follow the cost of goods on each order, directly from the list. For products sold as a kit, the cost is added up from the components."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Pentru coloana de cost, aveți nevoie de grupul **Poate vedea costul mărfurilor**."
+msgstr "For the cost column, you need the **Can See Cost Of Goods** group."
+
+msgid "Completați **Cost** pe fiecare produs și pe fiecare componentă."
+msgstr "Fill in the **Cost** on each product and on each component."
+
+msgid "1. Citiți costul în listă"
+msgstr "1\\. Read the cost in the list"
+
+msgid "Deschideți **Vânzări → Comenzi → Comenzi** sau **Oferte**."
+msgstr "Open **Sales → Orders → Orders** or **Quotations**."
+
+msgid "Citiți coloana **Costul mărfurilor** și totalul **Total cost al mărfurilor**, la baza listei."
+msgstr "Read the **Cost of Goods** column and the **Total Cost of Goods** total, at the bottom of the list."
+
+msgid "![Lista de comenzi, cu coloana Costul mărfurilor și totalul ei](../images/mrj_10_lista_costul_marfurilor.png)"
+msgstr "![The list of orders, with the Cost of Goods column and its total](../images/mrj_10_lista_costul_marfurilor.png)"
+
+msgid "Lista de comenzi, cu coloana Costul mărfurilor și totalul ei"
+msgstr "The list of orders, with the Cost of Goods column and its total"
+
+msgid "Odoo calculează suma la confirmarea comenzii. Înmulțește **Cost** din fișa produsului cu cantitatea comandată, în unitatea și moneda comenzii."
+msgstr "Odoo calculates the amount when the order is confirmed. It multiplies the **Cost** from the product form by the ordered quantity, in the unit and currency of the order."
+
+msgid "O ofertă neconfirmată are cost 0. O modificare ulterioară a comenzii sau a costului nu schimbă suma. Suma este o valoare de analiză. Nu este costul înregistrat în contabilitate la livrare."
+msgstr "An unconfirmed quotation has cost 0. A later change of the order or of the cost does not change the amount. The amount is an analysis value. It is not the cost recorded in accounting at delivery."
+
+msgid "**Atenție:** această coloană ia **Cost** din fișa produsului, și pentru kituri. Nu adună componentele. Dacă kitul nu are **Cost** completat, coloana nu include costul lui."
+msgstr "**Warning:** this column takes the **Cost** from the product form, also for kits. It does not add up the components. If the kit has no **Cost** filled in, the column does not include its cost."
+
+msgid "2. Recalculați costul (administrator)"
+msgstr "2\\. Recalculate the cost (administrator)"
+
+msgid "Selectați o comandă în listă."
+msgstr "Select an order in the list."
+
+msgid "Apăsați **Acțiuni → Calculează costul mărfurilor**."
+msgstr "Click **Actions → Calculate Cost of Goods**."
+
+msgid "![Lista de comenzi, cu acțiunea Calculează costul mărfurilor](../images/mrj_11_actiune_calcul_cost.png)"
+msgstr "![The list of orders, with the Calculate Cost of Goods action](../images/mrj_11_actiune_calcul_cost.png)"
+
+msgid "Lista de comenzi, cu acțiunea Calculează costul mărfurilor"
+msgstr "The list of orders, with the Calculate Cost of Goods action"
+
+msgid "**Atenție:** acțiunea recalculează toate comenzile confirmate, nu doar pe cele selectate. Ea suprascrie costul din momentul confirmării, cu costul curent."
+msgstr "**Warning:** the action recalculates all confirmed orders, not only the selected ones. It overwrites the cost from the moment of confirmation with the current cost."
+
+msgid "Folosiți acțiunea pentru comenzile confirmate înainte de instalarea funcției."
+msgstr "Use the action for orders confirmed before the function was installed."
+
+msgid "3. Definiți kitul"
+msgstr "3\\. Define the kit"
+
+msgid "Deschideți **Producție → Produse → Liste de materiale** și creați o listă."
+msgstr "Open **Manufacturing → Products → Bills of Materials** and create a bill."
+
+msgid "Alegeți produsul, apoi setați **Tip LdM** pe **Set**."
+msgstr "Select the product, then set **BoM Type** to **Kit**."
+
+msgid "Adăugați componentele și cantitățile, apoi salvați."
+msgstr "Add the components and quantities, then save."
+
+msgid "![Lista de materiale de tip Set, cu două componente](../images/mrj_12_lista_materiale_set.png)"
+msgstr "![The Kit bill of materials, with two components](../images/mrj_12_lista_materiale_set.png)"
+
+msgid "Lista de materiale de tip Set, cu două componente"
+msgstr "The Kit bill of materials, with two components"
+
+msgid "Puteți defini lista pe o variantă sau pe produsul întreg. Odoo caută întâi lista variantei, apoi lista comună fără variantă. O listă a altei variante nu se folosește."
+msgstr "You can define the bill on a variant or on the whole product. Odoo looks first for the bill of the variant, then for the common bill without a variant. A bill of another variant is not used."
+
+msgid "4. Vindeți kitul"
+msgstr "4\\. Sell the kit"
+
+msgid "Adăugați kitul pe o ofertă."
+msgstr "Add the kit to a quotation."
+
+msgid "Afișați coloanele **Costul unității**, **Marja** și **Marjă (%)**, din selectorul de coloane."
+msgstr "Show the **Unit Cost**, **Margin** and **Margin (%)** columns, from the column selector."
+
+msgid "**Costul unității** este suma costurilor componentelor, după cantitățile din listă. De exemplu, o componentă de 10 lei și două de 20 lei dau un cost de 50 lei."
+msgstr "The **Unit Cost** is the sum of the component costs, according to the quantities in the bill. For example, one component of 10 lei and two of 20 lei give a cost of 50 lei."
+
+msgid "![Oferta cu un kit: Costul unității este 50 de lei](../images/mrj_07_coloane_marja_kit.png)"
+msgstr "![The quotation with a kit: the Unit Cost is 50 lei](../images/mrj_07_coloane_marja_kit.png)"
+
+msgid "Oferta cu un kit: Costul unității este 50 de lei"
+msgstr "The quotation with a kit: the Unit Cost is 50 lei"
+
+msgid "După confirmare și livrare, costul liniei depinde de **Metodă de cost** a categoriei kitului:"
+msgstr "After confirmation and delivery, the line cost depends on the **Costing Method** of the kit category:"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "FIFO sau cost mediu"
+msgstr "FIFO or average cost"
+
+msgid "Cost standard"
+msgstr "Standard cost"
+
+msgid "Comandă nelivrată"
+msgstr "Undelivered order"
+
+msgid "costul componentelor"
+msgstr "the cost of the components"
+
+msgid "costul de pe ofertă"
+msgstr "the cost from the quotation"
+
+msgid "Livrare parțială"
+msgstr "Partial delivery"
+
+msgid "partea livrată cu costul din livrare, restul cu costul componentelor"
+msgstr "the delivered part at the cost from the delivery, the rest at the cost of the components"
+
+msgid "Livrare completă"
+msgstr "Full delivery"
+
+msgid "costul din livrare"
+msgstr "the cost from the delivery"
+
+msgid "Un kit aflat în alt kit se calculează tot din componentele lui."
+msgstr "A kit inside another kit is also calculated from its components."
+
+msgid "Până la livrare, costul este o estimare. El poate diferi de costul contabil al componentelor livrate."
+msgstr "Until delivery, the cost is an estimate. It can differ from the accounting cost of the delivered components."
+
+msgid "Odoo convertește costul în unitatea și moneda liniei. Dacă folosiți controlul marjei, aceste coloane le vede doar grupul de cost."
+msgstr "Odoo converts the cost to the unit and currency of the line. If you use margin control, only the cost group sees these columns."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Costul kitului este 0"
+msgstr "The kit cost is 0"
+
+msgid "Completați **Cost** la componente."
+msgstr "Fill in the **Cost** on the components."
+
+msgid "Schimbați costul unei componente"
+msgstr "You change the cost of a component"
+
+msgid "Adăugați kitul pe o linie nouă și ștergeți linia veche. Cu **Costul de azi pe liniile nelivrate**, apăsați **Actualizare cost**."
+msgstr "Add the kit on a new line and delete the old line. With **Today's cost on undelivered lines**, click **Update Cost**."
+
+msgid "Costul liniei este cel din fișa kitului"
+msgstr "The line cost is the one from the kit form"
+
+msgid "Verificați că lista are tipul **Set** pe varianta vândută sau pe produs."
+msgstr "Check that the bill has the **Kit** type on the sold variant or on the product."
+
+msgid "Lista are tipul **Fabrică acest produs**"
+msgstr "The bill has the **Manufacture this product** type"
+
+msgid "Produsul are cost propriu. Componentele nu se adună."
+msgstr "The product has its own cost. The components are not added up."
+
+msgid "Coloana **Costul mărfurilor** lipsește"
+msgstr "The **Cost of Goods** column is missing"
+
+msgid "Cereți grupul **Poate vedea costul mărfurilor** sau reafișați coloana din selector."
+msgstr "Ask for the **Can See Cost Of Goods** group or show the column again from the selector."
+
+msgid "Acțiunea de recalculare lipsește"
+msgstr "The recalculation action is missing"
+
+msgid "Doar un administrator de sistem o poate rula."
+msgstr "Only a system administrator can run it."
+

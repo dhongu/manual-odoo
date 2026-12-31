@@ -1,0 +1,196 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Crearea și configurarea unei sarcini"
+msgstr "Create and configure a task"
+
+msgid "O sarcină este o lucrare dintr-un proiect, cu responsabil, termen și stare. O creați din tabla proiectului și o completați din formularul ei."
+msgstr "A task is a piece of work in a project, with an assignee, a deadline, and a status. Create it from the project board and fill it in on its form."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Proiectul are etape. Vedeți articolul [Crearea și editarea etapelor sarcinii](crearea-si-editarea-etapelor-sarcinii.md)."
+msgstr "The project has stages. See the article [Create and edit task stages](crearea-si-editarea-etapelor-sarcinii.md)."
+
+msgid "Persoanele pe care le alocați sunt utilizatori în Odoo."
+msgstr "The people that you assign are users in Odoo."
+
+msgid "Sarcinile se pot crea și automat, din e-mailuri sau din formulare de pe site, dacă aceste funcții sunt configurate."
+msgstr "Tasks can also be created automatically, from emails or from website forms, if these features are configured."
+
+msgid "1. Deschideți proiectul"
+msgstr "1\\. Open the project"
+
+msgid "Deschideți **Proiect → Proiecte**."
+msgstr "Open **Project → Projects**."
+
+msgid "Apăsați pe cardul proiectului."
+msgstr "Click the project card."
+
+msgid "2. Adăugați sarcina"
+msgstr "2\\. Add the task"
+
+msgid "În coloana etapei, apăsați **+** (1)."
+msgstr "In the column of the stage, click **+** (1)."
+
+msgid "Completați **Nume sarcină** (2)."
+msgstr "Fill in **Task Title** (2)."
+
+msgid "La **Alocați**, selectați persoana (3)."
+msgstr "In **Assignees**, select the person (3)."
+
+msgid "Apăsați **Adaugă** (4)."
+msgstr "Click **Add** (4)."
+
+msgid "![Adăugarea rapidă a unei sarcini în coloana De făcut, cu numele, persoana alocată și butonul Adaugă](images/sar_01_adaugare_rapida.png)"
+msgstr "![Quick add of a task in the To Do column, with the name, the assignee, and the Add button](images/sar_01_adaugare_rapida.png)"
+
+msgid "Adăugarea rapidă a unei sarcini în coloana De făcut, cu numele, persoana alocată și butonul Adaugă"
+msgstr "Quick add of a task in the To Do column, with the name, the assignee, and the Add button"
+
+msgid "În **Nume sarcină** puteți scrie și prescurtări: **#etichetă**, **@utilizator**, **30h** pentru timp și **!** pentru prioritate."
+msgstr "In **Task Title**, you can also type shortcuts: **#tag**, **@user**, **30h** for time, and **!** for priority."
+
+msgid "3. Completați formularul"
+msgstr "3\\. Fill in the form"
+
+msgid "Apăsați pe cardul sarcinii."
+msgstr "Click the task card."
+
+msgid "Verificați **Alocați** (1) și selectați **Etichete** (2)."
+msgstr "Check **Assignees** (1) and select **Tags** (2)."
+
+msgid "Completați **Termen limita** (3) și **Timp Alocat** (4)."
+msgstr "Fill in **Deadline** (3) and **Allocated Time** (4)."
+
+msgid "Apăsați pe stele pentru prioritate (5)."
+msgstr "Click the stars to set the priority (5)."
+
+msgid "Scrieți detaliile pe pagina **Descriere** (6)."
+msgstr "Write the details on the **Description** tab (6)."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "![Formularul sarcinii, cu persoana alocată, eticheta, termenul, timpul alocat, prioritatea și descrierea](images/sar_02_formular_sarcina.png)"
+msgstr "![The task form, with the assignee, the tag, the deadline, the allocated time, the priority, and the description](images/sar_02_formular_sarcina.png)"
+
+msgid "Formularul sarcinii, cu persoana alocată, eticheta, termenul, timpul alocat, prioritatea și descrierea"
+msgstr "The task form, with the assignee, the tag, the deadline, the allocated time, the priority, and the description"
+
+msgid "Stelele au trei trepte: **Prioritate medie**, **Prioritate ridicată** și **Urgent**. Dacă în calendarul termenului adăugați și o dată de început, eticheta câmpului devine **Dată planificată**."
+msgstr "The stars have three levels: **Medium priority**, **High priority**, and **Urgent**. If you also add a start date in the deadline calendar, the field label becomes **Planned Date**."
+
+msgid "Câmp"
+msgstr "Field"
+
+msgid "Ce arată"
+msgstr "What it shows"
+
+msgid "**Proiect**"
+msgstr "**Project**"
+
+msgid "Proiectul din care face parte sarcina"
+msgstr "The project that the task belongs to"
+
+msgid "**Client**"
+msgstr "**Customer**"
+
+msgid "Persoana sau firma pentru care lucrați"
+msgstr "The person or company that you work for"
+
+msgid "**Linie comandă de vânzare**"
+msgstr "**Sales Order Item**"
+
+msgid "Linia de vânzare pentru sarcinile facturabile"
+msgstr "The sales line for billable tasks"
+
+msgid "4. Urmăriți starea sarcinii"
+msgstr "4\\. Track the task status"
+
+msgid "Etapa este coloana de pe tablă, iar starea arată situația lucrării în acea etapă."
+msgstr "The stage is the column on the board, and the status shows the situation of the work in that stage."
+
+msgid "Apăsați pe butonul stării, de exemplu **În desfășurare**."
+msgstr "Click the status button, for example **In Progress**."
+
+msgid "Selectați **Modificări solicitate**, **Aprobat(a)**, **Anulat** sau **Efectuat**."
+msgstr "Select **Changes Requested**, **Approved**, **Cancelled**, or **Done**."
+
+msgid "![Lista stărilor unei sarcini, deschisă din butonul În desfășurare](images/sar_03_stare_sarcina.png)"
+msgstr "![The list of task statuses, opened from the In Progress button](images/sar_03_stare_sarcina.png)"
+
+msgid "Lista stărilor unei sarcini, deschisă din butonul În desfășurare"
+msgstr "The list of task statuses, opened from the In Progress button"
+
+msgid "Sarcinile cu starea **Efectuat** sau **Anulat** sunt închise. Tabla proiectului le ascunde prin filtrul **Afișare** din bara de căutare, care păstrează doar sarcinile deschise."
+msgstr "Tasks with the **Done** or **Cancelled** status are closed. The project board hides them with the **Open** filter in the search bar, which keeps only the open tasks."
+
+msgid "5. Înregistrați timpul lucrat"
+msgstr "5\\. Record the time worked"
+
+msgid "Deschideți pagina **Fișe de pontaj** (1)."
+msgstr "Open the **Timesheets** tab (1)."
+
+msgid "Apăsați **Adăugă o linie** (2)."
+msgstr "Click **Add a line** (2)."
+
+msgid "Completați data, angajatul, descrierea și **Timp consumat**. Salvați."
+msgstr "Fill in the date, the employee, the description, and **Time Spent**. Save."
+
+msgid "![Pagina Fișe de pontaj a sarcinii, cu o linie de trei ore și butonul de adăugare](images/sar_04_pontaj_sarcina.png)"
+msgstr "![The Timesheets tab of the task, with a three-hour line and the add button](images/sar_04_pontaj_sarcina.png)"
+
+msgid "Pagina Fișe de pontaj a sarcinii, cu o linie de trei ore și butonul de adăugare"
+msgstr "The Timesheets tab of the task, with a three-hour line and the add button"
+
+msgid "Odoo calculează **Timp rămas** din timpul alocat minus timpul consumat. Pagina apare numai dacă aplicația **Fișe de pontaj** este instalată."
+msgstr "Odoo calculates **Time Remaining** as the allocated time minus the time spent. The tab appears only if the **Timesheets** app is installed."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Vreți toate câmpurile de la început"
+msgstr "You want all fields from the start"
+
+msgid "În adăugarea rapidă apăsați **Editare**."
+msgstr "In the quick add, click **Edit**."
+
+msgid "Renunțați la adăugarea rapidă"
+msgstr "You cancel the quick add"
+
+msgid "Apăsați pictograma coșului."
+msgstr "Click the trash icon."
+
+msgid "Nu vedeți o sarcină închisă"
+msgstr "You do not see a closed task"
+
+msgid "Ștergeți filtrul **Afișare** din bara de căutare."
+msgstr "Delete the **Open** filter from the search bar."
+
+msgid "Documentația Odoo: [Crearea sarcinilor](https://www.odoo.com/documentation/20.0/ro/applications/services/project/tasks/task_creation.html)."
+msgstr "Odoo documentation: [Task creation](https://www.odoo.com/documentation/20.0/ro/applications/services/project/tasks/task_creation.html)."
+
+msgid "**Proces:** PT003"
+msgstr "**Process:** PT003"
+

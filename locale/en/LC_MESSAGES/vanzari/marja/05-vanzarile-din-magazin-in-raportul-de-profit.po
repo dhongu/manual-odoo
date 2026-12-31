@@ -1,0 +1,169 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Vânzările din magazin în raportul de profit"
+msgstr "Store sales in the profit report"
+
+msgid "Raportul de profit citește facturile, deci nu vede bonurile fără factură. Această funcție adaugă bonurile de casă nefacturate."
+msgstr "The profit report reads the invoices, so it does not see the receipts without an invoice. This function adds the uninvoiced cash register receipts."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Funcția se instalează la cerere, pentru că schimbă cifrele raportului."
+msgstr "The function is installed on request, because it changes the figures of the report."
+
+msgid "Pentru raport, aveți nevoie de rolul **Administrator** pe Vânzări."
+msgstr "For the report, you need the **Administrator** role on Sales."
+
+msgid "1. Vindeți la casă"
+msgstr "1\\. Sell at the cash register"
+
+msgid "Vindeți și încasați ca de obicei."
+msgstr "Sell and collect payment as usual."
+
+msgid "Bonul plătit, fără factură, intră singur în raport, câte o linie pentru fiecare produs. Un bon facturat apare doar prin factura lui, deci nu se numără de două ori."
+msgstr "A paid receipt without an invoice goes into the report on its own, one line for each product. An invoiced receipt appears only through its invoice, so it is not counted twice."
+
+msgid "![Bon de casă plătit, fără factură, cu marja în totaluri](../images/mrj_pos_01_bon_pos_nefacturat.png)"
+msgstr "![A paid receipt, without an invoice, with the margin in the totals](../images/mrj_pos_01_bon_pos_nefacturat.png)"
+
+msgid "Bon de casă plătit, fără factură, cu marja în totaluri"
+msgstr "A paid receipt, without an invoice, with the margin in the totals"
+
+msgid "2. Citiți raportul"
+msgstr "2\\. Read the report"
+
+msgid "Deschideți **Vânzări → Raportare → Raport analiză profit**."
+msgstr "Open **Sales → Reporting → Sale Margin Report**."
+
+msgid "Dacă produsele nu au stoc urmărit, scoateți filtrul **Produse stocabile**."
+msgstr "If the products have no tracked stock, remove the **Storable Products** filter."
+
+msgid "Grupați pe **Jurnal**, apoi pe produs."
+msgstr "Group by **Journal**, then by product."
+
+msgid "Bonurile apar sub jurnalul de închidere al casei. Facturile apar sub jurnalul lor."
+msgstr "The receipts appear under the closing journal of the cash register. The invoices appear under their own journal."
+
+msgid "![Raport de profit grupat pe jurnal și produs, cu facturile și casa separate](../images/mrj_pos_02_raport_profit_pe_jurnal.png)"
+msgstr "![Profit report grouped by journal and product, with the invoices and the cash register separate](../images/mrj_pos_02_raport_profit_pe_jurnal.png)"
+
+msgid "Raport de profit grupat pe jurnal și produs, cu facturile și casa separate"
+msgstr "Profit report grouped by journal and product, with the invoices and the cash register separate"
+
+msgid "**Atenție:** la produsele cu FIFO sau cost mediu, costul bonului este provizoriu cât sesiunea de casă este deschisă. Raportul arată costul curent al produsului. După închidere, Odoo pune costul calculat de casă."
+msgstr "**Warning:** for products with FIFO or average cost, the receipt cost is provisional while the register session is open. The report shows the current product cost. After closing, Odoo sets the cost calculated by the register."
+
+msgid "3. Vedeți doar vânzările de la casă"
+msgstr "3\\. See only the cash register sales"
+
+msgid "Treceți pe listă."
+msgstr "Switch to the list view."
+
+msgid "Scoateți gruparea, filtrul de dată și filtrul **Produse stocabile**."
+msgstr "Remove the grouping, the date filter and the **Storable Products** filter."
+
+msgid "Selectați filtrul **Vânzări POS**."
+msgstr "Select the **POS Sales** filter."
+
+msgid "Coloana **Comandă POS** arată bonul fiecărui rând. Retururile au cantitate și valori negative. Filtrul **Facturi** arată doar liniile de factură."
+msgstr "The **POS Order** column shows the receipt of each row. Returns have negative quantity and values. The **Invoices** filter shows only the invoice lines."
+
+msgid "![Lista raportului cu filtrul Vânzări POS și bonurile în coloana Comandă POS](../images/mrj_pos_03_vanzari_pos_in_raport.png)"
+msgstr "![The report list with the POS Sales filter and the receipts in the POS Order column](../images/mrj_pos_03_vanzari_pos_in_raport.png)"
+
+msgid "Lista raportului cu filtrul Vânzări POS și bonurile în coloana Comandă POS"
+msgstr "The report list with the POS Sales filter and the receipts in the POS Order column"
+
+msgid "4. Facturați un retur de bon"
+msgstr "4\\. Invoice a receipt return"
+
+msgid "**Atenție:** nu înregistrați returul pe casa de marcat fiscală. Verificați cu administratorul că Odoo nu trimite bonul de retur la aparat. Acest articol descrie doar returul făcut în Odoo."
+msgstr "**Warning:** do not record the return on the fiscal cash register. Check with the administrator that Odoo does not send the return receipt to the device. This article describes only the return made in Odoo."
+
+msgid "La returul mărfii vândute cu bon fiscal, întocmiți dosarul de retur:"
+msgstr "In Romania, for a return of goods sold with a fiscal receipt, prepare the return file:"
+
+msgid "nota de recepție, pe baza bonului inițial;"
+msgstr "the goods received note, based on the original receipt;"
+
+msgid "dispoziția de plată către casierie;"
+msgstr "the payment order to the cash desk;"
+
+msgid "factura de retur pe numele clientului."
+msgstr "the return invoice in the name of the customer."
+
+msgid "Pentru nota de credit, faceți pașii următori:"
+msgstr "For the credit note, do the following steps:"
+
+msgid "Deschideți **Punct de vânzare → Comenzi → Comenzi** și deschideți bonul inițial."
+msgstr "Open **Point of Sale → Orders → Orders** and open the original receipt."
+
+msgid "Apăsați **Returnare produse** și alegeți clientul pe retur."
+msgstr "Click **Return Products** and select the customer on the return."
+
+msgid "Încasați returul cu **Plată**, apoi apăsați **Factură**."
+msgstr "Collect the return with **Payment**, then click **Invoice**."
+
+msgid "Odoo creează o notă de credit fără factură de stornat. Funcția îi dă costul vânzării inițiale, din retur. Astfel, returul nu apare ca pierdere egală cu toată valoarea lui."
+msgstr "Odoo creates a credit note without an invoice to reverse. The function gives it the cost of the original sale, from the return. This way, the return does not appear as a loss equal to its whole value."
+
+msgid "![Lista raportului cu filtrul Facturi: nota de credit a returului, cu cost negativ](../images/mrj_pos_04_nota_credit_retur_pos.png)"
+msgstr "![The report list with the Invoices filter: the credit note of the return, with negative cost](../images/mrj_pos_04_nota_credit_retur_pos.png)"
+
+msgid "Lista raportului cu filtrul Facturi: nota de credit a returului, cu cost negativ"
+msgstr "The report list with the Invoices filter: the credit note of the return, with negative cost"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Bonul nu apare în raport"
+msgstr "The receipt does not appear in the report"
+
+msgid "Verificați că este plătit și fără factură."
+msgstr "Check that it is paid and without an invoice."
+
+msgid "Retur facturat cu cost 0"
+msgstr "Invoiced return with cost 0"
+
+msgid "Închideți sesiunea. Apoi rulați **Actualizare preț achiziție** cu **Preț din livrare**."
+msgstr "Close the session. Then run **Update Purchase Price** with **Price from delivery**."
+
+msgid "Retur facturat înainte de această funcție"
+msgstr "Return invoiced before this function"
+
+msgid "Recalculați liniile cu același asistent."
+msgstr "Recalculate the lines with the same wizard."
+
+msgid "Vânzare după miezul nopții apare în altă zi"
+msgstr "A sale after midnight appears on another day"
+
+msgid "Setați fusul orar în preferințele casierului."
+msgstr "Set the time zone in the cashier preferences."
+
+msgid "Încercați să modificați un rând de bon"
+msgstr "You try to change a receipt row"
+
+msgid "Odoo refuză. Rândurile sunt doar pentru citire."
+msgstr "Odoo refuses. The rows are read-only."
+

@@ -1,0 +1,217 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Închiderea de lună – checklist de închidere a perioadei"
+msgstr "Month-end closing – period closing checklist"
+
+msgid "Închiderea lunii adună într-un singur ecran verificările pe care le faceți înainte de a declara luna încheiată. Odoo recalculează o parte din ele din contabilitate. Celelalte le confirmați manual."
+msgstr "The month-end closing collects in a single screen the checks that you do before you declare the month finished. Odoo recalculates some of them from the accounting data. You confirm the others manually."
+
+msgid "Ecranul apare numai dacă funcția de închidere a perioadei este instalată."
+msgstr "The screen appears only if the period closing function is installed."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Ați postat documentele lunii."
+msgstr "You posted the documents of the month."
+
+msgid "Ați reconciliat extrasele bancare."
+msgstr "You reconciled the bank statements."
+
+msgid "Ați postat repartizările (471/472)."
+msgstr "You posted the deferral entries (471/472)."
+
+msgid "Ați postat impozitul (691 sau 698), la sfârșit de trimestru sau de an."
+msgstr "You posted the income tax (691 or 698), at the end of the quarter or of the year."
+
+msgid "Ați închis apoi veniturile și cheltuielile pe 121."
+msgstr "Then you closed the income and the expenses to 121."
+
+msgid "1. Configurați conturile de control"
+msgstr "1\\. Configure the control accounts"
+
+msgid "Faceți acest pas o singură dată."
+msgstr "Do this step only once."
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea **Conturi de control pentru închiderea periodică (RO)**."
+msgstr "Open **Accounting → Configuration → Settings**, the **Period Closing Control Accounts (RO)** section."
+
+msgid "Verificați prefixele de cont și ajustați-le la planul dumneavoastră de conturi."
+msgstr "Check the account prefixes and adjust them to your chart of accounts."
+
+msgid "![Conturile de control din Setări, grupate pe casă și TVA, imobilizări, furnizori și solduri închise](images/inl_01_conturi_control.png)"
+msgstr "![The control accounts in Settings, grouped by cash and VAT, fixed assets, vendors and closed balances](images/inl_01_conturi_control.png)"
+
+msgid "Conturile de control din Setări, grupate pe casă și TVA, imobilizări, furnizori și solduri închise"
+msgstr "The control accounts in Settings, grouped by cash and VAT, fixed assets, vendors and closed balances"
+
+msgid "Un prefix gol scoate verificarea din checklist. Dacă închideți 121 doar anual, goliți **Conturi de cheltuieli și venituri**."
+msgstr "An empty prefix removes the check from the checklist. If you close 121 only annually, clear **Expense and Income Accounts**."
+
+msgid "2. Creați checklist-ul lunii"
+msgstr "2\\. Create the checklist of the month"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Închidere → Închidere Perioadă (RO)**."
+msgstr "Open **Accounting → Accounting → Closing → Period Closing (RO)**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "Alegeți **RO – Checklist Închidere Perioadă** și completați **Date** cu luna care se închide."
+msgstr "Select **RO – Period Closing Checklist** and fill in **Dates** with the month that you close."
+
+msgid "Apăsați **Generează retur**."
+msgstr "Click **Generate Return**."
+
+msgid "![Fereastra de creare, cu tipul checklist, datele lunii și butonul Generează retur](images/inl_02_checklist_nou.png)"
+msgstr "![The creation window, with the checklist type, the dates of the month and the Generate Return button](images/inl_02_checklist_nou.png)"
+
+msgid "Fereastra de creare, cu tipul checklist, datele lunii și butonul Generează retur"
+msgstr "The creation window, with the checklist type, the dates of the month and the Generate Return button"
+
+msgid "**Atenție:** fereastra propune luna precedentă. Verificați datele."
+msgstr "**Warning:** the window proposes the previous month. Check the dates."
+
+msgid "3. Citiți verificările"
+msgstr "3\\. Read the checks"
+
+msgid "Verificările sunt grupate pe cicluri. Fiecare are un rezultat în dreapta."
+msgstr "The checks are grouped by cycle. Each check has a result on the right."
+
+msgid "Rezultat"
+msgstr "Result"
+
+msgid "Ce înseamnă"
+msgstr "What it means"
+
+msgid "**Revizuit**"
+msgstr "**Reviewed**"
+
+msgid "Verificarea a trecut sau a fost confirmată."
+msgstr "The check passed or was confirmed."
+
+msgid "**Anomalie**"
+msgstr "**Anomaly**"
+
+msgid "S-a găsit o diferență."
+msgstr "A difference was found."
+
+msgid "**De revizuit**"
+msgstr "**To Review**"
+
+msgid "Confirmare manuală sau declarație care încă are termen."
+msgstr "A manual confirmation, or a declaration whose deadline has not passed."
+
+msgid "![Fișa lunii, cu butonul Validează și o anomalie pe conturile de cheltuieli și venituri](images/inl_03_verificari.png)"
+msgstr "![The form of the month, with the Validate button and an anomaly on the expense and income accounts](images/inl_03_verificari.png)"
+
+msgid "Fișa lunii, cu butonul Validează și o anomalie pe conturile de cheltuieli și venituri"
+msgstr "The form of the month, with the Validate button and an anomaly on the expense and income accounts"
+
+msgid "4. Rezolvați anomaliile"
+msgstr "4\\. Solve the anomalies"
+
+msgid "Apăsați titlul verificării. Odoo deschide înregistrările care au produs anomalia."
+msgstr "Click the title of the check. Odoo opens the records that caused the anomaly."
+
+msgid "Corectați în ecranul lor: postați, reconciliați sau generați nota."
+msgstr "Correct them on their own screen: post, reconcile or generate the entry."
+
+msgid "Reveniți în fișa lunii și verificați rezultatul."
+msgstr "Go back to the form of the month and check the result."
+
+msgid "![Liniile contabile din spatele verificării, cu cheltuielile din noiembrie neînchise pe 121](images/inl_04_linii_verificare.png)"
+msgstr "![The journal items behind the check, with the November expenses not closed to 121](images/inl_04_linii_verificare.png)"
+
+msgid "Liniile contabile din spatele verificării, cu cheltuielile din noiembrie neînchise pe 121"
+msgstr "The journal items behind the check, with the November expenses not closed to 121"
+
+msgid "În exemplu, închiderea lunii noiembrie nu era făcută. După închiderea ei, verificarea a devenit **Revizuit**."
+msgstr "In the example, the closing of November was not done. After the closing, the check became **Reviewed**."
+
+msgid "5. Confirmați manual"
+msgstr "5\\. Confirm manually"
+
+msgid "Pentru confirmările manuale, după ce ați făcut controlul:"
+msgstr "For the manual confirmations, after you do the check:"
+
+msgid "Apăsați rezultatul verificării."
+msgstr "Click the result of the check."
+
+msgid "Alegeți **Revizuit**."
+msgstr "Select **Reviewed**."
+
+msgid "![Lista de rezultate a unei verificări, cu opțiunea Revizuit](images/inl_05_marcare_rezultat.png)"
+msgstr "![The list of results of a check, with the Reviewed option](images/inl_05_marcare_rezultat.png)"
+
+msgid "Lista de rezultate a unei verificări, cu opțiunea Revizuit"
+msgstr "The list of results of a check, with the Reviewed option"
+
+msgid "**Atenție:** puteți marca **Revizuit** și o anomalie. Marcați numai dacă ați verificat cauza și ați notat explicația."
+msgstr "**Warning:** you can also mark an anomaly as **Reviewed**. Do this only if you checked the cause and wrote down the explanation."
+
+msgid "Continuarea este în articolul [Situații lunare, validare și blocarea perioadei](situatii-lunare-validare-si-blocarea-perioadei.md)."
+msgstr "The continuation is in the article [Monthly reports, validation and locking the period](situatii-lunare-validare-si-blocarea-perioadei.md)."
+
+msgid "Ce verifică checklist-ul"
+msgstr "What the checklist checks"
+
+msgid "Grup"
+msgstr "Group"
+
+msgid "Exemple"
+msgstr "Examples"
+
+msgid "Confruntări de sume"
+msgstr "Comparisons of amounts"
+
+msgid "Casa (531), jurnalele de TVA (4426/4427), amortizarea, imobilizările, balanța."
+msgstr "The cash (531), the VAT journals (4426/4427), the depreciation, the fixed assets, the trial balance."
+
+msgid "Solduri închise"
+msgstr "Closed balances"
+
+msgid "Viramente interne (581), conturile de clasă 6 și 7, repartizările 471/472."
+msgstr "Internal transfers (581), the accounts of classes 6 and 7, the deferral entries 471/472."
+
+msgid "Operațiuni neterminate"
+msgstr "Unfinished operations"
+
+msgid "Documente în ciornă, e-Factura, avansuri, recepții fără factură, stoc negativ."
+msgstr "Draft documents, e-Factura, advances, receipts without a bill, negative stock."
+
+msgid "Declarații"
+msgstr "Declarations"
+
+msgid "D300 și alte declarații, în funcție de funcțiile instalate."
+msgstr "D300 and other declarations, depending on the installed functions."
+
+msgid "Confirmări manuale"
+msgstr "Manual confirmations"
+
+msgid "Casa numărată, inventarul, soldurile de parteneri."
+msgstr "The counted cash, the inventory, the partner balances."
+
+msgid "Câte verificări vedeți depinde de funcțiile instalate. O declarație nedepusă rămâne **De revizuit** până la termen, apoi devine **Anomalie**."
+msgstr "The number of checks that you see depends on the installed functions. A declaration that is not submitted stays **To Review** until the deadline, then becomes **Anomaly**."
+
+msgid "**Atenție:** pentru luna noiembrie, D300 și D112 au termen 21 decembrie, nu 25. Checklist-ul poate arăta încă **De revizuit** după acest termen."
+msgstr "**Warning:** for November, D300 and D112 have the deadline December 21, not the 25th. The checklist can still show **To Review** after this deadline."
+
+msgid "**Procese:** CB013, CB047"
+msgstr "**Processes:** CB013, CB047"
+

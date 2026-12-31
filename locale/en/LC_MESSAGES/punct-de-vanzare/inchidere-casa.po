@@ -1,0 +1,187 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Închiderea casei și raportul Z"
+msgstr "Cash register closing and the Z report"
+
+msgid "Casierul deschide sesiunea cu numerarul din sertar și o închide cu numerarul numărat. Apoi raportul Z de pe casa de marcat se compară cu vânzările din Odoo."
+msgstr "The cashier opens the session with the cash in the drawer and closes it with the counted cash. Then the Z report from the cash register is compared with the sales in Odoo."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Punctul de vânzare are bonul fiscal configurat (vedeți [Bon fiscal din punctul de vânzare](bon-pos.md))."
+msgstr "The point of sale has the fiscal receipt configured (see [Fiscal receipt from the point of sale](bon-pos.md))."
+
+msgid "Administratorul a bifat în setări **Autentificare cu angajați** și a trecut casierii în lista **Casier**."
+msgstr "The administrator selected **Log in with Employees** in the settings and added the cashiers to the **Cashier** list."
+
+msgid "Opțiunea **Casierii închid casa** este bifată pentru casierii care închid singuri."
+msgstr "The **Cashiers Close the Register** option is selected for the cashiers who close on their own."
+
+msgid "**Fiscalizare AMEF obligatorie** este bifată, iar seria și NUI-ul casei sunt completate."
+msgstr "**Mandatory AMEF Fiscalization** is selected, and the series and the NUI of the cash register are filled in."
+
+msgid "![Setările de autentificare cu listele de angajați și opțiunea Casierii închid casa](images/z_00_interfata_casierii.png)"
+msgstr "![Login settings with the employee lists and the Cashiers Close the Register option](images/z_00_interfata_casierii.png)"
+
+msgid "Setările de autentificare cu listele de angajați și opțiunea Casierii închid casa"
+msgstr "Login settings with the employee lists and the Cashiers Close the Register option"
+
+msgid "![Secțiunea Conformitate fiscală RO cu seria și NUI-ul aparatului fiscal](images/z_00_setari_amef.png)"
+msgstr "![RO fiscal compliance section with the series and the NUI of the fiscal device](images/z_00_setari_amef.png)"
+
+msgid "Secțiunea Conformitate fiscală RO cu seria și NUI-ul aparatului fiscal"
+msgstr "RO fiscal compliance section with the series and the NUI of the fiscal device"
+
+msgid "1. Deschideți sesiunea"
+msgstr "1\\. Open the session"
+
+msgid "Deschideți punctul de vânzare și autentificați-vă cu numele de casier."
+msgstr "Open the point of sale and log in with your cashier name."
+
+msgid "În fereastra **Control deschidere**, numărați sertarul și completați **Numerar deschidere**."
+msgstr "In the **Opening Control** window, count the drawer and fill in **Opening cash**."
+
+msgid "Apăsați **Deschide casa**."
+msgstr "Click **Open Register**."
+
+msgid "![Fereastra Control deschidere cu numerarul de deschidere și butonul Deschide casa](images/z_01_deschidere.png)"
+msgstr "![Opening Control window with the opening cash and the Open Register button](images/z_01_deschidere.png)"
+
+msgid "Fereastra Control deschidere cu numerarul de deschidere și butonul Deschide casa"
+msgstr "Opening Control window with the opening cash and the Open Register button"
+
+msgid "Cu transportul prin fișier, browserul descarcă un fișier cu numerarul de deschidere pentru casă."
+msgstr "With the file transport, the browser downloads a file with the opening cash for the cash register."
+
+msgid "2. Închideți sesiunea"
+msgstr "2\\. Close the session"
+
+msgid "Deschideți meniul punctului de vânzare și apăsați **Închide casa**."
+msgstr "Open the menu of the point of sale and click **Close Register**."
+
+msgid "![Meniul punctului de vânzare al casierului, cu opțiunea Închide casa](images/z_02_meniu_casier.png)"
+msgstr "![Menu of the point of sale of the cashier, with the Close Register option](images/z_02_meniu_casier.png)"
+
+msgid "Meniul punctului de vânzare al casierului, cu opțiunea Închide casa"
+msgstr "Menu of the point of sale of the cashier, with the Close Register option"
+
+msgid "Numărați sertarul și completați suma la **Numărare numerar**."
+msgstr "Count the drawer and fill in the amount in **Cash Count**."
+
+msgid "Verificați **Diferență**, scrieți explicația în **Notă închidere** și anunțați contabilul pentru orice diferență."
+msgstr "Check the **Difference**, write the explanation in **Closing note** and tell the accountant about any difference."
+
+msgid "Pentru numerarul introdus sau scos din casă, întocmiți dispoziție de încasare sau de plată."
+msgstr "For the cash put into or taken out of the cash register, issue a cash receipt order or a cash payment order."
+
+msgid "Apăsați **Închide casa**."
+msgstr "Click **Close Register**."
+
+msgid "![Fereastra Închidere casă cu numerarul așteptat, cel numărat și diferența](images/z_03_inchidere.png)"
+msgstr "![Closing Register window with the expected cash, the counted cash and the difference](images/z_03_inchidere.png)"
+
+msgid "Fereastra Închidere casă cu numerarul așteptat, cel numărat și diferența"
+msgstr "Closing Register window with the expected cash, the counted cash and the difference"
+
+msgid "**Sfat:** pentru plafonul de numerar din casierie, vedeți **Plafoane de numerar**."
+msgstr "**Tip:** for the cash limit in the cash desk, see **Cash limits**."
+
+msgid "3. Rezolvați blocarea închiderii"
+msgstr "3\\. Solve a blocked closing"
+
+msgid "Odoo refuză închiderea dacă o comandă are starea **Eroare fiscalizare**, iar eroarea nu este justificată. Mesajul numește comenzile."
+msgstr "Odoo refuses to close if an order is in the **Fiscalization Error** state and the error is not justified. The message names the orders."
+
+msgid "![Mesajul care refuză închiderea sesiunii din cauza unei comenzi fără bon fiscal](images/z_04_blocare.png)"
+msgstr "![Message that refuses to close the session because of an order without a fiscal receipt](images/z_04_blocare.png)"
+
+msgid "Mesajul care refuză închiderea sesiunii din cauza unei comenzi fără bon fiscal"
+msgstr "Message that refuses to close the session because of an order without a fiscal receipt"
+
+msgid "Deschideți comanda, fila **Fiscalizare AMEF**."
+msgstr "Open the order, the **AMEF Fiscalization** tab."
+
+msgid "Dacă bonul a ieșit din casă, completați seria și numărul și apăsați **Înregistrează bon fiscal**."
+msgstr "If the receipt came out of the cash register, fill in the series and the number and click **Register Fiscal Receipt**."
+
+msgid "Dacă bonul nu a ieșit, emiteți-l."
+msgstr "If the receipt did not come out, issue it."
+
+msgid "Dacă aparatul este defect, treceți vânzarea în registrul special și dați chitanță. Abia apoi responsabilul bifează **Eroare justificată** și scrie motivul."
+msgstr "If the device is broken, write the sale in the special register and give a hand-written cash receipt. Only then, the manager selects **Justified Error** and writes the reason."
+
+msgid "Închideți din nou sesiunea."
+msgstr "Close the session again."
+
+msgid "**Atenție:** o comandă cu **Stare fiscalizare** goală nu blochează închiderea. Cu transportul prin fișier, comenzile vândute din punctul de vânzare rămân așa, chiar dacă bonul nu a ieșit. Comparați comenzile zilei cu banda casei înainte de închidere."
+msgstr "**Warning:** an order with an empty **Fiscal State** does not block the closing. With the file transport, the orders sold from the point of sale stay like this, even if the receipt did not come out. Compare the orders of the day with the journal roll of the cash register before closing."
+
+msgid "4. Emiteți raportul Z"
+msgstr "4\\. Issue the Z report"
+
+msgid "Emiteți raportul Z pe casa de marcat la sfârșitul fiecărei zile de lucru, după procedura aparatului."
+msgstr "Issue the Z report on the cash register at the end of each working day, according to the procedure of the device."
+
+msgid "Închideți și sesiunea zilnic, ca să se potrivească cu raportul Z."
+msgstr "Also close the session every day, so that it matches the Z report."
+
+msgid "Păstrați raportul Z tipărit cel puțin 5 ani, apoi treceți datele în Odoo (vedeți [Închiderea casei: raportul Z în Odoo](inchidere-casa-raport-z.md))."
+msgstr "Keep the printed Z report for at least 5 years, then enter the data in Odoo (see [Cash register closing: the Z report in Odoo](inchidere-casa-raport-z.md))."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu vedeți **Închide casa**"
+msgstr "You do not see **Close Register**"
+
+msgid "Verificați rolul de casier și opțiunea din setări, apoi reîncărcați pagina."
+msgstr "Check the cashier role and the option in the settings, then reload the page."
+
+msgid "Diferența depășește limita permisă"
+msgstr "The difference is over the allowed limit"
+
+msgid "Renumărați; dacă rămâne, închiderea o face un responsabil."
+msgstr "Count again; if the difference remains, a manager does the closing."
+
+msgid "Vânzare din magazin fără punct de vânzare"
+msgstr "In-store sale without a point of sale"
+
+msgid "Vedeți [Închiderea casei: vânzările din magazin](inchidere-casa-vanzari-magazin.md)."
+msgstr "See [Cash register closing: in-store sales](inchidere-casa-vanzari-magazin.md)."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Închiderea casei: raportul Z în Odoo](inchidere-casa-raport-z.md)"
+msgstr "[Cash register closing: the Z report in Odoo](inchidere-casa-raport-z.md)"
+
+msgid "[Închiderea casei: vânzările din magazin](inchidere-casa-vanzari-magazin.md)"
+msgstr "[Cash register closing: in-store sales](inchidere-casa-vanzari-magazin.md)"
+
+msgid "[Retururi în magazin](retururi-pos.md)"
+msgstr "[In-store returns](retururi-pos.md)"
+
+msgid "[Monetarul și închiderea zilei](../casierie/05-monetarul-si-inchiderea-zilei.md)"
+msgstr "[Cash count and day closing](../casierie/05-monetarul-si-inchiderea-zilei.md)"
+

@@ -1,0 +1,265 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Contracte în REGES-Online"
+msgstr "Contracts in REGES-Online"
+
+msgid "După ce salariatul este confirmat, transmiteți contractul. Mai târziu, transmiteți modificările, suspendarea și încetarea. Configurarea este în [Raportarea salariaților în REGES-Online](reges.md)."
+msgstr "After the employee is confirmed, you send the contract. Later, you send the changes, the suspension and the termination. The configuration is in [Report employees in REGES-Online](reges.md)."
+
+msgid "Contractul se transmite cel târziu în ziua anterioară începerii activității."
+msgstr "The contract is sent at the latest the day before the work starts."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Salariatul are starea **Înregistrat în REGES**. Nu trimiteți contractul înainte de confirmare."
+msgstr "The employee has the **Registered in REGES** state. Do not send the contract before the confirmation."
+
+msgid "În fișa angajatului, completați perioada contractului, **Număr contract** și salariul."
+msgstr "On the employee form, fill in the contract period, **Contract Number** and the wage."
+
+msgid "Sincronizați nomenclatorul COR."
+msgstr "Synchronize the COR nomenclature."
+
+msgid "Pagina de clasificare a contractului se deschide doar în modul de dezvoltare. Cereți ajutorul administratorului."
+msgstr "The classification tab of the contract opens only in developer mode. Ask the administrator for help."
+
+msgid "Pentru modul de dezvoltare, deschideți **Setări → Configurări generale**. La **Instrumente de dezvoltare**, apăsați **Activează modul de dezvoltare**."
+msgstr "For developer mode, open **Settings → General Settings**. In **Developer Tools**, click **Activate the developer mode**."
+
+msgid "1. Deschideți versiunea de contract"
+msgstr "1\\. Open the contract version"
+
+msgid "Deschideți fișa angajatului și apăsați **Istoric**."
+msgstr "Open the employee form and click **History**."
+
+msgid "![Fișa angajatului, cu butonul Istoric încadrat](images/reg_04_istoric.png)"
+msgstr "![The employee form, with the History button framed](images/reg_04_istoric.png)"
+
+msgid "Fișa angajatului, cu butonul Istoric încadrat"
+msgstr "The employee form, with the History button framed"
+
+msgid "Pe rândul versiunii dorite, apăsați **Afișare**."
+msgstr "On the line of the version you want, click **View**."
+
+msgid "![Versiunile contractului, cu butonul Afișare încadrat](images/reg_05_versiuni.png)"
+msgstr "![The contract versions, with the View button framed](images/reg_05_versiuni.png)"
+
+msgid "Versiunile contractului, cu butonul Afișare încadrat"
+msgstr "The contract versions, with the View button framed"
+
+msgid "2. Completați clasificarea și trimiteți contractul"
+msgstr "2\\. Fill in the classification and send the contract"
+
+msgid "Deschideți pagina **REGES** și completați **Cod COR**."
+msgstr "Open the **REGES** tab and fill in **COR Code**."
+
+msgid "Selectați **Tip durată**, **Tip normă** și **Tip loc de muncă**."
+msgstr "Select **Duration Type**, **Working Time Type** and **Workplace Type**."
+
+msgid "Completați **Ore/zi (REGES)**."
+msgstr "Fill in **Hours/Day (REGES)**."
+
+msgid "Verificați datele, apoi apăsați **Trimite la REGES**."
+msgstr "Check the data, then click **Send to REGES**."
+
+msgid "![Pagina REGES a contractului, cu clasificarea și butonul de trimitere încadrate](images/reg_06_contract.png)"
+msgstr "![The REGES tab of the contract, with the classification and the send button framed](images/reg_06_contract.png)"
+
+msgid "Pagina REGES a contractului, cu clasificarea și butonul de trimitere încadrate"
+msgstr "The REGES tab of the contract, with the classification and the send button framed"
+
+msgid "Starea devine **În procesare REGES**. Apăsați **Actualizează din REGES** în **Transmisii**. La confirmare, starea devine **Activ în REGES**."
+msgstr "The state becomes **Processing in REGES**. Click **Refresh from REGES** in **Transmissions**. On confirmation, the state becomes **Active in REGES**."
+
+msgid "3. Transmiteți modificările"
+msgstr "3\\. Send the changes"
+
+msgid "La un contract **Activ în REGES**, Odoo trimite singur modificarea, imediat la salvare. Aceasta se întâmplă și pentru o versiune cu dată viitoare."
+msgstr "For a contract that is **Active in REGES**, Odoo sends the change by itself, immediately when you save. This also happens for a version with a future date."
+
+msgid "Câmpurile care declanșează trimiterea:"
+msgstr "The fields that trigger sending:"
+
+msgid "salariul și postul, din câmpul **Loc de munca**;"
+msgstr "the wage and the position, from the **Job Position** field;"
+
+msgid "codul COR, tipul de durată și tipul de normă;"
+msgstr "the COR code, the duration type and the work norm type;"
+
+msgid "tipul locului de muncă;"
+msgstr "the workplace type;"
+
+msgid "numărul contractului."
+msgstr "the contract number."
+
+msgid "Textul din **Funcție**, orele pe zi și data de sfârșit a contractului nu declanșează trimiterea. Transmiteți aceste modificări din portal, în termen."
+msgstr "The text in **Job Title**, the hours per day and the end date of the contract do not trigger sending. Send these changes from the portal, on time."
+
+msgid "După orice modificare, verificați lista **Transmisii**. Dacă o modificare este respinsă, corectați în portal."
+msgstr "After any change, check the **Transmissions** list. If a change is rejected, correct it in the portal."
+
+msgid "4. Transmiteți suspendarea"
+msgstr "4\\. Send the suspension"
+
+msgid "Deschideți versiunea activă, pagina **REGES**."
+msgstr "Open the active version, the **REGES** tab."
+
+msgid "La **Suspendare**, completați **Temei legal suspendare**, de exemplu Art54."
+msgstr "In **Suspension**, fill in **Suspension Legal Basis**, for example Art54."
+
+msgid "Completați **Suspendare de la** și, dacă o cunoașteți, **Suspendare până la**."
+msgstr "Fill in **Suspended From** and, if you know it, **Suspended Until**."
+
+msgid "Apăsați **Suspendare REGES**."
+msgstr "Click **Suspend in REGES**."
+
+msgid "Completați întotdeauna temeiul real: dacă îl lăsați gol, Odoo trimite Art54. La confirmare, starea devine **Suspendat în REGES**. Reluarea activității nu se transmite din Odoo, deci o faceți în portal, cel târziu în ziua anterioară reluării."
+msgstr "Always fill in the real legal basis: if you leave it empty, Odoo sends Art54. On confirmation, the state becomes **Suspended in REGES**. The resumption of work is not sent from Odoo, so you do it in the portal, at the latest the day before the resumption."
+
+msgid "5. Transmiteți încetarea"
+msgstr "5\\. Send the termination"
+
+msgid "În fișa angajatului, completați data de sfârșit a contractului."
+msgstr "On the employee form, fill in the end date of the contract."
+
+msgid "Deschideți ultima versiune de contract, pagina **REGES**."
+msgstr "Open the last contract version, the **REGES** tab."
+
+msgid "La **Încetare**, selectați **Temei legal încetare** și verificați **Data încetării**."
+msgstr "In **Termination**, select **Termination Legal Basis** and check **Termination Date**."
+
+msgid "Apăsați **Încetare REGES**."
+msgstr "Click **Terminate in REGES**."
+
+msgid "Câmpul **Data încetării** se calculează din datele contractului. La confirmare, starea devine **Încetat în REGES**."
+msgstr "The **Termination Date** field is calculated from the contract data. On confirmation, the state becomes **Terminated in REGES**."
+
+msgid "Termene de transmitere"
+msgstr "Transmission deadlines"
+
+msgid "Ce transmiteți"
+msgstr "What you send"
+
+msgid "Termen"
+msgstr "Deadline"
+
+msgid "Funcția, tipul și durata contractului, locul de muncă, timpul de muncă"
+msgstr "The job, the type and duration of the contract, the workplace, the working time"
+
+msgid "cel târziu în ziua anterioară modificării"
+msgstr "at the latest the day before the change"
+
+msgid "Salariul de bază, sporurile, indemnizațiile"
+msgstr "The basic wage, the bonuses, the allowances"
+
+msgid "20 de zile lucrătoare de la modificare"
+msgstr "20 working days from the change"
+
+msgid "Datele salariatului"
+msgstr "The data of the employee"
+
+msgid "3 zile lucrătoare de la înregistrarea documentului"
+msgstr "3 working days from the registration of the document"
+
+msgid "Suspendarea și încetarea suspendării"
+msgstr "The suspension and the end of the suspension"
+
+msgid "cel târziu în ziua anterioară"
+msgstr "at the latest the day before"
+
+msgid "Suspendarea pentru concediu medical"
+msgstr "The suspension for sick leave"
+
+msgid "3 zile lucrătoare de la înregistrarea certificatului"
+msgstr "3 working days from the registration of the certificate"
+
+msgid "Absențe nemotivate, forță majoră"
+msgstr "Unjustified absences, force majeure"
+
+msgid "3 zile lucrătoare de la suspendare"
+msgstr "3 working days from the suspension"
+
+msgid "Încetarea contractului"
+msgstr "The termination of the contract"
+
+msgid "cel târziu la data încetării sau a luării la cunoștință"
+msgstr "at the latest on the date of termination or of learning of it"
+
+msgid "Modificare prin hotărâre judecătorească (nu la datele salariatului)"
+msgstr "Change by court decision (not for the data of the employee)"
+
+msgid "10 zile lucrătoare de la luarea la cunoștință"
+msgstr "10 working days from learning of it"
+
+msgid "6. Trimiterea automată"
+msgstr "6\\. Automatic sending"
+
+msgid "Odoo are trei acțiuni planificate, inactive după instalare. Administratorul le activează din **Setări → Tehnic → Automatizare → Acțiuni planificate**."
+msgstr "Odoo has three scheduled actions, inactive after installation. The administrator enables them from **Settings → Technical → Automation → Scheduled Actions**."
+
+msgid "**REGES: Polling coadă rezultate** citește confirmările la 30 de minute."
+msgstr "**REGES: Poll Result Queue** reads the confirmations every 30 minutes."
+
+msgid "**REGES: Sincronizare nomenclator COR** actualizează ocupațiile săptămânal."
+msgstr "**REGES: Sync COR Nomenclature** updates the occupations weekly."
+
+msgid "**REGES: Trimitere contracte înainte de termen** trimite zilnic contractele netrimise cu început până mâine."
+msgstr "**REGES: Send Pending Contracts Before Deadline** sends daily the unsent contracts that start by tomorrow."
+
+msgid "**Atenție:** a treia acțiune trimite și contractele vechi care în Odoo au starea **Netransmis**. Nu o activați dacă există contracte deja raportate în portal."
+msgstr "**Warning:** the third action also sends the old contracts that have the **Not Sent** state in Odoo. Do not enable it if some contracts are already reported in the portal."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce se întâmplă sau ce faceți"
+msgstr "What happens or what to do"
+
+msgid "Salariatul nu este încă înregistrat"
+msgstr "The employee is not yet registered"
+
+msgid "Trimiteți întâi salariatul și așteptați confirmarea. Apoi trimiteți contractul."
+msgstr "Send the employee first and wait for the confirmation. Then send the contract."
+
+msgid "**Angajatul … este în așteptare confirmare REGES…**"
+msgstr "**The employee … is awaiting REGES confirmation…**"
+
+msgid "Actualizați transmisiile, apoi trimiteți contractul."
+msgstr "Refresh the transmissions, then send the contract."
+
+msgid "**Completați temeiul legal de încetare înainte de a trimite la REGES.**"
+msgstr "**Please fill in the legal basis for termination before sending to REGES.**"
+
+msgid "Selectați temeiul."
+msgstr "Select the legal basis."
+
+msgid "Contractul are starea **Eroare**"
+msgstr "The contract has the **Error** state"
+
+msgid "La prima trimitere, corectați datele și apăsați **Trimite la REGES**. La o modificare, suspendare sau încetare respinsă, corectați în portal."
+msgstr "On the first sending, correct the data and click **Send to REGES**. For a rejected change, suspension or termination, correct it in the portal."
+
+msgid "Ați trimis un contract din greșeală"
+msgstr "You sent a contract by mistake"
+
+msgid "Odoo nu are buton de radiere a contractului. Faceți radierea în portal."
+msgstr "Odoo has no button to remove a contract from the register. Remove it in the portal."
+

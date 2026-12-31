@@ -1,0 +1,196 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurare produs de tip set"
+msgstr "Kit product configuration"
+
+msgid "Un set (kit) este un produs format din componente pe care le livrați neasamblate. Pe oferta și pe comanda de vânzare apare o singură linie, cu setul. Pe livrare, Odoo afișează fiecare componentă."
+msgstr "A kit is a product made of components that you deliver unassembled. The quotation and the sales order show a single line, with the kit. On the delivery, Odoo shows each component."
+
+msgid "Setul nu se fabrică: nu aveți nevoie de o comandă de producție."
+msgstr "The kit is not manufactured: you do not need a manufacturing order."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicațiile **Inventar**, **Vânzări** și **Producție** sunt instalate."
+msgstr "The **Inventory**, **Sales** and **Manufacturing** apps are installed."
+
+msgid "Componentele există ca produse și au stocul urmărit."
+msgstr "The components exist as products and their stock is tracked."
+
+msgid "Aveți dreptul de a crea produse și liste de materiale."
+msgstr "You have the access right to create products and bills of materials."
+
+msgid "În exemplu, „Set birou Demo” conține un blat, 4 picioare metalice și un set de șuruburi."
+msgstr "In the example, “Demo Office Kit” contains a tabletop, 4 metal legs and a set of screws."
+
+msgid "1. Creați produsul set"
+msgstr "1\\. Create the kit product"
+
+msgid "Deschideți **Inventar → Produse → Produse**."
+msgstr "Open **Inventory → Products → Products**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista de produse din aplicația Inventar, cu butonul Nou(ă)](images/set_01_produse.png)"
+msgstr "![Product list in the Inventory app, with the New button](images/set_01_produse.png)"
+
+msgid "Lista de produse din aplicația Inventar, cu butonul Nou(ă)"
+msgstr "Product list in the Inventory app, with the New button"
+
+msgid "Completați numele setului."
+msgstr "Fill in the name of the kit."
+
+msgid "La **Tip produs**, selectați **Bunuri**."
+msgstr "In **Product Type**, select **Goods**."
+
+msgid "La **Trasabilitate**, selectați **Fără**. Dacă firma nu folosește loturi, lăsați opțiunea **Urmărește stocul** dezactivată."
+msgstr "In **Tracking**, select **None**. If the company does not use lots, leave the **Track Inventory** option disabled."
+
+msgid "Completați **Preț vânzare** și salvați."
+msgstr "Fill in the **Sales Price** and save."
+
+msgid "Odoo nu calculează prețul setului din prețurile componentelor. Completați prețul pe produs sau modificați-l direct pe ofertă."
+msgstr "Odoo does not calculate the price of the kit from the prices of the components. Fill in the price on the product or change it directly on the quotation."
+
+msgid "Alegeți **Politică de facturare** după regula firmei. Cu **Cantități livrate**, facturați după livrare."
+msgstr "Select the **Invoicing Policy** according to the company rule. With **Delivered quantities**, you invoice after delivery."
+
+msgid "![Fișa produsului Set birou Demo, cu butonul Listă de materiale](images/set_02_produs_set.png)"
+msgstr "![Demo Office Kit product form, with the Bill of Materials button](images/set_02_produs_set.png)"
+
+msgid "Fișa produsului Set birou Demo, cu butonul Listă de materiale"
+msgstr "Demo Office Kit product form, with the Bill of Materials button"
+
+msgid "2. Creați lista de materiale de tip set"
+msgstr "2\\. Create the kit bill of materials"
+
+msgid "Pe fișa produsului, apăsați **Listă de materiale**."
+msgstr "On the product form, click **Bill of Materials**."
+
+msgid "La **Tip LdM**, selectați **Set**."
+msgstr "In **BoM Type**, select **Kit**."
+
+msgid "În pagina **Componente**, apăsați **Adăugă o linie** pentru fiecare componentă."
+msgstr "On the **Components** tab, click **Add a line** for each component."
+
+msgid "În coloana **Integrant**, selectați componenta. În coloana **Cantitate**, introduceți cantitatea pentru un set."
+msgstr "In the **Component** column, select the component. In the **Quantity** column, enter the quantity for one kit."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "![Lista de materiale de tip Set, cu trei componente și cantitățile lor](images/set_03_lista_materiale.png)"
+msgstr "![Bill of materials of type Kit, with three components and their quantities](images/set_03_lista_materiale.png)"
+
+msgid "Lista de materiale de tip Set, cu trei componente și cantitățile lor"
+msgstr "Bill of materials of type Kit, with three components and their quantities"
+
+msgid "**Atenție:** un produs cu regulă de reaprovizionare nu poate primi o listă de materiale de tip set. Reaprovizionați componentele, nu setul."
+msgstr "**Warning:** a product with a reordering rule cannot get a kit bill of materials. Reorder the components, not the kit."
+
+msgid "3. Vindeți setul"
+msgstr "3\\. Sell the kit"
+
+msgid "Creați o ofertă în **Vânzări** și adăugați setul pe o linie."
+msgstr "Create a quotation in **Sales** and add the kit on a line."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Comanda are o singură linie, cu setul."
+msgstr "The order has a single line, with the kit."
+
+msgid "![Comanda de vânzare cu o singură linie pentru setul de birou](images/set_04_comanda.png)"
+msgstr "![Sales order with a single line for the office kit](images/set_04_comanda.png)"
+
+msgid "Comanda de vânzare cu o singură linie pentru setul de birou"
+msgstr "Sales order with a single line for the office kit"
+
+msgid "Apăsați butonul **Livrare**."
+msgstr "Click the **Delivery** button."
+
+msgid "Livrarea conține componentele, cu cantitățile înmulțite cu numărul de seturi. Sub fiecare componentă apare numele setului."
+msgstr "The delivery contains the components, with the quantities multiplied by the number of kits. The kit name appears under each component."
+
+msgid "![Livrarea cu cele trei componente ale setului, toate disponibile](images/set_05_livrare.png)"
+msgstr "![Delivery with the three components of the kit, all available](images/set_05_livrare.png)"
+
+msgid "Livrarea cu cele trei componente ale setului, toate disponibile"
+msgstr "Delivery with the three components of the kit, all available"
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "Odoo scade din stoc componentele. Pe comandă, coloana **Livrat** arată numărul de seturi livrate."
+msgstr "Odoo removes the components from stock. On the order, the **Delivered** column shows the number of kits delivered."
+
+msgid "![Comanda după livrare, cu 2 seturi livrate](images/set_06_livrat.png)"
+msgstr "![Order after delivery, with 2 kits delivered](images/set_06_livrat.png)"
+
+msgid "Comanda după livrare, cu 2 seturi livrate"
+msgstr "Order after delivery, with 2 kits delivered"
+
+msgid "Odoo calculează cantitatea **Livrat** din componenta cu cel mai mic raport livrat față de necesar."
+msgstr "Odoo calculates the **Delivered** quantity from the component with the lowest ratio of delivered to required."
+
+msgid "4. Găsiți listele de materiale"
+msgstr "4\\. Find the bills of materials"
+
+msgid "Deschideți **Producție → Produse → Liste de materiale**."
+msgstr "Open **Manufacturing → Products → Bills of Materials**."
+
+msgid "Lista arată toate listele de materiale, cu **Tip LdM** pe fiecare rând."
+msgstr "The list shows all bills of materials, with the **BoM Type** on each row."
+
+msgid "![Lista de liste de materiale, cu setul de birou de tip Set](images/set_07_liste_materiale.png)"
+msgstr "![List of bills of materials, with the office kit of type Kit](images/set_07_liste_materiale.png)"
+
+msgid "Lista de liste de materiale, cu setul de birou de tip Set"
+msgstr "List of bills of materials, with the office kit of type Kit"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Stocul componentelor nu ajunge pentru toate seturile."
+msgstr "The component stock is not enough for all the kits."
+
+msgid "Puteți confirma comanda. Livrarea rezervă doar ce este în stoc. Reaprovizionați componentele."
+msgstr "You can confirm the order. The delivery reserves only what is in stock. Reorder the components."
+
+msgid "Setul arată un stoc, deși nu are stoc propriu."
+msgstr "The kit shows a stock, although it has no stock of its own."
+
+msgid "Odoo calculează stocul setului din stocul componentelor."
+msgstr "Odoo calculates the stock of the kit from the stock of the components."
+
+msgid "La salvarea listei apare un mesaj care începe cu „Nu puteți crea o listă de materiale de tip kit”."
+msgstr "When you save the bill of materials, a message appears that starts with “You can not create a kit-type bill of materials”."
+
+msgid "Produsul are o regulă de reaprovizionare. Ștergeți regula sau alegeți alt produs."
+msgstr "The product has a reordering rule. Delete the rule or select another product."
+
+msgid "**Proces:** ST014"
+msgstr "**Process:** ST014"
+

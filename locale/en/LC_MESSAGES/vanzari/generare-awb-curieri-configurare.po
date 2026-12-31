@@ -1,0 +1,328 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Generare AWB curieri: configurare"
+msgstr "Courier AWB generation: configuration"
+
+msgid "Administratorul configurează o singură dată metoda de livrare a fiecărui curier. Fluxul zilnic este descris în [Generare AWB curieri](generare-awb-curieri.md)."
+msgstr "The administrator configures the delivery method of each courier only once. The daily flow is described in [Courier AWB generation](generare-awb-curieri.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de:"
+msgstr "You need:"
+
+msgid "contractul și datele de acces primite de la curier;"
+msgstr "the contract and the access data received from the courier;"
+
+msgid "modulul curierului instalat;"
+msgstr "the courier module installed;"
+
+msgid "drepturi de administrator în Odoo și în **Inventar**."
+msgstr "administrator access rights in Odoo and in **Inventory**."
+
+msgid "1. Configurați metoda de livrare"
+msgstr "1\\. Configure the delivery method"
+
+msgid "Deschideți **Inventar → Configurare → Livrare → Metode de livrare**."
+msgstr "Open **Inventory → Configuration → Delivery → Delivery Methods**."
+
+msgid "Creați metoda sau deschideți-o pe cea existentă."
+msgstr "Create the method or open the existing one."
+
+msgid "Selectați **Furnizor** și **Livrare produs**."
+msgstr "Select the **Provider** and the **Delivery Product**."
+
+msgid "Completați datele de acces și apăsați **Inițializare**."
+msgstr "Fill in the access data and click **Initialization**."
+
+msgid "Apăsați **Preia localitățile** și **Preia locațiile de ridicare**, dacă butoanele se aplică la curierul dumneavoastră."
+msgstr "Click **Get city** and **Get Pickup Locations**, if the buttons apply to your courier."
+
+msgid "![Metoda de livrare a unui curier de test: nivelul de integrare, butoanele de inițializare și pagina Colete](images/awb_09_metoda_livrare.png)"
+msgstr "![The delivery method of a test courier: the integration level, the initialization buttons and the Parcels tab](images/awb_09_metoda_livrare.png)"
+
+msgid "Metoda de livrare a unui curier de test: nivelul de integrare, butoanele de inițializare și pagina Colete"
+msgstr "The delivery method of a test courier: the integration level, the initialization buttons and the Parcels tab"
+
+msgid "Parola salvată nu mai este afișată. Lăsați câmpul gol pentru a o păstra."
+msgstr "The saved password is no longer shown. Leave the field empty to keep it."
+
+msgid "2. Alegeți când se generează AWB-ul"
+msgstr "2\\. Select when the AWB is generated"
+
+msgid "La **Nivel de integrare**, selectați una dintre valori:"
+msgstr "At **Integration Level**, select one of the values:"
+
+msgid "**Obține preț și creează livrare**: Odoo generează AWB-ul la validarea livrării;"
+msgstr "**Get Rate and Create Shipment**: Odoo generates the AWB (air waybill, the courier shipping document) when the delivery is validated;"
+
+msgid "**Obține preț**: Odoo nu generează AWB la validare."
+msgstr "**Get Rate**: Odoo does not generate an AWB on validation."
+
+msgid "Generarea la validare cere și bifa **Generează etichete de expediere** pe tipul de operație al livrărilor. Bifa este pusă implicit."
+msgstr "Generation on validation also requires the **Generate Shipping Labels** checkbox on the operation type of the deliveries. The checkbox is selected by default."
+
+msgid "3. Verificați mediul și coletele"
+msgstr "3\\. Check the environment and the parcels"
+
+msgid "Comutați **Mediu** pe producție numai după probe."
+msgstr "Switch **Environment** to production only after tests."
+
+msgid "În pagina **Colete**, verificați greutatea implicită și limitele coletului."
+msgstr "On the **Parcels** tab, check the default weight and the parcel limits."
+
+msgid "Diferențe între curieri"
+msgstr "Differences between couriers"
+
+msgid "Tabelul cuprinde curierii folosiți în România. Pentru curieri din alte țări există module separate."
+msgstr "The table includes the couriers used in Romania. For couriers from other countries there are separate modules."
+
+msgid "„Preț curier” înseamnă că Odoo cere tariful de la curier. Un preț fix setat pe metodă îl poate înlocui."
+msgstr "“Courier price” means that Odoo asks the courier for the rate. A fixed price set on the method can replace it."
+
+msgid "Curier"
+msgstr "Courier"
+
+msgid "Preț pe ofertă"
+msgstr "Price on the quotation"
+
+msgid "Anulare din Odoo"
+msgstr "Cancel from Odoo"
+
+msgid "Etichetă"
+msgstr "Label"
+
+msgid "De știut"
+msgstr "Good to know"
+
+msgid "CautCurier"
+msgstr "CautCurier"
+
+msgid "preț curier"
+msgstr "courier price"
+
+msgid "da"
+msgstr "yes"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "fără livrare în locker"
+msgstr "no locker delivery"
+
+msgid "Courier Manager, Curiera, Nemo Express"
+msgstr "Courier Manager, Curiera, Nemo Express"
+
+msgid "PDF sau ZPL; A4, A6 sau 4 x A6"
+msgstr "PDF or ZPL; A4, A6 or 4 x A6"
+
+msgid "-"
+msgstr "-"
+
+msgid "DPD"
+msgstr "DPD"
+
+msgid "Dragon Star"
+msgstr "Dragon Star"
+
+msgid "cu condiții"
+msgstr "with conditions"
+
+msgid "PDF sau ZPL; A4 sau A6"
+msgstr "PDF or ZPL; A4 or A6"
+
+msgid "anulare în 30 de minute și înainte de borderou"
+msgstr "cancel within 30 minutes and before the manifest"
+
+msgid "FAN Courier"
+msgstr "FAN Courier"
+
+msgid "PDF, HTML, ePOD sau ZPL; A4, A5 sau A6"
+msgstr "PDF, HTML, ePOD or ZPL; A4, A5 or A6"
+
+msgid "livrare în FANbox"
+msgstr "FANbox delivery"
+
+msgid "GLS"
+msgstr "GLS"
+
+msgid "preț fix sau grila de prețuri"
+msgstr "fixed price or price grid"
+
+msgid "PDF sau ZPL; mai multe formate"
+msgstr "PDF or ZPL; several formats"
+
+msgid "livrare în locker; valoare asigurată doar la un colet"
+msgstr "locker delivery; insured value only for one parcel"
+
+msgid "Cargus"
+msgstr "Cargus"
+
+msgid "PDF, ZPL sau HTML; A4 sau 10 x 14"
+msgstr "PDF, ZPL or HTML; A4 or 10 x 14"
+
+msgid "livrare în punct de ridicare"
+msgstr "pickup point delivery"
+
+msgid "Innoship"
+msgstr "Innoship"
+
+msgid "PDF, ZPL sau HTML; A4 sau A6"
+msgstr "PDF, ZPL or HTML; A4 or A6"
+
+msgid "un cont pentru mai mulți curieri; livrare în locker"
+msgstr "one account for several couriers; locker delivery"
+
+msgid "Postis"
+msgstr "Postis"
+
+msgid "un cont pentru mai mulți curieri; locker cu modul separat"
+msgstr "one account for several couriers; locker with a separate module"
+
+msgid "PTT Express (Memex)"
+msgstr "PTT Express (Memex)"
+
+msgid "da, dacă serviciul permite"
+msgstr "yes, if the service allows it"
+
+msgid "dacă asigurați coletul, Odoo ridică asigurarea cel puțin la valoarea rambursului"
+msgstr "if you insure the parcel, Odoo raises the insurance to at least the cash on delivery value"
+
+msgid "Sameday"
+msgstr "Sameday"
+
+msgid "PDF sau HTML; A4 sau A6"
+msgstr "PDF or HTML; A4 or A6"
+
+msgid "livrare în easybox și în Sameday Point"
+msgstr "easybox and Sameday Point delivery"
+
+msgid "Packeta"
+msgstr "Packeta"
+
+msgid "numai preț fix"
+msgstr "fixed price only"
+
+msgid "PDF, PNG sau ZPL"
+msgstr "PDF, PNG or ZPL"
+
+msgid "un singur colet; livrare în punct de ridicare"
+msgstr "one parcel only; pickup point delivery"
+
+msgid "Poșta Română"
+msgstr "Poșta Română"
+
+msgid "un singur colet"
+msgstr "one parcel only"
+
+msgid "TNT"
+msgstr "TNT"
+
+msgid "nu"
+msgstr "no"
+
+msgid "PDF, HTML sau ZPL"
+msgstr "PDF, HTML or ZPL"
+
+msgid "ștergeți AWB-ul din Odoo și anulați la TNT"
+msgstr "delete the AWB from Odoo and cancel at TNT"
+
+msgid "Relay (etichetă din alt sistem)"
+msgstr "Relay (label from another system)"
+
+msgid "fișierul atașat de dumneavoastră"
+msgstr "the file that you attach"
+
+msgid "nu generează AWB la curier"
+msgstr "does not generate an AWB at the courier"
+
+msgid "Observații:"
+msgstr "Notes:"
+
+msgid "La TNT, acțiunea **TNT: Elimină AWB (doar din Odoo)** este în meniul de acțiuni al livrării."
+msgstr "For TNT, the **TNT: Remove AWB (Odoo only)** action is in the actions menu of the delivery."
+
+msgid "La Relay, atașați eticheta și completați **Referință de urmărire** în fereastra de transport."
+msgstr "For Relay, attach the label and fill in the **Tracking Reference** in the shipping window."
+
+msgid "La curierii care permit mai multe colete, completați **Număr de colete**."
+msgstr "For couriers that allow several parcels, fill in the **Number of Parcels**."
+
+msgid "Curierii pe Odoo Online"
+msgstr "Couriers on Odoo Online"
+
+msgid "FAN Courier și Sameday au variante pentru Odoo Online. Comanda nu primește preț de la curier, deci folosiți un preț fix sau reguli de preț."
+msgstr "FAN Courier and Sameday have versions for Odoo Online. The order does not get a price from the courier, so use a fixed price or price rules."
+
+msgid "În serviciul curierului, apăsați **Cont curier** și trimiteți datele contului."
+msgstr "In the courier service, click **Courier Account** and send the account data."
+
+msgid "Pe metoda de livrare, selectați **Serviciu de curierat Terrabit**."
+msgstr "On the delivery method, select **Terrabit Courier Service**."
+
+msgid "Pe livrare, în pagina **Informații suplimentare**, completați **Colete**, **Ramburs** și **Valoare declarată**."
+msgstr "On the delivery, on the **Additional Information** tab, fill in **Parcels**, **Cash on Delivery** and **Declared Value**."
+
+msgid "Apăsați **AWB**, apoi **Tipărește eticheta AWB** pentru o etichetă nouă."
+msgstr "Click **AWB**, then **Print AWB Label** for a new label."
+
+msgid "Pentru anulare, apăsați **Anulează AWB**."
+msgstr "To cancel, click **Cancel AWB**."
+
+msgid "**Atenție:** pe Odoo Online, rambursul nu se completează singur. Completați **Ramburs** înainte de **AWB**."
+msgstr "**Warning:** on Odoo Online, the cash on delivery amount is not filled in automatically. Fill in **Cash on Delivery** before **AWB**."
+
+msgid "Varianta Sameday nu livrează în locker."
+msgstr "The Sameday version does not deliver to lockers."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "**Inițializare** nu reușește."
+msgstr "**Initialization** fails."
+
+msgid "Introduceți din nou parola și salvați. Apoi verificați datele la curier."
+msgstr "Enter the password again and save. Then check the data with the courier."
+
+msgid "La PTT Express, Odoo refuză anularea."
+msgstr "For PTT Express, Odoo refuses the cancellation."
+
+msgid "Anulați expedierea în WebTrucker, aplicația curierului."
+msgstr "Cancel the shipment in WebTrucker, the courier application."
+
+msgid "Ați copiat baza pentru teste."
+msgstr "You copied the database for tests."
+
+msgid "Introduceți din nou parolele curierilor."
+msgstr "Enter the courier passwords again."
+
+msgid "Curierul refuză localitatea."
+msgstr "The courier refuses the city."
+
+msgid "Apăsați **Preia localitățile** și verificați adresa clientului."
+msgstr "Click **Get city** and check the customer address."
+
+msgid "**Proces:** VZ008"
+msgstr "**Process:** VZ008"
+

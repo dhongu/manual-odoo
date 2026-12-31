@@ -1,0 +1,202 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Înregistrare cheltuială nouă"
+msgstr "Record a new expense"
+
+msgid "Angajatul înregistrează în aplicația **Cheltuieli** o cheltuială făcută în interes de serviciu și atașează documentul. Apoi aprobatorul o aprobă, iar contabilul o înregistrează și o rambursează."
+msgstr "The employee records a business expense in the **Expenses** app and attaches the document. Then the approver approves it, and the accountant records it and reimburses it."
+
+msgid "Dacă angajatul a primit un avans sau diurnă, folosiți [Decont de cheltuieli din avans de trezorerie (542) și diurnă](../contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md)."
+msgstr "If the employee received an advance or per diem, use [Expense report from a cash advance (542) and per diem](../contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Angajatul are o fișă în aplicația **Angajați**, legată de utilizatorul lui."
+msgstr "The employee has a form in the **Employees** app, linked to their user."
+
+msgid "Pe fișa angajatului, în pagina **Setări**, completați la **Aprobatori** câmpul **Cheltuieli**."
+msgstr "On the employee form, on the **Settings** tab, fill in the **Expense** field under **Approvers**."
+
+msgid "![Pagina Setări de pe fișa angajatului, cu aprobatorul în câmpul Cheltuieli](images/ch_14_aprobator.png)"
+msgstr "![The Settings tab on the employee form, with the approver in the Expense field](images/ch_14_aprobator.png)"
+
+msgid "Pagina Setări de pe fișa angajatului, cu aprobatorul în câmpul Cheltuieli"
+msgstr "The Settings tab on the employee form, with the approver in the Expense field"
+
+msgid "Dacă acest câmp este gol, aprobă managerul departamentului, dacă este aprobator de cheltuieli, apoi managerul angajatului. Dacă nu există nici manager, Odoo aprobă cheltuiala automat la trimitere."
+msgstr "If this field is empty, the department manager approves, if the manager is an expense approver. Next comes the manager of the employee. If there is no manager, Odoo approves the expense automatically when you submit it."
+
+msgid "Deschideți **Cheltuieli → Configurare → Produse pentru cheltuieli**."
+msgstr "Open **Expenses → Configuration → Expense Products**."
+
+msgid "Verificați pentru fiecare produs **Cont de cheltuieli** și **Taxe de achiziție**, împreună cu contabilul."
+msgstr "Together with the accountant, check **Expense Account** and **Purchase Taxes** for each product."
+
+msgid "Un produs creat în altă aplicație apare în cheltuieli numai dacă are bifată opțiunea **Cheltuieli**."
+msgstr "A product created in another app appears in expenses only if the **Expenses** option is selected on it."
+
+msgid "![Produsul de cheltuieli, cu cost, referință, cont de cheltuieli și taxe de achiziție](images/ch_13_categorie.png)"
+msgstr "![The expense product, with cost, reference, expense account, and purchase taxes](images/ch_13_categorie.png)"
+
+msgid "Produsul de cheltuieli, cu cost, referință, cont de cheltuieli și taxe de achiziție"
+msgstr "The expense product, with cost, reference, expense account, and purchase taxes"
+
+msgid "1. Deschideți cheltuielile"
+msgstr "1\\. Open the expenses"
+
+msgid "Deschideți **Cheltuieli → Cheltuielile mele → Cheltuielile mele**."
+msgstr "Open **Expenses → My Expenses → My Expenses**."
+
+msgid "Sus, Odoo afișează totalurile **De Depus**, **Asteapta aprobare** și **În așteptare Rambursare**."
+msgstr "At the top, Odoo shows the totals **To Submit**, **Waiting Approval**, and **Waiting Reimbursement**."
+
+msgid "![Lista Cheltuielile mele, cu butoanele Încărcare și Nou(ă) și totalurile pe stări](images/ch_01_lista.png)"
+msgstr "![The My Expenses list, with the Upload and New buttons and the totals by state](images/ch_01_lista.png)"
+
+msgid "Lista Cheltuielile mele, cu butoanele Încărcare și Nou(ă) și totalurile pe stări"
+msgstr "The My Expenses list, with the Upload and New buttons and the totals by state"
+
+msgid "2. Completați cheltuiala"
+msgstr "2\\. Fill in the expense"
+
+msgid "Apăsați **Nou(ă)** și completați **Descriere**."
+msgstr "Click **New** and fill in **Description**."
+
+msgid "Selectați **Produs**, adică tipul cheltuielii."
+msgstr "Select **Product**, which is the type of the expense."
+
+msgid "Completați **Total** cu suma plătită, cu taxele incluse."
+msgstr "Fill in **Total** with the amount paid, taxes included."
+
+msgid "Verificați **Dată** și completați data de pe document."
+msgstr "Check **Date** and enter the date on the document."
+
+msgid "La **Plătit de**, selectați **Angajat** sau **Cardul companiei**."
+msgstr "In **Paid by**, select **Employee** or **Company Card**."
+
+msgid "**Atenție:** dacă ați primit avans spre decontare, nu folosiți **Angajat**. Justificați avansul prin decont, împreună cu contabilul."
+msgstr "**Warning:** if you received a cash advance to account for, do not use **Employee**. Account for the advance through an expense report, together with the accountant."
+
+msgid "**Angajat** înseamnă că ați plătit din banii proprii și firma vă rambursează suma."
+msgstr "**Employee** means that you paid with your own money and the company reimburses you."
+
+msgid "![Cheltuiala în ciornă, cu descrierea, produsul, totalul și opțiunea Plătit de](images/ch_02_formular.png)"
+msgstr "![The draft expense, with the description, the product, the total, and the Paid by option](images/ch_02_formular.png)"
+
+msgid "Cheltuiala în ciornă, cu descrierea, produsul, totalul și opțiunea Plătit de"
+msgstr "The draft expense, with the description, the product, the total, and the Paid by option"
+
+msgid "Câmpurile **Taxe incluse** și **Angajat** apar numai aprobatorului și contabilului, iar **Cont** numai contabilului. Dacă firma folosește mai multe valute, puteți selecta valuta lângă **Total**."
+msgstr "Only the approver and the accountant see the **Included taxes** and **Employee** fields. Only the accountant sees **Account**. If the company uses several currencies, you can select the currency next to **Total**."
+
+msgid "Dacă plătiți cu **Cardul companiei**, verificați **Metodă de plată** și completați **Furnizor**, dacă îl cunoașteți. Câmpul **Refacturați către** apare pentru produsele care se refacturează clientului."
+msgstr "If you pay with the **Company Card**, check **Payment Method** and fill in **Vendor**, if you know the vendor. The **Reinvoice to** field appears for products that are reinvoiced to the customer."
+
+msgid "![Cheltuială plătită cu cardul companiei, cu metoda de plată, furnizorul și chitanța atașată](images/ch_04_card_companie.png)"
+msgstr "![An expense paid with the company card, with the payment method, the vendor, and the attached receipt](images/ch_04_card_companie.png)"
+
+msgid "Cheltuială plătită cu cardul companiei, cu metoda de plată, furnizorul și chitanța atașată"
+msgstr "An expense paid with the company card, with the payment method, the vendor, and the attached receipt"
+
+msgid "3. Atașați documentul justificativ"
+msgstr "3\\. Attach the supporting document"
+
+msgid "Apăsați **Atașați chitanța** și selectați fotografia sau fișierul PDF."
+msgstr "Click **Attach Receipt** and select the photo or the PDF file."
+
+msgid "Odoo afișează documentul lângă formular. După aprobare, nu mai puteți adăuga atașamente."
+msgstr "Odoo shows the document next to the form. After approval, you cannot add attachments."
+
+msgid "![Cheltuiala cu bonul atașat, afișat în dreapta formularului](images/ch_03_chitanta.png)"
+msgstr "![The expense with the receipt attached, shown to the right of the form](images/ch_03_chitanta.png)"
+
+msgid "Cheltuiala cu bonul atașat, afișat în dreapta formularului"
+msgstr "The expense with the receipt attached, shown to the right of the form"
+
+msgid "**Sfat:** din listă, butonul **Încărcare** creează câte o cheltuială în ciornă pentru fiecare fișier. Apoi completați **Descriere**, **Produs** și **Total**."
+msgstr "**Tip:** from the list, the **Upload** button creates one draft expense for each file. Then fill in **Description**, **Product**, and **Total**."
+
+msgid "4. Trimiteți cheltuiala spre aprobare"
+msgstr "4\\. Submit the expense for approval"
+
+msgid "Deschideți cheltuiala și apăsați **Trimite**."
+msgstr "Open the expense and click **Submit**."
+
+msgid "Pentru mai multe cheltuieli, bifați-le în listă și apăsați **Trimite**. Odoo trimite fiecare cheltuială separat, fără să le grupeze într-un decont. Pentru deplasări, întocmiți separat ordinul de deplasare și, unde este cazul, decontul de cheltuieli."
+msgstr "For several expenses, select them in the list and click **Submit**. Odoo submits each expense separately and does not group them into a report. For business trips, prepare the travel order separately and, where needed, the expense report."
+
+msgid "![Lista cu o cheltuială în ciornă bifată și butonul Trimite](images/ch_05_trimitere_lista.png)"
+msgstr "![The list with one draft expense selected and the Submit button](images/ch_05_trimitere_lista.png)"
+
+msgid "Lista cu o cheltuială în ciornă bifată și butonul Trimite"
+msgstr "The list with one draft expense selected and the Submit button"
+
+msgid "Odoo trece cheltuiala în starea **Trimis**, completează **Aprobator** și creează o activitate pentru aprobator. Dacă ați greșit, apăsați **Resetează**, corectați și trimiteți din nou."
+msgstr "Odoo moves the expense to the **Submitted** state, fills in **Approver**, and creates an activity for the approver. If you made a mistake, click **Reset**, correct it, and submit again."
+
+msgid "![Cheltuiala în starea Trimis, cu aprobatorul și activitatea de aprobare](images/ch_06_trimisa.png)"
+msgstr "![The expense in the Submitted state, with the approver and the approval activity](images/ch_06_trimisa.png)"
+
+msgid "Cheltuiala în starea Trimis, cu aprobatorul și activitatea de aprobare"
+msgstr "The expense in the Submitted state, with the approver and the approval activity"
+
+msgid "Dacă există o cheltuială cu aceeași chitanță sau cu aceleași date, Odoo afișează un avertisment. Deschideți cheltuiala indicată și verificați că nu o înregistrați de două ori."
+msgstr "If there is an expense with the same receipt or the same data, Odoo shows a warning. Open the indicated expense and check that you do not record it twice."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "**Produs cu cost stabilit** (de exemplu kilometrajul). Completați **Cantitate**, iar Odoo calculează totalul. Suma pe kilometru o stabiliți împreună cu contabilul."
+msgstr "**Product with a set cost** (for example, mileage). Fill in **Quantity**, and Odoo calculates the total. Set the amount per kilometer together with the accountant."
+
+msgid "**Limită pe funcție.** Dacă produsul are limite pe pozițiile de funcție, Odoo avertizează când cheltuiala depășește limita. Aprobatorul poate apăsa **Limitează rambursarea conform politicii**."
+msgstr "**Limit per job position.** If the product has limits on job positions, Odoo warns you when the expense exceeds the limit. The approver can click **Cap Reimbursement to Policy**."
+
+msgid "**Mai multe produse pe același document.** Apăsați **Separă** și împărțiți suma."
+msgstr "**Several products on the same document.** Click **Split** and divide the amount."
+
+msgid "Mesajul începe cu"
+msgstr "The message starts with"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Introduceți o descriere și selectați un produs pentru a continua”"
+msgstr "\"Enter a description and select a product to proceed\""
+
+msgid "Completați **Descriere** și **Produs**"
+msgstr "Fill in **Description** and **Product**"
+
+msgid "„Numai cheltuielile din schiță pot avea un total de 0”"
+msgstr "\"Only draft expenses can have a total of 0\""
+
+msgid "Completați **Total**, apoi trimiteți"
+msgstr "Fill in **Total**, then submit"
+
+msgid "„Nu puteți adăuga un atașament la o cheltuială”"
+msgstr "\"You can't add an attachment to an expense\""
+
+msgid "Atașați documentul înainte de aprobare"
+msgstr "Attach the document before approval"
+
+msgid "După trimitere, urmează [Aprobarea și rambursarea cheltuielilor](aprobare-si-rambursare-cheltuieli.md)."
+msgstr "After you submit the expense, the next step is [Approve and reimburse expenses](aprobare-si-rambursare-cheltuieli.md)."
+
+msgid "**Proces:** CH001"
+msgstr "**Process:** CH001"
+

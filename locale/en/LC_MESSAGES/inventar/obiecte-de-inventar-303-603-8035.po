@@ -1,0 +1,289 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Obiecte de Inventar (303/603/8035)"
+msgstr "Inventory Items (303/603/8035)"
+
+msgid "Obiectele de inventar sunt bunuri folosite în activitatea firmei, cu valoarea sub pragul pentru mijloace fixe. Costul lor devine cheltuială la darea în folosință, fără amortizare (OMFP 1802/2014)."
+msgstr "Inventory items are goods used in the activity of the company, with a value below the threshold for fixed assets. Their cost becomes an expense when they are put in use, without depreciation (OMFP 1802/2014)."
+
+msgid "Din anul fiscal 2026, pragul fiscal este de 5.000 lei (Codul fiscal, art. 28 alin. (2) lit. b)). Până în 2025 a fost de 2.500 lei. Contabilul aplică pragul din politica contabilă a firmei. Bunurile înregistrate deja ca mijloace fixe nu se mută automat la obiecte de inventar."
+msgstr "From fiscal year 2026, the tax threshold is 5,000 lei (Tax Code, art. 28 para. (2) letter b)). Until 2025 it was 2,500 lei. The accountant applies the threshold from the accounting policy of the company. Goods already recorded as fixed assets do not move automatically to inventory items."
+
+msgid "Odoo urmărește fiecare obiect de la recepție până la scoaterea din gestiune. Contul 8035 ține evidența în afara bilanțului și nu schimbă rezultatul firmei."
+msgstr "Odoo tracks each item from receipt to removal from stock. Account 8035 keeps an off-balance-sheet record and does not change the company result."
+
+msgid "Ecranele apar numai dacă funcția este instalată în baza dumneavoastră."
+msgstr "The screens appear only if the feature is installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți dreptul de gestionar sau de manager pentru obiecte de inventar și drepturi de stoc."
+msgstr "You have the warehouse keeper or manager access right for inventory items, and stock access rights."
+
+msgid "Firma folosește contabilitatea de stoc românească."
+msgstr "The company uses Romanian stock accounting."
+
+msgid "Pe companie, opțiunea **Utilizare cont 8035 (extracontabil)** este selectată. Contabilul verifică conturile și jurnalul."
+msgstr "On the company, the **Use Account 8035 (off-balance)** option is selected. The accountant checks the accounts and the journal."
+
+msgid "Produsul este de tip **Bunuri**, cu opțiunea **Urmărește stocul**."
+msgstr "The product is of type **Goods**, with the **Track Inventory** option."
+
+msgid "Pe produs, selectați **Obiect de Inventar (RO)**."
+msgstr "On the product, select **Inventory Item (RO)**."
+
+msgid "În **Cont 8035**, selectați contul 803500. Dacă lăsați câmpul gol, Odoo caută contul 8035."
+msgstr "In **Account 8035**, select account 803500. If you leave the field empty, Odoo searches for account 8035."
+
+msgid "![Fișa produsului cu urmărirea stocului, categoria, bifa Obiect de Inventar și contul 8035](images/obi_01_produs.png)"
+msgstr "![Product form with stock tracking, the category, the Inventory Item check box and account 8035](images/obi_01_produs.png)"
+
+msgid "Fișa produsului cu urmărirea stocului, categoria, bifa Obiect de Inventar și contul 8035"
+msgstr "Product form with stock tracking, the category, the Inventory Item check box and account 8035"
+
+msgid "Categoria produsului are:"
+msgstr "The product category has:"
+
+msgid "**Evaluare stocuri**: **Perpetuă (la facturare)**;"
+msgstr "**Inventory Valuation**: **Perpetual (at invoicing)**;"
+
+msgid "**Cont stoc**: 303000;"
+msgstr "**Stock Account**: 303000;"
+
+msgid "**Cont de cheltuieli** și **Variație stoc**: 603000."
+msgstr "**Expense Account** and **Stock Variation**: 603000."
+
+msgid "![Categoria obiectelor de inventar cu evaluarea perpetuă și conturile 303 și 603](images/obi_02_categorie.png)"
+msgstr "![Inventory items category with perpetual valuation and accounts 303 and 603](images/obi_02_categorie.png)"
+
+msgid "Categoria obiectelor de inventar cu evaluarea perpetuă și conturile 303 și 603"
+msgstr "Inventory items category with perpetual valuation and accounts 303 and 603"
+
+msgid "**Atenție:** cu contabilitatea de stoc românească, Odoo ia conturile notei de dare în folosință de pe categorie. Nota corectă este 603 = 303. Cu o categorie de mărfuri, nota poate fi 607 = 371. Dacă pe categorie lipsesc conturile, Odoo folosește conturile implicite ale firmei."
+msgstr "**Warning:** with Romanian stock accounting, Odoo takes the accounts of the put-in-use entry from the category. The correct entry is 603 = 303. With a goods category, the entry can be 607 = 371. If the accounts are missing on the category, Odoo uses the default accounts of the company."
+
+msgid "1. Verificați obiectul în registru"
+msgstr "1\\. Check the item in the register"
+
+msgid "Cumpărați obiectul prin comandă de achiziție, validați recepția și înregistrați factura. Odoo creează singur fișa la validarea recepției."
+msgstr "Buy the item through a purchase order, validate the receipt and record the bill. Odoo creates the record itself when you validate the receipt."
+
+msgid "În exemplu, factura de 900 lei plus TVA 21% înregistrează Dr 303000 900 lei și Dr 442600 189 lei, Cr 401100 1.089 lei."
+msgstr "In the example, the bill of 900 lei plus 21% VAT records Dr 303000 900 lei and Dr 442600 189 lei, Cr 401100 1,089 lei."
+
+msgid "Deschideți **Inventar → Obiecte de Inventar → Registru OI**."
+msgstr "Open **Inventory → Inventory Items → Inventory Item Register**."
+
+msgid "Ștergeți filtrul **Dat în Folosință**, ca să vedeți toate fișele."
+msgstr "Remove the **In Use** filter to see all records."
+
+msgid "Verificați că fișa are starea **Recepționat (în stoc 303)**."
+msgstr "Check that the record is in the **Received (in stock 303)** state."
+
+msgid "![Registrul obiectelor de inventar cu butonul Nou(ă) și starea fișei](images/obi_03_registru.png)"
+msgstr "![Inventory item register with the New button and the record state](images/obi_03_registru.png)"
+
+msgid "Registrul obiectelor de inventar cu butonul Nou(ă) și starea fișei"
+msgstr "Inventory item register with the New button and the record state"
+
+msgid "Pentru un obiect intrat altfel, apăsați **Nou(ă)** și completați:"
+msgstr "For an item that entered in another way, click **New** and fill in:"
+
+msgid "Câmp"
+msgstr "Field"
+
+msgid "Ce completați"
+msgstr "What to fill in"
+
+msgid "**Denumire**"
+msgstr "**Name**"
+
+msgid "Numele obiectului. Obligatoriu."
+msgstr "The name of the item. Required."
+
+msgid "**Nr. Inventar**"
+msgstr "**Inventory Number**"
+
+msgid "Odoo îl completează, de exemplu OI/2026/0001."
+msgstr "Odoo fills it in, for example OI/2026/0001."
+
+msgid "**Produs**"
+msgstr "**Product**"
+
+msgid "Un produs marcat ca obiect de inventar."
+msgstr "A product marked as an inventory item."
+
+msgid "**Cantitate** și **Valoare Unitară (RON)**"
+msgstr "**Quantity** and **Unit Value (RON)**"
+
+msgid "Odoo calculează **Valoare Totală**."
+msgstr "Odoo calculates the **Total Value**."
+
+msgid "**Responsabil**"
+msgstr "**Responsible**"
+
+msgid "Persoana care răspunde de bun."
+msgstr "The person responsible for the item."
+
+msgid "**Locație / Departament**"
+msgstr "**Location / Department**"
+
+msgid "Text liber; nu este o locație de stoc."
+msgstr "Free text; it is not a stock location."
+
+msgid "**Data Intrare Gestiune**"
+msgstr "**Date Added to Stock**"
+
+msgid "Data intrării. Obligatoriu."
+msgstr "The date of entry. Required."
+
+msgid "Obiectul trebuie să existe și în stocul depozitului, altfel darea în folosință este refuzată."
+msgstr "The item must also exist in the warehouse stock. If not, putting it in use is refused."
+
+msgid "La darea în folosință, Odoo înlocuiește valoarea fișei cu costul din stoc, dacă diferă."
+msgstr "When you put it in use, Odoo replaces the record value with the stock cost, if they differ."
+
+msgid "2. Dați obiectul în folosință"
+msgstr "2\\. Put the item in use"
+
+msgid "Deschideți fișa și apăsați **Dă în Folosință**."
+msgstr "Open the record and click **Issue to Use**."
+
+msgid "![Fișa recepționată cu butonul Dă în Folosință](images/obi_04_fisa.png)"
+msgstr "![Received record with the Issue to Use button](images/obi_04_fisa.png)"
+
+msgid "Fișa recepționată cu butonul Dă în Folosință"
+msgstr "Received record with the Issue to Use button"
+
+msgid "Selectați **Salariat**, dacă apare câmpul."
+msgstr "Select the **Employee**, if the field appears."
+
+msgid "Completați **Locație / Departament** și verificați **Responsabil**."
+msgstr "Fill in **Location / Department** and check **Responsible**."
+
+msgid "Verificați **Data Dare în Folosință**."
+msgstr "Check the **Date Put in Use**."
+
+msgid "Apăsați **Confirmă și Tipărește Bon**."
+msgstr "Click **Confirm and Print Voucher**."
+
+msgid "![Fereastra Dare în Folosință cu salariatul, locația, data și butonul de confirmare](images/obi_05_dare.png)"
+msgstr "![Issue to Use window with the employee, location, date and confirmation button](images/obi_05_dare.png)"
+
+msgid "Fereastra Dare în Folosință cu salariatul, locația, data și butonul de confirmare"
+msgstr "Issue to Use window with the employee, location, date and confirmation button"
+
+msgid "Pentru mai multe obiecte, folosiți **Obiecte de Inventar → Dare în Folosință (batch)**. Fiecare fișă se dă în folosință cu toată cantitatea ei."
+msgstr "For several items, use **Inventory Items → Issue to Use (batch)**. Each record is put in use with its whole quantity."
+
+msgid "Starea devine **Dat în Folosință**. În **Documente Contabile** găsiți nota 603=303, înregistrarea 8035 și bonul."
+msgstr "The state becomes **In Use**. In **Accounting Documents** you find the 603=303 entry, the 8035 entry and the voucher."
+
+msgid "![Fișa dată în folosință cu documentele contabile și butonul Scoate din Gestiune](images/obi_06_in_folosinta.png)"
+msgstr "![Record put in use with the accounting documents and the Remove from Stock button](images/obi_06_in_folosinta.png)"
+
+msgid "Fișa dată în folosință cu documentele contabile și butonul Scoate din Gestiune"
+msgstr "Record put in use with the accounting documents and the Remove from Stock button"
+
+msgid "3. Verificați notele contabile"
+msgstr "3\\. Check the journal entries"
+
+msgid "Deschideți **Notă 603=303** și **Înregistrare 8035 (intrare)**."
+msgstr "Open **Entry 603=303** and **8035 Entry (in)**."
+
+msgid "![Nota 603=303 cu debit 603000 și credit 303000](images/obi_07_nota.png)"
+msgstr "![Entry 603=303 with debit 603000 and credit 303000](images/obi_07_nota.png)"
+
+msgid "Nota 603=303 cu debit 603000 și credit 303000"
+msgstr "Entry 603=303 with debit 603000 and credit 303000"
+
+msgid "Pentru obiectul de 900 lei, cu data dării în folosință:"
+msgstr "For the item of 900 lei, with the date of putting in use:"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Suma"
+msgstr "Amount"
+
+msgid "Dare în folosință"
+msgstr "Put in use"
+
+msgid "603000"
+msgstr "603000"
+
+msgid "303000"
+msgstr "303000"
+
+msgid "900 lei"
+msgstr "900 lei"
+
+msgid "Evidență extrabilanțieră"
+msgstr "Off-balance-sheet record"
+
+msgid "803500"
+msgstr "803500"
+
+msgid "803999"
+msgstr "803999"
+
+msgid "Contul 803999 este o contrapartidă tehnică, necesară numai pentru ca nota să se închidă în Odoo. Apare în balanță, dar nu schimbă bilanțul sau rezultatul firmei."
+msgstr "Account 803999 is a technical counterpart, needed only so that the entry balances in Odoo. It appears in the trial balance, but does not change the balance sheet or the company result."
+
+msgid "Pașii următori"
+msgstr "Next steps"
+
+msgid "Scoaterea din gestiune, documentele tipăribile și reconcilierea contului 8035 sunt în articolul [Obiecte de inventar: scoatere din gestiune și reconciliere](obiecte-de-inventar-scoatere-si-reconciliere.md)."
+msgstr "The removal from stock, the printable documents and the reconciliation of account 8035 are in the article [Inventory items: removal from stock and reconciliation](obiecte-de-inventar-scoatere-si-reconciliere.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Darea în folosință este refuzată din lipsă de stoc."
+msgstr "Putting in use is refused because of missing stock."
+
+msgid "Verificați recepția și depozitul fișei."
+msgstr "Check the receipt and the warehouse of the record."
+
+msgid "Doriți darea în folosință numai după factură."
+msgstr "You want putting in use only after the bill."
+
+msgid "Pe companie, selectați **Cere factura înainte de darea în folosință**."
+msgstr "On the company, select **Require Vendor Bill Before Issuing to Use**."
+
+msgid "Factura vine după darea în folosință, la alt preț."
+msgstr "The bill arrives after putting in use, at another price."
+
+msgid "Fișa și notele nu se modifică. Trimiteți contabilului diferența, pentru regularizarea conturilor și a fișei. Ca să evitați situația, selectați pe companie **Cere factura înainte de darea în folosință**."
+msgstr "The record and the entries do not change. Send the difference to the accountant, to adjust the accounts and the record. To avoid this, select **Require Vendor Bill Before Issuing to Use** on the company."
+
+msgid "**Proces:** ST013"
+msgstr "**Process:** ST013"
+

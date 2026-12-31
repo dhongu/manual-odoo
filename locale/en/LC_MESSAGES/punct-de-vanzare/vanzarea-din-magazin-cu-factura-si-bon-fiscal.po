@@ -1,0 +1,250 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Vânzarea din magazin cu factură și bon fiscal"
+msgstr "In-store sale with invoice and fiscal receipt"
+
+msgid "Vindeți la tejghea unui client care cere factură, direct din aplicația **Vânzări**. Cu un singur buton, Odoo livrează marfa, emite factura, înregistrează încasarea și trimite bonul la casa de marcat."
+msgstr "You sell at the counter to a customer who asks for an invoice, directly from the **Sales** app. With a single button, Odoo delivers the goods, issues the invoice, records the payment and sends the receipt to the cash register."
+
+msgid "Alegerea tipului de comandă este importantă, deoarece tipul stabilește jurnalul facturii și modul de vânzare."
+msgstr "The choice of the order type is important, because the type sets the journal of the invoice and the sales method."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de drepturi în **Vânzări**, **Facturare** și **Inventar**."
+msgstr "You need access rights in **Sales**, **Invoicing** and **Inventory**."
+
+msgid "Jurnalul de vânzări al facturilor din magazin, de exemplu **Facturi magazin**, are bifa **Bon fiscal**."
+msgstr "The sales journal of the store invoices, for example **Store Invoices**, has **Fiscal Receipt** selected."
+
+msgid "Jurnalul de numerar al magazinului, de exemplu **Casa magazin**, are bifa **Bon fiscal**."
+msgstr "The cash journal of the store, for example **Store Cash**, has **Fiscal Receipt** selected."
+
+msgid "Fiecare jurnal de încasare are **Cod ECR** primit de la service. Codurile diferă de la o casă la alta. Un cod greșit trece plata cu cardul ca numerar."
+msgstr "Each payment journal has the **Cod ECR** received from the service company. The codes differ from one cash register to another. A wrong code records a card payment as cash."
+
+msgid "Produsele vândute au stoc în depozit."
+msgstr "The sold products are in stock in the warehouse."
+
+msgid "Consultantul a configurat legătura cu casa de marcat."
+msgstr "The consultant configured the connection with the cash register."
+
+msgid "Bifele și codul se găsesc în jurnal, pe pagina **Configurari Avansate**, la **Casa de marcat (ECR)**. Deschideți jurnalul din **Facturare → Configurare → Jurnale**."
+msgstr "The checkboxes and the code are in the journal, on the **Advanced Settings** tab, under **ECR Setting**. Open the journal from **Invoicing → Configuration → Journals**."
+
+msgid "![Jurnalul de numerar Casa magazin, pagina Configurari Avansate, cu Cod ECR 0, Bon fiscal bifat și Permisiuni afișare Doar bonuri fiscale](images/vf_01_jurnal_numerar.png)"
+msgstr "![Store Cash journal, Advanced Settings tab, with Cod ECR 0, Fiscal Receipt selected and Sale from store permissions BF only](images/vf_01_jurnal_numerar.png)"
+
+msgid "Jurnalul de numerar Casa magazin, pagina Configurari Avansate, cu Cod ECR 0, Bon fiscal bifat și Permisiuni afișare Doar bonuri fiscale"
+msgstr "Store Cash journal, Advanced Settings tab, with Cod ECR 0, Fiscal Receipt selected and Sale from store permissions BF only"
+
+msgid "Tipul de comandă se definește o singură dată, în **Vânzări → Configurare → Tipuri comandă**. La **Valori implicite**, tipul completează jurnalul **Facturi magazin** și bifa **Vânzare din magazin**."
+msgstr "You define the order type only once, in **Sales → Configuration → Order Types**. In **Default Values**, the type fills in the **Store Invoices** journal and the **Sale from store** checkbox."
+
+msgid "![Tipul de comandă Vânzare cu factură și bon fiscal, cu valorile implicite pentru jurnal și pentru Vânzare din magazin](images/vf_00_tip_comanda.png)"
+msgstr "![The Sale with invoice and fiscal receipt order type, with the default values for the journal and for Sale from store](images/vf_00_tip_comanda.png)"
+
+msgid "Tipul de comandă Vânzare cu factură și bon fiscal, cu valorile implicite pentru jurnal și pentru Vânzare din magazin"
+msgstr "The Sale with invoice and fiscal receipt order type, with the default values for the journal and for Sale from store"
+
+msgid "1. Creați oferta"
+msgstr "1\\. Create the quotation"
+
+msgid "Deschideți **Vânzări → Comenzi → Oferte**."
+msgstr "Open **Sales → Orders → Quotations**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "2. Selectați tipul comenzii"
+msgstr "2\\. Select the order type"
+
+msgid "La **Tip comandă**, selectați **Vânzare cu factură și bon fiscal**."
+msgstr "In **Order Type**, select **Sale with invoice and fiscal receipt**."
+
+msgid "![Oferta nouă, cu lista Tip comandă deschisă și cele două tipuri de vânzare din magazin](images/vf_02_tip_comanda.png)"
+msgstr "![New quotation, with the Order Type list open and the two in-store sale types](images/vf_02_tip_comanda.png)"
+
+msgid "Oferta nouă, cu lista Tip comandă deschisă și cele două tipuri de vânzare din magazin"
+msgstr "New quotation, with the Order Type list open and the two in-store sale types"
+
+msgid "Odoo afișează banda albastră **Vânzare din magazin cu factură și bon fiscal** și bifează **Vânzare din magazin**."
+msgstr "Odoo shows the blue **Sale from store** banner and selects **Sale from store**."
+
+msgid "3. Completați clientul și produsele"
+msgstr "3\\. Fill in the customer and the products"
+
+msgid "Selectați clientul la **Client**."
+msgstr "Select the customer in **Customer**."
+
+msgid "Apăsați **Adaugă linie**, apoi selectați produsul și completați cantitatea."
+msgstr "Click **Add Line**, then select the product and fill in the quantity."
+
+msgid "Repetați pentru fiecare produs și salvați oferta."
+msgstr "Repeat for each product and save the quotation."
+
+msgid "![Oferta cu clientul Client Demo SRL, două produse, banda albastră și butonul Vânzare din magazin](images/vf_03_oferta.png)"
+msgstr "![Quotation with the customer Client Demo SRL, two products, the blue banner and the Sale from store button](images/vf_03_oferta.png)"
+
+msgid "Oferta cu clientul Client Demo SRL, două produse, banda albastră și butonul Vânzare din magazin"
+msgstr "Quotation with the customer Client Demo SRL, two products, the blue banner and the Sale from store button"
+
+msgid "4. Încasați și tipăriți bonul"
+msgstr "4\\. Take the payment and print the receipt"
+
+msgid "Apăsați **Vânzare din magazin**."
+msgstr "Click **Sale from store**."
+
+msgid "Odoo deschide fereastra **Confirmă vanzarea**."
+msgstr "Odoo opens the **Confirm sale** window."
+
+msgid "La **Jurnal încasare**, selectați jurnalul de numerar sau de bancă."
+msgstr "In **Payment Journal**, select the cash or bank journal."
+
+msgid "Dacă apare **Metoda de plată**, selectați metoda folosită de client."
+msgstr "If **Payment Method** appears, select the method used by the customer."
+
+msgid "Verificați **Valoare** cu suma primită de la client și verificați **Dată încasare**."
+msgstr "Check **Amount** against the amount received from the customer and check the **Payment Date**."
+
+msgid "Apăsați **Tipărire**."
+msgstr "Click **Print**."
+
+msgid "![Fereastra Confirmă vanzarea, cu jurnalul Casa magazin, valoarea de 871,20 lei și butonul Tipărire](images/vf_04_confirma_vanzarea.png)"
+msgstr "![Confirm sale window, with the Store Cash journal, the amount of 871.20 lei and the Print button](images/vf_04_confirma_vanzarea.png)"
+
+msgid "Fereastra Confirmă vanzarea, cu jurnalul Casa magazin, valoarea de 871,20 lei și butonul Tipărire"
+msgstr "Confirm sale window, with the Store Cash journal, the amount of 871.20 lei and the Print button"
+
+msgid "Odoo face, în ordine:"
+msgstr "Odoo does, in order:"
+
+msgid "confirmă comanda și verifică stocul;"
+msgstr "confirms the order and checks the stock;"
+
+msgid "validează livrarea;"
+msgstr "validates the delivery;"
+
+msgid "emite factura în jurnalul **Facturi magazin**;"
+msgstr "issues the invoice in the **Store Invoices** journal;"
+
+msgid "înregistrează încasarea;"
+msgstr "records the payment;"
+
+msgid "trimite bonul la casa de marcat."
+msgstr "sends the receipt to the cash register."
+
+msgid "În funcție de configurare, Odoo trimite bonul direct la casa de marcat sau descarcă un fișier de comandă pentru casa de marcat."
+msgstr "Depending on the configuration, Odoo sends the receipt directly to the cash register or downloads a command file for the cash register."
+
+msgid "5. Verificați comanda și factura"
+msgstr "5\\. Check the order and the invoice"
+
+msgid "Oferta devine comandă de vânzare și are butoanele **Livrare** și **Facturi**."
+msgstr "The quotation becomes a sales order and has the **Delivery** and **Invoices** buttons."
+
+msgid "Verificați pe fiecare linie că **Livrat** și **Facturat** sunt egale cu **Cantitate**."
+msgstr "Make sure on each line that **Delivered** and **Invoiced** are equal to **Quantity**."
+
+msgid "![Comanda confirmată, cu butoanele Livrare și Facturi și cu cantitățile livrate și facturate](images/vf_05_comanda.png)"
+msgstr "![Confirmed order, with the Delivery and Invoices buttons and the delivered and invoiced quantities](images/vf_05_comanda.png)"
+
+msgid "Comanda confirmată, cu butoanele Livrare și Facturi și cu cantitățile livrate și facturate"
+msgstr "Confirmed order, with the Delivery and Invoices buttons and the delivered and invoiced quantities"
+
+msgid "Apăsați **Facturi**."
+msgstr "Click **Invoices**."
+
+msgid "Factura este confirmată automat și are banderola **Plătit**."
+msgstr "The invoice is confirmed automatically and has the **Paid** ribbon."
+
+msgid "![Factura din jurnalul Facturi magazin, cu banderola Plătit și butonul Tipăriți](images/vf_06_factura.png)"
+msgstr "![Invoice from the Store Invoices journal, with the Paid ribbon and the Print button](images/vf_06_factura.png)"
+
+msgid "Factura din jurnalul Facturi magazin, cu banderola Plătit și butonul Tipăriți"
+msgstr "Invoice from the Store Invoices journal, with the Paid ribbon and the Print button"
+
+msgid "Deschideți pagina **Alte informații** și verificați că **Tipărire bon** este bifat."
+msgstr "Open the **Other Info** tab and make sure that **Receipt Print** is selected."
+
+msgid "![Pagina Alte informații a facturii, cu Tipărire bon și Vânzare din magazin bifate](images/vf_07_tiparire_bon.png)"
+msgstr "![Other Info tab of the invoice, with Receipt Print and Sale from store selected](images/vf_07_tiparire_bon.png)"
+
+msgid "Pagina Alte informații a facturii, cu Tipărire bon și Vânzare din magazin bifate"
+msgstr "Other Info tab of the invoice, with Receipt Print and Sale from store selected"
+
+msgid "6. Tipăriți factura"
+msgstr "6\\. Print the invoice"
+
+msgid "Pe factură, apăsați **Tipăriți**."
+msgstr "On the invoice, click **Print**."
+
+msgid "Dați clientului factura și bonul fiscal. Pentru deducerea TVA, clientul folosește factura."
+msgstr "Give the customer the invoice and the fiscal receipt. To deduct VAT, the customer uses the invoice."
+
+msgid "Transmiteți factura în RO e-Factura, în termenul legal."
+msgstr "Send the invoice to RO e-Factura, within the legal deadline."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare „Nu sunt toate produsele disponibile”"
+msgstr "The message \"Not all products are available.\" appears"
+
+msgid "Odoo nu creează livrare, factură sau încasare. Corectați stocul sau cantitatea și reluați pasul 4."
+msgstr "Odoo does not create the delivery, the invoice or the payment. Correct the stock or the quantity and repeat step 4."
+
+msgid "Apare „Vă rog să selectați jurnalul pentru bon fiscal”"
+msgstr "The message \"Please select the journal with fiscal receipt\" appears"
+
+msgid "Ați bifat manual **Vânzare din magazin**. Selectați un **Tip comandă**."
+msgstr "You selected **Sale from store** by hand. Select an **Order Type**."
+
+msgid "Clientul plătește o parte în numerar și o parte cu cardul"
+msgstr "The customer pays one part in cash and one part by card"
+
+msgid "Fereastra are un singur jurnal. Confirmați și facturați comanda, înregistrați ambele plăți, apoi apăsați **Tipărire bon fiscal** pe factură."
+msgstr "The window has a single journal. Confirm and invoice the order, record both payments, then click **Print Fiscal Receipt** on the invoice."
+
+msgid "Factură încasată în numerar sau cu cardul, fără bon"
+msgstr "Invoice paid in cash or by card, without a receipt"
+
+msgid "Emiteți bonul imediat, în ziua încasării: apăsați **Tipărire bon fiscal** pe factura plătită integral. Pentru transferul bancar nu emiteți bon."
+msgstr "Issue the receipt immediately, on the day of the payment: click **Print Fiscal Receipt** on the fully paid invoice. Do not issue a receipt for a bank transfer."
+
+msgid "Apare „Bonul a fost deja tipărit”"
+msgstr "The message \"Receipt already printed\" appears"
+
+msgid "Nu tipăriți a doua oară. Verificați raportul casei de marcat."
+msgstr "Do not print a second time. Check the report of the cash register."
+
+msgid "**Atenție:** nu înregistrați încă o dată în contabilitate vânzările de pe raportul Z. Odoo le-a înregistrat deja. Păstrați raportul Z ca document justificativ și verificați că totalul zilei este același."
+msgstr "**Warning:** do not record the sales from the Z report a second time in accounting. Odoo has already recorded them. Keep the Z report as a supporting document and check that the total of the day is the same."
+
+msgid "Pentru încasările în numerar, consultați **Plafoane de numerar**. Pentru clientul care nu cere factură, consultați [Vânzarea din magazin către persoane fizice cu bon fiscal (Generic)](vanzarea-din-magazin-catre-persoane-fizice-cu-bon-fiscal-generic.md). Pentru terminalul de card, consultați **Plata cu cardul și plata online la vânzare**."
+msgstr "For cash payments, see **Cash limits**. For a customer who does not ask for an invoice, see [In-store sale to private individuals with a fiscal receipt (Generic)](vanzarea-din-magazin-catre-persoane-fizice-cu-bon-fiscal-generic.md). For the card terminal, see **Card and online payment on sale**."
+
+msgid "**Proces:** VM001"
+msgstr "**Process:** VM001"
+

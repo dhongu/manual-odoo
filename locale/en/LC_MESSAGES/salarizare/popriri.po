@@ -1,0 +1,301 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Popriri pe salarii"
+msgstr "Salary garnishments"
+
+msgid "Înregistrați popririle, pensiile de întreținere și cesiunile, iar Odoo le reține pe fluturaș. Verificați separat lunile cu concediu medical sau diurnă."
+msgstr "Record the garnishments, the child support and the assignments, and Odoo withholds them on the payslip. Check separately the months with sick leave or per diem."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți adresa de poprire, hotărârea sau contractul de cesiune."
+msgstr "You have the garnishment notice, the court ruling or the assignment contract."
+
+msgid "Creditorul există în contacte și are contul bancar completat."
+msgstr "The creditor exists in the contacts and has the bank account filled in."
+
+msgid "Angajatul are contractul completat."
+msgstr "The employee has the contract filled in."
+
+msgid "Plafoanele se aplică venitului net de dinaintea reținerilor:"
+msgstr "The limits apply to the net income before withholdings:"
+
+msgid "Reținere"
+msgstr "Withholding"
+
+msgid "Regula salarială"
+msgstr "Salary rule"
+
+msgid "Cel mult"
+msgstr "At most"
+
+msgid "Pensie de întreținere"
+msgstr "Child support"
+
+msgid "**Pensie alimentară**"
+msgstr "**Child Support**"
+
+msgid "1/2"
+msgstr "1/2"
+
+msgid "Poprire"
+msgstr "Garnishment"
+
+msgid "**Poprire salarială**"
+msgstr "**Attachment of Salary**"
+
+msgid "1/3"
+msgstr "1/3"
+
+msgid "Cesiune"
+msgstr "Assignment"
+
+msgid "**Alocarea salariilor**"
+msgstr "**Assignment of Salary**"
+
+msgid "plafonul comun"
+msgstr "the common limit"
+
+msgid "Toate cele trei la un loc"
+msgstr "All three together"
+
+msgid "Odoo nu include în acest plafon celelalte rețineri de pe fluturaș. Verificați manual totalul. Pentru cesiune, Odoo poate reține până la 1/2; cereți juristului confirmarea plafonului."
+msgstr "Odoo does not include the other withholdings on the payslip in this limit. Check the total by hand. For an assignment, Odoo can withhold up to 1/2; ask the lawyer to confirm the limit."
+
+msgid "**Atenție:** Odoo include în venitul net indemnizația de concediu medical și diurna impozabilă. Indemnizația pentru incapacitate de muncă se poate popri doar pentru întreținere și despăgubiri pentru vătămare sau deces. Din această indemnizație se reține cel mult jumătate. Diurna, indemnizația de maternitate și cea pentru îngrijirea copilului bolnav nu se pot popri. În aceste luni, calculați manual suma și verificați reținerea înainte de validare."
+msgstr "**Warning:** Odoo includes in the net income the sick leave allowance and the taxable per diem. The allowance for work incapacity can be garnished only for support and for compensation for injury or death. At most half of this allowance is withheld. The per diem, the maternity allowance and the allowance for care of a sick child cannot be garnished. In these months, calculate the amount by hand and check the withholding before validation."
+
+msgid "Odoo reține întâi pensia, apoi poprirea, apoi cesiunea. Această ordine este a programului și nu acoperă toate cazurile din lege."
+msgstr "Odoo withholds the child support first, then the garnishment, then the assignment. This order is that of the program and does not cover all the cases in the law."
+
+msgid "1. Completați salariul minim net"
+msgstr "1\\. Fill in the net minimum wage"
+
+msgid "Acest pas este obligatoriu dacă aveți rețineri și se face de către administratorul salarizării."
+msgstr "This step is mandatory if you have withholdings and is done by the payroll administrator."
+
+msgid "Deschideți **Stat de plată → Configurare → Salariu → Regulă Parametri**."
+msgstr "Open **Payroll → Configuration → Salary → Rule Parameters**."
+
+msgid "Deschideți **Romania Garnishment Parameters** și adăugați o linie nouă în **Istoric**."
+msgstr "Open **Romania Garnishment Parameters** and add a new line in **History**."
+
+msgid "Completați **De la** și valoarea, în aceeași formă ca linia existentă."
+msgstr "Fill in **From** and the value, in the same form as the existing line."
+
+msgid "![Istoricul parametrului, cu butonul de adăugare și linia existentă cu valoarea 0](images/pop_05_salariu_minim.png)"
+msgstr "![The history of the parameter, with the add button and the existing line with the value 0](images/pop_05_salariu_minim.png)"
+
+msgid "Istoricul parametrului, cu butonul de adăugare și linia existentă cu valoarea 0"
+msgstr "The history of the parameter, with the add button and the existing line with the value 0"
+
+msgid "Cu valoarea 0, Odoo nu aplică protecția cerută de lege. Dacă venitul net este sub salariul minim net, se reține doar partea care depășește jumătate din acesta. Plafoanele de 1/2 și 1/3 rămân valabile."
+msgstr "With the value 0, Odoo does not apply the protection required by law. If the net income is below the net minimum wage, only the part that exceeds half of it is withheld. The limits of 1/2 and 1/3 remain valid."
+
+msgid "2. Creați ajustarea"
+msgstr "2\\. Create the adjustment"
+
+msgid "Deschideți **Stat de plată → Fluturași de salariu → Ajustări ale fluturașilor de salariu**."
+msgstr "Open **Payroll → Payslips → Payslip Adjustments**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "Selectați **Angajați** și **Regula salarială**."
+msgstr "Select **Employees** and **Salary Rule**."
+
+msgid "Completați **Sumă fluturaș de salariu**, **Dată început** și **Repetă**."
+msgstr "Fill in **Payslip Amount**, **Date Start** and **Repeat**."
+
+msgid "Completați **Descrierea fluturașului de salariu**, apoi apăsați **Creează**."
+msgstr "Fill in **Payslip Description**, then click **Create**."
+
+msgid "![Fereastra de creare a ajustării, completată pentru o poprire de 9.000 lei](images/pop_01_ajustare_noua.png)"
+msgstr "![The adjustment creation window, filled in for a garnishment of 9,000 lei](images/pop_01_ajustare_noua.png)"
+
+msgid "Fereastra de creare a ajustării, completată pentru o poprire de 9.000 lei"
+msgstr "The adjustment creation window, filled in for a garnishment of 9,000 lei"
+
+msgid "Fără **Repetă**, suma este datoria totală și scade cu cât se reține. Cu **Repetă**, suma se cere pe fiecare fluturaș, cum se întâmplă de regulă la pensia de întreținere."
+msgstr "Without **Repeat**, the amount is the total debt and decreases by what is withheld. With **Repeat**, the amount is requested on every payslip, as is usual for child support."
+
+msgid "Exemplul folosește pensie de 800 lei, cu **Repetă**, și o datorie de 9.000 lei."
+msgstr "The example uses child support of 800 lei, with **Repeat**, and a debt of 9,000 lei."
+
+msgid "3. Completați dosarul și creditorul"
+msgstr "3\\. Fill in the case file and the creditor"
+
+msgid "Deschideți ajustarea din listă."
+msgstr "Open the adjustment from the list."
+
+msgid "Completați **Nr. dosar de executare** și **Executor / creditor**."
+msgstr "Fill in **Enforcement File No.** and **Bailiff / Creditor**."
+
+msgid "Selectați **Cont creditor**, apoi salvați."
+msgstr "Select **Creditor Account**, then save."
+
+msgid "![Ajustarea popririi, cu dosarul, creditorul, contul creditorului și butonul de salvare](images/pop_02_dosar_executor.png)"
+msgstr "![The garnishment adjustment, with the case file, the creditor, the creditor account and the save button](images/pop_02_dosar_executor.png)"
+
+msgid "Ajustarea popririi, cu dosarul, creditorul, contul creditorului și butonul de salvare"
+msgstr "The garnishment adjustment, with the case file, the creditor, the creditor account and the save button"
+
+msgid "**Cont creditor** apare după alegerea creditorului și arată numai conturile lui. Aceste trei câmpuri sunt informative și nu schimbă calculul."
+msgstr "**Creditor Account** appears after you choose the creditor and shows only their accounts. These three fields are informative and do not change the calculation."
+
+msgid "4. Calculați fluturașul"
+msgstr "4\\. Calculate the payslip"
+
+msgid "Creați fluturașul sau lotul lunii și calculați-l."
+msgstr "Create the payslip or the pay run of the month and calculate it."
+
+msgid "Citiți avertizarea galbenă de pe fluturaș."
+msgstr "Read the yellow warning on the payslip."
+
+msgid "Avertizarea apare când Odoo reține mai puțin decât ați cerut. Restul rămâne datorat. Cu **Repetă**, urmăriți separat restanța, deoarece Odoo nu o reportează."
+msgstr "The warning appears when Odoo withholds less than you requested. The rest stays owed. With **Repeat**, follow the arrears separately, because Odoo does not carry them over."
+
+msgid "![Fluturașul lui Mihai Dobre, cu avertizarea popririi și butonul de ajustări](images/pop_03_fluturas_avertizare.png)"
+msgstr "![The payslip of Mihai Dobre, with the garnishment warning and the adjustments button](images/pop_03_fluturas_avertizare.png)"
+
+msgid "Fluturașul lui Mihai Dobre, cu avertizarea popririi și butonul de ajustări"
+msgstr "The payslip of Mihai Dobre, with the garnishment warning and the adjustments button"
+
+msgid "5. Verificați reținerile"
+msgstr "5\\. Check the withholdings"
+
+msgid "Deschideți pagina **Calcul Salariu**."
+msgstr "Open the **Salary Computation** tab."
+
+msgid "Verificați liniile de pensie și de poprire, apoi **Salariu net**."
+msgstr "Check the child support and garnishment lines, then **Net Salary**."
+
+msgid "![Calculul salariului, cu pensia de 800 lei, poprirea de 598 lei și netul de 1.398 lei](images/pop_04_calcul.png)"
+msgstr "![The salary computation, with the child support of 800 lei, the garnishment of 598 lei and the net salary of 1,398 lei](images/pop_04_calcul.png)"
+
+msgid "Calculul salariului, cu pensia de 800 lei, poprirea de 598 lei și netul de 1.398 lei"
+msgstr "The salary computation, with the child support of 800 lei, the garnishment of 598 lei and the net salary of 1,398 lei"
+
+msgid "În exemplu, venitul net înainte de rețineri este 5.007 − 1.252 − 582 − 377 = 2.796 lei. Plafonul comun este 1.398 lei."
+msgstr "In the example, the net income before withholdings is 5,007 − 1,252 − 582 − 377 = 2,796 lei. The common limit is 1,398 lei."
+
+msgid "Pensia de 800 lei se reține întreagă. Poprirea primește restul de 598 lei, mai puțin decât o treime din venit."
+msgstr "The child support of 800 lei is withheld in full. The garnishment receives the rest of 598 lei, less than a third of the income."
+
+msgid "6. Verificați nota contabilă"
+msgstr "6\\. Check the journal entry"
+
+msgid "Validați fluturașul."
+msgstr "Validate the payslip."
+
+msgid "Apăsați **Înregistrare de jurnal** și verificați rândurile cu contul 4271."
+msgstr "Click **Journal Entry** and check the lines with account 4271."
+
+msgid "![Nota în ciornă, cu pensia și poprirea pe contul 4271](images/pop_06_nota.png)"
+msgstr "![The draft entry, with the child support and the garnishment on account 4271](images/pop_06_nota.png)"
+
+msgid "Nota în ciornă, cu pensia și poprirea pe contul 4271"
+msgstr "The draft entry, with the child support and the garnishment on account 4271"
+
+msgid "Nota conține sumele reținute, nu pe cele cerute. Partenerul de pe aceste rânduri este angajatul, nu creditorul."
+msgstr "The entry contains the withheld amounts, not the requested ones. The partner on these lines is the employee, not the creditor."
+
+msgid "Virați sumele din aplicația băncii:"
+msgstr "Transfer the amounts from the bank application:"
+
+msgid "La poprirea executorului, consemnați suma în contul din adresă, în 5 zile de la plata salariului. Trimiteți executorului dovada plății."
+msgstr "For the garnishment of an enforcement officer, deposit the amount in the account from the notice, within 5 days from the salary payment. Send the proof of payment to the enforcement officer."
+
+msgid "La poprirea pentru întreținere, plătiți direct creditorului, în același termen."
+msgstr "For a support garnishment, pay the creditor directly, within the same period."
+
+msgid "La poprirea ANAF, virați suma în 3 zile lucrătoare, în contul indicat de organul fiscal."
+msgstr "For an ANAF garnishment, transfer the amount within 3 working days, to the account indicated by the tax authority."
+
+msgid "Contabilul înregistrează plata 4271 = 5121."
+msgstr "The accountant records the payment 4271 = 5121."
+
+msgid "7. Urmăriți suma rămasă"
+msgstr "7\\. Follow the remaining amount"
+
+msgid "După ce fluturașul devine **Plătit**, Odoo înregistrează suma reținută pe ajustare."
+msgstr "After the payslip becomes **Paid**, Odoo records the withheld amount on the adjustment."
+
+msgid "Deschideți lista ajustărilor."
+msgstr "Open the list of adjustments."
+
+msgid "Din butonul de coloane, afișați **Sumă plătită**."
+msgstr "From the columns button, show **Paid Amount**."
+
+msgid "![Lista ajustărilor, cu suma plătită de 598 lei și valoarea rămasă de 8.402 lei](images/pop_07_suma_platita.png)"
+msgstr "![The list of adjustments, with the paid amount of 598 lei and the remaining value of 8,402 lei](images/pop_07_suma_platita.png)"
+
+msgid "Lista ajustărilor, cu suma plătită de 598 lei și valoarea rămasă de 8.402 lei"
+msgstr "The list of adjustments, with the paid amount of 598 lei and the remaining value of 8,402 lei"
+
+msgid "La poprirea fără **Repetă**, coloana **Valoare** arată ce a mai rămas de reținut. Ajustarea se închide când nu mai rămâne nimic."
+msgstr "For a garnishment without **Repeat**, the **Amount** column shows what is left to withhold. The adjustment closes when nothing is left."
+
+msgid "Dacă marcați fluturașul ca neplătit, Odoo anulează suma înregistrată."
+msgstr "If you mark the payslip as unpaid, Odoo cancels the recorded amount."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "**… se cer …, dar se pot reține doar …**"
+msgstr "**… … requested, but only … can be withheld …**"
+
+msgid "Nu este o eroare. Fără **Repetă**, restul se reține în lunile următoare."
+msgstr "This is not an error. Without **Repeat**, the rest is withheld in the following months."
+
+msgid "Reținerea lipsește de pe fluturaș"
+msgstr "The withholding is missing from the payslip"
+
+msgid "Verificați data de început, starea și regula ajustării, apoi recalculați."
+msgstr "Check the start date, the state and the rule of the adjustment, then recalculate."
+
+msgid "Suma rămasă nu scade"
+msgstr "The remaining amount does not decrease"
+
+msgid "Marcați fluturașul ca plătit."
+msgstr "Mark the payslip as paid."
+
+msgid "Popririle executorilor depășesc suma urmăribilă"
+msgstr "The garnishments of enforcement officers exceed the attachable amount"
+
+msgid "Consemnați suma maximă și înștiințați toți executorii. Distribuirea o face executorul competent."
+msgstr "Deposit the maximum amount and notify all the enforcement officers. The competent enforcement officer makes the distribution."
+
+msgid "Există și o poprire ANAF"
+msgstr "There is also an ANAF garnishment"
+
+msgid "Anunțați în scris toți creditorii și cereți juristului ordinea de plată."
+msgstr "Notify all creditors in writing and ask the lawyer for the payment order."
+
+msgid "Salariatul pleacă din firmă"
+msgstr "The employee leaves the company"
+
+msgid "Trimiteți actele noului angajator. Dacă nu îl cunoașteți, înștiințați creditorul."
+msgstr "Send the documents to the new employer. If you do not know the new employer, notify the creditor."
+

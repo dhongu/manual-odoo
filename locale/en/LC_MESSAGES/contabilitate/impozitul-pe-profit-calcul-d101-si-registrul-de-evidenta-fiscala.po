@@ -1,0 +1,251 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Impozitul pe profit: calcul, D101 și registrul de evidență fiscală"
+msgstr "Corporate income tax: calculation, D101 and the fiscal records register"
+
+msgid "Odoo calculează impozitul pe profit din contabilitate, pe trimestru sau pe an. Din calculul anual rezultă D101 și registrul de evidență fiscală."
+msgstr "Odoo calculates the corporate income tax from the accounting data, by quarter or by year. The annual calculation gives D101 and the fiscal records register."
+
+msgid "În sistemul trimestrial, impozitul pentru trimestrele I–III se declară prin D100 și se plătește până la 25 a lunii următoare. Pentru trimestrul IV nu se depune D100; impozitul se definitivează prin D101. Dacă firma folosește plăți anticipate, verificați-le cu contabilul."
+msgstr "In the quarterly system, the tax for quarters I–III is declared with D100 and paid by the 25th of the following month. For quarter IV, D100 is not submitted; the final tax is set with D101. If the company uses advance payments, check them with the accountant."
+
+msgid "Ecranele apar numai dacă funcțiile de impozit pe profit și D101 sunt instalate."
+msgstr "The screens appear only if the corporate income tax and D101 functions are installed."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Firma plătește impozit pe profit, nu impozit pe veniturile microîntreprinderilor."
+msgstr "The company pays corporate income tax, not the micro-enterprise income tax."
+
+msgid "Aveți conturile 691 și 4411 și un jurnal de operațiuni diverse."
+msgstr "You have accounts 691 and 4411 and a miscellaneous operations journal."
+
+msgid "Ați postat documentele perioadei."
+msgstr "You posted the documents of the period."
+
+msgid "1. Configurați ajustările fiscale"
+msgstr "1\\. Configure the tax adjustments"
+
+msgid "Faceți acest pas o singură dată."
+msgstr "Do this step only once."
+
+msgid "Deschideți **Contabilitate → Configurare → Configurare Impozit Profit → Ajustări fiscale profit**."
+msgstr "Open **Accounting → Configuration → Corporate Income Tax Configuration → Corporate Income Tax Adjustments**."
+
+msgid "Apăsați **Nou(ă)** și selectați **Cont contabil**."
+msgstr "Click **New** and select **G/L Account**."
+
+msgid "Selectați **Tip ajustare** și completați **Procent (%)** și **Temei legal**."
+msgstr "Select **Adjustment Type** and fill in **Percentage (%)** and **Legal Basis**."
+
+msgid "![Lista ajustărilor fiscale, cu contul, tipul ajustării și procentul](images/imp_01_ajustari.png)"
+msgstr "![The list of tax adjustments, with the account, the adjustment type and the percentage](images/imp_01_ajustari.png)"
+
+msgid "Lista ajustărilor fiscale, cu contul, tipul ajustării și procentul"
+msgstr "The list of tax adjustments, with the account, the adjustment type and the percentage"
+
+msgid "Tip ajustare"
+msgstr "Adjustment type"
+
+msgid "Efect"
+msgstr "Effect"
+
+msgid "**Cheltuială nedeductibilă**"
+msgstr "**Non-deductible Expense**"
+
+msgid "Se adaugă la baza impozabilă."
+msgstr "It is added to the taxable base."
+
+msgid "**Venit neimpozabil**"
+msgstr "**Non-taxable Income**"
+
+msgid "Se scade din baza impozabilă."
+msgstr "It is subtracted from the taxable base."
+
+msgid "**Deducere suplimentară**"
+msgstr "**Additional Deduction**"
+
+msgid "Se scade ca deducere."
+msgstr "It is subtracted as a deduction."
+
+msgid "Nu puneți reguli pe protocol (6231), pe 691 sau pe sponsorizări, deoarece calculul le tratează singur."
+msgstr "Do not set rules on protocol expenses (6231), on 691 or on sponsorships, because the calculation handles them automatically."
+
+msgid "Regula se aplică pe tot contul. Dacă pe 6581 aveți și penalități contractuale către parteneri, separați-le pe alt analitic."
+msgstr "The rule applies to the whole account. If you also have contractual penalties to partners on 6581, separate them on another sub-account."
+
+msgid "2. Introduceți pierderile reportate"
+msgstr "2\\. Enter the carried-forward losses"
+
+msgid "Deschideți **Configurare Impozit Profit → Pierderi fiscale reportate**."
+msgstr "Open **Corporate Income Tax Configuration → Carried-Forward Tax Losses**."
+
+msgid "Adăugați pentru fiecare an cu pierdere **An fiscal pierdere** și **Pierdere fiscală inițială**."
+msgstr "For each year with a loss, add **Loss Fiscal Year** and **Initial Fiscal Loss**."
+
+#, python-format
+msgid "Odoo aplică limita de 70% din profitul impozabil și termenul de recuperare: 5 ani pentru pierderile din 2024 încoace, 7 ani pentru cele de până în 2023."
+msgstr "Odoo applies the limit of 70% of the taxable profit and the recovery term: 5 years for losses from 2024 onwards, 7 years for losses up to 2023."
+
+msgid "![Lista pierderilor fiscale, cu anul, pierderea inițială și suma rămasă](images/imp_02_pierderi.png)"
+msgstr "![The list of tax losses, with the year, the initial loss and the remaining amount](images/imp_02_pierderi.png)"
+
+msgid "Lista pierderilor fiscale, cu anul, pierderea inițială și suma rămasă"
+msgstr "The list of tax losses, with the year, the initial loss and the remaining amount"
+
+msgid "Pierderea anului curent nu se adaugă singură. Adăugați-o după depunerea declarației."
+msgstr "The loss of the current year is not added automatically. Add it after you submit the declaration."
+
+msgid "3. Calculați din contabilitate"
+msgstr "3\\. Calculate from the accounting data"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Impozit pe Profit** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Accounting → Corporate Income Tax** and click **New**."
+
+msgid "Completați **An fiscal**, **Perioadă** (**Anual** sau T1–T3) și **Jurnal**."
+msgstr "Fill in **Fiscal Year**, **Period** (**Annual** or Q1–Q3) and **Journal**."
+
+msgid "Apăsați **Calculează din contabilitate**."
+msgstr "Click **Compute from Accounting**."
+
+msgid "![Calculul în ciornă, cu anul, perioada, jurnalul și butonul Calculează din contabilitate](images/imp_03_calcul_ciorna.png)"
+msgstr "![The draft calculation, with the year, the period, the journal and the Compute from Accounting button](images/imp_03_calcul_ciorna.png)"
+
+msgid "Calculul în ciornă, cu anul, perioada, jurnalul și butonul Calculează din contabilitate"
+msgstr "The draft calculation, with the year, the period, the journal and the Compute from Accounting button"
+
+msgid "Calculul citește rulajele anului. Notele de închidere pe 121 sunt excluse, deci închiderea lunară nu golește calculul."
+msgstr "The calculation reads the turnovers of the year. The closing entries to 121 are excluded, so the monthly closing does not empty the calculation."
+
+msgid "4. Verificați rezultatul și pierderea"
+msgstr "4\\. Check the result and the loss"
+
+msgid "Comparați **Profit/pierdere contabilă** cu balanța."
+msgstr "Compare **Accounting Profit/Loss** with the trial balance."
+
+msgid "Verificați **Cheltuieli nedeductibile** și protocolul."
+msgstr "Check **Non-deductible Expenses** and the protocol expenses."
+
+msgid "Dacă aveți pierderi reportate, apăsați **Sugerează deducere pierdere**."
+msgstr "If you have carried-forward losses, click **Suggest Loss Deduction**."
+
+msgid "![Rezultatul contabil, ajustările fiscale și butonul de deducere a pierderii](images/imp_04_rezultat_ajustari.png)"
+msgstr "![The accounting result, the tax adjustments and the button for deducting the loss](images/imp_04_rezultat_ajustari.png)"
+
+msgid "Rezultatul contabil, ajustările fiscale și butonul de deducere a pierderii"
+msgstr "The accounting result, the tax adjustments and the button for deducting the loss"
+
+msgid "**Atenție:** fără acest buton, pierderea dedusă rămâne 0 și impozitul iese mai mare."
+msgstr "**Warning:** without this button, the deducted loss stays 0 and the tax is higher."
+
+msgid "![Pierderea reportată, pierderea dedusă și baza impozabilă](images/imp_05_pierdere_baza.png)"
+msgstr "![The carried-forward loss, the deducted loss and the taxable base](images/imp_05_pierdere_baza.png)"
+
+msgid "Pierderea reportată, pierderea dedusă și baza impozabilă"
+msgstr "The carried-forward loss, the deducted loss and the taxable base"
+
+msgid "![Impozitul calculat și suma de plată](images/imp_06_impozit_de_plata.png)"
+msgstr "![The calculated tax and the amount to pay](images/imp_06_impozit_de_plata.png)"
+
+msgid "Impozitul calculat și suma de plată"
+msgstr "The calculated tax and the amount to pay"
+
+msgid "**Atenție:** la calculul pentru T2, T3 și anual, completați **Impozit datorat pentru trimestrele anterioare (cumulat)** cu impozitul declarat prin D100 pentru același an. Odoo nu îl preia singur. Altfel, nota înregistrează impozitul a doua oară."
+msgstr "**Warning:** for the Q2, Q3 and annual calculation, fill in **Tax Due for Prior Quarters (YTD)** with the tax declared with D100 for the same year. Odoo does not take it automatically. Otherwise, the entry records the tax a second time."
+
+msgid "În exemplu, baza este 69.087 lei, iar impozitul de plată este 11.054 lei."
+msgstr "In the example, the base is 69,087 lei, and the tax to pay is 11,054 lei."
+
+msgid "Câmpul **Cotă impozit (%)** poate afișa 1600. Calculul folosește 16%."
+msgstr "The **Tax Rate (%)** field can show 1600. The calculation uses 16%."
+
+msgid "5. Postați calculul"
+msgstr "5\\. Post the calculation"
+
+msgid "**Atenție:** butonul creează nota contabilă și blochează calculul."
+msgstr "**Warning:** the button creates the journal entry and locks the calculation."
+
+msgid "Apăsați **Postează nota Dr 691 = Cr 441**."
+msgstr "Click **Post Accounting Note (Dr 691 = Cr 441)**."
+
+msgid "![Calculul postat, cu nota contabilă și butoanele de export D101](images/imp_07_postata_export.png)"
+msgstr "![The posted calculation, with the journal entry and the D101 export buttons](images/imp_07_postata_export.png)"
+
+msgid "Calculul postat, cu nota contabilă și butoanele de export D101"
+msgstr "The posted calculation, with the journal entry and the D101 export buttons"
+
+msgid "Apăsați **Vezi nota contabilă**."
+msgstr "Click **View Accounting Note**."
+
+msgid "![Nota de impozit pe profit, cu conturile 691 și 441](images/imp_08_nota_impozit.png)"
+msgstr "![The corporate income tax entry, with accounts 691 and 441](images/imp_08_nota_impozit.png)"
+
+msgid "Nota de impozit pe profit, cu conturile 691 și 441"
+msgstr "The corporate income tax entry, with accounts 691 and 441"
+
+msgid "Nota este 691000 = 441110, cu suma rotunjită la leu. Dacă data notei este în viitor, ea rămâne **Ciornă**. Odoo o postează la data contabilă."
+msgstr "The entry is 691000 = 441110, with the amount rounded to the leu. If the date of the entry is in the future, it stays **Draft**. Odoo posts it on the accounting date."
+
+msgid "Contul 691 se închide pe 121 la închiderea P&L. Dacă închiderea lunii este deja făcută, resetați-o și validați-o din nou."
+msgstr "Account 691 is closed to 121 at the P&L closing. If the month-end closing is already done, reset it and validate it again."
+
+msgid "Pentru export și registru, vedeți [Declarația 101 și registrul de evidență fiscală](declaratia-101-si-registrul-de-evidenta-fiscala.md)."
+msgstr "For the export and the register, see [Declaration 101 and the fiscal records register](declaratia-101-si-registrul-de-evidenta-fiscala.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Impozit zero sau pierdere fiscală."
+msgstr "Zero tax or a tax loss."
+
+msgid "Calculul se postează fără notă."
+msgstr "The calculation is posted without an entry."
+
+msgid "Calcul anual cu impozit de recuperat."
+msgstr "An annual calculation with tax to recover."
+
+msgid "Odoo face o notă în roșu, cu suma negativă."
+msgstr "Odoo creates a red entry, with a negative amount."
+
+msgid "Ați postat note după calcul."
+msgstr "You posted entries after the calculation."
+
+msgid "Anulați calculul, readuceți-l în ciornă și calculați din nou."
+msgstr "Cancel the calculation, set it back to draft and calculate again."
+
+msgid "Impozit minim pe cifra de afaceri (peste 50 de milioane de euro în anul precedent; 0,5% pentru 2026)."
+msgstr "Minimum turnover tax (over 50 million euros in the previous year; 0.5% for 2026)."
+
+msgid "Calculați-l cu contabilul; declarația se completează manual."
+msgstr "Calculate it with the accountant; the declaration is filled in manually."
+
+msgid "Închideți exercițiul din checklist."
+msgstr "You close the fiscal year from the checklist."
+
+msgid "Postați nota de impozit, apoi închideți 691 pe 121, apoi validați luna decembrie."
+msgstr "Post the tax entry, then close 691 to 121, then validate December."
+
+msgid "**Proces:** CB042"
+msgstr "**Process:** CB042"
+

@@ -1,0 +1,157 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Crearea subsarcinilor"
+msgstr "Create sub-tasks"
+
+msgid "O subsarcină este o parte dintr-o sarcină mai mare, cu responsabil, stare și timp propriu. Sarcina mare se numește **sarcină părinte**."
+msgstr "A sub-task is a part of a larger task, with its own assignee, status, and time. The larger task is called the **parent task**."
+
+msgid "Folosiți subsarcini când:"
+msgstr "Use sub-tasks when:"
+
+msgid "lucrarea este prea mare pentru o singură sarcină;"
+msgstr "the work is too large for a single task;"
+
+msgid "există pași care se fac într-o ordine clară;"
+msgstr "there are steps that are done in a clear order;"
+
+msgid "unele părți țin de alte persoane sau de alt proiect."
+msgstr "some parts belong to other people or to another project."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Sarcina părinte există. Vedeți articolul [Crearea și configurarea unei sarcini](crearea-si-configurarea-unei-sarcini.md)."
+msgstr "The parent task exists. See the article [Create and configure a task](crearea-si-configurarea-unei-sarcini.md)."
+
+msgid "În exemplu, sarcina „Montare rafturi” are subsarcinile „Asamblare rafturi” și „Fixare pe perete”."
+msgstr "In the example, the task \"Shelf installation\" has the sub-tasks \"Shelf assembly\" and \"Wall mounting\"."
+
+msgid "1. Adăugați subsarcinile"
+msgstr "1\\. Add the sub-tasks"
+
+msgid "Deschideți proiectul și apăsați pe sarcina părinte."
+msgstr "Open the project and click the parent task."
+
+msgid "Deschideți pagina **Subsarcini** (1)."
+msgstr "Open the **Sub-tasks** tab (1)."
+
+msgid "Apăsați **Adăugă o linie** (2)."
+msgstr "Click **Add a line** (2)."
+
+msgid "Completați **Titlu** și, dacă doriți, **Alocați**."
+msgstr "Fill in **Title** and, if you want, **Assignees**."
+
+msgid "Repetați pentru fiecare subsarcină, apoi salvați."
+msgstr "Repeat for each sub-task, then save."
+
+msgid "![Pagina Subsarcini a sarcinii Montare rafturi, cu două subsarcini și butonul de adăugare a unei linii](images/sub_01_pagina_subsarcini.png)"
+msgstr "![The Sub-tasks tab of the Shelf installation task, with two sub-tasks and the add line button](images/sub_01_pagina_subsarcini.png)"
+
+msgid "Pagina Subsarcini a sarcinii Montare rafturi, cu două subsarcini și butonul de adăugare a unei linii"
+msgstr "The Sub-tasks tab of the Shelf installation task, with two sub-tasks and the add line button"
+
+msgid "Subsarcina preia proiectul și etichetele sarcinii părinte. Verificați persoana alocată."
+msgstr "The sub-task takes the project and tags of the parent task. Check the assignee."
+
+msgid "2. Urmăriți subsarcinile din sarcina părinte"
+msgstr "2\\. Track the sub-tasks from the parent task"
+
+msgid "Pentru orele planificate, apăsați pictograma coloanelor (1) și bifați **Timp Alocat**."
+msgstr "For the planned hours, click the columns icon (1) and select **Allocated Time**."
+
+msgid "Folosiți butonul **Sub-sarcini** (2) pentru lista lor. El arată câte sunt închise din total."
+msgstr "Use the **Sub-tasks** button (2) to see their list. It shows how many of the total are closed."
+
+msgid "Lângă **Timp Alocat** (3), Odoo arată câte ore din total sunt planificate pe subsarcini."
+msgstr "Next to **Allocated Time** (3), Odoo shows how many of the total hours are planned on sub-tasks."
+
+msgid "O subsarcină este închisă când starea ei este **Efectuat** sau **Anulat**."
+msgstr "A sub-task is closed when its status is **Done** or **Cancelled**."
+
+msgid "![Sarcina părinte cu butonul Sub-sarcini, orele planificate pe subsarcini și coloana Timp Alocat](images/sub_02_lista_subsarcini.png)"
+msgstr "![The parent task with the Sub-tasks button, the hours planned on sub-tasks, and the Allocated Time column](images/sub_02_lista_subsarcini.png)"
+
+msgid "Sarcina părinte cu butonul Sub-sarcini, orele planificate pe subsarcini și coloana Timp Alocat"
+msgstr "The parent task with the Sub-tasks button, the hours planned on sub-tasks, and the Allocated Time column"
+
+msgid "Aveți grijă ca orele subsarcinilor să nu depășească orele sarcinii părinte."
+msgstr "Make sure that the hours of the sub-tasks do not exceed the hours of the parent task."
+
+msgid "3. Deschideți o subsarcină"
+msgstr "3\\. Open a sub-task"
+
+msgid "Pe linia subsarcinii, apăsați **Afișare**."
+msgstr "On the line of the sub-task, click **View**."
+
+msgid "Completați termenul, timpul și descrierea, ca la orice sarcină."
+msgstr "Fill in the deadline, time, and description, as for any task."
+
+msgid "Reveniți cu linkul sarcinii părinte (1) sau cu butonul **Sarcină părinte** (2)."
+msgstr "Return with the link of the parent task (1) or with the **Parent Task** button (2)."
+
+msgid "![Formularul subsarcinii Fixare pe perete, cu linkul și butonul către sarcina părinte](images/sub_03_subsarcina.png)"
+msgstr "![The form of the Wall mounting sub-task, with the link and the button to the parent task](images/sub_03_subsarcina.png)"
+
+msgid "Formularul subsarcinii Fixare pe perete, cu linkul și butonul către sarcina părinte"
+msgstr "The form of the Wall mounting sub-task, with the link and the button to the parent task"
+
+msgid "4. Verificați timpul consumat"
+msgstr "4\\. Check the time spent"
+
+msgid "Deschideți sarcina părinte, pagina **Fișe de pontaj**."
+msgstr "Open the parent task, **Timesheets** tab."
+
+msgid "În subsol, citiți timpul consumat pe sarcină, timpul de pe subsarcini și **Timp total consumat**."
+msgstr "In the footer, read the time spent on the task, the time on the sub-tasks, and **Total Time Spent**."
+
+msgid "![Subsolul paginii Fișe de pontaj cu timpul consumat, timpul de pe subsarcini, totalul și timpul rămas](images/sub_04_pontaj_parinte.png)"
+msgstr "![The footer of the Timesheets tab with the time spent, the time on sub-tasks, the total, and the time remaining](images/sub_04_pontaj_parinte.png)"
+
+msgid "Subsolul paginii Fișe de pontaj cu timpul consumat, timpul de pe subsarcini, totalul și timpul rămas"
+msgstr "The footer of the Timesheets tab with the time spent, the time on sub-tasks, the total, and the time remaining"
+
+msgid "**Atenție:** linia **Timp alocat subsarcinilor** din subsol arată timpul consumat pe subsarcini, deși eticheta spune „alocat”. Pentru orele planificate folosiți textul de lângă **Timp Alocat**."
+msgstr "**Warning:** the **Time Spent on Sub-tasks** line in the footer shows the time spent on the sub-tasks, not the planned hours. For the planned hours, use the text next to **Allocated Time**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu vedeți subsarcinile închise"
+msgstr "You do not see the closed sub-tasks"
+
+msgid "Apăsați linkul de afișare a sarcinilor închise de sub listă."
+msgstr "Click the link below the list that shows the closed tasks."
+
+msgid "Subsarcina ține de alt proiect"
+msgstr "The sub-task belongs to another project"
+
+msgid "Deschideți subsarcina și schimbați **Proiect**."
+msgstr "Open the sub-task and change **Project**."
+
+msgid "Documentația Odoo: [Subsarcini](https://www.odoo.com/documentation/20.0/ro/applications/services/project/tasks/sub-tasks.html)."
+msgstr "Odoo documentation: [Sub-tasks](https://www.odoo.com/documentation/20.0/ro/applications/services/project/tasks/sub-tasks.html)."
+
+msgid "**Proces:** PT004"
+msgstr "**Process:** PT004"
+

@@ -1,0 +1,214 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Aprobarea comenzilor peste limita de credit"
+msgstr "Approving orders over the credit limit"
+
+msgid "Când Odoo blochează o comandă, vânzătorul cere aprobarea, iar aprobatorul decide."
+msgstr "When Odoo blocks an order, the salesperson requests approval, and the approver decides."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Comanda este blocată. Vedeți articolul [Confirmarea comenzilor peste limita de credit](03-confirmarea-comenzilor-peste-limita.md)."
+msgstr "The order is blocked. See the article [Confirming orders over the credit limit](03-confirmarea-comenzilor-peste-limita.md)."
+
+msgid "Aprobatorul are dreptul **Poate aproba comenzi de vânzare peste limita de credit**."
+msgstr "The approver has the **Can approve sale order over credit limit** access right."
+
+msgid "1. Cereți aprobarea"
+msgstr "1\\. Request approval"
+
+msgid "**Cine face pasul:** vânzătorul."
+msgstr "**Who does the step:** the salesperson."
+
+msgid "Pe oferta blocată, apăsați **Cere confirmare**."
+msgstr "On the blocked quotation, click **Req. confirm**."
+
+msgid "În fereastra **Solicitare confirmare**, verificați responsabilul. Odoo propune liderul echipei de vânzări."
+msgstr "In the **Request confirmation** window, check the assigned user. Odoo proposes the leader of the sales team."
+
+msgid "Completați, dacă doriți, sumarul sau nota. Apoi apăsați **Programare**."
+msgstr "If you want, fill in the summary or the note. Then click **Schedule**."
+
+msgid "![Fereastra Solicitare confirmare, deschisă din oferta blocată](../images/credit_12_solicitare_confirmare.png)"
+msgstr "![The Request confirmation window, opened from the blocked quotation](../images/credit_12_solicitare_confirmare.png)"
+
+msgid "Fereastra Solicitare confirmare, deschisă din oferta blocată"
+msgstr "The Request confirmation window, opened from the blocked quotation"
+
+msgid "Liderul primește o activitate pe comandă."
+msgstr "The leader receives an activity on the order."
+
+msgid "Odoo propune primul tip de activitate definit pentru comenzile de vânzare. Dacă nu există, propune **To-Do**. Un tip cu responsabil implicit înlocuiește liderul propus."
+msgstr "Odoo proposes the first activity type defined for sales orders. If there is none, it proposes **To-Do**. A type with a default user replaces the proposed leader."
+
+msgid "Butonul **Cere confirmare** apare doar pe **Ofertă** sau **Ofertă trimisă**. Utilizatorii cu dreptul **Modifică limite de credit** nu îl văd."
+msgstr "The **Req. confirm** button appears only on **Quotation** or **Quotation Sent**. Users with the **Manage credit limits** access right do not see it."
+
+msgid "2. Aprobați depășirea"
+msgstr "2\\. Approve the excess"
+
+msgid "**Cine face pasul:** aprobatorul."
+msgstr "**Who does the step:** the approver."
+
+msgid "Aveți două variante:"
+msgstr "You have two options:"
+
+msgid "Deschideți comanda blocată și apăsați **Confirmă**. Comanda se confirmă fără mesaj."
+msgstr "Open the blocked order and click **Confirm**. The order is confirmed without a message."
+
+msgid "Deschideți pagina **Alte informații**, bifați **Permite vânzare peste credit?** și salvați. Apoi vânzătorul poate confirma comanda."
+msgstr "Open the **Other Info** tab, select **Allow Over Credit?** and save. Then the salesperson can confirm the order."
+
+msgid "![Comanda confirmată de aprobator](../images/credit_13_confirmare_aprobator.png)"
+msgstr "![The order confirmed by the approver](../images/credit_13_confirmare_aprobator.png)"
+
+msgid "Comanda confirmată de aprobator"
+msgstr "The order confirmed by the approver"
+
+msgid "![Pagina Alte informații a ofertei, cu bifa Permite vânzare peste credit](../images/credit_06_sale_order_allow_overcredit.png)"
+msgstr "![The Other Info tab of the quotation, with the Allow Over Credit checkbox](../images/credit_06_sale_order_allow_overcredit.png)"
+
+msgid "Pagina Alte informații a ofertei, cu bifa Permite vânzare peste credit"
+msgstr "The Other Info tab of the quotation, with the Allow Over Credit checkbox"
+
+msgid "Bifa este vizibilă doar pentru aprobatori. La salvare, Odoo reține valoarea comenzii ca sumă aprobată."
+msgstr "The checkbox is visible only to approvers. On save, Odoo keeps the order value as the approved amount."
+
+msgid "**Atenție:** dacă bifați în timpul creării, înainte de prima salvare, Odoo nu reține o sumă. Aprobarea acoperă atunci orice valoare."
+msgstr "**Warning:** if you select it during creation, before the first save, Odoo does not keep an amount. The approval then covers any value."
+
+msgid "La fel se întâmplă la comenzile noi pe care aprobatorul le importă cu bifa pusă. La duplicare, Odoo nu copiază bifa."
+msgstr "The same happens for new orders that the approver imports with the checkbox selected. On duplication, Odoo does not copy the checkbox."
+
+msgid "Numai aprobatorul poate pune bifa, inclusiv prin import. Dacă alt utilizator importă o comandă cu bifa pusă, Odoo refuză importul:"
+msgstr "Only the approver can select the checkbox, also through import. If another user imports an order with the checkbox selected, Odoo refuses the import:"
+
+msgid "**„Doar membrii grupului „Poate aproba comenzi de vânzare peste limita de credit” pot seta „Permite vânzare peste credit?” sau suma aprobată pe o comandă.”**"
+msgstr "**“Only the members of the group 'Can approve sale order over credit limit' can set 'Allow Over Credit?' or the approved amount on an order.”**"
+
+msgid "Excepție: comanda este deja aprobată. Odoo acceptă importul, iar suma aprobată rămâne neschimbată."
+msgstr "Exception: the order is already approved. Odoo accepts the import, and the approved amount stays unchanged."
+
+msgid "3. Aprobați din nou dacă oferta crește"
+msgstr "3\\. Approve again if the quotation grows"
+
+msgid "Dacă oferta crește peste suma aprobată și toleranță, Odoo scoate bifa. Creșterea poate veni din linii, lista de prețuri, poziția fiscală sau monedă."
+msgstr "If the quotation grows over the approved amount and the tolerance, Odoo clears the checkbox. The increase can come from the lines, the pricelist, the fiscal position or the currency."
+
+msgid "Odoo scrie în istoricul comenzii:"
+msgstr "Odoo writes in the order history:"
+
+msgid "**„Bifa „Permite vânzare peste credit?” a fost scoasă. Aprobarea acoperea [suma aprobată], comanda are acum [valoarea nouă].”**"
+msgstr "**“Allow Over Credit? was removed. The approval covered [approved amount], the order is now [new value].”**"
+
+msgid "![Istoricul ofertei cu mesajul despre scoaterea aprobării](../images/credit_07_sale_order_approval_dropped.png)"
+msgstr "![The quotation history with the message about the removed approval](../images/credit_07_sale_order_approval_dropped.png)"
+
+msgid "Istoricul ofertei cu mesajul despre scoaterea aprobării"
+msgstr "The quotation history with the message about the removed approval"
+
+msgid "La următoarea confirmare, Odoo blochează comanda. Aprobatorul aprobă din nou suma nouă."
+msgstr "At the next confirmation, Odoo blocks the order. The approver approves the new amount again."
+
+msgid "4. Comenzile cu plată imediată"
+msgstr "4\\. Orders with immediate payment"
+
+msgid "O comandă cu termenul **Plată imediată** poate trece fără verificare, după setarea administratorului. De aceea, Odoo protejează termenul după confirmare."
+msgstr "An order with the **Immediate Payment** term can pass without a check, according to the administrator setting. Therefore, Odoo protects the term after confirmation."
+
+msgid "Pe o comandă confirmată, numai aprobatorul poate schimba termenul imediat în alt termen. Ceilalți utilizatori primesc fereastra **Eroare acces**:"
+msgstr "On a confirmed order, only the approver can change the immediate term to another term. The other users get the **Access Error** window:"
+
+msgid "**„Doar membrii grupului „Poate aproba comenzi de vânzare peste limita de credit” pot schimba termenul de plată al unei comenzi confirmate din imediat în altul: comanda a fost confirmată fără verificarea creditului.”**"
+msgstr "**“Only the members of the group 'Can approve sale order over credit limit' can change the payment term of a confirmed order from immediate to another: the order was confirmed without the credit check.”**"
+
+msgid "![Mesajul Eroare acces la schimbarea termenului de plată imediat pe o comandă confirmată](../images/credit_08_immediate_term_change_blocked.png)"
+msgstr "![The Access Error message when changing the immediate payment term on a confirmed order](../images/credit_08_immediate_term_change_blocked.png)"
+
+msgid "Mesajul Eroare acces la schimbarea termenului de plată imediat pe o comandă confirmată"
+msgstr "The Access Error message when changing the immediate payment term on a confirmed order"
+
+msgid "Odoo recunoaște termenul imediat standard, chiar dacă l-ați redenumit."
+msgstr "Odoo recognizes the standard immediate term, even if you renamed it."
+
+msgid "Celelalte schimbări de termen sunt permise. Protecția nu se aplică dacă setarea este **Verificată ca oricare alta**."
+msgstr "The other term changes are allowed. The protection does not apply if the setting is **Checked like any other order**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce verificați sau ce faceți"
+msgstr "What to check or what to do"
+
+msgid "Comanda este blocată, deși limita nu e depășită."
+msgstr "The order is blocked, although the limit is not exceeded."
+
+msgid "Clientul are facturi restante. Înregistrați încasările lipsă sau cereți aprobarea."
+msgstr "The customer has overdue invoices. Register the missing payments or request approval."
+
+msgid "Clientul a plătit, dar comanda este blocată."
+msgstr "The customer paid, but the order is blocked."
+
+msgid "Înregistrați încasarea. Verificați dacă diferența rămasă depășește toleranța."
+msgstr "Register the payment. Check whether the remaining difference exceeds the tolerance."
+
+msgid "Limita pusă pe o adresă de livrare nu are efect."
+msgstr "A limit set on a delivery address has no effect."
+
+msgid "Setați limita pe firmă."
+msgstr "Set the limit on the company."
+
+msgid "Nu apare butonul **Cere confirmare**."
+msgstr "The **Req. confirm** button does not appear."
+
+msgid "Comanda nu este blocată sau nu mai este ofertă, sau aveți dreptul **Modifică limite de credit**."
+msgstr "The order is not blocked or is no longer a quotation, or you have the **Manage credit limits** access right."
+
+msgid "Bifa **Permite vânzare peste credit?** nu apare pe comandă."
+msgstr "The **Allow Over Credit?** checkbox does not appear on the order."
+
+msgid "Nu aveți dreptul de aprobare. Folosiți **Cere confirmare**."
+msgstr "You do not have the approval right. Use **Req. confirm**."
+
+msgid "Comanda trece fără verificare."
+msgstr "The order passes without a check."
+
+msgid "Verificați bifa echipei, excepția clientului sau a comenzii, termenul de plată și tranzacția de plată."
+msgstr "Check the team checkbox, the exception on the customer or on the order, the payment term and the payment transaction."
+
+msgid "Un client cu limita 0 trece fără verificare."
+msgstr "A customer with limit 0 passes without a check."
+
+msgid "Verificați setarea **Clienți fără limită de credit**."
+msgstr "Check the **Customers Without Credit Limit** setting."
+
+msgid "„Nu se poate confirma comanda. Clientul are comenzi confirmate nefacturate: …”"
+msgstr "“Cannot confirm the order. The customer has confirmed orders not yet invoiced: …”"
+
+msgid "Facturați livrările efectuate și încasați facturile, sau cereți aprobarea."
+msgstr "Invoice the deliveries made and collect the invoices, or request approval."
+
+msgid "„Nu se poate confirma comanda. Clientul are facturi ciorne sau neplătite: …”"
+msgstr "“Cannot confirm the order. The customer has draft or unpaid invoices: …”"
+
+msgid "Confirmați ciornele corecte, ștergeți-le pe cele greșite și încasați facturile, sau cereți aprobarea."
+msgstr "Confirm the correct drafts, delete the wrong ones and collect the invoices, or request approval."
+

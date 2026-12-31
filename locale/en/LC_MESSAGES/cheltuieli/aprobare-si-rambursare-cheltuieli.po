@@ -1,0 +1,196 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Aprobarea și rambursarea cheltuielilor"
+msgstr "Approve and reimburse expenses"
+
+msgid "Aprobatorul aprobă cheltuiala trimisă de angajat, apoi contabilul o înregistrează și o rambursează."
+msgstr "The approver approves the expense that the employee submitted. Then the accountant records it and reimburses it."
+
+msgid "Pentru avansuri și diurnă, vedeți [Decont de cheltuieli din avans de trezorerie (542) și diurnă](../contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md)."
+msgstr "For advances and per diem, see [Expense report from a cash advance (542) and per diem](../contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Cheltuiala este în starea **Trimis**, cu documentul atașat. Vedeți [Înregistrare cheltuială nouă](inregistrare-cheltuiala-noua.md)."
+msgstr "The expense is in the **Submitted** state, with the document attached. See [Record a new expense](inregistrare-cheltuiala-noua.md)."
+
+msgid "Aprobarea o face aprobatorul cheltuielii, iar înregistrarea și plata le face contabilul."
+msgstr "The expense approver gives the approval. The accountant records and pays the expense."
+
+msgid "1. Aprobați cheltuiala"
+msgstr "1\\. Approve the expense"
+
+msgid "Acest pas îl face aprobatorul."
+msgstr "The approver does this step."
+
+msgid "Deschideți **Cheltuieli → Cheltuielile mele → Cheltuieli de proces**."
+msgstr "Open **Expenses → My Expenses → Expenses to Process**."
+
+msgid "Lista afișează cheltuielile în starea **Trimis**."
+msgstr "The list shows the expenses in the **Submitted** state."
+
+msgid "Deschideți cheltuiala și verificați documentul, suma și **Taxe incluse**."
+msgstr "Open the expense and check the document, the amount, and **Included taxes**."
+
+msgid "**Atenție:** Odoo completează taxa implicită a produsului. Deduceți TVA de pe un bon fiscal numai dacă:"
+msgstr "**Warning:** Odoo fills in the default tax of the product. In Romania, deduct VAT from a fiscal receipt only if:"
+
+msgid "codul de TVA al firmei este tipărit pe bon de casa de marcat, nu scris de mână;"
+msgstr "the VAT number of the company is printed on the receipt by the cash register, not written by hand;"
+
+msgid "bonul are cel mult 100 euro, cu TVA;"
+msgstr "the receipt is at most 100 euros, VAT included;"
+
+msgid "cheltuiala este pentru activitatea taxabilă a firmei."
+msgstr "the expense is for the taxable activity of the company."
+
+msgid "Altfel, ștergeți taxa înainte de aprobare. Peste 100 euro, cereți factură. La cheltuielile cu mașini folosite și în interes personal, TVA se deduce de regulă 50%."
+msgstr "Otherwise, delete the tax before approval. Above 100 euros, ask for an invoice. For expenses with cars that are also used for personal purposes, the deductible VAT is usually 50%."
+
+msgid "Dacă deduceți TVA, cereți contabilului să verifice furnizorul înregistrat, deoarece Odoo trece angajatul."
+msgstr "If you deduct VAT, ask the accountant to check the recorded vendor, because Odoo puts the employee there."
+
+msgid "![Cheltuiala de aprobat, cu taxa inclusă, angajatul, contul și butoanele Aprobă și Refuzați](images/ch_07_de_aprobat.png)"
+msgstr "![The expense to approve, with the included tax, the employee, the account, and the Approve and Refuse buttons](images/ch_07_de_aprobat.png)"
+
+msgid "Cheltuiala de aprobat, cu taxa inclusă, angajatul, contul și butoanele Aprobă și Refuzați"
+msgstr "The expense to approve, with the included tax, the employee, the account, and the Approve and Refuse buttons"
+
+msgid "Apăsați **Aprobă**."
+msgstr "Click **Approve**."
+
+msgid "Odoo trece cheltuiala în starea **Aprobat(a)** și creează documentul contabil în ciornă."
+msgstr "Odoo moves the expense to the **Approved** state and creates the accounting document in draft."
+
+msgid "![Cheltuiala aprobată, cu butonul Înregistrare jurnal](images/ch_08_aprobata.png)"
+msgstr "![The approved expense, with the Journal Entry button](images/ch_08_aprobata.png)"
+
+msgid "Cheltuiala aprobată, cu butonul Înregistrare jurnal"
+msgstr "The approved expense, with the Journal Entry button"
+
+msgid "Pentru respingere, apăsați **Refuzați**, completați **Motiv** și apăsați din nou **Refuzați**. O cheltuială respinsă poate fi readusă în ciornă numai de aprobator sau de contabil."
+msgstr "To reject the expense, click **Refuse**, fill in **Reason**, and click **Refuse** again. Only the approver or the accountant can reset a refused expense to draft."
+
+msgid "![Fereastra Refuzați cheltuielile, cu motivul completat](images/ch_15_refuz.png)"
+msgstr "![The Refuse Expense window, with the reason filled in](images/ch_15_refuz.png)"
+
+msgid "Fereastra Refuzați cheltuielile, cu motivul completat"
+msgstr "The Refuse Expense window, with the reason filled in"
+
+msgid "2. Înregistrați și rambursați cheltuiala plătită de angajat"
+msgstr "2\\. Record and reimburse the expense paid by the employee"
+
+msgid "Acești pași îi face contabilul."
+msgstr "The accountant does these steps."
+
+msgid "Pe cheltuială, apăsați **Înregistrare jurnal**."
+msgstr "On the expense, click **Journal Entry**."
+
+msgid "Odoo deschide un bon de achiziție în ciornă, cu angajatul la **Furnizor**."
+msgstr "Odoo opens a draft purchase receipt, with the employee as **Vendor**."
+
+msgid "La **Data facturii**, treceți data de pe document. La **Dată contabilă**, alegeți luna cheltuielii."
+msgstr "In **Bill Date**, enter the date on the document. In **Accounting Date**, select the month of the expense."
+
+msgid "Verificați **Cont**, apoi apăsați **Confirmă**."
+msgstr "Check **Account**, then click **Confirm**."
+
+msgid "Odoo propune data aprobării. Dacă luna cheltuielii este închisă, întrebați contabilul."
+msgstr "Odoo proposes the approval date. If the month of the expense is closed, ask the accountant."
+
+msgid "Pentru suma de rambursat, Odoo folosește contul de datorii din fișa de contact a angajatului, implicit 401. Cereți contabilului să stabilească alt cont înainte de prima cheltuială."
+msgstr "For the amount to reimburse, Odoo uses the payable account on the contact of the employee, 401 by default. Ask the accountant to set a different account before the first expense."
+
+msgid "![Bonul de achiziție în ciornă, generat din cheltuială](images/ch_09_bon_ciorna.png)"
+msgstr "![The draft purchase receipt generated from the expense](images/ch_09_bon_ciorna.png)"
+
+msgid "Bonul de achiziție în ciornă, generat din cheltuială"
+msgstr "The draft purchase receipt generated from the expense"
+
+msgid "Apăsați **Plătește** și selectați **Jurnal**, dacă nu este completat."
+msgstr "Click **Pay** and select **Journal**, if it is not filled in."
+
+msgid "Verificați **Valoare** și apăsați **Crează plata**."
+msgstr "Check **Amount** and click **Create Payment**."
+
+msgid "![Fereastra Plătește, cu jurnalul de bancă, suma și data plății](images/ch_10_plata.png)"
+msgstr "![The Pay window, with the bank journal, the amount, and the payment date](images/ch_10_plata.png)"
+
+msgid "Fereastra Plătește, cu jurnalul de bancă, suma și data plății"
+msgstr "The Pay window, with the bank journal, the amount, and the payment date"
+
+msgid "Dacă plata acoperă toată suma, cheltuiala trece în starea **Plătit** sau **În plată**, până la reconcilierea cu extrasul bancar."
+msgstr "If the payment covers the full amount, the expense moves to the **Paid** state, or to **In Payment** until you reconcile it with the bank statement."
+
+msgid "![Cheltuiala în starea Plătit](images/ch_11_platita.png)"
+msgstr "![The expense in the Paid state](images/ch_11_platita.png)"
+
+msgid "Cheltuiala în starea Plătit"
+msgstr "The expense in the Paid state"
+
+msgid "3. Înregistrați cheltuiala plătită cu cardul companiei"
+msgstr "3\\. Record the expense paid with the company card"
+
+msgid "La aprobare, Odoo creează o plată în ciornă și trece cheltuiala direct în starea **Plătit**."
+msgstr "On approval, Odoo creates a draft payment and moves the expense directly to the **Paid** state."
+
+msgid "**Atenție:** starea **Plătit** nu înseamnă că nota contabilă este confirmată."
+msgstr "**Warning:** the **Paid** state does not mean that the journal entry is confirmed."
+
+msgid "Pe cheltuială, contabilul apasă **Plată**, verifică datele și apasă **Confirmă**."
+msgstr "On the expense, the accountant clicks **Payment**, checks the data, and clicks **Confirm**."
+
+msgid "Până la extrasul bancar, suma stă într-un cont de așteptare stabilit de contabil. Plata se reconciliază apoi cu extrasul. Angajatul nu primește nicio rambursare."
+msgstr "Until the bank statement arrives, the amount stays in a suspense account that the accountant sets. Then you reconcile the payment with the statement. The employee receives no reimbursement."
+
+msgid "![Plata în ciornă creată pentru cheltuiala plătită cu cardul companiei](images/ch_12_plata_card.png)"
+msgstr "![The draft payment created for the expense paid with the company card](images/ch_12_plata_card.png)"
+
+msgid "Plata în ciornă creată pentru cheltuiala plătită cu cardul companiei"
+msgstr "The draft payment created for the expense paid with the company card"
+
+msgid "Pentru decontul cu soldul 542 urmărit pe angajat, vedeți [Decont cu card de firmă și sold 542](../contabilitate/decont-de-cheltuieli-card-de-firma-si-sold-542.md)."
+msgstr "For the expense report with the 542 balance tracked per employee, see [Expense report with a company card and 542 balance](../contabilitate/decont-de-cheltuieli-card-de-firma-si-sold-542.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "**Factura vine separat de la furnizor.** Înainte de aprobare, bifați **Factura este trimisă separat** și completați **Furnizor**. La aprobare, Odoo mută datoria de la furnizor la angajat și pregătește plata în ciornă. Cheltuiala și TVA le înregistrați pe factura furnizorului. Nu înregistrați cheltuiala încă o dată din bon."
+msgstr "**The invoice comes separately from the vendor.** Before approval, select **A bill is sent separately** and fill in **Vendor**. On approval, Odoo moves the debt from the vendor to the employee and prepares the draft payment. Record the expense and the VAT on the vendor bill. Do not record the expense a second time from the receipt."
+
+msgid "Mesajul începe cu"
+msgstr "The message starts with"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Nu puteți aproba”"
+msgstr "\"You cannot approve\""
+
+msgid "Cereți aprobarea altui aprobator"
+msgstr "Ask another approver to approve"
+
+msgid "„Nu puteți readuce în ciornă o cheltuială asociată unei înregistrări contabile”"
+msgstr "\"You cannot reset to draft an expense linked to a journal entry\""
+
+msgid "Cereți contabilului să facă stornarea"
+msgstr "Ask the accountant to reverse the entry"
+
+msgid "**Proces:** CH001"
+msgstr "**Process:** CH001"
+

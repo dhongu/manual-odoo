@@ -1,0 +1,115 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Subvenții: cererea de rambursare și finalizarea"
+msgstr "Grants: the reimbursement request and completion"
+
+msgid "Acest articol continuă [Subvenții și fonduri nerambursabile](subventii-si-fonduri-nerambursabile.md). Acolo creați contractul, înregistrați tranșele și recunoașteți venitul. Ecranele apar numai dacă funcția pentru granturi este instalată."
+msgstr "This article continues [Grants and non-reimbursable funds](subventii-si-fonduri-nerambursabile.md). There, you create the contract, record the tranches and recognize the income. The screens appear only if the grants function is installed."
+
+msgid "7. Depuneți cererea de rambursare"
+msgstr "7\\. Submit the reimbursement request"
+
+msgid "Pe contract, apăsați **Cerere de rambursare**."
+msgstr "On the contract, click **Reimbursement Request**."
+
+msgid "Verificați **Perioadă de la** și **Perioadă până la**, apoi apăsați **Generează liniile**."
+msgstr "Check **Period From** and **Period To**, then click **Generate Lines**."
+
+msgid "Verificați **Sumă solicitată la rambursare**: este totalul eligibil net înmulțit cu procentul nerambursabil."
+msgstr "Check **Amount Claimed for Reimbursement**: it is the net eligible total multiplied by the non-reimbursable percentage."
+
+msgid "Apăsați **Depune**."
+msgstr "Click **Submit**."
+
+msgid "![Cererea cu perioada, butonul Generează liniile și suma solicitată de 24.250 lei](images/sub_06_cerere.png)"
+msgstr "![The request with the period, the Generate Lines button and the claimed amount of 24,250 lei](images/sub_06_cerere.png)"
+
+msgid "Cererea cu perioada, butonul Generează liniile și suma solicitată de 24.250 lei"
+msgstr "The request with the period, the Generate Lines button and the claimed amount of 24,250 lei"
+
+msgid "Butonul din coloana **Linii** deschide facturile din fiecare categorie."
+msgstr "The button in the **Items** column opens the bills in each category."
+
+msgid "Pentru dosar, apăsați **Tipărește PDF** sau **Exportă Excel**."
+msgstr "For the file, click **Print PDF** or **Export Excel**."
+
+msgid "După răspunsul finanțatorului, apăsați **Aprobă** sau **Respinge**."
+msgstr "After the answer of the funding body, click **Approve** or **Reject**."
+
+msgid "![Cererea depusă, cu butoanele Aprobă, Tipărește PDF și Exportă Excel](images/sub_07_cerere_depusa.png)"
+msgstr "![The submitted request, with the Approve, Print PDF and Export Excel buttons](images/sub_07_cerere_depusa.png)"
+
+msgid "Cererea depusă, cu butoanele Aprobă, Tipărește PDF și Exportă Excel"
+msgstr "The submitted request, with the Approve, Print PDF and Export Excel buttons"
+
+msgid "Cererea nu face note contabile. Stabiliți cu contabilul dacă înregistrează acum creanța din subvenție. Când banii intră, înregistrați o tranșă (pasul 4 din articolul principal), apoi apăsați **Marchează rambursată**."
+msgstr "The request does not create journal entries. Decide with the accountant if the grant receivable is recorded now. When the money arrives, record a tranche (step 4 in the main article), then click **Mark as Reimbursed**."
+
+msgid "8. Faceți cererea următoare"
+msgstr "8\\. Create the next request"
+
+msgid "Apăsați din nou **Cerere de rambursare**."
+msgstr "Click **Reimbursement Request** again."
+
+msgid "Odoo propune perioada după ultima cerere nerespinsă."
+msgstr "Odoo proposes the period after the last request that was not rejected."
+
+msgid "Facturile dintr-o cerere depusă, aprobată sau rambursată nu mai intră în altă cerere. Facturile unei cereri respinse pot fi cerute din nou. Dacă nu există facturi noi, cererea rămâne fără linii."
+msgstr "The bills in a submitted, approved or reimbursed request can no longer be included in another request. The bills of a rejected request can be claimed again. If there are no new bills, the request has no lines."
+
+msgid "9. Finalizați contractul"
+msgstr "9\\. Complete the contract"
+
+msgid "Verificați **Rămas amânat (475/131)**."
+msgstr "Check **Remaining Deferred (475/131)**."
+
+msgid "Apăsați **Finalizează**."
+msgstr "Click **Close**."
+
+msgid "Butonul nu verifică soldul amânat. La active, continuați recunoașterea pe măsura amortizării. La cheltuieli, recunoașteți numai venitul pentru cheltuielile efectuate și acceptate. Suma necuvenită nu este venit; contabilul o înregistrează ca sumă de restituit."
+msgstr "The button does not check the deferred balance. For assets, continue the recognition as the depreciation is recorded. For expenses, recognize only the income for the expenses that were made and accepted. The amount that is not due is not income; the accountant records it as an amount to be returned."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Contractul este reziliat."
+msgstr "The contract is terminated."
+
+msgid "Apăsați **Anulează**. Nu se poate anula un contract finalizat. Odoo nu stornează notele; cereți contabilului să verifice sumele de restituit."
+msgstr "Click **Cancel**. A completed contract cannot be cancelled. Odoo does not reverse the entries; ask the accountant to check the amounts to be returned."
+
+msgid "Doriți să readuceți un contract anulat în ciornă."
+msgstr "You want to set a cancelled contract back to draft."
+
+msgid "**Resetează** funcționează doar fără tranșe contabilizate."
+msgstr "**Reset** works only without posted tranches."
+
+msgid "**Depune** afișează că liniile sunt în altă cerere."
+msgstr "**Submit** shows that the lines are in another request."
+
+msgid "Apăsați **Generează liniile**, apoi **Depune**."
+msgstr "Click **Generate Lines**, then **Submit**."
+
+msgid "**Proces:** CB036"
+msgstr "**Process:** CB036"
+

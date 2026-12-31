@@ -1,0 +1,214 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Achiziție de servicii"
+msgstr "Purchase of services"
+
+msgid "Acest articol descrie cumpărarea unui serviciu, de exemplu transport, montaj, consultanță sau mentenanță. Serviciile nu intră în stoc, deci comanda nu are recepție."
+msgstr "This article describes how to buy a service, for example transport, installation, consulting or maintenance. Services do not enter stock, so the order has no receipt."
+
+msgid "Fluxul folosește aplicațiile **Achiziții** și **Contabilitate**."
+msgstr "The flow uses the **Purchase** and **Accounting** apps."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsul are **Tip produs** setat pe **Service** și bifa **Achiziții**."
+msgstr "The product has **Product Type** set to **Service** and the **Purchase** check box selected."
+
+msgid "Câmpul **Categorie** conține categoria serviciului, care stabilește contul de cheltuială."
+msgstr "The **Category** field contains the category of the service, which sets the expense account."
+
+msgid "**Taxe de achiziție** conține taxa pentru servicii."
+msgstr "**Purchase Taxes** contains the tax for services."
+
+msgid "În pagina **Achiziții**, câmpul **Politică control** stabilește când puteți factura."
+msgstr "On the **Purchase** tab, the **Control Policy** field sets when you can invoice."
+
+msgid "Politica de control"
+msgstr "Control policy"
+
+msgid "Când o folosiți"
+msgstr "When to use it"
+
+msgid "Ce se întâmplă"
+msgstr "What happens"
+
+msgid "**Pe cantitățile comandate**"
+msgstr "**On ordered quantities**"
+
+msgid "Preț fix sau abonament."
+msgstr "Fixed price or subscription."
+
+msgid "Puteți factura imediat după confirmare."
+msgstr "You can invoice right after confirmation."
+
+msgid "**Pe cantitățile primite**"
+msgstr "**On received quantities**"
+
+msgid "Plată după prestare."
+msgstr "Payment after the service is performed."
+
+msgid "Completați coloana **Primit**, apoi facturați."
+msgstr "Fill in the **Received** column, then invoice."
+
+msgid "![Fișa serviciului, pagina Achiziții, cu politica de control](images/ac005_01_serviciu_politica.png)"
+msgstr "![Service form, Purchase tab, with the control policy](images/ac005_01_serviciu_politica.png)"
+
+msgid "Fișa serviciului, pagina Achiziții, cu politica de control"
+msgstr "Service form, Purchase tab, with the control policy"
+
+msgid "1. Creați și confirmați comanda"
+msgstr "1\\. Create and confirm the order"
+
+msgid "Deschideți **Achiziții → Comenzi → Cereri de ofertă** și apăsați **Nou(ă)**."
+msgstr "Open **Purchase → Orders → Requests for Quotation** and click **New**."
+
+msgid "Completați **Furnizor**, adăugați serviciul și completați **Cantitate** și **Preț unitar**."
+msgstr "Fill in **Vendor**, add the service and fill in **Quantity** and **Unit Price**."
+
+msgid "Apăsați **Confirmă comanda**."
+msgstr "Click **Confirm Order**."
+
+msgid "Cererea devine **Comandă de achiziție**. Butonul **Recepție** nu apare."
+msgstr "The request becomes a **Purchase Order**. The **Receipt** button does not appear."
+
+msgid "![Comanda de servicii confirmată, fără recepție](images/ac005_02_comanda_confirmata.png)"
+msgstr "![Confirmed service order, without a receipt](images/ac005_02_comanda_confirmata.png)"
+
+msgid "Comanda de servicii confirmată, fără recepție"
+msgstr "Confirmed service order, without a receipt"
+
+msgid "2. Marcați serviciul prestat"
+msgstr "2\\. Mark the service as performed"
+
+msgid "Acest pas apare numai pentru politica **Pe cantitățile primite**."
+msgstr "This step appears only for the **On received quantities** policy."
+
+msgid "Pe linia serviciului, introduceți în coloana **Primit** cantitatea prestată, de exemplu 6."
+msgstr "On the service line, enter the performed quantity in the **Received** column, for example 6."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "![Comanda cu cantitatea prestată în coloana Primit](images/ac005_03_cantitate_primita.png)"
+msgstr "![Order with the performed quantity in the Received column](images/ac005_03_cantitate_primita.png)"
+
+msgid "Comanda cu cantitatea prestată în coloana Primit"
+msgstr "Order with the performed quantity in the Received column"
+
+msgid "3. Creați factura"
+msgstr "3\\. Create the bill"
+
+msgid "Apăsați **Încarcă factură** pe comandă, sau folosiți **Creați facturi** din lista comenzilor."
+msgstr "Click **Upload Bill** on the order, or use **Create Bills** from the order list."
+
+msgid "Completați **Data facturii** și **Referință factură**."
+msgstr "Fill in the **Bill Date** and the **Bill Reference**."
+
+msgid "Verificați coloana **Cont**: este contul de cheltuială al serviciului, nu cel de mărfuri."
+msgstr "Check the **Account** column: it is the expense account of the service, not the goods account."
+
+msgid "Verificați **Taxe**: este taxa pentru servicii."
+msgstr "Check the **Taxes**: it is the tax for services."
+
+msgid "![Factura furnizor pentru servicii, în ciornă](images/ac005_04_factura.png)"
+msgstr "![Vendor bill for services, in draft](images/ac005_04_factura.png)"
+
+msgid "Factura furnizor pentru servicii, în ciornă"
+msgstr "Vendor bill for services, in draft"
+
+msgid "Variantele de creare sunt descrise în articolul [Achiziție integrală produse stocabile](achizitie-integrala-produse-stocabile.md)."
+msgstr "The creation options are described in the article [Full purchase of storable products](achizitie-integrala-produse-stocabile.md)."
+
+msgid "4. Confirmați factura și verificați nota"
+msgstr "4\\. Confirm the bill and check the journal entry"
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Deschideți pagina **Elemente jurnal** și verificați conturile cu contabilul."
+msgstr "Open the **Journal Items** tab and check the accounts with the accountant."
+
+msgid "În exemplu, costul transportului intră pe **624**, TVA-ul pe **TVA deductibilă**, iar totalul pe **Furnizori**."
+msgstr "In the example, the transport cost goes to **624**, VAT to **Deductible VAT** and the total to **Suppliers**."
+
+msgid "![Elementele de jurnal ale facturii de servicii](images/ac005_05_note_contabile.png)"
+msgstr "![Journal items of the service bill](images/ac005_05_note_contabile.png)"
+
+msgid "Elementele de jurnal ale facturii de servicii"
+msgstr "Journal items of the service bill"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Factura nu se poate crea din comandă."
+msgstr "The bill cannot be created from the order."
+
+msgid "Politica este **Pe cantitățile primite**. Completați coloana **Primit**."
+msgstr "The policy is **On received quantities**. Fill in the **Received** column."
+
+msgid "Factura propune taxa pentru bunuri."
+msgstr "The invoice suggests the tax for goods."
+
+msgid "Corectați **Taxe de achiziție** în fișa serviciului și în comenzile deschise."
+msgstr "Correct **Purchase Taxes** on the service form and on open orders."
+
+msgid "Contul de pe factură este greșit."
+msgstr "The account on the bill is wrong."
+
+msgid "Corectați categoria serviciului sau cereți contabilului contul potrivit."
+msgstr "Correct the category of the service or ask the accountant for the correct account."
+
+msgid "Transportul face parte din costul mărfii."
+msgstr "The transport is part of the cost of the goods."
+
+msgid "Vedeți articolul [Adăugare cost adițional](adaugare-cost-aditional.md)."
+msgstr "See the article [Add a landed cost](adaugare-cost-aditional.md)."
+
+msgid "Serviciul este din altă țară."
+msgstr "The service is from another country."
+
+msgid "De regulă, factura vine fără TVA și firma aplică taxare inversă. Cereți contabilului taxa potrivită. Nu folosiți taxa obișnuită de 21%."
+msgstr "Usually, the bill comes without VAT and the company applies the reverse charge. Ask the accountant for the correct tax. Do not use the usual 21% tax."
+
+msgid "Firma nu este plătitoare de TVA și cumpără servicii din altă țară."
+msgstr "The company is not a VAT payer and buys services from another country."
+
+msgid "Întrebați contabilul înainte de comandă. Poate fi nevoie de înregistrare specială de TVA și de plata taxei."
+msgstr "Ask the accountant before the order. A special VAT registration and payment of the tax may be necessary."
+
+msgid "Serviciul este prestat, dar factura nu a sosit până la sfârșitul lunii."
+msgstr "The service is performed, but the bill has not arrived by the end of the month."
+
+msgid "Anunțați contabilul. Coloana **Primit** nu generează notă contabilă."
+msgstr "Tell the accountant. The **Received** column does not generate a journal entry."
+
+msgid "Factura acoperă mai multe luni."
+msgstr "The bill covers several months."
+
+msgid "Cereți contabilului să repartizeze cheltuiala pe luni."
+msgstr "Ask the accountant to spread the expense over the months."
+
+msgid "**Proces:** AC005"
+msgstr "**Process:** AC005"
+

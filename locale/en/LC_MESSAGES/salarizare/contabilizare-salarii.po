@@ -1,0 +1,229 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Contabilizarea salariilor"
+msgstr "Post the salaries"
+
+msgid "La validarea fluturașului, Odoo creează nota contabilă a salariilor. Verificați conturile și postați nota."
+msgstr "When you validate the payslip, Odoo creates the journal entry of the salaries. Check the accounts and post the entry."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Firma folosește planul de conturi românesc."
+msgstr "The company uses the Romanian chart of accounts."
+
+msgid "Fluturașii lunii sunt calculați. Vedeți [Calculul salariilor](calcul-salarii.md)."
+msgstr "The payslips of the month are calculated. See [Calculate salaries](calcul-salarii.md)."
+
+msgid "Pentru modificarea conturilor, aveți dreptul de **Administrator** la **Stat de plată**."
+msgstr "To change the accounts, you have the **Administrator** access right in **Payroll**."
+
+msgid "1. Verificați conturile regulilor salariale"
+msgstr "1\\. Check the accounts of the salary rules"
+
+msgid "Deschideți **Stat de plată → Configurare → Salariu → Reguli**."
+msgstr "Open **Payroll → Configuration → Salary → Rules**."
+
+msgid "Din butonul de coloane, afișați **Cont de Debit** și **Cont de Credit**."
+msgstr "From the columns button, show **Debit Account** and **Credit Account**."
+
+msgid "Conturile sunt completate implicit pe reguli. Regulile de calcul, de exemplu deducerea personală, nu au conturi."
+msgstr "The accounts are filled in by default on the rules. Calculation rules, for example the personal deduction, have no accounts."
+
+msgid "![Lista regulilor salariale cu coloanele Cont de Debit și Cont de Credit; butonul de coloane este încadrat](images/ctb_01_reguli_conturi.png)"
+msgstr "![The list of salary rules with the Debit Account and Credit Account columns; the columns button is framed](images/ctb_01_reguli_conturi.png)"
+
+msgid "Lista regulilor salariale cu coloanele Cont de Debit și Cont de Credit; butonul de coloane este încadrat"
+msgstr "The list of salary rules with the Debit Account and Credit Account columns; the columns button is framed"
+
+msgid "La rețineri, lista arată 421 la **Cont de Credit**. Suma regulii este negativă, deci în notă Odoo inversează părțile."
+msgstr "For withholdings, the list shows 421 in **Credit Account**. The amount of the rule is negative, so Odoo reverses the sides in the entry."
+
+msgid "Ce se înregistrează"
+msgstr "What is recorded"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Salariul brut"
+msgstr "Gross salary"
+
+msgid "641"
+msgstr "641"
+
+msgid "421"
+msgstr "421"
+
+msgid "CAS, CASS, impozit reținute"
+msgstr "CAS, CASS, income tax withheld"
+
+msgid "43151, 43161, 4441"
+msgstr "43151, 43161, 4441"
+
+msgid "Contribuția asiguratorie pentru muncă"
+msgstr "Labor insurance contribution"
+
+msgid "646 sau 6461"
+msgstr "646 or 6461"
+
+msgid "4361"
+msgstr "4361"
+
+msgid "Tichete de masă"
+msgstr "Meal tickets"
+
+msgid "6422"
+msgstr "6422"
+
+msgid "5328"
+msgstr "5328"
+
+msgid "Indemnizația din FNUASS"
+msgstr "Allowance from FNUASS"
+
+msgid "4382"
+msgstr "4382"
+
+msgid "423"
+msgstr "423"
+
+msgid "Contribuțiile și impozitul ei"
+msgstr "Its contributions and income tax"
+
+msgid "Popriri și rețineri pentru terți"
+msgstr "Garnishments and withholdings for third parties"
+
+msgid "4271"
+msgstr "4271"
+
+msgid "2. Modificați un cont, dacă este nevoie"
+msgstr "2\\. Change an account, if necessary"
+
+msgid "Deschideți regula și pagina **Contabilitate**."
+msgstr "Open the rule and the **Accounting** tab."
+
+msgid "Completați **Cont de Debit** sau **Cont de Credit**, apoi salvați."
+msgstr "Fill in **Debit Account** or **Credit Account**, then save."
+
+msgid "Odoo păstrează conturile schimbate de dumneavoastră. Bifa **Setează angajatul pe linia contabilă** pune angajatul ca partener pe linie."
+msgstr "Odoo keeps the accounts that you changed. The **Set employee on account line** checkbox sets the employee as partner on the line."
+
+msgid "![Regula CAS, pagina Contabilitate, cu cele două conturi încadrate](images/ctb_02_regula_cas.png)"
+msgstr "![The CAS rule, Accounting tab, with the two accounts framed](images/ctb_02_regula_cas.png)"
+
+msgid "Regula CAS, pagina Contabilitate, cu cele două conturi încadrate"
+msgstr "The CAS rule, Accounting tab, with the two accounts framed"
+
+msgid "3. Deschideți nota din fluturaș"
+msgstr "3\\. Open the entry from the payslip"
+
+msgid "Validați fluturașul sau lotul de plată."
+msgstr "Validate the payslip or the pay run."
+
+msgid "Pe fluturaș, apăsați **Înregistrare de jurnal**."
+msgstr "On the payslip, click **Journal Entry**."
+
+msgid "![Fluturaș validat, cu butonul Înregistrare de jurnal încadrat](images/ctb_03_fluturas_validat.png)"
+msgstr "![Validated payslip, with the Journal Entry button framed](images/ctb_03_fluturas_validat.png)"
+
+msgid "Fluturaș validat, cu butonul Înregistrare de jurnal încadrat"
+msgstr "Validated payslip, with the Journal Entry button framed"
+
+msgid "Nota este în jurnalul **Salarii**, cu data ultimei zile a lunii și în starea **Ciornă**."
+msgstr "The entry is in the **Salaries** journal, with the date of the last day of the month and in the **Draft** state."
+
+msgid "4. Verificați și postați nota"
+msgstr "4\\. Check and post the entry"
+
+msgid "Comparați pe fiecare linie contul, partenerul și suma cu fluturașul."
+msgstr "On each line, compare the account, the partner and the amount with the payslip."
+
+msgid "Verificați că totalul debit este egal cu totalul credit."
+msgstr "Check that the total debit equals the total credit."
+
+msgid "Apăsați **Postează**."
+msgstr "Click **Post**."
+
+msgid "![Nota în ciornă, cu butonul Postează încadrat](images/ctb_04_nota_ciorna.png)"
+msgstr "![The draft entry, with the Post button framed](images/ctb_04_nota_ciorna.png)"
+
+msgid "Nota în ciornă, cu butonul Postează încadrat"
+msgstr "The draft entry, with the Post button framed"
+
+msgid "Fiecare fluturaș are nota lui. Repetați verificarea pentru fiecare angajat."
+msgstr "Each payslip has its own entry. Repeat the check for each employee."
+
+msgid "Pentru Ana Marin, soldul contului 421 este 8.800 − 2.200 − 975 − 657 = 4.968 lei, adică netul de pe fluturaș. Tichetele și contribuția asiguratorie pentru muncă nu au partener."
+msgstr "For Ana Marin, the balance of account 421 is 8,800 − 2,200 − 975 − 657 = 4,968 lei, that is the net salary on the payslip. The meal tickets and the labor insurance contribution have no partner."
+
+msgid "![Nota postată, cu cheltuielile cu salariile, tichetele și contribuția pentru muncă încadrate](images/ctb_05_nota_postata.png)"
+msgstr "![The posted entry, with the salary expenses, the meal tickets and the labor contribution framed](images/ctb_05_nota_postata.png)"
+
+msgid "Nota postată, cu cheltuielile cu salariile, tichetele și contribuția pentru muncă încadrate"
+msgstr "The posted entry, with the salary expenses, the meal tickets and the labor contribution framed"
+
+msgid "Ce rămâne de înregistrat manual"
+msgstr "What remains to be recorded by hand"
+
+msgid "Plata netului: 421 = 5121, iar partea din FNUASS 423 = 5121."
+msgstr "Payment of the net salary: 421 = 5121, and the FNUASS part 423 = 5121."
+
+msgid "Plata contribuțiilor și a impozitului: 4315, 4316, 436 și 444 = 5121, până la 25 a lunii următoare."
+msgstr "Payment of the contributions and the income tax: 4315, 4316, 436 and 444 = 5121, by the 25th of the following month."
+
+msgid "Achiziția tichetelor: 5328 = 401."
+msgstr "Purchase of the meal tickets: 5328 = 401."
+
+msgid "Recuperarea de la casa de asigurări de sănătate: 5121 = 4382."
+msgstr "Recovery from the health insurance house: 5121 = 4382."
+
+msgid "Pentru salariați, contul corect este 6461. Dacă lipsește din plan, creați-l și schimbați regula."
+msgstr "For employees, the correct account is 6461. If it is missing from the chart of accounts, create it and change the rule."
+
+msgid "Cereți contabilului să verifice conturile înainte de prima lună folosită."
+msgstr "Ask the accountant to check the accounts before the first month that you use."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "La validare nu apare nicio notă"
+msgstr "No entry appears at validation"
+
+msgid "Verificați planul de conturi și conturile de pe reguli."
+msgstr "Check the chart of accounts and the accounts on the rules."
+
+msgid "Contribuția pentru muncă apare pe 646"
+msgstr "The labor contribution appears on 646"
+
+msgid "Creați contul 6461 și schimbați regula."
+msgstr "Create account 6461 and change the rule."
+
+msgid "Liniile nu au partener"
+msgstr "The lines have no partner"
+
+msgid "Verificați în configurare opțiunea de comasare a liniilor pe lot."
+msgstr "In the configuration, check the option that groups the lines per pay run."
+
