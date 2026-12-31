@@ -6,7 +6,7 @@ Apoi echipa recepționează coletul, verifică marfa și decide ce se întâmpl�
 
 Returul comercial și garanția **nu** sunt același lucru cu retragerea legală în 14 zile. Retragerea nu are aprobare și se gestionează separat.
 
-Termenul de retragere curge de la primirea coletului și se aplică la vânzările către consumatori la distanță și în afara spațiilor comerciale, cu excepțiile din lege. Termenul se prelungește dacă nu ați informat consumatorul. Nu tratați o retragere ca retur excepțional cu taxă.
+Termenul de retragere curge de la primirea coletului și se aplică la vânzările către consumatori la distanță și în afara spațiilor comerciale. Legea prevede și excepții. Termenul se prelungește dacă nu ați informat consumatorul. Nu tratați o retragere ca retur excepțional cu taxă.
 
 ## Înainte de a începe
 
