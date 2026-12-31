@@ -8,5 +8,6 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „decont” 
 :maxdepth: 3
 
 achizitii
+inventar
 contabilitate
 ```
