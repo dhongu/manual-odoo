@@ -2,6 +2,8 @@
 
 Angajatul înregistrează în aplicația **Cheltuieli** o cheltuială făcută în interes de serviciu și atașează documentul. Apoi aprobatorul o aprobă, iar contabilul o înregistrează și o rambursează.
 
+Dacă angajatul a primit un avans sau diurnă, folosiți [Decont de cheltuieli din avans de trezorerie (542) și diurnă](../contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md).
+
 ## Înainte de a începe
 
 - Angajatul are o fișă în aplicația **Angajați**, legată de utilizatorul lui.

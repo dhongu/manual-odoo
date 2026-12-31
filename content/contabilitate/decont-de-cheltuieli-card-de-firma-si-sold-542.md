@@ -2,6 +2,8 @@
 
 Acest articol completează [Decont de cheltuieli din avans de trezorerie (542) și diurnă](decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md). El descrie cardul de firmă și urmărirea soldului 542 pe angajat.
 
+Cheltuielile plătite cu cardul companiei se pot înregistra și în aplicația **Cheltuieli**. Vedeți [Aprobarea și rambursarea cheltuielilor](../cheltuieli/aprobare-si-rambursare-cheltuieli.md).
+
 ## Înainte de a începe
 
 - Aveți un jurnal de bancă pentru cardul firmei, cu contul 5125 pe metodele de plată.
