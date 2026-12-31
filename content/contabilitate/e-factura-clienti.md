@@ -2,7 +2,7 @@
 
 Trimiteți factura de client în Spațiul Privat Virtual (SPV) al ANAF și urmăriți răspunsul. Odoo generează singur fișierul XML al e-Facturii.
 
-Trimiteți factura în cel mult 5 zile lucrătoare de la emitere, dar nu mai târziu de 5 zile lucrătoare de la data-limită de emitere (ziua 15 a lunii următoare livrării). Respingerea nu prelungește termenul.
+Trimiteți factura în cel mult 5 zile lucrătoare de la emitere, dar nu mai târziu de 5 zile lucrătoare de la data-limită de emitere. Data-limită este ziua 15 a lunii următoare livrării, prestării sau încasării avansului. Respingerea nu prelungește termenul.
 
 ## Înainte de a începe
 
@@ -79,7 +79,7 @@ O factură fără stare nu a fost trimisă în SPV. Pentru mai multe facturi tri
 | Apare mesajul **Tokenul de acces românesc nu a fost găsit**. | Cereți administratorului să genereze tokenul. |
 | Apare mesajul **Câmpul 'Județ' este obligatoriu**. | Completați județul pe firma numită în mesaj. |
 | Apare mesajul **Partenerul(ii) trebuie să aibă o adresă de email**. | Completați e-mailul clientului sau deselectați **prin e-mail**. |
-| Factura are starea **Respins**. | Citiți motivul în istoricul facturii. Dacă greșeala este în fișa clientului, corectați fișa. Dacă este pe factură, readuceți factura în ciornă, corectați-o și confirmați-o. Trimiteți din nou în termen. Dacă motivul spune că factura nu a primit index, verificați întâi în SPV. Dacă firma folosește controalele suplimentare, apăsați **Retrimite în SPV**. |
+| Factura are starea **Respins**. | Citiți motivul în istoricul facturii. Dacă greșeala este în fișa clientului, corectați fișa. Dacă este pe factură, readuceți factura în ciornă, corectați-o și confirmați-o. Trimiteți din nou în termen. Dacă motivul spune că factura nu a primit index, verificați întâi în SPV. Dacă firma folosește controalele suplimentare, apăsați **Retrimite în SPV**. Vedeți [E-factura clienți: corectare și trimitere automată](e-factura-clienti-corectare-si-trimitere-automata.md). |
 | Factura are starea **Neindexat**. | Nu retrimiteți imediat și nu duplicați factura. Odoo o caută în SPV la sincronizarea zilnică. După mai mult de 3 zile fără răspuns, o trece în **Respins**. Verificați în SPV dacă factura a ajuns. Numai dacă lipsește din SPV, apăsați **Resetează trimiterea SPV**, apoi trimiteți din nou. Butonul apare dacă firma folosește controalele suplimentare. |
 
 **Proces:** CB001
