@@ -72,3 +72,18 @@ contabilitate/leasing-operatiuni
 contabilitate/subventii-si-fonduri-nerambursabile
 contabilitate/subventii-cereri-de-rambursare
 ```
+
+```{toctree}
+:maxdepth: 1
+:caption: Închiderea lunii și a anului
+
+contabilitate/import-note-salarii
+contabilitate/cheltuieli-si-venituri-inregistrate-in-avans-4711-4721
+contabilitate/reevaluare-valutara-lunara-omfp-1802-fara-stornare
+contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei
+contabilitate/situatii-lunare-validare-si-blocarea-perioadei
+contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121
+contabilitate/impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala
+contabilitate/declaratia-101-si-registrul-de-evidenta-fiscala
+contabilitate/export-date-contabile-catre-saga
+```
