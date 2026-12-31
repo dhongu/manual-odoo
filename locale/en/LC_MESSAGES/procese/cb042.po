@@ -15,10 +15,10 @@ msgstr ""
 "Generated-By: Babel 2.19.0\n"
 
 msgid "CB042 – Impozitul pe profit și declarația 101"
-msgstr "CB042 – Profit tax and declaration 101"
+msgstr "CB042 – Corporate income tax and declaration 101"
 
 msgid "Contabilul calculează impozitul pe profit din contabilitate, îl înregistrează, îl declară și ține registrul de evidență fiscală."
-msgstr "The accountant calculates the profit tax from the accounts, records it, declares it and keeps the tax records register."
+msgstr "The accountant calculates the corporate income tax from the accounts, records it, declares it and keeps the tax records register."
 
 msgid "**Începe când**"
 msgstr "**Starts when**"
@@ -138,7 +138,7 @@ msgid "Înainte de a începe"
 msgstr "Before you start"
 
 msgid "Firma plătește impozit pe profit."
-msgstr "The company pays profit tax."
+msgstr "The company pays corporate income tax."
 
 msgid "Conturile 691 și 4411 există."
 msgstr "Accounts 691 and 4411 exist."
@@ -159,13 +159,22 @@ msgid "Credit"
 msgstr "Credit"
 
 msgid "Impozitul pe profit"
-msgstr "Profit tax"
+msgstr "Corporate income tax"
 
 msgid "691 Cheltuieli cu impozitul pe profit"
-msgstr "691 Profit tax expenses"
+msgstr "691 Corporate income tax expenses"
 
 msgid "4411 Impozitul pe profit"
-msgstr "4411 Profit tax"
+msgstr "4411 Corporate income tax"
+
+msgid "Impozitul minim pe cifra de afaceri, dacă este mai mare"
+msgstr "Minimum turnover tax, if it is higher"
+
+msgid "697 Cheltuieli cu impozitul pe profit la nivelul impozitului minim pe cifra de afaceri"
+msgstr "697 Corporate income tax expenses at the level of the minimum turnover tax"
+
+msgid "4417 Impozitul pe profit la nivelul impozitului minim pe cifra de afaceri"
+msgstr "4417 Corporate income tax at the level of the minimum turnover tax"
 
 msgid "Plata impozitului"
 msgstr "Paying the tax"
@@ -173,8 +182,8 @@ msgstr "Paying the tax"
 msgid "5121 Conturi la bănci în lei"
 msgstr "5121 Bank accounts in lei"
 
-msgid "Pentru trimestrele I–III depuneți declarația 100 și plătiți impozitul până pe 25 ale lunii următoare trimestrului. Impozitul anual se definitivează prin declarația 101 și se plătește până pe 25 iunie anul următor. Regulile diferă la plățile anticipate. Impozitul minim pe cifra de afaceri se înregistrează pe contul 697, nu pe 691."
-msgstr "For quarters I–III, submit declaration 100 and pay the tax by the 25th of the month after the quarter. The annual tax is finalized through declaration 101 and is paid by June 25 of the following year. The rules are different for advance payments. The minimum turnover tax is recorded on account 697, not on 691."
+msgid "Pentru trimestrele I–III depuneți declarația 100 și plătiți impozitul până pe 25 ale lunii următoare trimestrului. Impozitul anual se definitivează prin declarația 101 și se plătește până pe 25 iunie anul următor. Regulile diferă la plățile anticipate. Impozitul minim pe cifra de afaceri se înregistrează 697 = 4417, nu 691 = 4411."
+msgstr "For quarters I–III, submit declaration 100 and pay the tax by the 25th of the month after the quarter. The annual tax is finalized through declaration 101 and is paid by June 25 of the following year. The rules are different for advance payments. The minimum turnover tax is recorded 697 = 4417, not 691 = 4411."
 
 msgid "Verificări de acceptanță"
 msgstr "Acceptance checks"
@@ -212,6 +221,9 @@ msgstr "[Corporate income tax: calculation, D101 and the fiscal records register
 msgid "Firma a avut în anul precedent o cifră de afaceri de peste 50 de milioane de euro. Verificați impozitul minim."
 msgstr "The company had a turnover of over 50 million euro in the previous year. Check the minimum tax."
 
+msgid "[Impozitul pe profit: calcul, D101 și registrul de evidență fiscală](../contabilitate/impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md#impozitul-minim-pe-cifra-de-afaceri)"
+msgstr "[Corporate income tax: calculation, D101 and the fiscal records register](../contabilitate/impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md#impozitul-minim-pe-cifra-de-afaceri)"
+
 msgid "Firma a făcut sponsorizări."
 msgstr "The company made sponsorships."
 
@@ -233,8 +245,8 @@ msgstr "Legal basis"
 msgid "Legea 227/2015 (Codul fiscal), art. 17 – cota de 16%."
 msgstr "Law 227/2015 (Fiscal Code), art. 17 – the 16% rate."
 
-msgid "Legea 227/2015 (Codul fiscal), art. 18^1 – impozitul minim pe cifra de afaceri, 0,5% pentru 2026."
-msgstr "Law 227/2015 (Fiscal Code), art. 18^1 – the minimum turnover tax, 0.5% for 2026."
+msgid "Legea 227/2015 (Codul fiscal), art. 18^1 – impozitul minim pe cifra de afaceri, 0,5% pentru 2026, aplicat până la 31.12.2026."
+msgstr "Law 227/2015 (Fiscal Code), art. 18^1 – the minimum turnover tax, 0.5% for 2026, applied until 31.12.2026."
 
 msgid "Legea 227/2015 (Codul fiscal), art. 19 – calculul rezultatului fiscal și registrul de evidență fiscală."
 msgstr "Law 227/2015 (Fiscal Code), art. 19 – the calculation of the tax result and the tax records register."
