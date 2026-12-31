@@ -575,14 +575,16 @@
 <ul class="simple">
 <li><p><strong>Include produsele epuizate</strong> adaugă și produsele fără stoc.</p></li>
 <li><p><strong>Cantitate Fizică</strong> pornește de la stocul disponibil sau de la zero.</p></li>
-<li><p><strong>Blochează locațiile</strong> oprește intrările și ieșirile din locații cât timp numărați.</p></li>
-<li><p><strong>Numărare oarbă</strong> ascunde stocul din Odoo persoanelor care numără și care nu sunt administratori.</p></li>
+<li><p><strong>Blochează locațiile</strong> oprește intrările și ieșirile din locații cât timp numărați. Blocarea cuprinde toate produsele și sublocațiile, chiar dacă ați completat <strong>Produse</strong>.</p></li>
+<li><p><strong>Numărare oarbă</strong> ascunde stocul din Odoo persoanelor care numără și care nu sunt administratori. Cantitățile pornesc de la zero.</p></li>
 </ul>
+<p>Alegeți <strong>Blochează locațiile</strong> și <strong>Numărare oarbă</strong> înainte de pornire. După aceea nu le mai puteți schimba.</p>
 <p><img alt="Document de inventariere în starea Ciornă, pentru Raft C, cu locațiile blocate" src="../_images/inv_09_document_nou.png" /></p>
 </section>
 <section id="porniti-inventarul">
 <span id="2-porniți-inventarul"></span><h2>2. Porniți inventarul<a class="headerlink" href="#porniti-inventarul" title="Link to this heading">¶</a></h2>
 <p><strong>Atenție:</strong> cu <strong>Blochează locațiile</strong>, nimeni nu poate valida livrări, recepții sau transferuri din aceste locații. Anunțați colegii înainte.</p>
+<p>Blocarea nu oprește vânzarea în magazin. Casierul încasează bonul și nu primește niciun mesaj, dar transferul de stoc al bonului rămâne nevalidat. Până îl validați, stocul din Odoo este mai mare decât cel de pe raft. De aceea, numărați după închiderea magazinului.</p>
 <ul class="simple">
 <li><p>Apăsați <strong>Pornire inventar</strong>.</p></li>
 </ul>
@@ -611,8 +613,9 @@
 </section>
 <section id="tratati-liniile-nenumarate">
 <span id="5-tratați-liniile-nenumărate"></span><h2>5. Tratați liniile nenumărate<a class="headerlink" href="#tratati-liniile-nenumarate" title="Link to this heading">¶</a></h2>
+<p>Faceți acest pas înainte de <strong>Terminare numărare</strong>. După aceea, butoanele nu mai apar.</p>
 <ul class="simple">
-<li><p>Apăsați <strong>Inventar nou pentru Not ok</strong>, ca să mutați liniile fără <strong>E Ok</strong> într-un document nou.</p></li>
+<li><p>Apăsați <strong>Inventar nou pentru Not ok</strong>, ca să mutați liniile fără <strong>E Ok</strong> într-un document nou. Dacă primul document blochează locațiile, le blochează și cel nou. Blocarea se ridică după ce le validați pe amândouă.</p></li>
 <li><p>Apăsați <strong>Elimină liniile Not ok</strong>, dacă produsele nu se mai inventariază acum.</p></li>
 </ul>
 </section>
@@ -621,6 +624,7 @@
 <ul class="simple">
 <li><p>La numărarea oarbă, apăsați <strong>Terminare numărare</strong>. Toate liniile au <strong>E Ok</strong>.</p></li>
 </ul>
+<p>Documentul trece în starea <strong>Numărat</strong> și liniile nu se mai pot modifica. Locațiile rămân blocate până la validare.</p>
 <p>Fără numărare oarbă, pasul este opțional. Un administrator de stoc poate redeschide numărarea cu <strong>Reia numărarea</strong>.</p>
 </section>
 <section id="verificati-si-validati">
@@ -665,6 +669,12 @@
 </tr>
 <tr class="row-odd"><td><p>Apare mesajul <strong>Locația … este blocată de inventarul …, care este în desfășurare.</strong></p></td>
 <td><p>Așteptați validarea inventarului sau anulați-l. Apoi validați transferul din nou.</p></td>
+</tr>
+<tr class="row-even"><td><p>Apare mesajul <strong>Locația … este deja blocată de inventarul …</strong> la pornire.</p></td>
+<td><p>Validați sau anulați primul inventar. Altfel, porniți-l pe al doilea fără <strong>Blochează locațiile</strong>.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Ați vândut în magazin cât timp locația era blocată.</p></td>
+<td><p>După validarea inventarului, deschideți <strong>Operații → Transferuri → Livrări</strong> și validați transferurile bonurilor.</p></td>
 </tr>
 <tr class="row-even"><td><p>Vreți să renunțați la inventar.</p></td>
 <td><p>Apăsați <strong>Anulează inventar</strong>. Documentul revine în ciornă și liniile se pierd.</p></td>
