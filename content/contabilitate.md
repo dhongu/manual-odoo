@@ -59,3 +59,16 @@ contabilitate/generare-raport-intrastat
 contabilitate/declaratia-vamala-de-import-dvi-in-odoo
 contabilitate/dvi-comisionar-vamal-si-urmarire
 ```
+
+```{toctree}
+:maxdepth: 1
+:caption: Mijloace fixe, leasing și subvenții
+
+contabilitate/mijloace-fixe
+contabilitate/mijloace-fixe-operatiuni
+contabilitate/leasing-financiar-si-operational
+contabilitate/leasing-operational
+contabilitate/leasing-operatiuni
+contabilitate/subventii-si-fonduri-nerambursabile
+contabilitate/subventii-cereri-de-rambursare
+```
