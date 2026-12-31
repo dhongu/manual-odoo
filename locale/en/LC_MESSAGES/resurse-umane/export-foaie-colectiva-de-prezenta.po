@@ -1,0 +1,229 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Export Foaie Colectivă de prezență"
+msgstr "Export the collective attendance sheet"
+
+msgid "Exportați în Excel zilele lucrate și concediile angajaților pe care îi selectați, pentru o perioadă aleasă."
+msgstr "Export to Excel the worked days and the time off of the employees you select, for a chosen period."
+
+msgid "Odoo are și ecranul **Pontaj**, unde corectați zilele și tipăriți foaia de semnat. Fișierul din acest articol nu arată ora de început și de sfârșit, nici corecțiile. Pentru evidența cerută de lege, folosiți ecranul **Pontaj**. Vedeți [Foaia colectivă de prezență din Pontaj](export-foaie-colectiva-de-prezenta-din-pontaj.md)."
+msgstr "Odoo also has the **Timesheet** screen, where you correct the days and print the sheet for signature. The file in this article does not show the start and end time or the corrections. For the record required by law, use the **Timesheet** screen. See [Collective attendance sheet from the timesheet](export-foaie-colectiva-de-prezenta-din-pontaj.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de dreptul **Ofițer: Gestionează toți angajații** în aplicația **Angajați**."
+msgstr "You need the **Officer: Manage all employees** access right in the **Employees** app."
+
+msgid "Pe fișa fiecărui angajat, în pagina **Stat de plată**, verificați câmpul **Ore pe zi** (2, 4, 6 sau 8 ore)."
+msgstr "On the form of each employee, on the **Payroll** tab, check the **Hours per Day** field (2, 4, 6 or 8 hours)."
+
+msgid "Verificați că cererile de concediu din perioadă sunt aprobate și că sărbătorile legale sunt în Odoo."
+msgstr "Check that the time off requests of the period are approved and that the public holidays are in Odoo."
+
+msgid "![Grupul Programare de pe fișa angajatului, cu câmpurile Ore pe zi și Valoare bon de masă](images/fcp_ore_pe_zi.png)"
+msgstr "![The Schedule group on the employee form, with the Hours per Day and Meal Voucher Value fields](images/fcp_ore_pe_zi.png)"
+
+msgid "Grupul Programare de pe fișa angajatului, cu câmpurile Ore pe zi și Valoare bon de masă"
+msgstr "The Schedule group on the employee form, with the Hours per Day and Meal Voucher Value fields"
+
+msgid "Pentru codul fiecărui concediu în fișier:"
+msgstr "For the code of each type of time off in the file:"
+
+msgid "Deschideți **Concediu → Configurare → Tipuri de Concediu** și deschideți tipul de concediu."
+msgstr "Open **Time Off → Configuration → Time Off Types** and open the time off type."
+
+msgid "Sub **Aprobare**, completați **Cod**, de exemplu CO."
+msgstr "Under **Approval**, fill in **Code**, for example CO."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "Tipurile preinstalate au codul **L**. Modificați-l la fiecare tip pe care îl folosiți."
+msgstr "The preinstalled types have the code **L**. Change it on each type that you use."
+
+msgid "![Câmpul Cod de sub opțiunile de aprobare, completat cu CO](images/fcp_tip_cod.png)"
+msgstr "![The Code field under the approval options, filled in with CO](images/fcp_tip_cod.png)"
+
+msgid "Câmpul Cod de sub opțiunile de aprobare, completat cu CO"
+msgstr "The Code field under the approval options, filled in with CO"
+
+msgid "1. Selectați angajații"
+msgstr "1\\. Select the employees"
+
+msgid "Deschideți aplicația **Angajați** și treceți la vizualizarea listă."
+msgstr "Open the **Employees** app and switch to the list view."
+
+msgid "Bifați angajații sau bifați caseta din antetul listei, pentru toți."
+msgstr "Select the employees, or select the checkbox in the list header for all of them."
+
+msgid "2. Porniți exportul"
+msgstr "2\\. Start the export"
+
+msgid "Apăsați **Acțiuni**."
+msgstr "Click **Actions**."
+
+msgid "Selectați **Exportă zile lucrate**."
+msgstr "Select **Export Working Days**."
+
+msgid "![Lista angajaților selectați, cu meniul Acțiuni deschis la opțiunea Exportă zile lucrate](images/fcp_actiuni.png)"
+msgstr "![The list of selected employees, with the Actions menu open at the Export Working Days option](images/fcp_actiuni.png)"
+
+msgid "Lista angajaților selectați, cu meniul Acțiuni deschis la opțiunea Exportă zile lucrate"
+msgstr "The list of selected employees, with the Actions menu open at the Export Working Days option"
+
+msgid "3. Alegeți perioada"
+msgstr "3\\. Choose the period"
+
+msgid "La **Perioadă**, completați data de început și data de sfârșit."
+msgstr "In **Date**, fill in the start date and the end date."
+
+msgid "Apăsați **Aplică**."
+msgstr "Click **Apply**."
+
+msgid "Puteți alege orice interval. Titlul fișierului arată doar luna datei de început, deci pentru foaia unei luni alegeți prima și ultima zi."
+msgstr "You can choose any interval. The title of the file shows only the month of the start date, so for the sheet of a month choose the first and the last day."
+
+msgid "![Fereastra Exportă zile lucrate, cu perioada 1–31 decembrie](images/fcp_perioada.png)"
+msgstr "![The Export Working Days window, with the period December 1–31](images/fcp_perioada.png)"
+
+msgid "Fereastra Exportă zile lucrate, cu perioada 1–31 decembrie"
+msgstr "The Export Working Days window, with the period December 1–31"
+
+msgid "4. Descărcați și verificați fișierul"
+msgstr "4\\. Download and check the file"
+
+msgid "Apăsați pe numele fișierului, **work_day_report.xlsx**."
+msgstr "Click the file name, **work_day_report.xlsx**."
+
+msgid "Deschideți fișierul și verificați zilele fiecărui angajat."
+msgstr "Open the file and check the days of each employee."
+
+msgid "Apăsați **Închide**."
+msgstr "Click **Exit**."
+
+msgid "![Fereastra Export finalizat, cu legătura către fișierul Excel](images/fcp_export_gata.png)"
+msgstr "![The Export Complete window, with the link to the Excel file](images/fcp_export_gata.png)"
+
+msgid "Fereastra Export finalizat, cu legătura către fișierul Excel"
+msgstr "The Export Complete window, with the link to the Excel file"
+
+msgid "Fișierul are câte un rând pentru fiecare angajat:"
+msgstr "The file has one row for each employee:"
+
+msgid "În celulă"
+msgstr "In the cell"
+
+msgid "Ce înseamnă"
+msgstr "What it means"
+
+msgid "8 (sau 2, 4, 6)"
+msgstr "8 (or 2, 4, 6)"
+
+msgid "zi din program fără concediu sau sărbătoare, cu orele din **Ore pe zi**"
+msgstr "a scheduled day without time off or holiday, with the hours from **Hours per Day**"
+
+msgid "SL"
+msgstr "SL"
+
+msgid "sărbătoare legală într-o zi din program"
+msgstr "a public holiday on a scheduled day"
+
+msgid "CO sau alt cod"
+msgstr "CO or another code"
+
+msgid "concediu aprobat, cu codul tipului de concediu"
+msgstr "approved time off, with the code of the time off type"
+
+msgid "4/CO"
+msgstr "4/CO"
+
+msgid "concediu pe o parte din zi: orele lucrate, apoi codul"
+msgstr "time off for part of the day: the hours worked, then the code"
+
+msgid "celulă goală"
+msgstr "empty cell"
+
+msgid "zi în afara programului, de exemplu weekend"
+msgstr "a day outside the schedule, for example a weekend"
+
+msgid "-"
+msgstr "-"
+
+msgid "zi în afara contractului"
+msgstr "a day outside the contract"
+
+msgid "La capătul rândului găsiți:"
+msgstr "At the end of the row you find:"
+
+msgid "numărul de zile pe fiecare cod;"
+msgstr "the number of days for each code;"
+
+msgid "**Număr total de ore**;"
+msgstr "**Total number of hours**;"
+
+msgid "**Bonuri de masă**: zilele din program fără concediu pe toată ziua. Verificați dreptul la tichete pentru fiecare angajat."
+msgstr "**Meal Vouchers**: the scheduled days without full-day time off. Check the right to meal tickets for each employee."
+
+msgid "![Conținutul fișierului: luna, zilele fiecărui angajat, codurile de concediu, orele și bonurile de masă](images/fcp_fisier.png)"
+msgstr "![The content of the file: the month, the days of each employee, the time off codes, the hours and the meal vouchers](images/fcp_fisier.png)"
+
+msgid "Conținutul fișierului: luna, zilele fiecărui angajat, codurile de concediu, orele și bonurile de masă"
+msgstr "The content of the file: the month, the days of each employee, the time off codes, the hours and the meal vouchers"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Un concediu apare cu **L**"
+msgstr "A time off appears with **L**"
+
+msgid "Tipul de concediu are codul implicit. Modificați **Cod** și repetați exportul."
+msgstr "The time off type has the default code. Change **Code** and repeat the export."
+
+msgid "Un concediu apare cu **ABS**"
+msgstr "A time off appears with **ABS**"
+
+msgid "Tipul de concediu nu are cod. Completați **Cod** și repetați exportul."
+msgstr "The time off type has no code. Fill in **Code** and repeat the export."
+
+msgid "Un concediu nu apare"
+msgstr "A time off does not appear"
+
+msgid "Cererea nu este aprobată. Aprobați cererea și repetați exportul."
+msgstr "The request is not approved. Approve the request and repeat the export."
+
+msgid "Nu vedeți **Exportă zile lucrate**"
+msgstr "You do not see **Export Working Days**"
+
+msgid "Verificați dreptul din aplicația **Angajați** și faptul că sunteți în listă, cu angajați bifați."
+msgstr "Check the access right in the **Employees** app and that you are in the list view, with employees selected."
+
+msgid "„Vă rugăm să vă asigurați că a doua dată este după prima”"
+msgstr "\"Please make sure the second date is after the first\""
+
+msgid "Corectați perioada."
+msgstr "Correct the period."
+
+msgid "Din același meniu **Acțiuni** puteți exporta și fișierul cu bonuri de masă pentru bancă."
+msgstr "From the same **Actions** menu, you can also export the meal voucher file for the bank."
+

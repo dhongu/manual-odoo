@@ -1,0 +1,154 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Gestionare produse: funcții suplimentare"
+msgstr "Product management: additional features"
+
+msgid "Acest articol completează articolul [Gestionare produse](gestionare-produse.md). Fiecare secțiune apare doar dacă firma folosește funcția respectivă."
+msgstr "This article completes the [Product management](gestionare-produse.md) article. Each section applies only if the company uses that feature."
+
+msgid "1. Codificarea automată"
+msgstr "1\\. Automatic coding"
+
+msgid "Administratorul configurează codurile pe categorie."
+msgstr "The administrator configures the codes by category."
+
+msgid "Deschideți **Inventar → Configurare → Produse → Categorii** și deschideți categoria."
+msgstr "Open **Inventory → Configuration → Products → Categories** and open the category."
+
+msgid "În grupul **Produse**, selectați **Secvență cod**."
+msgstr "In the **Products** group, select **Code Sequence**."
+
+msgid "Pentru cod de bare, bifați **Generează cod de bare** și selectați **Sursă cod de bare**."
+msgstr "For a barcode, select **Generate Barcode** and select the **Barcode Source**."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "![Categoria cu secvență de coduri și cod de bare cu prefix intern](images/prod_08_categorie_cod.png)"
+msgstr "![Category with a code sequence and a barcode with internal prefix](images/prod_08_categorie_cod.png)"
+
+msgid "Categoria cu secvență de coduri și cod de bare cu prefix intern"
+msgstr "Category with a code sequence and a barcode with internal prefix"
+
+msgid "Sursa poate fi **Prefix intern** (2 cifre între 20 și 29) sau prefixul de companie GS1 primit de la GS1."
+msgstr "The source can be **Internal prefix** (2 digits between 20 and 29) or the GS1 company prefix received from GS1."
+
+msgid "Odoo generează referința la salvarea produsului. Dacă ați scris referința manual, Odoo o păstrează și nu mai generează codul de bare."
+msgstr "Odoo generates the reference when you save the product. If you typed the reference manually, Odoo keeps it and no longer generates the barcode."
+
+msgid "Pentru un produs existent, deschideți meniul de acțiuni (rotița) și apăsați **Forțează un nou cod intern**. Codul de bare existent nu se schimbă."
+msgstr "For an existing product, open the actions menu (the gear) and click **Force new internal code**. The existing barcode does not change."
+
+msgid "Cu **Găsește duplicat**, din același meniu, listați produsele cu aceeași referință."
+msgstr "With **Find Duplicate**, in the same menu, you list the products with the same reference."
+
+msgid "![Meniul de acțiuni al produsului, cu Găsește duplicat și Forțează un nou cod intern](images/prod_09_actiuni.png)"
+msgstr "![Product actions menu, with Find Duplicate and Force new internal code](images/prod_09_actiuni.png)"
+
+msgid "Meniul de acțiuni al produsului, cu Găsește duplicat și Forțează un nou cod intern"
+msgstr "Product actions menu, with Find Duplicate and Force new internal code"
+
+msgid "Codurile pentru variante, formate din rădăcină și valori de atribute, sunt descrise în articolul [Variante și atribute: reguli și căutare](variante-si-atribute-reguli-si-cautare.md)."
+msgstr "The codes for variants, made of a root and attribute values, are described in the article [Variants and attributes: rules and search](variante-si-atribute-reguli-si-cautare.md)."
+
+msgid "2. Producătorul, dimensiunile și valabilitatea"
+msgstr "2\\. Manufacturer, dimensions and shelf life"
+
+msgid "Producătorul nu este același lucru cu furnizorul: marfa cumpărată de la un angrosist are tot producătorul ei."
+msgstr "The manufacturer is not the same as the vendor: goods bought from a wholesaler still have their own manufacturer."
+
+msgid "Pe fișa partenerului, în **Vânzări & Achiziții**, bifați **Este producător**."
+msgstr "On the partner form, in **Sales & Purchase**, select **Is manufacturer**."
+
+msgid "Pe produs, în **Informații generale**, selectați **Producător**. Lista conține doar partenerii marcați."
+msgstr "On the product, in **General Information**, select the **Manufacturer**. The list contains only the marked partners."
+
+msgid "Completați **Dimensiuni** (text liber) și **Valabilitate**, cu unitatea ei, de exemplu 21 de zile."
+msgstr "Fill in **Dimensions** (free text) and **Shelf Life**, with its unit, for example 21 days."
+
+msgid "Vânzările pe producător se citesc în **Analize facturi**, cu gruparea **Producător**. Raportul folosește producătorul actual al produsului, și pentru facturile vechi."
+msgstr "You read sales by manufacturer in **Invoice Analysis**, grouped by **Manufacturer**. The report uses the current manufacturer of the product, also for old invoices."
+
+msgid "**Valabilitate** este informativă. Ea nu calculează data de expirare a loturilor."
+msgstr "**Shelf Life** is for information. It does not calculate the expiration date of lots."
+
+msgid "3. Liste de produse"
+msgstr "3\\. Product lists"
+
+msgid "O listă de produse este o regulă de selecție, nu o colecție fixă. Alte funcții, de exemplu feed-urile pentru platforme, folosesc lista."
+msgstr "A product list is a selection rule, not a fixed collection. Other features, for example the feeds for platforms, use the list."
+
+msgid "Deschideți **Vânzări → Produse → Listă produse** și apăsați **Nou(ă)**."
+msgstr "Open **Sales → Products → Product List** and click **New**."
+
+msgid "Completați numele. În **Produse**, definiți filtrul."
+msgstr "Fill in the name. In **Products**, define the filter."
+
+msgid "În **Limită**, introduceți numărul maxim de produse folosite (implicit 80)."
+msgstr "In **Limit**, enter the maximum number of products used (default 80)."
+
+msgid "![Listă de produse cu filtrul pe categorie și limita 80](images/prod_10_lista_produse.png)"
+msgstr "![Product list with the category filter and limit 80](images/prod_10_lista_produse.png)"
+
+msgid "Listă de produse cu filtrul pe categorie și limita 80"
+msgstr "Product list with the category filter and limit 80"
+
+msgid "Un produs nou care respectă filtrul intră singur în listă."
+msgstr "A new product that matches the filter enters the list by itself."
+
+msgid "4. Categorii pe companie"
+msgstr "4\\. Categories by company"
+
+msgid "Dacă aveți mai multe firme în aceeași bază, categoriile sunt comune în mod implicit. Administratorul le poate separa."
+msgstr "If you have several companies in the same database, the categories are shared by default. The administrator can separate them."
+
+msgid "Activați modul dezvoltator."
+msgstr "Activate the developer mode."
+
+msgid "Deschideți **Setări → Configurări generale**, blocul **Companii**."
+msgstr "Open **Settings → General Settings**, the **Companies** block."
+
+msgid "Debifați **Trimite categoria de produse tuturor companiilor** și apăsați **Salvează**."
+msgstr "Clear **Share product category to all companies** and click **Save**."
+
+msgid "Pe fiecare categorie, completați **Companie**. Lăsați câmpul gol pentru o categorie comună."
+msgstr "On each category, fill in **Company**. Leave the field empty for a shared category."
+
+msgid "**Atenție:** la instalarea funcției, categoriile existente primesc compania utilizatorului care o instalează. Verificați-le înainte de a debifa opțiunea."
+msgstr "**Warning:** when the feature is installed, the existing categories get the company of the user who installs it. Check them before you clear the option."
+
+msgid "Un produs nou primește compania curentă. Pentru un produs comun, goliți câmpul **Companie**."
+msgstr "A new product gets the current company. For a shared product, empty the **Company** field."
+
+msgid "5. Protecția istoricului de pe produs"
+msgstr "5\\. Protection of the product history"
+
+msgid "Cu această funcție, mesajele și notele de pe produs nu pot fi editate sau șterse de oricine. Le pot modifica doar utilizatorii cu dreptul **Șterge mesajele din Chatter ale produsului**."
+msgstr "With this feature, not everyone can edit or delete the messages and notes on a product. Only users with the **Delete Product Chatter Messages** right can change them."
+
+msgid "Deschideți fișa utilizatorului, pagina **Drepturi de acces**."
+msgstr "Open the user form, **Access Rights** tab."
+
+msgid "La **Produse**, în categoria **Date de bază**, selectați **Șterge mesajele din Chatter ale produsului**."
+msgstr "Under **Products**, in the **Master Data** category, select **Delete Product Chatter Messages**."
+
+msgid "**Atenție:** rubrica **Produse** acceptă o singură opțiune. Dacă utilizatorul avea **Creează**, adăugați-l în grup din **Setări → Utilizatori & Companii → Grupuri** (modul dezvoltator)."
+msgstr "**Warning:** the **Products** section accepts a single option. If the user had **Create**, add the user to the group from **Settings → Users & Companies → Groups** (developer mode)."
+
+msgid "Fără acest drept, Odoo refuză ștergerea cu un mesaj despre permisiune. Ștergerea unui atașament direct din conversație nu este protejată."
+msgstr "Without this right, Odoo refuses the deletion with a message about permission. Deleting an attachment directly from the conversation is not protected."
+

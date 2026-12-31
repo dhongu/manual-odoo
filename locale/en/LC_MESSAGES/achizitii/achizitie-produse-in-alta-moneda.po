@@ -1,0 +1,277 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Achiziție produse în altă monedă"
+msgstr "Purchase of products in another currency"
+
+msgid "Acest articol descrie cumpărarea de produse într-o altă monedă decât leul, de exemplu în EUR. Odoo convertește valorile în lei la cursul din sistem."
+msgstr "This article describes how to buy products in a currency other than the leu, for example EUR. Odoo converts the values to lei at the rate in the system."
+
+msgid "Fluxul folosește aplicațiile **Achiziții**, **Inventar** și **Facturare** (sau **Contabilitate**)."
+msgstr "The flow uses the **Purchase**, **Inventory** and **Invoicing** (or **Accounting**) apps."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Moneda este activă și are cursuri în **Contabilitate → Configurare → Contabilitate → Valute**."
+msgstr "The currency is active and has rates in **Accounting → Configuration → Accounting → Currencies**."
+
+msgid "Odoo folosește cursul din ziua documentului. Dacă lipsește, folosește ultimul curs anterior."
+msgstr "Odoo uses the rate of the document date. If it is missing, Odoo uses the last earlier rate."
+
+msgid "Pentru facturi, recepții și plăți se aplică ultimul curs BNR publicat înainte de ziua documentului."
+msgstr "For bills, receipts and payments, the last BNR rate published before the document date applies."
+
+msgid "Verificați în **Valute** că fiecare curs are data zilei următoare publicării."
+msgstr "Check in **Currencies** that each rate has the date of the day after publication."
+
+msgid "Pe furnizor, în pagina **Vânzări & Achiziții**, puteți completa **Monedă furnizor**. Cererile noi preiau moneda automat."
+msgstr "On the vendor, on the **Sales & Purchase** tab, you can fill in **Supplier Currency**. New requests take the currency automatically."
+
+msgid "Categoria produsului stabilește conturile de stoc."
+msgstr "The product category sets the stock accounts."
+
+msgid "În exemplu, cursul este 5,10 lei la data facturii și 5,12 lei la plată."
+msgstr "In the example, the rate is 5.10 lei on the bill date and 5.12 lei at payment."
+
+msgid "1. Creați cererea de ofertă în EUR"
+msgstr "1\\. Create the request for quotation in EUR"
+
+msgid "Deschideți **Achiziții → Comenzi → Cereri de ofertă** și apăsați **Nou(ă)**."
+msgstr "Open **Purchase → Orders → Requests for Quotation** and click **New**."
+
+msgid "Selectați **Furnizor**. Verificați **Moneda** și modificați-o, dacă este necesar."
+msgstr "Select the **Vendor**. Check the **Currency** and change it if needed."
+
+msgid "Adăugați produsele, apoi completați **Cantitate** și **Preț unitar** în moneda aleasă."
+msgstr "Add the products, then fill in the **Quantity** and **Unit Price** in the selected currency."
+
+msgid "Pentru a trimite cererea la furnizor, apăsați **Trimiteți CdO**."
+msgstr "To send the request to the vendor, click **Send RFQ**."
+
+msgid "Apăsați **Confirmă comanda**."
+msgstr "Click **Confirm Order**."
+
+msgid "Totalul comenzii apare în moneda comenzii. Dedesubt, între paranteze, apare totalul în lei la cursul zilei."
+msgstr "The order total appears in the order currency. Below it, in brackets, the total in lei at the rate of the day appears."
+
+msgid "![Cerere de ofertă în EUR, cu furnizorul, moneda, prețul unitar și butoanele de trimitere și confirmare](images/ac004_01_cerere_de_oferta.png)"
+msgstr "![Request for quotation in EUR, with the vendor, currency, unit price and the send and confirm buttons](images/ac004_01_cerere_de_oferta.png)"
+
+msgid "Cerere de ofertă în EUR, cu furnizorul, moneda, prețul unitar și butoanele de trimitere și confirmare"
+msgstr "Request for quotation in EUR, with the vendor, currency, unit price and the send and confirm buttons"
+
+msgid "2. Primiți produsele"
+msgstr "2\\. Receive the products"
+
+msgid "Pe comanda confirmată, apăsați **Primire** sau butonul inteligent **Recepție**."
+msgstr "On the confirmed order, click **Receive** or the **Receipt** smart button."
+
+msgid "![Comanda de achiziție în EUR confirmată, cu butonul Primire](images/ac004_02_comanda_confirmata.png)"
+msgstr "![Confirmed purchase order in EUR, with the Receive button](images/ac004_02_comanda_confirmata.png)"
+
+msgid "Comanda de achiziție în EUR confirmată, cu butonul Primire"
+msgstr "Confirmed purchase order in EUR, with the Receive button"
+
+msgid "Verificați cantitățile și apăsați **Validează**."
+msgstr "Check the quantities and click **Validate**."
+
+msgid "![Recepția pregătită, cu butonul Validează](images/ac004_03_receptie.png)"
+msgstr "![Ready receipt, with the Validate button](images/ac004_03_receptie.png)"
+
+msgid "Recepția pregătită, cu butonul Validează"
+msgstr "Ready receipt, with the Validate button"
+
+msgid "Fără bifa **Recepție pe aviz**, recepția nu are notă contabilă."
+msgstr "Without the **Reception on Notice** check box, the receipt has no journal entry."
+
+msgid "Dacă marfa sosește înaintea facturii, bifați **Recepție pe aviz**: marfa se înregistrează la cursul recepției. Dacă factura nu sosește până la sfârșitul lunii, anunțați contabilul."
+msgstr "If the goods arrive before the bill, select **Reception on Notice**: the goods are recorded at the receipt rate. If the bill does not arrive by the end of the month, tell the accountant."
+
+msgid "3. Creați și confirmați factura"
+msgstr "3\\. Create and confirm the bill"
+
+msgid "Pe comandă, apăsați **Încarcă factură** și alegeți fișierul primit. Alternativ, folosiți **Creați facturi** din lista comenzilor."
+msgstr "On the order, click **Upload Bill** and select the received file. Alternatively, use **Create Bills** from the order list."
+
+msgid "Completați **Data facturii** și **Referință factură**."
+msgstr "Fill in the **Bill Date** and the **Bill Reference**."
+
+msgid "Verificați **Moneda** și cursul afișat sub monedă."
+msgstr "Check the **Currency** and the rate shown under the currency."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "**Atenție:** Odoo folosește cursul de la **Data facturii**. Pentru marfă, regula contabilă cere cursul BNR de la data recepției."
+msgstr "**Warning:** Odoo uses the rate of the **Bill Date**. For goods, the accounting rule requires the BNR rate of the receipt date."
+
+msgid "Dacă cele două cursuri diferă, anunțați contabilul înainte de confirmare. Nu modificați singur cursul: se schimbă și TVA-ul."
+msgstr "If the two rates differ, tell the accountant before you confirm. Do not change the rate yourself: VAT changes too."
+
+msgid "![Factura furnizorului în EUR, cu data facturii, referința, moneda și butonul Confirmă](images/ac004_04_factura_in_eur.png)"
+msgstr "![Vendor bill in EUR, with the bill date, reference, currency and the Confirm button](images/ac004_04_factura_in_eur.png)"
+
+msgid "Factura furnizorului în EUR, cu data facturii, referința, moneda și butonul Confirmă"
+msgstr "Vendor bill in EUR, with the bill date, reference, currency and the Confirm button"
+
+msgid "4. Verificați poziția fiscală"
+msgstr "4\\. Check the fiscal position"
+
+msgid "Regimul de TVA depinde de:"
+msgstr "The VAT regime depends on:"
+
+msgid "locul din care pleacă marfa;"
+msgstr "the place that the goods leave from;"
+
+msgid "codul de TVA al furnizorului;"
+msgstr "the VAT number of the vendor;"
+
+msgid "înregistrarea firmei dumneavoastră în scopuri de TVA."
+msgstr "the VAT registration of your company."
+
+msgid "Pe factură, deschideți pagina **Alte informații**."
+msgstr "On the bill, open the **Other Info** tab."
+
+msgid "Verificați câmpul **Poziție fiscală**."
+msgstr "Check the **Fiscal Position** field."
+
+msgid "În exemplu, furnizorul nu facturează TVA, iar poziția este **Schema intracomunitară (TVA)**. Firma înregistrează aceeași sumă ca TVA colectată și deductibilă. Cereți contabilului poziția corectă."
+msgstr "In the example, the vendor does not charge VAT and the position is **Intra-Community Scheme (VAT)**. The company records the same amount as output VAT and deductible VAT. Ask the accountant for the correct position."
+
+msgid "![Pagina Alte informații a facturii, cu poziția fiscală](images/ac004_05_pozitie_fiscala.png)"
+msgstr "![Other Info tab of the bill, with the fiscal position](images/ac004_05_pozitie_fiscala.png)"
+
+msgid "Pagina Alte informații a facturii, cu poziția fiscală"
+msgstr "Other Info tab of the bill, with the fiscal position"
+
+msgid "5. Verificați nota contabilă"
+msgstr "5\\. Check the journal entry"
+
+msgid "Deschideți pagina **Elemente jurnal**. Sumele din **Debit** și **Credit** sunt în lei."
+msgstr "Open the **Journal Items** tab. The amounts in **Debit** and **Credit** are in lei."
+
+msgid "În exemplu, factura de 2.000 EUR, la cursul 5,10, generează:"
+msgstr "In the example, the bill of 2,000 EUR, at rate 5.10, generates:"
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "371000 Mărfuri"
+msgstr "371000 Goods for resale"
+
+msgid "10.200 lei"
+msgstr "10,200 lei"
+
+msgid "442600 TVA deductibilă"
+msgstr "442600 Deductible VAT"
+
+msgid "2.142 lei"
+msgstr "2,142 lei"
+
+msgid "442700 TVA colectată"
+msgstr "442700 Output VAT"
+
+msgid "401100 Furnizori"
+msgstr "401100 Suppliers"
+
+msgid "Valoarea mărfii în stoc rămâne 10.200 lei."
+msgstr "The value of the goods in stock stays 10,200 lei."
+
+msgid "![Elementele de jurnal ale facturii în EUR, cu sumele în lei](images/ac004_06_note_contabile.png)"
+msgstr "![Journal items of the bill in EUR, with the amounts in lei](images/ac004_06_note_contabile.png)"
+
+msgid "Elementele de jurnal ale facturii în EUR, cu sumele în lei"
+msgstr "Journal items of the bill in EUR, with the amounts in lei"
+
+msgid "6. Diferențele de curs la plată"
+msgstr "6\\. Exchange differences at payment"
+
+msgid "Când plătiți factura la alt curs, Odoo generează o notă de diferență de curs. Nota apare când reconciliați plata cu factura în extrasul bancar."
+msgstr "When you pay the bill at another rate, Odoo generates an exchange difference entry. The entry appears when you reconcile the payment with the bill in the bank statement."
+
+msgid "Dacă la plată cursul este mai mare decât la factură: **665** debit, **401** credit."
+msgstr "If the rate at payment is higher than at the bill: **665** debit, **401** credit."
+
+msgid "Dacă este mai mic: **401** debit, **765** credit."
+msgstr "If it is lower: **401** debit, **765** credit."
+
+msgid "În exemplu, plata la 5,12 lei dă o pierdere de 40 lei. Factura neplătită la sfârșitul lunii se reevaluează de contabil. El folosește cursul BNR din ultima zi bancară a lunii. În Odoo, acest curs poate avea data primei zile din luna următoare."
+msgstr "In the example, the payment at 5.12 lei gives a loss of 40 lei. The accountant revalues a bill unpaid at month end. The accountant uses the BNR rate of the last banking day of the month. In Odoo, this rate can have the date of the first day of the following month."
+
+msgid "![Nota de diferență de curs, cu pierderea pe contul 665](images/ac004_07_diferenta_de_curs.png)"
+msgstr "![Exchange difference entry, with the loss on account 665](images/ac004_07_diferenta_de_curs.png)"
+
+msgid "Nota de diferență de curs, cu pierderea pe contul 665"
+msgstr "Exchange difference entry, with the loss on account 665"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu puteți selecta moneda."
+msgstr "You cannot select the currency."
+
+msgid "Activați moneda în **Valute**."
+msgstr "Activate the currency in **Currencies**."
+
+msgid "Cursul de pe factură nu se potrivește."
+msgstr "The rate on the bill does not match."
+
+msgid "Verificați **Valute** și cereți contabilului să confirme cursul."
+msgstr "Check **Currencies** and ask the accountant to confirm the rate."
+
+msgid "Cursurile de la recepție și factură diferă, fără bifa de aviz."
+msgstr "The rates at receipt and bill differ, without the delivery notice check box."
+
+msgid "Odoo aduce marfa la cursul facturii. Contabilul stabilește dacă diferența se corectează."
+msgstr "Odoo brings the goods in at the bill rate. The accountant decides whether the difference is corrected."
+
+msgid "Recepție pe aviz, factură în EUR."
+msgstr "Receipt on notice, bill in EUR."
+
+msgid "Diferența de curs merge pe 765 sau 665."
+msgstr "The exchange difference goes to 765 or 665."
+
+msgid "Marfa din UE sosește fără factură."
+msgstr "Goods from the EU arrive without a bill."
+
+msgid "Anunțați contabilul. Dacă factura nu vine până pe 15 ale lunii următoare, el emite autofactură pentru TVA."
+msgstr "Tell the accountant. If the bill does not arrive by the 15th of the following month, the accountant issues a self-invoice for VAT."
+
+msgid "Furnizorul este din afara UE."
+msgstr "The vendor is from outside the EU."
+
+msgid "TVA-ul și taxele vamale se înregistrează după declarația vamală (DVI), la cursul din vamă."
+msgstr "VAT and customs duties are recorded according to the customs declaration (DVI), at the customs rate."
+
+msgid "Dacă furnizorul stabilește prețul în EUR, dar facturează în lei, vedeți [Comandă în EUR, factură în lei](comanda-in-eur-factura-in-lei.md)."
+msgstr "If the vendor sets the price in EUR but invoices in lei, see [Order in EUR, bill in lei](comanda-in-eur-factura-in-lei.md)."
+
+msgid "**Proces:** AC004"
+msgstr "**Process:** AC004"
+

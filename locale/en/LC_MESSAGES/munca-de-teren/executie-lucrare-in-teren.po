@@ -1,0 +1,286 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Execuție lucrare în teren"
+msgstr "Carry out field work"
+
+msgid "Tehnicianul înregistrează pe sarcină timpul, produsele, fișa de lucru și semnătura clientului."
+msgstr "The technician records on the task the time, the products, the worksheet and the signature of the customer."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Sarcina are client, tehnician și dată planificată."
+msgstr "The task has a customer, a technician and a planned date."
+
+msgid "Tehnicianul are depozit implicit (vedeți [Gestionare produse tehnicieni](gestionare-produse-tehnicieni.md))."
+msgstr "The technician has a default warehouse (see [Manage technician products](gestionare-produse-tehnicieni.md))."
+
+msgid "1. Deschideți sarcina"
+msgstr "1\\. Open the task"
+
+msgid "Deschideți **Munca de teren → Sarcinile mele → Sarcini**."
+msgstr "Open **Field Service → My Tasks → Tasks**."
+
+msgid "Apăsați pe sarcină. Implicit vedeți sarcinile dumneavoastră de azi și viitoare."
+msgstr "Click the task. By default you see your tasks of today and the future ones."
+
+msgid "![Lista Sarcinile mele, cu sarcina de astăzi încadrată](images/tex_01_sarcinile_mele.png)"
+msgstr "![My Tasks list, with today's task highlighted](images/tex_01_sarcinile_mele.png)"
+
+msgid "Lista Sarcinile mele, cu sarcina de astăzi încadrată"
+msgstr "My Tasks list, with today's task highlighted"
+
+msgid "2. Porniți cronometrul"
+msgstr "2\\. Start the timer"
+
+msgid "Apăsați **Pornește**, când plecați de la depozit sau când ajungeți la client, după regula firmei."
+msgstr "Click **Start**, when you leave the warehouse or when you arrive at the customer, according to the rule of the company."
+
+msgid "![Sarcina de teren, cu butonul Pornește încadrat](images/tex_02_porneste.png)"
+msgstr "![Field task, with the Start button highlighted](images/tex_02_porneste.png)"
+
+msgid "Sarcina de teren, cu butonul Pornește încadrat"
+msgstr "Field task, with the Start button highlighted"
+
+msgid "3. Adăugați produsele folosite"
+msgstr "3\\. Add the used products"
+
+msgid "Apăsați **Produse** și adăugați materialele (vedeți [Gestionare produse tehnicieni](gestionare-produse-tehnicieni.md))."
+msgstr "Click **Products** and add the materials (see [Manage technician products](gestionare-produse-tehnicieni.md))."
+
+msgid "4. Completați fișa de lucru"
+msgstr "4\\. Fill in the worksheet"
+
+msgid "Apăsați **Foaie de lucru**."
+msgstr "Click **Worksheet**."
+
+msgid "La prima folosire a unui șablon, Odoo poate propune un exemplu. Alegeți **Începe de la zero**, dacă nu îl doriți."
+msgstr "The first time you use a template, Odoo can propose an example. Select **Start Blank** if you do not want it."
+
+msgid "![Sarcina în lucru, cu butonul Foaie de lucru încadrat](images/tex_03_foaie_de_lucru.png)"
+msgstr "![Task in progress, with the Worksheet button highlighted](images/tex_03_foaie_de_lucru.png)"
+
+msgid "Sarcina în lucru, cu butonul Foaie de lucru încadrat"
+msgstr "Task in progress, with the Worksheet button highlighted"
+
+msgid "Completați câmpurile și salvați."
+msgstr "Fill in the fields and save."
+
+msgid "![Fișa de lucru completată, cu câmpul și butonul de salvare încadrate](images/tex_04_fisa_de_lucru.png)"
+msgstr "![Filled-in worksheet, with the field and the save button highlighted](images/tex_04_fisa_de_lucru.png)"
+
+msgid "Fișa de lucru completată, cu câmpul și butonul de salvare încadrate"
+msgstr "Filled-in worksheet, with the field and the save button highlighted"
+
+msgid "5. Opriți cronometrul"
+msgstr "5\\. Stop the timer"
+
+msgid "Apăsați **Oprește**."
+msgstr "Click **Stop**."
+
+msgid "![Sarcina în lucru, cu butonul Oprește încadrat](images/tex_05_opreste.png)"
+msgstr "![Task in progress, with the Stop button highlighted](images/tex_05_opreste.png)"
+
+msgid "Sarcina în lucru, cu butonul Oprește încadrat"
+msgstr "Task in progress, with the Stop button highlighted"
+
+msgid "Verificați **Timp consumat** și corectați-l, dacă este cazul."
+msgstr "Check **Time Spent** and correct it, if needed."
+
+msgid "Descrieți activitatea. Descrierea apare pe raportul clientului."
+msgstr "Describe the activity. The description appears on the customer report."
+
+msgid "Apăsați **Înregistrează timp**."
+msgstr "Click **Log Time**."
+
+msgid "![Fereastra de timp, cu durata, descrierea și butonul Înregistrează timp încadrate](images/tex_06_inregistreaza_timp.png)"
+msgstr "![Time window, with the duration, description and the Log Time button highlighted](images/tex_06_inregistreaza_timp.png)"
+
+msgid "Fereastra de timp, cu durata, descrierea și butonul Înregistrează timp încadrate"
+msgstr "Time window, with the duration, description and the Log Time button highlighted"
+
+msgid "La intervale scurte, Odoo propune minimum 15 minute. Cu mai mulți tehnicieni, fiecare își înregistrează propriul timp."
+msgstr "For short periods, Odoo proposes at least 15 minutes. With several technicians, each one records their own time."
+
+msgid "6. Semnați raportul cu clientul"
+msgstr "6\\. Sign the report with the customer"
+
+msgid "Apăsați **Semnează raportul** pe sarcină. Se deschide raportul clientului."
+msgstr "Click **Sign Report** on the task. The customer report opens."
+
+msgid "![Sarcina, cu butonul Semnează raportul încadrat](images/tex_07_semneaza_raportul.png)"
+msgstr "![The task, with the Sign Report button highlighted](images/tex_07_semneaza_raportul.png)"
+
+msgid "Sarcina, cu butonul Semnează raportul încadrat"
+msgstr "The task, with the Sign Report button highlighted"
+
+msgid "Verificați raportul și apăsați **Semnează raportul**."
+msgstr "Check the report and click **Sign Report**."
+
+msgid "![Raportul clientului, cu butonul Semnează raportul încadrat](images/tex_08_raport_client.png)"
+msgstr "![Customer report, with the Sign Report button highlighted](images/tex_08_raport_client.png)"
+
+msgid "Raportul clientului, cu butonul Semnează raportul încadrat"
+msgstr "Customer report, with the Sign Report button highlighted"
+
+msgid "Verificați numele. Clientul alege **Desenați** sau **Încarcă**, apoi apasă **Semnează raportul**."
+msgstr "Check the name. The customer selects **Draw** or **Upload**, then clicks **Sign Report**."
+
+msgid "![Fereastra de semnătură, cu semnătura și butonul de semnare încadrate](images/tex_09_semnatura.png)"
+msgstr "![Signature window, with the signature and the sign button highlighted](images/tex_09_semnatura.png)"
+
+msgid "Fereastra de semnătură, cu semnătura și butonul de semnare încadrate"
+msgstr "Signature window, with the signature and the sign button highlighted"
+
+msgid "Apăsați **Înapoi la modul de editare**."
+msgstr "Click **Back to edit mode**."
+
+msgid "7. Trimiteți raportul (opțional)"
+msgstr "7\\. Send the report (optional)"
+
+msgid "**Atenție:** **Trimite** expediază e-mailul către client și nu se poate retrage. Verificați adresa."
+msgstr "**Warning:** **Send** sends the email to the customer and cannot be undone. Check the address."
+
+msgid "Apăsați **Trimite raport**."
+msgstr "Click **Send Report**."
+
+msgid "![Sarcina, cu butonul Trimite raport încadrat](images/tex_10_trimite_raport.png)"
+msgstr "![The task, with the Send Report button highlighted](images/tex_10_trimite_raport.png)"
+
+msgid "Sarcina, cu butonul Trimite raport încadrat"
+msgstr "The task, with the Send Report button highlighted"
+
+msgid "Verificați destinatarul, textul și fișierul atașat, apoi apăsați **Trimite**."
+msgstr "Check the recipient, the text and the attached file, then click **Send**."
+
+msgid "![Fereastra de e-mail cu raportul atașat și butonul Trimite încadrat](images/tex_11_email_raport.png)"
+msgstr "![Email window with the attached report and the Send button highlighted](images/tex_11_email_raport.png)"
+
+msgid "Fereastra de e-mail cu raportul atașat și butonul Trimite încadrat"
+msgstr "Email window with the attached report and the Send button highlighted"
+
+msgid "8. Finalizați sarcina"
+msgstr "8\\. Complete the task"
+
+msgid "**Atenție:** **Marchează ca efectuat** validează livrarea produselor și generează nota contabilă. Verificați cantitățile înainte."
+msgstr "**Warning:** **Mark as done** validates the delivery of the products and generates the journal entry. Check the quantities first."
+
+msgid "Apăsați **Marchează ca efectuat**."
+msgstr "Click **Mark as done**."
+
+msgid "![Sarcina, cu butonul Marchează ca efectuat încadrat](images/tex_12_marcheaza_efectuat.png)"
+msgstr "![The task, with the Mark as done button highlighted](images/tex_12_marcheaza_efectuat.png)"
+
+msgid "Sarcina, cu butonul Marchează ca efectuat încadrat"
+msgstr "The task, with the Mark as done button highlighted"
+
+msgid "Orele și produsele apar livrate pe comanda de vânzare."
+msgstr "The hours and the products appear as delivered on the sales order."
+
+msgid "9. Facturați"
+msgstr "9\\. Invoice"
+
+msgid "Factura o creează utilizatorii cu drept de facturare. Deschideți comanda din butonul **Comandă de vânzare** de pe sarcină."
+msgstr "Users with invoicing rights create the invoice. Open the order from the **Sales Order** button on the task."
+
+msgid "Verificați coloana **Livrat**, apoi apăsați **Crează factura**."
+msgstr "Check the **Delivered** column, then click **Create Invoice**."
+
+msgid "![Comanda cu coloana Livrat și butonul Crează factura încadrate](images/tex_13_comanda_facturare.png)"
+msgstr "![Order with the Delivered column and the Create Invoice button highlighted](images/tex_13_comanda_facturare.png)"
+
+msgid "Comanda cu coloana Livrat și butonul Crează factura încadrate"
+msgstr "Order with the Delivered column and the Create Invoice button highlighted"
+
+msgid "Apăsați **Creează ciornă**. Verificați liniile și conturile, apoi apăsați **Confirmă**. **Confirmă** postează factura."
+msgstr "Click **Create Draft**. Check the lines and the accounts, then click **Confirm**. **Confirm** posts the invoice."
+
+msgid "![Factura în ciornă, cu butonul Confirmă încadrat](images/tex_14_factura_ciorna.png)"
+msgstr "![Draft invoice, with the Confirm button highlighted](images/tex_14_factura_ciorna.png)"
+
+msgid "Factura în ciornă, cu butonul Confirmă încadrat"
+msgstr "Draft invoice, with the Confirm button highlighted"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Notă contabilă"
+msgstr "Journal entry"
+
+msgid "Descărcarea produsului"
+msgstr "Issuing the product from stock"
+
+msgid "607 = 371"
+msgstr "607 = 371"
+
+msgid "Factura"
+msgstr "Invoice"
+
+msgid "4111 = 704 (servicii), 4111 = 707 (mărfuri), 4111 = 4427 (TVA)"
+msgstr "4111 = 704 (services), 4111 = 707 (goods), 4111 = 4427 (VAT)"
+
+msgid "La TVA la încasare, factura folosește 4428 în loc de 4427."
+msgstr "With cash basis VAT, the invoice uses 4428 instead of 4427."
+
+msgid "Contul de venit vine din categoria produsului. Verificați pe factură că serviciile folosesc 704, nu 707. Dacă nu, nu confirmați factura. Cereți contabilului să corecteze contul de venituri pe categoria serviciului."
+msgstr "The revenue account comes from the product category. Check on the invoice that the services use 704, not 707. If not, do not confirm the invoice. Ask your accountant to correct the revenue account on the category of the service."
+
+msgid "Recomandat: facturați în aceeași lună cu lucrarea. Termenul legal este ziua 15 a lunii următoare. Dacă factura rămâne pentru luna următoare, anunțați contabilul înainte de închiderea lunii. Venitul și TVA aparțin lunii lucrării."
+msgstr "Recommended: invoice in the same month as the work. The legal deadline is the 15th of the next month. If the invoice is left for the next month, tell your accountant before the month is closed. The revenue and the VAT belong to the month of the work."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați pornit sau oprit cronometrul cu întârziere."
+msgstr "You started or stopped the timer late."
+
+msgid "Corectați timpul la **Timp consumat** sau în pagina **Fișe de pontaj**."
+msgstr "Correct the time in **Time Spent** or on the **Timesheets** tab."
+
+msgid "Sarcina este **Sub garanție?**."
+msgstr "The task is **Under Warranty**."
+
+msgid "Bifați înainte de finalizare. Odoo pune prețul 0. Piesele se scad totuși din stoc și costul lor rămâne cheltuiala firmei (607 = 371). Folosiți opțiunea numai pentru garanția acordată de firma dumneavoastră. Dacă plătește producătorul, întrebați contabilul."
+msgstr "Select it before you complete the task. Odoo sets the price to 0. The parts are still removed from stock and their cost remains an expense of the company (607 = 371). Use the option only for the warranty that your company grants. If the manufacturer pays, ask your accountant."
+
+msgid "Piesa este inclusă în prețul lucrării."
+msgstr "The part is included in the price of the work."
+
+msgid "Lăsați piesa pe sarcină, cu preț 0 pe comandă. Prețul serviciului trebuie să includă piesa. Nu bifați **Sub garanție?**."
+msgstr "Keep the part on the task, with price 0 on the order. The price of the service must include the part. Do not select **Under Warranty**."
+
+msgid "Sarcina nu are comandă de vânzare."
+msgstr "The task has no sales order."
+
+msgid "La finalizare, Odoo creează comanda, dacă există timp sau produse."
+msgstr "At completion, Odoo creates the order, if there is time or products."
+
+msgid "Clientul nu este de față."
+msgstr "The customer is not present."
+
+msgid "Trimiteți raportul cu **Trimite raport**, fără semnătură."
+msgstr "Send the report with **Send Report**, without a signature."
+
+msgid "**Proces:** FS003"
+msgstr "**Process:** FS003"
+

@@ -1,0 +1,307 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Export date contabile către SAGA"
+msgstr "Export of accounting data to SAGA"
+
+msgid "Acest articol descrie exportul lunii din Odoo și importul manual al fișierelor în SAGA. Meniul apare numai dacă funcția de export SAGA este instalată."
+msgstr "This article describes the export of the month from Odoo and the manual import of the files into SAGA (a Romanian accounting program). The menu appears only if the SAGA export function is installed."
+
+msgid "Codurile SAGA și opțiunile de configurare le stabiliți cu consultantul, înainte de primul export. Pașii sunt în articolul [Interfața SAGA: coduri și import de date](interfata-saga-coduri-si-import-de-date.md)."
+msgstr "Set the SAGA codes and the configuration options with the consultant, before the first export. The steps are in the article [The SAGA interface: codes and data import](interfata-saga-coduri-si-import-de-date.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drept de administrator în **Contabilitate**."
+msgstr "You have the administrator right in **Accounting**."
+
+msgid "Facturile lunii sunt **postate**."
+msgstr "The invoices of the month are **posted**."
+
+msgid "Facturile furnizorilor au completată **Referință factură**."
+msgstr "The vendor bills have the **Bill Reference** filled in."
+
+msgid "Extrasele de bancă și casa sunt **reconciliate** cu facturile."
+msgstr "The bank statements and the cash register are **reconciled** with the invoices."
+
+msgid "Partenerii firme au CUI, iar furnizorii au țara completată."
+msgstr "The partners that are companies have a CUI (tax identification number), and the vendors have the country filled in."
+
+msgid "Partenerii au coduri SAGA. Dacă opțiunea **Setează cod SAGA la export** este activă în setări, Odoo le generează pe cele lipsă."
+msgstr "The partners have SAGA codes. If the **Fill code at export** option is active in the settings, Odoo generates the missing codes."
+
+msgid "1. Deschideți exportul"
+msgstr "1\\. Open the export"
+
+msgid "Deschideți **Contabilitate → Contabilitate → SAGA → Export SAGA**."
+msgstr "Open **Accounting → Accounting → Saga → Export Saga**."
+
+msgid "![Meniul Export SAGA](images/sag_01_meniu.png)"
+msgstr "![The Export Saga menu](images/sag_01_meniu.png)"
+
+msgid "Meniul Export SAGA"
+msgstr "The Export Saga menu"
+
+msgid "2. Completați fereastra"
+msgstr "2\\. Fill in the window"
+
+msgid "La **Tip dată**, lăsați **Data documentului**."
+msgstr "In **Date Type**, keep **Document Date**."
+
+msgid "La **Data**, verificați prima și ultima zi a lunii. Fereastra propune luna precedentă."
+msgstr "In **Date**, check the first and the last day of the month. The window proposes the previous month."
+
+msgid "Bifați **Format DBF** și **Format XML**."
+msgstr "Select **Format DBF** and **Format XML**."
+
+msgid "La **Tip export**, selectați **Global-Valoric**."
+msgstr "In **Export Type**, select **Global-Value**."
+
+msgid "La **Jurnale**, nu selectați nimic, ca să exportați toate jurnalele."
+msgstr "In **Journals**, do not select anything, so that you export all the journals."
+
+msgid "Lăsați **Opțiuni** ca luna trecută."
+msgstr "Keep **Options** as in the previous month."
+
+msgid "Apăsați **Export** și așteptați finalizarea."
+msgstr "Click **Export** and wait until it is finished."
+
+msgid "**Atenție:** cu **Ignoră erorile** bifat, exportul continuă peste documentele cu erori. Citiți mesajele după export."
+msgstr "**Warning:** with **Ignore Errors** selected, the export continues past the documents with errors. Read the messages after the export."
+
+msgid "Dacă exportul se oprește la un pas, apăsați **Generează bucățile rămase**."
+msgstr "If the export stops at a step, click **Generate the remaining parts**."
+
+msgid "![Fereastra Export SAGA completată pentru decembrie 2026, cu tipul datei, perioada, formatele, tipul exportului, jurnalele și butonul Export](images/sag_02_fereastra_export.png)"
+msgstr "![The Export Saga window filled in for December 2026, with the date type, the period, the formats, the export type, the journals and the Export button](images/sag_02_fereastra_export.png)"
+
+msgid "Fereastra Export SAGA completată pentru decembrie 2026, cu tipul datei, perioada, formatele, tipul exportului, jurnalele și butonul Export"
+msgstr "The Export Saga window filled in for December 2026, with the date type, the period, the formats, the export type, the journals and the Export button"
+
+msgid "3. Verificați mesajele"
+msgstr "3\\. Check the messages"
+
+msgid "Citiți mesajele. Roșu înseamnă eroare, portocaliu avertisment, albastru informare."
+msgstr "Read the messages. Red means error, orange means warning and blue means information."
+
+msgid "Corectați în Odoo documentele cu erori, de exemplu un partener fără CUI sau fără cod SAGA. Apoi refaceți exportul."
+msgstr "In Odoo, correct the documents with errors, for example a partner without a CUI or without a SAGA code. Then do the export again."
+
+msgid "Când nu mai aveți erori, apăsați numele arhivei **ExportOdoo_….zip** pentru a o descărca. Apoi dezarhivați-o."
+msgstr "When there are no more errors, click the archive name **ExportOdoo_….zip** to download the archive. Then unzip it."
+
+msgid "![Exportul finalizat, cu două erori roșii despre un partener fără CUI și cu numele arhivei](images/sag_03_rezultat.png)"
+msgstr "![The finished export, with two red errors about a partner without a CUI and with the archive name](images/sag_03_rezultat.png)"
+
+msgid "Exportul finalizat, cu două erori roșii despre un partener fără CUI și cu numele arhivei"
+msgstr "The finished export, with two red errors about a partner without a CUI and with the archive name"
+
+msgid "4. Verificați controlul total"
+msgstr "4\\. Check the control total"
+
+msgid "Derulați la **Reconciliere (venituri vs. total exportat)**."
+msgstr "Scroll to **Reconciliation (revenue vs. exported total)**."
+
+msgid "Verificați ca **Diferență** să fie zero sau să o puteți explica. Controlul acoperă numai veniturile."
+msgstr "Check that **Difference** is zero or that you can explain it. The check covers only the revenue."
+
+msgid "**Atenție:** nu apăsați **Trimite în SAGA** pentru importul manual. Butonul trimite fișierele direct către SAGA."
+msgstr "**Warning:** do not click **Send to SAGA** for the manual import. The button sends the files directly to SAGA."
+
+msgid "![Controlul total, cu venituri de 13.540 lei, același total exportat și diferența zero](images/sag_04_control_total.png)"
+msgstr "![The control total, with revenue of 13,540 lei, the same exported total and a difference of zero](images/sag_04_control_total.png)"
+
+msgid "Controlul total, cu venituri de 13.540 lei, același total exportat și diferența zero"
+msgstr "The control total, with revenue of 13,540 lei, the same exported total and a difference of zero"
+
+msgid "5. Importați fișierele în SAGA"
+msgstr "5\\. Import the files into SAGA"
+
+msgid "Importați în această ordine:"
+msgstr "Import in this order:"
+
+msgid "Ordine"
+msgstr "Order"
+
+msgid "Ce importați"
+msgstr "What to import"
+
+msgid "Fișiere"
+msgstr "Files"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "1"
+msgstr "1"
+
+msgid "Furnizori și clienți"
+msgstr "Vendors and customers"
+
+msgid "FUR_…, CLI_…"
+msgstr "FUR_…, CLI_…"
+
+msgid "XML"
+msgstr "XML"
+
+msgid "2"
+msgstr "2"
+
+msgid "Facturi de achiziție"
+msgstr "Vendor bills"
+
+msgid "XML cu IN sau INV în nume"
+msgstr "XML with IN or INV in the name"
+
+msgid "3"
+msgstr "3"
+
+msgid "Facturi de vânzare"
+msgstr "Customer invoices"
+
+msgid "XML cu IE sau IEV în nume"
+msgstr "XML with IE or IEV in the name"
+
+msgid "4"
+msgstr "4"
+
+msgid "Note contabile, fără bancă și casă"
+msgstr "Journal entries, without bank and cash"
+
+msgid "NC_…"
+msgstr "NC_…"
+
+msgid "DBF"
+msgstr "DBF"
+
+msgid "5"
+msgstr "5"
+
+msgid "Încasări și plăți"
+msgstr "Receipts and payments"
+
+msgid "I_…, P_…"
+msgstr "I_…, P_…"
+
+msgid "**Atenție:** nu importați aceleași facturi sau aceiași parteneri și din XML, și din DBF. Nu importați fișierele NC_ ale jurnalelor de bancă și casă: operațiunile lor sunt în I_ și P_."
+msgstr "**Warning:** do not import the same invoices or the same partners from both XML and DBF. Do not import the NC_ files of the bank and cash journals: their operations are in I_ and P_."
+
+msgid "Notele de închidere postate în Odoo pleacă și ele în fișierele NC_."
+msgstr "The closing entries posted in Odoo are also exported in the NC_ files."
+
+msgid "**Atenție:** nu refaceți în SAGA notele care vin din Odoo:"
+msgstr "**Warning:** do not redo in SAGA the entries that come from Odoo:"
+
+msgid "reevaluarea, amortizarea și repartizarea 471/472;"
+msgstr "the revaluation, the depreciation and the 471/472 deferral entries;"
+
+msgid "salariile și închiderea TVA;"
+msgstr "the salaries and the VAT closing;"
+
+msgid "impozitul și închiderea pe 121."
+msgstr "the income tax and the closing to 121."
+
+msgid "După import, comparați balanța din SAGA cu cea din Odoo, inclusiv TVA, 401, 4111 și 512."
+msgstr "After the import, compare the trial balance in SAGA with the one in Odoo, including VAT, 401, 4111 and 512."
+
+msgid "**Atenție:** în anul nou, balanța nu arată soldul inițial al conturilor 28x și 29x. Verificați soldul lor în registrul imobilizărilor."
+msgstr "**Warning:** in the new year, the trial balance does not show the opening balance of accounts 28x and 29x. Check their balance in the asset register."
+
+msgid "Numele fișierelor din arhivă pot diferi puțin, în funcție de jurnale. Numai fișierele cu documente apar în arhivă."
+msgstr "The file names in the archive can be slightly different, depending on the journals. Only the files with documents appear in the archive."
+
+msgid "6. Refaceți sau descărcați din nou un export"
+msgstr "6\\. Redo or download an export again"
+
+msgid "Deschideți **Contabilitate → Contabilitate → SAGA → Exporturi SAGA**."
+msgstr "Open **Accounting → Accounting → Saga → SAGA Exports**."
+
+msgid "Deschideți exportul."
+msgstr "Open the export."
+
+msgid "![Lista exporturilor salvate](images/sag_05_exporturi.png)"
+msgstr "![The list of saved exports](images/sag_05_exporturi.png)"
+
+msgid "Lista exporturilor salvate"
+msgstr "The list of saved exports"
+
+msgid "Apăsați **Descarcă** pentru arhiva veche, sau **Exportă din nou** pentru același interval și aceleași opțiuni."
+msgstr "Click **Download** for the old archive, or **Export again** for the same interval and the same options."
+
+msgid "![Exportul salvat, cu butoanele Descarcă și Exportă din nou](images/sag_06_export_salvat.png)"
+msgstr "![The saved export, with the Download and Export again buttons](images/sag_06_export_salvat.png)"
+
+msgid "Exportul salvat, cu butoanele Descarcă și Exportă din nou"
+msgstr "The saved export, with the Download and Export again buttons"
+
+msgid "**Atenție:** dacă luna este deja în SAGA, importați din noua arhivă numai documentele care lipsesc."
+msgstr "**Warning:** if the month is already in SAGA, import from the new archive only the documents that are missing."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Vreți doar documentele create într-un interval."
+msgstr "You want only the documents created in an interval."
+
+msgid "La **Tip dată**, selectați **Data modificării**. Odoo caută după data creării documentului, deci nu exportă din nou documentele vechi modificate."
+msgstr "In **Date Type**, select **Changing Date**. Odoo searches by the creation date of the document, so it does not export old changed documents again."
+
+msgid "Aveți nevoie de cantități în SAGA."
+msgstr "You need quantities in SAGA."
+
+msgid "La **Tip export**, selectați **Cantitativ-Valoric** și verificați configurarea gestiunilor."
+msgstr "In **Export Type**, select **Quantity-Value** and check the configuration of the warehouses."
+
+msgid "Conexiunea cade în timpul exportului."
+msgstr "The connection is lost during the export."
+
+msgid "Căutați întâi în **Exporturi SAGA**: arhiva poate fi deja salvată."
+msgstr "First look in **SAGA Exports**: the archive can already be saved."
+
+msgid "Diferența de control nu este zero."
+msgstr "The control difference is not zero."
+
+msgid "Verificați dacă ați exclus jurnale, dacă ați inclus documente anulate sau dacă o factură de furnizor este pe un cont de venituri."
+msgstr "Check if you excluded journals, if you included cancelled documents or if a vendor bill is on an income account."
+
+msgid "O factură are și linii cu taxare inversă, și linii cu TVA obișnuit."
+msgstr "An invoice has both lines with reverse charge and lines with normal VAT."
+
+msgid "Implicit, Odoo nu o exportă și afișează o eroare. Introduceți factura manual în SAGA, cu același număr."
+msgstr "By default, Odoo does not export it and shows an error. Enter the invoice manually in SAGA, with the same number."
+
+msgid "Un furnizor străin nu are țara completată."
+msgstr "A foreign vendor does not have the country filled in."
+
+msgid "Factura pleacă drept factură din România. Completați **Țara** pe partener și refaceți exportul, înainte de importul în SAGA."
+msgstr "The bill is exported as a bill from Romania. Fill in the **Country** on the partner and do the export again, before the import into SAGA."
+
+msgid "Firma aplică TVA la încasare."
+msgstr "The company applies cash basis VAT."
+
+msgid "TVA exigibilă o calculează SAGA la import. Comparați cu decontul din Odoo."
+msgstr "SAGA calculates the chargeable VAT at import. Compare it with the VAT return in Odoo."
+
+msgid "**Proces:** CB006"
+msgstr "**Process:** CB006"
+

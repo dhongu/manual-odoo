@@ -1,0 +1,298 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Interfața SAGA: coduri și import de date"
+msgstr "The SAGA interface: codes and data import"
+
+msgid "Acest articol arată cum pregătiți legătura dintre Odoo și SAGA. Stabiliți codurile, apoi aduceți în Odoo partenerii și articolele din SAGA. Funcția apare numai dacă este instalată la dumneavoastră."
+msgstr "This article shows how to prepare the connection between Odoo and SAGA (a Romanian accounting program). Set the codes, then bring the partners and the items from SAGA into Odoo. The function appears only if it is installed for you."
+
+msgid "Transferul se face prin fișiere, nu în timp real. Exportul lunar este în articolul [Export date contabile către SAGA](export-date-contabile-catre-saga.md)."
+msgstr "The transfer is done with files, not in real time. The monthly export is in the article [Export of accounting data to SAGA](export-date-contabile-catre-saga.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drept de administrator în **Contabilitate**."
+msgstr "You have the administrator right in **Accounting**."
+
+msgid "Stabiliți codurile împreună cu contabilul care lucrează în SAGA."
+msgstr "Set the codes together with the accountant who works in SAGA."
+
+msgid "Dacă aveți deja o bază SAGA, importați întâi partenerii și articolele, de la pasul 6. Astfel păstrați codurile originale."
+msgstr "If you already have a SAGA database, first import the partners and the items, from step 6. In this way, you keep the original codes."
+
+msgid "**Atenție:** dacă un partener are coduri diferite în Odoo și în SAGA, exportul poate crea dubluri în SAGA."
+msgstr "**Warning:** if a partner has different codes in Odoo and in SAGA, the export can create duplicates in SAGA."
+
+msgid "1. Alegeți cum se formează codurile"
+msgstr "1\\. Select how the codes are created"
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea **SAGA**."
+msgstr "Open **Accounting → Configuration → Settings**, the **SAGA** section."
+
+msgid "Selectați opțiunile potrivite și apăsați **Salvează**."
+msgstr "Select the appropriate options and click **Save**."
+
+msgid "![Secțiunea SAGA din setări, cu opțiunile pentru coduri și conexiunea la SAGA Web](images/sagi_01_setari.png)"
+msgstr "![The SAGA section in the settings, with the options for codes and the connection to SAGA Web](images/sagi_01_setari.png)"
+
+msgid "Secțiunea SAGA din setări, cu opțiunile pentru coduri și conexiunea la SAGA Web"
+msgstr "The SAGA section in the settings, with the options for codes and the connection to SAGA Web"
+
+msgid "Opțiune"
+msgstr "Option"
+
+msgid "Efect"
+msgstr "Effect"
+
+msgid "**Folosește codul TVA drept cod**"
+msgstr "**Use VAT as code**"
+
+msgid "Codul SAGA al partenerului este codul lui fiscal."
+msgstr "The SAGA code of the partner is its tax identification number."
+
+msgid "**Folosește lungimea coloanei pentru codul furnizorului/clientului**"
+msgstr "**Use column length for supplier/customer code**"
+
+msgid "Stabilește lungimea maximă a codului în fișier."
+msgstr "Sets the maximum length of the code in the file."
+
+msgid "**Setează cod SAGA la export**"
+msgstr "**Fill code at export**"
+
+msgid "Partenerii fără cod primesc unul la export."
+msgstr "Partners without a code get one at export."
+
+msgid "**Aceeași secvență de cod**"
+msgstr "**Same Code Sequence**"
+
+msgid "Clienții și furnizorii folosesc aceeași numerotare."
+msgstr "Customers and vendors use the same numbering."
+
+msgid "2. Verificați codurile partenerilor"
+msgstr "2\\. Check the partner codes"
+
+msgid "Deschideți partenerul din **Contacte**, pagina **Vânzări & Achiziții**."
+msgstr "Open the partner from **Contacts**, the **Sales & Purchase** tab."
+
+msgid "Completați **Cod client SAGA** și **Cod furnizor SAGA**, identice cu cele din SAGA."
+msgstr "Fill in **Code Customer SAGA** and **Code Supplier SAGA**, identical to those in SAGA."
+
+msgid "![Partener cu Cod client SAGA și Cod furnizor SAGA completate](images/sagi_02_partener.png)"
+msgstr "![A partner with Code Customer SAGA and Code Supplier SAGA filled in](images/sagi_02_partener.png)"
+
+msgid "Partener cu Cod client SAGA și Cod furnizor SAGA completate"
+msgstr "A partner with Code Customer SAGA and Code Supplier SAGA filled in"
+
+msgid "Codurile sunt separate pentru fiecare companie."
+msgstr "The codes are separate for each company."
+
+msgid "3. Completați codul pe categoriile de produse"
+msgstr "3\\. Fill in the code on the product categories"
+
+msgid "Deschideți **Inventar → Configurare → Categorii de produse** și alegeți categoria."
+msgstr "Open **Inventory → Configuration → Product Categories** and select the category."
+
+msgid "În **Cod standard SAGA**, selectați tipul, de exemplu **Mărfuri - 371**."
+msgstr "In **Saga Standard Code**, select the type, for example **Marfuri - 371** (goods for resale)."
+
+msgid "Verificați **Cod SAGA**, pe care Odoo îl completează singur."
+msgstr "Check **Code SAGA**, which Odoo fills in automatically."
+
+msgid "![Categorie de produs cu tipul Mărfuri - 371 și codul SAGA 01](images/sagi_03_categorie.png)"
+msgstr "![A product category with the type Marfuri - 371 and the SAGA code 01](images/sagi_03_categorie.png)"
+
+msgid "Categorie de produs cu tipul Mărfuri - 371 și codul SAGA 01"
+msgstr "A product category with the type Marfuri - 371 and the SAGA code 01"
+
+msgid "4. Completați codul de deducere pe taxe"
+msgstr "4\\. Fill in the deduction code on taxes"
+
+msgid "Deschideți **Contabilitate → Configurare → Taxe** și alegeți taxa de achiziție."
+msgstr "Open **Accounting → Configuration → Taxes** and select the purchase tax."
+
+#, python-format
+msgid "În **Cod SAGA deducere**, introduceți **N50** pentru TVA deductibilă 50% sau **I** pentru TVA nedeductibilă."
+msgstr "In **Code SAGA Deducere**, enter **N50** for 50% deductible VAT or **I** for non-deductible VAT."
+
+#, python-format
+msgid "![Taxa de 21% cu deducere 50%, cu codul N50](images/sagi_04_taxa.png)"
+msgstr "![The 21% tax with 50% deduction, with the code N50](images/sagi_04_taxa.png)"
+
+#, python-format
+msgid "Taxa de 21% cu deducere 50%, cu codul N50"
+msgstr "The 21% tax with 50% deduction, with the code N50"
+
+msgid "**Atenție:** codul este numai o etichetă pentru SAGA și nu schimbă calculul din Odoo. Contabilul verifică dacă și taxa din Odoo împarte suma la fel."
+msgstr "**Warning:** the code is only a label for SAGA and does not change the calculation in Odoo. The accountant checks that the tax in Odoo also splits the amount in the same way."
+
+msgid "5. Completați codul pe pozițiile fiscale"
+msgstr "5\\. Fill in the code on the fiscal positions"
+
+msgid "Deschideți **Contabilitate → Configurare → Poziții fiscale** și alegeți poziția."
+msgstr "Open **Accounting → Configuration → Fiscal Positions** and select the position."
+
+msgid "Completați **Cod SAGA** după tabel."
+msgstr "Fill in **Code SAGA** according to the table."
+
+msgid "![Poziția fiscală pentru taxare inversă, cu codul T](images/sagi_05_pozitie_fiscala.png)"
+msgstr "![The fiscal position for reverse charge, with the code T](images/sagi_05_pozitie_fiscala.png)"
+
+msgid "Poziția fiscală pentru taxare inversă, cu codul T"
+msgstr "The fiscal position for reverse charge, with the code T"
+
+msgid "Cod"
+msgstr "Code"
+
+msgid "Când îl folosiți"
+msgstr "When to use it"
+
+msgid "**T**"
+msgstr "**T**"
+
+msgid "taxare inversă"
+msgstr "reverse charge"
+
+msgid "**A**"
+msgstr "**A**"
+
+msgid "aviz"
+msgstr "delivery notice"
+
+msgid "**X**"
+msgstr "**X**"
+
+msgid "vânzări în regimul special OSS către persoane fizice din alte state UE"
+msgstr "sales under the special OSS scheme to natural persons in other EU states"
+
+msgid "Selectați **TVA la încasare** numai pe poziția fiscală pentru TVA la încasare, niciodată pe cele de taxare inversă sau OSS."
+msgstr "Select **VAT on Payment** only on the fiscal position for cash basis VAT, never on the positions for reverse charge or OSS."
+
+msgid "6. Importați datele din SAGA"
+msgstr "6\\. Import the data from SAGA"
+
+msgid "În SAGA, exportați în format DBF clienții, furnizorii și articolele."
+msgstr "In SAGA, export the customers, the vendors and the items in DBF format."
+
+msgid "În Odoo, deschideți **Contabilitate → Contabilitate → SAGA → Import SAGA**."
+msgstr "In Odoo, open **Accounting → Accounting → Saga → Import Saga**."
+
+msgid "La **Fișier**, încărcați fișierul."
+msgstr "In **File**, upload the file."
+
+msgid "Verificați **Tip fișier**. Pentru articole și pentru fișierele redenumite, selectați-l manual."
+msgstr "Check **File Type**. For items and for renamed files, select it manually."
+
+msgid "Verificați opțiunile din tabelul următor și apăsați **Aplică**."
+msgstr "Check the options in the following table and click **Apply**."
+
+msgid "![Fereastra Import SAGA, cu fișierul de clienți, tipul fișierului și opțiunile](images/sagi_06_import.png)"
+msgstr "![The Import Saga window, with the customer file, the file type and the options](images/sagi_06_import.png)"
+
+msgid "Fereastra Import SAGA, cu fișierul de clienți, tipul fișierului și opțiunile"
+msgstr "The Import Saga window, with the customer file, the file type and the options"
+
+msgid "**Ignoră erorile**"
+msgstr "**Ignore Errors**"
+
+msgid "Importul continuă peste rândurile cu probleme și le arată la final."
+msgstr "The import continues past the rows with problems and shows them at the end."
+
+msgid "**Sări peste partenerii existenți**"
+msgstr "**Sari peste partenerii existenți** (skip the existing partners)"
+
+msgid "Partenerii importați anterior rămân neschimbați."
+msgstr "The partners imported before stay unchanged."
+
+msgid "**Resetează codul partenerului**"
+msgstr "**Reset Partner Code**"
+
+msgid "Schimbă codurile existente. Folosiți opțiunea numai împreună cu echipa de implementare."
+msgstr "Changes the existing codes. Use the option only together with the implementation team."
+
+msgid "**Import cu întârziere**"
+msgstr "**Import With Delay**"
+
+msgid "Rulează importul în fundal, dacă firma folosește această funcție."
+msgstr "Runs the import in the background, if the company uses this function."
+
+msgid "**Atenție:** Odoo recunoaște un partener existent după codul SAGA sau după codul fiscal. Fără niciunul, Odoo creează un partener nou, chiar dacă numele este identic."
+msgstr "**Warning:** Odoo recognizes an existing partner by the SAGA code or by the tax identification number. Without either of them, Odoo creates a new partner, even if the name is identical."
+
+msgid "Importați întâi partenerii, apoi facturile și notele contabile. Pentru acestea verificați și jurnalele din fereastră."
+msgstr "Import the partners first, then the invoices and the journal entries. For these, also check the journals in the window."
+
+msgid "7. Verificați rezultatul"
+msgstr "7\\. Check the result"
+
+msgid "Citiți mesajele din ecranul **Import finalizat**. Roșu înseamnă eroare, portocaliu avertisment, albastru informare."
+msgstr "Read the messages on the **Import Complete** screen. Red means error, orange means warning and blue means information."
+
+msgid "Comparați numărul de înregistrări cu cel din SAGA."
+msgstr "Compare the number of records with the number in SAGA."
+
+msgid "Deschideți câțiva parteneri și verificați codurile SAGA."
+msgstr "Open some partners and check the SAGA codes."
+
+msgid "![Ecranul Import finalizat, cu trei înregistrări importate](images/sagi_07_import_finalizat.png)"
+msgstr "![The Import Complete screen, with three imported records](images/sagi_07_import_finalizat.png)"
+
+msgid "Ecranul Import finalizat, cu trei înregistrări importate"
+msgstr "The Import Complete screen, with three imported records"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Aceeași firmă are mai multe coduri în SAGA."
+msgstr "The same company has several codes in SAGA."
+
+msgid "Odoo păstrează un singur partener, cu primul cod. Comparați soldurile după codul fiscal și unificați codurile în SAGA."
+msgstr "Odoo keeps a single partner, with the first code. Compare the balances by the tax identification number and merge the codes in SAGA."
+
+msgid "Au apărut parteneri dubli după import."
+msgstr "Duplicate partners appeared after the import."
+
+msgid "Opriți importul. Completați codul fiscal în SAGA și în Odoo, apoi unificați partenerii împreună cu echipa de implementare."
+msgstr "Stop the import. Fill in the tax identification number in SAGA and in Odoo, then merge the partners together with the implementation team."
+
+msgid "Meniul **SAGA** nu apare."
+msgstr "The **Saga** menu does not appear."
+
+msgid "Cereți dreptul de administrator în **Contabilitate**."
+msgstr "Ask for the administrator right in **Accounting**."
+
+msgid "Vreți exportul cu cantități sau comparația de stoc."
+msgstr "You want the export with quantities or the stock comparison."
+
+msgid "Completați **Cod SAGA**, de 4 caractere, pe fiecare locație internă. Folosiți un cod pentru o singură locație."
+msgstr "Fill in **Code SAGA**, with 4 characters, on each internal location. Use one code for only one location."
+
+msgid "Vreți să comparați stocul cu SAGA Web."
+msgstr "You want to compare the stock with SAGA Web."
+
+msgid "Cereți echipei de implementare conexiunea **API SAGA Web**. Apoi folosiți meniul **Comparație stoc**, din grupul **SAGA**."
+msgstr "Ask the implementation team for the **SAGA Web API** connection. Then use the **Stock comparison** menu, in the **Saga** group."
+
+msgid "**Proces:** CB006"
+msgstr "**Process:** CB006"
+

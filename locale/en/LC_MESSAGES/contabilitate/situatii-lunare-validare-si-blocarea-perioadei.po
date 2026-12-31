@@ -1,0 +1,214 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Situații lunare, validare și blocarea perioadei"
+msgstr "Monthly reports, validation and locking the period"
+
+msgid "Acest articol continuă [Închiderea de lună – checklist de închidere a perioadei](inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)."
+msgstr "This article continues [Month-end closing – period closing checklist](inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Toate verificările lunii sunt **Revizuit**."
+msgstr "All the checks of the month are **Reviewed**."
+
+msgid "1. Generați situațiile lunare"
+msgstr "1\\. Generate the monthly reports"
+
+msgid "În **Închidere Perioadă (RO)**, treceți cu mouse-ul peste cardul lunii și apăsați **⋮**."
+msgstr "In **Period Closing (RO)**, move the mouse over the card of the month and click **⋮**."
+
+msgid "Alegeți **Situații lunare**."
+msgstr "Select **Monthly reports**."
+
+msgid "![Meniul cardului, cu opțiunea Situații lunare](images/inl_06_meniu_card.png)"
+msgstr "![The card menu, with the Monthly reports option](images/inl_06_meniu_card.png)"
+
+msgid "Meniul cardului, cu opțiunea Situații lunare"
+msgstr "The card menu, with the Monthly reports option"
+
+msgid "Verificați perioada, apoi selectați formatul și rapoartele."
+msgstr "Check the period, then select the format and the reports."
+
+msgid "Apăsați **Generează**."
+msgstr "Click **Generate**."
+
+msgid "![Fereastra Situații lunare, cu perioada, formatul și rapoartele](images/inl_07_situatii_lunare.png)"
+msgstr "![The Monthly reports window, with the period, the format and the reports](images/inl_07_situatii_lunare.png)"
+
+msgid "Fereastra Situații lunare, cu perioada, formatul și rapoartele"
+msgstr "The Monthly reports window, with the period, the format and the reports"
+
+msgid "Odoo descarcă o arhivă și o atașează la checklist. Rapoartele depind de funcțiile instalate. O nouă generare înlocuiește arhiva."
+msgstr "Odoo downloads an archive and attaches it to the checklist. The reports depend on the installed functions. A new generation replaces the archive."
+
+msgid "Puteți alege rapoartele implicite în **Setări**, secțiunea **Situații lunare (RO)**."
+msgstr "You can select the default reports in **Settings**, the **Monthly Reports (RO)** section."
+
+msgid "2. Validați checklist-ul"
+msgstr "2\\. Validate the checklist"
+
+msgid "**Atenție:** pentru decembrie, butonul **Validează** blochează exercițiul. **Resetare** redeschide checklist-ul, dar nu retrage data de blocare."
+msgstr "**Warning:** for December, the **Validate** button locks the fiscal year. **Reset** reopens the checklist, but does not remove the lock date."
+
+msgid "Înainte de pas, postați toate notele din 31.12, în această ordine:"
+msgstr "Before this step, post all the entries dated 12/31, in this order:"
+
+msgid "regularizările, inclusiv reevaluarea, amortizarea și salariile;"
+msgstr "the adjustments, including the revaluation, the depreciation and the salaries;"
+
+msgid "închiderea TVA;"
+msgstr "the VAT closing;"
+
+msgid "rezerva legală (129 = 1061), dacă se constituie;"
+msgstr "the legal reserve (129 = 1061), if it is set up;"
+
+msgid "impozitul pe profit;"
+msgstr "the corporate income tax;"
+
+msgid "închiderea pe 121."
+msgstr "the closing to 121."
+
+msgid "Validați decembrie numai când exercițiul este complet. O notă rămasă **Ciornă** nu mai intră în decembrie."
+msgstr "Validate December only when the fiscal year is complete. An entry that is still **Draft** can no longer be included in December."
+
+msgid "Deschideți fișa lunii."
+msgstr "Open the form of the month."
+
+msgid "Verificați că toate rezultatele sunt **Revizuit**."
+msgstr "Check that all the results are **Reviewed**."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "![Fișa lunii decembrie, cu verificările revizuite și butonul Validează](images/inl_08_buton_valideaza.png)"
+msgstr "![The form of December, with the reviewed checks and the Validate button](images/inl_08_buton_valideaza.png)"
+
+msgid "Fișa lunii decembrie, cu verificările revizuite și butonul Validează"
+msgstr "The form of December, with the reviewed checks and the Validate button"
+
+msgid "Checklist-ul devine **Finalizat**. Nu se trimite nimic la ANAF, chiar dacă etapa a doua se numește **Trimite**."
+msgstr "The checklist becomes **Done**. Nothing is sent to ANAF, even if the second stage is called **Submit**."
+
+msgid "**Atenție:** nu folosiți **Marchează ca finalizat** sau starea **Finalizat** de pe card. Ele nu creează procesul-verbal și nu blochează exercițiul."
+msgstr "**Warning:** do not use **Mark as Completed** or the **Done** state on the card. They do not create the report and do not lock the fiscal year."
+
+msgid "![Checklist finalizat, cu etapele verzi, procesul-verbal atașat și mesajul de blocare](images/inl_09_validata.png)"
+msgstr "![The completed checklist, with the green stages, the attached report and the lock message](images/inl_09_validata.png)"
+
+msgid "Checklist finalizat, cu etapele verzi, procesul-verbal atașat și mesajul de blocare"
+msgstr "The completed checklist, with the green stages, the attached report and the lock message"
+
+msgid "Odoo atașează procesul-verbal cu toate verificările. Tipăriți-l și semnați-l."
+msgstr "Odoo attaches the report with all the checks. Print it and sign it."
+
+msgid "3. Verificați sau completați blocarea"
+msgstr "3\\. Check or complete the lock"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Închidere → Blochează datele…**."
+msgstr "Open **Accounting → Accounting → Closing → Lock Dates…**."
+
+msgid "Dacă apare un avertisment despre ciorne, deschideți lista lor și rezolvați-le."
+msgstr "If a warning about drafts appears, open their list and solve them."
+
+msgid "Verificați **Blochează tot** și apăsați **Salvează**, dacă ați schimbat date."
+msgstr "Check **Lock Everything** and click **Save**, if you changed dates."
+
+msgid "![Fereastra de blocare, cu Blochează declarația fiscală, Blochează tot și butonul Salvează](images/inl_10_blocare_date.png)"
+msgstr "![The lock window, with Lock Tax Return, Lock Everything and the Save button](images/inl_10_blocare_date.png)"
+
+msgid "Fereastra de blocare, cu Blochează declarația fiscală, Blochează tot și butonul Salvează"
+msgstr "The lock window, with Lock Tax Return, Lock Everything and the Save button"
+
+msgid "Câmp"
+msgstr "Field"
+
+msgid "Ce blochează"
+msgstr "What it locks"
+
+msgid "**Blochează vânzările**"
+msgstr "**Lock Sales**"
+
+msgid "Facturile de vânzare."
+msgstr "Customer invoices."
+
+msgid "**Blochează achizițiile**"
+msgstr "**Lock Purchases**"
+
+msgid "Facturile de furnizor."
+msgstr "Vendor bills."
+
+msgid "**Blochează declarația fiscală**"
+msgstr "**Lock Tax Return**"
+
+msgid "Înregistrările cu TVA. Se completează din D300."
+msgstr "The entries with VAT. It is filled in from D300."
+
+msgid "**Blochează tot**"
+msgstr "**Lock Everything**"
+
+msgid "Toate înregistrările. Se pot permite excepții."
+msgstr "All the entries. Exceptions can be allowed."
+
+msgid "**Blocare dură**"
+msgstr "**Hard Lock**"
+
+msgid "Toate înregistrările, pentru toți utilizatorii."
+msgstr "All the entries, for all the users."
+
+msgid "**Atenție:** **Blocare dură** este ireversibilă. Nu o folosiți la închiderea lunară."
+msgstr "**Warning:** **Hard Lock** is irreversible. Do not use it for the month-end closing."
+
+msgid "**Atenție:** o notă nouă cu dată din perioada blocată este mutată la prima zi deschisă, fără avertisment. Verificați **Dată contabilă** după postare."
+msgstr "**Warning:** a new entry with a date in the locked period is moved to the first open day, without a warning. Check the **Accounting Date** after posting."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ianuarie–noiembrie."
+msgstr "January–November."
+
+msgid "Validarea nu blochează perioada. După depunerea declarațiilor, blocați luna din **Blochează datele…**. O perioadă închisă nu trebuie să mai permită modificări."
+msgstr "The validation does not lock the period. After you submit the declarations, lock the month from **Lock Dates…**. A closed period must no longer allow changes."
+
+msgid "Un jurnal trebuie blocat separat."
+msgstr "A journal must be locked separately."
+
+msgid "Completați data de blocare pe jurnal."
+msgstr "Fill in the lock date on the journal."
+
+msgid "Butonul de validare lipsește."
+msgstr "The validation button is missing."
+
+msgid "Au rămas verificări **Anomalie** sau **De revizuit**."
+msgstr "There are still **Anomaly** or **To Review** checks."
+
+msgid "Trebuie corectată o lună închisă."
+msgstr "A closed month must be corrected."
+
+msgid "De regulă, corecția se înregistrează la data constatării, în luna deschisă. Pentru erori din anul precedent, folosiți de regulă contul 1174. Excepția de la blocare o decide contabilul-șef."
+msgstr "Usually, the correction is recorded on the date of the finding, in the open month. For errors from the previous year, usually use account 1174. The chief accountant decides on the exception to the lock."
+
+msgid "**Proces:** CB013"
+msgstr "**Process:** CB013"
+

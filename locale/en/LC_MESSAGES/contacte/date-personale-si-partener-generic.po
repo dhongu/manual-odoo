@@ -1,0 +1,175 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Datele personale și partenerul generic"
+msgstr "Personal data and the generic partner"
+
+msgid "Două module opționale ajută la lucrul cu persoane fizice și cu clienți neidentificați."
+msgstr "Two optional modules help you work with individuals and with unidentified customers."
+
+msgid "Date personale"
+msgstr "Personal data"
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de modulul cu datele personale ale contactelor."
+msgstr "You need the module with the personal data of contacts."
+
+msgid "CNP-ul și datele din cartea de identitate sunt date personale. Le vede oricine vede contactul."
+msgstr "The CNP (Romanian personal identification number) and the identity card data are personal data. Anyone who sees the contact sees them."
+
+msgid "1. Completați datele"
+msgstr "1\\. Fill in the data"
+
+msgid "Deschideți contactul și apoi pagina **Date personale**."
+msgstr "Open the contact and then the **Personal Data** tab."
+
+msgid "La **CI**, completați seria și numărul. La **CI Eliberat**, emitentul și data."
+msgstr "In **Card ID Number**, enter the series and number. In **Card ID Issued**, enter the issuer and the date."
+
+msgid "Completați **CNP**."
+msgstr "Fill in **CNP**."
+
+msgid "Odoo completează **Dată naștere** și **Gen** din CNP."
+msgstr "Odoo fills in **Birthdate** and **Gender** from the CNP."
+
+msgid "![Pagina Date personale, cu grupele Carte de identitate și Alte informații](images/con6_personale.png)"
+msgstr "![The Personal Data tab, with the Identity Card and Other Information groups](images/con6_personale.png)"
+
+msgid "Pagina Date personale, cu grupele Carte de identitate și Alte informații"
+msgstr "The Personal Data tab, with the Identity Card and Other Information groups"
+
+msgid "Pagina lipsește la firme și la adresele de livrare sau de facturare."
+msgstr "The tab is missing for companies and for delivery or invoice addresses."
+
+msgid "Câmpul **Mijloc de transport**, de exemplu numărul mașinii delegatului, este în pagina **Vânzări & Achiziții**."
+msgstr "The **Mean Transport** field, for example the car number of the delegate, is on the **Sales & Purchase** tab."
+
+msgid "Dacă CNP-ul este greșit, Odoo nu salvează contactul și afișează **CNP invalid**."
+msgstr "If the CNP is wrong, Odoo does not save the contact and shows **CNP invalid**."
+
+msgid "**Atenție:** treceți CNP-ul în câmpul de CNP, nu în **TVA**."
+msgstr "**Warning:** enter the CNP in the CNP field, not in **VAT**."
+
+msgid "CNP-ul și e-Factura"
+msgstr "The CNP and e-Factura"
+
+msgid "Dacă baza are modulul de e-Factura pentru persoane fizice, formularul are sus și câmpul **CNP (Persoană Fizică RO)**. Factura electronică preia CNP-ul din acest câmp, nu din pagina **Date personale**."
+msgstr "If the database has the e-Factura module for individuals, the form also has the **CNP (Romanian Individual)** field at the top. The electronic invoice takes the CNP from this field, not from the **Personal Data** tab."
+
+msgid "Cele două câmpuri nu se copiază unul în altul. Pentru e-Factura, completați câmpul de sus, nu pagina **Date personale**."
+msgstr "The two fields are not copied into each other. For e-Factura (Romanian e-invoicing), fill in the field at the top, not the **Personal Data** tab."
+
+msgid "CNP-ul este o dată personală. Cereți-l numai dacă clientul îl vrea pe factură sau contabilul confirmă că este necesar. Nu inventați un CNP."
+msgstr "The CNP is personal data. Ask for it only if the customer wants it on the invoice or the accountant confirms that it is necessary. Do not invent a CNP."
+
+msgid "Partenerul generic"
+msgstr "Generic partner"
+
+msgid "Partenerul generic este un singur contact pentru clienții neidentificați, de exemplu la vânzările din magazin. O factură de client nu se poate confirma cu el drept client sau drept adresă de livrare."
+msgstr "The generic partner is a single contact for unidentified customers, for example for sales in a shop. You cannot confirm a customer invoice with it as the customer or as the delivery address."
+
+msgid "Partenerul generic nu înlocuiește bonul fiscal. Dacă un client cere factură, folosiți datele lui reale. Pentru o vânzare fără bon fiscal, de exemplu plătită prin transfer bancar, emiteți factură cu datele reale ale clientului."
+msgstr "The generic partner does not replace the fiscal receipt. If a customer asks for an invoice, use the real data of the customer. For a sale without a fiscal receipt, for example one paid by bank transfer, issue an invoice with the real data of the customer."
+
+msgid "Aveți nevoie de modulul partenerului generic."
+msgstr "You need the generic partner module."
+
+msgid "Alegerea partenerului o face un administrator al facturării."
+msgstr "An invoicing administrator chooses the partner."
+
+msgid "1. Alegeți partenerul generic"
+msgstr "1\\. Choose the generic partner"
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, la setarea **Partener generic**."
+msgstr "Open **Accounting → Configuration → Settings**, at the **Generic Partner** setting."
+
+msgid "Selectați contactul."
+msgstr "Select the contact."
+
+msgid "Dacă doriți, bifați **Protejează partenerul generic**. Apăsați **Salvează**."
+msgstr "If you want, select **Protect Generic Partner**. Click **Save**."
+
+msgid "![Setarea Partener generic, cu partenerul selectat și protecția bifată](images/con7_setari.png)"
+msgstr "![The Generic Partner setting, with the partner selected and the protection enabled](images/con7_setari.png)"
+
+msgid "Setarea Partener generic, cu partenerul selectat și protecția bifată"
+msgstr "The Generic Partner setting, with the partner selected and the protection enabled"
+
+msgid "Cu protecția bifată, contactul poate fi modificat, arhivat sau șters doar de administratori și de cine are dreptul **Partener generic: Editor**."
+msgstr "With the protection enabled, only administrators and users with the **Generic Partner: Editor** access right can edit, archive, or delete the contact."
+
+msgid "2. Înlocuiți clientul înainte de confirmare"
+msgstr "2\\. Replace the customer before confirmation"
+
+msgid "La confirmare, Odoo refuză factura de client sau factura storno cu mesajul:"
+msgstr "On confirmation, Odoo rejects the customer invoice or credit note with this message:"
+
+msgid "**„Factură ciornă nu poate fi validată: „Generic” este partenerul generic, folosit pentru clienții anonimi, și este setat ca Partener. Setați clientul real pe factura înainte de a o valida.”**"
+msgstr "**\"Draft Invoice cannot be validated: “Generic” is the generic partner, used for anonymous customers, and it is set as Partner. Set the real customer on the invoice before validating it.\"**"
+
+msgid "![Mesajul de refuz la confirmarea unei facturi pe partenerul generic](images/con8_eroare.png)"
+msgstr "![The rejection message when you confirm an invoice on the generic partner](images/con8_eroare.png)"
+
+msgid "Mesajul de refuz la confirmarea unei facturi pe partenerul generic"
+msgstr "The rejection message when you confirm an invoice on the generic partner"
+
+msgid "Selectați clientul real pe factură."
+msgstr "Select the real customer on the invoice."
+
+msgid "Apăsați din nou **Confirmă**."
+msgstr "Click **Confirm** again."
+
+msgid "3. Restricționați jurnalele de plată"
+msgstr "3\\. Restrict the payment journals"
+
+msgid "În jurnalul de bancă sau de casă, bifați **Restricție generică**."
+msgstr "On the bank or cash journal, select **Generic Restriction**."
+
+msgid "Jurnalul nu mai apare la plățile partenerului generic."
+msgstr "The journal no longer appears for payments of the generic partner."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Factura rămâne ciornă."
+msgstr "The invoice stays in draft."
+
+msgid "Este normal: ciornele pe partenerul generic sunt permise."
+msgstr "This is normal: drafts on the generic partner are allowed."
+
+msgid "Factură de furnizor pe partenerul generic."
+msgstr "Vendor bill on the generic partner."
+
+msgid "Odoo nu blochează confirmarea. Selectați totuși furnizorul real."
+msgstr "Odoo does not block the confirmation. Select the real vendor anyway."
+
+msgid "Apare mesajul **Nu puteți posta factura fără țară** sau **fără județ**."
+msgstr "The message **You can not post invoice without country** or **without state** appears."
+
+msgid "Este o altă verificare. Completați adresa clientului de pe factură."
+msgstr "This is another check. Fill in the address of the customer on the invoice."
+
+msgid "**Proces:** CT001"
+msgstr "**Process:** CT001"
+

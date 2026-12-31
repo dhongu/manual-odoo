@@ -1,0 +1,166 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Extensii: loturi, retragerea din contract și asistența"
+msgstr "Extensions: lots, withdrawal from contract and support"
+
+msgid "Acest articol descrie trei extensii opționale. Fiecare apare doar dacă este instalată."
+msgstr "This article describes three optional extensions. Each appears only if it is installed."
+
+msgid "1. Returnați produse pe lot sau pe serie"
+msgstr "1\\. Return products by lot or serial number"
+
+msgid "Deschideți **Inventar → Configurare → Setări** și activați **Loturi și numere de serie**."
+msgstr "Open **Inventory → Configuration → Settings** and activate **Lots & Serial Numbers**."
+
+msgid "Pe fișa produsului, alegeți la **Trasabilitate** **Prin loturi** sau **Prin număr serial unic**."
+msgstr "On the product form, select at **Tracking** **By Lots** or **By Unique Serial Number**."
+
+msgid "Pe linia cererii, completați **Lot / serie** din lista produsului. Nu se poate crea un lot nou de aici."
+msgstr "On the request line, fill in **Lot / Serial** from the product list. A new lot cannot be created from here."
+
+msgid "![Cererea cu seria produsului în coloana Lot / serie](../images/rm_34_lot.png)"
+msgstr "![The request with the serial number of the product in the Lot / Serial column](../images/rm_34_lot.png)"
+
+msgid "Cererea cu seria produsului în coloana Lot / serie"
+msgstr "The request with the serial number of the product in the Lot / Serial column"
+
+msgid "La salvare, Odoo verifică lotul față de livrarea comenzii:"
+msgstr "On save, Odoo checks the lot against the delivery of the order:"
+
+msgid "un lot al altui produs este refuzat;"
+msgstr "a lot of another product is refused;"
+
+msgid "un lot livrat altui client este refuzat, iar mesajul enumeră loturile livrate;"
+msgstr "a lot delivered to another customer is refused, and the message lists the delivered lots;"
+
+msgid "dacă livrarea nu este încă validată, cererea se salvează;"
+msgstr "if the delivery is not yet validated, the request is saved;"
+
+msgid "pe o linie fără comandă, lotul nu se verifică față de o livrare."
+msgstr "on a line without an order, the lot is not checked against a delivery."
+
+msgid "La **Repune în stoc**, Odoo completează loturile pe transferul de retur. Depozitul doar validează."
+msgstr "On **Put Back In Stock**, Odoo fills in the lots on the return transfer. The warehouse only validates."
+
+msgid "**Retururi → Analiză → Produse returnate** arată lotul fiecărui produs și permite căutarea după lot."
+msgstr "**Returns → Analysis → Returned Products** shows the lot of each product and allows searching by lot."
+
+msgid "2. Primiți coletul la o retragere din contract"
+msgstr "2\\. Receive the parcel for a withdrawal from contract"
+
+msgid "Retragerea este declarația clientului consumator. Ea nu se aprobă și nu se refuză. Cererea de retur urmărește doar coletul."
+msgstr "Withdrawal is the statement of the consumer customer. It is not approved and not refused. The return request only tracks the parcel."
+
+msgid "Clientul plătește transportul de întoarcere doar dacă l-ați informat înainte de cumpărare. Altfel, îl plătiți dumneavoastră."
+msgstr "The customer pays the return transport only if you informed them before the purchase. Otherwise, you pay it."
+
+msgid "Deschideți **Vânzări → Configurare → Setări**, blocul **Retragere din contract**."
+msgstr "Open **Sales → Configuration → Settings**, **Withdrawal from Contract** block."
+
+msgid "Activați **Funcția de retragere**."
+msgstr "Activate **Withdrawal Function**."
+
+msgid "La **Execuția retragerii**, alegeți **Așteptăm coletul înapoi, cu fișă de retur**."
+msgstr "At **Withdrawal Execution**, select **Expect the parcel back, with a return slip**."
+
+msgid "![Setările retragerii, cu Execuția retragerii pe Așteptăm coletul înapoi](../images/rm_30_retragere.png)"
+msgstr "![The withdrawal settings, with Withdrawal Execution set to Expect the parcel back](../images/rm_30_retragere.png)"
+
+msgid "Setările retragerii, cu Execuția retragerii pe Așteptăm coletul înapoi"
+msgstr "The withdrawal settings, with Withdrawal Execution set to Expect the parcel back"
+
+msgid "La declararea retragerii, Odoo creează singur cererea de retur. Retragerea are butonul **Colet de retur**."
+msgstr "When the withdrawal is declared, Odoo creates the return request on its own. The withdrawal has the **Return Parcel** button."
+
+msgid "Cererea pornește direct în **Așteptăm coletul**, cu rezolvarea **Returnăm banii**, motivul **Retragere în termenul legal** și taxa 0."
+msgstr "The request starts directly in **Awaiting Parcel**, with the **Refund the money** resolution, the **Withdrawal within the statutory period** reason and fee 0."
+
+msgid "Clientul primește pe e-mail fișa de retur, cu un mesaj care nu vorbește despre aprobare."
+msgstr "The customer receives the return slip by email, with a message that does not mention approval."
+
+msgid "Clientul fără cont deschide pagina returului din linkul **Retururile mele** al mesajului. Acolo poate scrie mesaje, de exemplu numărul de expediere. Butoanele din pagină cer autentificare."
+msgstr "A customer without an account opens the return page from the **My returns** link in the message. There they can write messages, for example the shipment number. The buttons on the page require sign-in."
+
+msgid "**Atenție:** oricine are linkul poate vedea returul și poate scrie pe pagina lui."
+msgstr "**Warning:** anyone who has the link can see the return and can write on its page."
+
+msgid "Continuați cu recepția, verificarea și **Notă credit**, ca la orice retur."
+msgstr "Continue with the receipt, the check and the **Credit Note**, as for any return."
+
+msgid "Pentru **Rezolvat** cu **Returnăm banii**, cererea cere **IBAN pentru returnarea banilor**, chiar dacă banii se întorc pe card."
+msgstr "For **Resolved** with **Refund the money**, the request requires **IBAN For The Refund**, even if the money goes back to a card."
+
+msgid "**Atenție:** returnați banii în cel mult 14 zile de la data la care ați primit declarația de retragere. Folosiți aceeași metodă de plată, dacă nu ați convenit alta cu clientul. Puteți aștepta până primiți produsele sau dovada că au fost trimise, dacă nu v-ați oferit să le ridicați dumneavoastră."
+msgstr "**Warning:** refund the money within 14 days from the date you received the withdrawal statement. Use the same payment method, unless you agreed otherwise with the customer. You can wait until you receive the products or proof that they were sent, if you did not offer to collect them yourself."
+
+msgid "Apoi, pe retragere, apăsați **Marchează ca rambursat**."
+msgstr "Then, on the withdrawal, click **Mark Refunded**."
+
+msgid "**Atenție:** faceți o singură notă de credit pe retragere. Nota creată din cerere cuprinde doar produsele. La retragerea din toată comanda, adăugați în ciornă și costul livrării standard plătit de client."
+msgstr "**Warning:** create only one credit note per withdrawal. The note created from the request includes only the products. On withdrawal from the whole order, add to the draft also the cost of standard delivery paid by the customer."
+
+msgid "Motivul rezervat retragerii nu apare în formularul din portal."
+msgstr "The reason reserved for withdrawal does not appear in the portal form."
+
+msgid "3. Deschideți un retur dintr-un tichet de asistență"
+msgstr "3\\. Open a return from a support ticket"
+
+msgid "Extensia cere aplicația **Serviciu de asistență tehnică** (Helpdesk, ediția Enterprise)."
+msgstr "The extension requires the **Helpdesk** app (Enterprise edition)."
+
+msgid "Deschideți **Serviciu de asistență tehnică → Configurare → Echipe HelpDesk** și deschideți echipa."
+msgstr "Open **Helpdesk → Configuration → Helpdesk Teams** and open the team."
+
+msgid "În secțiunea **După Vânzare**, bifați **Cereri de retur**."
+msgstr "In the **After-Sales** section, select **Return Requests**."
+
+msgid "![Echipa de asistență, cu bifa Cereri de retur](../images/rm_31_echipa.png)"
+msgstr "![The support team, with the Return Requests checkbox](../images/rm_31_echipa.png)"
+
+msgid "Echipa de asistență, cu bifa Cereri de retur"
+msgstr "The support team, with the Return Requests checkbox"
+
+msgid "Pe un tichet al echipei, cu clientul completat, apăsați **Cerere de retur**."
+msgstr "On a ticket of the team, with the customer filled in, click **Return Request**."
+
+msgid "![Tichetul, cu butonul Cerere de retur](../images/rm_32_tichet.png)"
+msgstr "![The ticket, with the Return Request button](../images/rm_32_tichet.png)"
+
+msgid "Tichetul, cu butonul Cerere de retur"
+msgstr "The ticket, with the Return Request button"
+
+msgid "Odoo deschide formularul nesalvat. Dacă tichetul are comandă, liniile sunt completate. Altfel, adăugați-le."
+msgstr "Odoo opens the unsaved form. If the ticket has an order, the lines are filled in. Otherwise, add them."
+
+msgid "Alegeți motivul și cantitățile, apoi salvați. Cererea primește număr abia la salvare."
+msgstr "Select the reason and the quantities, then save. The request gets a number only on save."
+
+msgid "![Cererea precompletată din tichet, cu comanda, tichetul și produsul](../images/rm_33_din_tichet.png)"
+msgstr "![The request prefilled from the ticket, with the order, ticket and product](../images/rm_33_din_tichet.png)"
+
+msgid "Cererea precompletată din tichet, cu comanda, tichetul și produsul"
+msgstr "The request prefilled from the ticket, with the order, ticket and product"
+
+msgid "Cererea are câmpul și butonul **Tichet**. Dacă ștergeți tichetul, cererea rămâne."
+msgstr "The request has the **Ticket** field and button. If you delete the ticket, the request remains."
+
+msgid "Tichetul are butonul **Retururi**. La aprobare, refuz și rezolvare, Odoo scrie rezultatul în istoricul tichetului."
+msgstr "The ticket has the **Returns** button. On approval, refusal and resolution, Odoo writes the result in the ticket history."
+
+msgid "Tichetul rămâne conversația cu clientul. Tot ce ține de colet se lucrează pe cererea de retur."
+msgstr "The ticket remains the conversation with the customer. Everything about the parcel is handled on the return request."
+

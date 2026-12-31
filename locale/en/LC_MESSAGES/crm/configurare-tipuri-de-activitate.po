@@ -1,0 +1,232 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurare tipuri de activitate"
+msgstr "Activity type setup"
+
+msgid "O activitate este o sarcină de făcut pe o înregistrare: un apel, un e-mail sau o întâlnire. Tipul de activitate stabilește valorile propuse la planificare: acțiunea, termenul și responsabilul."
+msgstr "An activity is a task to do on a record: a call, an email or a meeting. The activity type sets the values proposed at scheduling: the action, the deadline and the assigned user."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicația **CRM** este instalată."
+msgstr "The **CRM** app is installed."
+
+msgid "Aveți drepturi de administrator de vânzări."
+msgstr "You have sales administrator access rights."
+
+msgid "Odoo are tipuri gata configurate:"
+msgstr "Odoo has ready-made types:"
+
+msgid "Tip"
+msgstr "Type"
+
+msgid "La ce folosește"
+msgstr "What it is for"
+
+msgid "**De făcut**"
+msgstr "**To Do**"
+
+msgid "O sarcină generală."
+msgstr "A general task."
+
+msgid "**Email**"
+msgstr "**Email**"
+
+msgid "Un memento pentru un e-mail de trimis."
+msgstr "A reminder for an email to send."
+
+msgid "**Apeluri**"
+msgstr "**Call**"
+
+msgid "Un apel de făcut."
+msgstr "A call to make."
+
+msgid "**Întâlnire**"
+msgstr "**Meeting**"
+
+msgid "O întâlnire, programată în calendar."
+msgstr "A meeting, scheduled in the calendar."
+
+msgid "**Document**"
+msgstr "**Document**"
+
+msgid "Un document de încărcat. Aplicația Documente nu este necesară."
+msgstr "A document to upload. The Documents app is not required."
+
+msgid "1. Deschideți tipurile de activitate"
+msgstr "1\\. Open the activity types"
+
+msgid "Deschideți **CRM → Configurare → Activități → Tipuri de activitate**."
+msgstr "Open **CRM → Configuration → Activities → Activity Types**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista tipurilor de activitate, cu butonul Nou(ă)](images/tac_01_lista.png)"
+msgstr "![The list of activity types, with the New button](images/tac_01_lista.png)"
+
+msgid "Lista tipurilor de activitate, cu butonul Nou(ă)"
+msgstr "The list of activity types, with the New button"
+
+msgid "Un tip creat din acest meniu apare la pistele și oportunitățile din CRM."
+msgstr "A type created from this menu appears on leads and opportunities in CRM."
+
+msgid "2. Completați detaliile tipului"
+msgstr "2\\. Fill in the type details"
+
+msgid "La **Nume**, introduceți denumirea."
+msgstr "At **Name**, enter the name."
+
+msgid "La **Acțiune**, lăsați **Fără** sau selectați **Încărcare document**, **Apel telefonic** sau **Întâlnire**."
+msgstr "At **Action**, leave **None** or select **Upload Document**, **Phonecall** or **Meeting**."
+
+msgid "La **Sumar Implicit**, introduceți textul propus la planificare."
+msgstr "At **Default Summary**, enter the text proposed at scheduling."
+
+msgid "La **Programare**, introduceți numărul de zile, săptămâni sau luni."
+msgstr "At **Schedule**, enter the number of days, weeks or months."
+
+msgid "![Tipul Apel de revenire, cu numele, acțiunea, sumarul și programarea încadrate](images/tac_02_tip_nou.png)"
+msgstr "![The Follow-up call type, with the name, action, summary and schedule highlighted](images/tac_02_tip_nou.png)"
+
+msgid "Tipul Apel de revenire, cu numele, acțiunea, sumarul și programarea încadrate"
+msgstr "The Follow-up call type, with the name, action, summary and schedule highlighted"
+
+msgid "La **Utilizator Implicit** puteți alege cine primește activitatea. Dacă lăsați câmpul gol, activitatea revine utilizatorului care o planifică. La **Notă implicită** puteți scrie instrucțiuni propuse."
+msgstr "At **Default User** you can select who receives the activity. If you leave the field empty, the activity goes to the user who schedules it. At **Default Note** you can write proposed instructions."
+
+msgid "Lângă **Programare** alegeți de unde se numără termenul:"
+msgstr "Next to **Schedule**, select from where the deadline is counted:"
+
+msgid "Opțiune"
+msgstr "Option"
+
+msgid "Termenul se numără de la"
+msgstr "The deadline is counted from"
+
+msgid "**după data finalizării activității anterioare**"
+msgstr "**after previous activity completion date**"
+
+msgid "ziua în care marcați activitatea anterioară ca efectuată"
+msgstr "the day you mark the previous activity as done"
+
+msgid "**după terminare activitate anterioară**"
+msgstr "**after previous activity deadline**"
+
+msgid "termenul-limită al activității anterioare"
+msgstr "the deadline of the previous activity"
+
+msgid "3. Alegeți activitatea următoare"
+msgstr "3\\. Select the next activity"
+
+msgid "La **Tip de înlănțuire**, selectați **Sugerează activitatea următoare** sau **Declanșare activitate următoare**."
+msgstr "At **Chaining Type**, select **Suggest Next Activity** or **Trigger Next Activity**."
+
+msgid "Selectați tipul următor la **Propune** (pentru sugerare) sau la **Declanșați** (pentru declanșare)."
+msgstr "Select the next type at **Suggest** (for suggesting) or at **Trigger** (for triggering)."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "![Tipul de înlănțuire Sugerează activitatea următoare, cu tipul Trimite oferta la Propune](images/tac_03_urmatoarea.png)"
+msgstr "![The Suggest Next Activity chaining type, with the Send quotation type at Suggest](images/tac_03_urmatoarea.png)"
+
+msgid "Tipul de înlănțuire Sugerează activitatea următoare, cu tipul Trimite oferta la Propune"
+msgstr "The Suggest Next Activity chaining type, with the Send quotation type at Suggest"
+
+msgid "Cu **Sugerează activitatea următoare**, Odoo arată tipurile recomandate și dumneavoastră le planificați. Cu **Declanșare activitate următoare**, Odoo planifică singur activitatea următoare când o marcați pe cea curentă ca efectuată."
+msgstr "With **Suggest Next Activity**, Odoo shows the recommended types and you schedule them. With **Trigger Next Activity**, Odoo schedules the next activity on its own when you mark the current one as done."
+
+msgid "4. Planificați o activitate"
+msgstr "4\\. Schedule an activity"
+
+msgid "Deschideți oportunitatea și apăsați **Activitate**."
+msgstr "Open the opportunity and click **Activity**."
+
+msgid "Selectați tipul și verificați **Data scadenței** și persoana de la **Atribuit lui**."
+msgstr "Select the type and check the **Due Date** and the person at **Assigned to**."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Fereastra Planifică activitate, cu tipul Apel de revenire selectat](images/tac_04_planificare.png)"
+msgstr "![The Schedule Activity window, with the Follow-up call type selected](images/tac_04_planificare.png)"
+
+msgid "Fereastra Planifică activitate, cu tipul Apel de revenire selectat"
+msgstr "The Schedule Activity window, with the Follow-up call type selected"
+
+msgid "**Atenție:** butonul **Efectuat** din această fereastră închide activitatea imediat. Pentru o sarcină viitoare, apăsați **Salvează**."
+msgstr "**Warning:** the **Mark Done** button in this window closes the activity immediately. For a future task, click **Save**."
+
+msgid "5. Închideți activitatea"
+msgstr "5\\. Close the activity"
+
+msgid "Pe oportunitate, apăsați **Efectuat** în dreptul activității."
+msgstr "On the opportunity, click **Done** next to the activity."
+
+msgid "Apăsați **Făcut & Planificare Nouă**."
+msgstr "Click **Done & Schedule Next**."
+
+msgid "![Fereastra Efectuat, cu butonul Făcut & Planificare Nouă](images/tac_05_efectuat.png)"
+msgstr "![The Done window, with the Done & Schedule Next button](images/tac_05_efectuat.png)"
+
+msgid "Fereastra Efectuat, cu butonul Făcut & Planificare Nouă"
+msgstr "The Done window, with the Done & Schedule Next button"
+
+msgid "6. Planificați activitatea recomandată"
+msgstr "6\\. Schedule the recommended activity"
+
+msgid "Odoo deschide o activitate nouă și arată la **Activități recomandate** tipul din **Propune**."
+msgstr "Odoo opens a new activity and shows the type from **Suggest** at **Recommended Activities**."
+
+msgid "Apăsați tipul recomandat."
+msgstr "Click the recommended type."
+
+msgid "Verificați data și apăsați **Programare**."
+msgstr "Check the date and click **Schedule**."
+
+msgid "![Fereastra Planifică o activitate, cu activitatea recomandată și butonul Programare](images/tac_06_urmatoarea_planificare.png)"
+msgstr "![The Schedule Activity window, with the recommended activity and the Schedule button](images/tac_06_urmatoarea_planificare.png)"
+
+msgid "Fereastra Planifică o activitate, cu activitatea recomandată și butonul Programare"
+msgstr "The Schedule Activity window, with the recommended activity and the Schedule button"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu aveți o activitate următoare."
+msgstr "You do not have a next activity."
+
+msgid "În fereastra **Efectuat**, apăsați **Efectuat**."
+msgstr "In the **Done** window, click **Done**."
+
+msgid "Un tip nu mai este folosit."
+msgstr "A type is no longer used."
+
+msgid "Arhivați tipul din meniul de acțiuni al formularului."
+msgstr "Archive the type from the actions menu of the form."
+
+msgid "**Proces:** CR002"
+msgstr "**Process:** CR002"
+

@@ -1,0 +1,298 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Bon de consum"
+msgstr "Consumption voucher"
+
+msgid "Bonul de consum înregistrează scoaterea materialelor din stoc pentru activitatea firmei. Nu este o vânzare, ci un consum intern."
+msgstr "The consumption voucher records materials that leave stock for the activity of the company. It is not a sale. It is internal consumption."
+
+msgid "Bonul arată ce ați consumat, în ce cantitate, din ce gestiune, la ce dată și în ce scop. După caz, notează și persoanele responsabile."
+msgstr "The voucher shows what you consumed, in what quantity, from which warehouse, on what date and for what purpose. Where needed, it also records the persons responsible."
+
+msgid "Fluxul folosește aplicația **Inventar**. Nota contabilă, câmpul **Destinație consum** și raportul de consumuri apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The flow uses the **Inventory** app. The journal entry, the **Consumption purpose** field and the consumption report appear only if these features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsul este de tip **Bunuri**, are opțiunea **Urmărește stocul** și are cantitate în stoc."
+msgstr "The product is of type **Goods**, has the **Track Inventory** option and has a quantity in stock."
+
+msgid "Firma folosește contabilitatea de stoc românească."
+msgstr "The company uses Romanian stock accounting."
+
+msgid "Categoria produsului are **Evaluarea stocurilor** **Perpetuă (la facturare)**, **Cont stoc** și **Cont de cheltuieli**, de exemplu 301 și 601."
+msgstr "The product category has **Inventory Valuation** **Perpetual (at invoicing)**, **Stock Account** and **Expense Account**, for example 301 and 601."
+
+msgid "Contabilul a verificat și câmpul **Variație stoc** de pe categorie. Pentru contul 301, Odoo propune 603; contul potrivit este de regulă 601. Bonul folosește **Cont de cheltuieli**, dar închiderea de stoc folosește **Variație stoc**."
+msgstr "The accountant also checked the **Stock Variation** field on the category. For account 301, Odoo proposes 603. The correct account is usually 601. The voucher uses the **Expense Account**, but the stock closing uses **Stock Variation**."
+
+msgid "Există tipul de operație **Consum**, cu o locație sursă și o locație destinație de consum."
+msgstr "The **Consumption** operation type exists, with a source location and a consumption destination location."
+
+msgid "Echipa de implementare configurează tipul de operație și locațiile."
+msgstr "The implementation team configures the operation type and the locations."
+
+msgid "În **Inventar → Configurare → Setări** este selectată opțiunea **Locații de stocare**."
+msgstr "In **Inventory → Configuration → Settings**, the **Storage Locations** option is selected."
+
+msgid "Destinațiile de consum sunt completate în **Inventar → Configurare → Gestiunea depozitului → Destinații consum**."
+msgstr "The consumption purposes are filled in under **Inventory → Configuration → Warehouse Management → Consumption purposes**."
+
+msgid "1. Deschideți aplicația Inventar"
+msgstr "1\\. Open the Inventory app"
+
+msgid "Deschideți aplicația **Inventar**."
+msgstr "Open the **Inventory** app."
+
+msgid "2. Deschideți transferurile interne"
+msgstr "2\\. Open the internal transfers"
+
+msgid "Deschideți **Operații → Transferuri → Intern**."
+msgstr "Open **Operations → Transfers → Internal**."
+
+msgid "3. Creați transferul"
+msgstr "3\\. Create the transfer"
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista transferurilor interne cu butonul Nou(ă)](images/bcs_01_transferuri_interne.png)"
+msgstr "![List of internal transfers with the New button](images/bcs_01_transferuri_interne.png)"
+
+msgid "Lista transferurilor interne cu butonul Nou(ă)"
+msgstr "List of internal transfers with the New button"
+
+msgid "4. Selectați tipul de operație"
+msgstr "4\\. Select the operation type"
+
+msgid "În **Tip operație**, selectați **Consum**."
+msgstr "In **Operation Type**, select **Consumption**."
+
+msgid "Verificați **Locația sursă**: este gestiunea din care ies materialele."
+msgstr "Check the **Source Location**: it is the warehouse that the materials leave."
+
+msgid "Verificați **Locația destinație**: este locația de consum."
+msgstr "Check the **Destination Location**: it is the consumption location."
+
+msgid "Completați **Destinație consum**, de exemplu **Consum propriu**. Câmpul este obligatoriu."
+msgstr "Fill in **Consumption purpose**, for example **Own consumption**. The field is required."
+
+msgid "![Transfer nou cu tipul de operație Consum, locațiile și destinația consumului](images/bcs_02_tip_operatie.png)"
+msgstr "![New transfer with the Consumption operation type, the locations and the consumption purpose](images/bcs_02_tip_operatie.png)"
+
+msgid "Transfer nou cu tipul de operație Consum, locațiile și destinația consumului"
+msgstr "New transfer with the Consumption operation type, the locations and the consumption purpose"
+
+msgid "5. Adăugați produsele și cantitățile"
+msgstr "5\\. Add the products and quantities"
+
+msgid "Apăsați **Adaugă un produs** și selectați materialul."
+msgstr "Click **Add a Product** and select the material."
+
+msgid "În coloana **Necesar**, introduceți cantitatea, de exemplu 5."
+msgstr "In the **Demand** column, enter the quantity, for example 5."
+
+msgid "![Linia bonului de consum cu produsul, cantitatea și butonul Marchează de efectuat](images/bcs_03_produs_cantitate.png)"
+msgstr "![Consumption voucher line with the product, the quantity and the Mark as Todo button](images/bcs_03_produs_cantitate.png)"
+
+msgid "Linia bonului de consum cu produsul, cantitatea și butonul Marchează de efectuat"
+msgstr "Consumption voucher line with the product, the quantity and the Mark as Todo button"
+
+msgid "6. Marcați transferul"
+msgstr "6\\. Mark the transfer"
+
+msgid "Apăsați **Marchează de efectuat**."
+msgstr "Click **Mark as Todo**."
+
+msgid "Odoo verifică stocul din locația sursă. Dacă există marfă, starea devine **Pregătit** și apare coloana **Cantitate**."
+msgstr "Odoo checks the stock in the source location. If the goods are available, the state becomes **Ready** and the **Quantity** column appears."
+
+msgid "7. Validați bonul de consum"
+msgstr "7\\. Validate the consumption voucher"
+
+msgid "Verificați **Cantitate**."
+msgstr "Check the **Quantity**."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "![Bon de consum în starea Pregătit, cu cantitatea și butonul Validează](images/bcs_04_valideaza.png)"
+msgstr "![Consumption voucher in the Ready state, with the quantity and the Validate button](images/bcs_04_valideaza.png)"
+
+msgid "Bon de consum în starea Pregătit, cu cantitatea și butonul Validează"
+msgstr "Consumption voucher in the Ready state, with the quantity and the Validate button"
+
+msgid "Starea devine **Efectuat**, iar stocul scade."
+msgstr "The state becomes **Done** and the stock decreases."
+
+msgid "![Bon de consum efectuat, cu butonul Elemente jurnal](images/bcs_05_efectuat.png)"
+msgstr "![Completed consumption voucher, with the Journal Items button](images/bcs_05_efectuat.png)"
+
+msgid "Bon de consum efectuat, cu butonul Elemente jurnal"
+msgstr "Completed consumption voucher, with the Journal Items button"
+
+msgid "8. Verificați nota contabilă"
+msgstr "8\\. Check the journal entry"
+
+msgid "Pe bonul efectuat, apăsați **Elemente jurnal**."
+msgstr "On the completed voucher, click **Journal Items**."
+
+msgid "O găsiți și în aplicația de contabilitate, la **Contabilitate → Note contabile**. Căutați după referința bonului."
+msgstr "You also find it in the accounting app, under **Accounting → Journal Entries**. Search by the voucher reference."
+
+msgid "![Nota contabilă a bonului de consum cu debit 601000 și credit 301000](images/bcs_06_nota.png)"
+msgstr "![Journal entry of the consumption voucher with debit 601000 and credit 301000](images/bcs_06_nota.png)"
+
+msgid "Nota contabilă a bonului de consum cu debit 601000 și credit 301000"
+msgstr "Journal entry of the consumption voucher with debit 601000 and credit 301000"
+
+msgid "În exemplu, produsul face parte din categoria cu contul 301 Materii prime. Pentru 5 bucăți la 40 lei, nota are:"
+msgstr "In the example, the product belongs to the category with account 301 Raw materials. For 5 units at 40 lei, the journal entry has:"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Suma"
+msgstr "Amount"
+
+msgid "601000 Cheltuieli cu materiile prime"
+msgstr "601000 Raw materials expense"
+
+msgid "301000 Materii prime"
+msgstr "301000 Raw materials"
+
+msgid "200 lei"
+msgstr "200 lei"
+
+msgid "Conturile depind de categoria produsului; stabiliți-le cu contabilul. De exemplu, materialele consumabile folosesc de regulă conturile 302 și 602."
+msgstr "The accounts depend on the product category. Define them with the accountant. For example, consumables usually use accounts 302 and 602."
+
+msgid "Raportul de consumuri"
+msgstr "The consumption report"
+
+msgid "Folosiți raportul la închiderea lunii. Aveți nevoie de dreptul de administrator în **Inventar**."
+msgstr "Use the report at month end. You need the administrator access right in **Inventory**."
+
+msgid "Deschideți **Inventar → Raportare → Raport consumuri**."
+msgstr "Open **Inventory → Reporting → Consumption report**."
+
+msgid "Verificați perioada și **Tipuri de operațiune**."
+msgstr "Check the period and the **Operation types**."
+
+msgid "Apăsați **Vizualizare** pentru ecran sau **Exportă în XLSX** pentru fișier."
+msgstr "Click **View** for the screen or **Export XLSX** for a file."
+
+msgid "![Fereastra Raport consumuri cu butoanele Vizualizare și Exportă în XLSX](images/bcs_07_raport.png)"
+msgstr "![Consumption report window with the View and Export XLSX buttons](images/bcs_07_raport.png)"
+
+msgid "Fereastra Raport consumuri cu butoanele Vizualizare și Exportă în XLSX"
+msgstr "Consumption report window with the View and Export XLSX buttons"
+
+msgid "Raportul adună bonurile validate pe depozit, destinație și produs. Valoarea provine din nota contabilă a bonului."
+msgstr "The report totals the validated vouchers by warehouse, purpose and product. The value comes from the journal entry of the voucher."
+
+msgid "![Raportul de consumuri cu cantitate și valoare pe destinații](images/bcs_08_pivot.png)"
+msgstr "![Consumption report with quantity and value by purpose](images/bcs_08_pivot.png)"
+
+msgid "Raportul de consumuri cu cantitate și valoare pe destinații"
+msgstr "Consumption report with quantity and value by purpose"
+
+msgid "Returul materialelor nefolosite"
+msgstr "Return of unused materials"
+
+msgid "Pe bonul efectuat, apăsați **Retur**."
+msgstr "On the completed voucher, click **Return**."
+
+msgid "În coloana **Cantitate**, introduceți cantitatea returnată."
+msgstr "In the **Quantity** column, enter the returned quantity."
+
+msgid "Apăsați **Retur**, apoi **Validează** pe transferul creat."
+msgstr "Click **Return**, then **Validate** on the transfer that is created."
+
+msgid "![Fereastra Retur, cu cantitatea returnată](images/bcs_09_retur.png)"
+msgstr "![Return window, with the returned quantity](images/bcs_09_retur.png)"
+
+msgid "Fereastra Retur, cu cantitatea returnată"
+msgstr "Return window, with the returned quantity"
+
+msgid "Materialele revin în stoc la costul cu care au ieșit. Odoo stornează consumul în roșu: 601000 și 301000 cu minus, de exemplu −80 lei pentru 2 bucăți."
+msgstr "The materials return to stock at the cost at which they left. Odoo reverses the consumption in red: 601000 and 301000 with a minus sign, for example −80 lei for 2 units."
+
+msgid "Dacă returnați materiale consumate într-un an deja închis, întrebați contabilul înainte de validare."
+msgstr "If you return materials consumed in a year that is already closed, ask the accountant before you validate."
+
+msgid "**Atenție:** raportul de consumuri nu scade retururile. Scădeți-le separat când comparați totalurile."
+msgstr "**Warning:** the consumption report does not subtract returns. Subtract them separately when you compare totals."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Bonul nu are notă contabilă."
+msgstr "The voucher has no journal entry."
+
+msgid "Echipa de implementare și contabilul verifică configurarea contabilității de stoc și a categoriei."
+msgstr "The implementation team and the accountant check the configuration of the stock accounting and of the category."
+
+msgid "Nu aveți stoc suficient."
+msgstr "You do not have enough stock."
+
+msgid "Verificați recepțiile sau reduceți cantitatea."
+msgstr "Check the receipts or reduce the quantity."
+
+msgid "Lipsește tipul de operație **Consum**."
+msgstr "The **Consumption** operation type is missing."
+
+msgid "Cereți echipei de implementare să îl configureze."
+msgstr "Ask the implementation team to configure it."
+
+msgid "Bonul nu se salvează fără destinație."
+msgstr "The voucher is not saved without a purpose."
+
+msgid "Completați **Destinație consum**. Destinațiile se definesc de un administrator."
+msgstr "Fill in **Consumption purpose**. An administrator defines the purposes."
+
+msgid "Consumați o marfă destinată vânzării."
+msgstr "You consume goods intended for sale."
+
+msgid "Întrebați contabilul înainte. Poate fi nevoie să o mutați întâi într-o gestiune de materiale."
+msgstr "Ask the accountant first. You may need to move them to a materials warehouse first."
+
+msgid "Consumați materiale înainte să sosească factura."
+msgstr "You consume materials before the vendor bill arrives."
+
+msgid "Anunțați contabilul. Recepția obișnuită nu are notă contabilă, deci contul de stoc poate avea temporar sold creditor."
+msgstr "Tell the accountant. A standard receipt has no journal entry, so the stock account can temporarily have a credit balance."
+
+msgid "Consumul depășește norma firmei sau materialele lipsesc."
+msgstr "The consumption exceeds the company norm or materials are missing."
+
+msgid "Nu acoperiți lipsa cu un bon de consum. Întrebați contabilul; poate fi nevoie de ajustarea TVA-ului dedus."
+msgstr "Do not cover a shortage with a consumption voucher. Ask the accountant. An adjustment of the deducted VAT may be necessary."
+
+msgid "**Proces:** ST012"
+msgstr "**Process:** ST012"
+

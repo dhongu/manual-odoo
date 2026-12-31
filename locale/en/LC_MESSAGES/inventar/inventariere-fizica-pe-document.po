@@ -1,0 +1,265 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Inventariere pe document"
+msgstr "Inventory by document"
+
+msgid "Acest articol se aplică numai dacă firma folosește documentele de inventariere. Un document grupează numărarea, o poate tipări pentru comisie și păstrează rezultatul. Fluxul de bază este în articolul [Inventariere fizică](inventariere-fizica.md)."
+msgstr "This article applies only if the company uses inventory documents. A document groups the count, can print it for the inventory committee and keeps the result. The basic flow is in the article [Physical inventory](inventariere-fizica.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Utilizatorul care numără are rolul **Utilizator** în aplicația **Inventar**."
+msgstr "The user who counts has the **User** role in the **Inventory** app."
+
+msgid "Validarea cere rolul **Administrator** în aplicația **Inventar**."
+msgstr "Validation requires the **Administrator** role in the **Inventory** app."
+
+msgid "Stabiliți locațiile și produsele de inventariat."
+msgstr "Define the locations and products to count."
+
+msgid "1. Creați documentul"
+msgstr "1\\. Create the document"
+
+msgid "Deschideți **Inventar → Operații → Ajustări → Documente inventariere**."
+msgstr "Open **Inventory → Operations → Adjustments → Inventory Documents**."
+
+msgid "Apăsați **Nou(ă)** și completați **Nume**."
+msgstr "Click **New** and fill in the **Name**."
+
+msgid "În **locații**, selectați locațiile. Dacă lăsați câmpul gol, Odoo ia toate locațiile interne."
+msgstr "In **Locations**, select the locations. If you leave the field empty, Odoo takes all internal locations."
+
+msgid "În **Produse**, selectați produse numai pentru un inventar parțial."
+msgstr "In **Products**, select products only for a partial inventory."
+
+msgid "Verificați **Data inventar**."
+msgstr "Check the **Inventory Date**."
+
+msgid "Opțiunile documentului:"
+msgstr "Document options:"
+
+msgid "**Include produsele epuizate** adaugă și produsele fără stoc."
+msgstr "**Include Exhausted Products** also adds products without stock."
+
+msgid "**Cantitate Fizică** pornește de la stocul disponibil sau de la zero."
+msgstr "**Counted Quantities** starts from the on-hand stock or from zero."
+
+msgid "**Blochează locațiile** oprește intrările și ieșirile din locații cât timp numărați. Blocarea cuprinde toate produsele și sublocațiile, chiar dacă ați completat **Produse**."
+msgstr "**Lock Locations** stops the receipts and issues in the locations while you count. The lock covers all products and sublocations, even if you filled in **Products**."
+
+msgid "**Numărare oarbă** ascunde stocul din Odoo persoanelor care numără și care nu sunt administratori. Cantitățile pornesc de la zero."
+msgstr "**Blind Count** hides the Odoo stock from the persons who count and are not administrators. The quantities start from zero."
+
+msgid "Alegeți **Blochează locațiile** și **Numărare oarbă** înainte de pornire. După aceea nu le mai puteți schimba."
+msgstr "Select **Lock Locations** and **Blind Count** before you start. You cannot change them afterwards."
+
+msgid "![Document de inventariere în starea Ciornă, pentru Raft C, cu locațiile blocate](images/inv_09_document_nou.png)"
+msgstr "![Inventory document in the Draft state, for Rack C, with the locations locked](images/inv_09_document_nou.png)"
+
+msgid "Document de inventariere în starea Ciornă, pentru Raft C, cu locațiile blocate"
+msgstr "Inventory document in the Draft state, for Rack C, with the locations locked"
+
+msgid "2. Porniți inventarul"
+msgstr "2\\. Start the inventory"
+
+msgid "**Atenție:** cu **Blochează locațiile**, nimeni nu poate valida livrări, recepții sau transferuri din aceste locații. Anunțați colegii înainte."
+msgstr "**Warning:** with **Lock Locations**, nobody can validate deliveries, receipts or transfers from these locations. Tell your colleagues beforehand."
+
+msgid "Blocarea nu oprește vânzarea în magazin. Casierul încasează bonul și nu primește niciun mesaj, dar transferul de stoc al bonului rămâne nevalidat. Până îl validați, stocul din Odoo este mai mare decât cel de pe raft. De aceea, numărați după închiderea magazinului."
+msgstr "The lock does not stop sales in the store. The cashier takes payment for the receipt and gets no message, but the stock transfer of the receipt stays unvalidated. Until you validate it, the stock in Odoo is higher than the stock on the shelf. So count after the store closes."
+
+msgid "Apăsați **Pornire inventar**."
+msgstr "Click **Start Inventory**."
+
+msgid "Odoo trece documentul în starea **În desfășurare** și creează o linie pentru fiecare produs cu stoc."
+msgstr "Odoo moves the document to the **In Progress** state and creates a line for each product in stock."
+
+msgid "3. Tipăriți lista de numărare"
+msgstr "3\\. Print the count sheet"
+
+msgid "Înainte de numărare, apăsați **Tipărește lista de numărare**."
+msgstr "Before you count, click **Print Count Sheet**."
+
+msgid "Lista arată cantitatea teoretică, o coloană liberă pentru **Cantitate faptică** și valorile."
+msgstr "The list shows the theoretical quantity, a blank column for the **Counted Quantity** and the values."
+
+msgid "![Lista de numărare, cu cantitățile teoretice și coloana faptică liberă](images/inv_11_lista_de_numarare.png)"
+msgstr "![Count sheet, with the theoretical quantities and the blank counted column](images/inv_11_lista_de_numarare.png)"
+
+msgid "Lista de numărare, cu cantitățile teoretice și coloana faptică liberă"
+msgstr "Count sheet, with the theoretical quantities and the blank counted column"
+
+msgid "**Atenție:** coloanele de valoare și de diferență folosesc cantitățile deja introduse în sistem. Tipăriți lista înainte de numărare."
+msgstr "**Warning:** the value and difference columns use the quantities already entered in the system. Print the list before you count."
+
+msgid "Cu **Numărare oarbă**, lista se tipărește fără stoc și fără valori."
+msgstr "With **Blind Count**, the list is printed without stock and without values."
+
+msgid "4. Completați cantitățile"
+msgstr "4\\. Fill in the quantities"
+
+msgid "Apăsați **Continuare**, ca să deschideți liniile."
+msgstr "Click **Continue Inventory** to open the lines."
+
+msgid "În coloana **Cantitate Fizică**, completați cantitatea numărată."
+msgstr "In the **Counted** column, fill in the counted quantity."
+
+msgid "Dacă găsiți un produs care lipsește, adăugați o linie nouă."
+msgstr "If you find a product that is missing, add a new line."
+
+msgid "Pentru un raft găsit gol, completați 0 și selectați **E Ok**."
+msgstr "For a shelf found empty, fill in 0 and select **Is Ok**."
+
+msgid "Liniile cu diferență apar cu roșu. Odoo selectează **E Ok** când modificați cantitatea."
+msgstr "Lines with a difference appear in red. Odoo selects **Is Ok** when you change the quantity."
+
+msgid "![Liniile inventarului, cu două minusuri și coloana E Ok selectată](images/inv_10_linii_document.png)"
+msgstr "![Inventory lines, with two shortages and the Is Ok column selected](images/inv_10_linii_document.png)"
+
+msgid "Liniile inventarului, cu două minusuri și coloana E Ok selectată"
+msgstr "Inventory lines, with two shortages and the Is Ok column selected"
+
+msgid "5. Tratați liniile nenumărate"
+msgstr "5\\. Handle the uncounted lines"
+
+msgid "Faceți acest pas înainte de **Terminare numărare**. După aceea, butoanele nu mai apar."
+msgstr "Do this step before **Finish Count**. Afterwards, the buttons no longer appear."
+
+msgid "Apăsați **Inventar nou pentru Not ok**, ca să mutați liniile fără **E Ok** într-un document nou. Dacă primul document blochează locațiile, le blochează și cel nou. Blocarea se ridică după ce le validați pe amândouă."
+msgstr "Click **New inventory for Not Ok** to move the lines without **Is Ok** to a new document. If the first document locks the locations, the new one locks them too. The lock is lifted after you validate both."
+
+msgid "Apăsați **Elimină liniile Not ok**, dacă produsele nu se mai inventariază acum."
+msgstr "Click **Remove Not Ok** if the products are no longer counted now."
+
+msgid "6. Terminați numărarea"
+msgstr "6\\. Finish the count"
+
+msgid "La numărarea oarbă, apăsați **Terminare numărare**. Toate liniile au **E Ok**."
+msgstr "For a blind count, click **Finish Count**. All lines have **Is Ok**."
+
+msgid "Documentul trece în starea **Numărat** și liniile nu se mai pot modifica. Locațiile rămân blocate până la validare."
+msgstr "The document moves to the **Count Finished** state and the lines can no longer be changed. The locations stay locked until validation."
+
+msgid "Fără numărare oarbă, pasul este opțional. Un administrator de stoc poate redeschide numărarea cu **Reia numărarea**."
+msgstr "Without a blind count, the step is optional. A stock administrator can reopen the count with **Resume Count**."
+
+msgid "7. Verificați și validați"
+msgstr "7\\. Check and validate"
+
+msgid "Verificați pe document **Valoare teoretică**, **Valoare numărată** și **Valoare diferență**."
+msgstr "Check the **Theoretical Value**, **Counted Value** and **Difference Value** on the document."
+
+msgid "Apăsați **Validare inventar**."
+msgstr "Click **Validate Inventory**."
+
+msgid "**Valoare diferență** este o estimare, calculată înainte de validare. Valoarea înregistrată poate fi diferită, de exemplu la metoda FIFO. **Prețul** de pe linie poate stabili valoarea plusurilor. Nu îl modificați fără acordul contabilului."
+msgstr "The **Difference Value** is an estimate, calculated before validation. The posted value can differ, for example with the FIFO method. The **Price** on the line can set the value of surpluses. Do not change it without the accountant's approval."
+
+msgid "Odoo corectează stocul și trece documentul în starea **Validat**. Blocarea locațiilor se ridică."
+msgstr "Odoo corrects the stock and moves the document to the **Validated** state. The lock on the locations is lifted."
+
+msgid "![Documentul validat, cu valorile și butonul Mișcări produs](images/inv_12_document_validat.png)"
+msgstr "![Validated document, with the values and the Product Moves button](images/inv_12_document_validat.png)"
+
+msgid "Documentul validat, cu valorile și butonul Mișcări produs"
+msgstr "Validated document, with the values and the Product Moves button"
+
+msgid "8. Tipăriți documentele"
+msgstr "8\\. Print the documents"
+
+msgid "În meniul **Tipăriți**, alegeți **Diferențe inventar** pentru lista plusurilor și minusurilor."
+msgstr "In the **Print** menu, select **Inventory Diff** for the list of surpluses and shortages."
+
+msgid "Alegeți **Poziții inventar** pentru lista completă, cu cantitățile finale."
+msgstr "Select **Inventory Position** for the complete list, with the final quantities."
+
+msgid "Dacă firma folosește închiderea de inventar pentru România, documentul are și:"
+msgstr "If the company uses the inventory closing for Romania, the document also has:"
+
+msgid "datele comisiei de inventariere;"
+msgstr "the data of the inventory committee;"
+
+msgid "butoanele **Proces-Verbal Inventariere**, **Decizie Imputare** și **Decizie Casare**;"
+msgstr "the **Inventory Minutes**, **Imputation Decision** and **Scrap Decision** buttons;"
+
+msgid "tipul diferenței pe linie;"
+msgstr "the difference type on the line;"
+
+msgid "butonul **Generare note contabile**, după validare."
+msgstr "the **Generate Accounting Entries** button, after validation."
+
+msgid "Comisia stabilește tipul fiecărui minus: **Minus neimputabil**, **Minus justificat (fără ajustarea TVA)**, **Minus imputabil** sau **Casare**. Odoo propune **Minus neimputabil**. Tipul ales influențează TVA. Alegeți **Minus justificat** numai cu documente doveditoare."
+msgstr "The committee sets the type of each shortage: **Non-Imputable Shortage**, **Justified Shortage (no VAT adjustment)**, **Imputable Shortage** or **Scrap**. Odoo proposes **Non-Imputable Shortage**. The selected type affects VAT. Select **Justified Shortage (no VAT adjustment)** only with supporting documents."
+
+msgid "După validare, contabilul verifică tipurile și conturile, apoi apasă **Generare note contabile**. Odoo creează notele care lipsesc: diferențele de stoc, ajustarea TVA și imputarea. Folosiți butonul numai pe documentele pornite cu **Pornire inventar**."
+msgstr "After validation, the accountant checks the types and accounts, then clicks **Generate Accounting Entries**. Odoo creates the missing entries: the stock differences, the VAT adjustment and the recharge to the responsible person. Use the button only on documents started with **Start Inventory**."
+
+msgid "**Proces-Verbal Inventariere** tipărește comisia, gestionarul și diferențele. Verificați conținutul cu contabilul înainte de semnare."
+msgstr "**Inventory Minutes** prints the committee, the warehouse keeper and the differences. Check the content with the accountant before signing."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ce înseamnă **Valoare** în lista de numărare?"
+msgstr "What does **Value** mean in the count sheet?"
+
+msgid "Cantitatea faptică înmulțită cu **Preț** de pe linie."
+msgstr "The counted quantity multiplied by the **Price** on the line."
+
+msgid "Apare mesajul **Locația … este blocată de inventarul …, care este în desfășurare.**"
+msgstr "The message **Location … is locked by the inventory …, which is in progress.** appears."
+
+msgid "Așteptați validarea inventarului sau anulați-l. Apoi validați transferul din nou."
+msgstr "Wait for the inventory to be validated, or cancel it. Then validate the transfer again."
+
+msgid "Apare mesajul **Locația … este deja blocată de inventarul …** la pornire."
+msgstr "The message **Location … is already locked by the inventory …** appears on start."
+
+msgid "Validați sau anulați primul inventar. Altfel, porniți-l pe al doilea fără **Blochează locațiile**."
+msgstr "Validate or cancel the first inventory. Otherwise, start the second one without **Lock Locations**."
+
+msgid "Ați vândut în magazin cât timp locația era blocată."
+msgstr "You sold in the store while the location was locked."
+
+msgid "Dacă ați vândut după numărare, validați transferurile bonurilor după inventar, din **Operații → Transferuri → Livrări**. Dacă ați vândut înainte de numărare, nu le validați și anunțați contabilul: marfa s-ar descărca de două ori."
+msgstr "If you sold after the count, validate the transfers of the receipts after the inventory, from **Operations → Transfers → Deliveries**. If you sold before the count, do not validate them and tell the accountant: the goods would leave stock twice."
+
+msgid "Vreți să renunțați la inventar."
+msgstr "You want to abandon the inventory."
+
+msgid "Apăsați **Anulează inventar**. Documentul revine în ciornă și liniile se pierd."
+msgstr "Click **Cancel Inventory**. The document returns to draft and the lines are lost."
+
+msgid "Ați validat inventarul cu o cantitate greșită."
+msgstr "You validated the inventory with a wrong quantity."
+
+msgid "Un document validat nu se anulează. Faceți un inventar nou."
+msgstr "A validated document cannot be cancelled. Make a new inventory."
+
+msgid "Butonul **Validare inventar** nu apare."
+msgstr "The **Validate Inventory** button does not appear."
+
+msgid "La numărarea oarbă, apăsați întâi **Terminare numărare**. Verificați și rolul de administrator."
+msgstr "For a blind count, click **Finish Count** first. Also check the administrator role."
+

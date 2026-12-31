@@ -1,0 +1,238 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Jurnale de TVA – vânzări și cumpărări"
+msgstr "VAT journals – sales and purchases"
+
+msgid "Jurnalele de TVA arată, document cu document, baza și TVA-ul unei luni sau ale unui trimestru. Din ele verificați decontul de TVA (D300) și declarația 394. Conform art. 321 din Codul fiscal și pct. 101 din Norme (titlul VII), firma ține evidența operațiunilor de TVA pe fiecare perioadă fiscală."
+msgstr "The VAT journals show, document by document, the base and the VAT of a month or a quarter. Use them to check the VAT return (D300) and declaration 394. According to art. 321 of the Romanian Tax Code and point 101 of its Norms (title VII), the company keeps records of the VAT operations for each fiscal period."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Toate facturile perioadei sunt confirmate."
+msgstr "All the invoices of the period are confirmed."
+
+msgid "Fiecare regim de TVA are taxa lui, cu rândurile D300 configurate. Dacă o taxă lipsește din rânduri, cereți contabilului să o corecteze."
+msgstr "Each VAT regime has its own tax, with the D300 rows configured. If a tax is missing from the rows, ask the accountant to correct it."
+
+msgid "Ecranele apar numai dacă funcția de jurnale de TVA este instalată."
+msgstr "The screens appear only if the VAT journals function is installed."
+
+msgid "1. Deschideți jurnalul"
+msgstr "1\\. Open the journal"
+
+msgid "Deschideți **Contabilitate → Raportare**, grupul **Taxe și fiscalitate**."
+msgstr "Open **Accounting → Reporting**, the **Taxes & Fiscal** group."
+
+msgid "Apăsați **Jurnal TVA Cumpărări (RO)** ① sau **Jurnal TVA Vânzări (RO)** ②."
+msgstr "Click **VAT Purchase Journal (RO)** ① or **VAT Sales Journal (RO)** ②."
+
+msgid "![Meniul Raportare cu cele două jurnale de TVA](images/jtv_01_meniu.png)"
+msgstr "![The Reporting menu with the two VAT journals](images/jtv_01_meniu.png)"
+
+msgid "Meniul Raportare cu cele două jurnale de TVA"
+msgstr "The Reporting menu with the two VAT journals"
+
+msgid "2. Alegeți perioada"
+msgstr "2\\. Select the period"
+
+msgid "Apăsați butonul cu data ① și selectați luna sau trimestrul. Implicit este luna trecută."
+msgstr "Click the date button ① and select the month or the quarter. The default is the previous month."
+
+msgid "Perioada se stabilește după data contabilă. Folosiți aceeași perioadă ca în D300."
+msgstr "The period is based on the accounting date. Use the same period as in D300."
+
+msgid "Coloana **Rând D300** ② arată rândurile decontului pentru fiecare document."
+msgstr "The **D300 Rows** column ② shows the rows of the VAT return for each document."
+
+msgid "![Jurnalul de vânzări pe noiembrie 2026, cu coloana Rând D300](images/jtv_02_vanzari.png)"
+msgstr "![The sales journal for November 2026, with the D300 Rows column](images/jtv_02_vanzari.png)"
+
+msgid "Jurnalul de vânzări pe noiembrie 2026, cu coloana Rând D300"
+msgstr "The sales journal for November 2026, with the D300 Rows column"
+
+msgid "Pentru fiecare taxă folosită în perioadă apar coloanele **Bază** și **TVA**. Stornările apar cu minus."
+msgstr "For each tax used in the period, the **Base** and **VAT** columns appear. Reversals appear with a minus sign."
+
+msgid "3. Verificați totalurile"
+msgstr "3\\. Check the totals"
+
+msgid "Derulați tabelul spre dreapta."
+msgstr "Scroll the table to the right."
+
+msgid "Verificați coloana **TVA** ① și coloana **Total document (cu TVA)** ②."
+msgstr "Check the **VAT** column ① and the **Document Total (incl. VAT)** column ②."
+
+msgid "![Totalurile jurnalului de vânzări: TVA 2.215,00 lei și total 23.215,00 lei](images/jtv_03_vanzari_totaluri.png)"
+msgstr "![The totals of the sales journal: VAT 2,215.00 lei and total 23,215.00 lei](images/jtv_03_vanzari_totaluri.png)"
+
+msgid "Totalurile jurnalului de vânzări: TVA 2.215,00 lei și total 23.215,00 lei"
+msgstr "The totals of the sales journal: VAT 2,215.00 lei and total 23,215.00 lei"
+
+msgid "Coloana **TVA fără grile D300** trebuie să fie goală. O sumă în ea lipsește din decont, deci verificați documentul cu contabilul."
+msgstr "The **VAT without D300 Grids** column must be empty. An amount in it is missing from the VAT return, so check the document with the accountant."
+
+msgid "4. Verificați jurnalul de cumpărări"
+msgstr "4\\. Check the purchase journal"
+
+msgid "Deschideți **Jurnal TVA Cumpărări (RO)**."
+msgstr "Open **VAT Purchase Journal (RO)**."
+
+msgid "Comparați **Nr. document furnizor** ① cu numărul de pe factura primită."
+msgstr "Compare **Vendor Bill Number** ① with the number on the received bill."
+
+msgid "Verificați rândul din **Rând D300** ②."
+msgstr "Check the row in **D300 Rows** ②."
+
+msgid "![Jurnalul de cumpărări cu șase facturi de furnizor](images/jtv_04_cumparari.png)"
+msgstr "![The purchase journal with six vendor bills](images/jtv_04_cumparari.png)"
+
+msgid "Jurnalul de cumpărări cu șase facturi de furnizor"
+msgstr "The purchase journal with six vendor bills"
+
+msgid "La achizițiile cu taxare inversă, coloana **TVA colectată (taxare inversă)** arată TVA-ul colectat. TVA-ul deductibil este în coloana **TVA**."
+msgstr "For acquisitions with reverse charge, the **VAT Collected (Reverse Charge)** column shows the output VAT. The deductible VAT is in the **VAT** column."
+
+msgid "5. Comparați recapitulația cu D300"
+msgstr "5\\. Compare the recapitulation with D300"
+
+msgid "Sub rândul **Total** este blocul **Recapitulație pe rânduri D300**."
+msgstr "Under the **Total** row is the **D300 Recap** block."
+
+msgid "Comparați coloanele **Bază D300** ① și **TVA D300** ② cu raportul D300 al aceleiași perioade."
+msgstr "Compare the **D300 Base** ① and **D300 VAT** ② columns with the D300 report of the same period."
+
+msgid "![Recapitulația pe rânduri D300 din jurnalul de cumpărări; coloanele dintre denumiri și sume nu apar în imagine](images/jtv_05_recapitulatie.png)"
+msgstr "![The recapitulation by D300 rows in the purchase journal; the columns between the names and the amounts do not appear in the image](images/jtv_05_recapitulatie.png)"
+
+msgid "Recapitulația pe rânduri D300 din jurnalul de cumpărări; coloanele dintre denumiri și sume nu apar în imagine"
+msgstr "The recapitulation by D300 rows in the purchase journal; the columns between the names and the amounts do not appear in the image"
+
+msgid "În exemplul din capturi, sumele sunt:"
+msgstr "In the example in the screenshots, the amounts are:"
+
+msgid "Ce comparați"
+msgstr "What to compare"
+
+msgid "Suma"
+msgstr "Amount"
+
+msgid "Jurnal de vânzări, **TVA**"
+msgstr "Sales journal, **VAT**"
+
+msgid "2.215,00 lei"
+msgstr "2,215.00 lei"
+
+msgid "Jurnal de cumpărări, **TVA colectată (taxare inversă)**"
+msgstr "Purchase journal, **VAT Collected (Reverse Charge)**"
+
+msgid "1.218,00 lei"
+msgstr "1,218.00 lei"
+
+msgid "D300, rd. 19 (TVA colectată) și rulajul creditor 4427"
+msgstr "D300, row 19 (output VAT) and the credit turnover of 4427"
+
+msgid "3.433,00 lei"
+msgstr "3,433.00 lei"
+
+msgid "Jurnal de cumpărări, **TVA**; D300, rd. 35; rulajul debitor 4426"
+msgstr "Purchase journal, **VAT**; D300, row 35; the debit turnover of 4426"
+
+msgid "2.168,00 lei"
+msgstr "2,168.00 lei"
+
+msgid "Rulajele conturilor se compară fără nota de închidere a TVA. TVA nededusă apare la rd. 30, dar nu în 4426. Ajustările de la rd. 32 și 34 se verifică separat."
+msgstr "The account turnovers are compared without the VAT closing entry. The VAT that is not deducted appears on row 30, but not in 4426. The adjustments on rows 32 and 34 are checked separately."
+
+msgid "6. Exportați jurnalul"
+msgstr "6\\. Export the journal"
+
+msgid "Pentru PDF, apăsați **PDF** ①."
+msgstr "For PDF, click **PDF** ①."
+
+msgid "Pentru Excel, apăsați **XLSX** ②."
+msgstr "For Excel, click **XLSX** ②."
+
+msgid "![Butoanele PDF și XLSX ale jurnalului](images/jtv_06_export.png)"
+msgstr "![The PDF and XLSX buttons of the journal](images/jtv_06_export.png)"
+
+msgid "Butoanele PDF și XLSX ale jurnalului"
+msgstr "The PDF and XLSX buttons of the journal"
+
+msgid "PDF-ul are recapitulația D300 ca tabel separat și locurile **Întocmit** și **Verificat**. Numele pentru semnături se completează în **Setări → Contabilitate → Declarații ANAF România**."
+msgstr "The PDF has the D300 recapitulation as a separate table and the **Prepared by** and **Checked by** places. You enter the names for the signatures in **Settings → Accounting → Romanian ANAF Declarations**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Factură primită cu întârziere."
+msgstr "A bill received late."
+
+msgid "Apăsați **Documente → Documente datate înaintea perioadei**. Pentru rândul din decont, vedeți [Decontul de TVA (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)."
+msgstr "Click **Documents → Documents dated before the period**. For the row in the VAT return, see [The VAT return (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)."
+
+msgid "TVA la încasare."
+msgstr "Cash basis VAT."
+
+msgid "Factura apare în jurnalul lunii ei și în lunile următoare, cât mai are TVA neexigibil. Verificați coloana **TVA neexigibilă (TVA la încasare)** și comparați-o cu soldul contului 4428, separat la vânzări și la cumpărări."
+msgstr "The invoice appears in the journal of its month and in the following months, while it still has VAT that is not chargeable. Check the **Non-Eligible VAT (Cash Basis)** column and compare it with the balance of account 4428, separately for sales and for purchases."
+
+msgid "Vreți coloane fixe pe regimuri."
+msgstr "You want fixed columns by regime."
+
+msgid "Deschideți **Jurnal TVA Vânzări pe regimuri (RO)** sau varianta de cumpărări. Coloana **Alte operațiuni** trebuie să fie goală."
+msgstr "Open **VAT Sales Journal by Regime (RO)** or the version for purchases. The **Other operations** column must be empty."
+
+msgid "Firma deduce TVA pe bază de pro-rata."
+msgstr "The company deducts VAT on a pro rata basis."
+
+msgid "Jurnalul nu face acest calcul. Țineți-l separat, împreună cu contabilul."
+msgstr "The journal does not make this calculation. Keep it separately, together with the accountant."
+
+msgid "O factură lipsește din jurnal."
+msgstr "An invoice is missing from the journal."
+
+msgid "Liniile ei nu au nicio taxă. Dacă perioada nu este declarată și factura nu a fost transmisă în e-Factura, puneți taxa corectă. Altfel, stabiliți corecția cu contabilul. Operațiunile scutite sau neimpozabile au nevoie de taxa 0% potrivită."
+msgstr "Its lines have no tax. If the period is not declared and the invoice was not sent to e-Factura (the Romanian e-invoicing system), enter the correct tax. Otherwise, decide on the correction with the accountant. Exempt or non-taxable operations need the appropriate 0% tax."
+
+msgid "Coloanele pe taxe dispar."
+msgstr "The tax columns disappear."
+
+msgid "Dezactivați butonul **Comparație**."
+msgstr "Turn off the **Comparison** button."
+
+msgid "Vreți TVA colectată din taxarea inversă și în jurnalul de vânzări."
+msgstr "You want the output VAT from reverse charge in the sales journal too."
+
+msgid "Cereți administratorului bifa **Jurnale TVA - TVA colectată prin taxare inversă în jurnalul de vânzări**."
+msgstr "Ask the administrator to select **VAT Journals - Reverse Charge Collected VAT in Sales Journal**."
+
+msgid "Lista coloanelor pe regimuri se modifică din **Contabilitate → Configurare → Contabilitate → Coloane jurnale de TVA (RO)**, de către administratorul contabil."
+msgstr "The accounting administrator changes the list of columns by regime in **Accounting → Configuration → Accounting → VAT Journal Columns (RO)**."
+
+msgid "Mai departe: [Decontul de TVA (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md) și [Declarația 394 (D394)](declaratia-394-d394-generare-verificare-si-depunere.md)."
+msgstr "Next: [The VAT return (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md) and [Declaration 394 (D394)](declaratia-394-d394-generare-verificare-si-depunere.md)."
+
+msgid "**Proces:** CB043"
+msgstr "**Process:** CB043"
+

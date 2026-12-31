@@ -1,0 +1,331 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Fișa de magazie și balanța analitică a stocurilor"
+msgstr "Stock sheet and analytic stock balance"
+
+msgid "**Fișa de magazie** arată, în ordine cronologică, intrările și ieșirile unui produs, cu stocul după fiecare operațiune. **Balanța analitică** arată, pentru fiecare produs, soldul inițial, intrările, ieșirile și soldul final, în cantitate și valoare."
+msgstr "The **stock sheet** shows the receipts and issues of a product in chronological order, with the stock after each operation. The **analytic balance** shows, for each product, the opening balance, receipts, issues and closing balance, in quantity and value."
+
+msgid "Rapoartele din acest articol sunt funcții ale localizării românești. Apar numai dacă sunt instalate la dumneavoastră."
+msgstr "The reports in this article are features of the Romanian localization. They appear only if they are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Categoriile de produse au contul de stoc și contul de cheltuială potrivite, de exemplu **371** și **607** pentru mărfuri."
+msgstr "The product categories have the correct stock account and expense account, for example **371** and **607** for goods."
+
+msgid "Localizarea contabilă a stocului este instalată, deci livrările și minusurile de inventar generează automat nota 607 = 371."
+msgstr "The Romanian stock accounting localization is installed, so deliveries and inventory shortages generate the 607 = 371 journal entry automatically."
+
+msgid "Recepțiile, livrările și facturile din perioadă sunt validate."
+msgstr "The receipts, deliveries and invoices of the period are validated."
+
+msgid "Aveți acces la **Inventar** și drept de citire în **Contabilitate**."
+msgstr "You have access to **Inventory** and read access in **Accounting**."
+
+msgid "Fără localizarea contabilă a stocului, livrarea nu generează notă automată. Poate apărea o diferență până la factura de vânzare sau până la închiderea de stoc."
+msgstr "Without the stock accounting localization, a delivery does not generate an automatic journal entry. A difference can appear until the sales invoice or until the stock closing."
+
+msgid "1. Deschideți balanța analitică"
+msgstr "1\\. Open the analytic balance"
+
+msgid "Deschideți aplicația **Inventar**."
+msgstr "Open the **Inventory** app."
+
+msgid "Deschideți **Raportare → Balanță analitică stocuri**."
+msgstr "Open **Reporting → Analytic Stock Balance**."
+
+msgid "Raportul se deschide pe luna curentă. Sus alegeți perioada, **Gestiuni / Locații** și **Produse**."
+msgstr "The report opens on the current month. At the top, select the period, **Warehouses / Locations** and **Products**."
+
+msgid "![Raportul Balanță analitică stocuri, cu filtrele de perioadă, gestiuni și produse](images/fmg_01_raport_filtre.png)"
+msgstr "![Analytic Stock Balance report, with the period, warehouse and product filters](images/fmg_01_raport_filtre.png)"
+
+msgid "Raportul Balanță analitică stocuri, cu filtrele de perioadă, gestiuni și produse"
+msgstr "Analytic Stock Balance report, with the period, warehouse and product filters"
+
+msgid "2. Vizualizați balanța analitică"
+msgstr "2\\. View the analytic balance"
+
+msgid "Desfășurați rândul **Stocuri**."
+msgstr "Expand the **Stock** row."
+
+msgid "Desfășurați un cont de stoc, de exemplu **371000 Mărfuri**."
+msgstr "Expand a stock account, for example **371000 Goods**."
+
+msgid "Odoo afișează un rând pentru fiecare produs, cu stoc inițial, intrări, ieșiri și stoc final. Liniile fără produs apar la **Fără produs**."
+msgstr "Odoo shows a row for each product, with opening stock, receipts, issues and ending stock. Lines without a product appear under **Without product**."
+
+msgid "![Contul 371 desfășurat pe produse, cu Sold sintetic și Diferență](images/fmg_02_balanta_produse.png)"
+msgstr "![Account 371 expanded by product, with Synthetic Balance and Difference](images/fmg_02_balanta_produse.png)"
+
+msgid "Contul 371 desfășurat pe produse, cu Sold sintetic și Diferență"
+msgstr "Account 371 expanded by product, with Synthetic Balance and Difference"
+
+msgid "În exemplu, imprimanta multifuncțională are 10 bucăți și 4.000 lei la început. Are intrări de 5 bucăți și 2.300 lei, ieșiri de 9 bucăți și 3.780 lei. Stocul final este 6 bucăți și 2.520 lei."
+msgstr "In the example, the multifunction printer has 10 units and 4,000 lei at the start. It has receipts of 5 units and 2,300 lei and issues of 9 units and 3,780 lei. The ending stock is 6 units and 2,520 lei."
+
+msgid "3. Vizualizați fișa de magazie"
+msgstr "3\\. View the stock sheet"
+
+msgid "Desfășurați un produs."
+msgstr "Expand a product."
+
+msgid "Prima linie este **Stoc inițial**. Urmează fiecare mișcare, cu data și documentul. Coloanele de stoc final arată stocul după acea mișcare."
+msgstr "The first line is **Opening Stock**. Then comes each move, with its date and document. The ending stock columns show the stock after that move."
+
+msgid "![Fișa de magazie a imprimantei multifuncționale, cu stoc inițial și mișcările](images/fmg_03_fisa_produs.png)"
+msgstr "![Stock sheet of the multifunction printer, with opening stock and moves](images/fmg_03_fisa_produs.png)"
+
+msgid "Fișa de magazie a imprimantei multifuncționale, cu stoc inițial și mișcările"
+msgstr "Stock sheet of the multifunction printer, with opening stock and moves"
+
+msgid "4. Verificați Sold sintetic și Diferență"
+msgstr "4\\. Check the Synthetic Balance and the Difference"
+
+msgid "**Sold sintetic** este soldul din notele contabile."
+msgstr "The **Synthetic Balance** is the balance from the journal entries."
+
+msgid "**Diferență** este valoarea stocului minus soldul sintetic."
+msgstr "The **Difference** is the stock value minus the synthetic balance."
+
+msgid "În mod normal, **Diferență** este zero. În exemplul de mai sus, imprimanta multifuncțională are stoc de 2.520 lei și sold sintetic de 2.520 lei."
+msgstr "Normally, the **Difference** is zero. In the example above, the multifunction printer has a stock of 2,520 lei and a synthetic balance of 2,520 lei."
+
+msgid "O diferență apare când un document lipsește sau când cineva face o notă manuală. Exemplu: recepționați 4 tonere a câte 90 lei, iar factura nu a sosit. Stocul crește cu 360 lei, soldul sintetic nu se schimbă, deci **Diferență** este 360 lei."
+msgstr "A difference appears when a document is missing or when someone posts a manual entry. Example: you receive 4 toners at 90 lei each and the bill has not arrived. The stock increases by 360 lei and the synthetic balance does not change, so the **Difference** is 360 lei."
+
+msgid "5. Deschideți înregistrările contabile și explicația"
+msgstr "5\\. Open the accounting entries and the explanation"
+
+msgid "Pe linia contului sau a produsului, apăsați pictograma ⋮."
+msgstr "On the account or product line, click the ⋮ icon."
+
+msgid "Selectați **Înregistrări contabile**, ca să vedeți liniile din care se calculează soldul sintetic."
+msgstr "Select **Journal Items** to see the lines from which the synthetic balance is calculated."
+
+msgid "![Meniul liniei tonerului, cu Înregistrări contabile și Explică diferența](images/fmg_04_meniu_linie.png)"
+msgstr "![Menu of the toner line, with Journal Items and Explain the Difference](images/fmg_04_meniu_linie.png)"
+
+msgid "Meniul liniei tonerului, cu Înregistrări contabile și Explică diferența"
+msgstr "Menu of the toner line, with Journal Items and Explain the Difference"
+
+msgid "Selectați **Explică diferența**."
+msgstr "Select **Explain the Difference**."
+
+msgid "Verificați suma și deschideți documentele cu **Mișcări** sau **Comenzi**."
+msgstr "Check the amount and open the documents with **Moves** or **Orders**."
+
+msgid "![Explică diferența pentru toner: 360 lei din recepția nefacturată](images/fmg_05_explica_diferenta.png)"
+msgstr "![Explain the Difference for the toner: 360 lei from the unbilled receipt](images/fmg_05_explica_diferenta.png)"
+
+msgid "Explică diferența pentru toner: 360 lei din recepția nefacturată"
+msgstr "Explain the Difference for the toner: 360 lei from the unbilled receipt"
+
+msgid "Fereastra arată și ce este de făcut. Textul depinde de **Valorizare**:"
+msgstr "The window also shows what to do. The text depends on **Valuation**:"
+
+msgid "La **Perpetuă (la facturare)**, Odoo cere înregistrarea facturii."
+msgstr "For **Perpetual (at invoicing)**, Odoo asks you to record the bill."
+
+msgid "La **Periodică (la închidere)**, Odoo propune închiderea de stoc. Pentru o recepție nefacturată, nu o faceți."
+msgstr "For **Periodic (at closing)**, Odoo proposes the stock closing. For an unbilled receipt, do not run it."
+
+msgid "Pentru recepția din exemplu:"
+msgstr "For the receipt in the example:"
+
+msgid "Dacă factura sosește în aceeași lună, înregistrați factura."
+msgstr "If the bill arrives in the same month, record the bill."
+
+msgid "Dacă nu sosește până la sfârșitul lunii, anunțați contabilul: marfa și datoria se înregistrează prin contul **408**."
+msgstr "If it does not arrive by the end of the month, tell the accountant: the goods and the liability are recorded through account **408**."
+
+msgid "Butonul **Rezumă cu AI** trimite cifrele unui serviciu de AI, deci folosiți-l doar dacă firma permite."
+msgstr "The **Summarize with AI** button sends the figures to an AI service, so use it only if the company allows it."
+
+msgid "6. Generați nota de regularizare, numai după verificare"
+msgstr "6\\. Generate the adjustment entry, only after you check"
+
+msgid "**Atenție:** Odoo postează nota imediat, pentru toate conturile de stoc. Verificați întâi cauza cu **Explică diferența** și stabiliți data cu contabilul."
+msgstr "**Warning:** Odoo posts the entry immediately, for all stock accounts. First check the cause with **Explain the Difference** and agree on the date with the accountant."
+
+msgid "Cu localizarea contabilă instalată, notele se fac la fiecare mișcare. Închiderea nu este un pas lunar obligatoriu."
+msgstr "With the accounting localization installed, the entries are made on each move. The closing is not a mandatory monthly step."
+
+msgid "Nota de închidere aduce **Diferență** la zero, dar nu corectează cauza:"
+msgstr "The closing entry brings the **Difference** to zero, but it does not correct the cause:"
+
+msgid "Cauza diferenței"
+msgstr "Cause of the difference"
+
+msgid "Ce face nota"
+msgstr "What the entry does"
+
+msgid "Urmarea"
+msgstr "Consequence"
+
+msgid "Recepție fără factură"
+msgstr "Receipt without a bill"
+
+msgid "Debit **371**, credit **607**."
+msgstr "Debit **371**, credit **607**."
+
+msgid "Nu apare datoria la furnizor, iar cheltuiala scade nejustificat. La sosirea facturii, marfa se înregistrează a doua oară pe **371**."
+msgstr "The vendor liability does not appear and the expense decreases without justification. When the bill arrives, the goods are recorded a second time on **371**."
+
+msgid "Notă manuală pe **371**"
+msgstr "Manual entry on **371**"
+
+msgid "Compensează suma notei prin **607**."
+msgstr "It offsets the entry amount through **607**."
+
+msgid "O corecție voită își pierde efectul, iar o greșeală se mută în cheltuieli."
+msgstr "An intentional correction loses its effect, and a mistake moves to expenses."
+
+msgid "Marfă în tranzit între depozite"
+msgstr "Goods in transit between warehouses"
+
+msgid "Înregistrează marfa pe **371**, deși este deja pe contul de transfer."
+msgstr "It records the goods on **371**, although they are already on the transfer account."
+
+msgid "Marfa apare de două ori. Finalizați întâi recepțiile din tranzit."
+msgstr "The goods appear twice. First complete the receipts in transit."
+
+msgid "Dacă marfa vine cu aviz, bifați **Aviz** pe recepție, înainte de validare. Odoo face atunci nota 371 = 408, iar diferența nu apare."
+msgstr "If the goods arrive with a delivery notice, select **L10N Ro Notice** on the receipt, before you validate it. Odoo then makes the 371 = 408 entry and no difference appears."
+
+msgid "Dacă contabilul confirmă regularizarea:"
+msgstr "If the accountant confirms the adjustment:"
+
+msgid "Deschideți **Contabilitate → Examinare → Inventar → Evaluare stoc**."
+msgstr "Open **Accounting → Review → Inventory → Inventory Valuation**."
+
+msgid "Verificați data și comparați **Stoc final** cu **Stoc final (val.)** din balanța analitică."
+msgstr "Check the date and compare **Ending Stock** with **Closing Stock (Value)** in the analytic balance."
+
+msgid "Suma notei este **Diferență** din balanță, nu **Variație stoc** din această pagină."
+msgstr "The entry amount is the **Difference** from the balance, not the **Stock Variation** on this page."
+
+msgid "Dacă pagina arată sume la **Facturi de primit** sau **Facturi de emis**, cereți acordul contabilului."
+msgstr "If the page shows amounts under **Bills to Receive** or **Invoices to be Issued**, ask the accountant for approval."
+
+msgid "Apăsați **Generează înregistrare**."
+msgstr "Click **Generate Entry**."
+
+msgid "![Pagina Evaluarea stocurilor, cu data, stocul final și butonul Generează înregistrare](images/fmg_06_evaluare_stocuri.png)"
+msgstr "![Inventory Valuation page, with the date, the ending stock and the Generate Entry button](images/fmg_06_evaluare_stocuri.png)"
+
+msgid "Pagina Evaluarea stocurilor, cu data, stocul final și butonul Generează înregistrare"
+msgstr "Inventory Valuation page, with the date, the ending stock and the Generate Entry button"
+
+msgid "După notă, verificați din nou balanța."
+msgstr "After the entry, check the balance again."
+
+msgid "7. Filtrați și deschideți fișa din produs"
+msgstr "7\\. Filter and open the stock sheet from the product"
+
+msgid "Folosiți filtrele de perioadă, **Gestiuni / Locații** și **Produse**."
+msgstr "Use the period, **Warehouses / Locations** and **Products** filters."
+
+msgid "În fișa produsului, apăsați **Fișă de magazie**. Butonul poate fi sub **Mai mult**."
+msgstr "On the product form, click **Stock Sheet**. The button can be under **More**."
+
+msgid "![Butonul Fișă de magazie din fișa produsului](images/fmg_07_buton_produs.png)"
+msgstr "![Stock Sheet button on the product form](images/fmg_07_buton_produs.png)"
+
+msgid "Butonul Fișă de magazie din fișa produsului"
+msgstr "Stock Sheet button on the product form"
+
+msgid "Raportul se deschide filtrat pe produs."
+msgstr "The report opens filtered on the product."
+
+msgid "8. Tipăriți fișa de magazie pe o gestiune"
+msgstr "8\\. Print the stock sheet for a warehouse"
+
+msgid "Deschideți **Inventar → Raportare → Raport Fișă de magazie**."
+msgstr "Open **Inventory → Reporting → Romanian Stock Sheet Report**."
+
+msgid "Completați **Locație** și verificați **Data**."
+msgstr "Fill in **Location** and check the **Date**."
+
+msgid "Opțional, completați **Numai pentru produsele**."
+msgstr "Optionally, fill in **Only for products**."
+
+msgid "Apăsați **Afișare fișă** sau **Tipărire fișă**."
+msgstr "Click **Show Sheet** or **Show Sheet Pdf**."
+
+msgid "![Fereastra raportului, cu locația, perioada, produsele și butoanele](images/fmg_08_parametri_fisa.png)"
+msgstr "![Report window, with the location, period, products and buttons](images/fmg_08_parametri_fisa.png)"
+
+msgid "Fereastra raportului, cu locația, perioada, produsele și butoanele"
+msgstr "Report window, with the location, period, products and buttons"
+
+msgid "**Afișare fișă** deschide un tabel pe conturi. Treceți pe **Listă** ca să vedeți mișcările. Rândul **INITIAL** este soldul de început, iar **FINAL** este soldul de sfârșit."
+msgstr "**Show Sheet** opens a table by account. Switch to **List** to see the moves. The **INITIAL** row is the opening balance and **FINAL** is the closing balance."
+
+msgid "![Lista mișcărilor, cu rândurile INITIAL și FINAL](images/fmg_09_lista_miscari.png)"
+msgstr "![List of moves, with the INITIAL and FINAL rows](images/fmg_09_lista_miscari.png)"
+
+msgid "Lista mișcărilor, cu rândurile INITIAL și FINAL"
+msgstr "List of moves, with the INITIAL and FINAL rows"
+
+msgid "**Tipărire fișă** produce PDF-ul cu stocul după fiecare operație. Folosiți-l ca fișă de magazie (cod 14-3-8, OMFP 2634/2015). Fișa se ține separat pe fiecare loc de depozitare, deci alegeți o singură gestiune la **Locație**. În tabel, **Preț unitar** este media simplă a mișcărilor."
+msgstr "**Show Sheet Pdf** produces the PDF with the stock after each operation. Use it as the stock sheet (form code 14-3-8, OMFP 2634/2015). A separate sheet is kept for each storage place, so select a single warehouse in **Location**. In the table, **Unit Price** is the simple average of the moves."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare linia **Fără cont de stoc**."
+msgstr "The **No Stock Account** line appears."
+
+msgid "Completați contul de stoc pe categoria produselor."
+msgstr "Fill in the stock account on the product category."
+
+msgid "Un transfer între depozite apare ca ieșire și intrare sau nu apare în raportul general."
+msgstr "A transfer between warehouses appears as an issue and a receipt, or does not appear in the general report."
+
+msgid "Este o mutare între gestiuni, nu o vânzare. Filtrați pe **Gestiuni / Locații** ca să urmăriți o singură gestiune."
+msgstr "It is a move between warehouses, not a sale. Filter by **Warehouses / Locations** to follow a single warehouse."
+
+msgid "Factura sosește după o închidere care a acoperit recepția."
+msgstr "The bill arrives after a closing that covered the receipt."
+
+msgid "Anunțați contabilul: marfa este de două ori pe **371**. El alege corecția."
+msgstr "Tell the accountant: the goods are on **371** twice. The accountant chooses the correction."
+
+msgid "Luna se încheie, iar factura pentru marfa primită nu a sosit."
+msgstr "The month ends and the bill for the received goods has not arrived."
+
+msgid "Contabilul înregistrează datoria prin **408** și corectează nota la sosirea facturii. Nu folosiți **Generează înregistrare** în locul acestei note."
+msgstr "The accountant records the liability through **408** and corrects the entry when the bill arrives. Do not use **Generate Entry** instead of this entry."
+
+msgid "**Diferență** este diferită de zero după închidere."
+msgstr "The **Difference** is not zero after the closing."
+
+msgid "Deschideți **Explică diferența** și tratați cauzele rămase cu contabilul."
+msgstr "Open **Explain the Difference** and handle the remaining causes with the accountant."
+
+msgid "**Proces:** ST007"
+msgstr "**Process:** ST007"
+

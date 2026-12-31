@@ -1,0 +1,187 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Aprobare cerere de concediu"
+msgstr "Approve a time off request"
+
+msgid "Aprobatorul și responsabilul de concedii aprobă sau refuză cererile angajaților."
+msgstr "The approver and the time off manager approve or refuse the requests of the employees."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Tipul de concediu stabilește cine aprobă (articolul [Configurare tipuri de concediu](configurare-tipuri-de-concediu.md)):"
+msgstr "The time off type sets who approves (article [Configure time off types](configurare-tipuri-de-concediu.md)):"
+
+msgid "**Aprobatorul angajatului** aprobă cererile angajaților care îl au în fișă."
+msgstr "The **Time Off Approver** approves the requests of the employees who have this person on their form."
+
+msgid "**Responsabilul de concedii** aprobă cererile tuturor angajaților."
+msgstr "The **time off manager** approves the requests of all employees."
+
+msgid "Aprobatorul și responsabilul de Resurse Umane se completează în fișa angajatului:"
+msgstr "The approver and the Human Resources responsible are set on the employee form:"
+
+msgid "Deschideți fișa și pagina **Setări**."
+msgstr "Open the form and the **Settings** tab."
+
+msgid "În secțiunea **Aprobatori**, completați **Concediu** și **Responsabil HR**."
+msgstr "In the **Approvers** section, fill in **Time Off** and **HR Responsible**."
+
+msgid "![Secțiunea Aprobatori din fișa angajatului, cu Responsabil HR și Concediu](images/apr_01_aprobatori.png)"
+msgstr "![The Approvers section of the employee form, with HR Responsible and Time Off](images/apr_01_aprobatori.png)"
+
+msgid "Secțiunea Aprobatori din fișa angajatului, cu Responsabil HR și Concediu"
+msgstr "The Approvers section of the employee form, with HR Responsible and Time Off"
+
+msgid "Odoo dă utilizatorului din câmpul **Concediu** dreptul de a aproba cereri."
+msgstr "Odoo gives the user in the **Time Off** field the right to approve requests."
+
+msgid "1. Deschideți cererile în așteptare"
+msgstr "1\\. Open the pending requests"
+
+msgid "Deschideți **Concediu → Management → Concediu**."
+msgstr "Open **Time Off → Management → Time Off**."
+
+msgid "Odoo aplică filtrul **În așteptarea mea** și arată cererile care așteaptă decizia dumneavoastră."
+msgstr "Odoo applies the **Waiting For Me** filter and shows the requests that wait for your decision."
+
+msgid "![Cererea în așteptare, cu butoanele Aprobă și Refuzați](images/apr_02_lista.png)"
+msgstr "![The pending request, with the Approve and Refuse buttons](images/apr_02_lista.png)"
+
+msgid "Cererea în așteptare, cu butoanele Aprobă și Refuzați"
+msgstr "The pending request, with the Approve and Refuse buttons"
+
+msgid "2. Dați prima aprobare"
+msgstr "2\\. Give the first approval"
+
+msgid "Apăsați **Aprobă** în listă sau deschideți cererea și verificați perioada și descrierea."
+msgstr "Click **Approve** in the list, or open the request and check the period and the description."
+
+msgid "Dacă sunteți de acord, apăsați **Aprobă**. Dacă nu, apăsați **Refuzați**."
+msgstr "If you agree, click **Approve**. If not, click **Refuse**."
+
+msgid "![Formularul cererii, cu butoanele Aprobă și Refuzați](images/apr_03_formular.png)"
+msgstr "![The request form, with the Approve and Refuse buttons](images/apr_03_formular.png)"
+
+msgid "Formularul cererii, cu butoanele Aprobă și Refuzați"
+msgstr "The request form, with the Approve and Refuse buttons"
+
+msgid "La tipurile cu două etape, de exemplu **Concediu Plătit**, cererea trece în starea **A doua aprobare**."
+msgstr "For types with two steps, for example **Paid Time Off**, the request moves to the **Second Approval** state."
+
+msgid "Dacă sunteți și aprobator, și responsabil de concedii, o singură apăsare poate aproba cererea complet."
+msgstr "If you are both the approver and the time off manager, a single click can approve the request completely."
+
+msgid "3. Validați cererea"
+msgstr "3\\. Validate the request"
+
+msgid "Responsabilul de concedii face acest pas."
+msgstr "The time off manager does this step."
+
+msgid "Apăsați **Validează** pe rândul cererii."
+msgstr "Click **Validate** on the line of the request."
+
+msgid "![Cererea în starea A doua aprobare, cu butonul Validează](images/apr_04_a_doua.png)"
+msgstr "![The request in the Second Approval state, with the Validate button](images/apr_04_a_doua.png)"
+
+msgid "Cererea în starea A doua aprobare, cu butonul Validează"
+msgstr "The request in the Second Approval state, with the Validate button"
+
+msgid "Puteți valida și din formular."
+msgstr "You can also validate from the form."
+
+msgid "![Formularul cererii în starea A doua aprobare](images/apr_05_validare.png)"
+msgstr "![The request form in the Second Approval state](images/apr_05_validare.png)"
+
+msgid "Formularul cererii în starea A doua aprobare"
+msgstr "The request form in the Second Approval state"
+
+msgid "4. Verificați rezultatul"
+msgstr "4\\. Check the result"
+
+msgid "Cererea trece în starea **Aprobat(a)**. Odoo adaugă în istoricul cererii un mesaj de acceptare."
+msgstr "The request moves to the **Approved** state. Odoo adds an acceptance message to the history of the request."
+
+msgid "![Cererea aprobată, cu mesajul de acceptare în istoric](images/apr_06_aprobat.png)"
+msgstr "![The approved request, with the acceptance message in the history](images/apr_06_aprobat.png)"
+
+msgid "Cererea aprobată, cu mesajul de acceptare în istoric"
+msgstr "The approved request, with the acceptance message in the history"
+
+msgid "Alocați zile la mai mulți angajați"
+msgstr "Allocate days to several employees"
+
+msgid "Aveți nevoie de dreptul de responsabil de concedii."
+msgstr "You need the time off manager access right."
+
+msgid "Deschideți **Concediu → Management → Alocări**."
+msgstr "Open **Time Off → Management → Allocations**."
+
+msgid "Apăsați **Alocare de grup nouă**."
+msgstr "Click **New Group Allocation**."
+
+msgid "Selectați angajații. Un câmp gol înseamnă toți angajații."
+msgstr "Select the employees. An empty field means all employees."
+
+msgid "Selectați **Tip Concediu**, perioada de valabilitate și numărul de zile la **Alocare**."
+msgstr "Select **Time Off Type**, the validity period and the number of days in **Allocation**."
+
+msgid "Apăsați **Alocați timp liber**."
+msgstr "Click **Allocate Time Off**."
+
+msgid "![Fereastra Alocare de grup nouă, cu tipul de concediu și 20 de zile](images/apr_07_alocare_grup.png)"
+msgstr "![The New Group Allocation window, with the time off type and 20 days](images/apr_07_alocare_grup.png)"
+
+msgid "Fereastra Alocare de grup nouă, cu tipul de concediu și 20 de zile"
+msgstr "The New Group Allocation window, with the time off type and 20 days"
+
+msgid "Pentru o cerere de concediu pentru mai mulți angajați, folosiți **Timp liber de grup nou** din lista de concedii."
+msgstr "For a time off request for several employees, use **New Group Time Off** from the time off list."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu vedeți cererea în listă"
+msgstr "You do not see the request in the list"
+
+msgid "Ștergeți filtrul **În așteptarea mea** și verificați aprobatorul din fișa angajatului."
+msgstr "Remove the **Waiting For Me** filter and check the approver on the employee form."
+
+msgid "Nu vedeți butonul de aprobare"
+msgstr "You do not see the approval button"
+
+msgid "Nu aveți dreptul pentru această etapă. Cereți aprobarea persoanei potrivite."
+msgstr "You do not have the access right for this step. Ask the right person for the approval."
+
+msgid "Vreți un raport"
+msgstr "You want a report"
+
+msgid "Deschideți meniul **Concediu → Raportare**."
+msgstr "Open the menu **Time Off → Reporting**."
+
+msgid "Vedeți și articolul [Cerere de concediu](cerere-de-concediu.md)."
+msgstr "See also the article [Time off request](cerere-de-concediu.md)."
+
+msgid "**Proces:** RU005"
+msgstr "**Process:** RU005"
+

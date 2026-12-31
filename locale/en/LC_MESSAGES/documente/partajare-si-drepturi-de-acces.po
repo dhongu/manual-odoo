@@ -1,0 +1,157 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Partajare și drepturi de acces"
+msgstr "Sharing and access rights"
+
+msgid "În **Documente** dați acces la un folder sau la un fișier utilizatorilor interni și contactelor externe."
+msgstr "In **Documents**, you give internal users and external contacts access to a folder or a file."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drept de editare asupra folderului sau fișierului."
+msgstr "You have editing rights on the folder or file."
+
+msgid "Contactul are o adresă de e-mail."
+msgstr "The contact has an email address."
+
+msgid "1. Deschideți partajarea"
+msgstr "1\\. Open the sharing window"
+
+msgid "Deschideți **Documente**, în vizualizarea listă."
+msgstr "Open **Documents**, in the list view."
+
+msgid "Bifați folderul sau fișierul."
+msgstr "Select the folder or file."
+
+msgid "Apăsați **Partajează**."
+msgstr "Click **Share**."
+
+msgid "![Un folder bifat în listă și butonul Partajează](images/dpa1_partajeaza.png)"
+msgstr "![A folder selected in the list and the Share button](images/dpa1_partajeaza.png)"
+
+msgid "Un folder bifat în listă și butonul Partajează"
+msgstr "A folder selected in the list and the Share button"
+
+msgid "2. Invitați o persoană"
+msgstr "2\\. Invite a person"
+
+msgid "Scrieți numele sau adresa de e-mail în **Adăugați persoane sau adrese de e-mail**."
+msgstr "Type the name or email address in **Add people or email addresses**."
+
+msgid "La **Rol**, alegeți **Telespectator** (doar vede) sau **Editor** (poate modifica)."
+msgstr "In **Role**, choose **Viewer** (can only see) or **Editor** (can edit)."
+
+msgid "Decideți dacă **Notificare** rămâne activă."
+msgstr "Decide whether **Notification** stays enabled."
+
+msgid "**Atenție:** cu **Notificare** activă, Odoo trimite un e-mail persoanei când apăsați **Partajează**."
+msgstr "**Warning:** with **Notification** enabled, Odoo sends an email to the person when you click **Share**."
+
+msgid "![Invitarea unui contact, cu rolul, notificarea dezactivată și butonul Partajează](images/dpa2_invitatie.png)"
+msgstr "![Inviting a contact, with the role, the notification disabled, and the Share button](images/dpa2_invitatie.png)"
+
+msgid "Invitarea unui contact, cu rolul, notificarea dezactivată și butonul Partajează"
+msgstr "Inviting a contact, with the role, the notification disabled, and the Share button"
+
+msgid "Accesul dat pe folder se aplică și fișierelor din folder."
+msgstr "Access given on a folder also applies to the files in the folder."
+
+msgid "3. Activați accesul pentru persoane externe"
+msgstr "3\\. Enable access for external people"
+
+msgid "Dacă persoana nu este utilizator al bazei, la următoarea deschidere Odoo afișează un avertisment. Partajarea externă este dezactivată, deci persoana nu are încă acces."
+msgstr "If the person is not a user of the database, Odoo shows a warning at the next opening. External sharing is disabled, so the person does not have access yet."
+
+msgid "Deschideți din nou **Partajează**."
+msgstr "Open **Share** again."
+
+msgid "Apăsați **Activează accesul și salvează**."
+msgstr "Click **Enable access and save**."
+
+msgid "![Avertismentul despre partajarea externă dezactivată, cu linkul de activare](images/dpa3_extern.png)"
+msgstr "![The warning about disabled external sharing, with the activation link](images/dpa3_extern.png)"
+
+msgid "Avertismentul despre partajarea externă dezactivată, cu linkul de activare"
+msgstr "The warning about disabled external sharing, with the activation link"
+
+msgid "Odoo setează **Acces prin link** pe **Telespectator** și **Descoperibil** pe **Nu**."
+msgstr "Odoo sets **Access through link** to **Viewer** and **Discoverable** to **No**."
+
+msgid "**Atenție:** după activare, oricine are linkul vede fișierele, fără cont și fără parolă. Persoana care primește linkul îl poate trimite mai departe."
+msgstr "**Warning:** after activation, anyone who has the link sees the files, without an account and without a password. The person who receives the link can forward it."
+
+msgid "4. Verificați accesul general"
+msgstr "4\\. Check the general access"
+
+msgid "La **Persoane cu acces**, schimbați rolul dacă este nevoie."
+msgstr "Under **People with access**, change the role if needed."
+
+msgid "La **Utilizatori interni**, alegeți **Telespectator**, **Editor** sau **Fără**. Regula se aplică celor care nu sunt în listă."
+msgstr "In **Internal Users**, choose **Viewer**, **Editor**, or **None**. The rule applies to users who are not in the list."
+
+msgid "La **Acces prin link**, alegeți **Fără**, **Telespectator** sau **Editor**."
+msgstr "In **Access through link**, choose **None**, **Viewer**, or **Editor**."
+
+msgid "Apăsați **Copiază linkuri** pentru a trimite adresa persoanei."
+msgstr "Click **Copy Links** to send the address to the person."
+
+msgid "Dacă ați modificat ceva, apăsați **Salvează**. Altfel apăsați **Finalizat**."
+msgstr "If you changed something, click **Save**. Otherwise, click **Done**."
+
+msgid "![Accesul general, cu utilizatorii interni, accesul prin link și butoanele Finalizat și Copiază linkuri](images/dpa4_acces.png)"
+msgstr "![The general access, with internal users, access through link, and the Done and Copy Links buttons](images/dpa4_acces.png)"
+
+msgid "Accesul general, cu utilizatorii interni, accesul prin link și butoanele Finalizat și Copiază linkuri"
+msgstr "The general access, with internal users, access through link, and the Done and Copy Links buttons"
+
+msgid "Așa arată un folder partajat, deschis fără autentificare. Vizitatorul poate descărca fișierele."
+msgstr "This is how a shared folder looks when you open it without signing in. The visitor can download the files."
+
+msgid "![Pagina publică a folderului partajat, cu fișierele și butonul Descarcă tot](images/dpa5_link_public.png)"
+msgstr "![The public page of the shared folder, with the files and the Download All button](images/dpa5_link_public.png)"
+
+msgid "Pagina publică a folderului partajat, cu fișierele și butonul Descarcă tot"
+msgstr "The public page of the shared folder, with the files and the Download All button"
+
+msgid "Când partajarea nu mai este necesară, alegeți **Fără** la **Acces prin link** și salvați. Linkul nu mai funcționează."
+msgstr "When sharing is no longer necessary, choose **None** in **Access through link** and save. The link no longer works."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Accesul trebuie să expire singur."
+msgstr "The access must expire automatically."
+
+msgid "La persoana din listă, folosiți **Setează data expirării**."
+msgstr "On the person in the list, use **Set Expiration Date**."
+
+msgid "Vreți să retrageți accesul unei persoane."
+msgstr "You want to withdraw the access of a person."
+
+msgid "La persoana din listă, folosiți **Eliminare membru**, apoi salvați."
+msgstr "On the person in the list, use **Remove Member**, then save."
+
+msgid "**Proces:** DC003"
+msgstr "**Process:** DC003"
+

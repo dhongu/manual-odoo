@@ -1,0 +1,238 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Rezolvarea și închiderea cererii"
+msgstr "Resolving and closing the request"
+
+msgid "După verificare, stabiliți ce primește clientul, pregătiți documentele și închideți cererea."
+msgstr "After the check, decide what the customer receives, prepare the documents and close the request."
+
+msgid "1. Alegeți rezolvarea"
+msgstr "1\\. Select the resolution"
+
+msgid "În **Rezolvare**, selectați una dintre opțiunile din tabel."
+msgstr "In **Resolution**, select one of the options in the table."
+
+msgid "Rezolvare"
+msgstr "Resolution"
+
+msgid "Ce documente pregătiți"
+msgstr "What documents you prepare"
+
+msgid "**Trimitem alt produs**"
+msgstr "**Send a replacement**"
+
+msgid "**Comandă de înlocuire** și, dacă există taxă, **Factură taxă**"
+msgstr "**Replacement Order** and, if there is a fee, **Fee Invoice**"
+
+msgid "**Reparăm și returnăm**"
+msgstr "**Repair and return**"
+
+msgid "niciun document de bani"
+msgstr "no money document"
+
+msgid "**Returnăm banii**"
+msgstr "**Refund the money**"
+
+msgid "**Notă credit**; completați **IBAN pentru returnarea banilor**"
+msgstr "**Credit Note**; fill in **IBAN For The Refund**"
+
+msgid "**Banii rămân în contul clientului**"
+msgstr "**Keep the money as customer credit**"
+
+msgid "**Notă credit**, fără IBAN"
+msgstr "**Credit Note**, without IBAN"
+
+msgid "**Cerere refuzată**"
+msgstr "**Request refused**"
+
+msgid "![Cererea verificată, cu Returnăm banii în Rezolvare, IBAN-ul și butonul Notă credit](../images/rm_15_rezolvare.png)"
+msgstr "![The inspected request, with Refund the money in Resolution, the IBAN and the Credit Note button](../images/rm_15_rezolvare.png)"
+
+msgid "Cererea verificată, cu Returnăm banii în Rezolvare, IBAN-ul și butonul Notă credit"
+msgstr "The inspected request, with Refund the money in Resolution, the IBAN and the Credit Note button"
+
+msgid "Opțional, completați **Motiv de închidere**, pentru raportare."
+msgstr "Optionally, fill in **Closing Reason**, for reporting."
+
+msgid "Coloanele **Înlocuit cu** și **Observație** sunt ascunse la început. Le activați din selectorul de coloane al listei de produse."
+msgstr "The **Replaced With** and **Remark** columns are hidden at first. Activate them from the column selector of the product list."
+
+msgid "2. Pregătiți nota de credit"
+msgstr "2\\. Prepare the credit note"
+
+msgid "Apăsați **Notă credit**. Odoo creează nota în ciornă, legată de factura clientului."
+msgstr "Click **Credit Note**. Odoo creates the note as a draft, linked to the customer invoice."
+
+msgid "Deschideți-o cu butonul **Notă de credit** și verificați totalul."
+msgstr "Open it with the **Credit Note** button and check the total."
+
+msgid "![Nota de credit în ciornă](../images/rm_26_nota.png)"
+msgstr "![The draft credit note](../images/rm_26_nota.png)"
+
+msgid "Nota de credit în ciornă"
+msgstr "The draft credit note"
+
+msgid "Totalul notei este egal cu **Total** de pe cerere. Dacă există taxă de manipulare, Odoo face și o factură separată pentru taxă, tot în ciornă."
+msgstr "The note total is equal to the **Total** on the request. If there is a handling fee, Odoo also creates a separate invoice for the fee, also as a draft."
+
+msgid "Nota minus factura de taxă dă suma din **De returnat clientului**. Linia de taxă apare și pe comanda inițială a clientului."
+msgstr "The note minus the fee invoice gives the amount in **Refundable To The Customer**. The fee line also appears on the original order of the customer."
+
+msgid "**Atenție:** contabilul confirmă nota din **Contabilitate → Clienți → Note credit**. Abia atunci ea devine document contabil. Dacă nota intră în RO e-Factura, contabilul o transmite în cel mult 5 zile lucrătoare de la emitere."
+msgstr "**Warning:** the accountant confirms the note from **Accounting → Customers → Credit Notes**. Only then does it become an accounting document. If the note goes into RO e-Factura, the accountant sends it within 5 working days from issue."
+
+msgid "Nota păstrează cota TVA a facturii inițiale. La facturile în valută, nota păstrează și cursul facturii inițiale. Dacă modificați data facturii în ciornă, contabilul verifică din nou cursul."
+msgstr "The note keeps the VAT rate of the original invoice. On invoices in foreign currency, the note also keeps the exchange rate of the original invoice. If you change the invoice date in the draft, the accountant checks the rate again."
+
+msgid "Un produs fără factură confirmată nu primește notă de credit. Ajustați comanda."
+msgstr "A product without a confirmed invoice does not get a credit note. Adjust the order."
+
+msgid "Dacă produsul s-a vândut cu bon fiscal, cereți contabilului documentele de retur. Nu se emite bon fiscal negativ."
+msgstr "If the product was sold with a fiscal receipt, ask the accountant for the return documents. A negative fiscal receipt is not issued."
+
+msgid "Dacă produsele au fost facturate pe mai multe facturi, contabilul leagă nota de factura potrivită."
+msgstr "If the products were invoiced on several invoices, the accountant links the note to the right invoice."
+
+msgid "La **Banii rămân în contul clientului**, suma se compensează cu o factură neîncasată sau cu factura următoare. Alegeți această rezolvare doar cu acordul clientului. Altfel, returnați banii."
+msgstr "With **Keep the money as customer credit**, the amount is offset against an unpaid invoice or the next invoice. Select this resolution only with the customer's agreement. Otherwise, refund the money."
+
+msgid "3. Trimiteți produsul înlocuitor sau înapoi"
+msgstr "3\\. Send the replacement product or send it back"
+
+msgid "Pentru înlocuire, apăsați **Comandă de înlocuire**. Odoo creează o ofertă cu produsul la preț 0."
+msgstr "For a replacement, click **Replacement Order**. Odoo creates a quotation with the product at price 0."
+
+msgid "![Cererea verificată, cu butonul Comandă de înlocuire](../images/rm_27_inlocuire.png)"
+msgstr "![The inspected request, with the Replacement Order button](../images/rm_27_inlocuire.png)"
+
+msgid "Cererea verificată, cu butonul Comandă de înlocuire"
+msgstr "The inspected request, with the Replacement Order button"
+
+msgid "Folosiți prețul 0 doar pentru același produs, dat în schimb în garanție."
+msgstr "Use price 0 only for the same product, given in exchange under warranty."
+
+msgid "Pentru alt produs, chiar de aceeași valoare, faceți notă de credit și o comandă nouă, facturată."
+msgstr "For another product, even of the same value, create a credit note and a new, invoiced order."
+
+msgid "Produsul înlocuitor pleacă cu aviz de însoțire, cu numărul cererii și cauza reală."
+msgstr "The replacement product leaves with a delivery notice, with the request number and the real cause."
+
+msgid "La garanție, scrieți pe aviz „înlocuire în garanție, fără factură”."
+msgstr "For a warranty, write on the notice “warranty replacement, no invoice”."
+
+msgid "Stabiliți cu contabilul tratamentul TVA și celelalte documente."
+msgstr "Decide with the accountant the VAT treatment and the other documents."
+
+msgid "Coloana **Înlocuit cu** pune alt produs pe ofertă, tot cu preț 0. Folosiți-o numai cu acordul contabilului."
+msgstr "The **Replaced With** column puts another product on the quotation, also at price 0. Use it only with the agreement of the accountant."
+
+msgid "Verificați cantitatea și unitatea din ofertă. Odoo păstrează unitatea liniei returnate, de exemplu duzina. Dacă produsul nou are o unitate incompatibilă, Odoo pune unitatea lui, cu aceeași cantitate."
+msgstr "Check the quantity and the unit on the quotation. Odoo keeps the unit of the returned line, for example the dozen. If the new product has an incompatible unit, Odoo sets its unit, with the same quantity."
+
+msgid "Dacă există taxă, apăsați **Factură taxă** înainte de **Rezolvat**."
+msgstr "If there is a fee, click **Fee Invoice** before **Resolved**."
+
+msgid "Când verificarea nu găsește defectul, marfa rămâne a clientului. Țineți-o separat, nu o repuneți în stoc și restituiți-o cu aviz. Contabilul o urmărește în afara bilanțului."
+msgstr "When the check does not find the defect, the goods remain the property of the customer. Keep them separate, do not put them back in stock and return them with a delivery notice. The accountant follows them off balance sheet."
+
+msgid "Dacă marfa a intrat deja în stoc printr-un transfer de retur validat, apăsați **Trimite înapoi la client** și confirmați. Transferul de ieșire folosește curierul cererii."
+msgstr "If the goods have already entered stock through a validated return transfer, click **Ship Back To Customer** and confirm. The outgoing transfer uses the courier of the request."
+
+msgid "![Cererea verificată, cu butonul Trimite înapoi la client](../images/rm_28_inapoi.png)"
+msgstr "![The inspected request, with the Ship Back To Customer button](../images/rm_28_inapoi.png)"
+
+msgid "Cererea verificată, cu butonul Trimite înapoi la client"
+msgstr "The inspected request, with the Ship Back To Customer button"
+
+msgid "4. Închideți cererea"
+msgstr "4\\. Close the request"
+
+msgid "Apăsați **Rezolvat**. Clientul primește e-mailul de rezolvare."
+msgstr "Click **Resolved**. The customer receives the resolution email."
+
+msgid "În portal, clientul vede toate etapele bifate, rezolvarea și textul din **Ce îi spunem clientului**."
+msgstr "In the portal, the customer sees all stages checked, the resolution and the text from **What We Tell The Customer**."
+
+msgid "![Pagina din portal a unei cereri rezolvate, cu rezolvarea Returnăm banii](../images/rm_08_rezolvat.png)"
+msgstr "![The portal page of a resolved request, with the Refund the money resolution](../images/rm_08_rezolvat.png)"
+
+msgid "Pagina din portal a unei cereri rezolvate, cu rezolvarea Returnăm banii"
+msgstr "The portal page of a resolved request, with the Refund the money resolution"
+
+msgid "La o taxă de manipulare, portalul și fișa arată taxa și ce se întâmplă cu banii."
+msgstr "With a handling fee, the portal and the slip show the fee and what happens to the money."
+
+msgid "5. Urmăriți retururile"
+msgstr "5\\. Follow the returns"
+
+msgid "Deschideți **Retururi → Analiză**:"
+msgstr "Open **Returns → Analysis**:"
+
+msgid "**Retururi pe luni și tipuri**, pentru evoluția cererilor;"
+msgstr "**Returns By Month And Type**, for the trend of requests;"
+
+msgid "**Produse returnate**, pentru cantitățile returnate, cu motivul și verdictul."
+msgstr "**Returned Products**, for the returned quantities, with reason and verdict."
+
+msgid "![Graficul retururilor pe luni, împărțit pe tipuri](../images/rm_19_analiza.png)"
+msgstr "![The chart of returns by month, split by type](../images/rm_19_analiza.png)"
+
+msgid "Graficul retururilor pe luni, împărțit pe tipuri"
+msgstr "The chart of returns by month, split by type"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Mesaj"
+msgstr "Message"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "**Ca să dăm banii înapoi avem nevoie de IBAN-ul clientului**"
+msgstr "**To send the money back we need the customer's IBAN**"
+
+msgid "completați IBAN-ul sau sunați clientul"
+msgstr "fill in the IBAN or call the customer"
+
+msgid "**Alege ce facem**"
+msgstr "**Choose what we do**"
+
+msgid "completați **Rezolvare**"
+msgstr "fill in **Resolution**"
+
+msgid "**… nu are nicio factură înregistrată**"
+msgstr "**… has no posted invoice**"
+
+msgid "ajustați comanda în loc de notă de credit"
+msgstr "adjust the order instead of creating a credit note"
+
+msgid "**Această cerere reține o taxă de manipulare**"
+msgstr "**This request withholds a handling fee**"
+
+msgid "setați produsul pentru taxă, apoi apăsați din nou **Notă credit**"
+msgstr "set the product for the fee, then click **Credit Note** again"
+
+msgid "**Taxa de manipulare se facturează pe comanda de vânzare**"
+msgstr "**The handling fee is invoiced on the sale order**"
+
+msgid "împărțiți cererea pe comenzi sau confirmați comanda"
+msgstr "split the request by order or confirm the order"
+
+msgid "O cerere refuzată, anulată sau rezolvată se poate deschide din nou cu **Redeschide**. Butonul **Anulează** închide o cerere fără rezolvare."
+msgstr "A refused, canceled or resolved request can be opened again with **Reopen**. The **Cancel** button closes a request without a resolution."
+

@@ -1,0 +1,253 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Comandă de vânzare abonament"
+msgstr "Subscription sales order"
+
+msgid "O ofertă cu un produs recurent și cu un plan devine abonament la confirmare. Odoo facturează apoi la fiecare perioadă."
+msgstr "A quotation with a recurring product and a plan becomes a subscription when you confirm it. Odoo then invoices it every period."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Există un produs de abonament (vedeți [Configurare produse](configurare-produse.md))."
+msgstr "A subscription product exists (see [Product setup](configurare-produse.md))."
+
+msgid "Există un plan recurent (vedeți [Configurare plan recurent](configurare-plan-recurent.md))."
+msgstr "A recurring plan exists (see [Recurring plan setup](configurare-plan-recurent.md))."
+
+msgid "Contabilul a verificat contul pentru veniturile amânate, cum arată secțiunea următoare."
+msgstr "The accountant has checked the account for deferred revenue, as the next section shows."
+
+msgid "Verificați contul de venituri amânate"
+msgstr "Check the deferred revenue account"
+
+msgid "Când perioada facturată trece în altă lună, Odoo împarte venitul pe luni. Folosește contul din setări."
+msgstr "When the invoiced period runs into another month, Odoo splits the revenue by month. It uses the account from the settings."
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, blocul **Conturi implicite**."
+msgstr "Open **Accounting → Configuration → Settings**, the **Default Accounts** block."
+
+msgid "La **Înregistrări de venituri amânate**, verificați **Venit amânat**. Contul corect este 472 Venituri înregistrate în avans."
+msgstr "At **Deferred Revenue Entries**, check **Deferred Revenue**. The correct account is 472 Deferred revenue."
+
+msgid "![Setarea Înregistrări de venituri amânate, cu contul 472 încadrat](images/su_15_cont_amanare.png)"
+msgstr "![The Deferred Revenue Entries setting, with account 472 highlighted](images/su_15_cont_amanare.png)"
+
+msgid "Setarea Înregistrări de venituri amânate, cu contul 472 încadrat"
+msgstr "The Deferred Revenue Entries setting, with account 472 highlighted"
+
+msgid "**Atenție:** în Odoo standard, contul propus la instalare poate fi greșit, de exemplu un cont din grupa 16. Verificați contul înainte de prima factură. Setarea cere drepturi de contabilitate."
+msgstr "**Warning:** in standard Odoo, the account proposed at installation can be wrong, for example an account from group 16. Check the account before the first invoice. The setting requires accounting access rights."
+
+msgid "1. Creați oferta"
+msgstr "1\\. Create the quotation"
+
+msgid "Deschideți **Abonamente → Abonamente → Oferte**."
+msgstr "Open **Subscriptions → Subscriptions → Quotations**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "Puteți crea oferta și din **Vânzări** sau **CRM**."
+msgstr "You can also create the quotation from **Sales** or **CRM**."
+
+msgid "2. Alegeți clientul și planul"
+msgstr "2\\. Select the customer and the plan"
+
+msgid "Alegeți **Client**."
+msgstr "Select the **Customer**."
+
+msgid "Adăugați produsul recurent. Câmpul **Plan recurent** apare după aceea."
+msgstr "Add the recurring product. The **Recurring Plan** field appears after that."
+
+msgid "Alegeți **Plan recurent**."
+msgstr "Select the **Recurring Plan**."
+
+msgid "Dacă abonamentul are o dată de final, completați **Până la**."
+msgstr "If the subscription has an end date, fill in **Until**."
+
+msgid "**Expirare** este altceva: arată până când este valabilă oferta."
+msgstr "**Expiration** is something else: it shows how long the quotation is valid."
+
+msgid "![Clientul, planul recurent și data de final](images/su_10_oferta.png)"
+msgstr "![The customer, the recurring plan and the end date](images/su_10_oferta.png)"
+
+msgid "Clientul, planul recurent și data de final"
+msgstr "The customer, the recurring plan and the end date"
+
+msgid "3. Verificați liniile"
+msgstr "3\\. Check the lines"
+
+msgid "Completați cantitatea și verificați prețul și taxa."
+msgstr "Fill in the quantity and check the price and the tax."
+
+msgid "4. Trimiteți și confirmați"
+msgstr "4\\. Send and confirm"
+
+msgid "Pentru a trimite oferta prin e-mail, apăsați **Trimite**."
+msgstr "To send the quotation by email, click **Send**."
+
+msgid "Când clientul acceptă, apăsați **Confirmă**."
+msgstr "When the customer accepts, click **Confirm**."
+
+msgid "Comanda primește starea **În desfășurare**. Odoo completează **Următoarea factură client**."
+msgstr "The order gets the **In Progress** state. Odoo fills in **Next Invoice**."
+
+msgid "5. Facturați"
+msgstr "5\\. Invoice"
+
+msgid "Odoo facturează singur abonamentele scadente, printr-o acțiune programată zilnică."
+msgstr "Odoo invoices the due subscriptions on its own, through a daily scheduled action."
+
+msgid "**Atenție:** acțiunea programată confirmă factura și o trimite clientului prin e-mail, fără să vă întrebe. Verificați datele înainte de scadență."
+msgstr "**Warning:** the scheduled action confirms the invoice and sends it to the customer by email, without asking you. Check the data before the due date."
+
+msgid "E-mailul nu înlocuiește e-Factura. Transmiteți factura în SPV în cel mult 5 zile lucrătoare de la emitere, și pentru firme, și pentru persoane fizice. Verificați **Stare E-Factura** pe fiecare factură."
+msgstr "In Romania, the email does not replace e-Factura (the national electronic invoicing system). Send the invoice to SPV (the ANAF private virtual space) within 5 working days from the issue date, both for companies and for individuals. Check **E-Factura Status** on each invoice."
+
+msgid "Puteți factura și manual:"
+msgstr "You can also invoice manually:"
+
+msgid "Apăsați **Crează factura**."
+msgstr "Click **Create Invoice**."
+
+msgid "Alegeți **Factură normală** și apăsați **Creează ciornă**."
+msgstr "Select **Regular invoice** and click **Create Draft**."
+
+msgid "![Abonamentul activ, cu data următoarei facturi](images/su_11_activ.png)"
+msgstr "![The active subscription, with the next invoice date](images/su_11_activ.png)"
+
+msgid "Abonamentul activ, cu data următoarei facturi"
+msgstr "The active subscription, with the next invoice date"
+
+msgid "Verificați data facturii, perioada, contul și taxa de pe linie."
+msgstr "Check the invoice date, the period, the account and the tax on the line."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Apăsați **Trimite**. Verificați că este bifată **Trimite E-Factura către SPV**."
+msgstr "Click **Send**. Check that **Send E-Factura to SPV** is selected."
+
+msgid "![Fereastra de trimitere a facturii, cu bifa Trimite E-Factura către SPV](images/su_13_trimite.png)"
+msgstr "![The invoice sending window, with the Send E-Factura to SPV checkbox](images/su_13_trimite.png)"
+
+msgid "Fereastra de trimitere a facturii, cu bifa Trimite E-Factura către SPV"
+msgstr "The invoice sending window, with the Send E-Factura to SPV checkbox"
+
+msgid "**Atenție:** confirmarea înregistrează factura în contabilitate. Cât timp factura este ciornă, acțiunea programată sare peste abonament."
+msgstr "**Warning:** confirming posts the invoice in accounting. While the invoice is a draft, the scheduled action skips the subscription."
+
+msgid "![Ciorna facturii cu perioada abonamentului](images/su_12_ciorna.png)"
+msgstr "![The draft invoice with the subscription period](images/su_12_ciorna.png)"
+
+msgid "Ciorna facturii cu perioada abonamentului"
+msgstr "The draft invoice with the subscription period"
+
+msgid "Exemplu pentru un serviciu de 200 lei plus TVA 21%, cu perioada în aceeași lună cu factura. Conturile depind de configurare, deci confirmați-le cu contabilul."
+msgstr "Example for a service of 200 lei plus 21% VAT, with the period in the same month as the invoice. The accounts depend on the configuration, so confirm them with the accountant."
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "4111 Clienți"
+msgstr "4111 Customers"
+
+msgid "242,00"
+msgstr "242.00"
+
+msgid "704 Venituri din servicii prestate"
+msgstr "704 Revenue from services rendered"
+
+msgid "200,00"
+msgstr "200.00"
+
+msgid "4427 TVA colectată"
+msgstr "4427 Output VAT"
+
+msgid "42,00"
+msgstr "42.00"
+
+msgid "Dacă perioada trece în altă lună, Odoo face și note de amânare. Venitul trece prin contul 472 și revine în 704 în fiecare lună. Exemplu: un abonament anual de 2.000 lei, facturat integral, aduce în venituri câte 166,67 lei pentru fiecare lună întreagă."
+msgstr "If the period runs into another month, Odoo also creates deferral entries. The revenue goes through account 472 and returns to 704 every month. Example: an annual subscription of 2,000 lei, invoiced in full, adds 166.67 lei to revenue for each full month."
+
+msgid "La facturare, nota de amânare mută venitul: Dr 704 = Cr 472. Apoi, lunar: Dr 472 = Cr 704. Notele apar automat dacă generarea este setată la validarea facturii. La calculul pe zile, sumele lunare diferă."
+msgstr "On invoicing, the deferral entry moves the revenue: Dr 704 = Cr 472. Then, every month: Dr 472 = Cr 704. The entries appear automatically if generation is set to run when the invoice is validated. With day-based calculation, the monthly amounts differ."
+
+msgid "TVA nu se împarte pe luni. Dacă facturați la începutul perioadei, TVA devine exigibilă la data facturii sau la încasarea avansului, dacă aceasta este anterioară. Dacă facturați după prestare, contează data prestării. Regula diferă la TVA la încasare."
+msgstr "VAT is not split by month. If you invoice at the start of the period, VAT becomes chargeable on the invoice date or when the advance is collected, if that is earlier. If you invoice after the service is provided, the date of the service counts. The rule is different for cash basis VAT."
+
+msgid "După facturare, **Următoarea factură client** trece la perioada următoare. Butonul **Facturi** arată facturile abonamentului."
+msgstr "After invoicing, **Next Invoice** moves to the next period. The **Invoices** button shows the subscription invoices."
+
+msgid "![Data următoarei facturi și butonul Facturi](images/su_14_urmatoarea.png)"
+msgstr "![The next invoice date and the Invoices button](images/su_14_urmatoarea.png)"
+
+msgid "Data următoarei facturi și butonul Facturi"
+msgstr "The next invoice date and the Invoices button"
+
+msgid "6. Modificați, reînnoiți sau închideți"
+msgstr "6\\. Change, renew or close"
+
+msgid "**Vânzare suplimentară**: adăugați produse sau cantități pe abonament. Odoo calculează prețul numai pentru zilele rămase până la următoarea factură."
+msgstr "**Upsell**: add products or quantities to the subscription. Odoo calculates the price only for the days left until the next invoice."
+
+msgid "**Reînnoire**: Odoo creează o ofertă nouă, care începe la data următoarei facturi."
+msgstr "**Renew**: Odoo creates a new quotation, which starts on the next invoice date."
+
+msgid "**Închide**: alegeți data și **Motiv**, apoi apăsați **Trimite** din fereastră."
+msgstr "**Close**: select the date and the **Reason**, then click **Submit** in the window."
+
+msgid "**Atenție:** la închidere, Odoo nu returnează singur suma pentru zilele nefolosite. Dacă ați convenit returnarea, faceți o notă de credit din factura inițială, numai pentru perioada neprestată. Păstrați taxa din factura inițială. Transmiteți nota și în e-Factura, apoi verificați soldul contului 472 și **Următoarea factură client**."
+msgstr "**Warning:** on closing, Odoo does not refund the amount for unused days on its own. If you agreed on a refund, create a credit note from the original invoice, only for the period not provided. Keep the tax from the original invoice. Send the credit note through e-Factura too, then check the balance of account 472 and **Next Invoice**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce se întâmplă"
+msgstr "What happens"
+
+msgid "Data **Până la** este atinsă"
+msgstr "The **Until** date is reached"
+
+msgid "Odoo închide abonamentul prin acțiune programată."
+msgstr "Odoo closes the subscription through a scheduled action."
+
+msgid "Factura rămâne neplătită peste termenul din **Închidere automată**"
+msgstr "The invoice stays unpaid beyond the **Automatic Closing** term"
+
+msgid "Odoo închide abonamentul. Factura rămâne de încasat."
+msgstr "Odoo closes the subscription. The invoice is still to be collected."
+
+msgid "Clientul are card salvat"
+msgstr "The customer has a saved card"
+
+msgid "Odoo încearcă încasarea automată; aceasta cere un procesator de plăți."
+msgstr "Odoo tries to collect the payment automatically; this requires a payment provider."
+
+msgid "**Proces:** AB003"
+msgstr "**Process:** AB003"
+

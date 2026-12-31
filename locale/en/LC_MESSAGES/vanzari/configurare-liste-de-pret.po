@@ -1,0 +1,292 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurare liste de preț"
+msgstr "Pricelist configuration"
+
+msgid "O listă de prețuri conține reguli care schimbă prețul de vânzare. Regulile depind de produs, categorie, cantitate sau perioadă."
+msgstr "A pricelist contains rules that change the sales price. The rules depend on the product, category, quantity or period."
+
+msgid "Atribuiți lista unui client, iar Odoo calculează prețul pe ofertele lui. Prețul calculat este o propunere: îl puteți modifica pe linie."
+msgstr "Assign the list to a customer, and Odoo calculates the price on their quotations. The calculated price is a proposal: you can change it on the line."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drepturi de administrator în **Vânzări**."
+msgstr "You have administrator access rights in **Sales**."
+
+msgid "Produsele au completat câmpul **Preț vânzare**."
+msgstr "The products have the **Sales Price** field filled in."
+
+msgid "1. Activați listele de prețuri"
+msgstr "1\\. Activate pricelists"
+
+msgid "Deschideți **Vânzări → Configurare → Setări**."
+msgstr "Open **Sales → Configuration → Settings**."
+
+msgid "În secțiunea **Prețuri**, bifați **Liste de prețuri** și apăsați **Salvează**."
+msgstr "In the **Pricing** section, select **Pricelists** and click **Save**."
+
+msgid "![Setările de vânzări, cu opțiunea Liste de prețuri încadrată](images/vz006_01_setari.png)"
+msgstr "![The sales settings, with the Pricelists option highlighted](images/vz006_01_setari.png)"
+
+msgid "Setările de vânzări, cu opțiunea Liste de prețuri încadrată"
+msgstr "The sales settings, with the Pricelists option highlighted"
+
+msgid "**Atenție:** dacă debifați opțiunea, Odoo arhivează listele de prețuri active."
+msgstr "**Warning:** if you clear the option, Odoo archives the active pricelists."
+
+msgid "2. Creați lista"
+msgstr "2\\. Create the list"
+
+msgid "Deschideți **Vânzări → Produse → Liste de prețuri**."
+msgstr "Open **Sales → Products → Pricelists**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista listelor de prețuri, cu butonul Nou(ă) încadrat](images/vz006_02_liste.png)"
+msgstr "![The list of pricelists, with the New button highlighted](images/vz006_02_liste.png)"
+
+msgid "Lista listelor de prețuri, cu butonul Nou(ă) încadrat"
+msgstr "The list of pricelists, with the New button highlighted"
+
+msgid "Completați numele, de exemplu „Listă En-gros”."
+msgstr "Fill in the name, for example “Wholesale list”."
+
+msgid "Verificați **Moneda**. Opțional, completați **Groupuri țări**."
+msgstr "Check the **Currency**. Optionally, fill in **Country Groups**."
+
+msgid "În pagina **Prețuri de vânzare**, apăsați **Adăugă o linie**."
+msgstr "On the **Sales Prices** tab, click **Add a line**."
+
+msgid "![Lista de prețuri, cu numele și linkul Adăugă o linie încadrate](images/vz006_03_lista.png)"
+msgstr "![The pricelist, with the name and the Add a line link highlighted](images/vz006_03_lista.png)"
+
+msgid "Lista de prețuri, cu numele și linkul Adăugă o linie încadrate"
+msgstr "The pricelist, with the name and the Add a line link highlighted"
+
+msgid "3. Definiți regula"
+msgstr "3\\. Define the rule"
+
+msgid "La **Aplică la**, selectați **Produs** sau **Categorie**. Un câmp gol înseamnă toate produsele."
+msgstr "At **Apply To**, select **Product** or **Category**. An empty field means all products."
+
+msgid "Selectați **Tip preț**. Completați câmpurile lui."
+msgstr "Select the **Price Type**. Fill in its fields."
+
+msgid "Apăsați **Salvează & Închide**, apoi salvați lista."
+msgstr "Click **Save & Close**, then save the list."
+
+msgid "![Fereastra regulii, cu Tip preț, Preț de bază și butonul Salvează & Închide încadrate](images/vz006_05_formula.png)"
+msgstr "![The rule window, with Price Type, Based price and the Save & Close button highlighted](images/vz006_05_formula.png)"
+
+msgid "Fereastra regulii, cu Tip preț, Preț de bază și butonul Salvează & Închide încadrate"
+msgstr "The rule window, with Price Type, Based price and the Save & Close button highlighted"
+
+msgid "Tip preț"
+msgstr "Price Type"
+
+msgid "Ce completați"
+msgstr "What to fill in"
+
+msgid "**Reducere**"
+msgstr "**Discount**"
+
+msgid "Procentul scăzut din preț. O valoare negativă este o majorare."
+msgstr "The percentage deducted from the price. A negative value is an increase."
+
+msgid "**Formulă**"
+msgstr "**Formula**"
+
+msgid "**Preț de bază** (preț de vânzare, cost sau altă listă), **Reducere**, **Rotunjește la** și **Taxă suplimentară**."
+msgstr "**Based price** (sales price, cost or another list), **Discount**, **Round off to** and **Extra Fee**."
+
+msgid "**Preț fixat**"
+msgstr "**Fixed Price**"
+
+msgid "Suma în moneda listei."
+msgstr "The amount in the currency of the list."
+
+msgid "**Rotunjește la** aduce prețul la un multiplu al valorii. **Taxă suplimentară** este o sumă adăugată după rotunjire."
+msgstr "**Round off to** brings the price to a multiple of the value. **Extra Fee** is an amount added after rounding."
+
+msgid "**Sfat:** pentru prețuri terminate în 9,99, rotunjiți la 10 și puneți suplimentul -0,01."
+msgstr "**Tip:** for prices ending in 9.99, round to 10 and set the extra fee to -0.01."
+
+msgid "Pentru o regulă de la o anumită cantitate, completați **Cantitate minimă**. Pentru o perioadă, completați **Perioadă de valabilitate**, inclusiv ora de sfârșit."
+msgstr "For a rule that applies from a certain quantity, fill in **Min Quantity**. For a period, fill in **Validity Period**, including the end time."
+
+msgid "4. Atribuiți lista clientului"
+msgstr "4\\. Assign the list to the customer"
+
+msgid "Deschideți fișa clientului, pagina **Vânzări & Achiziții**."
+msgstr "Open the customer form, **Sales & Purchase** tab."
+
+msgid "La **Listă de prețuri**, selectați lista și salvați."
+msgstr "At **Pricelist**, select the list and save."
+
+msgid "![Fișa clientului, cu câmpul Listă de prețuri încadrat](images/vz006_07_client.png)"
+msgstr "![The customer form, with the Pricelist field highlighted](images/vz006_07_client.png)"
+
+msgid "Fișa clientului, cu câmpul Listă de prețuri încadrat"
+msgstr "The customer form, with the Pricelist field highlighted"
+
+msgid "5. Verificați prețul pe ofertă"
+msgstr "5\\. Check the price on the quotation"
+
+msgid "Creați o ofertă pentru client și adăugați produsul."
+msgstr "Create a quotation for the customer and add the product."
+
+msgid "Verificați **Listă de prețuri** și prețul de pe linie."
+msgstr "Check the **Pricelist** and the price on the line."
+
+msgid "![Oferta cu Lista En-gros și linia cu reducere de 10 la sută încadrate](images/vz006_06_oferta.png)"
+msgstr "![The quotation with the Wholesale list and the line with a 10 percent discount highlighted](images/vz006_06_oferta.png)"
+
+msgid "Oferta cu Lista En-gros și linia cu reducere de 10 la sută încadrate"
+msgstr "The quotation with the Wholesale list and the line with a 10 percent discount highlighted"
+
+msgid "În exemplu, 10 scaune la 500 lei primesc reducerea de 10%, deci totalul fără taxe este 4.500 lei."
+msgstr "In the example, 10 chairs at 500 lei get the 10% discount, so the untaxed total is 4,500 lei."
+
+msgid "Puteți selecta altă listă pe ofertă. Odoo recalculează atunci prețurile. Prețurile și reducerile introduse manual se pot pierde."
+msgstr "You can select another list on the quotation. Odoo then recalculates the prices. Manually entered prices and discounts can be lost."
+
+msgid "Adăugați mai multe reguli deodată"
+msgstr "Add several rules at once"
+
+msgid "Funcția există dacă firma are instalată opțiunea de reguli de preț în masă."
+msgstr "The function exists if the company has the bulk price rules option installed."
+
+msgid "Deschideți lista și apăsați **Adaugă reguli**."
+msgstr "Open the list and click **Add Rules**."
+
+msgid "La **Aplică pe**, selectați **Produse**, **Variante produs** sau **Categorii de produse**. Adăugați elementele."
+msgstr "At **Apply On**, select **Products**, **Product Variants** or **Product Categories**. Add the items."
+
+msgid "Completați cantitatea, perioada și tipul de preț. La tipul de preț, reducerea se numește **Discount**."
+msgstr "Fill in the quantity, the period and the price type. In the price type, the reduction is called **Discount**."
+
+msgid "La **Dacă regula există**, selectați ce face Odoo, apoi apăsați **Adaugă reguli**."
+msgstr "At **If a Rule Exists**, select what Odoo does, then click **Add Rules**."
+
+msgid "![Fereastra Adaugă reguli în lista de prețuri, cu butonul Adaugă reguli încadrat](images/vz006_08_reguli_masa.png)"
+msgstr "![The Add rules to pricelist window, with the Add Rules button highlighted](images/vz006_08_reguli_masa.png)"
+
+msgid "Fereastra Adaugă reguli în lista de prețuri, cu butonul Adaugă reguli încadrat"
+msgstr "The Add rules to pricelist window, with the Add Rules button highlighted"
+
+msgid "Variantele sunt **Păstrează regula existentă**, **Actualizează regula existentă** și **Adaugă o regulă nouă**. O regulă există dacă are același produs, aceeași cantitate minimă și aceeași perioadă."
+msgstr "The options are **Keep the existing rule**, **Update the existing rule** and **Add a new rule**. A rule exists if it has the same product, the same minimum quantity and the same period."
+
+msgid "Din lista de produse puteți porni aceeași fereastră: bifați produsele și selectați **Adaugă în lista de prețuri** din meniul de acțiuni."
+msgstr "You can start the same window from the list of products: select the products and choose **Add to Pricelist** from the actions menu."
+
+msgid "Aplicați aceeași formulă pe mai multe reguli"
+msgstr "Apply the same formula to several rules"
+
+msgid "Deschideți lista și apăsați **Aplică formula**."
+msgstr "Open the list and click **Apply Formula**."
+
+msgid "Bifați ce schimbați: calculul prețului, cantitatea minimă sau perioada de valabilitate."
+msgstr "Select what you change: the price computation, the minimum quantity or the validity period."
+
+msgid "Completați valorile și apăsați **Aplică**."
+msgstr "Fill in the values and click **Apply**."
+
+msgid "![Fereastra Aplică formula, cu butonul Aplică încadrat](images/vz006_09_formula_masa.png)"
+msgstr "![The Apply Formula window, with the Apply button highlighted](images/vz006_09_formula_masa.png)"
+
+msgid "Fereastra Aplică formula, cu butonul Aplică încadrat"
+msgstr "The Apply Formula window, with the Apply button highlighted"
+
+msgid "**Atenție:** un calcul nou îl înlocuiește pe cel vechi. Câmpurile nebifate rămân neschimbate."
+msgstr "**Warning:** a new computation replaces the old one. The fields that you did not select stay unchanged."
+
+msgid "Căutați regulile într-o listă separată"
+msgstr "Search the rules in a separate list"
+
+msgid "Funcția există dacă firma are instalată opțiunea de vizualizare a liniilor listei."
+msgstr "The function exists if the company has the pricelist line viewer option installed."
+
+msgid "Pe lista de prețuri, apăsați **Linii Listă de Prețuri**."
+msgstr "On the pricelist, click **Pricelist Lines**."
+
+msgid "![Regulile listei En-gros, într-o listă separată](images/vz006_10_linii.png)"
+msgstr "![The rules of the Wholesale list, in a separate list](images/vz006_10_linii.png)"
+
+msgid "Regulile listei En-gros, într-o listă separată"
+msgstr "The rules of the Wholesale list, in a separate list"
+
+msgid "Puteți căuta după produs și deschide o regulă cu un clic. Grupul **Permite editarea listei de prețuri** dă dreptul de a modifica listele."
+msgstr "You can search by product and open a rule with one click. The **Permit pricelist editing** group gives the right to change the lists."
+
+msgid "Prețuri de vânzare în altă monedă"
+msgstr "Sales prices in another currency"
+
+msgid "Funcția există dacă firma are instalată opțiunea de monedă a prețurilor. De exemplu, țineți contabilitatea în lei și prețurile în euro."
+msgstr "The function exists if the company has the price currency option installed. For example, you keep the accounting in lei and the prices in euros."
+
+msgid "Deschideți **Setări → Utilizatori & Companii → Companii** și alegeți compania."
+msgstr "Open **Settings → Users & Companies → Companies** and select the company."
+
+msgid "Selectați moneda în câmpul **Price List Currency** și salvați."
+msgstr "Select the currency in the **Price List Currency** field and save."
+
+msgid "![Fișa companiei, cu câmpul Price List Currency încadrat](images/vz006_11_companie.png)"
+msgstr "![The company form, with the Price List Currency field highlighted](images/vz006_11_companie.png)"
+
+msgid "Fișa companiei, cu câmpul Price List Currency încadrat"
+msgstr "The company form, with the Price List Currency field highlighted"
+
+msgid "**Preț vânzare** se citește apoi în această monedă, iar **Cost** rămâne în moneda companiei. Odoo convertește la cursul zilei."
+msgstr "The **Sales Price** is then read in this currency, and the **Cost** stays in the company currency. Odoo converts at the rate of the day."
+
+msgid "**Atenție:** schimbarea monedei nu convertește prețurile existente. De exemplu, 600 de lei devin 600 de euro. Actualizați prețurile după schimbare."
+msgstr "**Warning:** changing the currency does not convert the existing prices. For example, 600 lei become 600 euros. Update the prices after the change."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Meniul **Liste de prețuri** nu apare."
+msgstr "The **Pricelists** menu does not appear."
+
+msgid "Activați opțiunea de la pasul 1."
+msgstr "Activate the option from step 1."
+
+msgid "Oferta păstrează prețul de vânzare."
+msgstr "The quotation keeps the sales price."
+
+msgid "Verificați lista de pe ofertă, cantitatea minimă și perioada regulii."
+msgstr "Check the list on the quotation, the minimum quantity and the period of the rule."
+
+msgid "Mai multe reguli se potrivesc."
+msgstr "Several rules match."
+
+msgid "Odoo preferă regula pe variantă, apoi pe produs, pe categorie și pe toate produsele."
+msgstr "Odoo prefers the rule on the variant, then on the product, on the category and on all products."
+
+msgid "**Proces:** VZ006"
+msgstr "**Process:** VZ006"
+

@@ -1,0 +1,202 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Vânzarea din magazin către persoane fizice cu bon fiscal (Generic)"
+msgstr "In-store sale to private individuals with a fiscal receipt (Generic)"
+
+msgid "Vindeți la tejghea unui client care nu cere factură. Odoo livrează marfa, înregistrează încasarea și trimite bonul la casa de marcat, pe clientul **Generic**."
+msgstr "You sell at the counter to a customer who does not ask for an invoice. Odoo delivers the goods, records the payment and sends the receipt to the cash register, on the **Generic** customer."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Jurnalul **Bonuri fiscale** este un jurnal de vânzări cu bifa **Bon fiscal**."
+msgstr "The **Fiscal Receipts** journal is a sales journal with **Fiscal Receipt** selected."
+
+msgid "Jurnalul de numerar și jurnalul de bancă sunt configurate ca în [Vânzarea din magazin cu factură și bon fiscal](vanzarea-din-magazin-cu-factura-si-bon-fiscal.md)."
+msgstr "The cash journal and the bank journal are configured as in [In-store sale with invoice and fiscal receipt](vanzarea-din-magazin-cu-factura-si-bon-fiscal.md)."
+
+msgid "În **Contabilitate → Configurare → Setări**, câmpul **Partener generic** are clientul **Generic**."
+msgstr "In **Accounting → Configuration → Settings**, the **Generic Partner** field has the **Generic** customer."
+
+msgid "Tipul de comandă **Vânzare cu bon fiscal** completează clientul, jurnalul și cele două bife."
+msgstr "The **Sale with fiscal receipt** order type fills in the customer, the journal and the two checkboxes."
+
+msgid "Tipul de comandă se definește în **Vânzări → Configurare → Tipuri comandă**."
+msgstr "You define the order type in **Sales → Configuration → Order Types**."
+
+msgid "**Atenție:** nu modificați datele clientului **Generic**. Orice modificare poate altera înregistrările contabile. Administratorul poate bifa în setări **Protejează partenerul generic**."
+msgstr "**Warning:** do not change the data of the **Generic** customer. Any change can alter the accounting records. The administrator can select **Protect Generic Partner** in the settings."
+
+msgid "1. Creați oferta"
+msgstr "1\\. Create the quotation"
+
+msgid "Deschideți **Vânzări → Comenzi → Oferte**."
+msgstr "Open **Sales → Orders → Quotations**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "2. Selectați tipul comenzii"
+msgstr "2\\. Select the order type"
+
+msgid "La **Tip comandă**, selectați **Vânzare cu bon fiscal**."
+msgstr "In **Order Type**, select **Sale with fiscal receipt**."
+
+msgid "Odoo completează clientul **Generic** și bifează **Vânzare din magazin** și **Vânzare fără factură**. Apare banda galbenă **Vânzare din magazin doar cu bon fiscal**."
+msgstr "Odoo fills in the **Generic** customer and selects **Sale from store** and **Sale without invoice**. The yellow **Sale from store with fiscal receipt only** banner appears."
+
+msgid "3. Adăugați produsele"
+msgstr "3\\. Add the products"
+
+msgid "Apăsați **Adăugați un produs**, apoi selectați produsul și completați cantitatea."
+msgstr "Click **Add a product**, then select the product and fill in the quantity."
+
+msgid "Salvați oferta."
+msgstr "Save the quotation."
+
+msgid "![Oferta pentru clientul Generic, cu banda galbenă, cele două bife și butonul Vânzare din magazin](images/st_09_generic.png)"
+msgstr "![Quotation for the Generic customer, with the yellow banner, the two checkboxes and the Sale from store button](images/st_09_generic.png)"
+
+msgid "Oferta pentru clientul Generic, cu banda galbenă, cele două bife și butonul Vânzare din magazin"
+msgstr "Quotation for the Generic customer, with the yellow banner, the two checkboxes and the Sale from store button"
+
+msgid "4. Încasați și tipăriți bonul"
+msgstr "4\\. Take the payment and print the receipt"
+
+msgid "Apăsați **Vânzare din magazin**."
+msgstr "Click **Sale from store**."
+
+msgid "La **Jurnal încasare**, selectați jurnalul de numerar sau de bancă."
+msgstr "In **Payment Journal**, select the cash or bank journal."
+
+msgid "Verificați **Valoare** cu suma primită."
+msgstr "Check **Amount** against the received amount."
+
+msgid "Apăsați **Tipărire**."
+msgstr "Click **Print**."
+
+msgid "![Fereastra Confirmă vanzarea, cu jurnalul Casa magazin și butonul Tipărire](images/st_10_fereastra_bon.png)"
+msgstr "![Confirm sale window, with the Store Cash journal and the Print button](images/st_10_fereastra_bon.png)"
+
+msgid "Fereastra Confirmă vanzarea, cu jurnalul Casa magazin și butonul Tipărire"
+msgstr "Confirm sale window, with the Store Cash journal and the Print button"
+
+msgid "Odoo confirmă comanda, validează livrarea, înregistrează încasarea și trimite bonul la casa de marcat. În funcție de configurare, Odoo descarcă un fișier de comandă în locul trimiterii directe."
+msgstr "Odoo confirms the order, validates the delivery, records the payment and sends the receipt to the cash register. Depending on the configuration, Odoo downloads a command file instead of sending it directly."
+
+msgid "5. Verificați bonul"
+msgstr "5\\. Check the receipt"
+
+msgid "În comandă, apăsați **Facturi**."
+msgstr "In the order, click **Invoices**."
+
+msgid "Documentul are tipul **Chitanță vânzări**, jurnalul **Bonuri fiscale** și banderola **Plătit**."
+msgstr "The document has the **Sales Receipt** type, the **Fiscal Receipts** journal and the **Paid** ribbon."
+
+msgid "![Bonul cu tipul Chitanță vânzări, clientul Generic, jurnalul Bonuri fiscale și butonul Bon în factură](images/st_11_bon.png)"
+msgstr "![The receipt with the Sales Receipt type, the Generic customer, the Fiscal Receipts journal and the Receipt To Invoice button](images/st_11_bon.png)"
+
+msgid "Bonul cu tipul Chitanță vânzări, clientul Generic, jurnalul Bonuri fiscale și butonul Bon în factură"
+msgstr "The receipt with the Sales Receipt type, the Generic customer, the Fiscal Receipts journal and the Receipt To Invoice button"
+
+msgid "6. Transformați bonul în factură, dacă clientul cere"
+msgstr "6\\. Turn the receipt into an invoice, if the customer asks"
+
+msgid "Pe bon, apăsați **Bon în factură** și confirmați întrebarea."
+msgstr "On the receipt, click **Receipt To Invoice** and confirm the question."
+
+msgid "În fereastra **Bon în factură**, selectați la **Jurnal** un jurnal fără bifa **Bon fiscal**, de exemplu **Vânzări**."
+msgstr "In the **Receipt To Invoice** window, in **Journal**, select a journal without **Fiscal Receipt** selected, for example **Sales**."
+
+msgid "La **Dată**, lăsați data de azi. Transformarea merge numai în luna bonului. Emiteți factura, de regulă, în ziua bonului."
+msgstr "In **Date**, keep today's date. The conversion works only in the month of the receipt. Usually, issue the invoice on the day of the receipt."
+
+msgid "Apăsați **Transformă**."
+msgstr "Click **Convert**."
+
+msgid "![Fereastra de transformare a bonului, cu jurnalul Vânzări, data și butonul Transformă](images/st_12_transforma.png)"
+msgstr "![Receipt conversion window, with the Sales journal, the date and the Convert button](images/st_12_transforma.png)"
+
+msgid "Fereastra de transformare a bonului, cu jurnalul Vânzări, data și butonul Transformă"
+msgstr "Receipt conversion window, with the Sales journal, the date and the Convert button"
+
+msgid "Odoo creează factura în ciornă, cu mențiunea „Conform bon fiscal nr. …”, și anulează documentul **Chitanță vânzări**. Bonul fiscal de la casă rămâne valabil și rămâne în raportul Z. Nu emiteți alt bon."
+msgstr "Odoo creates the draft invoice, with the mention \"According to fiscal receipt no. …\", and cancels the **Sales Receipt** document. The fiscal receipt from the cash register stays valid and stays in the Z report. Do not issue another receipt."
+
+msgid "La **Client**, înlocuiți **Generic** cu clientul real."
+msgstr "In **Customer**, replace **Generic** with the real customer."
+
+msgid "În mențiune, Odoo scrie numărul documentului din Odoo. Înlocuiți-l cu numărul și data de pe bonul fiscal."
+msgstr "In the mention, Odoo writes the number of the document from Odoo. Replace it with the number and the date on the fiscal receipt."
+
+msgid "La **Tip document D394**, alegeți **Factură**."
+msgstr "In **D394 Document Type**, select **Invoice**."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Factura preia încasarea bonului și apare **Plătit**. Odoo mută suma de pe clientul **Generic** pe clientul facturii, printr-o notă în jurnalul **Diverse operații**."
+msgstr "The invoice takes over the payment of the receipt and shows **Paid**. Odoo moves the amount from the **Generic** customer to the customer of the invoice, with an entry in the **Miscellaneous Operations** journal."
+
+msgid "![Factura din bon, pe clientul Client Angro Demo SRL, cu mențiunea bonului și banderola Plătit](images/st_13_factura_din_bon.png)"
+msgstr "![Invoice from the receipt, for the customer Client Angro Demo SRL, with the mention of the receipt and the Paid ribbon](images/st_13_factura_din_bon.png)"
+
+msgid "Factura din bon, pe clientul Client Angro Demo SRL, cu mențiunea bonului și banderola Plătit"
+msgstr "Invoice from the receipt, for the customer Client Angro Demo SRL, with the mention of the receipt and the Paid ribbon"
+
+msgid "Transmiteți factura în RO e-Factura, în termenul legal."
+msgstr "Send the invoice to RO e-Factura, within the legal deadline."
+
+msgid "**Atenție:** dacă clientul este firmă, plafonul de numerar este de 5.000 lei pe zi, nu 10.000 lei."
+msgstr "**Warning:** if the customer is a business, the cash limit is 5,000 lei per day, not 10,000 lei."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare „Nu sunt toate produsele disponibile”"
+msgstr "The message \"Not all products are available.\" appears"
+
+msgid "Odoo nu creează livrare, bon sau încasare. Corectați stocul sau cantitatea și reluați pasul 4."
+msgstr "Odoo does not create the delivery, the receipt or the payment. Correct the stock or the quantity and repeat step 4."
+
+msgid "La factură apare „… nu poate fi validată: „Generic” este partenerul generic …”"
+msgstr "On the invoice, the message \"… cannot be validated: “Generic” is the generic partner …\" appears"
+
+msgid "Setați clientul real pe factură, apoi confirmați."
+msgstr "Set the real customer on the invoice, then confirm."
+
+msgid "Apare „Bonul … are data …, într-o altă lună decât data facturii …”"
+msgstr "The message \"Receipt … is dated …, in a different month from the invoice date …\" appears"
+
+msgid "Nu schimbați data facturii ca să treacă de mesaj. Cereți contabilului să emită factura."
+msgstr "Do not change the invoice date to get past the message. Ask the accountant to issue the invoice."
+
+msgid "**Atenție:** nu înregistrați încă o dată în contabilitate vânzările de pe raportul Z. Odoo le-a înregistrat deja. Păstrați raportul Z ca document justificativ. Comparați-l cu totalul din **Bonuri fiscale** plus facturile încasate cu bon în acea zi. Un bon transformat ulterior apare la data facturii."
+msgstr "**Warning:** do not record the sales from the Z report a second time in accounting. Odoo has already recorded them. Keep the Z report as a supporting document. Compare it with the total of **Fiscal Receipts** plus the invoices paid with a receipt on that day. A receipt converted later appears on the invoice date."
+
+msgid "Pentru clientul care cere factură de la început, consultați [Vânzarea din magazin cu factură și bon fiscal](vanzarea-din-magazin-cu-factura-si-bon-fiscal.md). Pentru încasările în numerar, consultați **Plafoane de numerar**."
+msgstr "For a customer who asks for an invoice from the start, see [In-store sale with invoice and fiscal receipt](vanzarea-din-magazin-cu-factura-si-bon-fiscal.md). For cash payments, see **Cash limits**."
+
+msgid "**Proces:** VM002"
+msgstr "**Process:** VM002"
+

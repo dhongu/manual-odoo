@@ -1,0 +1,211 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Instrumente de plată: cecuri și bilete la ordin emise, scadențar și corectare"
+msgstr "Payment instruments: issued checks and promissory notes, maturity schedule and correction"
+
+msgid "Continuare la [Instrumente de plată: cecuri, bilete la ordin și cambii](instrumente-de-plata-cecuri-bilete-la-ordin-si-cambii.md)."
+msgstr "Continuation of [Payment instruments: checks, promissory notes and bills of exchange](instrumente-de-plata-cecuri-bilete-la-ordin-si-cambii.md)."
+
+msgid "9. Emiteți un BO sau o cambie"
+msgstr "9\\. Issue a promissory note or a bill of exchange"
+
+msgid "În **Instrumente de Plată**, apăsați **Nou(ă)**."
+msgstr "In **Payment Instruments**, click **New**."
+
+msgid "La **Tip instrument** ①, selectați **Bilet la ordin de plătit (403)** sau **Cambie de plătit (403)**."
+msgstr "In **Instrument Type** ①, select **Promissory Note Payable (403)** or **Bill of Exchange Payable (403)**."
+
+msgid "Completați furnizorul ②, valoarea ③, scadența ④, data emisiunii ⑤ și factura acoperită ⑥."
+msgstr "Fill in the vendor ②, the value ③, the due date ④, the issue date ⑤ and the covered bill ⑥."
+
+msgid "La **Data operației** ⑦, completați data predării. Apăsați **Înregistrează** ⑧."
+msgstr "In **Operation Date** ⑦, fill in the date of the handover. Click **Register** ⑧."
+
+msgid "![BO emis către furnizor, cu factura acoperită](images/ipl_10_bo_emis.png)"
+msgstr "![Promissory note issued to a vendor, with the covered bill](images/ipl_10_bo_emis.png)"
+
+msgid "BO emis către furnizor, cu factura acoperită"
+msgstr "Promissory note issued to a vendor, with the covered bill"
+
+msgid "Nota este 401 = 403, iar factura furnizorului apare **Plătit**."
+msgstr "The entry is 401 = 403, and the vendor bill appears as **Paid**."
+
+msgid "Un cec emis (**Cec emis**) se completează la fel. El nu face notă la înregistrare, iar factura rămâne de plată."
+msgstr "An issued check (**Check Issued**) is filled in the same way. It does not create an entry at the registration, and the bill stays unpaid."
+
+msgid "10. Marcați plata la scadență"
+msgstr "10\\. Mark the payment at the due date"
+
+msgid "Faceți pasul după ce plata apare în extras."
+msgstr "Do this step after the payment appears in the bank statement."
+
+msgid "Completați **Data operației** cu data extrasului."
+msgstr "Fill in **Operation Date** with the date of the statement."
+
+msgid "Dacă extrasele se importă în Odoo, la **Cont bancă (5121)** selectați **512103 Plăți Nealocate**. Altfel, selectați contul băncii dumneavoastră, de exemplu 512101."
+msgstr "If the statements are imported into Odoo, at **Bank Account (5121)** select **512103 Outstanding Payments**. If not, select the account of your bank, for example 512101."
+
+msgid "Apăsați **Marchează Onorat**."
+msgstr "Click **Mark as Honored**."
+
+msgid "![Plata unui BO emis, cu data, contul și butonul Marchează Onorat](images/ipl_11_plata_bo_emis.png)"
+msgstr "![The payment of an issued promissory note, with the date, the account and the Mark as Honored button](images/ipl_11_plata_bo_emis.png)"
+
+msgid "Plata unui BO emis, cu data, contul și butonul Marchează Onorat"
+msgstr "The payment of an issued promissory note, with the date, the account and the Mark as Honored button"
+
+msgid "Nota BO emis este 403 = 512103. La cecul emis nota este 401 = 512103, sau 401 = 512101 dacă extrasele nu se importă și alegeți contul băncii."
+msgstr "The entry for an issued promissory note is 403 = 512103. For an issued check, the entry is 401 = 512103, or 401 = 512101 if the statements are not imported and you select the bank account."
+
+msgid "11. Urmăriți scadențarul"
+msgstr "11\\. Follow the maturity schedule"
+
+msgid "Deschideți lista instrumentelor."
+msgstr "Open the list of instruments."
+
+msgid "Din căutare ①, ștergeți filtrul **În portofoliu** ca să vedeți toate instrumentele."
+msgstr "From the search ①, delete the **In Portfolio** filter to see all the instruments."
+
+msgid "Culorile rândurilor:"
+msgstr "The colors of the rows:"
+
+msgid "roșu: scadență depășită, onorat parțial, refuzat sau protestat;"
+msgstr "red: past the due date, partially honored, refused or protested;"
+
+msgid "portocaliu: scadență în cel mult 5 zile;"
+msgstr "orange: due in 5 days at most;"
+
+msgid "verde: onorat sau andosat;"
+msgstr "green: honored or endorsed;"
+
+msgid "gri: anulat."
+msgstr "gray: cancelled."
+
+msgid "**Zile scad.** ② este negativă pentru un instrument depășit. Apare numai pentru instrumentele în portofoliu sau remise."
+msgstr "**Days Due** ② is negative for an instrument past the due date. It appears only for the instruments in portfolio or remitted."
+
+msgid "![Scadențarul, cu zilele până la scadență și stările](images/ipl2_03_scadentar.png)"
+msgstr "![The maturity schedule, with the days until the due date and the states](images/ipl2_03_scadentar.png)"
+
+msgid "Scadențarul, cu zilele până la scadență și stările"
+msgstr "The maturity schedule, with the days until the due date and the states"
+
+msgid "Verificați zilnic rândurile roșii. Lunar, comparați soldurile conturilor 413, 5112, 5113 și 403 cu instrumentele deschise."
+msgstr "Check the red rows every day. Every month, compare the balances of accounts 413, 5112, 5113 and 403 with the open instruments."
+
+msgid "12. Alerte și blocarea facturării"
+msgstr "12\\. Alerts and the invoicing block"
+
+msgid "Echipa de implementare poate activa alerta zilnică de scadență. Alerta creează o activitate pe instrument."
+msgstr "The implementation team can activate the daily due date alert. The alert creates an activity on the instrument."
+
+msgid "În **Configurare → Setări** se poate activa **Blochează partenerii cu instrumente refuzate**."
+msgstr "In **Configuration → Settings**, you can activate **Block Refused-Instrument Partners**."
+
+msgid "Cu opțiunea activă, Odoo refuză confirmarea facturii de client cu mesajul de mai jos. Blocarea se aplică și după o decontare parțială."
+msgstr "With the option active, Odoo refuses the confirmation of the customer invoice with the message below. The block also applies after a partial settlement."
+
+msgid "![Mesajul care blochează confirmarea facturii](images/ipl2_05_blocaj.png)"
+msgstr "![The message that blocks the confirmation of the invoice](images/ipl2_05_blocaj.png)"
+
+msgid "Mesajul care blochează confirmarea facturii"
+msgstr "The message that blocks the confirmation of the invoice"
+
+msgid "**Atenție:** după **Protest**, blocarea dispare, chiar dacă banii nu au fost recuperați."
+msgstr "**Warning:** after **Protest**, the block is removed, even if the money was not recovered."
+
+msgid "13. Corectați un instrument greșit"
+msgstr "13\\. Correct a wrong instrument"
+
+msgid "Datele nu se modifică după **Înregistrează**. Pentru un instrument **În portofoliu** sau **Remis la bancă**:"
+msgstr "The data cannot be changed after **Register**. For an instrument **In Portfolio** or **Remitted to Bank**:"
+
+msgid "Dacă luna este închisă sau declarată, stabiliți întâi, prin politica contabilă, data stornării."
+msgstr "If the month is closed or declared, first decide the reversal date in the accounting policy."
+
+msgid "Apăsați **Note** și deschideți fiecare notă."
+msgstr "Click **Entries** and open each entry."
+
+msgid "Apăsați **Intrare inversă**."
+msgstr "Click **Reverse Entry**."
+
+msgid "![Nota instrumentului, cu butonul Intrare inversă](images/ipl2_06_intrare_inversa.png)"
+msgstr "![The entry of the instrument, with the Reverse Entry button](images/ipl2_06_intrare_inversa.png)"
+
+msgid "Nota instrumentului, cu butonul Intrare inversă"
+msgstr "The entry of the instrument, with the Reverse Entry button"
+
+msgid "În fereastră, verificați **Data stornării** ①. Odoo propune ziua curentă."
+msgstr "In the window, check the **Reversal date** ①. Odoo proposes the current day."
+
+msgid "Apăsați **Inversare** ②."
+msgstr "Click **Reverse** ②."
+
+msgid "![Fereastra de stornare, cu data stornării și butonul Inversare](images/ipl2_08_inversare.png)"
+msgstr "![The reversal window, with the reversal date and the Reverse button](images/ipl2_08_inversare.png)"
+
+msgid "Fereastra de stornare, cu data stornării și butonul Inversare"
+msgstr "The reversal window, with the reversal date and the Reverse button"
+
+msgid "Reveniți pe instrument și apăsați **Anulează**."
+msgstr "Go back to the instrument and click **Cancel**."
+
+msgid "![Butonul Anulează pe instrument](images/ipl2_07_anulare.png)"
+msgstr "![The Cancel button on the instrument](images/ipl2_07_anulare.png)"
+
+msgid "Butonul Anulează pe instrument"
+msgstr "The Cancel button on the instrument"
+
+msgid "Dacă omiteți inversarea, Odoo refuză anularea și vă cere întâi stornarea notelor."
+msgstr "If you skip the reversal, Odoo refuses the cancellation and first asks you to reverse the entries."
+
+msgid "Factura redevine de încasat sau de plată. Creați apoi un instrument nou. Nu folosiți **Resetare la Ciornă** pe note."
+msgstr "The invoice is again to be collected or to be paid. Then create a new instrument. Do not use **Reset to Draft** on the entries."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "BO sau cambie emisă refuzată la plată."
+msgstr "Issued promissory note or bill of exchange refused at the payment."
+
+msgid "Apăsați **Marchează Refuzat**. Datoria revine pe furnizor (403 = 401)."
+msgstr "Click **Mark as Refused**. The debt goes back to the vendor (403 = 401)."
+
+msgid "Furnizorul aplică TVA la încasare."
+msgstr "The vendor applies cash basis VAT."
+
+msgid "TVA se deduce la data plății din extras, nu la predarea instrumentului. Dacă ați andosat un instrument primit, TVA se deduce la data andosării. Păstrați copia."
+msgstr "The VAT is deducted at the payment date in the statement, not at the handover of the instrument. If you endorsed a received instrument, the VAT is deducted at the endorsement date. Keep the copy."
+
+msgid "Cec emis refuzat."
+msgstr "Issued check refused."
+
+msgid "Apăsați **Marchează Refuzat**. Nu se face notă, iar factura rămâne de plată."
+msgstr "Click **Mark as Refused**. No entry is created, and the bill stays unpaid."
+
+msgid "Instrument **Onorat**, **Onorat parțial**, **Andosat** sau **Protestat** greșit."
+msgstr "Instrument marked **Honored**, **Partially Honored**, **Endorsed** or **Protested** by mistake."
+
+msgid "Instrumentul nu mai are butoane de anulare. Corectați prin note manuale, stabilite prin politica contabilă."
+msgstr "The instrument no longer has cancel buttons. Correct with manual entries, set in the accounting policy."
+

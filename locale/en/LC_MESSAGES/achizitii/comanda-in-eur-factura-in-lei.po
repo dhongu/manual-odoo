@@ -1,0 +1,100 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Comandă în EUR, factură în lei"
+msgstr "Order in EUR, bill in lei"
+
+msgid "Această variantă apare numai dacă funcția este instalată la dumneavoastră. O folosiți când furnizorul stabilește prețul în EUR, dar facturează în lei."
+msgstr "This option appears only if the feature is installed in your database. Use it when the vendor sets the price in EUR but invoices in lei."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Moneda EUR este activă și are cursuri în **Valute**."
+msgstr "The EUR currency is active and has rates in **Currencies**."
+
+msgid "Comanda de achiziție și recepția se fac ca în articolul [Achiziție produse în altă monedă](achizitie-produse-in-alta-moneda.md)."
+msgstr "The purchase order and receipt are made as in the article [Purchase of products in another currency](achizitie-produse-in-alta-moneda.md)."
+
+msgid "1. Alegeți jurnalul de facturare"
+msgstr "1\\. Select the invoicing journal"
+
+msgid "Pe comandă, deschideți **Alte informații** și selectați **Jurnal de facturare** un jurnal de achiziții fără monedă."
+msgstr "On the order, open **Other Information** and select in **Invoicing Journal** a purchase journal without a currency."
+
+msgid "Confirmați comanda și creați factura."
+msgstr "Confirm the order and create the bill."
+
+msgid "![Comanda în EUR cu jurnalul de facturare în pagina Alte informații](images/ac004_08_jurnal_de_facturare.png)"
+msgstr "![Order in EUR with the invoicing journal on the Other Information tab](images/ac004_08_jurnal_de_facturare.png)"
+
+msgid "Comanda în EUR cu jurnalul de facturare în pagina Alte informații"
+msgstr "Order in EUR with the invoicing journal on the Other Information tab"
+
+msgid "2. Verificați și confirmați factura"
+msgstr "2\\. Check and confirm the bill"
+
+msgid "Completați **Data facturii**. Odoo convertește prețurile în lei la cursul acelei date."
+msgstr "Fill in the **Bill Date**. Odoo converts the prices to lei at the rate of that date."
+
+msgid "Comparați **Curs furnizor** cu cursul de pe factura primită. Dacă diferă, scrieți cursul furnizorului."
+msgstr "Compare the **Vendor Rate** with the rate on the invoice received. If they differ, write the vendor's rate."
+
+msgid "Verificați **Preț** pe fiecare linie, apoi apăsați **Confirmă**."
+msgstr "Check the **Price** on each line, then click **Confirm**."
+
+msgid "În exemplu, 20 EUR la cursul 5,10 înseamnă 102 lei. Pentru 50 de bucăți, nota facturii este: **371** debit 5.100 lei, **4426** debit 1.071 lei și **401** credit 6.171 lei."
+msgstr "In the example, 20 EUR at rate 5.10 means 102 lei. For 50 units, the journal entry of the bill is: **371** debit 5,100 lei, **4426** debit 1,071 lei and **401** credit 6,171 lei."
+
+msgid "**Atenție:** dacă schimbați **Data facturii**, Odoo readuce cursul din sistem. Scrieți cursul furnizorului după ce ați completat data."
+msgstr "**Warning:** if you change the **Bill Date**, Odoo brings back the rate from the system. Write the vendor's rate after you fill in the date."
+
+msgid "Totalul și TVA-ul din Odoo trebuie să fie identice cu factura primită. Dacă prin contract plătiți la cursul din ziua plății, anunțați contabilul (668 sau 768)."
+msgstr "The total and VAT in Odoo must be identical to the invoice received. If by contract you pay at the rate of the payment day, tell the accountant (668 or 768)."
+
+msgid "![Factura în lei, cu data facturii, cursul furnizorului și prețul convertit](images/ac004_09_factura_in_lei.png)"
+msgstr "![Bill in lei, with the bill date, vendor rate and converted price](images/ac004_09_factura_in_lei.png)"
+
+msgid "Factura în lei, cu data facturii, cursul furnizorului și prețul convertit"
+msgstr "Bill in lei, with the bill date, vendor rate and converted price"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Comandă în EUR recepționată pe aviz, factură în lei."
+msgstr "Order in EUR received on delivery notice, bill in lei."
+
+msgid "Cereți contabilului să verifice contul 408. Dacă s-a schimbat cursul între recepție și factură, pe 408 poate rămâne un sold."
+msgstr "Ask the accountant to check account 408. If the rate changed between the receipt and the bill, a balance can remain on 408."
+
+msgid "Un preț din factura în lei este modificat manual."
+msgstr "A price on the bill in lei is changed manually."
+
+msgid "La schimbarea datei, Odoo pornește de la prețul comenzii. Modificați prețul la final."
+msgstr "When you change the date, Odoo starts from the order price. Change the price at the end."
+
+msgid "Unitatea de pe factură diferă de cea din comandă."
+msgstr "The unit on the bill differs from the one on the order."
+
+msgid "Modificați întâi unitatea, apoi completați din nou **Data facturii**."
+msgstr "First change the unit, then fill in the **Bill Date** again."
+

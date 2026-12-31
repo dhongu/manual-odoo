@@ -1,0 +1,187 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Creare sarcini de service pe teren"
+msgstr "Create field service tasks"
+
+msgid "O sarcină de teren este o intervenție la client. O puteți crea manual sau automat, dintr-o comandă de vânzare."
+msgstr "A field task is a visit at the customer. You can create it manually or automatically, from a sales order."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicația **Munca de teren** este instalată."
+msgstr "The **Field Service** app is installed."
+
+msgid "Tehnicianul are utilizator în Odoo."
+msgstr "The technician has an Odoo user."
+
+msgid "Clientul există în Odoo."
+msgstr "The customer exists in Odoo."
+
+msgid "1. Creați sarcina manual"
+msgstr "1\\. Create the task manually"
+
+msgid "Deschideți **Munca de teren → Sarcini → Sarcini**."
+msgstr "Open **Field Service → Tasks → Tasks**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista de sarcini de teren, cu butonul Nou(ă) încadrat](images/tsa_01_sarcini.png)"
+msgstr "![List of field tasks, with the New button highlighted](images/tsa_01_sarcini.png)"
+
+msgid "Lista de sarcini de teren, cu butonul Nou(ă) încadrat"
+msgstr "List of field tasks, with the New button highlighted"
+
+msgid "2. Completați sarcina"
+msgstr "2\\. Fill in the task"
+
+msgid "Scrieți titlul sarcinii."
+msgstr "Write the title of the task."
+
+msgid "La **Alocați**, selectați unul sau mai mulți tehnicieni."
+msgstr "In **Assignees**, select one or more technicians."
+
+msgid "La **Client**, selectați clientul."
+msgstr "In **Customer**, select the customer."
+
+msgid "La **Dată planificată**, alegeți ziua și intervalul orar."
+msgstr "In **Planned Date**, select the day and the time slot."
+
+msgid "În pagina **Descriere**, scrieți detaliile necesare tehnicianului."
+msgstr "On the **Description** tab, write the details that the technician needs."
+
+msgid "Salvați sarcina."
+msgstr "Save the task."
+
+msgid "![Sarcină nouă cu titlul, tehnicianul, clientul, data și descrierea încadrate](images/tsa_02_sarcina_noua.png)"
+msgstr "![New task with the title, technician, customer, date and description highlighted](images/tsa_02_sarcina_noua.png)"
+
+msgid "Sarcină nouă cu titlul, tehnicianul, clientul, data și descrierea încadrate"
+msgstr "New task with the title, technician, customer, date and description highlighted"
+
+msgid "3. Pregătiți fișa de lucru (opțional)"
+msgstr "3\\. Prepare the worksheet (optional)"
+
+msgid "Fișa de lucru îl ajută pe tehnician să raporteze lucrarea la fața locului."
+msgstr "The worksheet helps the technician report the work on site."
+
+msgid "Deschideți **Munca de teren → Configurare → Șablone Foaie de lucru**."
+msgstr "Open **Field Service → Configuration → Worksheet Templates**."
+
+msgid "Apăsați **Nou(ă)** și completați numele."
+msgstr "Click **New** and fill in the name."
+
+msgid "Apăsați **Proiectare Șablon** și adăugați câmpurile."
+msgstr "Click **Design Template** and add the fields."
+
+msgid "![Lista de șabloane de fișă de lucru, cu butoanele Nou(ă) și Proiectare Șablon încadrate](images/tsa_07_sablon_fisa_de_lucru.png)"
+msgstr "![List of worksheet templates, with the New and Design Template buttons highlighted](images/tsa_07_sablon_fisa_de_lucru.png)"
+
+msgid "Lista de șabloane de fișă de lucru, cu butoanele Nou(ă) și Proiectare Șablon încadrate"
+msgstr "List of worksheet templates, with the New and Design Template buttons highlighted"
+
+msgid "Configurarea mai complexă a fișei o face de regulă echipa de implementare."
+msgstr "The implementation team usually does the more complex configuration of the worksheet."
+
+msgid "4. Creați sarcina dintr-o comandă de vânzare"
+msgstr "4\\. Create the task from a sales order"
+
+msgid "Configurați o singură dată serviciul:"
+msgstr "Configure the service only once:"
+
+msgid "Deschideți **Munca de teren → Configurare → Produse** și selectați serviciul."
+msgstr "Open **Field Service → Configuration → Products** and select the service."
+
+msgid "La **Tip produs**, alegeți **Serviciu**."
+msgstr "In **Product Type**, select **Service**."
+
+msgid "La **Creează la comandă**, alegeți **Sarcină**."
+msgstr "In **Create on Order**, select **Task**."
+
+msgid "La **Proiect**, alegeți **Munca de teren**."
+msgstr "In **Project**, select **Field Service**."
+
+msgid "![Fișa serviciului, cu tipul, crearea sarcinii și proiectul încadrate](images/tsa_03_produs_serviciu.png)"
+msgstr "![Service form, with the type, the task creation and the project highlighted](images/tsa_03_produs_serviciu.png)"
+
+msgid "Fișa serviciului, cu tipul, crearea sarcinii și proiectul încadrate"
+msgstr "Service form, with the type, the task creation and the project highlighted"
+
+msgid "Apoi, pentru fiecare lucrare:"
+msgstr "Then, for each job:"
+
+msgid "Creați oferta cu serviciul."
+msgstr "Create the quotation with the service."
+
+msgid "Apăsați **Confirmă**. Odoo creează sarcina."
+msgstr "Click **Confirm**. Odoo creates the task."
+
+msgid "![Oferta cu serviciul și butonul Confirmă încadrat](images/tsa_04_comanda_confirmare.png)"
+msgstr "![Quotation with the service and the Confirm button highlighted](images/tsa_04_comanda_confirmare.png)"
+
+msgid "Oferta cu serviciul și butonul Confirmă încadrat"
+msgstr "Quotation with the service and the Confirm button highlighted"
+
+msgid "Pe comandă, apăsați butonul **Sarcini** și deschideți sarcina."
+msgstr "On the order, click the **Tasks** button and open the task."
+
+msgid "![Comanda confirmată, cu butonul Sarcini încadrat](images/tsa_05_comanda_sarcini.png)"
+msgstr "![Confirmed order, with the Tasks button highlighted](images/tsa_05_comanda_sarcini.png)"
+
+msgid "Comanda confirmată, cu butonul Sarcini încadrat"
+msgstr "Confirmed order, with the Tasks button highlighted"
+
+msgid "Completați **Alocați** și **Dată planificată**. Odoo nu le completează automat."
+msgstr "Fill in **Assignees** and **Planned Date**. Odoo does not fill them in automatically."
+
+msgid "![Sarcina creată din comandă, cu tehnicianul și data necompletate](images/tsa_06_sarcina_din_comanda.png)"
+msgstr "![Task created from the order, with the technician and date not filled in](images/tsa_06_sarcina_din_comanda.png)"
+
+msgid "Sarcina creată din comandă, cu tehnicianul și data necompletate"
+msgstr "Task created from the order, with the technician and date not filled in"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Tehnicianul nu vede sarcina."
+msgstr "The technician does not see the task."
+
+msgid "Verificați **Alocați** și **Dată planificată**. Lista lui arată implicit sarcinile de azi și viitoare."
+msgstr "Check **Assignees** and **Planned Date**. By default, their list shows today's and future tasks."
+
+msgid "Sarcina vine dintr-un tichet."
+msgstr "The task comes from a ticket."
+
+msgid "Folosiți **Plan de intervenție** de pe tichet."
+msgstr "Use **Plan Intervention** on the ticket."
+
+msgid "Lucrarea este în garanție."
+msgstr "The work is under warranty."
+
+msgid "Bifați **Sub garanție?** înainte de finalizare. Odoo pune prețul 0 pe comandă. Costul pieselor rămâne cheltuiala firmei."
+msgstr "Select **Under Warranty** before you complete the task. Odoo sets the price to 0 on the order. The cost of the parts remains an expense of the company."
+
+msgid "**Proces:** FS001"
+msgstr "**Process:** FS001"
+

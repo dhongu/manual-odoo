@@ -1,0 +1,346 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Cheltuieli și venituri înregistrate în avans (4711/4721)"
+msgstr "Prepaid expenses and deferred income (4711/4721)"
+
+msgid "O cheltuială plătită acum pentru lunile următoare se repartizează pe acele luni, prin contul 471 (în Odoo, 4711). Exemple: chirii, abonamente, asigurări. La venituri se folosește contul 472 (în Odoo, 4721)."
+msgstr "An expense that you pay now for the following months is spread over those months, through account 471 (in Odoo, 4711). Examples: rents, subscriptions, insurance. For income, account 472 is used (in Odoo, 4721)."
+
+msgid "Odoo face repartizarea singur, după perioada de pe linia documentului."
+msgstr "Odoo does the spreading automatically, based on the period on the document line."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "În **Contabilitate → Configurare → Setări** sunt completate conturile 4711 și 4721 și un jurnal de operațiuni diverse. Le completează funcția pentru România, la instalare."
+msgstr "In **Accounting → Configuration → Settings**, accounts 4711 and 4721 and a miscellaneous operations journal are filled in. The function for Romania fills them in at installation."
+
+msgid "Stabiliți dacă notele se generează la validarea documentului sau manual. Exemplele folosesc validarea."
+msgstr "Decide whether the entries are generated when the document is validated or manually. The examples use validation."
+
+msgid "1. Creați factura furnizorului"
+msgstr "1\\. Create the vendor bill"
+
+msgid "Deschideți **Contabilitate → Furnizori → Facturi** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Vendors → Bills** and click **New**."
+
+msgid "Completați furnizorul, **Data facturii** și linia."
+msgstr "Fill in the vendor, the **Bill Date** and the line."
+
+msgid "În **Cont**, lăsați contul real de cheltuieli, de exemplu 628 sau 613. Nu puneți 4711."
+msgstr "In **Account**, keep the real expense account, for example 628 or 613. Do not enter 4711."
+
+msgid "Deschideți lista de coloane din capătul tabelului și bifați **Dată amânată**."
+msgstr "Open the list of columns in the table header and select **Deferred Date**."
+
+msgid "![Lista de coloane, cu Dată amânată bifată](images/cva_01_coloana_data_amanata.png)"
+msgstr "![The list of columns, with Deferred Date selected](images/cva_01_coloana_data_amanata.png)"
+
+msgid "Lista de coloane, cu Dată amânată bifată"
+msgstr "The list of columns, with Deferred Date selected"
+
+msgid "Sub cont, completați prima și ultima zi a perioadei."
+msgstr "Under the account, enter the first and the last day of the period."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Perioada se calculează pe luni calendaristice: începe în prima zi a lunii și ține numărul de luni dorit."
+msgstr "The period is calculated in calendar months: it starts on the first day of the month and lasts for the number of months that you want."
+
+msgid "![Linia facturii cu perioada de amânare și butonul Confirmă](images/cva_02_linie_factura.png)"
+msgstr "![The bill line with the deferral period and the Confirm button](images/cva_02_linie_factura.png)"
+
+msgid "Linia facturii cu perioada de amânare și butonul Confirmă"
+msgstr "The bill line with the deferral period and the Confirm button"
+
+msgid "În exemplu, abonamentul costă 1.200 lei plus TVA, pentru 1 decembrie 2026 – 28 februarie 2027."
+msgstr "In the example, the subscription costs 1,200 lei plus VAT, for December 1, 2026 – February 28, 2027."
+
+msgid "2. Verificați nota facturii"
+msgstr "2\\. Check the journal entry of the bill"
+
+msgid "Deschideți pagina **Elemente jurnal**."
+msgstr "Open the **Journal Items** tab."
+
+msgid "Nota facturii este cea obișnuită: 628 și 4426 în debit, 401 în credit. TVA nu se repartizează pe luni. La TVA la încasare apare 4428 în loc de 4426."
+msgstr "The journal entry of the bill is the usual one: 628 and 4426 in debit, 401 in credit. VAT is not spread over the months. With cash basis VAT, 4428 appears instead of 4426."
+
+msgid "![Nota facturii în pagina Elemente jurnal și butonul Înregistrări de amânare](images/cva_03_elemente_jurnal.png)"
+msgstr "![The journal entry of the bill on the Journal Items tab and the Deferral Entries button](images/cva_03_elemente_jurnal.png)"
+
+msgid "Nota facturii în pagina Elemente jurnal și butonul Înregistrări de amânare"
+msgstr "The journal entry of the bill on the Journal Items tab and the Deferral Entries button"
+
+msgid "3. Verificați notele de amânare"
+msgstr "3\\. Check the deferral entries"
+
+msgid "Pe factura postată, apăsați **Înregistrări de amânare**."
+msgstr "On the posted bill, click **Deferral Entries**."
+
+msgid "Odoo afișează toate notele generate:"
+msgstr "Odoo shows all the generated entries:"
+
+msgid "Moment"
+msgstr "Moment"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Sumă"
+msgstr "Amount"
+
+msgid "La data facturii (postată)"
+msgstr "On the bill date (posted)"
+
+msgid "4711"
+msgstr "4711"
+
+msgid "628"
+msgstr "628"
+
+msgid "1.200 lei"
+msgstr "1,200 lei"
+
+msgid "La sfârșitul fiecărei luni"
+msgstr "At the end of each month"
+
+msgid "400 lei"
+msgstr "400 lei"
+
+msgid "Notele cu data de azi sau din trecut sunt postate. **Intrare ciornă** înseamnă o cheltuială viitoare. Odoo verifică zilnic și postează notele ajunse la dată."
+msgstr "The entries dated today or in the past are posted. **Draft Entry** means a future expense. Odoo checks daily and posts the entries that reach their date."
+
+msgid "Dacă o notă rămâne în ciornă după data ei, apăsați **Postează** în dreptul notei. Nu postați notele lunilor viitoare."
+msgstr "If an entry stays in draft after its date, click **Post** next to the entry. Do not post the entries of future months."
+
+msgid "![Notele de amânare: 1.200 lei pe 4711 la data facturii, 400 lei recunoscuți în decembrie și două note în ciornă, cu butonul Postează](images/cva_04_inregistrari_amanare.png)"
+msgstr "![The deferral entries: 1,200 lei on 4711 on the bill date, 400 lei recognized in December and two draft entries, with the Post button](images/cva_04_inregistrari_amanare.png)"
+
+msgid "Notele de amânare: 1.200 lei pe 4711 la data facturii, 400 lei recunoscuți în decembrie și două note în ciornă, cu butonul Postează"
+msgstr "The deferral entries: 1,200 lei on 4711 on the bill date, 400 lei recognized in December and two draft entries, with the Post button"
+
+msgid "4. Consultați raportul de cheltuieli amânate"
+msgstr "4\\. View the deferred expense report"
+
+msgid "Deschideți **Contabilitate → Examinare → Înregistrări de regularizare → Cheltuieli reportate**."
+msgstr "Open **Accounting → Review → Regularization Entries → Deferred Expenses**."
+
+msgid "Selectați luna din butonul cu data."
+msgstr "Select the month with the date button."
+
+msgid "Coloana **Total** arată suma amânată, **Recunoscut** arată partea trecută pe cheltuieli, iar **Mai târziu** arată partea rămasă. Titlul raportului este **Cheltuială reportată**."
+msgstr "The **Total** column shows the deferred amount, **Recognized** shows the part that is already an expense, and **Later** shows the remaining part. The title of the report is **Deferred Expense**."
+
+msgid "![Raportul pentru decembrie 2026: 400 lei recunoscut, 800 lei rămas](images/cva_05_raport_cheltuieli.png)"
+msgstr "![The report for December 2026: 400 lei recognized, 800 lei remaining](images/cva_05_raport_cheltuieli.png)"
+
+msgid "Raportul pentru decembrie 2026: 400 lei recunoscut, 800 lei rămas"
+msgstr "The report for December 2026: 400 lei recognized, 800 lei remaining"
+
+msgid "5. Înregistrați veniturile în avans"
+msgstr "5\\. Record deferred income"
+
+msgid "Pașii sunt aceiași pentru o factură client."
+msgstr "The steps are the same for a customer invoice."
+
+msgid "Deschideți **Contabilitate → Clienți → Facturi** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Customers → Invoices** and click **New**."
+
+msgid "În **Cont**, lăsați contul real de venituri, de exemplu 704. Nu puneți 4721."
+msgstr "In **Account**, keep the real income account, for example 704. Do not enter 4721."
+
+msgid "Bifați coloana **Dată amânată**, completați perioada și apăsați **Confirmă**."
+msgstr "Select the **Deferred Date** column, enter the period and click **Confirm**."
+
+msgid "În exemplu, factura este de 900 lei plus TVA, pe 3 luni."
+msgstr "In the example, the invoice is for 900 lei plus VAT, over 3 months."
+
+msgid "Factura"
+msgstr "The invoice"
+
+msgid "4111"
+msgstr "4111"
+
+msgid "704, 4427"
+msgstr "704, 4427"
+
+msgid "1.089 lei"
+msgstr "1,089 lei"
+
+msgid "La data facturii (amânare)"
+msgstr "On the invoice date (deferral)"
+
+msgid "704"
+msgstr "704"
+
+msgid "4721"
+msgstr "4721"
+
+msgid "900 lei"
+msgstr "900 lei"
+
+msgid "300 lei"
+msgstr "300 lei"
+
+msgid "Rulajele conturilor 628 și 704 cresc din cauza notelor de amânare. Soldul lunii este corect."
+msgstr "The turnover of accounts 628 and 704 increases because of the deferral entries. The balance of the month is correct."
+
+msgid "Raportul pentru venituri este **Venituri reportate**, în același loc."
+msgstr "The report for income is **Deferred Revenues**, in the same place."
+
+msgid "![Factura client cu perioada de amânare și butonul Înregistrări de amânare](images/cva_06_factura_client.png)"
+msgstr "![The customer invoice with the deferral period and the Deferral Entries button](images/cva_06_factura_client.png)"
+
+msgid "Factura client cu perioada de amânare și butonul Înregistrări de amânare"
+msgstr "The customer invoice with the deferral period and the Deferral Entries button"
+
+msgid "6. Cheltuială în avans fără factură"
+msgstr "6\\. Prepaid expense without an invoice"
+
+msgid "Pentru o poliță primită ca bon, selectați **Bon** pe factura furnizorului. Folosiți același cont real de cheltuieli și aceeași coloană **Dată amânată**. Plătiți apoi documentul cu **Plătește**. Atașați polița și dovada plății. Prima de asigurare nu are TVA."
+msgstr "For a policy that you receive as a receipt, select **Receipt** on the vendor bill. Use the same real expense account and the same **Deferred Date** column. Then pay the document with **Pay**. Attach the policy and the proof of payment. The insurance premium has no VAT."
+
+msgid "7. Cheltuială în avans direct din extras"
+msgstr "7\\. Prepaid expense directly from the bank statement"
+
+msgid "Pentru plăți repetate, folosiți un model de reconciliere. Faceți câte un model pentru fiecare cont și perioadă. Folosiți modelul numai dacă aveți documentul justificativ, de exemplu polița. Dacă furnizorul emite factură, înregistrați factura."
+msgstr "For repeated payments, use a reconciliation model. Create one model for each account and period. Use the model only if you have the supporting document, for example the policy. If the vendor issues an invoice, record the invoice."
+
+msgid "Pe cardul băncii, din meniul cu trei puncte, apăsați **Modele**."
+msgstr "On the bank card, in the three-dot menu, click **Models**."
+
+msgid "Apăsați **Nou(ă)** și completați **Nume**. În **Elemente corespondente**, apăsați **Adăugă o linie** și selectați contul de cheltuială, de exemplu 613."
+msgstr "Click **New** and fill in **Name**. In **Counterpart Items**, click **Add a line** and select the expense account, for example 613."
+
+msgid "La **Tip valoare** selectați **Procentaj de sold**, iar la **Valoare** scrieți 100."
+msgstr "In **Amount Type**, select **Percentage of balance**, and in **Amount**, enter 100."
+
+msgid "Completați **Eticheta**."
+msgstr "Fill in the **Label**."
+
+msgid "Completați **Amânare (luni)** și selectați **Amânarea începe**: **Luna plății** sau **Luna următoare**."
+msgstr "Fill in **Deferral (months)** and select **Deferral starts**: **Payment month** or **Next month**."
+
+msgid "Condițiile modelului sunt descrise în [Modele de reconciliere](modele-de-reconciliere.md)."
+msgstr "The conditions of the model are described in [Reconciliation models](modele-de-reconciliere.md)."
+
+msgid "![Modelul RCA trimestrial, cu coloanele Amânare (luni) și Amânarea începe](images/cva_07_model_reconciliere.png)"
+msgstr "![The quarterly RCA (motor liability insurance) model, with the Deferral (months) and Deferral starts columns](images/cva_07_model_reconciliere.png)"
+
+msgid "Modelul RCA trimestrial, cu coloanele Amânare (luni) și Amânarea începe"
+msgstr "The quarterly RCA (motor liability insurance) model, with the Deferral (months) and Deferral starts columns"
+
+msgid "În **Potrivire bancă**, pe tranzacție, apăsați cele trei puncte și alegeți modelul."
+msgstr "In **Bank Matching**, on the transaction, click the three dots and select the model."
+
+msgid "![Meniul tranzacției, cu modelul RCA trimestrial](images/cva_08_alegere_model.png)"
+msgstr "![The transaction menu, with the quarterly RCA model](images/cva_08_alegere_model.png)"
+
+msgid "Meniul tranzacției, cu modelul RCA trimestrial"
+msgstr "The transaction menu, with the quarterly RCA model"
+
+msgid "Pentru o poliță de 1.500 lei pe 3 luni, Odoo face:"
+msgstr "For a policy of 1,500 lei over 3 months, Odoo records:"
+
+msgid "plata: 613 = 5121, 1.500 lei;"
+msgstr "the payment: 613 = 5121, 1,500 lei;"
+
+msgid "amânarea: 4711 = 613, 1.500 lei;"
+msgstr "the deferral: 4711 = 613, 1,500 lei;"
+
+msgid "recunoașterea lunară: 613 = 4711, câte 500 lei."
+msgstr "the monthly recognition: 613 = 4711, 500 lei each month."
+
+msgid "8. Anulați o amânare din extras"
+msgstr "8\\. Cancel a deferral from the bank statement"
+
+msgid "În **Potrivire bancă**, apăsați săgeata de anulare de lângă contul tranzacției reconciliate."
+msgstr "In **Bank Matching**, click the undo arrow next to the account of the reconciled transaction."
+
+msgid "Odoo șterge notele din ciornă și stornează nota de amânare deja postată. Aplicați apoi din nou modelul corect."
+msgstr "Odoo deletes the draft entries and reverses the deferral entry that is already posted. Then apply the correct model again."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul **Înregistrări de amânare** nu apare."
+msgstr "The **Deferral Entries** button does not appear."
+
+msgid "Verificați perioada pe linie și că linia este pe un cont de cheltuieli sau venituri."
+msgstr "Check the period on the line, and check that the line is on an expense or income account."
+
+msgid "Perioada a început în luni trecute ale anului curent."
+msgstr "The period started in past months of the current year."
+
+msgid "Lunile trecute rămân pe cheltuială sau pe venit, în luna facturii. Prin 4711 sau 4721 trec numai lunile următoare."
+msgstr "The past months stay as an expense or as income, in the month of the invoice. Only the following months go through 4711 or 4721."
+
+msgid "Perioada cheltuielii a început în anul anterior."
+msgstr "The expense period started in the previous year."
+
+msgid "Dacă anul anterior nu este blocat, Odoo înregistrează partea lui pe 31 decembrie, prin 408. După confirmare, refaceți impozitul pe profit și închiderea pe 121 pentru anul anterior."
+msgstr "If the previous year is not locked, Odoo records its part on December 31, through 408. After you confirm, redo the corporate income tax and the closing to 121 for the previous year."
+
+msgid "Trebuie alt cont pe o contrapartidă amânată din extras."
+msgstr "A deferred counterpart from the bank statement needs another account."
+
+msgid "Anulați reconcilierea și aplicați modelul potrivit."
+msgstr "Undo the reconciliation and apply the correct model."
+
+msgid "Notele lunare rămân în ciornă după data lor."
+msgstr "The monthly entries stay in draft after their date."
+
+msgid "Odoo le verifică o dată pe zi. Le puteți posta din listă."
+msgstr "Odoo checks them once a day. You can post them from the list."
+
+msgid "Mesajul „Setați jurnalul de amânare în setările contabilității.”"
+msgstr "The message “Please set the deferred journal in the accounting settings.”"
+
+msgid "Alegeți în setări un jurnal de operațiuni diverse."
+msgstr "Select a miscellaneous operations journal in the settings."
+
+msgid "Metoda **Manual și grupat**: tranzacția este deja într-o notă grupată."
+msgstr "The **Manually & Grouped** method: the transaction is already in a grouped entry."
+
+msgid "Stornați întâi nota grupată din raport, apoi modificați tranzacția. Stornarea afectează toate documentele din grup."
+msgstr "First reverse the grouped entry from the report, then change the transaction. The reversal affects all the documents in the group."
+
+msgid "O încasare în avans din extras, pentru o operațiune cu TVA."
+msgstr "An advance receipt from the bank statement, for an operation with VAT."
+
+msgid "Emiteți factura de avans (419, cu TVA) cel târziu pe 15 ale lunii următoare. Modelul amână numai cheltuieli."
+msgstr "Issue the advance invoice (419, with VAT) no later than the 15th of the following month. The model defers only expenses."
+
+msgid "Perioada depășește un an."
+msgstr "The period is longer than one year."
+
+msgid "Verificați separarea pe 4712 sau 4722."
+msgstr "Check the split to 4712 or 4722."
+
+msgid "**Proces:** CB023"
+msgstr "**Process:** CB023"
+

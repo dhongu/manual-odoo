@@ -1,0 +1,305 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Declarația 394 (D394) – generare, verificare și depunere"
+msgstr "Declaration 394 (D394) – generation, checking and submission"
+
+msgid "Declarația 394 arată, pe parteneri și documente, livrările și achizițiile făcute în România. Odoo o completează din facturile confirmate, pe baza taxelor. Nu introduceți date manual și nu apar note contabile."
+msgstr "Declaration 394 shows, by partner and document, the supplies and the acquisitions made in Romania. Odoo fills it in from the confirmed invoices, based on the taxes. You do not enter data manually and no journal entries are created."
+
+msgid "Se depune de firmele înregistrate în scopuri de TVA, pe aceeași perioadă ca D300, chiar dacă nu au avut operațiuni. Termenul este 30 inclusiv a lunii următoare. Pentru luna ianuarie, termenul este 28 sau 29 februarie."
+msgstr "It is submitted by companies registered for VAT purposes, for the same period as D300, even if they had no operations. The deadline is the 30th of the following month, inclusive. For January, the deadline is February 28 or 29."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Verificați [jurnalele de TVA](jurnale-de-tva-vanzari-si-cumparari.md) și [decontul D300](decontul-de-tva-d300-generare-verificare-si-depunere.md)."
+msgstr "Check the [VAT journals](jurnale-de-tva-vanzari-si-cumparari.md) and the [D300 VAT return](decontul-de-tva-d300-generare-verificare-si-depunere.md)."
+
+msgid "Pe companie completați CUI-ul, adresa completă și județul."
+msgstr "On the company, fill in the CUI (tax identification number), the full address and the county."
+
+msgid "Ecranele apar numai dacă funcția D394 este instalată."
+msgstr "The screens appear only if the D394 function is installed."
+
+msgid "1. Deschideți declarația"
+msgstr "1\\. Open the declaration"
+
+msgid "Deschideți **Contabilitate → Raportare**, grupul **Declarații ANAF**."
+msgstr "Open **Accounting → Reporting**, the **ANAF Declarations** group."
+
+msgid "Apăsați **Declarație 394** ①. Se deschide jurnalul de TVA de vânzări."
+msgstr "Click **Declaration 394** ①. The sales VAT journal opens."
+
+msgid "![Meniul Raportare cu opțiunea Declarație 394](images/d394_01_meniu.png)"
+msgstr "![The Reporting menu with the Declaration 394 option](images/d394_01_meniu.png)"
+
+msgid "Meniul Raportare cu opțiunea Declarație 394"
+msgstr "The Reporting menu with the Declaration 394 option"
+
+msgid "2. Completați datele firmei"
+msgstr "2\\. Fill in the company data"
+
+msgid "Deschideți **Setări → Contabilitate → Declarații ANAF România**."
+msgstr "Open **Settings → Accounting → Romanian ANAF Declarations**."
+
+msgid "Completați **Cod CAEN** ① și **Întocmit de** ②."
+msgstr "Fill in **CAEN Code** ① and **Person responsible for declarations** ②."
+
+msgid "![Setările declarațiilor ANAF: cod CAEN și persoana care întocmește](images/d394_02_setari.png)"
+msgstr "![The settings for ANAF declarations: the CAEN code and the person who prepares the declaration](images/d394_02_setari.png)"
+
+msgid "Setările declarațiilor ANAF: cod CAEN și persoana care întocmește"
+msgstr "The settings for ANAF declarations: the CAEN code and the person who prepares the declaration"
+
+msgid "Contactul din **Întocmit de** are nevoie de funcție și de CNP. Fără CNP, declarația arată CUI-ul firmei în locul lui, iar Odoo afișează un avertisment. Dacă declarația este întocmită de o firmă, alegeți firma și completați CUI-ul ei. Completați și **Reprezentant legal**, cu administratorul firmei dumneavoastră. Altfel, firma de contabilitate apare și ca reprezentant legal."
+msgstr "The contact in **Person responsible for declarations** needs a position and a CNP (personal identification number). Without a CNP, the declaration shows the CUI of the company instead, and Odoo shows a warning. If a company prepares the declaration, select that company and fill in its CUI. Also fill in **Legal Representative**, with the administrator of your company. Otherwise, the accounting company also appears as the legal representative."
+
+msgid "3. Setați opțiunile declarației"
+msgstr "3\\. Set the options of the declaration"
+
+msgid "Selectați **Perioadă D394** ①."
+msgstr "Select **D394 Period** ①."
+
+msgid "Bifați **D394 TVA la încasare** ② numai dacă firma aplică acest sistem."
+msgstr "Select **D394 VAT on Collection** ② only if the company applies this system."
+
+msgid "Bifați **D394 Persoane afiliate** dacă ați avut operațiuni cu persoane afiliate."
+msgstr "Select **D394 Affiliated Persons** if you had operations with affiliated persons."
+
+msgid "Stabiliți cu contabilul bifa **Opțiune D394**. Ea este acordul ca partenerii să vadă la ANAF tranzacțiile comune, valabil tot anul."
+msgstr "Decide with the accountant about the **D394 Option** checkbox. It is the consent for partners to see the common transactions at ANAF, and it is valid for the whole year."
+
+msgid "![Opțiunile declarației 394 din setări](images/d394_03_optiuni.png)"
+msgstr "![The options of declaration 394 in the settings](images/d394_03_optiuni.png)"
+
+msgid "Opțiunile declarației 394 din setări"
+msgstr "The options of declaration 394 in the settings"
+
+msgid "4. Verificați partenerii"
+msgstr "4\\. Check the partners"
+
+msgid "La firme, verificați **TVA** ① și bifa **TVA aplicabil** ②."
+msgstr "For companies, check **VAT** ① and the **VAT Subjected** checkbox ②."
+
+msgid "La persoane fizice și firme fără cod de TVA, completați județul ③."
+msgstr "For natural persons and for companies without a VAT number, fill in the county ③."
+
+msgid "![Fișa partenerului cu codul de TVA, bifa de plătitor și județul](images/d394_04_partener.png)"
+msgstr "![The partner form with the VAT number, the VAT payer checkbox and the county](images/d394_04_partener.png)"
+
+msgid "Fișa partenerului cu codul de TVA, bifa de plătitor și județul"
+msgstr "The partner form with the VAT number, the VAT payer checkbox and the county"
+
+msgid "Statutul partenerului se citește la data documentului. Pagina **Monitorizare ANAF** permite sincronizarea cu ANAF, care trimite o interogare către ANAF."
+msgstr "The status of the partner is read at the document date. The **ANAF Monitoring** tab lets you synchronize with ANAF, which sends a query to ANAF."
+
+msgid "5. Stabiliți tipul documentului"
+msgstr "5\\. Set the document type"
+
+msgid "Pe factura sau bonul în ciornă, verificați **Tip document D394** ①."
+msgstr "On the draft invoice or receipt, check **D394 Document Type** ①."
+
+msgid "![Factură de furnizor în ciornă cu câmpul Tip document D394](images/d394_05_tip_document.png)"
+msgstr "![A draft vendor bill with the D394 Document Type field](images/d394_05_tip_document.png)"
+
+msgid "Factură de furnizor în ciornă cu câmpul Tip document D394"
+msgstr "A draft vendor bill with the D394 Document Type field"
+
+msgid "Valoarea se propune din jurnal. După confirmare nu o mai schimbați. Facturile simplificate și bonurile primite se adună în sinteza declarației, nu pe parteneri."
+msgstr "The value is proposed from the journal. After you confirm, you can no longer change it. Simplified invoices and received receipts are added up in the summary of the declaration, not by partner."
+
+msgid "La taxare inversă, completați **Cod produs D394** pe produs sau pe categorie. Codurile sunt în **Contabilitate → Configurare → Contabilitate → Coduri produs D394**."
+msgstr "For reverse charge, fill in **D394 product code** on the product or on the category. The codes are in **Accounting → Configuration → Accounting → D394 product codes**."
+
+msgid "6. Verificați operațiunile"
+msgstr "6\\. Check the operations"
+
+msgid "Verificați jurnalul de vânzări și jurnalul de cumpărări ale perioadei."
+msgstr "Check the sales journal and the purchase journal of the period."
+
+msgid "Tip"
+msgstr "Type"
+
+msgid "Operațiunea"
+msgstr "Operation"
+
+msgid "În exemplu (noiembrie 2026)"
+msgstr "In the example (November 2026)"
+
+msgid "**L**"
+msgstr "**L**"
+
+msgid "livrare cu TVA"
+msgstr "supply with VAT"
+
+msgid "9.500 lei la 21%, 2.000 lei la 11%"
+msgstr "9,500 lei at 21%, 2,000 lei at 11%"
+
+msgid "**A**"
+msgstr "**A**"
+
+msgid "achiziție în regim normal"
+msgstr "acquisition under the normal regime"
+
+msgid "4.000 lei la 21%, 1.000 lei la 11%"
+msgstr "4,000 lei at 21%, 1,000 lei at 11%"
+
+msgid "**V**"
+msgstr "**V**"
+
+msgid "livrare cu taxare inversă"
+msgstr "supply with reverse charge"
+
+msgid "3.000 lei"
+msgstr "3,000 lei"
+
+msgid "**C**"
+msgstr "**C**"
+
+msgid "achiziție cu taxare inversă"
+msgstr "acquisition with reverse charge"
+
+msgid "2.000 lei, TVA 420 lei"
+msgstr "2,000 lei, VAT 420 lei"
+
+msgid "**N**"
+msgstr "**N**"
+
+msgid "achiziție de la un neplătitor"
+msgstr "acquisition from a non-payer of VAT"
+
+msgid "600 lei"
+msgstr "600 lei"
+
+msgid "**AÎ**"
+msgstr "**AÎ**"
+
+msgid "achiziție de la un furnizor cu TVA la încasare"
+msgstr "acquisition from a vendor that applies cash basis VAT"
+
+msgid "nu apare în exemplu"
+msgstr "does not appear in the example"
+
+#, python-format
+msgid "Sumele L, V, A, C și N se regăsesc în D300 la rândurile 9, 10, 13, 24, 25, 12.1 / 26.1 și 29. Cele 9.500 lei la 21% includ o factură storno de −1.000 lei și o vânzare de 500 lei către o persoană fizică."
+msgstr "The L, V, A, C and N amounts are in D300 on rows 9, 10, 13, 24, 25, 12.1 / 26.1 and 29. The 9,500 lei at 21% include a reversal invoice of −1,000 lei and a sale of 500 lei to a natural person."
+
+msgid "D394 nu se compară sumă cu sumă cu D300. Nu intră operațiunile din D390, importul, exportul și operațiunile scutite de TVA. Intră livrările cu TVA românească către parteneri străini și serviciile cu taxare inversă primite din afara UE."
+msgstr "D394 is not compared amount by amount with D300. The operations in D390, imports, exports and VAT-exempt operations are not included. Supplies with Romanian VAT to foreign partners and services with reverse charge received from outside the EU are included."
+
+msgid "7. Generați fișierul"
+msgstr "7\\. Generate the file"
+
+msgid "Apăsați **D394 file XML (Soft J)** ① sau **D394 file XDP (Soft A)** ②."
+msgstr "Click **D394 file XML (Soft J)** ① or **D394 file XDP (Soft A)** ②."
+
+msgid "![Butoanele de export D394 din jurnalul de TVA](images/d394_06_export.png)"
+msgstr "![The D394 export buttons in the VAT journal](images/d394_06_export.png)"
+
+msgid "Butoanele de export D394 din jurnalul de TVA"
+msgstr "The D394 export buttons in the VAT journal"
+
+msgid "Fișierul cuprinde și vânzările, și cumpărările perioadei. Filtrul pe partener nu se aplică la export. Dacă Odoo găsește o eroare, oprește exportul și numește documentele sau partenerii."
+msgstr "The file contains both the sales and the purchases of the period. The partner filter does not apply to the export. If Odoo finds an error, it stops the export and names the documents or the partners."
+
+msgid "Validați XML-ul în DUKIntegrator. Corectați erorile în Odoo, nu în fișier."
+msgstr "Validate the XML in DUKIntegrator (the ANAF validation program). Correct the errors in Odoo, not in the file."
+
+msgid "Semnați și depuneți declarația în portalul ANAF."
+msgstr "Sign the declaration and submit it on the ANAF portal."
+
+msgid "Păstrați fișierul depus, recipisa și jurnalele."
+msgstr "Keep the submitted file, the receipt and the journals."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Mesajul despre codul CAEN."
+msgstr "The message about the CAEN code."
+
+msgid "Completați un cod real de 4 cifre."
+msgstr "Enter a real 4-digit code."
+
+msgid "Partener român fără CUI și fără județ."
+msgstr "A Romanian partner without a CUI and without a county."
+
+msgid "Completați județul sau sectorul."
+msgstr "Fill in the county or the sector."
+
+msgid "Operațiune V sau C fără cod de produs."
+msgstr "A V or C operation without a product code."
+
+msgid "Completați **Cod produs D394**."
+msgstr "Fill in **D394 product code**."
+
+msgid "Serii de facturi alocate prin decizie internă."
+msgstr "Invoice series allocated by internal decision."
+
+msgid "Pe jurnal, pagina **Setări avansate**, completați grupul **D394 – Plaje de facturi**."
+msgstr "On the journal, on the **Advanced Settings** tab, fill in the **D394 – Invoice ranges** group."
+
+msgid "Facturi emise de terți în numele firmei."
+msgstr "Invoices issued by third parties on behalf of the company."
+
+msgid "La **Tip facturi D394** alegeți varianta și completați terțul."
+msgstr "In **D394 Invoice Kind**, select the option and fill in the third party."
+
+msgid "Trimestrial."
+msgstr "Quarterly."
+
+msgid "În raport selectați tot trimestrul."
+msgstr "In the report, select the whole quarter."
+
+msgid "Agenții de turism, bunuri second-hand, încasări fără factură."
+msgstr "Travel agencies, second-hand goods, receipts of money without an invoice."
+
+msgid "Nu se completează automat. Adăugați-le cu contabilul."
+msgstr "They are not filled in automatically. Add them with the accountant."
+
+msgid "Bon fiscal primit, cu TVA dedusă."
+msgstr "A received fiscal receipt, with deducted VAT."
+
+msgid "Bonul trebuie să aibă codul de TVA al firmei și cel mult 100 de euro, cu TVA inclusă. Peste această sumă cereți factură. Fără factură, TVA nu se deduce, iar Odoo oprește exportul."
+msgstr "The receipt must have the VAT number of the company and be for at most 100 euros, VAT included. Over this amount, ask for an invoice. Without an invoice, the VAT is not deducted and Odoo stops the export."
+
+msgid "Factură cu TVA la încasare."
+msgstr "An invoice with cash basis VAT."
+
+msgid "Se declară o singură dată, în perioada emiterii sau a primirii, chiar dacă nu este plătită."
+msgstr "It is declared only once, in the period when it is issued or received, even if it is not paid."
+
+msgid "Factură primită în altă perioadă decât cea a emiterii."
+msgstr "An invoice received in a different period than the period when it was issued."
+
+msgid "Se declară în perioada primirii, fără redepunere."
+msgstr "It is declared in the period when it is received, without a new submission."
+
+msgid "Ați găsit o eroare după depunere."
+msgstr "You found an error after submission."
+
+msgid "Depuneți o nouă declarație completă, care o înlocuiește pe prima."
+msgstr "Submit a new complete declaration, which replaces the first one."
+
+msgid "**Procese:** CB015, CB046"
+msgstr "**Processes:** CB015, CB046"
+

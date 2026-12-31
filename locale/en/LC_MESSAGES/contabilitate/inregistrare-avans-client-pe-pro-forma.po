@@ -1,0 +1,337 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Înregistrare avans client pe pro-formă"
+msgstr "Record a customer advance on a pro forma"
+
+msgid "Clientul primește o factură pro-formă și plătește un avans înainte de livrare. Pro-forma nu este document fiscal și nu creează notă contabilă."
+msgstr "The customer receives a pro forma invoice and pays an advance before the delivery. The pro forma is not a fiscal document and does not create a journal entry."
+
+msgid "După încasare emiteți o factură de avans, cel târziu în ziua de 15 a lunii următoare. TVA se datorează pentru luna încasării, chiar dacă factura are o dată ulterioară."
+msgstr "After the receipt of the money, you issue an advance invoice, not later than the 15th day of the next month. The VAT is due for the month of the receipt, even if the invoice has a later date."
+
+msgid "Apoi livrați și emiteți factura finală, din care Odoo scade avansul."
+msgstr "Then you deliver and issue the final invoice, from which Odoo deducts the advance."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "În **Vânzări → Configurare → Setări**, opțiunea **Factură proformă** este bifată."
+msgstr "In **Sales → Configuration → Settings**, the **Pro Forma Invoice** option is selected."
+
+msgid "În **Contabilitate → Configurare → Setări**, **Cont plată în avans** este completat cu contul avansurilor de la clienți."
+msgstr "In **Accounting → Configuration → Settings**, **Downpayment Account** is filled in with the account for advances from customers."
+
+msgid "Clientul are o adresă de e-mail."
+msgstr "The customer has an email address."
+
+msgid "1. Creați oferta și trimiteți pro-forma"
+msgstr "1\\. Create the quotation and send the pro forma"
+
+msgid "Deschideți **Vânzări** și apăsați **Nou(ă)**."
+msgstr "Open **Sales** and click **New**."
+
+msgid "Selectați clientul, adăugați produsele și salvați."
+msgstr "Select the customer, add the products and save."
+
+msgid "Apăsați **Trimiteți factură PRO-FORMA**."
+msgstr "Click **Send PRO-FORMA Invoice**."
+
+msgid "![Oferta salvată, cu butonul Trimiteți factură PRO-FORMA încadrat](images/apf_01_oferta.png)"
+msgstr "![The saved quotation, with the Send PRO-FORMA Invoice button highlighted](images/apf_01_oferta.png)"
+
+msgid "Oferta salvată, cu butonul Trimiteți factură PRO-FORMA încadrat"
+msgstr "The saved quotation, with the Send PRO-FORMA Invoice button highlighted"
+
+msgid "Butonul nu mai apare după ce comanda are o factură."
+msgstr "The button is no longer shown after the order has an invoice."
+
+msgid "Odoo deschide fereastra de e-mail, cu fișierul PDF atașat."
+msgstr "Odoo opens the email window, with the PDF file attached."
+
+msgid "Verificați destinatarul și fișierul atașat."
+msgstr "Check the recipient and the attached file."
+
+msgid "Apăsați **Trimite**."
+msgstr "Click **Send**."
+
+msgid "**Atenție:** e-mailul pleacă la client numai după **Trimite**. Dacă nu vreți să-l trimiteți, apăsați **Abandonează**."
+msgstr "**Warning:** the email goes to the customer only after **Send**. If you do not want to send it, click **Discard**."
+
+msgid "![Fereastra de e-mail, cu fișierul PRO-FORMA atașat și butonul Trimite](images/apf_02_fereastra_email.png)"
+msgstr "![The email window, with the PRO-FORMA file attached and the Send button](images/apf_02_fereastra_email.png)"
+
+msgid "Fereastra de e-mail, cu fișierul PRO-FORMA atașat și butonul Trimite"
+msgstr "The email window, with the PRO-FORMA file attached and the Send button"
+
+msgid "2. Identificați încasarea"
+msgstr "2\\. Identify the receipt"
+
+msgid "Când banii ajung în cont, căutați tranzacția."
+msgstr "When the money arrives in the account, look for the transaction."
+
+msgid "Deschideți **Contabilitate → Tablou de bord**."
+msgstr "Open **Accounting → Dashboard**."
+
+msgid "Pe cardul băncii, apăsați **Tranzacții**."
+msgstr "On the bank card, click **Transactions**."
+
+msgid "Găsiți tranzacția după client și după numărul ofertei."
+msgstr "Find the transaction by the customer and by the quotation number."
+
+msgid "Extrasul vine de regulă din sincronizarea bancară sau dintr-un fișier importat. Pentru o probă, apăsați **Nou(ă)** și completați tranzacția."
+msgstr "The statement usually comes from the bank synchronization or from an imported file. For a test, click **New** and fill in the transaction."
+
+msgid "3. Confirmați comanda"
+msgstr "3\\. Confirm the order"
+
+msgid "Deschideți oferta în **Vânzări**."
+msgstr "Open the quotation in **Sales**."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Odoo creează livrarea."
+msgstr "Odoo creates the delivery."
+
+msgid "4. Emiteți factura de avans"
+msgstr "4\\. Issue the advance invoice"
+
+msgid "În comandă, apăsați **Crează factura**."
+msgstr "On the order, click **Create Invoice**."
+
+msgid "Selectați **Plată în avans (valoare fixă)**."
+msgstr "Select **Down payment (fixed amount)**."
+
+msgid "Completați **Suma avansului (fix)** cu suma încasată, cu TVA inclus."
+msgstr "Fill in **Down Payment Amount (Fixed)** with the amount received, VAT included."
+
+msgid "Apăsați **Creează ciornă**."
+msgstr "Click **Create Draft**."
+
+msgid "![Fereastra de facturare, cu avansul fix de 200 lei](images/apf_06_avans.png)"
+msgstr "![The invoicing window, with the fixed advance of 200 lei](images/apf_06_avans.png)"
+
+msgid "Fereastra de facturare, cu avansul fix de 200 lei"
+msgstr "The invoicing window, with the fixed advance of 200 lei"
+
+msgid "Dacă factura are altă dată decât încasarea, treceți pe ea și data încasării."
+msgstr "If the invoice has a different date than the receipt, also write the receipt date on it."
+
+msgid "**Atenție:** Odoo înregistrează TVA la data facturii. Dacă factura este din luna următoare încasării, anunțați contabilul înainte de confirmare."
+msgstr "**Warning:** Odoo records the VAT at the invoice date. If the invoice is from the month after the receipt, tell the accountant before the confirmation."
+
+msgid "Verificați factura și apăsați **Confirmă**. Transmiteți-o în RO e-Factura în cel mult 5 zile lucrătoare."
+msgstr "Check the invoice and click **Confirm**. Send it to RO e-Factura within 5 working days."
+
+msgid "Factura are o singură linie, pe contul avansurilor."
+msgstr "The invoice has only one line, on the account for advances."
+
+msgid "![Factura de avans confirmată, cu linia pe contul 419000](images/apf_07_factura_avans.png)"
+msgstr "![The confirmed advance invoice, with the line on account 419000](images/apf_07_factura_avans.png)"
+
+msgid "Factura de avans confirmată, cu linia pe contul 419000"
+msgstr "The confirmed advance invoice, with the line on account 419000"
+
+msgid "5. Legați încasarea de factura de avans"
+msgstr "5\\. Link the receipt to the advance invoice"
+
+msgid "În lista de tranzacții, pe rândul încasării, apăsați **Reconciliază**."
+msgstr "In the list of transactions, on the row of the receipt, click **Reconcile**."
+
+msgid "![Tranzacția de 200 lei, cu butonul Reconciliază](images/apf_08_reconciliaza.png)"
+msgstr "![The transaction of 200 lei, with the Reconcile button](images/apf_08_reconciliaza.png)"
+
+msgid "Tranzacția de 200 lei, cu butonul Reconciliază"
+msgstr "The transaction of 200 lei, with the Reconcile button"
+
+msgid "Bifați linia cu suma facturii de avans, **200,00 lei**."
+msgstr "Select the line with the amount of the advance invoice, **200.00 lei**."
+
+msgid "Apăsați **Selectează**."
+msgstr "Click **Select**."
+
+msgid "**Atenție:** fereastra arată și linia **Avans**, cu minus. Nu o bifați, deoarece ea ține evidența avansului până la factura finală."
+msgstr "**Warning:** the window also shows the **Down Payment** line, with a minus sign. Do not select it, because it keeps the record of the advance until the final invoice."
+
+msgid "![Lista de potrivit, cu linia de 200 lei bifată și butonul Selectează](images/apf_09_selectare_factura.png)"
+msgstr "![The list to match, with the line of 200 lei selected and the Select button](images/apf_09_selectare_factura.png)"
+
+msgid "Lista de potrivit, cu linia de 200 lei bifată și butonul Selectează"
+msgstr "The list to match, with the line of 200 lei selected and the Select button"
+
+msgid "Factura de avans devine **Plătit**."
+msgstr "The advance invoice becomes **Paid**."
+
+msgid "6. Livrați produsele"
+msgstr "6\\. Deliver the products"
+
+msgid "În comandă, apăsați **Livrare**."
+msgstr "In the order, click **Delivery**."
+
+msgid "Verificați cantitățile și apăsați **Validează**."
+msgstr "Check the quantities and click **Validate**."
+
+msgid "![Livrarea, cu butonul Validează](images/apf_10_livrare.png)"
+msgstr "![The delivery, with the Validate button](images/apf_10_livrare.png)"
+
+msgid "Livrarea, cu butonul Validează"
+msgstr "The delivery, with the Validate button"
+
+msgid "7. Emiteți factura finală"
+msgstr "7\\. Issue the final invoice"
+
+msgid "Selectați **Factură normală** și apăsați **Creează ciornă**."
+msgstr "Select **Regular invoice** and click **Create Draft**."
+
+msgid "![Fereastra de facturare, cu Factură normală și 200 lei deja facturați](images/apf_11_factura_finala_fereastra.png)"
+msgstr "![The invoicing window, with Regular invoice and 200 lei already invoiced](images/apf_11_factura_finala_fereastra.png)"
+
+msgid "Fereastra de facturare, cu Factură normală și 200 lei deja facturați"
+msgstr "The invoicing window, with Regular invoice and 200 lei already invoiced"
+
+msgid "Verificați secțiunea **Avansuri**, cu linia cu minus."
+msgstr "Check the **Down Payments** section, with the negative line."
+
+msgid "![Factura finală, cu avansul scăzut și totalul de 405 lei](images/apf_12_factura_finala.png)"
+msgstr "![The final invoice, with the advance deducted and the total of 405 lei](images/apf_12_factura_finala.png)"
+
+msgid "Factura finală, cu avansul scăzut și totalul de 405 lei"
+msgstr "The final invoice, with the advance deducted and the total of 405 lei"
+
+msgid "Clientul mai are de plătit 405 lei: 605 lei minus avansul de 200 lei. Încasarea diferenței se reconciliază la fel, din tranzacții."
+msgstr "The customer still has to pay 405 lei: 605 lei minus the advance of 200 lei. The receipt of the difference is reconciled in the same way, from the transactions."
+
+msgid "Note contabile din exemplu"
+msgstr "Journal entries from the example"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Sumă"
+msgstr "Amount"
+
+msgid "Factura de avans"
+msgstr "The advance invoice"
+
+msgid "4111"
+msgstr "4111"
+
+msgid "419"
+msgstr "419"
+
+msgid "165,29 lei"
+msgstr "165.29 lei"
+
+msgid "Factura de avans, TVA"
+msgstr "The advance invoice, VAT"
+
+msgid "4427"
+msgstr "4427"
+
+msgid "34,71 lei"
+msgstr "34.71 lei"
+
+msgid "Încasarea avansului"
+msgstr "The receipt of the advance"
+
+msgid "5121"
+msgstr "5121"
+
+msgid "200,00 lei"
+msgstr "200.00 lei"
+
+msgid "Factura finală, vânzarea"
+msgstr "The final invoice, the sale"
+
+msgid "707"
+msgstr "707"
+
+msgid "500,00 lei"
+msgstr "500.00 lei"
+
+msgid "Factura finală, stornarea avansului"
+msgstr "The final invoice, the reversal of the advance"
+
+msgid "-165,29 lei"
+msgstr "-165.29 lei"
+
+msgid "Factura finală, TVA rămasă"
+msgstr "The final invoice, the remaining VAT"
+
+msgid "70,29 lei"
+msgstr "70.29 lei"
+
+msgid "Livrarea înregistrează și costul mărfii: debit 607, credit 371."
+msgstr "The delivery also records the cost of the goods: debit 607, credit 371."
+
+msgid "Soldul avansului pe contul 419 este zero. Odoo nu reconciliază singur cele două linii de pe 419. Contabilul le reconciliază manual."
+msgstr "The balance of the advance on account 419 is zero. Odoo does not reconcile the two lines on 419 automatically. The accountant reconciles them manually."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Clientul plătește mai puțin sau mai mult decât avansul cerut."
+msgstr "The customer pays less or more than the requested advance."
+
+msgid "Emiteți factura de avans pentru suma încasată."
+msgstr "Issue the advance invoice for the amount received."
+
+msgid "Livrarea se face în aceeași zi cu încasarea."
+msgstr "The delivery is made on the same day as the receipt."
+
+msgid "Nu mai emiteți factură de avans. Emiteți factura finală și reconciliați încasarea cu ea."
+msgstr "Do not issue an advance invoice. Issue the final invoice and reconcile the receipt with it."
+
+msgid "Livrarea se face în altă zi, dar în aceeași lună."
+msgstr "The delivery is made on another day, but in the same month."
+
+msgid "Stabiliți cu contabilul dacă factura finală ajunge. TVA se datorează de la încasare."
+msgstr "Agree with the accountant if the final invoice is sufficient. The VAT is due from the receipt."
+
+msgid "Firma aplică TVA la încasare."
+msgstr "The company applies cash basis VAT."
+
+msgid "Pentru o factură emisă înainte de încasare, TVA stă pe 4428 până la încasare. Verificați taxa cu contabilul."
+msgstr "For an invoice issued before the receipt, the VAT stays on 4428 until the receipt. Check the tax with the accountant."
+
+msgid "Vânzarea nu mai are loc."
+msgstr "The sale is cancelled."
+
+msgid "Stornați factura de avans cu aceeași cotă de TVA și returnați banii. Verificați cu contabilul."
+msgstr "Reverse the advance invoice with the same VAT rate and return the money. Check with the accountant."
+
+msgid "Butonul pro-formă lipsește."
+msgstr "The pro forma button is missing."
+
+msgid "Verificați opțiunea **Factură proformă** și dacă există deja o factură."
+msgstr "Check the **Pro Forma Invoice** option and if there is already an invoice."
+
+msgid "**Proces:** CB008"
+msgstr "**Process:** CB008"
+

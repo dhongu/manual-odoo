@@ -1,0 +1,154 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Planificarea turelor"
+msgstr "Plan shifts"
+
+msgid "Planificați turele angajaților în calendar. Apoi publicați turele, ca angajații să primească programul."
+msgstr "Plan the shifts of the employees in the calendar. Then publish the shifts, so that the employees receive their schedule."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Rolurile sunt definite (vedeți [Definirea rolurilor](definirea-rolurilor.md))."
+msgstr "The roles are defined (see [Define roles](definirea-rolurilor.md))."
+
+msgid "Fiecare angajat care primește programul are completat **Email serviciu**."
+msgstr "Each employee who receives the schedule has **Work Email** filled in."
+
+msgid "1. Deschideți calendarul și creați o tură"
+msgstr "1\\. Open the calendar and create a shift"
+
+msgid "Deschideți **Planificare → Programare → Prin Resursă**."
+msgstr "Open **Planning → Schedule → By Resource**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Calendarul de programare pe resurse, cu butonul Nou(ă) încadrat](images/tur_01_programare.png)"
+msgstr "![Schedule calendar by resource, with the New button highlighted](images/tur_01_programare.png)"
+
+msgid "Calendarul de programare pe resurse, cu butonul Nou(ă) încadrat"
+msgstr "Schedule calendar by resource, with the New button highlighted"
+
+msgid "2. Completați tura"
+msgstr "2\\. Fill in the shift"
+
+msgid "La **Resursă**, selectați angajatul sau materialul. Dacă lăsați câmpul gol, tura rămâne deschisă (**Tură deschisă**)."
+msgstr "In **Resource**, select the employee or the material. If you leave the field empty, the shift stays open (**Open Shift**)."
+
+msgid "La **Rol**, selectați rolul pe care îl îndeplinește resursa."
+msgstr "In **Role**, select the role that the resource performs."
+
+msgid "La **Dată**, alegeți data, ora de început și ora de sfârșit."
+msgstr "In **Date**, select the date, the start time and the end time."
+
+msgid "Verificați **Timp Alocat**. Odoo îl calculează din dată și din programul de lucru al angajatului."
+msgstr "Check **Allocated Time**. Odoo calculates it from the date and from the working hours of the employee."
+
+msgid "Apăsați **Salvează** pentru ciornă."
+msgstr "Click **Save** to keep a draft."
+
+msgid "![Fereastra turei noi, cu resursa, rolul, data, timpul alocat și butonul Salvează încadrate](images/tur_02_tura_noua.png)"
+msgstr "![New shift window, with the resource, role, date, allocated time and the Save button highlighted](images/tur_02_tura_noua.png)"
+
+msgid "Fereastra turei noi, cu resursa, rolul, data, timpul alocat și butonul Salvează încadrate"
+msgstr "New shift window, with the resource, role, date, allocated time and the Save button highlighted"
+
+msgid "În exemplu, tura de la 9 la 17 are 7 ore alocate, deoarece programul angajatului include o pauză."
+msgstr "In the example, the shift from 9 to 17 has 7 allocated hours, because the working hours of the employee include a break."
+
+msgid "3. Publicați tura"
+msgstr "3\\. Publish the shift"
+
+msgid "**Atenție:** la **Publicare & Trimitere**, Odoo trimite angajatului programul prin e-mail. E-mailul nu se poate retrage."
+msgstr "**Warning:** on **Publish & Send**, Odoo sends the employee the schedule by email. The email cannot be undone."
+
+msgid "Pentru o singură tură, apăsați pe tură, apoi **Editați** și **Publicare & Trimitere**."
+msgstr "For a single shift, click the shift, then **Edit** and **Publish & Send**."
+
+msgid "Starea turei devine **Publicat**."
+msgstr "The state of the shift becomes **Published**."
+
+msgid "Pentru mai multe ture, apăsați **Publică** deasupra calendarului."
+msgstr "For several shifts, click **Publish** above the calendar."
+
+msgid "![Calendarul cu tura în ciornă și butonul Publică încadrate](images/tur_03_tura_in_calendar.png)"
+msgstr "![Calendar with the draft shift and the Publish button highlighted](images/tur_03_tura_in_calendar.png)"
+
+msgid "Calendarul cu tura în ciornă și butonul Publică încadrate"
+msgstr "Calendar with the draft shift and the Publish button highlighted"
+
+msgid "Verificați **Perioadă** și **Angajați**, apoi apăsați **Publicare & Trimitere**."
+msgstr "Check **Period** and **Employees**, then click **Publish & Send**."
+
+msgid "![Fereastra de publicare, cu perioada și butonul Publicare & Trimitere încadrate](images/tur_04_publicare_mai_multe_ture.png)"
+msgstr "![Publish window, with the period and the Publish & Send button highlighted](images/tur_04_publicare_mai_multe_ture.png)"
+
+msgid "Fereastra de publicare, cu perioada și butonul Publicare & Trimitere încadrate"
+msgstr "Publish window, with the period and the Publish & Send button highlighted"
+
+msgid "4. Folosiți șabloane de ture (opțional)"
+msgstr "4\\. Use shift templates (optional)"
+
+msgid "Deschideți **Planificare → Configurare → Șabloane Schimb / Tură**."
+msgstr "Open **Planning → Configuration → Shift Templates**."
+
+msgid "La **Ore început & sfârșit**, introduceți orele. La **Durată**, introduceți numărul de zile lucrătoare."
+msgstr "In **Start & End Hours**, enter the hours. In **Duration**, enter the number of working days."
+
+msgid "Selectați opțional **Rol**, apoi salvați."
+msgstr "Optionally select the **Role**, then save."
+
+msgid "![Formularul unui șablon de tură cu orele, durata și rolul încadrate](images/tur_05_sablon_tura.png)"
+msgstr "![Shift template form with the hours, duration and role highlighted](images/tur_05_sablon_tura.png)"
+
+msgid "Formularul unui șablon de tură cu orele, durata și rolul încadrate"
+msgstr "Shift template form with the hours, duration and role highlighted"
+
+msgid "Puteți crea un șablon și din fereastra turei, cu butonul **Salvare șablon**."
+msgstr "You can also create a template from the shift window, with the **Save Template** button."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "La publicare apare o fereastră care cere **Email serviciu**."
+msgstr "At publishing, a window appears that asks for the **Work Email**."
+
+msgid "Completați adresa angajatului și apăsați **Salvează**."
+msgstr "Fill in the address of the employee and click **Save**."
+
+msgid "Angajatul nu poate lua tura."
+msgstr "The employee cannot take the shift."
+
+msgid "În **Configurare → Setări**, la **Indisponibilități angajat**, permiteți schimbul sau dezatribuirea turelor."
+msgstr "In **Configuration → Settings**, under **Employee Unavailabilities**, allow the shift swap or the unassignment of shifts."
+
+msgid "Aveți nevoie de o tură care se repetă."
+msgstr "You need a shift that repeats."
+
+msgid "Apăsați pictograma de repetare de lângă **Dată** și completați intervalul."
+msgstr "Click the repeat icon next to **Date** and fill in the interval."
+
+msgid "**Proces:** Plan0002"
+msgstr "**Process:** Plan0002"
+

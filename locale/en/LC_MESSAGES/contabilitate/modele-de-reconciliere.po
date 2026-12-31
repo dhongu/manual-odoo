@@ -1,0 +1,211 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Modele de reconciliere"
+msgstr "Reconciliation models"
+
+msgid "Un model de reconciliere completează singur contul pentru tranzacțiile care se repetă, de exemplu comisioanele bancare. Creați un model când alocați des același cont."
+msgstr "A reconciliation model automatically fills in the account for transactions that repeat, for example bank fees. Create a model when you often allocate to the same account."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți un jurnal de bancă și ați citit [Reconcilieri extrase standard Odoo](reconcilieri-extrase-standard-odoo.md)."
+msgstr "You have a bank journal and you read [Bank statement reconciliation, standard Odoo](reconcilieri-extrase-standard-odoo.md)."
+
+msgid "Știți contul de folosit. Întrebați contabilul, dacă nu știți."
+msgstr "You know which account to use. If you do not know, ask the accountant."
+
+msgid "1. Deschideți lista de modele"
+msgstr "1\\. Open the list of models"
+
+msgid "Deschideți **Contabilitate → Tablou de bord**."
+msgstr "Open **Accounting → Dashboard**."
+
+msgid "Pe cardul băncii, apăsați pictograma cu trei puncte."
+msgstr "On the bank card, click the three-dot icon."
+
+msgid "Sub **Reconciliere**, apăsați **Modele**."
+msgstr "Below **Matching**, click **Models**."
+
+msgid "![Lista modelelor de reconciliere, cu coloana Declanșator](images/mod_01_lista_modele.png)"
+msgstr "![The list of reconciliation models, with the Trigger column](images/mod_01_lista_modele.png)"
+
+msgid "Lista modelelor de reconciliere, cu coloana Declanșator"
+msgstr "The list of reconciliation models, with the Trigger column"
+
+msgid "Lista are modele standard. Verificați contul unui model înainte să îl folosiți. Pentru comisioane bancare, contul este 627000. Dacă modelul propune alt cont, modificați-l."
+msgstr "The list has standard models. Check the account of a model before you use it. For bank fees, the account is 627000. If the model proposes another account, change it."
+
+msgid "2. Completați condițiile"
+msgstr "2\\. Fill in the conditions"
+
+msgid "Apăsați **Nou(ă)** și completați **Nume**."
+msgstr "Click **New** and fill in **Name**."
+
+msgid "În **Jurnale**, selectați jurnalul de bancă, dacă modelul este doar pentru el."
+msgstr "In **Journals**, select the bank journal, if the model is only for that journal."
+
+msgid "În **Parteneri**, selectați partenerul, dacă modelul este doar pentru el."
+msgstr "In **Partners**, select the partner, if the model is only for that partner."
+
+msgid "În **Valoare**, selectați o condiție: **Este mai mic sau egal cu**, **Este mai mare sau egal cu** sau **Este între**."
+msgstr "In **Amount**, select a condition: **Is lower than or equal to**, **Is greater than or equal to** or **Is between**."
+
+msgid "În **Eticheta**, selectați **Conține**, **Nu conține** sau **Potrivire Regex** și introduceți textul."
+msgstr "In **Label**, select **Contains**, **Not Contains** or **Match Regex** and enter the text."
+
+msgid "O tranzacție trebuie să îndeplinească toate condițiile completate. **Potrivire Regex** folosește o expresie de căutare, utilă când descrierea are coduri care se schimbă."
+msgstr "A transaction must meet all the conditions that are filled in. **Match Regex** uses a search expression, useful when the description has codes that change."
+
+msgid "**Atenție:** suma se compară cu semn, iar plățile sunt negative. Condiția **Este mai mic sau egal cu** 10 include orice plată. Pentru plăți de cel mult 50 lei, folosiți **Este între** -50 și 0."
+msgstr "**Warning:** the amount is compared with its sign, and payments are negative. The condition **Is lower than or equal to** 10 includes any payment. For payments of 50 lei at most, use **Is between** -50 and 0."
+
+msgid "3. Adăugați contrapartida"
+msgstr "3\\. Add the counterpart"
+
+msgid "În pagina **Elemente corespondente**, apăsați **Adăugă o linie**."
+msgstr "On the **Counterpart Items** tab, click **Add a line**."
+
+msgid "Selectați **Cont**. Dacă doriți doar completarea partenerului, selectați **Partener** și lăsați contul gol."
+msgstr "Select the **Account**. If you want only to fill in the partner, select the **Partner** and leave the account empty."
+
+msgid "Selectați **Tip valoare**:"
+msgstr "Select the **Amount Type**:"
+
+msgid "**Procentaj de sold**, pentru un procent din suma rămasă;"
+msgstr "**Percentage of balance**, for a percentage of the remaining amount;"
+
+msgid "**Procentaj din linia de extras**, pentru un procent din toată suma;"
+msgstr "**Percentage of statement line**, for a percentage of the full amount;"
+
+msgid "**Fix**, pentru o sumă fixă;"
+msgstr "**Fixed**, for a fixed amount;"
+
+msgid "**Din etichetă**, pentru suma luată din descriere."
+msgstr "**From label**, for the amount taken from the description."
+
+msgid "Completați **Valoare** și **Eticheta**."
+msgstr "Fill in **Amount** and **Label**."
+
+msgid "Pentru comision, folosiți **Procentaj de sold** cu **Valoare** 100."
+msgstr "For a fee, use **Percentage of balance** with **Amount** 100."
+
+msgid "Comisioanele bancare obișnuite sunt scutite de TVA, deci lăsați **Taxe** gol. Dacă aveți factură cu TVA, înregistrați factura furnizorului și reconciliați plata cu ea."
+msgstr "In Romania, the usual bank fees are exempt from VAT, so leave **Taxes** empty. If you have an invoice with VAT, record the vendor bill and reconcile the payment with it."
+
+msgid "![Formularul modelului pentru comisionul de administrare](images/mod_02_formular_model.png)"
+msgstr "![The model form for the administration fee](images/mod_02_formular_model.png)"
+
+msgid "Formularul modelului pentru comisionul de administrare"
+msgstr "The model form for the administration fee"
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "**Atenție:** la salvare, Odoo aplică modelul și pe tranzacțiile deja deschise care respectă condițiile."
+msgstr "**Warning:** when you save, Odoo also applies the model to the transactions already open that meet the conditions."
+
+msgid "4. Probați modelul manual"
+msgstr "4\\. Test the model manually"
+
+msgid "Modelul nou este **Manual**. Pe tranzacțiile potrivite apare un buton cu numele modelului."
+msgstr "The new model is **Manual**. A button with the name of the model appears on the matching transactions."
+
+msgid "![Tranzacția de comision, cu butonul modelului](images/mod_03_buton_pe_tranzactie.png)"
+msgstr "![The fee transaction, with the button of the model](images/mod_03_buton_pe_tranzactie.png)"
+
+msgid "Tranzacția de comision, cu butonul modelului"
+msgstr "The fee transaction, with the button of the model"
+
+msgid "În **Potrivire bancă**, apăsați butonul și verificați contul și suma."
+msgstr "In **Bank Matching**, click the button and check the account and the amount."
+
+msgid "![Comisionul reconciliat pe contul 627000](images/mod_04_rezultat_manual.png)"
+msgstr "![The fee reconciled on account 627000](images/mod_04_rezultat_manual.png)"
+
+msgid "Comisionul reconciliat pe contul 627000"
+msgstr "The fee reconciled on account 627000"
+
+msgid "Un model manual fără condiții nu apare ca buton, ci numai în meniul **⋮** al tranzacției."
+msgstr "A manual model without conditions does not appear as a button, but only in the **⋮** menu of the transaction."
+
+msgid "5. Automatizați modelul"
+msgstr "5\\. Automate the model"
+
+msgid "Faceți acest pas la urmă, după ce ați verificat rezultatul."
+msgstr "Do this step last, after you checked the result."
+
+msgid "Deschideți modelul și apăsați **Automatizează**."
+msgstr "Open the model and click **Automate**."
+
+msgid "![Modelul cu starea Automatizat și butonul Setați manual](images/mod_05_model_automatizat.png)"
+msgstr "![The model with the Automated state and the Set Manual button](images/mod_05_model_automatizat.png)"
+
+msgid "Modelul cu starea Automatizat și butonul Setați manual"
+msgstr "The model with the Automated state and the Set Manual button"
+
+msgid "Odoo salvează imediat și reconciliază tranzacțiile deschise care respectă condițiile. Apoi aplică modelul la tranzacțiile noi, după ce a căutat mai întâi o factură sau o plată potrivită."
+msgstr "Odoo saves immediately and reconciles the open transactions that meet the conditions. Then it applies the model to the new transactions, after it first looked for a matching invoice or payment."
+
+msgid "![O tranzacție nouă de comision, reconciliată automat](images/mod_06_reconciliere_automata.png)"
+msgstr "![A new fee transaction, reconciled automatically](images/mod_06_reconciliere_automata.png)"
+
+msgid "O tranzacție nouă de comision, reconciliată automat"
+msgstr "A new fee transaction, reconciled automatically"
+
+msgid "**Atenție:** un model automatizat fără nicio condiție preia toate tranzacțiile rămase deschise. Încasările și plățile ajung pe un cont greșit, iar facturile rămân neachitate. Verificați condițiile înainte de **Automatizează**."
+msgstr "**Warning:** an automated model without any condition takes all the transactions that are still open. The receipts and payments go to a wrong account, and the invoices stay unpaid. Check the conditions before **Automate**."
+
+msgid "Ca să opriți aplicarea automată, apăsați **Setați manual**. Tranzacțiile deja reconciliate rămân așa."
+msgstr "To stop the automatic application, click **Set Manual**. The transactions already reconciled do not change."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Două modele se potrivesc cu o tranzacție nouă."
+msgstr "Two models match a new transaction."
+
+msgid "Se aplică primul din listă. Trageți modelele ca să schimbați ordinea."
+msgstr "The first one in the list is applied. Drag the models to change the order."
+
+msgid "Apar modele pe care nu le-ați creat."
+msgstr "Models that you did not create appear."
+
+msgid "Odoo le creează când setați același cont pe tranzacții cu descrieri asemănătoare. Ștergeți filtrul **Creat de utilizator** ca să le vedeți."
+msgstr "Odoo creates them when you set the same account on transactions with similar descriptions. Delete the **Created by User** filter to see them."
+
+msgid "Ați automatizat un model fără linie de contrapartidă."
+msgstr "You automated a model without a counterpart line."
+
+msgid "Modelul nu face nimic. Completați-l sau apăsați **Setați manual**."
+msgstr "The model does nothing. Complete it or click **Set Manual**."
+
+msgid "O reconciliere automată este greșită."
+msgstr "An automatic reconciliation is wrong."
+
+msgid "Anulați reconcilierea și corectați condițiile modelului."
+msgstr "Undo the reconciliation and correct the conditions of the model."
+
+msgid "**Proces:** CB020"
+msgstr "**Process:** CB020"
+

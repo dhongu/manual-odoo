@@ -1,0 +1,282 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Leasing: dobândă, valută, închidere și preluare"
+msgstr "Leasing: interest, currency, closing and takeover"
+
+msgid "Acest articol continuă [Leasing financiar și operațional](leasing-financiar-si-operational.md), pentru un contract deja activ sau un contract început înainte de Odoo."
+msgstr "This article continues [Financial and operational leasing](leasing-financiar-si-operational.md), for a contract that is already active or a contract that started before Odoo."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Ecranele apar numai dacă funcția de leasing este instalată."
+msgstr "The screens appear only if the leasing function is installed."
+
+msgid "Aveți actul adițional, factura de închidere sau situația soldurilor de la societatea de leasing."
+msgstr "You have the addendum, the closing bill or the statement of balances from the leasing company."
+
+msgid "1. Schimbați dobânda"
+msgstr "1\\. Change the interest"
+
+msgid "Folosiți acest pas la contractele cu dobândă variabilă (ROBOR, IRCC, EURIBOR plus marjă)."
+msgstr "Use this step for contracts with variable interest (ROBOR, IRCC, EURIBOR plus margin)."
+
+msgid "Deschideți contractul și apăsați **Schimbă dobânda**."
+msgstr "Open the contract and click **Change Interest**."
+
+msgid "Completați **Data aplicării** ①, **Dobânda anuală nouă (%)** ② și **Motiv** ③."
+msgstr "Fill in **Effective Date** ①, **New Annual Interest Rate (%)** ② and **Reason** ③."
+
+msgid "Apăsați **Aplică** ④."
+msgstr "Click **Apply** ④."
+
+#, python-format
+msgid "![Fereastra de schimbare a dobânzii la 9,5% de la 15 ianuarie 2027](images/leg_01_dobanda.png)"
+msgstr "![The window for changing the interest to 9.5% from January 15, 2027](images/leg_01_dobanda.png)"
+
+#, python-format
+msgid "Fereastra de schimbare a dobânzii la 9,5% de la 15 ianuarie 2027"
+msgstr "The window for changing the interest to 9.5% from January 15, 2027"
+
+msgid "Odoo recalculează numai ratele în așteptare de la data aplicării. Nu creează nicio notă contabilă. În exemplu, rata 4 trece de la 4.192,64 lei la 4.296,15 lei."
+msgstr "Odoo recalculates only the pending instalments from the effective date. It does not create any journal entry. In the example, instalment 4 changes from 4,192.64 lei to 4,296.15 lei."
+
+msgid "2. Înregistrați ratele unui contract în EUR"
+msgstr "2\\. Record the instalments of a contract in EUR"
+
+msgid "Alegeți EUR la **Monedă**, înainte de a genera graficul. Factura ratei poate fi în EUR sau în lei."
+msgstr "Select EUR in **Currency** before you generate the schedule. The instalment bill can be in EUR or in lei."
+
+msgid "Dacă societatea de leasing facturează în lei:"
+msgstr "If the leasing company invoices in lei:"
+
+msgid "Verificați că în Odoo există cursul BNR pentru data facturii."
+msgstr "Check that Odoo has the BNR (National Bank of Romania) rate for the bill date."
+
+msgid "Introduceți factura în lei și selectați rata la **Rate leasing**."
+msgstr "Enter the bill in lei and select the instalment in **Leasing Instalments**."
+
+msgid "Treceți principalul pe 167100. Fără această linie, Odoo refuză factura."
+msgstr "Enter the principal on 167100. Without this line, Odoo refuses the bill."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Odoo compară factura cu rata din grafic, la cursul din data facturii. Acceptă o diferență de cel mult 2%. Datoria contractului scade cu suma în EUR din grafic."
+msgstr "Odoo compares the bill with the instalment in the schedule, at the rate of the bill date. It accepts a difference of at most 2%. The debt of the contract decreases by the amount in EUR in the schedule."
+
+msgid "Peste 2%, Odoo oprește confirmarea. Verificați cursul din contract, apoi bifați **Acceptă diferențele față de grafic** și scrieți motivul."
+msgstr "Over 2%, Odoo stops the confirmation. Check the rate in the contract, then select **Accept Differences from Schedule** and enter the reason."
+
+msgid "Diferențele de curs la sfârșitul lunii"
+msgstr "Exchange differences at the end of the month"
+
+msgid "La sfârșitul fiecărei luni, datoria în valută se reevaluează la cursul BNR din ultima zi bancară. Diferența merge pe 665 sau 765."
+msgstr "At the end of each month, the debt in foreign currency is revalued at the BNR rate of the last banking day. The difference goes to 665 or 765."
+
+msgid "Contractul de leasing nu face această notă. O face o funcție separată: **Contabilitate → Contabilitate → Reevaluare valutară RO**. Meniul apare numai dacă funcția este instalată."
+msgstr "The leasing contract does not create this entry. A separate function creates it: **Accounting → Accounting → RO Currency Revaluation**. The menu appears only if the function is installed."
+
+msgid "**Atenție:** reevaluarea din Odoo nu scade principalul facturat în lei. Nu postați nota ei pentru 1671 și 1672 fără verificare."
+msgstr "**Warning:** the revaluation in Odoo does not subtract the principal invoiced in lei. Do not post its entry for 1671 and 1672 without a check."
+
+msgid "Dacă ratele sunt facturate în lei, verificați datoria lunar:"
+msgstr "If the instalments are invoiced in lei, check the debt each month:"
+
+msgid "Pe contract, citiți **Principal rămas**, în EUR."
+msgstr "On the contract, read the **Outstanding Principal**, in EUR."
+
+msgid "Înmulțiți suma cu cursul BNR din ultima zi bancară a lunii."
+msgstr "Multiply the amount by the BNR rate of the last banking day of the month."
+
+msgid "Comparați rezultatul cu soldul în lei al conturilor 1671 și 1672 pentru acest contract."
+msgstr "Compare the result with the balance in lei of accounts 1671 and 1672 for this contract."
+
+msgid "Dacă soldul în lei este mai mic, diferența este pierdere: 665 = 167."
+msgstr "If the balance in lei is lower, the difference is a loss: 665 = 167."
+
+msgid "Dacă soldul în lei este mai mare, diferența este câștig: 167 = 765."
+msgstr "If the balance in lei is higher, the difference is a gain: 167 = 765."
+
+msgid "Exemplu, după prima rată facturată în lei, la cursul de 5,10 lei:"
+msgstr "Example, after the first instalment invoiced in lei, at the rate of 5.10 lei:"
+
+msgid "Calcul"
+msgstr "Calculation"
+
+msgid "Suma"
+msgstr "Amount"
+
+msgid "Principal rămas"
+msgstr "Outstanding principal"
+
+msgid "23.074,55 EUR"
+msgstr "23,074.55 EUR"
+
+msgid "Datoria corectă în lei"
+msgstr "The correct debt in lei"
+
+msgid "117.680,20"
+msgstr "117,680.20"
+
+msgid "Soldul 1671 și 1672 înainte de reevaluare"
+msgstr "The balance of 1671 and 1672 before the revaluation"
+
+msgid "115.326,48"
+msgstr "115,326.48"
+
+msgid "Diferența corectă, pe 665"
+msgstr "The correct difference, on 665"
+
+msgid "2.353,72"
+msgstr "2,353.72"
+
+msgid "Diferența propusă de Odoo"
+msgstr "The difference that Odoo proposes"
+
+msgid "2.400,00"
+msgstr "2,400.00"
+
+msgid "La un contract în lei legat de cursul unei valute, Odoo nu calculează diferențele. Înregistrați-le manual, lunar: 668 = 167 sau 167 = 768."
+msgstr "For a contract in lei linked to the rate of a foreign currency, Odoo does not calculate the differences. Record them manually, each month: 668 = 167 or 167 = 768."
+
+msgid "3. Finalizați contractul la termen"
+msgstr "3\\. Close the contract at its term"
+
+msgid "După ce toate ratele, inclusiv valoarea reziduală, sunt **Înregistrate** sau omise:"
+msgstr "After all the instalments, including the residual value, are **Posted** or skipped:"
+
+msgid "Apăsați **Finalizează**."
+msgstr "Click **Close**."
+
+msgid "Contractul trece în **Finalizat**, fără notă contabilă. Dacă mai sunt rate sau sold pe 1671 / 1672, Odoo blochează acțiunea."
+msgstr "The contract moves to **Closed**, without a journal entry. If there are still instalments or a balance on 1671 / 1672, Odoo blocks the action."
+
+msgid "4. Închideți contractul înainte de termen"
+msgstr "4\\. Close the contract before its term"
+
+msgid "Societatea de leasing emite o factură de închidere cu principalul rămas, eventual dobândă și comision."
+msgstr "The leasing company issues a closing bill with the remaining principal, and possibly interest and commission."
+
+msgid "Pașii se aplică dacă firma cumpără bunul. Dacă îl restituie, stabiliți notele prin politica contabilă. Pentru comisionul de închidere, stabiliți la fel contul și TVA."
+msgstr "The steps apply if the company buys the asset. If it returns the asset, set the entries according to the accounting policy. For the closing commission, set the account and the VAT in the same way."
+
+msgid "**Atenție:** cumpărarea în primele 12 luni se tratează la TVA ca livrare de la data predării. Verificați TVA înainte de închidere."
+msgstr "**Warning:** for VAT, a purchase in the first 12 months is treated as a supply from the handover date. Check the VAT before the closing."
+
+msgid "Introduceți factura în **Contabilitate → Furnizori → Facturi**, cu principalul pe 167100."
+msgstr "Enter the bill in **Accounting → Vendors → Bills**, with the principal on 167100."
+
+msgid "În pagina **Elemente jurnal**, schimbați contul furnizorului pe 404100 și confirmați factura."
+msgstr "On the **Journal Items** tab, change the vendor account to 404100 and confirm the bill."
+
+msgid "Pe contract, apăsați **Închidere anticipată**."
+msgstr "On the contract, click **Early Closing**."
+
+msgid "Completați **Data închiderii** ① și **Factura de închidere a locatorului** ②."
+msgstr "Fill in **Closing Date** ① and **Lessor's Closing Bill** ②."
+
+msgid "Verificați **Principal sub un an** ③ și **Principal peste un an** ④. Suma lor este principalul de pe factură."
+msgstr "Check **Principal Within One Year** ③ and **Principal Over One Year** ④. Their sum is the principal on the bill."
+
+msgid "Apăsați **Închide contractul** ⑤, apoi **Ok**."
+msgstr "Click **Close Contract** ⑤, then **Ok**."
+
+msgid "![Fereastra de închidere anticipată, cu factura și principalul rămas](images/leg_02_inchidere.png)"
+msgstr "![The early closing window, with the bill and the remaining principal](images/leg_02_inchidere.png)"
+
+msgid "Fereastra de închidere anticipată, cu factura și principalul rămas"
+msgstr "The early closing window, with the bill and the remaining principal"
+
+msgid "**Atenție:** ratele rămase se anulează. Contractul devine **Finalizat**, cu **Rest de plată** zero."
+msgstr "**Warning:** the remaining instalments are cancelled. The contract becomes **Closed**, with a **Remaining Amount** of zero."
+
+msgid "Exemplu: contractul din secțiunea 5, început la 01.01.2025, este închis la 31.12.2026, după 24 de luni. Factura are principal 53.804,14 lei și TVA 11.298,87 lei. Odoo trece 29.091,70 lei de pe 167200 pe 167100."
+msgstr "Example: the contract in section 5, which started on 01/01/2025, is closed on 12/31/2026, after 24 months. The bill has principal 53,804.14 lei and VAT 11,298.87 lei. Odoo moves 29,091.70 lei from 167200 to 167100."
+
+msgid "Dacă aduceți factura de închidere la ciornă sau o anulați, contractul se redeschide."
+msgstr "If you set the closing bill back to draft or cancel it, the contract is reopened."
+
+msgid "5. Preluați un contract în derulare"
+msgstr "5\\. Take over a contract in progress"
+
+msgid "Folosiți acest pas pentru un leasing început înainte de Odoo. Soldurile 1671, 1672, 404 și valoarea bunului vin din balanța de deschidere."
+msgstr "Use this step for a leasing that started before Odoo. The balances of 1671, 1672, 404 and the value of the asset come from the opening balance."
+
+msgid "Creați contractul cu datele din contractul semnat. **Dată start** este data de început, nu data preluării."
+msgstr "Create the contract with the data in the signed contract. **Start Date** is the date when it started, not the takeover date."
+
+msgid "Deschideți pagina **Preluare și comisioane** ①."
+msgstr "Open the **Takeover and Commissions** tab ①."
+
+msgid "Bifați **Contract aflat în derulare** ②."
+msgstr "Select **Contract Already in Progress** ②."
+
+msgid "Completați **Data preluării** ③ și **Rate deja înregistrate** ④, fără avans."
+msgstr "Fill in **Takeover Date** ③ and **Instalments Already Booked** ④, without the down payment."
+
+msgid "Completați **Principal rămas la preluare** ⑤ și **Din care sub un an** ⑥, din balanță."
+msgstr "Fill in **Outstanding Principal at Takeover** ⑤ and **Of Which Within One Year** ⑥, from the trial balance."
+
+msgid "![Pagina de preluare cu 23 de rate deja înregistrate și principalul rămas](images/leg_03_preluare.png)"
+msgstr "![The takeover tab with 23 instalments already booked and the outstanding principal](images/leg_03_preluare.png)"
+
+msgid "Pagina de preluare cu 23 de rate deja înregistrate și principalul rămas"
+msgstr "The takeover tab with 23 instalments already booked and the outstanding principal"
+
+msgid "Apăsați **Generează grafic** și verificați că prima rată este prima de după preluare."
+msgstr "Click **Generate Schedule** and check that the first instalment is the first one after the takeover."
+
+msgid "Apăsați **Activează contractul**."
+msgstr "Click **Activate Contract**."
+
+msgid "Exemplu: contract din 01.01.2025, cu 48 de rate, preluat la 31.12.2026 cu 23 de rate înregistrate. Graficul începe cu rata 24, iar avansul nu mai apare."
+msgstr "Example: a contract from 01/01/2025, with 48 instalments, taken over on 12/31/2026 with 23 booked instalments. The schedule starts with instalment 24, and the down payment no longer appears."
+
+msgid "Odoo nu face nota de activare. Face doar o reclasificare sub un an, dacă soldul declarat diferă de calculul lui. În exemplu: 167200 debit 2.135,46 lei, 167100 credit 2.135,46 lei."
+msgstr "Odoo does not create the activation entry. It only creates a reclassification within one year, if the declared balance is different from its calculation. In the example: 167200 debit 2,135.46 lei, 167100 credit 2,135.46 lei."
+
+msgid "Graficul recalculat poate diferi cu 1–2 bani de cel al societății de leasing. Acceptați diferența cu motivul „rotunjire”. Stabiliți contul diferenței prin politica contabilă, înainte de **Finalizează**."
+msgstr "The recalculated schedule can differ by 1–2 bani from the schedule of the leasing company. Accept the difference with the reason “rounding”. Set the account for the difference in the accounting policy, before **Close**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Factura în lei la un contract în EUR depășește 2%."
+msgstr "The bill in lei for a contract in EUR exceeds 2%."
+
+msgid "Verificați cursul și sumele. Acceptați diferența numai cu motiv."
+msgstr "Check the rate and the amounts. Accept the difference only with a reason."
+
+msgid "Factura de închidere este în lei, iar contractul în EUR."
+msgstr "The closing bill is in lei, and the contract is in EUR."
+
+msgid "Nu este acceptată. Folosiți factura în EUR."
+msgstr "It is not accepted. Use the bill in EUR."
+
+msgid "Contract finalizat din greșeală."
+msgstr "A contract closed by mistake."
+
+msgid "Apăsați **Redeschide**. La închidere anticipată, anulați întâi factura sau nota de închidere."
+msgstr "Click **Reopen**. For an early closing, first cancel the closing bill or the closing entry."
+

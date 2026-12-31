@@ -1,0 +1,223 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Confirmarea soldurilor cu partenerii (Extras de cont)"
+msgstr "Balance confirmation with partners (Account statement)"
+
+msgid "Trimiteți clienților și furnizorilor un extras de cont cu soldul la o dată aleasă. Extrasul servește la inventarierea anuală a creanțelor și datoriilor. Pentru aceasta, alegeți de regulă data de 31 decembrie. Stabiliți cu contabilul ce parteneri intră în confirmare."
+msgstr "Send customers and vendors an account statement with the balance at a selected date. The statement is used for the annual inventory of receivables and payables. For this purpose, you usually select December 31. Agree with the accountant which partners to include in the confirmation."
+
+msgid "Lucrați în două moduri: tipăriți pentru câțiva parteneri sau creați o campanie pentru toți cei cu sold. Trimiterea și răspunsurile sunt în [Confirmări de sold: trimitere și răspunsuri](confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.md)."
+msgstr "You can work in two ways: print for a few partners, or create a campaign for all partners with a balance. For the sending and the replies, see [Balance confirmations: sending and replies](confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.md)."
+
+msgid "Ecranele apar numai dacă funcția este instalată la firma dumneavoastră."
+msgstr "The screens are available only if the feature is installed in your company."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Facturile și plățile până la data aleasă sunt confirmate și reconciliate."
+msgstr "The invoices and payments up to the selected date are confirmed and reconciled."
+
+msgid "Aveți drepturi de contabil sau de administrator."
+msgstr "You have accountant or administrator access rights."
+
+msgid "Semnatarii sunt completați în **Setări → Utilizatori și companii → Companii**, pagina **Confirmare sold**."
+msgstr "The signatories are filled in at **Settings → Users & Companies → Companies**, on the **Balance Confirmation** tab."
+
+msgid "1. Alegeți partenerii pentru tipărire"
+msgstr "1\\. Select the partners to print"
+
+msgid "Deschideți **Contabilitate → Clienți → Clienți**, în vederea listă."
+msgstr "Open **Accounting → Customers → Customers**, in the list view."
+
+msgid "Bifați partenerii."
+msgstr "Select the check boxes of the partners."
+
+msgid "Apăsați **Tipăriți** și alegeți **Confirmare sold**."
+msgstr "Click **Print** and select **Balance Confirmation**."
+
+msgid "![Lista de clienți cu un partener bifat și meniul Tipăriți deschis](images/csp_01_tiparire_lista.png)"
+msgstr "![The list of customers with one partner selected and the Print menu open](images/csp_01_tiparire_lista.png)"
+
+msgid "Lista de clienți cu un partener bifat și meniul Tipăriți deschis"
+msgstr "The list of customers with one partner selected and the Print menu open"
+
+msgid "**Sfat:** pentru un singur partener, deschideți fișa lui și alegeți **Confirmare sold** din meniul cu rotiță de lângă nume."
+msgstr "**Tip:** for a single partner, open the partner form and select **Balance Confirmation** from the gear menu next to the name."
+
+msgid "2. Completați parametrii"
+msgstr "2\\. Fill in the parameters"
+
+msgid "**La data**: data la care se calculează soldul."
+msgstr "**At Date**: the date at which the balance is calculated."
+
+msgid "**Tip partener**: **Client**, **Furnizor** sau **Ambele**."
+msgstr "**Partner Type**: **Customer**, **Supplier** or **Both**."
+
+msgid "**Monedă**: **Toate monedele**, **Doar moneda companiei** sau **O anumită monedă**. La ultima, completați și **Moneda documentelor**."
+msgstr "**Currency**: **All Currencies**, **Company Currency Only** or **Specific Currency**. For the last one, also fill in **Document Currency**."
+
+msgid "![Fereastra Confirmare sold cu data, tipul partenerului, moneda și butoanele de tipărire](images/csp_02_parametri.png)"
+msgstr "![The Balance Confirmation window with the date, the partner type, the currency and the print buttons](images/csp_02_parametri.png)"
+
+msgid "Fereastra Confirmare sold cu data, tipul partenerului, moneda și butoanele de tipărire"
+msgstr "The Balance Confirmation window with the date, the partner type, the currency and the print buttons"
+
+msgid "**Data emiterii** este data scrisă pe document."
+msgstr "**Issue Date** is the date written on the document."
+
+msgid "**Termen de răspuns (zile)** este 10 implicit. Îl puteți modifica."
+msgstr "**Response Term (days)** is 10 by default. You can change it."
+
+msgid "**Afișează avansurile** arată avansurile din 419 și 409 pe un rând separat. Ele nu intră în sold."
+msgstr "**Show Advances** shows the advances from 419 and 409 on a separate row. They are not included in the balance."
+
+msgid "**Afișează documentele deschise** listează documentele cu rest la data aleasă."
+msgstr "**Show Open Items** lists the documents with a residual amount at the selected date."
+
+msgid "**Plăți nealocate separat** pune plățile nealocate, avansurile și notele într-un tabel aparte. Aceste sume din 411 sau 401 intră în sold."
+msgstr "**Separate Unallocated Payments** puts the unallocated payments, the advances and the entries in a separate table. These amounts from 411 or 401 are included in the balance."
+
+msgid "**Titlul documentului** gol înseamnă „EXTRAS DE CONT”."
+msgstr "An empty **Document Title** means “ACCOUNT STATEMENT”."
+
+msgid "Semnatarii pot fi modificați doar pentru acest document."
+msgstr "You can change the signatories for this document only."
+
+msgid "Apăsați **Tipărire** pentru PDF sau **Export XLSX** pentru Excel."
+msgstr "Click **Print** for PDF or **Export XLSX** for Excel."
+
+msgid "3. Verificați extrasul"
+msgstr "3\\. Check the statement"
+
+msgid "Verificați soldul: **Sold (creanță client)** sau **Sold (datorie furnizor)**."
+msgstr "Check the balance: **Balance (customer receivable)** or **Balance (supplier payable)**."
+
+msgid "Comparați totalul tabelului cu soldul."
+msgstr "Compare the total of the table with the balance."
+
+msgid "![Extrasul tipărit, cu soldul de 3.614 lei și totalul documentelor deschise](images/csp_03_extras_pdf.png)"
+msgstr "![The printed statement, with the balance of 3,614 lei and the total of the open documents](images/csp_03_extras_pdf.png)"
+
+msgid "Extrasul tipărit, cu soldul de 3.614 lei și totalul documentelor deschise"
+msgstr "The printed statement, with the balance of 3,614 lei and the total of the open documents"
+
+msgid "Extrasul arată soldul la data aleasă, nu pe cel de azi. O factură plătită după acea dată apare cu restul de plată de la acea dată. La clienți, firma dumneavoastră apare ca **Unitatea creditoare**, iar la furnizori ca **Unitatea debitoare**. Pagina a doua este formularul de răspuns al partenerului."
+msgstr "The statement shows the balance at the selected date, not the balance of today. An invoice paid after that date appears with the residual amount at that date. For customers, your company appears as the **Creditor unit**, and for vendors as the **Debtor unit**. The second page is the reply form for the partner."
+
+msgid "La documente în valută, extrasul are tabele separate pe monede. Partenerul confirmă suma în valută. Contravaloarea în lei este informativă. Dacă reevaluarea este înregistrată pe partener, contravaloarea o include. Cu mai multe monede, partenerul completează moneda în formularul de răspuns."
+msgstr "For documents in a foreign currency, the statement has separate tables for each currency. The partner confirms the amount in the foreign currency. The equivalent in lei is for information only. If the revaluation is recorded on the partner, the equivalent includes it. If there are several currencies, the partner fills in the currency in the reply form."
+
+msgid "4. Creați o campanie"
+msgstr "4\\. Create a campaign"
+
+msgid "Deschideți **Contabilitate → Clienți → Confirmări de sold** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Customers → Balance Confirmations** and click **New**."
+
+msgid "Completați **La data**."
+msgstr "Fill in **At Date**."
+
+msgid "La **Tip cont**, alegeți **Creanțe**, **Datorii** sau **Ambele**. La **Ambele**, coloana **Sold** arată diferența dintre ele. Pentru inventariere, faceți câte o campanie pentru **Creanțe** și pentru **Datorii**."
+msgstr "In **Account Type**, select **Receivable**, **Payable** or **Both**. For **Both**, the **Balance** column shows the difference between them. For the inventory, create one campaign for **Receivable** and one for **Payable**."
+
+msgid "**Doar cu sold** omite partenerii cu sold zero la acea dată."
+msgstr "**Only With Balance** skips the partners with a zero balance at that date."
+
+msgid "Apăsați **Generează liniile**."
+msgstr "Click **Generate Lines**."
+
+msgid "![Campania nouă, cu data, tipul de cont, opțiunea Doar cu sold și butonul Generează liniile](images/csp_04_campanie.png)"
+msgstr "![The new campaign, with the date, the account type, the Only With Balance option and the Generate Lines button](images/csp_04_campanie.png)"
+
+msgid "Campania nouă, cu data, tipul de cont, opțiunea Doar cu sold și butonul Generează liniile"
+msgstr "The new campaign, with the date, the account type, the Only With Balance option and the Generate Lines button"
+
+msgid "Lăsați **Parteneri** gol pentru toți partenerii cu sold. Celelalte opțiuni sunt în pagina **Document**."
+msgstr "Leave **Partners** empty for all partners with a balance. The other options are on the **Document** tab."
+
+msgid "5. Generați PDF-urile"
+msgstr "5\\. Generate the PDFs"
+
+msgid "Campania trece în **Generat**. Fiecare linie are partenerul, adresa, soldul și starea **Pregătit** sau **Fără email**."
+msgstr "The campaign moves to **Generated**. Each line has the partner, the address, the balance and the state **Ready** or **No Email**."
+
+msgid "Apăsați **Generează PDF-urile** și așteptați, fără a apăsa din nou."
+msgstr "Click **Render PDFs** and wait. Do not click again."
+
+msgid "Deschideți PDF-ul din coloana **PDF** și verificați câteva extrase."
+msgstr "Open the PDF from the **PDF** column and check a few statements."
+
+msgid "E-mailul conține PDF-ul generat, fără semnătură. Dacă procedura firmei cere semnătură, semnați documentul și trimiteți-l pe altă cale."
+msgstr "The email contains the generated PDF, without a signature. If the procedure of your company requires a signature, sign the document and send it in another way."
+
+msgid "![Campania generată, cu butoanele de generare și trimitere și cu cele trei linii](images/csp_05_linii.png)"
+msgstr "![The generated campaign, with the generation and send buttons and with the three lines](images/csp_05_linii.png)"
+
+msgid "Campania generată, cu butoanele de generare și trimitere și cu cele trei linii"
+msgstr "The generated campaign, with the generation and send buttons and with the three lines"
+
+msgid "**Atenție:** **Trimite email-urile** și **Generează și trimite** trimit imediat e-mailurile către parteneri. Trimiterea nu poate fi anulată."
+msgstr "**Warning:** **Send Emails** and **Generate & Send** send the emails to the partners immediately. You cannot undo the sending."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați ales **O anumită monedă** fără **Moneda documentelor**."
+msgstr "You selected **Specific Currency** without **Document Currency**."
+
+msgid "Completați moneda. Altfel documentul nu se tipărește."
+msgstr "Fill in the currency. If you do not, the document is not printed."
+
+msgid "Un partener lipsește din campanie."
+msgstr "A partner is missing from the campaign."
+
+msgid "Verificați **La data**, **Tip cont** și documentele neconfirmate."
+msgstr "Check **At Date**, **Account Type** and the unconfirmed documents."
+
+msgid "La **Ambele**, un partener cu creanță egală cu datoria lipsește."
+msgstr "For **Both**, a partner with a receivable equal to the payable is missing."
+
+msgid "Diferența este zero. Faceți campanii separate pentru **Creanțe** și **Datorii**."
+msgstr "The difference is zero. Create separate campaigns for **Receivable** and **Payable**."
+
+msgid "Partenerul are numai avansuri (409 sau 419)."
+msgstr "The partner has only advances (409 or 419)."
+
+msgid "Nu intră automat. Adăugați-l în **Parteneri** și debifați **Doar cu sold**."
+msgstr "The partner is not included automatically. Add the partner in **Partners** and clear **Only With Balance**."
+
+msgid "Soldul diferă de cel așteptat."
+msgstr "The balance is different from the expected balance."
+
+msgid "Verificați data și plățile nereconciliate."
+msgstr "Check the date and the unreconciled payments."
+
+msgid "Partenerul nu are adresă de e-mail."
+msgstr "The partner does not have an email address."
+
+msgid "Completați adresa pe fișă sau trimiteți PDF-ul pe altă cale."
+msgstr "Fill in the address on the partner form or send the PDF in another way."
+
+msgid "**Proces:** CB030"
+msgstr "**Process:** CB030"
+

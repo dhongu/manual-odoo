@@ -1,0 +1,211 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Gestionare comenzi de dezmembrare"
+msgstr "Manage unbuild orders"
+
+msgid "Dezmembrarea desface un produs finit în componentele din lista de materiale. Produsul iese din stoc, iar componentele revin în stoc."
+msgstr "Unbuilding takes a finished product apart into the components of the bill of materials. The product leaves the stock and the components return to stock."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsul are stoc și o listă de materiale (vedeți [Gestionare liste de materiale](gestionare-liste-de-materiale.md))."
+msgstr "The product is in stock and has a bill of materials (see [Manage bills of materials](gestionare-liste-de-materiale.md))."
+
+msgid "Categoriile au conturile corecte, ca în [Comenzi de producție](comenzi-de-productie.md)."
+msgstr "The categories have the correct accounts, as in [Manufacturing orders](comenzi-de-productie.md)."
+
+msgid "Meniul este disponibil fără o setare separată."
+msgstr "The menu is available without a separate setting."
+
+msgid "1. Creați comanda de dezmembrare"
+msgstr "1\\. Create the unbuild order"
+
+msgid "Deschideți **Producție → Operații → Comenzi dezmembrare**."
+msgstr "Open **Manufacturing → Operations → Unbuild Orders**."
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "![Lista comenzilor de dezmembrare, cu butonul Nou(ă) încadrat](images/dez_01_lista.png)"
+msgstr "![List of unbuild orders, with the New button highlighted](images/dez_01_lista.png)"
+
+msgid "Lista comenzilor de dezmembrare, cu butonul Nou(ă) încadrat"
+msgstr "List of unbuild orders, with the New button highlighted"
+
+msgid "2. Completați comanda"
+msgstr "2\\. Fill in the order"
+
+msgid "Dacă produsul provine dintr-o comandă de producție, selectați **Comanda de Producție**. Odoo completează **Produs** și **Listă de materiale**."
+msgstr "If the product comes from a manufacturing order, select the **Manufacturing Order**. Odoo fills in **Product** and **Bill of Materials**."
+
+msgid "Altfel, selectați **Produs** și **Listă de materiale**."
+msgstr "Otherwise, select the **Product** and the **Bill of Materials**."
+
+msgid "Verificați **Cantitate**. Cu o comandă sursă, Odoo propune toată cantitatea produsă, deci modificați-o dacă desfaceți mai puțin."
+msgstr "Check the **Quantity**. With a source order, Odoo proposes the whole produced quantity, so change it if you unbuild less."
+
+msgid "**Atenție:** **Dezmembrare** mișcă stocul și înregistrează notele contabile. Comanda efectuată nu se poate șterge."
+msgstr "**Warning:** **Unbuild** moves the stock and posts the journal entries. A done order cannot be deleted."
+
+msgid "Apăsați **Dezmembrare**."
+msgstr "Click **Unbuild**."
+
+msgid "![Comanda de dezmembrare în ciornă, cu comanda sursă, produsul, cantitatea 1 și butonul Dezmembrare încadrate](images/dez_02_comanda.png)"
+msgstr "![Draft unbuild order, with the source order, the product, quantity 1 and the Unbuild button highlighted](images/dez_02_comanda.png)"
+
+msgid "Comanda de dezmembrare în ciornă, cu comanda sursă, produsul, cantitatea 1 și butonul Dezmembrare încadrate"
+msgstr "Draft unbuild order, with the source order, the product, quantity 1 and the Unbuild button highlighted"
+
+msgid "3. Verificați mișcările"
+msgstr "3\\. Check the moves"
+
+msgid "Comanda trece în starea **Efectuat**."
+msgstr "The order goes to the **Done** state."
+
+msgid "Apăsați **Mișcări produs**."
+msgstr "Click **Product Moves**."
+
+msgid "![Comanda de dezmembrare efectuată, cu butonul Mișcări produs încadrat](images/dez_03_efectuata.png)"
+msgstr "![Done unbuild order, with the Product Moves button highlighted](images/dez_03_efectuata.png)"
+
+msgid "Comanda de dezmembrare efectuată, cu butonul Mișcări produs încadrat"
+msgstr "Done unbuild order, with the Product Moves button highlighted"
+
+msgid "Componentele revin în stoc, iar produsul finit iese din stoc."
+msgstr "The components return to stock and the finished product leaves the stock."
+
+msgid "![Mișcările dezmembrării: componentele intră în stoc, masa iese](images/dez_04_miscari.png)"
+msgstr "![Moves of the unbuild: the components enter the stock, the table leaves](images/dez_04_miscari.png)"
+
+msgid "Mișcările dezmembrării: componentele intră în stoc, masa iese"
+msgstr "Moves of the unbuild: the components enter the stock, the table leaves"
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "În exemplu, desfaceți o masă. Odoo o scoate la costul mediu din stoc, de 193,64 lei."
+msgstr "In the example, you unbuild one table. Odoo removes it at the average cost in stock, 193.64 lei."
+
+msgid "Caz"
+msgstr "Case"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Sumă"
+msgstr "Amount"
+
+msgid "Cu comandă sursă: masa"
+msgstr "With source order: the table"
+
+msgid "345 Produse finite"
+msgstr "345 Finished products"
+
+msgid "711 Venituri aferente costurilor stocurilor de produse"
+msgstr "711 Income related to the cost of inventories of products"
+
+msgid "-193,64 lei (în roșu)"
+msgstr "-193.64 lei (in red)"
+
+msgid "Cu comandă sursă: blat, picioare și șuruburi"
+msgstr "With source order: tabletop, legs and screws"
+
+msgid "601 Cheltuieli cu materiile prime"
+msgstr "601 Raw material expenses"
+
+msgid "301 Materii prime"
+msgstr "301 Raw materials"
+
+msgid "-100,00, -60,00 și -10,00 lei (în roșu)"
+msgstr "-100.00, -60.00 and -10.00 lei (in red)"
+
+msgid "Fără comandă sursă: masa"
+msgstr "Without source order: the table"
+
+msgid "193,64 lei"
+msgstr "193.64 lei"
+
+msgid "Fără comandă sursă: blat, picioare și șuruburi"
+msgstr "Without source order: tabletop, legs and screws"
+
+msgid "100,00, 60,00 și 10,00 lei"
+msgstr "100.00, 60.00 and 10.00 lei"
+
+msgid "În exemplu, componentele revin în stoc cu 170,00 lei. Diferența de 23,64 lei este costul operațiilor: nu revine în stoc și micșorează rezultatul lunii dezmembrării. Dacă prețurile componentelor s-au schimbat, diferența poate fi alta."
+msgstr "In the example, the components return to stock at 170.00 lei. The difference of 23.64 lei is the cost of the operations: it does not return to stock and it reduces the result of the month of the unbuild. If the prices of the components changed, the difference can be another one."
+
+msgid "Dacă produsul a fost fabricat într-un an anterior, cereți acordul contabilului înainte de dezmembrare."
+msgstr "If the product was manufactured in a previous year, ask your accountant for approval before you unbuild it."
+
+msgid "**Atenție:** Odoo readuce toate componentele ca fiind bune. Dacă unele sunt deteriorate sau lipsesc, anunțați contabilul și folosiți procesul-verbal de dezmembrare, dacă îl aveți instalat."
+msgstr "**Warning:** Odoo returns all components as good ones. If some are damaged or missing, tell your accountant and use the disassembly report, if you have it installed."
+
+msgid "Când folosiți procesul-verbal de dezmembrare"
+msgstr "When to use the disassembly report"
+
+msgid "Folosiți comanda de dezmembrare de mai sus când obțineți exact componentele din listă."
+msgstr "Use the unbuild order above when you get exactly the components on the list."
+
+msgid "Folosiți **Inventar → Operații → Ajustări → Dezmembrări** dacă rezultatul diferă. Exemple: alte articole, pierderi sau o comisie cu motiv. Meniul apare numai dacă funcția este instalată."
+msgstr "Use **Inventory → Operations → Adjustments → Disassembly** if the result is different. Examples: other items, losses or a committee with a reason. The menu appears only if the feature is installed."
+
+msgid "Selectați **Articol dezmembrat**."
+msgstr "Select the **Disassembled Product**."
+
+msgid "Dacă funcția pentru liste de materiale este instalată, apăsați **Încarcă din lista de materiale** și confirmați cu **Ok**."
+msgstr "If the feature for bills of materials is installed, click **Load from BoM** and confirm with **Ok**."
+
+msgid "Modificați rândurile din **Rezultate** după ce ați obținut efectiv."
+msgstr "Change the rows in **Results** according to what you actually obtained."
+
+msgid "Documentul repartizează tot costul produsului, inclusiv operațiile, pe articolele rezultate. Numai pierderile marcate **Peste normă**, cu o valoare, micșorează rezultatul. Valoarea unei componente poate depăși costul ei de achiziție. Stabiliți cu contabilul metoda de repartizare înainte de prima utilizare."
+msgstr "The document distributes the whole cost of the product, including the operations, to the resulting items. Only the losses marked **Above Norm**, with a value, reduce the result. The value of a component can be higher than its purchase cost. Agree the distribution method with your accountant before the first use."
+
+msgid "![Proces-verbal de dezmembrare în ciornă, cu articolul, butonul Încarcă din lista de materiale și rândurile de rezultate încadrate](images/dez_05_liber.png)"
+msgstr "![Draft disassembly report, with the item, the Load from BoM button and the result rows highlighted](images/dez_05_liber.png)"
+
+msgid "Proces-verbal de dezmembrare în ciornă, cu articolul, butonul Încarcă din lista de materiale și rândurile de rezultate încadrate"
+msgstr "Draft disassembly report, with the item, the Load from BoM button and the result rows highlighted"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare **Cantitate insuficientă pentru dezmembrare**."
+msgstr "The **Insufficient Quantity To Unbuild** window appears."
+
+msgid "Verificați stocul produsului în locația sursă."
+msgstr "Check the stock of the product in the source location."
+
+msgid "Produsul sau componentele au lot ori serie."
+msgstr "The product or the components have lot or serial numbers."
+
+msgid "Completați lotul. Pentru componente urmărite, selectați și comanda sursă."
+msgstr "Fill in the lot. For tracked components, also select the source order."
+
+msgid "**Proces:** PD008"
+msgstr "**Process:** PD008"
+

@@ -1,0 +1,331 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Generare AWB curieri"
+msgstr "Courier AWB generation"
+
+msgid "AWB-ul este documentul de transport al coletului. Odoo îl cere curierului direct din comandă și din livrare, deci nu reintroduceți datele în portalul curierului."
+msgstr "The AWB (air waybill) is the shipping document of the parcel. Odoo requests it from the courier directly from the order and the delivery, so you do not enter the data again in the courier portal."
+
+msgid "Articolul este pentru agentul de vânzări și pentru gestionar. Configurarea și diferențele dintre curieri sunt în [Generare AWB curieri: configurare](generare-awb-curieri-configurare.md)."
+msgstr "The article is for the salesperson and for the stock keeper. The configuration and the differences between couriers are in [Courier AWB generation: configuration](generare-awb-curieri-configurare.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți nevoie de:"
+msgstr "You need:"
+
+msgid "o metodă de livrare cu curier, configurată de administrator;"
+msgstr "a delivery method with a courier, configured by the administrator;"
+
+msgid "dreptul de utilizator în **Vânzări** și în **Inventar**;"
+msgstr "user access rights in **Sales** and in **Inventory**;"
+
+msgid "greutatea completată pe produse;"
+msgstr "the weight filled in on the products;"
+
+msgid "strada, localitatea și telefonul completate pe adresa de livrare."
+msgstr "the street, city and phone filled in on the delivery address."
+
+msgid "Pe Odoo Online, curierii au un flux mai scurt, descris în articolul de configurare."
+msgstr "On Odoo Online, the couriers have a shorter flow, described in the configuration article."
+
+msgid "1. Deschideți aplicația Vânzări"
+msgstr "1\\. Open the Sales app"
+
+msgid "Deschideți **Vânzări → Comenzi → Oferte**."
+msgstr "Open **Sales → Orders → Quotations**."
+
+msgid "2. Creați oferta"
+msgstr "2\\. Create the quotation"
+
+msgid "Apăsați **Nou(ă)**."
+msgstr "Click **New**."
+
+msgid "Selectați clientul."
+msgstr "Select the customer."
+
+msgid "Adăugați produsele și cantitățile."
+msgstr "Add the products and quantities."
+
+msgid "3. Deschideți fereastra de transport"
+msgstr "3\\. Open the shipping window"
+
+msgid "Sub liniile ofertei, apăsați **Adăugați transportul**. Se deschide fereastra **Adăugați o metodă de expediere**."
+msgstr "Below the quotation lines, click **Add shipping**. The **Add a shipping method** window opens."
+
+msgid "![Oferta, cu butonul Adăugați transportul](images/aw_00_oferta.png)"
+msgstr "![The quotation, with the Add shipping button](images/aw_00_oferta.png)"
+
+msgid "Oferta, cu butonul Adăugați transportul"
+msgstr "The quotation, with the Add shipping button"
+
+msgid "Butonul apare dacă oferta are cel puțin un produs care nu este serviciu și nu are deja transport."
+msgstr "The button appears if the quotation has at least one product that is not a service and does not already have shipping."
+
+msgid "4. Selectați metoda de livrare"
+msgstr "4\\. Select the delivery method"
+
+msgid "În **Metodă de expediere**, selectați curierul. Lista arată numai metodele disponibile pentru adresa și produsele comenzii."
+msgstr "In **Shipping Method**, select the courier. The list shows only the methods available for the address and the products of the order."
+
+msgid "![Fereastra de transport, cu metoda de expediere și butoanele Obține preț și Adaugă](images/aw_02_fereastra.png)"
+msgstr "![The shipping window, with the shipping method and the Get rate and Add buttons](images/aw_02_fereastra.png)"
+
+msgid "Fereastra de transport, cu metoda de expediere și butoanele Obține preț și Adaugă"
+msgstr "The shipping window, with the shipping method and the Get rate and Add buttons"
+
+msgid "5. Verificați serviciul și coletele"
+msgstr "5\\. Check the service and the parcels"
+
+msgid "Verificați **Serviciu**, pe care Odoo îl completează după curier."
+msgstr "Check the **Service**, which Odoo fills in according to the courier."
+
+msgid "Completați **Număr de colete** și bifați **Este plic**, dacă este cazul."
+msgstr "Fill in the **Number of Parcels** and select **Is Envelope**, if this is the case."
+
+msgid "Verificați **Adresa de ridicare**, de unde pleacă coletul, și **Locație de ridicare**, dacă predați la un punct."
+msgstr "Check the **Pickup Address**, from which the parcel leaves, and the **Pickup Location**, if you drop it off at a point."
+
+msgid "Alegeți **Opțiuni de livrare**, de exemplu livrare sâmbăta, dacă curierul le oferă."
+msgstr "Choose the **Delivery Options**, for example Saturday delivery, if the courier offers them."
+
+msgid "Verificați **Sumă de încasat**, adică rambursul cerut de curier la livrare."
+msgstr "Check the **Value To Collect**, which is the cash on delivery amount that the courier asks for at delivery."
+
+msgid "**Atenție:** dacă oferta nu are o plată online înregistrată, Odoo propune rambursul pe toată suma. Pentru altă valoare, bifați **Sumă de încasat stabilită manual** și completați suma."
+msgstr "**Warning:** if the quotation has no recorded online payment, Odoo proposes cash on delivery for the whole amount. For another value, select **Manual Value to Collect** and fill in the amount."
+
+msgid "Clientul cu **Fără ramburs** bifat pe fișa firmei primește suma 0, dacă comanda nu are o plată înregistrată."
+msgstr "A customer with **No Cash on Delivery** selected on the company form gets the amount 0, if the order has no recorded payment."
+
+msgid "6. Obțineți prețul"
+msgstr "6\\. Get the price"
+
+msgid "Apăsați **Obține preț**. Odoo completează câmpul **Cost** cu prețul metodei: tariful curierului sau un preț stabilit de administrator."
+msgstr "Click **Get rate**. Odoo fills in the **Cost** field with the price of the method: the courier rate or a price set by the administrator."
+
+msgid "7. Adăugați transportul"
+msgstr "7\\. Add the shipping"
+
+msgid "Apăsați **Adaugă**. Odoo adaugă pe ofertă o linie de transport, inclusă în total. Dacă prețul este zero, Odoo cere mai întâi o confirmare."
+msgstr "Click **Add**. Odoo adds a shipping line to the quotation, included in the total. If the price is zero, Odoo asks for a confirmation first."
+
+msgid "Dacă schimbați apoi liniile, apăsați **Actualizare cost livrare**."
+msgstr "If you then change the lines, click **Update shipping cost**."
+
+msgid "8. Confirmați comanda"
+msgstr "8\\. Confirm the order"
+
+msgid "Apăsați **Confirmă**. Oferta devine comandă de vânzare, iar Odoo creează livrarea."
+msgstr "Click **Confirm**. The quotation becomes a sales order, and Odoo creates the delivery."
+
+msgid "9. Deschideți livrarea"
+msgstr "9\\. Open the delivery"
+
+msgid "Apăsați butonul inteligent **Livrare**, din partea de sus a comenzii."
+msgstr "Click the **Delivery** smart button, at the top of the order."
+
+msgid "Butonul **Trimite la curier** apare după ce aplicați detaliile transportatorului."
+msgstr "The **Send to Shipper** button appears after you apply the carrier details."
+
+msgid "![Livrarea, cu butonul Detalii transportator](images/aw_03_livrare.png)"
+msgstr "![The delivery, with the Carrier Details button](images/aw_03_livrare.png)"
+
+msgid "Livrarea, cu butonul Detalii transportator"
+msgstr "The delivery, with the Carrier Details button"
+
+msgid "10. Verificați detaliile transportatorului"
+msgstr "10\\. Check the carrier details"
+
+msgid "Înainte de validare, apăsați **Detalii transportator**. Se deschide fereastra **Metodă de livrare**, completată din comandă."
+msgstr "Before validation, click **Carrier Details**. The **Delivery Method** window opens, filled in from the order."
+
+msgid "Verificați:"
+msgstr "Check:"
+
+msgid "adresa și **Telefon**;"
+msgstr "the address and the **Phone**;"
+
+msgid "**Transportator**, **Serviciu** și **Număr de colete**;"
+msgstr "the **Carrier**, the **Service** and the **Number of Parcels**;"
+
+msgid "**Data expedierii**, adică ziua în care predați coletul curierului;"
+msgstr "the **Dispatch Date**, which is the day you hand the parcel over to the courier;"
+
+msgid "**Greutate totală**, **Valoare asigurată** și **Sumă de încasat**."
+msgstr "the **Total Weight**, the **Insured Value** and the **Value To Collect**."
+
+msgid "Odoo propune la **Data expedierii** data planificată a livrării sau data de azi, dacă data planificată a trecut. Data ajunge doar la curierii care o acceptă, de exemplu DPD, TNT, Dragon Star, Innoship și Memex."
+msgstr "At **Dispatch Date**, Odoo proposes the scheduled date of the delivery, or today if the scheduled date has passed. The date reaches only the couriers that accept it, for example DPD, TNT, Dragon Star, Innoship and Memex."
+
+msgid "**Valoare asigurată** este valoarea declarată curierului și nu modifică factura."
+msgstr "**Insured Value** is the value declared to the courier and does not change the invoice."
+
+msgid "Semnul **nu din produse** arată că produsele nu au greutate, deci corectați **Greutate totală**."
+msgstr "The **not from products** sign shows that the products have no weight, so correct the **Total Weight**."
+
+msgid "Dacă apare un avertisment roșu despre colet, verificați greutatea și dimensiunile."
+msgstr "If a red warning about the parcel appears, check the weight and the dimensions."
+
+msgid "O adresă corectată aici se salvează ca adresă de livrare, iar fișa clientului nu se modifică."
+msgstr "An address corrected here is saved as a delivery address, and the customer form does not change."
+
+msgid "11. Apăsați Aplică"
+msgstr "11\\. Click Apply"
+
+msgid "Apăsați **Aplică**. Odoo păstrează datele pentru curier."
+msgstr "Click **Apply**. Odoo keeps the data for the courier."
+
+msgid "![Fereastra Metodă de livrare, cu butonul Aplică](images/aw_04_detalii.png)"
+msgstr "![The Delivery Method window, with the Apply button](images/aw_04_detalii.png)"
+
+msgid "Fereastra Metodă de livrare, cu butonul Aplică"
+msgstr "The Delivery Method window, with the Apply button"
+
+msgid "12. Generați AWB-ul"
+msgstr "12\\. Generate the AWB"
+
+msgid "Apăsați **Validează**. Cu setările implicite, Odoo trimite livrarea la curier chiar la validare și primește AWB-ul. Dacă curierul refuză datele, livrarea rămâne nevalidată."
+msgstr "Click **Validate**. With the default settings, Odoo sends the delivery to the courier right at validation and receives the AWB. If the courier refuses the data, the delivery stays unvalidated."
+
+msgid "Dacă după validare nu există AWB, apăsați **Trimiteți la expeditor**. Dacă aveți nevoie de etichetă înainte de ambalare, apăsați **Trimite la curier** înainte de **Validează**."
+msgstr "If there is no AWB after validation, click **Send to Shipper**. If you need the label before packing, click **Send to Shipper** before **Validate**."
+
+msgid "Numărul AWB apare în pagina **Informații suplimentare**, câmpul **Referință de urmărire**. **Stare livrare** devine **Avizat**."
+msgstr "The AWB number appears on the **Additional Information** tab, in the **Tracking Reference** field. **Shipping Status** becomes **Pre advice**."
+
+msgid "13. Tipăriți eticheta"
+msgstr "13\\. Print the label"
+
+msgid "Apăsați **Tipărire AWB**. Odoo descarcă eticheta, iar dumneavoastră o tipăriți și o lipiți pe colet."
+msgstr "Click **Print AWB**. Odoo downloads the label, and you print it and stick it on the parcel."
+
+msgid "Anulați un AWB greșit"
+msgstr "Cancel a wrong AWB"
+
+msgid "Pe livrare, apăsați **Anulează AWB**."
+msgstr "On the delivery, click **Cancel AWB**."
+
+msgid "Confirmați cu **Ok**."
+msgstr "Confirm with **Ok**."
+
+msgid "Corectați datele în **Detalii transportator** și apăsați **Aplică**."
+msgstr "Correct the data in **Carrier Details** and click **Apply**."
+
+msgid "Apăsați **Trimite la curier** sau, pe o livrare validată, **Trimiteți la expeditor**."
+msgstr "Click **Send to Shipper** before validation or, on a validated delivery, **Send to Shipper**."
+
+msgid "Unii curieri nu permit anularea din Odoo. Pentru ei, anulați expedierea în portalul curierului."
+msgstr "Some couriers do not allow cancellation from Odoo. For them, cancel the shipment in the courier portal."
+
+msgid "Returul cu curier"
+msgstr "Return by courier"
+
+msgid "Pe livrarea validată, apăsați **Retur** și validați recepția de retur."
+msgstr "On the validated delivery, click **Return** and validate the return receipt."
+
+msgid "Verificați detaliile transportatorului: la retur, clientul este expeditorul."
+msgstr "Check the carrier details: on a return, the customer is the sender."
+
+msgid "Tipăriți eticheta cu **Tipărește eticheta de retur**, dacă butonul apare."
+msgstr "Print the label with **Print Return Label**, if the button appears."
+
+msgid "Mai multe comenzi deodată"
+msgstr "Several orders at once"
+
+msgid "Deschideți **Vânzări → Comenzi → Comenzi**, în vizualizarea listă."
+msgstr "Open **Sales → Orders → Orders**, in the list view."
+
+msgid "Selectați comenzile confirmate."
+msgstr "Select the confirmed orders."
+
+msgid "În meniul **⚙ Acțiuni**, apăsați **Trimite la curier**."
+msgstr "In the **⚙ Actions** menu, click **Send to Carrier**."
+
+msgid "În fereastră, apăsați **Trimite la curier**."
+msgstr "In the window, click **Send to shipper**."
+
+msgid "La final, apăsați **Tipărire AWB-uri**."
+msgstr "At the end, click **Print AWBs**."
+
+msgid "Pentru etichetele mai multor livrări deja trimise, selectați-le în **Inventar → Operații → Transferuri → Livrări**. Apoi alegeți **Tipărire AWB-uri**, din meniul **Tipăriți**."
+msgstr "For the labels of several deliveries already sent, select them in **Inventory → Operations → Transfers → Deliveries**. Then choose **Print AWBs**, from the **Print** menu."
+
+msgid "Pentru validarea mai multor livrări odată, apăsați **Validare Livrări** în lista de comenzi."
+msgstr "To validate several deliveries at once, click **Validate Deliveries** in the list of orders."
+
+msgid "Urmăriți coletul"
+msgstr "Track the parcel"
+
+msgid "Pe livrare, pagina **Istoric** arată stările primite de la curier. Apăsați **Reîmprospătează** pentru cele mai noi."
+msgstr "On the delivery, the **History** tab shows the statuses received from the courier. Click **Refresh** for the latest ones."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Mesajul spune că rezultatul este incert."
+msgstr "The message says that the result is uncertain."
+
+msgid "Verificați în portalul curierului dacă AWB-ul există. Nu retrimiteți înainte de verificare."
+msgstr "Check in the courier portal whether the AWB exists. Do not send again before you check."
+
+msgid "Apare mesajul „Data expedierii nu poate fi în trecut.”"
+msgstr "The message “Data expedierii nu poate fi în trecut.” (the dispatch date cannot be in the past) appears."
+
+msgid "Alegeți ziua de azi sau o zi viitoare, apoi apăsați **Aplică**."
+msgstr "Select today or a future day, then click **Apply**."
+
+msgid "Livrarea este **Amânată**."
+msgstr "The delivery is **Postponed**."
+
+msgid "Apăsați **Eliberează** pe comandă, apoi trimiteți la curier."
+msgstr "Click **Release** on the order, then send to the courier."
+
+msgid "Butonul **AWB** de pe comandă nu face nimic."
+msgstr "The **AWB** button on the order does nothing."
+
+msgid "Lucrați din livrarea dorită: aplicați detaliile transportatorului și trimiteți la curier."
+msgstr "Work from the delivery that you want: apply the carrier details and send to the courier."
+
+msgid "Curierul dorit nu apare în listă."
+msgstr "The courier you want does not appear in the list."
+
+msgid "Verificați adresa și greutatea. Metodele cu serviciu de sâmbătă apar numai vinerea."
+msgstr "Check the address and the weight. The methods with a Saturday service appear only on Friday."
+
+msgid "Metoda de livrare creează automat factura."
+msgstr "The delivery method creates the invoice automatically."
+
+msgid "Odoo creează și confirmă factura la validarea livrării. Verificați înainte clientul, cantitățile, prețurile și taxele. O factură transmisă clientului sau în e-Factura se corectează prin factură de corecție."
+msgstr "Odoo creates and confirms the invoice when the delivery is validated. Check the customer, the quantities, the prices and the taxes beforehand. An invoice sent to the customer or through e-Factura is corrected with a correction invoice."
+
+msgid "Vreți prețurile mai multor curieri."
+msgstr "You want the prices of several couriers."
+
+msgid "În **Detalii transportator**, apăsați **Compară prețurile**, dacă butonul apare."
+msgstr "In **Carrier Details**, click **Compare Prices**, if the button appears."
+
+msgid "**Proces:** VZ008"
+msgstr "**Process:** VZ008"
+

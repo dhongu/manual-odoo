@@ -1,0 +1,472 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Decont de cheltuieli din avans de trezorerie (542) și diurnă"
+msgstr "Expense report from a cash advance (542) and per diem"
+
+msgid "Decontul arată cum a cheltuit angajatul banii primiți pentru o deplasare sau o activitate de serviciu. Odoo calculează diferența și generează notele contabile."
+msgstr "The expense report shows how the employee spent the money received for a trip or a work activity. Odoo calculates the difference and generates the journal entries."
+
+msgid "Ecranele apar numai dacă funcția de decont este instalată. Calculul plafonului de diurnă este o funcție separată."
+msgstr "The screens are available only if the expense report feature is installed. The calculation of the per diem limit is a separate feature."
+
+msgid "Dacă angajatul a plătit din banii lui, fără avans, puteți folosi aplicația **Cheltuieli**. Vedeți [Înregistrare cheltuială nouă](../cheltuieli/inregistrare-cheltuiala-noua.md)."
+msgstr "If the employee paid with their own money, without an advance, you can use the **Expenses** app. See [Record a new expense](../cheltuieli/inregistrare-cheltuiala-noua.md)."
+
+msgid "Moduri de decontare"
+msgstr "Settlement modes"
+
+msgid "Mod"
+msgstr "Mode"
+
+msgid "Cum primește angajatul banii"
+msgstr "How the employee receives the money"
+
+msgid "**Numerar**"
+msgstr "**Cash**"
+
+msgid "Avansul iese din casă."
+msgstr "The advance is paid from the cash desk."
+
+msgid "**Virament (card personal)**"
+msgstr "**Bank transfer (personal card)**"
+
+msgid "Avansul se virează pe cardul angajatului."
+msgstr "The advance is transferred to the card of the employee."
+
+msgid "**Card de firmă**"
+msgstr "**Company card**"
+
+msgid "Nu există avans. Vedeți [Decont cu card de firmă și sold 542](decont-de-cheltuieli-card-de-firma-si-sold-542.md)."
+msgstr "There is no advance. See [Expense report with a company card and 542 balance](decont-de-cheltuieli-card-de-firma-si-sold-542.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Contul 542 are bifa **Permite reconcilierea**."
+msgstr "Account 542 has the **Allow Reconciliation** check box selected."
+
+msgid "Aveți un jurnal de tip **Diverse** cu contul implicit 542, de exemplu **Avansuri de trezorerie**."
+msgstr "You have a journal of type **Miscellaneous** with the default account 542, for example **Avansuri de trezorerie** (cash advances)."
+
+msgid "Aveți jurnalul de casă (5311) sau de bancă. La virament, metodele de plată au contul 5125."
+msgstr "You have the cash journal (5311) or the bank journal. For a transfer, the payment methods have account 5125."
+
+msgid "Angajatul are **Contact de lucru** pe fișa sa."
+msgstr "The employee has a **Work Contact** on their form."
+
+msgid "Furnizorii au cont de datorii (401)."
+msgstr "The vendors have a payable account (401)."
+
+msgid "Utilizatorul are rolul potrivit: **Angajat** (deconturile proprii), **Aprobator** (butonul **Avans**) sau **Contabil** (butonul **Validează**)."
+msgstr "The user has the correct role: **Angajat** (employee, own expense reports), **Aprobator** (approver, the **Advance** button) or **Contabil** (accountant, the **Validate** button)."
+
+msgid "1. Creați decontul"
+msgstr "1\\. Create the expense report"
+
+msgid "Deschideți **Contabilitate → Furnizori → Decont Cheltuieli** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Vendors → Expenses Deduction** and click **New**."
+
+msgid "Selectați **Angajat** ①, **Mod de decontare** ② și **Jurnal de plată** ③."
+msgstr "Select the **Employee** ①, the **Settlement Mode** ② and the **Payment Journal** ③."
+
+msgid "Completați **Dată avans** ④, **Dată cheltuială** ⑤, **Ordin deplasare** ⑥ și **Avans** ⑦."
+msgstr "Fill in **Advance Date** ④, **Expense Date** ⑤, **Travel Order** ⑥ and **Advance** ⑦."
+
+msgid "Pentru diurnă, completați **Zile** ⑧ și **Diurnă** ⑨ (suma pe zi). Valoarea de 42,50 lei este propunerea Odoo, nu plafonul neimpozabil, care este de 57,50 lei."
+msgstr "For the per diem, fill in **Days** ⑧ and **Diem** ⑨ (the amount per day). The value of 42.50 lei is the proposal of Odoo, not the non-taxable limit, which is 57.50 lei."
+
+msgid "![Decontul în starea Ciornă, cu angajatul, modul de decontare, jurnalul de plată, avansul, ordinul de deplasare, diurna și butonul Avans](images/dct_01_decont_ciorna.png)"
+msgstr "![The expense report in the Draft state, with the employee, the settlement mode, the payment journal, the advance, the travel order, the per diem and the Advance button](images/dct_01_decont_ciorna.png)"
+
+msgid "Decontul în starea Ciornă, cu angajatul, modul de decontare, jurnalul de plată, avansul, ordinul de deplasare, diurna și butonul Avans"
+msgstr "The expense report in the Draft state, with the employee, the settlement mode, the payment journal, the advance, the travel order, the per diem and the Advance button"
+
+msgid "Deschideți pagina **Alte informații** ①."
+msgstr "Open the **Other information** tab ①."
+
+msgid "Selectați **Jurnal avansuri (542)** ② și verificați **Jurnal diurnă** ③."
+msgstr "Select the **Expense Journal** ② and check the **Diem Journal** ③."
+
+msgid "![Pagina Alte informații, cu jurnalul de avansuri și jurnalul de diurnă](images/dct_12_alte_informatii.png)"
+msgstr "![The Other information tab, with the advance journal and the per diem journal](images/dct_12_alte_informatii.png)"
+
+msgid "Pagina Alte informații, cu jurnalul de avansuri și jurnalul de diurnă"
+msgstr "The Other information tab, with the advance journal and the per diem journal"
+
+msgid "Fără **Jurnal avansuri (542)**, butonul **Avans** dă eroarea **Lipsește contul necesar pe linia contabilă**."
+msgstr "Without the **Expense Journal**, the **Advance** button gives the error **Missing required account on accountable line**."
+
+msgid "2. Acordați avansul"
+msgstr "2\\. Give the advance"
+
+msgid "**Atenție:** **Avans** postează direct nota contabilă a avansului."
+msgstr "**Warning:** **Advance** posts the journal entry of the advance directly."
+
+msgid "Apăsați **Avans** (⑩ în prima imagine). Decontul primește numărul **DEC/…** și trece în starea **Avans** ①."
+msgstr "Click **Advance** (⑩ in the first image). The expense report gets the number **DEC/…** and moves to the **Advance** state ①."
+
+msgid "La avansuri pentru deplasare, completați **Data întoarcerii / încheierii** ②. Odoo calculează **Termen de justificare** ③: 3 zile lucrătoare de la întoarcere. Pentru cheltuieli în localitate, termenul este de 4 zile lucrătoare de la primirea avansului."
+msgstr "For travel advances, fill in **Return / End Date** ②. Odoo calculates the **Justification Deadline** ③: 3 working days from the return. For expenses in the same locality, the deadline is 4 working days from the receipt of the advance."
+
+msgid "Banii necheltuiți se restituie mai devreme: la deplasări, în ziua lucrătoare a întoarcerii."
+msgstr "The unspent money is returned earlier: for trips, on the working day of the return."
+
+msgid "![Decontul în starea Avans, cu numărul și termenul de justificare](images/dct_02_avans_acordat.png)"
+msgstr "![The expense report in the Advance state, with the number and the justification deadline](images/dct_02_avans_acordat.png)"
+
+msgid "Decontul în starea Avans, cu numărul și termenul de justificare"
+msgstr "The expense report in the Advance state, with the number and the justification deadline"
+
+msgid "La virament, nota de avans este 542 = 5125. Ea se închide cu 5121 la reconcilierea extrasului."
+msgstr "For a transfer, the entry of the advance is 542 = 5125. It is closed with 5121 when you reconcile the bank statement."
+
+msgid "Când termenul este depășit, Odoo afișează o bandă roșie și creează o activitate pentru responsabil. Dacă angajatul are un avans nejustificat, Odoo afișează un avertisment. Regula generală interzice un avans nou până la justificarea celui vechi."
+msgstr "When the deadline is exceeded, Odoo shows a red banner and creates an activity for the responsible person. If the employee has an unjustified advance, Odoo shows a warning. In Romania, the general rule forbids a new advance until the old one is justified."
+
+msgid "3. Introduceți cheltuielile"
+msgstr "3\\. Enter the expenses"
+
+msgid "În pagina **Descriere**, apăsați **Adăugă o linie** ① pentru fiecare document."
+msgstr "On the **Description** tab, click **Add a line** ① for each document."
+
+msgid "Pe linie ②, completați **Dată**, **Referință** și **Total** (suma de pe document, cu TVA)."
+msgstr "On the line ②, fill in **Date**, **Reference** and **Total** (the amount on the document, with VAT)."
+
+msgid "Selectați **Taxă**, **Furnizor** și **Cont cheltuieli implicit**."
+msgstr "Select the **Tax**, the **Supplier** and the **Default Expense Account**."
+
+msgid "Selectați **Tip**."
+msgstr "Select the **Type**."
+
+msgid "Contul propus este 623 (protocol). Pentru deplasări, selectați 625."
+msgstr "The proposed account is 623 (entertainment). For travel, select 625."
+
+msgid "![Liniile de cheltuieli, cu totalul, taxa și contul de cheltuială](images/dct_03_linii_cheltuieli.png)"
+msgstr "![The expense lines, with the total, the tax and the expense account](images/dct_03_linii_cheltuieli.png)"
+
+msgid "Liniile de cheltuieli, cu totalul, taxa și contul de cheltuială"
+msgstr "The expense lines, with the total, the tax and the expense account"
+
+msgid "Tip"
+msgstr "Type"
+
+msgid "Când îl folosiți"
+msgstr "When to use it"
+
+msgid "Nota la validare"
+msgstr "Entry at validation"
+
+msgid "**Cheltuieli**"
+msgstr "**Expenses**"
+
+msgid "Bon sau factură."
+msgstr "Receipt or invoice."
+
+msgid "Chitanță de achiziție și decontare din avans."
+msgstr "Purchase receipt and settlement from the advance."
+
+msgid "**Diurnă**"
+msgstr "**Per Diem**"
+
+msgid "O diurnă în plus față de cea din antet."
+msgstr "A per diem in addition to the one in the header."
+
+msgid "625 = 542"
+msgstr "625 = 542"
+
+msgid "**Plată furnizor**"
+msgstr "**Supplier Payment**"
+
+msgid "Angajatul a plătit o factură a firmei."
+msgstr "The employee paid an invoice of the company."
+
+msgid "401 = 542"
+msgstr "401 = 542"
+
+msgid "**Atenție:** puneți taxă numai dacă documentul dă drept de deducere. Aceasta înseamnă o factură pe numele firmei sau un bon fiscal de cel mult 100 euro, cu TVA inclus. Pe bon, codul de TVA al firmei trebuie să fie tipărit de casa de marcat. În exemplu, cazarea și trenul au factură pe numele firmei."
+msgstr "**Warning:** set a tax only if the document gives the right to deduct VAT. In Romania, this means an invoice in the name of the company or a fiscal receipt of 100 euro at most, VAT included. On the receipt, the VAT number of the company must be printed by the cash register. In the example, the accommodation and the train have an invoice in the name of the company."
+
+msgid "La **Plată furnizor**, butonul **Facturi plătite** deschide facturile furnizorului. Partea nealocată devine avans la furnizor, pe contul 4092. Pentru bunuri sau imobilizări, reclasificați suma pe contul de avansuri potrivit."
+msgstr "For **Supplier Payment**, the **Bills Paid** button opens the bills of the vendor. The unallocated part becomes an advance to the vendor, on account 4092. For goods or fixed assets, reclassify the amount to the correct advance account."
+
+msgid "4. Verificați diferența și validați"
+msgstr "4\\. Check the difference and validate"
+
+msgid "**Diferență** = cheltuieli + diurnă − avans. O valoare negativă înseamnă că angajatul restituie restul."
+msgstr "**Difference** = expenses + per diem − advance. A negative value means that the employee returns the rest."
+
+msgid "**Atenție:** **Validează** postează direct toate notele contabile."
+msgstr "**Warning:** **Validate** posts all the journal entries directly."
+
+msgid "Verificați **Diferență** ①."
+msgstr "Check the **Difference** ①."
+
+msgid "Apăsați **Validează** ②."
+msgstr "Click **Validate** ②."
+
+msgid "![Diferența de restituit și butonul Validează](images/dct_04_diferenta_validare.png)"
+msgstr "![The difference to return and the Validate button](images/dct_04_diferenta_validare.png)"
+
+msgid "Diferența de restituit și butonul Validează"
+msgstr "The difference to return and the Validate button"
+
+msgid "Decontul trece în **Efectuat**. Pagina **Chitanțe** are o chitanță pentru fiecare linie de cheltuieli."
+msgstr "The expense report moves to **Done**. The **Vouchers** tab has a receipt for each expense line."
+
+msgid "![Pagina Chitanțe, cu chitanțele de cazare și de tren](images/dct_05_chitante.png)"
+msgstr "![The Vouchers tab, with the accommodation and train receipts](images/dct_05_chitante.png)"
+
+msgid "Pagina Chitanțe, cu chitanțele de cazare și de tren"
+msgstr "The Vouchers tab, with the accommodation and train receipts"
+
+msgid "Pagina **Elemente jurnal** arată toate liniile contabile."
+msgstr "The **Journal Items** tab shows all the accounting lines."
+
+msgid "![Elementele de jurnal ale decontului, cu avansul, chitanțele, decontarea, diurna și restituirea](images/dct_06_elemente_jurnal.png)"
+msgstr "![The journal items of the expense report, with the advance, the receipts, the settlement, the per diem and the return](images/dct_06_elemente_jurnal.png)"
+
+msgid "Elementele de jurnal ale decontului, cu avansul, chitanțele, decontarea, diurna și restituirea"
+msgstr "The journal items of the expense report, with the advance, the receipts, the settlement, the per diem and the return"
+
+msgid "În exemplu, avansul este de 1.000 lei, iar angajatul restituie 239 lei:"
+msgstr "In the example, the advance is 1,000 lei and the employee returns 239 lei:"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Sumă (lei)"
+msgstr "Amount (lei)"
+
+msgid "Avans prin virament"
+msgstr "Advance by bank transfer"
+
+msgid "542000"
+msgstr "542000"
+
+msgid "512500"
+msgstr "512500"
+
+msgid "1.000,00"
+msgstr "1,000.00"
+
+msgid "Chitanță cazare"
+msgstr "Accommodation receipt"
+
+msgid "625000 + 442600"
+msgstr "625000 + 442600"
+
+msgid "401100"
+msgstr "401100"
+
+msgid "500,00 + 55,00"
+msgstr "500.00 + 55.00"
+
+msgid "Chitanță tren"
+msgstr "Train receipt"
+
+msgid "100,00 + 21,00"
+msgstr "100.00 + 21.00"
+
+msgid "Decontare din avans"
+msgstr "Settlement from the advance"
+
+msgid "555,00 și 121,00"
+msgstr "555.00 and 121.00"
+
+msgid "Diurnă 2 zile × 42,50"
+msgstr "Per diem 2 days × 42.50"
+
+msgid "625000"
+msgstr "625000"
+
+msgid "85,00"
+msgstr "85.00"
+
+msgid "Restituire diferență"
+msgstr "Return of the difference"
+
+msgid "239,00"
+msgstr "239.00"
+
+msgid "După validare, soldul contului 542 pentru acest decont este zero."
+msgstr "After validation, the balance of account 542 for this expense report is zero."
+
+msgid "La virament, verificați că restituirea apare în extras. Până atunci, suma rămâne pe 5125."
+msgstr "For a transfer, check that the return appears in the bank statement. Until then, the amount stays on 5125."
+
+msgid "5. Verificați plafonul diurnei"
+msgstr "5\\. Check the per diem limit"
+
+msgid "Cu funcția de plafon instalată, secțiunea **Calcul fiscal diurnă** arată **Limită neimpozabilă/zi** și **Surplus impozabil (venit salarial)**."
+msgstr "If the limit feature is installed, the **Daily Allowance Tax Calculation** section shows the **Deductible Limit/Day** and the **Taxable Excess (Salary Income)**."
+
+msgid "Verificați **Tip deplasare** ① și **Cuantum legal aplicabil** ②."
+msgstr "Check **Travel Type** ① and **Applicable Legal Rate** ②."
+
+msgid "Comparați diurna cu **Limită neimpozabilă/zi** ③."
+msgstr "Compare the per diem with the **Deductible Limit/Day** ③."
+
+msgid "Dacă apare banda galbenă, transmiteți surplusul ④ la salarii."
+msgstr "If the yellow banner appears, send the excess ④ to payroll."
+
+msgid "**Atenție:** la orice deplasare externă, comparați **Cuantum legal aplicabil** cu anexa HG 518/1995 în vigoare și corectați-l dacă diferă. Valorile propuse de Odoo pot depăși anexa:"
+msgstr "**Warning:** for all trips abroad, compare the **Applicable Legal Rate** with the annex to HG 518/1995 (the Romanian government decision on trips abroad) in force, and correct it if it is different. The values proposed by Odoo can be higher than the annex:"
+
+msgid "Țara"
+msgstr "Country"
+
+msgid "Propus de Odoo, pe zi"
+msgstr "Proposed by Odoo, per day"
+
+msgid "În anexă, pe zi"
+msgstr "In the annex, per day"
+
+msgid "Germania, Franța, Italia"
+msgstr "Germany, France, Italy"
+
+msgid "65 de euro"
+msgstr "65 euro"
+
+msgid "35 de euro"
+msgstr "35 euro"
+
+msgid "Ungaria"
+msgstr "Hungary"
+
+msgid "50 de euro"
+msgstr "50 euro"
+
+msgid "Regatul Unit"
+msgstr "United Kingdom"
+
+msgid "60 de lire"
+msgstr "60 pounds"
+
+msgid "SUA"
+msgstr "USA"
+
+msgid "60 de dolari"
+msgstr "60 dollars"
+
+msgid "53 de dolari"
+msgstr "53 dollars"
+
+msgid "Țară fără valoare proprie în Odoo"
+msgstr "Country without its own value in Odoo"
+
+msgid "verificați anexa"
+msgstr "check the annex"
+
+msgid "![Decontul cu diurnă peste plafon, cu avertismentul și surplusul impozabil](images/dct_07_diurna_peste_plafon.png)"
+msgstr "![The expense report with a per diem above the limit, with the warning and the taxable excess](images/dct_07_diurna_peste_plafon.png)"
+
+msgid "Decontul cu diurnă peste plafon, cu avertismentul și surplusul impozabil"
+msgstr "The expense report with a per diem above the limit, with the warning and the taxable excess"
+
+msgid "În exemplu, 2 zile × 80 lei fac 160 lei. Limita este de 115 lei, deci surplusul este de 45 lei."
+msgstr "In the example, 2 days × 80 lei is 160 lei. The limit is 115 lei, so the excess is 45 lei."
+
+msgid "**Atenție:** fără legătura cu salarizarea Odoo, banda spune că surplusul se plătește prin fluturaș, dar decontul contează și plătește toată diurna introdusă. Surplusul rămâne venit din salarii: se impozitează și intră în contribuții, dar nu se plătește a doua oară. Odoo înregistrează toată diurna pe 625 = 542. Stabiliți prin politica contabilă dacă este necesară o corecție."
+msgstr "**Warning:** without the link to Odoo payroll, the banner says that the excess is paid through the payslip, but the expense report posts and pays the full per diem that you entered. The excess stays salary income: it is taxed and is included in the contributions, but it is not paid a second time. Odoo records the full per diem on 625 = 542. Decide in the accounting policy if a correction is necessary."
+
+msgid "Cu legătura instalată, decontul plătește numai partea neimpozabilă, iar surplusul ajunge în fluturaș."
+msgstr "If the link is installed, the expense report pays only the non-taxable part, and the excess goes to the payslip."
+
+msgid "Diurna neimpozabilă este limitată și la 3 salarii de bază, calculate pe zilele de deplasare. Se aplică plafonul mai mic. Fără legătura cu salarizarea, Odoo nu verifică acest plafon; verificați-l la salarizare."
+msgstr "The non-taxable per diem is also limited to 3 base salaries, calculated for the days of the trip. The lower limit applies. Without the link to payroll, Odoo does not check this limit; check it in payroll."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Decont validat greșit."
+msgstr "Expense report validated by mistake."
+
+msgid "Apăsați **Invalidare**. Odoo șterge toate notele, inclusiv avansul. Refaceți pașii."
+msgstr "Click **Invalidate**. Odoo deletes all the entries, including the advance. Do the steps again."
+
+msgid "Luna este închisă sau TVA este declarată."
+msgstr "The month is closed or the VAT is declared."
+
+msgid "Nu folosiți **Invalidare**. Corectați prin note de stornare."
+msgstr "Do not use **Invalidate**. Correct with reversal entries."
+
+msgid "Tipărire."
+msgstr "Printing."
+
+msgid "Meniul de acțiuni → **Tipărire → Tipărire decont cheltuieli**."
+msgstr "The actions menu → **Print → Print Expenses Deduction**."
+
+msgid "Avans în numerar."
+msgstr "Cash advance."
+
+msgid "Plățile din avans sunt limitate la 5.000 lei pe zi pentru fiecare persoană. Avansul intră și în plafonul zilnic de plăți al firmei."
+msgstr "In Romania, payments from the advance are limited to 5,000 lei per day for each person. The advance is also included in the daily payment limit of the company."
+
+msgid "Decont în valută."
+msgstr "Expense report in a foreign currency."
+
+msgid "Moneda vine din jurnalul de plată. Diferențele de curs rămase merg pe 665 sau 765."
+msgstr "The currency comes from the payment journal. The remaining exchange differences go to 665 or 765."
+
+msgid "Bon fără codul de TVA al firmei sau peste 100 de euro."
+msgstr "Receipt without the VAT number of the company or above 100 euro."
+
+msgid "Cereți factură. Altfel, introduceți linia fără taxă."
+msgstr "Ask for an invoice. If you do not have one, enter the line without a tax."
+
+msgid "La 31.12 rămân solduri pe 542."
+msgstr "On December 31 there are still balances on 542."
+
+msgid "Avansurile nedecontate ale angajaților se trec din 542 în 4282, cele ale altor persoane în 461. Faceți manual nota 4282 = 542 sau 461 = 542."
+msgstr "Move the unsettled advances of the employees from 542 to 4282, and those of other persons to 461. Create the entry 4282 = 542 or 461 = 542 manually."
+
+msgid "Mesajul **Setați un cont de plăți în curs plăți (5125)…**"
+msgstr "The message **Set an outstanding … account (5125)…**"
+
+msgid "Puneți contul 5125 pe metoda de plată a jurnalului de bancă."
+msgstr "Set account 5125 on the payment method of the bank journal."
+
+msgid "Mesajul **Lipsește contul necesar pe linia contabilă**."
+msgstr "The message **Missing required account on accountable line**."
+
+msgid "Completați **Jurnal avansuri (542)** în pagina **Alte informații**."
+msgstr "Fill in the **Expense Journal** on the **Other information** tab."
+
+msgid "Lipsesc butoanele **Avans** sau **Validează**."
+msgstr "The **Advance** or **Validate** buttons are missing."
+
+msgid "Verificați rolul utilizatorului."
+msgstr "Check the role of the user."
+
+msgid "Pentru cardul de firmă și varianta cu soldul 542 urmărit pe angajat, vedeți [Decont cu card de firmă și sold 542](decont-de-cheltuieli-card-de-firma-si-sold-542.md)."
+msgstr "For the company card and the option with the 542 balance followed for each employee, see [Expense report with a company card and 542 balance](decont-de-cheltuieli-card-de-firma-si-sold-542.md)."
+
+msgid "**Proces:** CB022"
+msgstr "**Process:** CB022"
+

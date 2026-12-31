@@ -1,0 +1,196 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Cerere de ofertă comparativă (oferte alternative)"
+msgstr "Comparative request for quotation (alternative quotations)"
+
+msgid "Trimiteți aceeași cerere mai multor furnizori, comparați ofertele într-un tabel și confirmați pe cea potrivită. În Odoo, cererile pentru furnizori diferiți se leagă între ele ca **alternative**."
+msgstr "Send the same request to several vendors, compare the quotations in a table and confirm the right one. In Odoo, the requests for different vendors are linked to each other as **alternatives**."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Deschideți **Achiziții → Configurare → Setări** și bifați **Acorduri achiziție**, apoi **Alternative de achiziție**. Se face o singură dată."
+msgstr "Open **Purchase → Configuration → Settings** and select **Purchase Agreements**, then **Purchase Alternatives**. You do this only once."
+
+msgid "Furnizorii există în **Contacte**."
+msgstr "The vendors exist in **Contacts**."
+
+msgid "![Setările Acorduri achiziție și Alternative de achiziție în configurarea aplicației Achiziții](images/ac010_01_setare.png)"
+msgstr "![Purchase Agreements and Purchase Alternatives settings in the configuration of the Purchase app](images/ac010_01_setare.png)"
+
+msgid "Setările Acorduri achiziție și Alternative de achiziție în configurarea aplicației Achiziții"
+msgstr "Purchase Agreements and Purchase Alternatives settings in the configuration of the Purchase app"
+
+msgid "1. Creați prima cerere de ofertă"
+msgstr "1\\. Create the first request for quotation"
+
+msgid "Deschideți **Achiziții → Comenzi → Cereri de ofertă** și apăsați **Nou(ă)**."
+msgstr "Open **Purchase → Orders → Requests for Quotation** and click **New**."
+
+msgid "Selectați primul furnizor și adăugați produsele cu cantitățile dorite."
+msgstr "Select the first vendor and add the products with the quantities you want."
+
+msgid "Lăsați **Preț unitar** 0, dacă așteptați prețul de la furnizor. Salvați."
+msgstr "Leave **Unit Price** at 0 if you expect the price from the vendor. Save."
+
+msgid "2. Creați alternativele"
+msgstr "2\\. Create the alternatives"
+
+msgid "Deschideți pagina **Alternative** și apăsați **Creează alternativă**."
+msgstr "Open the **Alternatives** tab and click **Create Alternative**."
+
+msgid "Selectați ceilalți furnizori în câmpul **Furnizor**. Puteți alege mai mulți."
+msgstr "Select the other vendors in the **Vendor** field. You can select several."
+
+msgid "Bifați **Copiază produse**, ca să preluați aceleași linii."
+msgstr "Select **Copy Products** to take over the same lines."
+
+msgid "Apăsați **Creează alternativă**."
+msgstr "Click **Create Alternative**."
+
+msgid "![Fereastra Creează alternativă cu doi furnizori](images/ac010_02_creeaza_alternativa.png)"
+msgstr "![Create Alternative window with two vendors](images/ac010_02_creeaza_alternativa.png)"
+
+msgid "Fereastra Creează alternativă cu doi furnizori"
+msgstr "Create Alternative window with two vendors"
+
+msgid "Odoo creează câte o cerere pentru fiecare furnizor. Toate sunt legate între ele."
+msgstr "Odoo creates a request for each vendor. All of them are linked to each other."
+
+msgid "3. Trimiteți cererile"
+msgstr "3\\. Send the requests"
+
+msgid "Deschideți fiecare cerere din pagina **Alternative**."
+msgstr "Open each request from the **Alternatives** tab."
+
+msgid "Apăsați **Trimiteți CdO** și apoi **Trimite**."
+msgstr "Click **Send RFQ** and then **Send**."
+
+msgid "4. Înregistrați prețurile primite"
+msgstr "4\\. Record the prices received"
+
+msgid "Pe fiecare cerere, completați **Preț unitar**."
+msgstr "On each request, fill in the **Unit Price**."
+
+msgid "Dacă furnizorul propune altă dată, modificați **Sosirea așteptată**."
+msgstr "If the vendor proposes another date, change the **Expected Arrival**."
+
+msgid "În pagina **Alternative** vedeți totalul și data fiecărei cereri."
+msgstr "On the **Alternatives** tab you see the total and date of each request."
+
+msgid "![Pagina Alternative cu cele trei cereri și totalurile lor](images/ac010_03_pagina_alternative.png)"
+msgstr "![Alternatives tab with the three requests and their totals](images/ac010_03_pagina_alternative.png)"
+
+msgid "Pagina Alternative cu cele trei cereri și totalurile lor"
+msgstr "Alternatives tab with the three requests and their totals"
+
+msgid "5. Comparați ofertele"
+msgstr "5\\. Compare the quotations"
+
+msgid "Apăsați **Comparați liniile de produse**."
+msgstr "Click **Compare Product Lines**."
+
+msgid "Odoo grupează liniile pe produs. Cu verde apar cel mai mic preț unitar și total și cea mai apropiată dată de sosire. Cele trei pot fi la furnizori diferiți."
+msgstr "Odoo groups the lines by product. The lowest unit price and total and the nearest arrival date show in green. The three can be at different vendors."
+
+msgid "![Tabelul de comparare a liniilor, grupat pe produs](images/ac010_04_comparare.png)"
+msgstr "![Table comparing the lines, grouped by product](images/ac010_04_comparare.png)"
+
+msgid "Tabelul de comparare a liniilor, grupat pe produs"
+msgstr "Table comparing the lines, grouped by product"
+
+msgid "6. Alegeți ofertele"
+msgstr "6\\. Select the quotations"
+
+msgid "Apăsați **Alege** pe linia câștigătoare a fiecărui produs."
+msgstr "Click **Choose** on the winning line of each product."
+
+msgid "Odoo pune 0 la cantitatea acelui produs în celelalte cereri. Astfel puteți cumpăra un produs de la un furnizor și alt produs de la altul. Pentru a scoate o singură linie, apăsați **Golește**."
+msgstr "Odoo sets the quantity of that product to 0 in the other requests. In this way you can buy one product from one vendor and another product from another. To remove a single line, click **Clear**."
+
+msgid "![Tabelul după alegere, cu liniile concurente la cantitate 0](images/ac010_05_alegere.png)"
+msgstr "![Table after the selection, with the competing lines at quantity 0](images/ac010_05_alegere.png)"
+
+msgid "Tabelul după alegere, cu liniile concurente la cantitate 0"
+msgstr "Table after the selection, with the competing lines at quantity 0"
+
+msgid "7. Confirmați comenzile"
+msgstr "7\\. Confirm the orders"
+
+msgid "Deschideți cererea câștigătoare și apăsați **Confirmă comanda**."
+msgstr "Open the winning request and click **Confirm Order**."
+
+msgid "Odoo întreabă **Cum rămâne cu cererile alternative de cotații?**"
+msgstr "Odoo asks **What about the alternative Requests for Quotations?**"
+
+msgid "![Fereastra cu întrebarea despre cererile alternative](images/ac010_06_intrebare_alternative.png)"
+msgstr "![Window with the question about the alternative requests](images/ac010_06_intrebare_alternative.png)"
+
+msgid "Fereastra cu întrebarea despre cererile alternative"
+msgstr "Window with the question about the alternative requests"
+
+msgid "**Anulează alternative**: Odoo confirmă comanda și anulează celelalte cereri."
+msgstr "**Cancel Alternatives**: Odoo confirms the order and cancels the other requests."
+
+msgid "**Păstrează alternative**: Odoo confirmă comanda și lasă celelalte cereri deschise."
+msgstr "**Keep Alternatives**: Odoo confirms the order and leaves the other requests open."
+
+msgid "**Renunță**: nu se confirmă nimic."
+msgstr "**Discard**: nothing is confirmed."
+
+msgid "**Atenție:** dacă ați ales produse de la mai mulți furnizori, apăsați **Păstrează alternative**. Altfel, Odoo anulează și cererea celuilalt furnizor ales."
+msgstr "**Warning:** if you selected products from several vendors, click **Keep Alternatives**. Otherwise, Odoo also cancels the request of the other selected vendor."
+
+msgid "Deschideți a doua cerere câștigătoare și apăsați **Confirmă comanda**."
+msgstr "Open the second winning request and click **Confirm Order**."
+
+msgid "Apăsați **Anulează** pe cererile rămase fără produse alese."
+msgstr "Click **Cancel** on the requests that have no selected products."
+
+msgid "De aici, recepția și factura urmează articolul [Achiziție integrală produse stocabile](achizitie-integrala-produse-stocabile.md)."
+msgstr "From here, the receipt and the bill follow the article [Full purchase of storable products](achizitie-integrala-produse-stocabile.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Pagina **Alternative** nu apare."
+msgstr "The **Alternatives** tab does not appear."
+
+msgid "Bifați **Alternative de achiziție** în setări."
+msgstr "Select **Purchase Alternatives** in the settings."
+
+msgid "Aveți deja o cerere pentru al doilea furnizor."
+msgstr "You already have a request for the second vendor."
+
+msgid "În pagina **Alternative**, apăsați **Legătură cu cererea de ofertă existentă**."
+msgstr "On the **Alternatives** tab, click **Link to Existing RfQ**."
+
+msgid "Comanda confirmată are linii cu cantitatea 0."
+msgstr "The confirmed order has lines with quantity 0."
+
+msgid "Sunt produsele cumpărate de la alt furnizor. Comanda nu le recepționează."
+msgstr "They are the products bought from another vendor. The order does not receive them."
+
+msgid "**Proces:** AC010"
+msgstr "**Process:** AC010"
+

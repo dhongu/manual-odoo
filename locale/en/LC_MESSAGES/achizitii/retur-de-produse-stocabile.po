@@ -1,0 +1,250 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Retur de produse stocabile"
+msgstr "Return of storable products"
+
+msgid "Un retur la furnizor are loc când trimiteți înapoi marfă neconformă sau comandată în plus. Scoateți marfa din stoc și apoi înregistrați nota de credit primită de la furnizor."
+msgstr "A return to the vendor happens when you send back goods that do not conform or were ordered in excess. Remove the goods from stock and then record the credit note received from the vendor."
+
+msgid "Fluxul folosește aplicațiile **Achiziții**, **Inventar** și **Contabilitate**."
+msgstr "The flow uses the **Purchase**, **Inventory** and **Accounting** apps."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Recepția comenzii este în starea **Efectuat**."
+msgstr "The receipt of the order is in the **Done** state."
+
+msgid "Pașii comenzii și ai facturii sunt în articolul [Achiziție integrală produse stocabile](achizitie-integrala-produse-stocabile.md)."
+msgstr "The steps of the order and of the bill are in the article [Full purchase of storable products](achizitie-integrala-produse-stocabile.md)."
+
+msgid "În exemplu, ați recepționat 10 scaune și 5 mese și returnați 3 scaune."
+msgstr "In the example, you received 10 chairs and 5 tables and you return 3 chairs."
+
+msgid "1. Deschideți recepția"
+msgstr "1\\. Open the receipt"
+
+msgid "Deschideți comanda de achiziție."
+msgstr "Open the purchase order."
+
+msgid "Apăsați butonul inteligent **Recepție** și deschideți recepția."
+msgstr "Click the **Receipt** smart button and open the receipt."
+
+msgid "![Recepția validată, cu butonul Retur](images/ac002_01_receptie_efectuata.png)"
+msgstr "![Validated receipt, with the Return button](images/ac002_01_receptie_efectuata.png)"
+
+msgid "Recepția validată, cu butonul Retur"
+msgstr "Validated receipt, with the Return button"
+
+msgid "2. Porniți returul"
+msgstr "2\\. Start the return"
+
+msgid "Apăsați **Retur**."
+msgstr "Click **Return**."
+
+msgid "Se deschide fereastra **Retur**, cu produsele recepției."
+msgstr "The **Return** window opens, with the products of the receipt."
+
+msgid "3. Completați cantitățile returnate"
+msgstr "3\\. Fill in the returned quantities"
+
+msgid "Ștergeți întâi liniile produselor pe care nu le returnați."
+msgstr "First delete the lines of the products that you do not return."
+
+msgid "În coloana **Cantitate**, introduceți cantitatea returnată, de exemplu 3."
+msgstr "In the **Quantity** column, enter the returned quantity, for example 3."
+
+msgid "Pentru a returna toată marfa, apăsați **Retur toate**. Dacă furnizorul trimite alte bucăți în loc, apăsați **Retur pentru schimb**."
+msgstr "To return all the goods, click **Return All**. If the vendor sends other units instead, click **Return for Exchange**."
+
+msgid "**Atenție:** ștergerea unei linii poate readuce cantitatea inițială pe celelalte linii. Verificați cantitățile înainte de a apăsa **Retur**."
+msgstr "**Warning:** deleting a line can bring back the initial quantity on the other lines. Check the quantities before you click **Return**."
+
+msgid "![Fereastra Retur, cu cantitatea 3 și butonul Retur](images/ac002_02_cantitate_returnata.png)"
+msgstr "![Return window, with quantity 3 and the Return button](images/ac002_02_cantitate_returnata.png)"
+
+msgid "Fereastra Retur, cu cantitatea 3 și butonul Retur"
+msgstr "Return window, with quantity 3 and the Return button"
+
+msgid "4. Validați returul"
+msgstr "4\\. Validate the return"
+
+msgid "Odoo creează o livrare către furnizor. **Document sursă** arată recepția de la care a pornit."
+msgstr "Odoo creates a delivery to the vendor. **Source Document** shows the receipt that it started from."
+
+msgid "Verificați produsele și cantitățile."
+msgstr "Check the products and quantities."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "![Returul în starea Pregătit, cu cantitatea și butonul Validează](images/ac002_03_retur_pregatit.png)"
+msgstr "![Return in the Ready state, with the quantity and the Validate button](images/ac002_03_retur_pregatit.png)"
+
+msgid "Returul în starea Pregătit, cu cantitatea și butonul Validează"
+msgstr "Return in the Ready state, with the quantity and the Validate button"
+
+msgid "Dacă ați primit marfa pe aviz, nu bifați nimic în plus pe retur. La validare, Odoo stornează nota pe **408** a recepției."
+msgstr "If you received the goods on a delivery notice, do not select anything extra on the return. On validation, Odoo reverses the **408** entry of the receipt."
+
+msgid "Returul trece în starea **Efectuat**. Odoo scade marfa din stoc și din coloana **Primit** a comenzii."
+msgstr "The return moves to the **Done** state. Odoo removes the goods from stock and from the **Received** column of the order."
+
+msgid "De regulă, marfa primită pe aviz iese la prețul recepției. În unele cazuri, Odoo folosește costul curent: la cost standard, la evaluare pe lot sau dacă marfa recepției a fost deja consumată."
+msgstr "Usually, goods received on a delivery notice leave at the receipt price. In some cases, Odoo uses the current cost: with standard cost, with valuation by lot or if the goods of the receipt were already consumed."
+
+msgid "**Atenție:** la recepția fără notă pe **408**, returul nu generează notă contabilă. Până la nota de credit, contul de stoc include și marfa returnată. Dacă nota nu sosește până la sfârșitul lunii, anunțați contabilul."
+msgstr "**Warning:** for a receipt without a **408** entry, the return does not generate a journal entry. Until the credit note, the stock account also includes the returned goods. If the note does not arrive by the end of the month, tell the accountant."
+
+msgid "![Returul validat, în starea Efectuat](images/ac002_04_retur_validat.png)"
+msgstr "![Validated return, in the Done state](images/ac002_04_retur_validat.png)"
+
+msgid "Returul validat, în starea Efectuat"
+msgstr "Validated return, in the Done state"
+
+msgid "5. Creați nota de credit"
+msgstr "5\\. Create the credit note"
+
+msgid "Creați nota de credit după ce primiți factura de stornare de la furnizor. Dacă a sosit deja prin e-Factura, lucrați pe documentul primit și nu creați altul."
+msgstr "Create the credit note after you receive the reversal invoice from the vendor. If it already arrived through e-Factura, work on the received document and do not create another one."
+
+msgid "Dacă furnizorul nu emite documentul, anunțați contabilul înainte de 15 ale lunii următoare returului. Dacă returul și documentul sunt în luni diferite, întrebați-l în ce lună se corectează TVA-ul."
+msgstr "If the vendor does not issue the document, tell the accountant before the 15th of the month following the return. If the return and the document are in different months, ask the accountant in which month the VAT is corrected."
+
+msgid "Deschideți **Achiziții → Comenzi → Comenzi de achiziție**."
+msgstr "Open **Purchase → Orders → Purchase Orders**."
+
+msgid "Selectați comanda și apăsați **Creați facturi**."
+msgstr "Select the order and click **Create Bills**."
+
+msgid "Odoo creează o **Notă credit furnizor** în starea **Ciornă**, pentru cantitatea returnată. Ștergeți liniile cu cantitatea 0."
+msgstr "Odoo creates a **Vendor Credit Note** in the **Draft** state, for the returned quantity. Delete the lines with quantity 0."
+
+msgid "Completați **Data facturii** și **Referință factură** cu data și numărul documentului furnizorului."
+msgstr "Fill in the **Bill Date** and the **Bill Reference** with the date and number of the vendor's document."
+
+msgid "Lăsați nebifat **Reducere de preț**. Bifa este pentru o reducere de preț fără retur de marfă."
+msgstr "Leave **Price Reduction** cleared. The check box is for a price reduction without a return of goods."
+
+msgid "![Nota de credit în starea Ciornă, pentru 3 scaune](images/ac002_05_nota_credit_ciorna.png)"
+msgstr "![Credit note in the Draft state, for 3 chairs](images/ac002_05_nota_credit_ciorna.png)"
+
+msgid "Nota de credit în starea Ciornă, pentru 3 scaune"
+msgstr "Credit note in the Draft state, for 3 chairs"
+
+msgid "**Alte variante.** Puteți încărca fișierul notei cu **Încarcă factură**, de pe comandă. Puteți porni și din factura inițială, cu butonul **Notă credit**. Folosiți o singură variantă pentru același retur."
+msgstr "**Other options.** You can upload the credit note file with **Upload Bill**, from the order. You can also start from the original bill, with the **Credit Note** button. Use only one option for the same return."
+
+msgid "6. Confirmați nota de credit"
+msgstr "6\\. Confirm the credit note"
+
+msgid "Comparați cantitățile, prețurile și totalul cu documentul furnizorului."
+msgstr "Compare the quantities, prices and total with the vendor's document."
+
+msgid "Apăsați **Confirmă**."
+msgstr "Click **Confirm**."
+
+msgid "Nota trece în starea **Postat**."
+msgstr "The note moves to the **Posted** state."
+
+msgid "![Nota de credit în starea Postat](images/ac002_06_nota_credit_postata.png)"
+msgstr "![Credit note in the Posted state](images/ac002_06_nota_credit_postata.png)"
+
+msgid "Nota de credit în starea Postat"
+msgstr "Credit note in the Posted state"
+
+msgid "7. Verificați nota contabilă"
+msgstr "7\\. Check the journal entry"
+
+msgid "Deschideți pagina **Elemente jurnal**."
+msgstr "Open the **Journal Items** tab."
+
+msgid "Odoo înregistrează sumele cu minus, pe stoc, **TVA deductibilă** și **Furnizori**. La marfa primită pe aviz, nota de credit folosește contul **408** în locul contului de stoc. Verificați nota cu contabilul."
+msgstr "Odoo records the amounts with a minus sign, on stock, **Deductible VAT** and **Suppliers**. For goods received on a delivery notice, the credit note uses account **408** instead of the stock account. Check the entry with the accountant."
+
+msgid "![Elementele de jurnal ale notei de credit, cu sume negative](images/ac002_07_note_contabile.png)"
+msgstr "![Journal items of the credit note, with negative amounts](images/ac002_07_note_contabile.png)"
+
+msgid "Elementele de jurnal ale notei de credit, cu sume negative"
+msgstr "Journal items of the credit note, with negative amounts"
+
+msgid "8. Legați nota de factură"
+msgstr "8\\. Link the note to the bill"
+
+msgid "Deschideți factura inițială."
+msgstr "Open the original bill."
+
+msgid "Sub total, la **Debit nealocat**, apăsați **Adaugă** lângă nota de credit."
+msgstr "Under the total, in **Outstanding debits**, click **Add** next to the credit note."
+
+msgid "Soldul de plată al facturii scade cu valoarea notei."
+msgstr "The amount due on the bill decreases by the value of the note."
+
+msgid "![Secțiunea Debit nealocat sub totalul facturii furnizor](images/ac002_08_debit_nealocat.png)"
+msgstr "![Outstanding debits section under the total of the vendor bill](images/ac002_08_debit_nealocat.png)"
+
+msgid "Secțiunea Debit nealocat sub totalul facturii furnizor"
+msgstr "Outstanding debits section under the total of the vendor bill"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Returnați marfa înainte de factură."
+msgstr "You return the goods before the bill."
+
+msgid "Nu creați notă de credit. Factura se creează pentru cantitatea rămasă. Dacă furnizorul facturează tot, înregistrați factura și apoi stornarea lui."
+msgstr "Do not create a credit note. The bill is created for the remaining quantity. If the vendor invoices everything, record the bill and then its reversal."
+
+msgid "Furnizorul trimite alte bucăți în locul celor returnate."
+msgstr "The vendor sends other units in place of the returned ones."
+
+msgid "La pasul 3, apăsați **Retur pentru schimb**. Odoo creează și o recepție nouă."
+msgstr "At step 3, click **Return for Exchange**. Odoo also creates a new receipt."
+
+msgid "Butonul **Retur** nu apare."
+msgstr "The **Return** button does not appear."
+
+msgid "Verificați dacă recepția este anulată sau în ciornă."
+msgstr "Check whether the receipt is cancelled or in draft."
+
+msgid "Factura inițială este deja plătită."
+msgstr "The original bill is already paid."
+
+msgid "Nota rămâne ca sumă de recuperat. Cereți banii sau folosiți suma la o factură următoare."
+msgstr "The note remains as an amount to recover. Ask for the money or use the amount on a next bill."
+
+msgid "Nota de credit este în altă monedă."
+msgstr "The credit note is in another currency."
+
+msgid "Anunțați contabilul înainte de confirmare. TVA-ul se corectează la cursul facturii inițiale."
+msgstr "Tell the accountant before you confirm. VAT is corrected at the rate of the original bill."
+
+msgid "Contul **408** are sold pentru recepția returnată."
+msgstr "Account **408** has a balance for the returned receipt."
+
+msgid "După factură și înainte de nota de credit, soldul este normal. Dacă rămâne sold și după nota de credit, anunțați contabilul."
+msgstr "After the bill and before the credit note, the balance is normal. If a balance remains after the credit note too, tell the accountant."
+
+msgid "**Proces:** AC002"
+msgstr "**Process:** AC002"
+

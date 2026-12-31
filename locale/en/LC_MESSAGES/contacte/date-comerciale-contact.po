@@ -1,0 +1,193 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Datele comerciale și de facturare ale contactului"
+msgstr "Commercial and invoicing data of a contact"
+
+msgid "Odoo propune valorile din fișa contactului pe documentele noi pentru acel contact. Completați-le o dată, ca să nu le selectați pe fiecare document."
+msgstr "Odoo proposes the values from the contact form on new documents for that contact. Fill them in once, so that you do not select them on each document."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Vedeți câmpurile doar pentru aplicațiile instalate și pentru drepturile dumneavoastră."
+msgstr "You see the fields only for the installed apps and for your access rights."
+
+msgid "Completați datele de facturare pe firmă, nu pe persoana de contact."
+msgstr "Fill in the invoicing data on the company, not on the contact person."
+
+msgid "1. Vânzări și achiziții"
+msgstr "1\\. Sales and purchases"
+
+msgid "În fișa contactului, deschideți pagina **Vânzări & Achiziții**."
+msgstr "On the contact form, open the **Sales & Purchase** tab."
+
+msgid "![Pagina Vânzări & Achiziții, cu grupele Vânzări, Achiziții, Informație fiscală și Diverse](images/con4_vanzari.png)"
+msgstr "![The Sales & Purchase tab, with the Sales, Purchase, Fiscal Information, and Misc groups](images/con4_vanzari.png)"
+
+msgid "Pagina Vânzări & Achiziții, cu grupele Vânzări, Achiziții, Informație fiscală și Diverse"
+msgstr "The Sales & Purchase tab, with the Sales, Purchase, Fiscal Information, and Misc groups"
+
+msgid "Câmp"
+msgstr "Field"
+
+msgid "La ce folosește"
+msgstr "What it is for"
+
+msgid "**Agent de vânzări**"
+msgstr "**Salesperson**"
+
+msgid "Utilizatorul care se ocupă de client."
+msgstr "The user in charge of the customer."
+
+msgid "**Termene plată**"
+msgstr "**Payment Terms**"
+
+msgid "Termenul propus pe documente, separat la vânzări și la achiziții."
+msgstr "The term proposed on documents, separately for sales and purchases."
+
+msgid "**Metoda de plată**"
+msgstr "**Payment Method**"
+
+msgid "Metoda de plată preferată."
+msgstr "The preferred payment method."
+
+msgid "**Listă de prețuri**"
+msgstr "**Pricelist**"
+
+msgid "Lista de prețuri aplicată în comenzile de vânzare."
+msgstr "The pricelist applied in sales orders."
+
+msgid "**Metodă de livrare**"
+msgstr "**Delivery Method**"
+
+msgid "Metoda de livrare preferată de client."
+msgstr "The delivery method that the customer prefers."
+
+msgid "**Grupare RFQ**"
+msgstr "**Group RFQ**"
+
+msgid "Cum adună Odoo cererile de ofertă către furnizor."
+msgstr "How Odoo groups the requests for quotation to the vendor."
+
+msgid "**Cumpărător**"
+msgstr "**Buyer**"
+
+msgid "Utilizatorul care se ocupă de furnizor."
+msgstr "The user in charge of the vendor."
+
+msgid "**Memento de primire**"
+msgstr "**Receipt Reminder**"
+
+msgid "E-mailul de confirmare trimis furnizorului înaintea recepției."
+msgstr "The confirmation email sent to the vendor before the receipt."
+
+msgid "**Monedă furnizor**"
+msgstr "**Supplier Currency**"
+
+msgid "Moneda propusă în comenzile de achiziție."
+msgstr "The currency proposed in purchase orders."
+
+msgid "**Poziție fiscală**"
+msgstr "**Fiscal Position**"
+
+msgid "O completați doar dacă partenerul are alt regim decât cel implicit."
+msgstr "Fill it in only if the partner has a different regime from the default one."
+
+msgid "**Referință**"
+msgstr "**Reference**"
+
+msgid "Codul dumneavoastră intern pentru partener."
+msgstr "Your internal code for the partner."
+
+msgid "**Industrie**"
+msgstr "**Industry**"
+
+msgid "Domeniul de activitate."
+msgstr "The field of activity."
+
+msgid "La **Grupare RFQ** aveți patru opțiuni: **La comandă** (valoarea inițială), **Zilnic**, **Săptămânal** și **Întotdeauna**."
+msgstr "For **Group RFQ**, you have four options: **On Order** (the initial value), **Daily**, **Weekly**, and **Always**."
+
+msgid "Dacă lucrați cu mai multe companii, apare și câmpul **Companie**. Lăsat gol, contactul este vizibil în toate companiile."
+msgstr "If you work with several companies, the **Company** field also appears. If it is empty, the contact is visible in all companies."
+
+msgid "2. Contabilitate"
+msgstr "2\\. Accounting"
+
+msgid "Deschideți pagina **Contabilitate**."
+msgstr "Open the **Accounting** tab."
+
+msgid "Completați **Conturi bancare**, dacă plătiți sau încasați prin transfer."
+msgstr "Fill in **Bank Accounts** if you pay or receive money by bank transfer."
+
+msgid "![Pagina Contabilitate, cu conturile bancare, postarea automată și urmărirea facturilor](images/con5_contabilitate.png)"
+msgstr "![The Accounting tab, with the bank accounts, auto-posting, and invoice follow-up](images/con5_contabilitate.png)"
+
+msgid "Pagina Contabilitate, cu conturile bancare, postarea automată și urmărirea facturilor"
+msgstr "The Accounting tab, with the bank accounts, auto-posting, and invoice follow-up"
+
+msgid "La **Postează automat facturile** stabiliți ce face Odoo cu facturile de la acest furnizor:"
+msgstr "In **Auto-post bills**, set what Odoo does with the bills from this vendor:"
+
+msgid "**Întotdeauna**: Odoo postează factura singur;"
+msgstr "**Always**: Odoo posts the bill itself;"
+
+msgid "**Întreabă după 3 validări fără modificări**: Odoo întreabă după trei facturi confirmate fără corecturi;"
+msgstr "**Ask after 3 validations without edits**: Odoo asks after three bills confirmed without corrections;"
+
+msgid "**Niciodată**: confirmați fiecare factură."
+msgstr "**Never**: you confirm each bill."
+
+msgid "Grupa **Urmăriri facturi** arată setările pentru mementouri: **Automat** sau **Manual**, data următoarei reamintiri și responsabilul."
+msgstr "The **Invoice Follow-ups** group shows the reminder settings: **Automatic** or **Manual**, the date of the next reminder, and the responsible user."
+
+msgid "3. Note"
+msgstr "3\\. Notes"
+
+msgid "În pagina **Note**, scrieți informații interne despre contact."
+msgstr "On the **Notes** tab, write internal information about the contact."
+
+msgid "Dacă avertismentele sunt activate în setări, pagina are și câmpuri de avertisment pentru documente."
+msgstr "If warnings are enabled in the settings, the tab also has warning fields for documents."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Pagina **Contabilitate** a unei persoane de contact are doar un buton spre firmă."
+msgstr "The **Accounting** tab of a contact person has only a button that goes to the company."
+
+msgid "Completați datele pe firmă."
+msgstr "Fill in the data on the company."
+
+msgid "Firma are puncte de lucru cu alte conturi."
+msgstr "The company has branches with other accounts."
+
+msgid "Adăugați contul pe firmă, nu pe adresă."
+msgstr "Add the account on the company, not on the address."
+
+msgid "Vedeți și articolul [Creare cont bancar în contact](creare-cont-bancar-in-contact.md)."
+msgstr "Also see the article [Create a bank account on a contact](creare-cont-bancar-in-contact.md)."
+
+msgid "**Proces:** CT001"
+msgstr "**Process:** CT001"
+
