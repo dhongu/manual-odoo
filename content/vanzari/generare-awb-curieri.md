@@ -152,7 +152,7 @@ Pe livrare, pagina **Istoric** arată stările primite de la curier. Apăsați *
 | Livrarea este **Amânată**. | Apăsați **Eliberează** pe comandă, apoi trimiteți la curier. |
 | Butonul **AWB** de pe comandă nu face nimic. | Lucrați din livrarea dorită: aplicați detaliile transportatorului și trimiteți la curier. |
 | Curierul dorit nu apare în listă. | Verificați adresa și greutatea. Metodele cu serviciu de sâmbătă apar numai vinerea. |
-| Metoda de livrare creează automat factura. | Odoo creează și confirmă factura la validarea livrării. Verificați înainte clientul, cantitățile, prețurile și taxele. O factură confirmată se corectează prin document de corecție. |
+| Metoda de livrare creează automat factura. | Odoo creează și confirmă factura la validarea livrării. Verificați înainte clientul, cantitățile, prețurile și taxele. O factură transmisă clientului sau în e-Factura se corectează prin factură de corecție. |
 | Vreți prețurile mai multor curieri. | În **Detalii transportator**, apăsați **Compară prețurile**, dacă butonul apare. |
 
 **Proces:** VZ008

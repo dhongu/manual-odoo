@@ -6,7 +6,7 @@ Apoi echipa recepționează coletul, verifică marfa și decide ce se întâmpl�
 
 Returul comercial și garanția **nu** sunt același lucru cu retragerea legală în 14 zile. Retragerea nu are aprobare și se gestionează separat.
 
-Termenul de retragere curge de la primirea coletului și se aplică la vânzările la distanță către consumatori. Nu tratați o retragere ca retur excepțional cu taxă.
+Termenul de retragere curge de la primirea coletului și se aplică la vânzările către consumatori la distanță și în afara spațiilor comerciale, cu excepțiile din lege. Termenul se prelungește dacă nu ați informat consumatorul. Nu tratați o retragere ca retur excepțional cu taxă.
 
 ## Înainte de a începe
 
@@ -34,7 +34,7 @@ Termenul de retragere curge de la primirea coletului și se aplică la vânzări
 - La termenele promise, valoarea 0 înseamnă că nu promiteți niciun termen.
 - Termenele de eligibilitate se numără de la data comenzii.
 
-Pentru consumatori, garanția legală este de 2 ani de la livrare (OUG 140/2021). Odoo numără de la data comenzii. Setați un termen mai lung, de exemplu 25 de luni, ca să acoperiți durata livrării.
+Pentru consumatori, garanția legală pentru produse noi este de regulă de 2 ani de la livrare (OUG 140/2021). Odoo numără de la data comenzii. Setați un termen mai lung, de exemplu 25 de luni, ca să acoperiți durata livrării.
 
 Dacă debifați accesul pentru toți, acordați dreptul **Utilizator** sau **Responsabil** la **Retururi și garanții** pe fișa fiecărui utilizator.
 
@@ -57,7 +57,9 @@ Taxa de pe o linie se poate modifica doar în intervalul motivului.
 
 ![Lista Motive de retur, cu cele trei categorii desfășurate](../images/rm_20_motive.png)
 
-**Atenție:** la garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite. Lăsați taxa 0 pe motivele de garanție.
+**Atenție:** la garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite, inclusiv transportul. Lăsați taxa 0 pe motivele de garanție și bifați **Transportul de retur îl plătim noi**.
+
+**Atenție:** motivul **M-am răzgândit** vine cu taxă minimă de 10%. Dacă un consumator cere returul în termenul legal, tratați cererea ca retragere, fără taxă.
 
 Opțional, completați **Retururi → Configurare → Etichete** și **Motive de închidere**, pentru raportare.
 

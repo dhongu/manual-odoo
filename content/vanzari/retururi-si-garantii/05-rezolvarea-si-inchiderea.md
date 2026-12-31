@@ -31,12 +31,12 @@ Totalul notei este egal cu **Total** de pe cerere. Dacă există taxă de manipu
 
 Nota minus factura de taxă dă suma din **De returnat clientului**. Linia de taxă apare și pe comanda inițială a clientului.
 
-**Atenție:** contabilul confirmă nota din **Contabilitate → Clienți → Note credit**. Abia atunci ea devine document contabil. Contabilul o transmite apoi în e-Factura, în cel mult 5 zile lucrătoare de la emitere.
+**Atenție:** contabilul confirmă nota din **Contabilitate → Clienți → Note credit**. Abia atunci ea devine document contabil. Dacă nota intră în RO e-Factura, contabilul o transmite în cel mult 5 zile lucrătoare de la emitere.
 
-La facturile în valută, nota păstrează cursul facturii inițiale. Dacă modificați data facturii în ciornă, contabilul verifică din nou cursul.
+Nota păstrează cota TVA a facturii inițiale. La facturile în valută, nota păstrează și cursul facturii inițiale. Dacă modificați data facturii în ciornă, contabilul verifică din nou cursul.
 
 - Un produs fără factură confirmată nu primește notă de credit. Ajustați comanda.
-- Dacă produsul s-a vândut cu bon fiscal, cereți contabilului factura de retur.
+- Dacă produsul s-a vândut cu bon fiscal, cereți contabilului documentele de retur. Nu se emite bon fiscal negativ.
 - Dacă produsele au fost facturate pe mai multe facturi, contabilul leagă nota de factura potrivită.
 - La **Banii rămân în contul clientului**, suma se compensează cu o factură neîncasată sau cu factura următoare. Alegeți această rezolvare doar cu acordul clientului. Altfel, returnați banii.
 
@@ -46,18 +46,18 @@ La facturile în valută, nota păstrează cursul facturii inițiale. Dacă modi
 
 ![Cererea verificată, cu butonul Comandă de înlocuire](../images/rm_27_inlocuire.png)
 
-- Folosiți prețul 0 doar pentru același produs sau pentru unul de aceeași valoare.
-- Dacă valoarea diferă, faceți notă de credit pentru produsul returnat și o comandă nouă, la prețul ei.
-- Produsul înlocuitor pleacă cu aviz de însoțire. Scrieți pe aviz că este o înlocuire în garanție și numărul cererii.
+- Folosiți prețul 0 doar pentru același produs, dat în schimb în garanție.
+- Pentru alt produs, chiar de aceeași valoare, faceți notă de credit și o comandă nouă, facturată.
+- Produsul înlocuitor pleacă cu aviz de însoțire, cu numărul cererii și cauza reală.
+- La garanție, scrieți pe aviz „înlocuire în garanție, fără factură”.
 - Stabiliți cu contabilul tratamentul TVA și celelalte documente.
-- Pentru alt produs în loc, completați coloana **Înlocuit cu** înainte de a apăsa butonul.
+- Coloana **Înlocuit cu** pune alt produs pe ofertă, tot cu preț 0. Folosiți-o numai cu acordul contabilului.
 - Verificați cantitatea și unitatea din ofertă. Odoo păstrează unitatea liniei returnate, de exemplu duzina. Dacă produsul nou are o unitate incompatibilă, Odoo pune unitatea lui, cu aceeași cantitate.
 - Dacă există taxă, apăsați **Factură taxă** înainte de **Rezolvat**.
 
-Când verificarea nu găsește defectul, returnați marfa clientului:
+Când verificarea nu găsește defectul, marfa rămâne a clientului. Țineți-o separat, nu o repuneți în stoc și restituiți-o cu aviz. Contabilul o urmărește în afara bilanțului.
 
-- Validați întâi transferul de retur.
-- Apăsați **Trimite înapoi la client** și confirmați. Transferul de ieșire folosește curierul cererii.
+Dacă marfa a intrat deja în stoc printr-un transfer de retur validat, apăsați **Trimite înapoi la client** și confirmați. Transferul de ieșire folosește curierul cererii.
 
 ![Cererea verificată, cu butonul Trimite înapoi la client](../images/rm_28_inapoi.png)
 
