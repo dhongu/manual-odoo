@@ -91,6 +91,36 @@ Contul 691 se închide pe 121 la închiderea P&L. Dacă închiderea lunii este d
 
 Pentru export și registru, vedeți [Declarația 101 și registrul de evidență fiscală](declaratia-101-si-registrul-de-evidenta-fiscala.md).
 
+## Impozitul minim pe cifra de afaceri
+
+Verificați regula dacă cifra de afaceri din anul precedent a depășit 50 de milioane de euro. Cifra de afaceri se calculează după Codul fiscal, nu se ia din bilanț. Unele firme sunt exceptate, de exemplu băncile și unele firme din energie, petrol și gaze.
+
+Pentru 2026, cota este 0,5% și se aplică la veniturile totale, după scăderile prevăzute de lege. Regula se aplică până la 31 decembrie 2026.
+
+Odoo nu calculează acest impozit. Faceți comparația la fiecare trimestru I–III și la sfârșitul anului, cu sume cumulate de la începutul anului. Dacă firma plătește impozitul anual, face plăți anticipate sau are alt an fiscal, verificați regula cu contabilul.
+
+- Calculați impozitul minim împreună cu contabilul.
+- Comparați-l cu **Impozit după credite** din calculul Odoo. Nu folosiți suma de plată a perioadei.
+- Dacă impozitul minim nu este mai mare, continuați cu pasul 5.
+
+Dacă impozitul minim este mai mare:
+
+- Verificați că aveți conturile 697 și 4417. Dacă lipsesc, creați 697 cu tipul **Cheltuieli** și 4417 cu tipul **Datorii Curente**.
+- Postați calculul, ca la pasul 5. Fără postare, exportul D101 nu apare.
+- Dacă Odoo a creat o notă, apăsați **Vezi nota contabilă**, apoi **Stornează nota contabilă**. Folosiți data notei inițiale.
+- Înregistrați manual nota 697 = 4417. Suma este impozitul minim cumulat, minus impozitul datorat pentru trimestrele anterioare.
+- Verificați că toate notele sunt postate, apoi închideți 697 pe 121.
+- Generați registrul din calculul postat.
+- Completați manual D101.
+
+**Atenție:** nu depuneți fișierul D101 generat de Odoo. El conține impozitul pe profit, nu impozitul minim.
+
+**Atenție:** după stornare, nu anulați calculul. Odoo ar anula nota inițială, iar stornarea ar rămâne. Dacă trebuie să recalculați, anulați întâi stornarea și nota 697 = 4417.
+
+La perioada următoare, treceți în **Impozit datorat pentru trimestrele anterioare (cumulat)** tot impozitul datorat, inclusiv impozitul minim.
+
+Contabilul stabilește scăderile din impozitul minim, tratamentul unei diferențe negative și mutarea sumelor din trimestrele anterioare între 691 și 697.
+
 ## Cazuri speciale
 
 | Situație | Ce faceți |
@@ -98,7 +128,7 @@ Pentru export și registru, vedeți [Declarația 101 și registrul de evidență
 | Impozit zero sau pierdere fiscală. | Calculul se postează fără notă. |
 | Calcul anual cu impozit de recuperat. | Odoo face o notă în roșu, cu suma negativă. |
 | Ați postat note după calcul. | Anulați calculul, readuceți-l în ciornă și calculați din nou. |
-| Impozit minim pe cifra de afaceri (peste 50 de milioane de euro în anul precedent; 0,5% pentru 2026). | Calculați-l cu contabilul; declarația se completează manual. |
+| Cifra de afaceri din anul precedent a depășit 50 de milioane de euro. | Vedeți [Impozitul minim pe cifra de afaceri](#impozitul-minim-pe-cifra-de-afaceri). |
 | Închideți exercițiul din checklist. | Postați nota de impozit, apoi închideți 691 pe 121, apoi validați luna decembrie. |
 
 **Proces:** CB042

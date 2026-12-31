@@ -1,0 +1,241 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "AC006 – Adăugare cost adițional"
+msgstr "AC006 – Add a landed cost"
+
+msgid "Transportul, asigurarea sau alte costuri de achiziție se adaugă la valoarea mărfii. Odoo repartizează suma pe produsele primite."
+msgstr "The transport, insurance or other purchase costs are added to the value of the goods. Odoo splits the amount over the products received."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Achiziția are un cost care ține direct de marfă."
+msgstr "The purchase has a cost directly related to the goods."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Costul este inclus în valoarea mărfii din stoc."
+msgstr "The cost is included in the value of the goods in stock."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare achiziție cu costuri suplimentare."
+msgstr "At each purchase with additional costs."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Recepția mărfii](../achizitii/adaugare-cost-aditional.md#2-primiți-produsele)**"
+msgstr "**[Goods receipt](../achizitii/adaugare-cost-aditional.md#2-primiți-produsele)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Primiți marfa din comandă și validați recepția."
+msgstr "Receive the goods from the order and validate the receipt."
+
+msgid "Rezultă: Recepție efectuată"
+msgstr "Result: Receipt done"
+
+msgid "**[Factura cu costul](../achizitii/adaugare-cost-aditional.md#3-adăugați-costul-pe-factură)**"
+msgstr "**[Bill with the cost](../achizitii/adaugare-cost-aditional.md#3-adăugați-costul-pe-factură)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Înregistrați costul pe factura mărfii sau pe factura transportatorului."
+msgstr "Record the cost on the bill for the goods or on the carrier's bill."
+
+msgid "Rezultă: Factură postată"
+msgstr "Result: Posted bill"
+
+msgid "**[Costul adițional](../achizitii/adaugare-cost-aditional.md#4-creați-costul-adițional)**"
+msgstr "**[Landed cost](../achizitii/adaugare-cost-aditional.md#4-creați-costul-adițional)**"
+
+msgid "Creați costul adițional din factură și verificați recepția."
+msgstr "Create the landed cost from the bill and check the receipt."
+
+msgid "Rezultă: Cost adițional în ciornă"
+msgstr "Result: Draft landed cost"
+
+msgid "**[Repartizarea](../achizitii/adaugare-cost-aditional.md#5-alegeți-metoda-și-calculați)**"
+msgstr "**[Splitting the cost](../achizitii/adaugare-cost-aditional.md#5-alegeți-metoda-și-calculați)**"
+
+msgid "Alegeți metoda de împărțire și calculați."
+msgstr "Select the split method and compute."
+
+msgid "Rezultă: Cost repartizat"
+msgstr "Result: Cost split"
+
+msgid "**[Validarea](../achizitii/adaugare-cost-aditional.md#6-verificați-repartizarea-și-validați)**"
+msgstr "**[Validation](../achizitii/adaugare-cost-aditional.md#6-verificați-repartizarea-și-validați)**"
+
+msgid "Verificați costul pe fiecare produs și validați."
+msgstr "Check the cost on each product and validate."
+
+msgid "Rezultă: Valoare de stoc mărită"
+msgstr "Result: Increased stock value"
+
+msgid "**[Verificarea notei contabile](../achizitii/adaugare-cost-aditional.md#7-verificați-nota-contabilă)**"
+msgstr "**[Checking the journal entry](../achizitii/adaugare-cost-aditional.md#7-verificați-nota-contabilă)**"
+
+msgid "Verificați mutarea costului în contul de stoc."
+msgstr "Check that the cost is moved to the stock account."
+
+msgid "Rezultă: Notă verificată"
+msgstr "Result: Checked entry"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Primește marfa și nu o vinde înainte de adăugarea costului."
+msgstr "Receives the goods and does not sell them before the cost is added."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Înregistrează factura, repartizează costul și verifică nota."
+msgstr "Records the bill, splits the cost and checks the entry."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Costurile au câte un produs de tip serviciu, marcat drept cost adițional. Vedeți [Configurare produs preț adițional](../inventar/configurare-produs-pret-aditional.md)."
+msgstr "Each cost has a service product, marked as a landed cost. See [Landed cost product configuration](../inventar/configurare-produs-pret-aditional.md)."
+
+msgid "Categoriile mărfii folosesc costul mediu ponderat sau FIFO."
+msgstr "The categories of the goods use average cost or FIFO."
+
+msgid "Firma a stabilit metoda de împărțire pentru fiecare tip de cost."
+msgstr "The company decided the split method for each type of cost."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Factura, valoarea mărfii"
+msgstr "Bill, value of the goods"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "401 Furnizori"
+msgstr "401 Vendors"
+
+msgid "Factura, transportul"
+msgstr "Bill, transport"
+
+msgid "624 Cheltuieli cu transportul de bunuri și personal"
+msgstr "624 Transport of goods and personnel expenses"
+
+msgid "Factura, TVA"
+msgstr "Bill, VAT"
+
+msgid "4426 TVA deductibilă"
+msgstr "4426 Input VAT"
+
+msgid "Validarea costului adițional"
+msgstr "Landed cost validation"
+
+msgid "Tabelul este pentru mărfuri și transport. Odoo trece costul prin 624. Înregistrarea contabilă directă este 371 = 401, iar contabilul decide dacă folosește contul intermediar. Partea aferentă mărfii deja vândute rămâne în Odoo pe 624, dar aparține costului vânzării (607). Contabilul face corecția."
+msgstr "The table is for goods for resale and transport. Odoo passes the cost through 624. The direct accounting entry is 371 = 401, and the accountant decides whether to use the intermediate account. The part related to goods already sold stays on 624 in Odoo, but belongs to the cost of sales (607). The accountant makes the correction."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Costul este repartizat pe recepția corectă."
+msgstr "The cost is split over the correct receipt."
+
+msgid "Suma repartizată este egală cu valoarea costului, fără TVA dedus."
+msgstr "The split amount is equal to the cost, without the deducted VAT."
+
+msgid "Costul unitar al produselor a crescut."
+msgstr "The unit cost of the products increased."
+
+msgid "Costul este validat înainte de vânzarea mărfii."
+msgstr "The cost is validated before the goods are sold."
+
+msgid "Același cost nu este adăugat de două ori."
+msgstr "The same cost is not added twice."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Transportatorul trimite factură separată."
+msgstr "The carrier sends a separate bill."
+
+msgid "[Adăugare cost adițional](../achizitii/adaugare-cost-aditional.md#factură-separată-numai-pentru-cost)"
+msgstr "[Add a landed cost](../achizitii/adaugare-cost-aditional.md#factură-separată-numai-pentru-cost)"
+
+msgid "Marfa are declarație vamală de import."
+msgstr "The goods have an import customs declaration."
+
+msgid "[CB027 – Declarația vamală de import (DVI) în Odoo](cb027.md)"
+msgstr "[CB027 – The import customs declaration (DVI) in Odoo](cb027.md)"
+
+msgid "Transportul nu ține de costul mărfii."
+msgstr "The transport is not related to the cost of the goods."
+
+msgid "[AC005 – Achiziție de servicii](ac005.md)"
+msgstr "[AC005 – Purchase of services](ac005.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "OMFP 1802/2014 – costul de achiziție al stocurilor include transportul, manipularea și taxele nerecuperabile."
+msgstr "OMFP 1802/2014 – the acquisition cost of stock includes transport, handling and non-recoverable taxes."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 297 și 299 – dreptul de deducere a TVA pentru costurile de achiziție."
+msgstr "Law 227/2015 (Fiscal Code), art. 297 and 299 – the right to deduct VAT for purchase costs."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Adăugare cost adițional](../achizitii/adaugare-cost-aditional.md)"
+msgstr "[Add a landed cost](../achizitii/adaugare-cost-aditional.md)"
+

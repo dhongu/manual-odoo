@@ -1,0 +1,196 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "ST003 – Definire reguli de comandare"
+msgstr "ST003 – Define reordering rules"
+
+msgid "Firma stabilește stocul minim și stocul maxim pentru produse. Când stocul prognozat scade sub minim, Odoo propune sau creează comanda."
+msgstr "The company sets the minimum and maximum stock for products. When the forecasted stock goes below the minimum, Odoo proposes or creates the order."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Stocul prognozat al unui produs scade sub minim."
+msgstr "The forecasted stock of a product goes below the minimum."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Cererea de ofertă sau comanda de producție este confirmată."
+msgstr "The request for quotation or the manufacturing order is confirmed."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "Zilnic sau după programul de aprovizionare al firmei."
+msgstr "Daily or according to the company's replenishment schedule."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Regula produsului](../inventar/definire-reguli-de-comandare.md#2-completați-regula)**"
+msgstr "**[Product rule](../inventar/definire-reguli-de-comandare.md#2-completați-regula)**"
+
+msgid "*Responsabil stoc*"
+msgstr "*Stock manager*"
+
+msgid "Completați locația, stocul minim și stocul maxim."
+msgstr "Fill in the location, the minimum stock and the maximum stock."
+
+msgid "Rezultă: Regulă de comandare"
+msgstr "Result: Reordering rule"
+
+msgid "**[Declanșarea](../inventar/definire-reguli-de-comandare.md#3-alegeți-declanșarea)**"
+msgstr "**[Trigger](../inventar/definire-reguli-de-comandare.md#3-alegeți-declanșarea)**"
+
+msgid "Alegeți dacă Odoo creează singur comanda sau numai o propune."
+msgstr "Choose whether Odoo creates the order by itself or only proposes it."
+
+msgid "Rezultă: Mod de declanșare"
+msgstr "Result: Trigger mode"
+
+msgid "**[Ruta și furnizorul](../inventar/definire-reguli-de-comandare.md#4-alegeți-ruta-și-furnizorul)**"
+msgstr "**[Route and vendor](../inventar/definire-reguli-de-comandare.md#4-alegeți-ruta-și-furnizorul)**"
+
+msgid "Alegeți dacă produsul se cumpără sau se fabrică."
+msgstr "Choose whether the product is purchased or manufactured."
+
+msgid "Rezultă: Rută stabilită"
+msgstr "Result: Route set"
+
+msgid "**[Verificarea propunerilor](../inventar/definire-reguli-de-comandare.md#5-comandați-din-ecranul-reaprovizionare)**"
+msgstr "**[Checking the proposals](../inventar/definire-reguli-de-comandare.md#5-comandați-din-ecranul-reaprovizionare)**"
+
+msgid "*Achizitor*"
+msgstr "*Buyer*"
+
+msgid "Verificați cantitatea propusă și comandați."
+msgstr "Check the proposed quantity and order."
+
+msgid "Rezultă: Comandă generată"
+msgstr "Result: Order generated"
+
+msgid "**[Confirmarea comenzii](../inventar/definire-reguli-de-comandare.md#6-verificați-cererea-de-ofertă)**"
+msgstr "**[Order confirmation](../inventar/definire-reguli-de-comandare.md#6-verificați-cererea-de-ofertă)**"
+
+msgid "Verificați produsele, cantitățile și prețurile, apoi confirmați."
+msgstr "Check the products, the quantities and the prices, then confirm."
+
+msgid "Rezultă: Comandă de achiziție"
+msgstr "Result: Purchase order"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Responsabil stoc"
+msgstr "Stock manager"
+
+msgid "Stabilește minimul, maximul și ruta fiecărui produs."
+msgstr "Sets the minimum, the maximum and the route of each product."
+
+msgid "Achizitor"
+msgstr "Buyer"
+
+msgid "Verifică propunerile și confirmă comanda la furnizor."
+msgstr "Checks the proposals and confirms the order to the vendor."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsele sunt urmărite în stoc. Vedeți [Gestionare produse](../inventar/gestionare-produse.md)."
+msgstr "The products are tracked in stock. See [Product management](../inventar/gestionare-produse.md)."
+
+msgid "Produsul cumpărat are un furnizor cu preț și termen de livrare."
+msgstr "The purchased product has a vendor with a price and a lead time."
+
+msgid "Produsul fabricat are o listă de materiale. Vedeți [Gestionare liste de materiale](../productie/gestionare-liste-de-materiale.md)."
+msgstr "The manufactured product has a bill of materials. See [Manage bills of materials](../productie/gestionare-liste-de-materiale.md)."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Fiecare produs important are minim și maxim."
+msgstr "Each important product has a minimum and a maximum."
+
+msgid "Minimul acoperă consumul până la sosirea mărfii."
+msgstr "The minimum covers the consumption until the goods arrive."
+
+msgid "Cantitatea propusă aduce stocul prognozat la maxim."
+msgstr "The proposed quantity brings the forecasted stock to the maximum."
+
+msgid "Odoo nu propune produse care sunt deja comandate."
+msgstr "Odoo does not propose products that are already ordered."
+
+msgid "Cererile de ofertă create automat sunt verificate și confirmate."
+msgstr "The automatically created requests for quotation are checked and confirmed."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Vreți reguli create automat sau explicația unei cantități."
+msgstr "You want automatically created rules or the explanation of a quantity."
+
+msgid "[Instrumente de reaprovizionare](../inventar/instrumente-de-reaprovizionare.md)"
+msgstr "[Replenishment tools](../inventar/instrumente-de-reaprovizionare.md)"
+
+msgid "Comanda este confirmată și urmează recepția."
+msgstr "The order is confirmed and the receipt follows."
+
+msgid "[AC001 – Achiziție integrală produse stocabile](ac001.md)"
+msgstr "[AC001 – Full purchase of storable products](ac001.md)"
+
+msgid "Produsul se fabrică."
+msgstr "The product is manufactured."
+
+msgid "[PD004 – Comenzi de producție](pd004.md)"
+msgstr "[PD004 – Manufacturing orders](pd004.md)"
+
+msgid "Produsul se aduce numai la comanda clientului."
+msgstr "The product is brought in only on the customer's order."
+
+msgid "[VZ020 – Vânzare de produse făcute la comandă (MTO)](vz020.md)"
+msgstr "[VZ020 – Selling made-to-order products (MTO)](vz020.md)"
+
+msgid "Vreți să comparați mai mulți furnizori."
+msgstr "You want to compare several vendors."
+
+msgid "[AC010 – Cerere de ofertă comparativă (oferte alternative)](ac010.md)"
+msgstr "[AC010 – Comparative request for quotation (alternative quotations)](ac010.md)"
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Definire reguli de comandare](../inventar/definire-reguli-de-comandare.md)"
+msgstr "[Define reordering rules](../inventar/definire-reguli-de-comandare.md)"
+

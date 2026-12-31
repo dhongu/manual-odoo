@@ -2,7 +2,9 @@
 
 Importați în Odoo nota contabilă lunară de salarii dintr-un fișier al aplicației de salarizare. Nu reintroduceți liniile manual.
 
-Odoo nu calculează salariile și nu generează declarația D112. Plata salariilor rămâne separată.
+Folosiți importul numai dacă salariile se calculează în alt program. Dacă le calculați în Odoo, nu importați nota. Odoo creează nota din fluturași, iar importul ar înregistra salariile de două ori. Vedeți [Calculul salariilor](../salarizare/calcul-salarii.md) și [Contabilizarea salariilor](../salarizare/contabilizare-salarii.md).
+
+Importul nu completează declarația D112. Plata salariilor rămâne separată.
 
 Ecranul apare numai dacă funcția de import este instalată.
 

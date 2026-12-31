@@ -1,0 +1,244 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "AC008 – Recepție produse cu terminalul mobil (scanare)"
+msgstr "AC008 – Receive products with the mobile terminal (scanning)"
+
+msgid "Gestionarul primește marfa cu un terminal mobil. Scanează codurile de bare, iar Odoo numără cantitățile."
+msgstr "The warehouse keeper receives the goods with a mobile terminal. They scan the barcodes and Odoo counts the quantities."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Marfa comandată ajunge în depozit."
+msgstr "The ordered goods arrive at the warehouse."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Recepția este validată cu cantitățile numărate, iar factura este înregistrată."
+msgstr "The receipt is validated with the counted quantities and the bill is recorded."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare recepție cu scanare."
+msgstr "At each receipt with scanning."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Comanda de achiziție](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md#1-creați-sau-găsiți-comanda-de-achiziție)**"
+msgstr "**[Purchase order](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md#1-creați-sau-găsiți-comanda-de-achiziție)**"
+
+msgid "*Achizitor*"
+msgstr "*Buyer*"
+
+msgid "Confirmați comanda. Odoo creează recepția."
+msgstr "Confirm the order. Odoo creates the receipt."
+
+msgid "Rezultă: Comandă de achiziție"
+msgstr "Result: Purchase order"
+
+msgid "**[Deschiderea recepției](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md#2-deschideți-recepția)**"
+msgstr "**[Opening the receipt](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md#2-deschideți-recepția)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Deschideți recepția pe terminal și porniți scanarea."
+msgstr "Open the receipt on the terminal and start scanning."
+
+msgid "Rezultă: Recepție deschisă"
+msgstr "Result: Open receipt"
+
+msgid "**[Scanarea](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md#4-scanați-produsele)**"
+msgstr "**[Scanning](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md#4-scanați-produsele)**"
+
+msgid "Scanați fiecare bucată primită."
+msgstr "Scan each piece received."
+
+msgid "Rezultă: Cantități numărate"
+msgstr "Result: Counted quantities"
+
+msgid "**[Validarea](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md#5-validați-recepția)**"
+msgstr "**[Validation](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md#5-validați-recepția)**"
+
+msgid "Comparați cantitățile cu documentul și validați."
+msgstr "Compare the quantities with the document and validate."
+
+msgid "Rezultă: Recepție efectuată"
+msgstr "Result: Receipt done"
+
+msgid "**[NIR-ul](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md#6-tipăriți-nir-ul-dacă-este-necesar)**"
+msgstr "**[Goods receipt note (NIR)](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md#6-tipăriți-nir-ul-dacă-este-necesar)**"
+
+msgid "Tipăriți NIR-ul, dacă este necesar."
+msgstr "Print the NIR, if necessary."
+
+msgid "Rezultă: NIR"
+msgstr "Result: NIR"
+
+msgid "**[Factura furnizorului](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md#7-creați-și-confirmați-factura)**"
+msgstr "**[Vendor bill](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md#7-creați-și-confirmați-factura)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Lucrați pe factura primită prin e-Factura. Creați factura din comandă numai dacă nu a sosit prin SPV."
+msgstr "Work on the bill received through e-Factura. Create the bill from the order only if it did not arrive through SPV."
+
+msgid "Rezultă: Factură postată"
+msgstr "Result: Posted bill"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Achizitor"
+msgstr "Buyer"
+
+msgid "Confirmă comanda la furnizor."
+msgstr "Confirms the order to the vendor."
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Scanează marfa și validează recepția."
+msgstr "Scans the goods and validates the receipt."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Înregistrează factura."
+msgstr "Records the bill."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Fiecare produs și fiecare variantă are cod de bare. Vedeți [Gestionare produse](../inventar/gestionare-produse.md)."
+msgstr "Each product and each variant has a barcode. See [Product management](../inventar/gestionare-produse.md)."
+
+msgid "Terminalul este conectat la Odoo și trimite Enter după fiecare cod."
+msgstr "The terminal is connected to Odoo and sends Enter after each code."
+
+msgid "Pentru loturi și numere de serie, tipul de operație este configurat de consultant."
+msgstr "For lots and serial numbers, the operation type is configured by the consultant."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Factura, valoarea fără TVA"
+msgstr "Bill, amount without VAT"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "401 Furnizori"
+msgstr "401 Vendors"
+
+msgid "Factura, TVA"
+msgstr "Bill, VAT"
+
+msgid "4426 TVA deductibilă"
+msgstr "4426 Input VAT"
+
+msgid "Conturile sunt pentru mărfuri. Nota apare la factură, nu la recepție. Dacă factura nu sosește până la sfârșitul lunii, contabilul înregistrează marfa pe 408."
+msgstr "The accounts are for goods for resale. The entry appears at the bill, not at the receipt. If the bill does not arrive by the end of the month, the accountant records the goods on 408."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Cantitatea validată este cea scanată, nu cea comandată."
+msgstr "The validated quantity is the scanned one, not the ordered one."
+
+msgid "Fiecare cod scanat găsește produsul corect."
+msgstr "Each scanned code finds the correct product."
+
+msgid "Lipsurile sunt trecute în restanță sau închise fără restanță."
+msgstr "The missing quantities are put on a backorder or closed without a backorder."
+
+msgid "Stocul a crescut cu cantitatea scanată."
+msgstr "The stock increased by the scanned quantity."
+
+msgid "Factura are cantitățile din recepție."
+msgstr "The bill has the quantities from the receipt."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Recepția se face fără terminal."
+msgstr "The receipt is done without a terminal."
+
+msgid "[AC001 – Achiziție integrală produse stocabile](ac001.md)"
+msgstr "[AC001 – Full purchase of storable products](ac001.md)"
+
+msgid "Marfa vine cu aviz, fără factură."
+msgstr "The goods come with a delivery note, without a bill."
+
+msgid "[AC003 – Achiziție produse stocabile cu recepție pe bază de aviz](ac003.md)"
+msgstr "[AC003 – Purchase of storable products with receipt on delivery notice](ac003.md)"
+
+msgid "Marfa se returnează furnizorului."
+msgstr "The goods are returned to the vendor."
+
+msgid "[AC002 – Retur de produse stocabile](ac002.md)"
+msgstr "[AC002 – Return of storable products](ac002.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "OMFP 2634/2015 – nota de recepție și constatare de diferențe (NIR)."
+msgstr "OMFP 2634/2015 – the goods receipt note (NIR)."
+
+msgid "OMFP 1802/2014 – înregistrarea stocurilor la cost de achiziție."
+msgstr "OMFP 1802/2014 – recording stock at acquisition cost."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 297 și 299 – dreptul de deducere a TVA."
+msgstr "Law 227/2015 (Fiscal Code), art. 297 and 299 – the right to deduct VAT."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Recepție produse cu terminal mobil (scanare)](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md)"
+msgstr "[Product receipt with a mobile terminal (scanning)](../achizitii/receptie-produse-cu-terminal-mobil-scanare.md)"
+

@@ -1,0 +1,289 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "VZ017 – Livrare directă (dropshipping)"
+msgstr "VZ017 – Dropshipping"
+
+msgid "Firma vinde marfă pe care furnizorul o trimite direct clientului. Marfa nu trece prin depozitul firmei."
+msgstr "The company sells goods that the vendor sends directly to the customer. The goods do not pass through the company's warehouse."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Clientul comandă un produs cu livrare directă."
+msgstr "The customer orders a product with dropshipping."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Marfa a ajuns la client, iar ambele facturi sunt înregistrate."
+msgstr "The goods reached the customer and both invoices are recorded."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare comandă cu livrare directă."
+msgstr "At each order with dropshipping."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Comanda clientului](../vanzari/livrare-directa-de-la-furnizor.md#1-creați-comanda-de-vânzare)**"
+msgstr "**[Customer order](../vanzari/livrare-directa-de-la-furnizor.md#1-creați-comanda-de-vânzare)**"
+
+msgid "*Vânzător*"
+msgstr "*Salesperson*"
+
+msgid "Alegeți adresa de livrare și confirmați comanda. Odoo creează cererea către furnizor."
+msgstr "Select the delivery address and confirm the order. Odoo creates the request to the vendor."
+
+msgid "Rezultă: Comandă de vânzare"
+msgstr "Result: Sales order"
+
+msgid "**[Verificarea prețului](../vanzari/livrare-directa-de-la-furnizor.md#2-verificați-cererea-de-ofertă-și-prețul)**"
+msgstr "**[Checking the price](../vanzari/livrare-directa-de-la-furnizor.md#2-verificați-cererea-de-ofertă-și-prețul)**"
+
+msgid "*Achizitor*"
+msgstr "*Buyer*"
+
+msgid "Verificați furnizorul, cantitatea, prețul și adresa."
+msgstr "Check the vendor, the quantity, the price and the address."
+
+msgid "Rezultă: Cerere verificată"
+msgstr "Result: Checked request"
+
+msgid "**[Comanda la furnizor](../vanzari/livrare-directa-de-la-furnizor.md#3-confirmați-achiziția)**"
+msgstr "**[Order to the vendor](../vanzari/livrare-directa-de-la-furnizor.md#3-confirmați-achiziția)**"
+
+msgid "Confirmați achiziția. Odoo creează livrarea directă."
+msgstr "Confirm the purchase. Odoo creates the dropship transfer."
+
+msgid "Rezultă: Comandă de achiziție"
+msgstr "Result: Purchase order"
+
+msgid "**[Livrarea la client](../vanzari/livrare-directa-de-la-furnizor.md#5-validați-livrarea)**"
+msgstr "**[Delivery to the customer](../vanzari/livrare-directa-de-la-furnizor.md#5-validați-livrarea)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Validați transferul după ce furnizorul confirmă livrarea."
+msgstr "Validate the transfer after the vendor confirms the delivery."
+
+msgid "Rezultă: Livrare directă efectuată"
+msgstr "Result: Dropship transfer done"
+
+msgid "**[Factura clientului](../vanzari/livrare-directa-de-la-furnizor.md#6-înregistrați-facturile)**"
+msgstr "**[Customer invoice](../vanzari/livrare-directa-de-la-furnizor.md#6-înregistrați-facturile)**"
+
+msgid "*Facturare*"
+msgstr "*Invoicing*"
+
+msgid "Creați, confirmați și transmiteți factura."
+msgstr "Create, confirm and send the invoice."
+
+msgid "Rezultă: Factură de client"
+msgstr "Result: Customer invoice"
+
+msgid "**[Factura furnizorului](../vanzari/livrare-directa-de-la-furnizor.md#6-înregistrați-facturile)**"
+msgstr "**[Vendor bill](../vanzari/livrare-directa-de-la-furnizor.md#6-înregistrați-facturile)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Înregistrați factura în luna livrării."
+msgstr "Record the bill in the month of the delivery."
+
+msgid "Rezultă: Factură de furnizor"
+msgstr "Result: Vendor bill"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Vânzător"
+msgstr "Salesperson"
+
+msgid "Confirmă comanda și adresa de livrare."
+msgstr "Confirms the order and the delivery address."
+
+msgid "Achizitor"
+msgstr "Buyer"
+
+msgid "Verifică prețul și confirmă comanda la furnizor."
+msgstr "Checks the price and confirms the order to the vendor."
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Validează transferul după confirmarea livrării."
+msgstr "Validates the transfer after the delivery is confirmed."
+
+msgid "Facturare"
+msgstr "Invoicing"
+
+msgid "Facturează clientul."
+msgstr "Invoices the customer."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Înregistrează factura furnizorului și verifică TVA."
+msgstr "Records the vendor bill and checks the VAT."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Livrarea directă este activată de administrator."
+msgstr "Dropshipping is enabled by the administrator."
+
+msgid "Produsul are ruta de livrare directă și un furnizor cu preț. Vedeți [Gestionare produse](../inventar/gestionare-produse.md)."
+msgstr "The product has the dropship route and a vendor with a price. See [Product management](../inventar/gestionare-produse.md)."
+
+msgid "Furnizorul știe că nu lasă prețul de achiziție la client."
+msgstr "The vendor knows not to leave the purchase price with the customer."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Factura furnizorului, valoarea fără TVA"
+msgstr "Vendor bill, amount without VAT"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "401 Furnizori"
+msgstr "401 Vendors"
+
+msgid "Factura furnizorului, TVA"
+msgstr "Vendor bill, VAT"
+
+msgid "4426 TVA deductibilă"
+msgstr "4426 Input VAT"
+
+msgid "Costul mărfii vândute"
+msgstr "Cost of the goods sold"
+
+msgid "607 Cheltuieli privind mărfurile"
+msgstr "607 Cost of goods sold"
+
+msgid "Factura clientului, valoarea fără TVA"
+msgstr "Customer invoice, amount without VAT"
+
+msgid "4111 Clienți"
+msgstr "4111 Customers"
+
+msgid "707 Venituri din vânzarea mărfurilor"
+msgstr "707 Revenue from the sale of goods"
+
+msgid "Factura clientului, TVA"
+msgstr "Customer invoice, VAT"
+
+msgid "4427 TVA colectată"
+msgstr "4427 Output VAT"
+
+msgid "Tabelul este pentru furnizor și client din România. Valoarea mărfii trece prin 371 și se descarcă pe 607, deși marfa nu intră în depozit. Verificați cu contabilul nota de cost. Dacă furnizorul sau clientul este din altă țară, întrebați contabilul despre TVA înainte de facturare."
+msgstr "The table is for a vendor and a customer from Romania. The value of the goods passes through 371 and is moved to 607, although the goods do not enter the warehouse. Check the cost entry with the accountant. If the vendor or the customer is from another country, ask the accountant about the VAT before invoicing."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Adresa de pe comanda de achiziție este adresa clientului."
+msgstr "The address on the purchase order is the customer's address."
+
+msgid "Furnizorul a confirmat livrarea înainte de validarea transferului."
+msgstr "The vendor confirmed the delivery before the transfer was validated."
+
+msgid "Cantitatea livrată pe vânzare este egală cu cantitatea primită pe achiziție."
+msgstr "The quantity delivered on the sale is equal to the quantity received on the purchase."
+
+msgid "Stocul din depozit nu s-a modificat."
+msgstr "The stock in the warehouse did not change."
+
+msgid "Ambele facturi sunt în luna livrării sau operațiunile sunt pe 408 și 418."
+msgstr "Both invoices are in the month of the delivery, or the operations are on 408 and 418."
+
+msgid "Prețul de vânzare acoperă prețul de achiziție."
+msgstr "The sales price covers the purchase price."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Marfa trebuie să treacă prin depozit."
+msgstr "The goods must pass through the warehouse."
+
+msgid "[VZ020 – Vânzare de produse făcute la comandă (MTO)](vz020.md)"
+msgstr "[VZ020 – Selling made-to-order products (MTO)](vz020.md)"
+
+msgid "Furnizorul facturează în altă monedă."
+msgstr "The vendor bills in another currency."
+
+msgid "[AC004 – Achiziție produse în altă monedă](ac004.md)"
+msgstr "[AC004 – Purchase of products in another currency](ac004.md)"
+
+msgid "Clientul returnează marfa."
+msgstr "The customer returns the goods."
+
+msgid "[Livrare directă de la furnizor la client](../vanzari/livrare-directa-de-la-furnizor.md#cazuri-speciale)"
+msgstr "[Dropshipping from the vendor to the customer](../vanzari/livrare-directa-de-la-furnizor.md#cazuri-speciale)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 275 – locul livrării de bunuri."
+msgstr "Law 227/2015 (Fiscal Code), art. 275 – the place of supply of goods."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 281, 282 și 319 – exigibilitatea TVA și termenul de facturare."
+msgstr "Law 227/2015 (Fiscal Code), art. 281, 282 and 319 – the chargeability of VAT and the invoicing deadline."
+
+msgid "OUG 41/2022 – declararea transporturilor în sistemul RO e-Transport, dacă marfa sau transportul intră sub obligație."
+msgstr "OUG 41/2022 (emergency ordinance) – declaring transports in the RO e-Transport system, if the goods or the transport are subject to the obligation."
+
+msgid "OMFP 1802/2014 – înregistrarea mărfurilor și a costului lor."
+msgstr "OMFP 1802/2014 – recording the goods and their cost."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Livrare directă de la furnizor la client](../vanzari/livrare-directa-de-la-furnizor.md)"
+msgstr "[Dropshipping from the vendor to the customer](../vanzari/livrare-directa-de-la-furnizor.md)"
+
