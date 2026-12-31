@@ -4,9 +4,9 @@
 
 **Atenție:** îmbinarea este definitivă. Odoo șterge fișele absorbite. Verificați că este aceeași persoană sau aceeași firmă.
 
-Îmbinarea mută și facturile din lunile închise. Declarațiile și e-Facturile deja trimise nu se modifică.
+Îmbinarea mută și facturile din lunile închise. Declarațiile și e-Facturile deja trimise nu se modifică. O declarație refăcută ulterior folosește datele fișei păstrate.
 
-Dacă fișele au coduri fiscale sau adrese diferite, sau documente deja declarate, întrebați întâi contabilul. Atenție și la același cod scris cu și fără **RO**.
+Același cod fiscal, scris cu și fără **RO**, înseamnă aceeași firmă. Dacă adresele diferă sau există documente deja declarate, întrebați întâi contabilul.
 
 ## Înainte de a începe
 

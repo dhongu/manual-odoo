@@ -31,13 +31,15 @@ Dacă CNP-ul este greșit, Odoo nu salvează contactul și afișează **CNP inva
 
 Dacă baza are modulul de e-Factura pentru persoane fizice, formularul are sus și câmpul **CNP (Persoană Fizică RO)**. Factura electronică preia CNP-ul din acest câmp, nu din pagina **Date personale**.
 
-Cele două câmpuri nu se copiază unul în altul. Pentru e-Factura, completați câmpul de sus. Dacă nu știți ce CNP trebuie pe factură, întrebați contabilul.
+Cele două câmpuri nu se copiază unul în altul. Pentru e-Factura, completați câmpul de sus, nu pagina **Date personale**.
+
+CNP-ul este o dată personală. Cereți-l numai dacă clientul îl vrea pe factură sau contabilul confirmă că este necesar. Nu inventați un CNP.
 
 ## Partenerul generic
 
 Partenerul generic este un singur contact pentru clienții neidentificați, de exemplu la vânzările din magazin. O factură de client nu se poate confirma cu el drept client sau drept adresă de livrare.
 
-Partenerul generic nu înlocuiește bonul fiscal. Dacă un client cere factură, folosiți datele lui reale.
+Partenerul generic nu înlocuiește bonul fiscal. Dacă un client cere factură, folosiți datele lui reale. Pentru o vânzare fără bon fiscal, de exemplu plătită prin transfer bancar, emiteți factură cu datele reale ale clientului.
 
 ### Înainte de a începe
 

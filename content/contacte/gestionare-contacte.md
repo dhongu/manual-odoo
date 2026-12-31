@@ -25,7 +25,7 @@ Pentru o persoană angajată a unei firme, selectați firma în câmpul **Compan
 - În **NRC**, introduceți numărul de la registrul comerțului.
 - Completați strada, **Localitate**, **Județ**, **Cod poștal** și **Țară**.
 
-Pentru e-Factura, adresa are nevoie de stradă, localitate, județ și țară. La București, localitatea este sectorul, de exemplu **Sector 3**.
+Pentru e-Factura, adresa are nevoie de stradă, localitate, județ și țară. La București, alegeți județul București și scrieți la **Localitate** sectorul, în forma **Sector 3**.
 
 ![Fișa unei firme cu codul fiscal, numărul de registru, adresa și două contacte asociate](images/con2_firma.png)
 
