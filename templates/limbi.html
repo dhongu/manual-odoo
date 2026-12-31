@@ -1,0 +1,9 @@
+<div class="tb-versiuni tb-limbi">
+  {%- for limba in limbi %}
+  {%- if limba.activa %}
+  <span class="tb-versiune-activa" aria-current="true" lang="{{ limba.cod }}">{{ limba.nume }}</span>
+  {%- else %}
+  <a href="{{ limba.url }}" hreflang="{{ limba.cod }}" lang="{{ limba.cod }}">{{ limba.nume }}</a>
+  {%- endif %}
+  {%- endfor %}
+</div>
