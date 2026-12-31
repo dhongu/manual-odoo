@@ -51,7 +51,9 @@ contabilitate/confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri
 :maxdepth: 1
 :caption: TVA și declarații
 
+contabilitate/jurnale-de-tva-vanzari-si-cumparari
 contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere
+contabilitate/declaratia-394-d394-generare-verificare-si-depunere
 contabilitate/d390-declaratie-recapitulativa-ue
 contabilitate/generare-raport-intrastat
 contabilitate/declaratia-vamala-de-import-dvi-in-odoo
