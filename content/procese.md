@@ -10,25 +10,10 @@ Codul este cel din lista de procese a proiectului dumneavoastră. Dacă numele p
 :maxdepth: 1
 :hidden:
 
-procese/ac001
-procese/ac002
-procese/ac003
-procese/ac004
-procese/ac005
-procese/ac006
-procese/ac008
-procese/ac010
-procese/cb044
-procese/pd004
-procese/vz001
-procese/vz002
-procese/vz003
-procese/vz004
-procese/vz005
-procese/vz007
-procese/vz008
-procese/vz017
-procese/vz020
+procese/achizitii
+procese/contabilitate
+procese/productie
+procese/vanzari
 ```
 
 ## Abonamente
