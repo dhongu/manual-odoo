@@ -17,14 +17,11 @@ productie
 contabilitate
 casierie
 resurse-umane
-prezente
 punct-de-vanzare
 website
-salarizare
 cheltuieli
 abonamente
 proiecte
-fise-de-pontaj
 planificare
 helpdesk
 munca-de-teren
