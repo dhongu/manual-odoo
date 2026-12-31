@@ -354,7 +354,9 @@
 <li class="toctree-l2"><a class="reference internal" href="fisa-partenerului-in-valuta.html">Fișa partenerului în valută</a></li>
 <li class="toctree-l2"><a class="reference internal" href="confirmarea-soldurilor-cu-partenerii-extras-de-cont.html">Confirmarea soldurilor cu partenerii (Extras de cont)</a></li>
 <li class="toctree-l2"><a class="reference internal" href="confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.html">Confirmări de sold: trimitere și răspunsuri</a></li>
+<li class="toctree-l2"><a class="reference internal" href="jurnale-de-tva-vanzari-si-cumparari.html">Jurnale de TVA – vânzări și cumpărări</a></li>
 <li class="toctree-l2"><a class="reference internal" href="decontul-de-tva-d300-generare-verificare-si-depunere.html">Decontul de TVA (D300) – generare, verificare și depunere</a></li>
+<li class="toctree-l2"><a class="reference internal" href="declaratia-394-d394-generare-verificare-si-depunere.html">Declarația 394 (D394) – generare, verificare și depunere</a></li>
 <li class="toctree-l2"><a class="reference internal" href="d390-declaratie-recapitulativa-ue.html">D390 — Declarație recapitulativă UE</a></li>
 <li class="toctree-l2 current current-page"><a class="current reference internal" href="#">Generare raport Intrastat</a></li>
 <li class="toctree-l2"><a class="reference internal" href="declaratia-vamala-de-import-dvi-in-odoo.html">Declarația vamală de import (DVI) în Odoo</a></li>
@@ -553,10 +555,11 @@
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Firma are completat codul de TVA. Fără el, butonul <strong>XML</strong> dă eroare.</p></li>
+<li><p>Firma are completat codul de TVA. Fără el, Odoo refuză exportul.</p></li>
 <li><p>Utilizatorul care exportă are un număr de telefon pe contactul său.</p></li>
 <li><p>Partenerii intracomunitari au țara și codul de TVA completate.</p></li>
 <li><p>În <strong>Contabilitate → Configurare → Setări</strong> sunt completate codul implicit de tranzacție și modul de transport.</p></li>
+<li><p>Știți dacă firma depune declarația standard sau pe cea extinsă. În 2026, declarația extinsă se cere de la 20.000.000 lei pe an la expedieri și de la 10.000.000 lei pe an la sosiri. Contează valoarea din 2025 sau din 2026. Pentru 2027, verificați pragul pe intrastat.ro.</p></li>
 </ul>
 </section>
 <section id="pregatiti-produsele">
@@ -576,36 +579,86 @@
 <li><p>Completați <strong>Incoterm</strong>, înainte de confirmare.</p></li>
 </ul>
 <p><img alt="Câmpul Incoterm pe factură" src="../_images/ist_02_factura.png" /></p>
+<p>Dacă factura nu are Incoterm, exportul folosește <strong>Incoterm implicit</strong> din setări, dacă este completat.</p>
+</section>
+<section id="declaratia-extinsa-completati-costul-de-transport">
+<span id="3-declarația-extinsă-completați-costul-de-transport"></span><h2>3. Declarația extinsă: completați costul de transport<a class="headerlink" href="#declaratia-extinsa-completati-costul-de-transport" title="Link to this heading">¶</a></h2>
+<p>Dacă firma depune declarația standard, treceți la pasul 4.</p>
+<p>Declarația extinsă cuprinde și valoarea statistică, adică valoarea bunurilor la frontiera României. Setarea se face o singură dată:</p>
+<ul class="simple">
+<li><p>Deschideți <strong>Setări → Contabilitate → Intrastat — Praguri INS România</strong>.</p></li>
+<li><p>Bifați <strong>Declarație extinsă la expedieri</strong> ①, <strong>Declarație extinsă la sosiri</strong> ② sau pe ambele, după caz.</p></li>
+</ul>
+<p><img alt="Bifele declarației extinse din setări" src="../_images/ist_08_setari.png" /></p>
+<p>Apoi, pe fiecare factură din fluxul bifat:</p>
+<ul class="simple">
+<li><p>În <strong>Alte informații</strong>, verificați <strong>Incoterm</strong> ①.</p></li>
+<li><p>Completați <strong>Transport și asigurare Intrastat</strong> ② cu o sumă pozitivă, în lei. O puteți completa și după confirmare.</p></li>
+</ul>
+<p><img alt="Costul de transport pe o factură cu termenul DAP" src="../_images/ist_07_cost.png" /></p>
+<p>Incoterm arată ce cost scrieți și ce face Odoo cu el:</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Incoterm</p></th>
+<th class="head"><p>Expedieri</p></th>
+<th class="head"><p>Sosiri</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>EXW, FCA, FAS</p></td>
+<td><p>adaugă costul până la frontiera României</p></td>
+<td><p>adaugă costul până la frontiera României</p></td>
+</tr>
+<tr class="row-odd"><td><p>FOB</p></td>
+<td><p>nu cere cost</p></td>
+<td><p>adaugă costul până la frontiera României</p></td>
+</tr>
+<tr class="row-even"><td><p>CFR, CIF</p></td>
+<td><p>scade costul de după frontiera României</p></td>
+<td><p>nu cere cost</p></td>
+</tr>
+<tr class="row-odd"><td><p>CPT, CIP, DPU, DAP, DDP</p></td>
+<td><p>scade costul de după frontiera României</p></td>
+<td><p>scade costul de pe teritoriul României</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>De exemplu, la o expediere DAP de 4.000 lei, cu un cost de 100 lei, valoarea statistică este 3.900 lei. Odoo împarte costul pe liniile facturii, proporțional cu valoarea lor. Dacă factura are bunuri cu coduri NC8 diferite, verificați împărțirea cu contabilul.</p>
+<p><strong>Atenție:</strong> exemplul presupune că transportul este inclus în prețul bunurilor. Dacă transportul este pe o linie separată, Odoo nu îl adaugă la valoarea bunurilor, dar INS îl cere în valoarea facturată. Corectați valorile în aplicația INS, împreună cu contabilul. Regula este valabilă și la declarația standard.</p>
 </section>
 <section id="deschideti-raportul">
-<span id="3-deschideți-raportul"></span><h2>3. Deschideți raportul<a class="headerlink" href="#deschideti-raportul" title="Link to this heading">¶</a></h2>
+<span id="4-deschideți-raportul"></span><h2>4. Deschideți raportul<a class="headerlink" href="#deschideti-raportul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Mergeți la <strong>Contabilitate → Raportare → Taxe și fiscalitate → Intrastat</strong>.</p></li>
 <li><p>Alegeți luna raportată.</p></li>
-<li><p>Verificați modul: standard, sau <strong>Mod extins</strong> de la 10.000.000 lei pe an la sosiri ori 20.000.000 lei la expedieri.</p></li>
 <li><p>La <strong>Raport</strong> rămâne <strong>Intrastat (Bunuri)</strong>.</p></li>
 </ul>
-<p><img alt="Luna, modul și tipul raportului" src="../_images/ist_03_raport.png" /></p>
+<p><img alt="Luna, filtrul de direcție și tipul raportului" src="../_images/ist_03_raport.png" /></p>
+<p>INS cere luna în care bunurile au trecut frontiera, iar Odoo alege facturile după data contabilă. Verificați facturile de la începutul și de la sfârșitul lunii. Dacă luna diferă, corectați declarația în aplicația INS.</p>
+<p>Opțiunea <strong>Mod extins</strong> schimbă numai coloanele afișate. Ea nu activează declarația extinsă.</p>
 <p>Liniile fără produs nu pot fi raportate. Odoo vă avertizează deasupra tabelului.</p>
 </section>
 <section id="verificati-pragul">
-<span id="4-verificați-pragul"></span><h2>4. Verificați pragul<a class="headerlink" href="#verificati-pragul" title="Link to this heading">¶</a></h2>
+<span id="5-verificați-pragul"></span><h2>5. Verificați pragul<a class="headerlink" href="#verificati-pragul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Apăsați rotița de lângă titlu și alegeți <strong>Intrastat Threshold</strong>.</p></li>
 </ul>
 <p>Fereastra arată, pe expedieri și pe sosiri, volumul anului, pragul, procentul și starea.</p>
 <p><img alt="Fereastra cu pragurile anuale" src="../_images/ist_04_prag.png" /></p>
-<p>Pentru 2026, pragul INS este de 1.000.000 lei la expedieri și 1.000.000 lei la sosiri. Odoo propune 900.000 lei la sosiri: corectați valoarea în setări.</p>
-<p>Dacă un flux depășește pragul, îl declarați din acea lună până la sfârșitul anului următor. Volumul nu include produsele fără cod NC8, deci completați întâi codurile.</p>
-<p>Pentru 2027, verificați pragurile și versiunea nomenclatorului NC8 pe intrastat.ro și actualizați setările în ianuarie.</p>
+<p>Pragul INS este același la expedieri și la sosiri: 1.000.000 lei pentru 2026 și 2.000.000 lei pentru 2027. Odoo îl aplică pe cel al anului verificat, dacă pragurile din setări sunt <strong>0</strong>. Completați o valoare numai dacă vreți alt prag.</p>
+<p>Dacă un flux depășește pragul, îl declarați din acea lună până la sfârșitul anului următor. La prima depășire, completați întâi chestionarul pentru furnizorii de date de pe intrastat.ro și trimiteți-l la INS. Volumul nu include produsele fără cod NC8, deci completați întâi codurile.</p>
+<p>Dacă un flux a depășit 1.000.000 lei în 2026, îl declarați și în 2027, din ianuarie. Bifați <strong>Declarat Intrastat obligatoriu</strong> în setări. Bifa se aplică la ambele fluxuri și oprește avertizările de prag. Verificați lunar volumul fluxului pe care nu îl declarați.</p>
+<p>În fiecare ianuarie, verificați pe intrastat.ro pragurile și versiunea nomenclatorului NC8 și actualizați setările.</p>
 </section>
 <section id="verificati-erorile">
-<span id="5-verificați-erorile"></span><h2>5. Verificați erorile<a class="headerlink" href="#verificati-erorile" title="Link to this heading">¶</a></h2>
+<span id="6-verificați-erorile"></span><h2>6. Verificați erorile<a class="headerlink" href="#verificati-erorile" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>În filtrul modului și partenerilor, bifați o singură direcție, <strong>Expediere</strong> sau <strong>Sosire</strong>.</p></li>
 <li><p>Apăsați <strong>Verificare INS</strong>. Repetați pentru cealaltă direcție.</p></li>
 </ul>
-<p>Odoo listează liniile cu date lipsă, de exemplu codul NC8 sau termenii de livrare. Verificarea este locală și nu trimite nimic la INS.</p>
+<p>Odoo listează liniile cu date lipsă, de exemplu codul NC8 sau termenii de livrare. La declarația extinsă, listează și facturile fără cost de transport. Verificarea este locală și nu trimite nimic la INS.</p>
 <p><img alt="Lista erorilor, cu o linie fără cod NC8" src="../_images/ist_05_verificare.png" /></p>
 <ul class="simple">
 <li><p>Corectați datele și verificați din nou, până când lista este goală.</p></li>
@@ -613,21 +666,22 @@
 <p>Verificați și coloana <strong>Țara de origine</strong> din raport. Valoarea <strong>QV</strong> arată o linie creată înainte de completarea produsului. Cereți sprijinul consultantului.</p>
 </section>
 <section id="generati-fisierul-xml">
-<span id="6-generați-fișierul-xml"></span><h2>6. Generați fișierul XML<a class="headerlink" href="#generati-fisierul-xml" title="Link to this heading">¶</a></h2>
-<p><strong>Atenție:</strong> alegeți o singură direcție <strong>înainte</strong> de export. Fără alegere, sosirile ajung în declarația de expedieri.</p>
+<span id="7-generați-fișierul-xml"></span><h2>7. Generați fișierul XML<a class="headerlink" href="#generati-fisierul-xml" title="Link to this heading">¶</a></h2>
+<p>INS cere câte un fișier pentru fiecare direcție. Fără o direcție aleasă, Odoo refuză exportul.</p>
 <ul class="simple">
 <li><p>În filtrul modului și partenerilor, bifați <strong>Expediere</strong> sau <strong>Sosire</strong>.</p></li>
 <li><p>Apăsați <strong>XML</strong>. Fișierul se descarcă pe calculator.</p></li>
 </ul>
 <p><img alt="Direcția Expediere aleasă și butonul XML" src="../_images/ist_06_xml.png" /></p>
-<p>Exportul nu verifică datele lipsă. Faceți întâi pasul 5.</p>
+<p><strong>Atenție:</strong> exportul nu verifică toate datele lipsă. De exemplu, o linie fără cod NC8 ajunge în fișier. Faceți întâi pasul 6.</p>
 </section>
 <section id="depuneti-declaratia">
-<span id="7-depuneți-declarația"></span><h2>7. Depuneți declarația<a class="headerlink" href="#depuneti-declaratia" title="Link to this heading">¶</a></h2>
+<span id="8-depuneți-declarația"></span><h2>8. Depuneți declarația<a class="headerlink" href="#depuneti-declaratia" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Repetați exportul pentru cealaltă direcție, dacă o declarați.</p></li>
 <li><p>Încărcați fiecare fișier în aplicația INS, în termen.</p></li>
 </ul>
+<p>Pentru lipsă, întârziere sau date greșite, amenda este între 7.500 și 15.000 lei.</p>
 </section>
 <section id="cazuri-speciale">
 <h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
@@ -639,35 +693,59 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Ați bifat și <strong>Sosire</strong>, și <strong>Expediere</strong>.</p></td>
+<tr class="row-even"><td><p>Mesajul <strong>Alegeți întâi direcția</strong>.</p></td>
+<td><p>Bifați <strong>Sosire</strong> sau <strong>Expediere</strong>.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Ați bifat și <strong>Sosire</strong>, și <strong>Expediere</strong>.</p></td>
 <td><p>Exportul este refuzat. Lăsați o singură direcție.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Perioada are mai mult de o lună.</p></td>
+<tr class="row-even"><td><p>Perioada are mai mult de o lună.</p></td>
 <td><p>Alegeți o singură lună.</p></td>
 </tr>
-<tr class="row-even"><td><p>Apare <strong>Ups!</strong> la <strong>XML</strong>.</p></td>
-<td><p>Completați codul de TVA al firmei.</p></td>
+<tr class="row-odd"><td><p>Mesajul că firma nu are cod de TVA.</p></td>
+<td><p>Completați codul în fișa companiei, apoi exportați din nou.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Client persoană fizică, fără cod de TVA.</p></td>
+<tr class="row-even"><td><p>Client persoană fizică, fără cod de TVA.</p></td>
 <td><p>La expedieri se exportă ca partener neidentificat (QV). La o firmă, cereți codul de TVA.</p></td>
 </tr>
-<tr class="row-even"><td><p>Declarați un flux, dar luna nu are mișcări.</p></td>
+<tr class="row-odd"><td><p>Declarați un flux, dar luna nu are mișcări.</p></td>
 <td><p>Depuneți o declarație nulă în aplicația INS, în același termen.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Ați găsit o greșeală după depunere.</p></td>
+<tr class="row-even"><td><p>Ați găsit o greșeală după depunere.</p></td>
 <td><p>Corectați și retransmiteți declarația ca revizuire.</p></td>
 </tr>
-<tr class="row-even"><td><p>Depuneți declarația extinsă.</p></td>
-<td><p>Corectați valoarea statistică în aplicația INS: Odoo pune valoarea facturii.</p></td>
+<tr class="row-odd"><td><p>Mesajul <strong>Declarația extinsă cere valoarea statistică</strong>.</p></td>
+<td><p>Completați costul sau Incoterm pe facturile din listă, apoi exportați din nou.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Aveți retururi sau reduceri de preț.</p></td>
-<td><p>Verificați liniile cu contabilul înainte de export.</p></td>
+<tr class="row-even"><td><p>Locul de livrare este foarte aproape de frontieră, la circa 50 km.</p></td>
+<td><p>Bifați <strong>Valoare statistică = valoarea facturii</strong> pe factură, în locul costului.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Nu știți costul exact de transport.</p></td>
+<td><p>Întrebați INS, la intrastat&#64;insse.ro, dacă acceptă o estimare.</p></td>
+</tr>
+<tr class="row-even"><td><p>Câmpul de cost nu apare pe factură.</p></td>
+<td><p>Verificați bifa din setări, <strong>Țara Intrastat</strong> și Incoterm. La unele termene, costul nu este necesar.</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Verificare INS</strong> avertizează că volumul anual atinge pragul declarației extinse.</p></td>
+<td><p>Verificați obligația cu contabilul, apoi bifați declarația extinsă. Avertizarea nu oprește exportul.</p></td>
+</tr>
+<tr class="row-even"><td><p>Retur fizic de bunuri.</p></td>
+<td><p>Se declară pe fluxul opus, numai dacă declarați acel flux. Un retur de la client este o sosire. Codul de tranzacție este din grupa 2.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Reducere globală acordată ulterior, fără retur.</p></td>
+<td><p>Nu se declară. Odoo pune factura storno pe fluxul opus: scoateți linia în aplicația INS.</p></td>
+</tr>
+<tr class="row-even"><td><p>Storno pentru o factură greșită.</p></td>
+<td><p>Nu este o mișcare nouă de bunuri. Stabiliți cu contabilul dacă revizuiți declarația inițială.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Bunuri fără factură, de exemplu pentru prelucrare (lohn) sau transferuri proprii.</p></td>
+<td><p>Odoo nu le include în declarație și nici în volumul pentru prag. Adăugați-le în aplicația INS, la valoarea totală a bunurilor.</p></td>
 </tr>
 <tr class="row-even"><td><p>Aplicația INS refuză versiunile de nomenclator.</p></td>
 <td><p>Aliniați versiunile din setări cu cele din aplicația INS.</p></td>
 </tr>
 <tr class="row-odd"><td><p>Vreți să comparați cu D390.</p></td>
-<td><p>Apăsați <strong>Reconciliere D390</strong>, dacă apare. Verificați diferențele înainte de depunere.</p></td>
+<td><p>Apăsați <strong>Reconciliere D390</strong>, dacă apare. Verificați diferențele înainte de depunere. Avansurile, retururile și facturile din altă lună pot da diferențe normale.</p></td>
 </tr>
 <tr class="row-even"><td><p>Aveți și servicii intracomunitare.</p></td>
 <td><p>Nu se declară în Intrastat. Apar în D390, după regulile de TVA.</p></td>
@@ -737,11 +815,12 @@
 <li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
 <li><a class="reference internal" href="#pregatiti-produsele">1. Pregătiți produsele</a></li>
 <li><a class="reference internal" href="#completati-termenii-de-livrare-pe-factura">2. Completați termenii de livrare pe factură</a></li>
-<li><a class="reference internal" href="#deschideti-raportul">3. Deschideți raportul</a></li>
-<li><a class="reference internal" href="#verificati-pragul">4. Verificați pragul</a></li>
-<li><a class="reference internal" href="#verificati-erorile">5. Verificați erorile</a></li>
-<li><a class="reference internal" href="#generati-fisierul-xml">6. Generați fișierul XML</a></li>
-<li><a class="reference internal" href="#depuneti-declaratia">7. Depuneți declarația</a></li>
+<li><a class="reference internal" href="#declaratia-extinsa-completati-costul-de-transport">3. Declarația extinsă: completați costul de transport</a></li>
+<li><a class="reference internal" href="#deschideti-raportul">4. Deschideți raportul</a></li>
+<li><a class="reference internal" href="#verificati-pragul">5. Verificați pragul</a></li>
+<li><a class="reference internal" href="#verificati-erorile">6. Verificați erorile</a></li>
+<li><a class="reference internal" href="#generati-fisierul-xml">7. Generați fișierul XML</a></li>
+<li><a class="reference internal" href="#depuneti-declaratia">8. Depuneți declarația</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
 </ul>
 </li>
