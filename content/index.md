@@ -12,5 +12,6 @@ contacte
 contabilitate
 website
 marketing-e-mail
+marketing-social
 documente
 ```
