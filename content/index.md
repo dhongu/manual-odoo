@@ -8,7 +8,12 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „decont” 
 :maxdepth: 3
 
 vanzari
+productie
 contabilitate
 punct-de-vanzare
 abonamente
+planificare
+helpdesk
+munca-de-teren
+flota
 ```
