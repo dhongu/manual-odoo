@@ -9,12 +9,26 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „decont” 
 
 procese-esentiale
 contacte
+crm
+vanzari
+productie
 contabilitate
+resurse-umane
+prezente
+punct-de-vanzare
 website
+cheltuieli
+abonamente
+proiecte
+fise-de-pontaj
+planificare
+helpdesk
+munca-de-teren
 marketing-e-mail
 marketing-social
 sondaje
 documente
+flota
 mesagerie
 proces-afaceri
 ```
