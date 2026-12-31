@@ -20,14 +20,18 @@ Opțiunile documentului:
 
 - **Include produsele epuizate** adaugă și produsele fără stoc.
 - **Cantitate Fizică** pornește de la stocul disponibil sau de la zero.
-- **Blochează locațiile** oprește intrările și ieșirile din locații cât timp numărați.
-- **Numărare oarbă** ascunde stocul din Odoo persoanelor care numără și care nu sunt administratori.
+- **Blochează locațiile** oprește intrările și ieșirile din locații cât timp numărați. Blocarea cuprinde toate produsele și sublocațiile, chiar dacă ați completat **Produse**.
+- **Numărare oarbă** ascunde stocul din Odoo persoanelor care numără și care nu sunt administratori. Cantitățile pornesc de la zero.
+
+Alegeți **Blochează locațiile** și **Numărare oarbă** înainte de pornire. După aceea nu le mai puteți schimba.
 
 ![Document de inventariere în starea Ciornă, pentru Raft C, cu locațiile blocate](images/inv_09_document_nou.png)
 
 ## 2. Porniți inventarul
 
 **Atenție:** cu **Blochează locațiile**, nimeni nu poate valida livrări, recepții sau transferuri din aceste locații. Anunțați colegii înainte.
+
+Blocarea nu oprește vânzarea în magazin. Casierul încasează bonul și nu primește niciun mesaj, dar transferul de stoc al bonului rămâne nevalidat. Până îl validați, stocul din Odoo este mai mare decât cel de pe raft. De aceea, numărați după închiderea magazinului.
 
 - Apăsați **Pornire inventar**.
 
@@ -58,12 +62,16 @@ Liniile cu diferență apar cu roșu. Odoo selectează **E Ok** când modificaț
 
 ## 5. Tratați liniile nenumărate
 
-- Apăsați **Inventar nou pentru Not ok**, ca să mutați liniile fără **E Ok** într-un document nou.
+Faceți acest pas înainte de **Terminare numărare**. După aceea, butoanele nu mai apar.
+
+- Apăsați **Inventar nou pentru Not ok**, ca să mutați liniile fără **E Ok** într-un document nou. Dacă primul document blochează locațiile, le blochează și cel nou. Blocarea se ridică după ce le validați pe amândouă.
 - Apăsați **Elimină liniile Not ok**, dacă produsele nu se mai inventariază acum.
 
 ## 6. Terminați numărarea
 
 - La numărarea oarbă, apăsați **Terminare numărare**. Toate liniile au **E Ok**.
+
+Documentul trece în starea **Numărat** și liniile nu se mai pot modifica. Locațiile rămân blocate până la validare.
 
 Fără numărare oarbă, pasul este opțional. Un administrator de stoc poate redeschide numărarea cu **Reia numărarea**.
 
@@ -102,6 +110,8 @@ După validare, contabilul verifică tipurile și conturile, apoi apasă **Gener
 |---|---|
 | Ce înseamnă **Valoare** în lista de numărare? | Cantitatea faptică înmulțită cu **Preț** de pe linie. |
 | Apare mesajul **Locația … este blocată de inventarul …, care este în desfășurare.** | Așteptați validarea inventarului sau anulați-l. Apoi validați transferul din nou. |
+| Apare mesajul **Locația … este deja blocată de inventarul …** la pornire. | Validați sau anulați primul inventar. Altfel, porniți-l pe al doilea fără **Blochează locațiile**. |
+| Ați vândut în magazin cât timp locația era blocată. | După validarea inventarului, deschideți **Operații → Transferuri → Livrări** și validați transferurile bonurilor. |
 | Vreți să renunțați la inventar. | Apăsați **Anulează inventar**. Documentul revine în ciornă și liniile se pierd. |
 | Ați validat inventarul cu o cantitate greșită. | Un document validat nu se anulează. Faceți un inventar nou. |
 | Butonul **Validare inventar** nu apare. | La numărarea oarbă, apăsați întâi **Terminare numărare**. Verificați și rolul de administrator. |
