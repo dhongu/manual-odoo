@@ -22,4 +22,17 @@ punct-de-vanzare
 website
 salarizare
 cheltuieli
+abonamente
+proiecte
+fise-de-pontaj
+planificare
+helpdesk
+munca-de-teren
+marketing-e-mail
+marketing-social
+sondaje
+documente
+flota
+mesagerie
+proces-afaceri
 ```
