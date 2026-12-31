@@ -5,7 +5,7 @@ Manualele Terrabit pentru Odoo 19: pașii de lucru, setările și mesajele pe ca
 Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „decont” sau „jurnal”.
 
 ```{toctree}
-:maxdepth: 2
+:maxdepth: 3
 
 contabilitate
 ```
