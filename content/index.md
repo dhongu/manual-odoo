@@ -9,4 +9,5 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „decont” 
 
 vanzari
 contabilitate
+punct-de-vanzare
 ```
