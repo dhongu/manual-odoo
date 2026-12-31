@@ -15,5 +15,6 @@ marketing-e-mail
 marketing-social
 sondaje
 documente
+mesagerie
 proces-afaceri
 ```
