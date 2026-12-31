@@ -48,3 +48,5 @@ Cu **Regulă nouă** adăugați o condiție. La **Potrivire**, alegeți dacă se
 ![Salvarea unei căutări ca favorit](images/con_favorit_salvare.png)
 
 Căutarea salvată apare apoi în coloana **Favorite**.
+
+**Proces:** ES001

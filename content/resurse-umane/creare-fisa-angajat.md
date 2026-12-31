@@ -74,3 +74,5 @@ Continuați cu articolele:
 
 - [Creare fișă angajat: CV, competențe și certificări](creare-fisa-angajat-cv-certificari.md);
 - [Creare fișă angajat: date personale și salarizare](creare-fisa-angajat-date-personale-salarizare.md).
+
+**Proces:** RU002

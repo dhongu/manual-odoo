@@ -89,3 +89,5 @@ Notele se văd în **Facturare → Contabilitate → Tranzacții → Note contab
 | Ați lucrat operațiile la centrele de lucru. | Vedeți [Gestionare comenzi de lucru](gestionare-comenzi-de-lucru.md). |
 | Vreți să redeschideți o comandă efectuată cu **Setează în curs**. | Butonul afectează notele contabile. Cereți întâi acordul contabilului. |
 | Vreți să desfaceți produsul fabricat. | Vedeți [Gestionare comenzi de dezmembrare](gestionare-comenzi-de-dezmembrare.md). |
+
+**Proces:** PD004

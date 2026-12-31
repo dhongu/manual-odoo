@@ -128,3 +128,5 @@ Puteți factura un serviciu și fără comandă.
 | Factura normală nu se poate crea după confirmare. | Serviciul se facturează pe **Cantități livrate**. Completați coloana **Livrat**. |
 | Factura propune taxa pentru bunuri. | Corectați **Taxe pe vânzări** în fișa serviciului și verificați comenzile deschise. |
 | Vreți facturare pe orele pontate. | Aveți nevoie de aplicațiile **Proiect** și **Foi de pontaj**. În fișa serviciului, selectați **Bazat pe fișe de pontaj**. Orele pontate completează singure coloana **Livrat**, apoi creați factura. |
+
+**Proces:** VZ003

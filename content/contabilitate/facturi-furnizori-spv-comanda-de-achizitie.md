@@ -84,3 +84,5 @@ Mesajul trece în starea **Efectuat**.
 | Factura conține doar o parte din cantitate. | Confirmați factura. Comanda rămâne de facturat pentru rest. |
 | Apare mesajul **Nu există un partener setat pe mesaj**. | Completați câmpul **Partener** și apăsați din nou **Creează Comanda**. |
 | Apare un mesaj că comanda este **deja facturată complet**. | Verificați dacă factura din mesaj este un duplicat. |
+
+**Proces:** CB003

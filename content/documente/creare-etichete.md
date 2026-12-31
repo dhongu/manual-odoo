@@ -46,3 +46,5 @@ Odoo salvează eticheta imediat pe fișier.
 | Eticheta nu există încă. | Scrieți numele în câmp și alegeți **Creează**. |
 | Vreți să scoateți eticheta. | Apăsați **×** pe eticheta din panou. |
 | Vreți fișierele cu o anumită etichetă. | Scrieți numele etichetei în **Caută...**. |
+
+**Proces:** DC002

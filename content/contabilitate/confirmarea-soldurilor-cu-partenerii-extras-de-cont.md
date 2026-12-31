@@ -83,3 +83,5 @@ Campania trece în **Generat**. Fiecare linie are partenerul, adresa, soldul și
 | Un partener lipsește din campanie. | Verificați **La data**, **Tip cont** și documentele neconfirmate. |
 | Soldul diferă de cel așteptat. | Verificați data și plățile nereconciliate. |
 | Partenerul nu are adresă de e-mail. | Completați adresa pe fișă sau trimiteți PDF-ul pe altă cale. |
+
+**Proces:** CB030

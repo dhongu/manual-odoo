@@ -73,3 +73,5 @@ Odoo atașează procesul-verbal cu toate verificările. Tipăriți-l și semnaț
 | Un jurnal trebuie blocat separat. | Completați data de blocare pe jurnal. |
 | Butonul de validare lipsește. | Au rămas verificări **Anomalie** sau **De revizuit**. |
 | Trebuie corectată o lună închisă. | De regulă, corecția se înregistrează la data constatării, în luna deschisă. Pentru erori din anul precedent, folosiți de regulă contul 1174. Excepția de la blocare o decide contabilul-șef. |
+
+**Proces:** CB013

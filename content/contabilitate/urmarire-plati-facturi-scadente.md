@@ -132,3 +132,5 @@ Extrasul trimis nu înlocuiește confirmarea soldului. Pentru inventariere, cere
 | Vreți doar clienții cu facturi scadente | În lista de clienți, folosiți filtrul **Facturi scadente**. |
 | Vreți să trimiteți acum mementourile automate | Selectați clienții, apoi **Acțiuni → Procesează mementourile automate**. Trimiterea pornește imediat. |
 | Extrasul arată prea puține rânduri | Selectați o perioadă mai lungă. |
+
+**Proces:** CB009

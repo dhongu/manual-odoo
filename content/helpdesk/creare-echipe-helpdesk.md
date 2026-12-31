@@ -86,3 +86,5 @@ Opțiunea **Memento de închidere automată** trimite clientului un e-mail înai
 ![Opțiunile din secțiunea După Vânzare](images/hec_07_dupa_vanzare.png)
 
 Salvați echipa. O echipă nouă primește etapele **Nou(ă)**, **În desfășurare**, **Rezolvat** și **Anulat**. Pentru alte etape, urmați [Configurare etape helpdesk](configurare-etape-helpdesk.md).
+
+**Proces:** HP001

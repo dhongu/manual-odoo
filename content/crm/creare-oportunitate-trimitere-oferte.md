@@ -70,3 +70,5 @@ Dacă vânzarea se pierde, apăsați **Pierdut(ă)**. Vedeți [Gestionare oportu
 |---|---|
 | Nu vedeți butonul **Ofertă nouă**. | Verificați că aplicația **Vânzări** este instalată și că aveți drept de acces la vânzări. |
 | Comanda are o valoare mai mare decât venitul estimat. | La confirmare, Odoo actualizează venitul estimat al oportunității. |
+
+**Proces:** CR004

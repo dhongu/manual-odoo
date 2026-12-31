@@ -122,3 +122,5 @@ Odoo șterge notele din ciornă și stornează nota de amânare deja postată. A
 | Metoda **Manual și grupat**: tranzacția este deja într-o notă grupată. | Stornați întâi nota grupată din raport, apoi modificați tranzacția. Stornarea afectează toate documentele din grup. |
 | O încasare în avans din extras, pentru o operațiune cu TVA. | Emiteți factura de avans (419, cu TVA) cel târziu pe 15 ale lunii următoare. Modelul amână numai cheltuieli. |
 | Perioada depășește un an. | Cereți contabilului să verifice separarea pe 4712 sau 4722. |
+
+**Proces:** CB023

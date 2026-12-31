@@ -83,3 +83,5 @@ Pentru fiecare operație apar **Durata reală** și **Stare**.
 | Apare mesajul că trebuie să asociați utilizatorul unui angajat. | Legați contul utilizatorului de o fișă de angajat. |
 | Cardul operației este inactiv în atelier. | Apăsați numele operatorului din stânga. |
 | Aveți module de calitate sau de întreținere. | Opțiunile lor apar în meniul operației. Nu sunt descrise aici. |
+
+**Proces:** PD005

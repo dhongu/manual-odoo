@@ -93,3 +93,5 @@ După depunerea declarației, Odoo bifează singur rectificativa.
 | Servicii scutite de TVA cu parteneri din UE. | Nu se declară în D390. Verificați taxa cu contabilul. |
 | Firmă cu TVA trimestrială care face o achiziție intracomunitară de bunuri. | Perioada de TVA devine lunară. Depuneți declarația de mențiuni în cel mult 5 zile lucrătoare de la sfârșitul lunii. Stabiliți cu contabilul de când se aplică. |
 | Stocuri la dispoziția clientului. | Secțiunea apare numai cu funcția de consignație instalată. |
+
+**Proces:** CB031

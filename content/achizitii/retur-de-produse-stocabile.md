@@ -104,3 +104,5 @@ Soldul de plată al facturii scade cu valoarea notei.
 | Butonul **Retur** nu apare. | Validați întâi recepția. Pe un retur, Odoo afișează **Schimb** în locul butonului **Retur**. |
 | Factura inițială este deja plătită. | Nota rămâne ca sumă de recuperat. Cereți banii sau folosiți suma la o factură următoare. |
 | Contul **408** are sold pentru recepția returnată. | După factură și înainte de nota de credit, soldul este normal. Dacă rămâne sold și după nota de credit, anunțați contabilul. |
+
+**Proces:** AC002

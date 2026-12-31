@@ -115,3 +115,5 @@ Apoi trimiteți factura, ca în articolul [E-factura clienți](e-factura-clienti
 | Furnizorul nu există în Odoo. | Nu creați nimic acum. Odoo îl creează odată cu factura. |
 | **Găsește factură** nu găsește factura. | Verificați numărul de pe factura din Odoo. |
 | Firma verifică facturile primite înainte de înregistrare. | Folosiți butoanele **Acceptă** și **Respinge** pe mesajele de achiziție. |
+
+**Proces:** CB002

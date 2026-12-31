@@ -110,3 +110,5 @@ Dacă apar documente după închidere, iar luna nu este blocată sau raportată:
 | **Nu există solduri de închis pe conturile de venit/cheltuieli pentru perioada selectată.** | Verificați perioada și dacă documentele sunt postate. |
 | Un cont cu sold invers apare cu minus în nota de închidere. | Adăugați-l în lista conturilor speciale, resetați și validați din nou. |
 | Luna este deja blocată. | Ridicați blocarea cu drept de contabil șef, înainte de închidere. |
+
+**Procese:** CB013, CB041

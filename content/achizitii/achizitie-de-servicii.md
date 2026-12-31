@@ -69,3 +69,5 @@ Variantele de creare sunt descrise în articolul [Achiziție integrală produse 
 | Firma nu este plătitoare de TVA și cumpără servicii din altă țară. | Întrebați contabilul înainte de comandă. Poate fi nevoie de înregistrare specială de TVA și de plata taxei. |
 | Serviciul este prestat, dar factura nu a sosit până la sfârșitul lunii. | Anunțați contabilul. Coloana **Primit** nu generează notă contabilă. |
 | Factura acoperă mai multe luni. | Cereți contabilului să repartizeze cheltuiala pe luni. |
+
+**Proces:** AC005

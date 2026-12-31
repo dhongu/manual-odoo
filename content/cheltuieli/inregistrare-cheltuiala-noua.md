@@ -85,3 +85,5 @@ Dacă există o cheltuială cu aceeași chitanță sau cu aceleași date, Odoo a
 | „Nu puteți adăuga un atașament la o cheltuială” | Atașați documentul înainte de aprobare |
 
 După trimitere, urmează [Aprobarea și rambursarea cheltuielilor](aprobare-si-rambursare-cheltuieli.md).
+
+**Proces:** CH001

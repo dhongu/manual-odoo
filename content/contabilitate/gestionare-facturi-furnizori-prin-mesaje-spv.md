@@ -114,3 +114,5 @@ Dacă mesajul nu era legat, Odoo îl leagă singur la confirmare. Factura are î
 | Mesajul este în starea **Eroare**. | Citiți textul erorii de pe mesaj. Dacă fișierul nu este descărcat, apăsați din nou **Descarcă**. |
 | Firma cere verificarea facturilor primite. | Apăsați **Acceptă** înainte de **Creează factură**. |
 | Factura este pentru produse care intră în stoc. | Citiți [Facturi din SPV și comanda de achiziție](facturi-furnizori-spv-comanda-de-achizitie.md). |
+
+**Proces:** CB003

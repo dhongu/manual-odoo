@@ -62,3 +62,5 @@ Sarcina nouă pornește în prima etapă a proiectului, cu prioritatea cea mai m
 | Sarcina nouă nu apare | Verificați data de la **Până la**: după ea, Odoo nu mai creează sarcini. |
 
 Documentația Odoo: [Sarcini recurente](https://www.odoo.com/documentation/20.0/ro/applications/services/project/tasks/recurring_tasks.html).
+
+**Proces:** PT005

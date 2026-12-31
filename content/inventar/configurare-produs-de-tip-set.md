@@ -81,3 +81,5 @@ Lista arată toate listele de materiale, cu **Tip LdM** pe fiecare rând.
 | Stocul componentelor nu ajunge pentru toate seturile. | Puteți confirma comanda. Livrarea rezervă doar ce este în stoc. Reaprovizionați componentele. |
 | Setul arată un stoc, deși nu are stoc propriu. | Odoo calculează stocul setului din stocul componentelor. |
 | La salvarea listei apare un mesaj care începe cu „Nu puteți crea o listă de materiale de tip kit”. | Produsul are o regulă de reaprovizionare. Ștergeți regula sau alegeți alt produs. |
+
+**Proces:** ST014

@@ -40,3 +40,5 @@ După salvare, tichetul primește un număr. Dacă există o politică SLA potri
 ![Tichetul salvat cu politica SLA aplicată](images/tic_05_tichet_salvat.png)
 
 Pentru tratarea tichetului, urmați [Operare tichete recepționate](operare-tichete-receptionate.md).
+
+**Proces:** HP004

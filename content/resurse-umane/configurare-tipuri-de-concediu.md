@@ -82,3 +82,5 @@ Apoi salvați formularul.
 | Cine este responsabilul de Resurse Umane | Fișa angajatului, pagina **Setări**, câmpul **Responsabil HR**. |
 
 Vedeți și articolele [Cerere de concediu](cerere-de-concediu.md) și [Configurare plan de acumulare](configurare-plan-de-acumulare.md).
+
+**Proces:** RU003

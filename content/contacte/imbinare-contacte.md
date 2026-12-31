@@ -63,3 +63,5 @@ Pentru firme cu același CUI, pe volume mari, există **Loturi de comasare**, cu
 | **Nu puteți îmbina un contact cu unul dintre părinții săi.** | Scoateți din listă firma sau persoana ei de contact. |
 | **You cannot merge contacts linked to more than one user** | Contactele au mai mulți utilizatori. Lămuriți conturile de utilizator. |
 | **Din motive de siguranță, nu aveți posibilitatea să îmbinați mai mult de 3 contacte împreună.** | Îmbinați câte trei contacte. |
+
+**Proces:** CT003

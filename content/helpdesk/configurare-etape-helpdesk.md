@@ -59,3 +59,5 @@ Această cale nu cere modul dezvoltator.
 | Căutați o culoare pentru etapă | Etapele nu au câmp de culoare. |
 | O echipă nu mai folosește etapa | Scoateți echipa din **Echipe HelpDesk**. |
 | Etapa este de final | Bifați **Pliat**, ca tichetele să conteze drept închise. |
+
+**Proces:** HP002

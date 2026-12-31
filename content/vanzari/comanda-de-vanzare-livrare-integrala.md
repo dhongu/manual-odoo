@@ -111,3 +111,5 @@ Pentru a vedea nota contabilă, deschideți pagina **Elemente jurnal** din factu
 | Butonul **Crează factura** nu este evidențiat după confirmarea comenzii. | Produsul se facturează pe **Cantități livrate**. Validați întâi livrarea. |
 | Stocul nu ajunge pentru toată comanda. | Urmați articolul [Comandă de vânzare - livrare cu restanță](comanda-de-vanzare-livrare-cu-restanta.md). |
 | Pagina **Elemente jurnal** nu apare în factură. | Cereți administratorului drepturi de contabilitate. |
+
+**Proces:** VZ001

@@ -82,3 +82,5 @@ Continuarea este în articolul [Situații lunare, validare și blocarea perioade
 Câte verificări vedeți depinde de funcțiile instalate. O declarație nedepusă rămâne **De revizuit** până la termen, apoi devine **Anomalie**.
 
 **Atenție:** pentru luna noiembrie, D300 și D112 au termen 21 decembrie, nu 25. Checklist-ul poate arăta încă **De revizuit** după acest termen.
+
+**Procese:** CB013, CB047

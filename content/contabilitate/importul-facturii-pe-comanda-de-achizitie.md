@@ -58,3 +58,5 @@ Factura creată prin import nu apare pe mesaj până nu o confirmați sau nu ap�
 | Factura creată din mesaj înainte de recepție nu are butonul **Achiziții**. | Validați recepția, apoi apăsați **Reîncarcă datele** pe factură. |
 | Factura are altă cantitate decât documentul furnizorului. | Cantitatea vine din recepție. Dacă recepția este greșită, corectați-o. Dacă ați primit altă cantitate decât cea facturată, anunțați furnizorul și contabilul. |
 | Comanda are activitatea **Import SPV necesită verificare**. | Verificați liniile și totalul, apoi marcați activitatea ca efectuată. Nu se închide singură. |
+
+**Proces:** CB003

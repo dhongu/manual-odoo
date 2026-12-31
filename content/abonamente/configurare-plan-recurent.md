@@ -62,3 +62,5 @@ Prețul de pe plan înlocuiește prețul obișnuit al produsului pentru acest pl
 - **Articole abonament**: liniile recurente ale acelor comenzi.
 
 ![Butoanele Abonamente și Articole abonament](images/pla_05_butoane.png)
+
+**Proces:** AB001

@@ -67,3 +67,5 @@ Puteți crea un canal și direct din **Mesagerie**, cu butonul **+ Canal**.
 | Nu mai vreți să primiți mesajele. | Apăsați **Părăsește**. |
 | Vreți un membru scos din canal. | În pagina **Membri**, ștergeți linia lui. |
 | Discuția s-a încheiat. | Arhivați canalul din meniul ⋮ al formularului. |
+
+**Proces:** MSG001

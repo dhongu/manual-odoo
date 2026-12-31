@@ -77,3 +77,5 @@ Factura furnizorului se înregistrează ca în articolul [Achiziție integrală 
 | Termenul limită al cererii de ofertă este în trecut. | Termenul de livrare al furnizorului depășește data promisă clientului. Anunțați clientul sau schimbați data. |
 | Cumpărați deși aveți produsul în stoc. | Scoateți ruta MTO de pe produs și puneți-o doar pe liniile care au nevoie. |
 | Livrarea așteaptă. | Validați întâi recepția de la furnizor. |
+
+**Proces:** AC007

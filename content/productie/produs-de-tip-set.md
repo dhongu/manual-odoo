@@ -69,3 +69,5 @@ La validare, Odoo generează note contabile pentru componente, nu pentru set. Î
 | Folosiți setul ca integrant într-o listă de fabricație. | Comanda de producție afișează componentele setului, nu setul. |
 | Aveți retur de la client pentru un set cu restricție. | Returnați componentele în aceeași proporție. |
 | Setul nu are restricție. | Odoo validează și o livrare cu componente incomplete. |
+
+**Proces:** PD015

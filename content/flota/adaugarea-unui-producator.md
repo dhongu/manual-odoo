@@ -39,3 +39,5 @@ Producătorul apare în listă cu numărul lui de modele, la început zero.
 ![Cardul producătorului Demo Motors, cu zero modele](images/fpr_04_card.png)
 
 Continuați cu [Crearea unui model](crearea-unui-model.md).
+
+**Proces:** FLT001

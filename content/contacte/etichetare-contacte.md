@@ -26,3 +26,5 @@ Câmpul **Categorie** permite să puneți o etichetă sub alta.
 
 - În bara de căutare din **Contacte**, scrieți numele etichetei.
 - Selectați **Caută Etichetă pentru**.
+
+**Proces:** CT002

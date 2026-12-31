@@ -81,3 +81,5 @@ Faceți verificarea periodic, de exemplu la inventarierea anuală. O diferență
 |---|---|
 | Scoateți mai multe obiecte odată. | Folosiți **Obiecte de Inventar → Scoatere din Gestiune (batch)**. |
 | Restituiți în alt an un obiect dat în folosință. | Întrebați contabilul înainte de confirmare. Odoo folosește tot contul 603, deci micșorează cheltuielile anului curent. |
+
+**Proces:** ST013

@@ -92,3 +92,5 @@ Odoo afișează un grafic pentru întrebările cu variante și o listă pentru t
 | Nu mai primiți răspunsuri. | Apăsați **Închide**. Sondajul este arhivat. |
 | Vreți să redeschideți un sondaj închis. | Apăsați **Redeschidere**. |
 | În **Partajează** nu vedeți **Link sondaj**. | Aveți **Numai persoane invitate**. Trimiteți invitații prin e-mail sau schimbați **Mod Acces**. |
+
+**Proces:** SDJ001

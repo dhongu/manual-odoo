@@ -63,3 +63,5 @@ Aveți grijă ca orele subsarcinilor să nu depășească orele sarcinii părint
 | Subsarcina ține de alt proiect | Deschideți subsarcina și schimbați **Proiect**. |
 
 Documentația Odoo: [Subsarcini](https://www.odoo.com/documentation/20.0/ro/applications/services/project/tasks/sub-tasks.html).
+
+**Proces:** PT004

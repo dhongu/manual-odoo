@@ -85,3 +85,5 @@ Până la extrasul bancar, suma stă într-un cont de așteptare stabilit de con
 |---|---|
 | „Nu puteți aproba” | Cereți aprobarea altui aprobator |
 | „Nu puteți readuce în ciornă o cheltuială asociată unei înregistrări contabile” | Cereți contabilului să facă stornarea |
+
+**Proces:** CH001

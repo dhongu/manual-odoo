@@ -64,3 +64,5 @@ Butoanele **Oferte** și **Venituri** apar după aplicațiile de vânzări insta
 | Vreți un SMS în campanie. | Instalați aplicația de marketing prin SMS. Atunci apare butonul pentru SMS. |
 | Vreți notificări în browser. | Instalați notificările push, care cer și aplicația **Website**. |
 | Ați terminat campania. | În meniul ⋮, selectați **Arhivează**. |
+
+**Proces:** MKTS002

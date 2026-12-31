@@ -90,3 +90,5 @@ Dacă categoria are **Evaluare stocuri** setată pe **Perpetuă (la facturare)**
 | Marfa este vândută parțial sau total. | Partea vândută rămâne cheltuială pe **624**. Întrebați contabilul dacă se mută pe **607**. Validați costul înainte de vânzare. |
 | Aveți declarație vamală de import (DVI). | Nu folosiți pașii de aici pentru taxa vamală și TVA-ul din vamă. Cereți contabilului procedura. |
 | Aveți nevoie de fluxul complet al costului. | Vedeți articolul [Adăugare cost adițional](../achizitii/adaugare-cost-aditional.md), din capitolul Achiziții. |
+
+**Proces:** ST011

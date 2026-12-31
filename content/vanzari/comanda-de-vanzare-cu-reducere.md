@@ -99,3 +99,5 @@ Livrarea și factura sunt descrise în articolul [Comandă de vânzare - livrare
 | Comanda este blocată sau anulată. | Butonul apare inactiv, cu eticheta **Reduceri**. Nu mai puteți aplica reduceri din el. |
 | Vreți reduceri automate pe client sau pe cantitate. | Configurați listele de prețuri, după articolul [Configurare liste de preț](configurare-liste-de-pret.md). |
 | Vreți promoții sau cupoane. | În **Vânzări → Configurare → Setări**, bifați **Promoții, Fidelizare & Card cadou**. Pe ofertă apar butoanele **Cod cupon** și **Recompensă**. Programele se configurează în meniul **Promoții**. |
+
+**Proces:** VZ005

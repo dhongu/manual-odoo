@@ -41,3 +41,5 @@ Deschideți **Contabilitate → Contabilitate → DVI — Costuri vamale**. List
 **Total** cuprinde numai taxa vamală, nu și TVA-ul. Costurile pentru comisionar și transport nu apar aici. Le găsiți în costurile adiționale din **Inventar**.
 
 ![Lista declarațiilor, grupată pe lună, cu numărul DVI](images/dvi_08_lista.png)
+
+**Proces:** CB027

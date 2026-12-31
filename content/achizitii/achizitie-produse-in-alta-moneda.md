@@ -108,3 +108,5 @@ Când plătiți factura la alt curs, Odoo generează o notă de diferență de c
 | Furnizorul este din afara UE. | TVA-ul și taxele vamale se înregistrează după declarația vamală (DVI), la cursul din vamă. |
 
 Dacă furnizorul stabilește prețul în EUR, dar facturează în lei, vedeți [Comandă în EUR, factură în lei](comanda-in-eur-factura-in-lei.md).
+
+**Proces:** AC004

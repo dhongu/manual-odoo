@@ -71,3 +71,5 @@ Butonul deschide notele contului 542 pentru angajat. Verificați **Debit**, **Cr
 | La 31.12 rămâne sold pe 542. | Treceți avansurile nedecontate ale angajaților în 4282, cu contabilul. |
 | Card de firmă cu avans. | Goliți **Avans**. |
 | Folosiți și aplicația **Cheltuieli**. | Cu legătura instalată, apăsați **Preia cheltuieli HR** pe decont. |
+
+**Proces:** CB022

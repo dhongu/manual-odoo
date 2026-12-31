@@ -148,3 +148,5 @@ Pentru etichetele mai multor livrări deja trimise, selectați-le în **Inventar
 | Curierul dorit nu apare în listă. | Verificați adresa și greutatea. Metodele cu serviciu de sâmbătă apar numai vinerea. |
 | Metoda de livrare creează automat factura. | Odoo creează și confirmă factura la validarea livrării. Verificați înainte clientul, cantitățile, prețurile și taxele. O factură confirmată se corectează prin document de corecție. |
 | Vreți prețurile mai multor curieri. | În **Detalii transportator**, apăsați **Compară prețurile**, dacă butonul apare. |
+
+**Proces:** VZ008

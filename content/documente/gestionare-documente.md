@@ -74,3 +74,5 @@ Folderul conține fișierele încărcate, linkul și foaia de calcul.
 | Nu vedeți un folder. | Cereți acces proprietarului sau administratorului. |
 
 Vedeți și [Creare etichete](creare-etichete.md) și [Partajare și drepturi de acces](partajare-si-drepturi-de-acces.md).
+
+**Proces:** DC001

@@ -67,3 +67,5 @@ La **Salarizare România**, verificați următoarele câmpuri:
 | Lista **Persoane în întreținere (RO)** are linii | Odoo folosește lista și ignoră numărul din câmpul **Persoane în întreținere**. |
 | Data nașterii diferă de cea din CNP | Odoo afișează un avertisment și folosește câmpul **Data nașterii**. |
 | Rețineri sau sporuri repetate | Folosiți pagina **Ajustări ale fluturașilor de salariu**. |
+
+**Proces:** RU002

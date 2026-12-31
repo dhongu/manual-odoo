@@ -114,3 +114,5 @@ După facturare, **Următoarea factură client** trece la perioada următoare. B
 | Data **Până la** este atinsă | Odoo închide abonamentul prin acțiune programată. |
 | Factura rămâne neplătită peste termenul din **Închidere automată** | Odoo închide abonamentul. Factura rămâne de încasat. |
 | Clientul are card salvat | Odoo încearcă încasarea automată; aceasta cere un procesator de plăți. |
+
+**Proces:** AB003

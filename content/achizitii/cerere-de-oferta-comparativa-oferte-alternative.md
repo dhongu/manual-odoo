@@ -84,3 +84,5 @@ De aici, recepția și factura urmează articolul [Achiziție integrală produse
 | Pagina **Alternative** nu apare. | Bifați **Alternativă achiziție** în setări. |
 | Aveți deja o cerere pentru al doilea furnizor. | În pagina **Alternative**, apăsați **Legătură cu cererea de ofertă existentă**. |
 | Comanda confirmată are linii cu cantitatea 0. | Sunt produsele cumpărate de la alt furnizor. Comanda nu le recepționează. |
+
+**Proces:** AC010

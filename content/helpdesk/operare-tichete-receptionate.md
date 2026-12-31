@@ -86,3 +86,5 @@ Dacă firma folosește piste în CRM, Odoo creează o pistă în locul oportunit
 ![Imaginea de ansamblu a echipelor](images/opt_10_imagine_ansamblu.png)
 
 Lista tichetelor dumneavoastră este în **Tichete → Tichetele mele**. Pentru a vedea și tichetele închise, ștergeți filtrul **Afișare**.
+
+**Proces:** HP005

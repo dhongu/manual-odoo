@@ -75,3 +75,5 @@ La descărcarea mărfurilor, Odoo generează nota contabilă **607 = 371**, la c
 | Tehnicianul nu are vehicul atribuit. | Odoo folosește depozitul implicit al utilizatorului. Atribuiți un depozit vehicul. |
 | Produsul nu trebuie livrat. | Reduceți cantitatea la 0 înainte de **Completat**. |
 | Ați finalizat cu o cantitate greșită. | Faceți un retur din livrare. |
+
+**Proces:** FS002

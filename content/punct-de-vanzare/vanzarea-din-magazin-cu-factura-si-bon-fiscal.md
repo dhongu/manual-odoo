@@ -102,3 +102,5 @@ Factura este confirmată automat și are banderola **Plătit**.
 **Atenție:** nu înregistrați încă o dată în contabilitate vânzările de pe raportul Z. Odoo le-a înregistrat deja. Păstrați raportul Z ca document justificativ și verificați că totalul zilei este același.
 
 Pentru încasările în numerar, consultați **Plafoane de numerar**. Pentru clientul care nu cere factură, consultați [Vânzarea din magazin către persoane fizice cu bon fiscal (Generic)](vanzarea-din-magazin-catre-persoane-fizice-cu-bon-fiscal-generic.md). Pentru terminalul de card, consultați **Plata cu cardul și plata online la vânzare**.
+
+**Proces:** VM001

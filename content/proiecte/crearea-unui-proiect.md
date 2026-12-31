@@ -76,3 +76,5 @@ Pe pagina **Descriere** scrieți descrierea proiectului. Numele proiectului îl 
 | Lucrați pe teren | În această versiune, intervențiile pe teren se planifică în aplicația **Planificare**, dacă funcția de intervenții pe teren este instalată. Proiectul nu mai are o bifă pentru muncă de teren. |
 
 Documentația Odoo: [Proiect](https://www.odoo.com/documentation/20.0/ro/applications/services/project.html).
+
+**Proces:** PT001

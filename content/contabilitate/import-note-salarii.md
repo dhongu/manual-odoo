@@ -124,3 +124,5 @@ Exemplul nu are deducere personală.
 | Mesajul **Fișierul nu conține linii valide.** | Verificați antetul, foaia activă și sumele. |
 | Mesajul **Contul debit '…' nu există în planul de conturi.** (sau **Contul credit**) | Adăugați simbolul în mapare. |
 | Mesajul **Nu există linii de importat.** | Importați din nou fișierul. |
+
+**Proces:** CB033

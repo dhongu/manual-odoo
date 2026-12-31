@@ -91,3 +91,5 @@ Pentru factură și încasare, vedeți [Încasarea comenzilor de vânzare](../va
 | Butonul de adăugare în coș lipsește. | Verificați că produsul este publicat și are preț. |
 | Plata nu apare în lista metodelor. | Verificați că metoda de plată este publicată. |
 | Banii nu au intrat. | Nu confirmați comanda. Contactați clientul sau anulați comanda. |
+
+**Proces:** WB003

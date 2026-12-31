@@ -207,3 +207,5 @@ La instalare, fiecare companie primește moneda ei. Pe o bază cu o versiune mai
 | Clientul nu are o listă atribuită. | Odoo alege lista după țara clientului sau o listă generală. |
 | Nu puteți modifica regulile. | Cereți drepturi de administrator în **Vânzări** sau grupul de la pasul 11. |
 | Prețul în lei este egal cu cel în euro. | Verificați cursul valutei și moneda listei de pe ofertă. |
+
+**Proces:** VZ006

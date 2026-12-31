@@ -77,3 +77,5 @@ Un sold negativ înseamnă de regulă o sumă de plătit, iar un sold pozitiv o 
 | Coloanele în valută sunt goale. | Tranzacția este în lei. |
 | Exportul fișei în valută depășește 100 de fișe. | Restrângeți perioada sau căutați un partener. |
 | Aveți nevoie de raportul complet. | Apăsați **Tipăriți** pentru PDF. |
+
+**Proces:** CB026

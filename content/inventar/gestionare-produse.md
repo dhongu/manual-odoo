@@ -116,3 +116,5 @@ Dacă firma folosește dimensiunile produsului, completați **Dimensiune** (lung
 ## Funcții suplimentare
 
 Codificarea automată, producătorul, listele de produse și protecția istoricului sunt descrise în articolul [Gestionare produse: funcții suplimentare](gestionare-produse-functii-suplimentare.md).
+
+**Proces:** ST001

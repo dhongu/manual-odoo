@@ -41,3 +41,5 @@ Butonul nu verifică soldul amânat. La active, continuați recunoașterea pe m�
 | Contractul este reziliat. | Apăsați **Anulează**. Nu se poate anula un contract finalizat. Odoo nu stornează notele; cereți contabilului să verifice sumele de restituit. |
 | Doriți să readuceți un contract anulat în ciornă. | **Resetează** funcționează doar fără tranșe contabilizate. |
 | **Depune** afișează că liniile sunt în altă cerere. | Apăsați **Generează liniile**, apoi **Depune**. |
+
+**Proces:** CB036

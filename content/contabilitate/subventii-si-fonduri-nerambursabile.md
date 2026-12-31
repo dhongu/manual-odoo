@@ -108,3 +108,5 @@ Continuarea, cu pașii 7–9, este în [Cererea de rambursare și finalizarea](s
 |---|---|
 | Ați contabilizat o tranșă greșită. | Contractul nu are buton de anulare pentru tranșă. Cereți contabilului corecția notei. |
 | Realizat rămâne zero. | Verificați contul analitic de pe facturi și conturile eligibile ale categoriei. |
+
+**Proces:** CB036

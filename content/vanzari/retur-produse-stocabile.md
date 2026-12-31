@@ -165,3 +165,5 @@ Pentru reclamații în garanție, cu cerere de retur și urmărirea rezolvării,
 | **Valoare retur** este 0 după confirmarea notei de credit. | Așteptați calculul zilnic. Verificați că există motivul și că nota de credit este în starea **Postat**. |
 | **Valoare retur** nu se poate modifica. | Odoo o calculează singur. Pentru completare manuală, cereți administratorului să schimbe setarea. |
 | Motivul nu apare în lista de pe comandă. | Motivul este dezactivat. Reactivați-l în **Cauze de retur**. |
+
+**Proces:** VZ004

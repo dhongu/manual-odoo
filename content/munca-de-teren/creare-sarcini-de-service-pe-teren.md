@@ -78,3 +78,5 @@ Starea devine **Programat** și tehnicianul vede intervenția în planificarea l
 | Tehnicianul nu vede intervenția. | Verificați dacă este publicată (**Programat**) și dacă angajatul are utilizator. |
 | Intervenția vine dintr-un tichet. | Este necesară legătura cu **Serviciu de asistenta tehnica**. Cereți configurarea echipei de implementare. |
 | Intervenția este în garanție. | Bifați **În garanție** pe intervenție, ca să nu facturați orele. |
+
+**Proces:** FS001

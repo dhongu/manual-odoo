@@ -72,3 +72,5 @@ Documentul repartizează tot costul produsului, inclusiv operațiile, pe articol
 |---|---|
 | Apare **Cantitate insuficientă pentru dezmembrare**. | Verificați stocul produsului în locația sursă. |
 | Produsul sau componentele au lot ori serie. | Completați lotul. Pentru componente urmărite, selectați și comanda sursă. |
+
+**Proces:** PD008

@@ -42,3 +42,5 @@ Departamentul nou apare în lista de departamente, cu managerul și culoarea lui
 | Baza de date are mai multe companii | Formularul are și câmpul **Companie**. |
 
 Pentru angajații noului departament, vedeți articolul [Creare fișă angajat](creare-fisa-angajat.md).
+
+**Proces:** RU001

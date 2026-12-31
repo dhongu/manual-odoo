@@ -90,3 +90,5 @@ Același comutator ascunde din nou pagina.
 | Vreți să renunțați la modificări. | În editor, apăsați **Abandonează**. |
 | Ați șters sau ați mutat greșit un bloc. | Folosiți săgeata de anulare din partea de sus a editorului. |
 | Vreți o pagină ca model pentru altele. | În **Site → Proprietăți**, activați **Este un șablon**. Șablonul apare la categoria **Personalizat**. |
+
+**Proces:** WB001

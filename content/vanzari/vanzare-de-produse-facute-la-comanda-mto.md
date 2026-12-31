@@ -145,3 +145,5 @@ Comanda de producție trece în starea **Efectuat**, iar livrarea către client 
 | Aveți mai multe comenzi de vânzare pentru același furnizor. | Odoo creează o cerere separată pentru fiecare comandă, dacă furnizorul are **Grupare RFQ** pe **La comandă**. |
 | **Termenul limită al comenzii** apare cu roșu pe cererea de ofertă. | Termenul a trecut deja. Verificați cu furnizorul data de sosire și anunțați clientul. |
 | Anulați comanda de vânzare. | Cererea de ofertă nu se anulează singură. Odoo adaugă pe ea o activitate de avertizare. Anulați cererea manual. |
+
+**Proces:** VZ020

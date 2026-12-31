@@ -117,3 +117,5 @@ Dacă firma folosește închiderea de inventar pentru România, nu apăsați **G
 | Vreți liste tipărite pentru comisie, valori sau proces-verbal. | Vedeți articolul [Inventariere pe document](inventariere-fizica-pe-document.md). |
 
 Dacă firma folosește documentele de inventariere, citiți și [Inventariere pe document](inventariere-fizica-pe-document.md).
+
+**Proces:** ST005

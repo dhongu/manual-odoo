@@ -78,3 +78,5 @@ Coloana devine o bandă îngustă. Apăsați pe bandă pentru a o deschide din n
 | Aveți nevoie de aceleași etape pe mai multe proiecte | Adăugați proiectele la **Proiecte** în fereastra fiecărei etape. |
 
 Documentația Odoo: [Etape și stări ale sarcinilor](https://www.odoo.com/documentation/20.0/ro/applications/services/project/tasks/task_stages_statuses.html).
+
+**Proces:** PT002

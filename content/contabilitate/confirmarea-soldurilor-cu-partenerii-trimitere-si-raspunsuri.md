@@ -46,3 +46,5 @@ Odoo calculează **Diferență**. În exemplu: 94.940,90 lei minus 94.000,00 lei
 **Atenție:** la **Neconfirmat**, completați **Soldul partenerului**. Dacă rămâne gol, diferența se calculează față de zero.
 
 Lista are filtrele **Așteaptă răspuns**, **Răspuns primit**, **Confirmat** și **Neconfirmat**. Grupați după **Campanie** sau **Răspuns**.
+
+**Proces:** CB030

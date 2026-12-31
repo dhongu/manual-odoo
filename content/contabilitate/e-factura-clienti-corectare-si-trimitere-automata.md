@@ -88,3 +88,5 @@ Fără CNP, factura afișează un avertisment, dar o puteți trimite. Odoo compl
 | În istoric apare **Răspunsul din SPV nu a putut fi descărcat**. | Nu retrimiteți factura. Rămâne **Trimis**, iar Odoo citește din nou starea la sincronizarea următoare. Dacă mesajul se repetă, administratorul verifică tokenul ANAF. |
 | Factura **Respins** nu pleacă singură. | Corectați-o și trimiteți-o manual. |
 | Ați legat un mesaj de eroare SPV de factură. | Factura rămâne fără stare. Corectați-o imediat, vedeți [Mesaje SPV](mesaje-spv.md). |
+
+**Proces:** CB001

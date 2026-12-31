@@ -71,3 +71,5 @@ Butonul **Foaie de calcul** inserează raportul într-o foaie de calcul Odoo, da
 |---|---|
 | Raportul este gol. | Verificați filtrul de dată și starea comenzilor. |
 | Ați dezmembrat produse. | Cantitatea obținută din raport nu scade. Vedeți [Gestionare comenzi de dezmembrare](gestionare-comenzi-de-dezmembrare.md). |
+
+**Proces:** PD009

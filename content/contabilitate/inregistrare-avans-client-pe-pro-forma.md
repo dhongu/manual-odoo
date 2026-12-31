@@ -123,3 +123,5 @@ Livrarea înregistrează și costul mărfii: debit 607, credit 371.
 | Firma aplică TVA la încasare. | Pentru o factură emisă înainte de încasare, TVA stă pe 4428 până la încasare. Verificați taxa cu contabilul. |
 | Vânzarea nu mai are loc. | Stornați factura de avans cu aceeași cotă de TVA și returnați banii. Verificați cu contabilul. |
 | Butonul pro-formă lipsește. | Verificați opțiunea **Factură proformă** și dacă există deja o factură. |
+
+**Proces:** CB008

@@ -81,3 +81,5 @@ Exportul păstrează perioada și opțiunile de pe ecran. Verificați sumele pe 
 | Raportul cerut lipsește din meniu. | Funcția nu este instalată sau nu aveți dreptul de acces. Întrebați administratorul. |
 | Butonul **Parteneri** afișează **Ups!** în rapoarte. | Apăsați **Închide**. Anunțați administratorul, deoarece filtrul are nevoie de o corecție. |
 | Vreți declarațiile D300 sau D390. | Urmați articolele despre fiecare declarație. |
+
+**Proces:** CB012

@@ -114,3 +114,5 @@ Transportatorul poate trimite o factură separată.
 | Aveți declarație vamală de import (DVI). | Nu folosiți pașii de aici pentru taxa vamală și TVA-ul din vamă. Cereți contabilului procedura pentru DVI. |
 
 În exemplu, din 10 bucăți au rămas 6. Dintr-un cost de 100 lei, Odoo adaugă la stoc 60 lei, iar 40 lei rămân pe 624. Validați costul adițional înainte de a vinde marfa.
+
+**Proces:** AC006

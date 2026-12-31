@@ -88,3 +88,5 @@ Varianta Sameday nu livrează în locker.
 | La PTT Express, Odoo refuză anularea. | Anulați expedierea în WebTrucker, aplicația curierului. |
 | Ați copiat baza pentru teste. | Introduceți din nou parolele curierilor. |
 | Curierul refuză localitatea. | Apăsați **Preia localitățile** și verificați adresa clientului. |
+
+**Proces:** VZ008

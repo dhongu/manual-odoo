@@ -52,3 +52,5 @@ Toți angajații pot primi ture. Pentru a modifica setările unui angajat, desch
 |---|---|
 | La salvarea unei ture apare un avertisment că resursa nu are rolul cerut. | Adăugați rolul în **Roluri** pe fișa angajatului sau alegeți altă resursă. |
 | Aveți nevoie de aceeași listă de roluri pentru servicii pe teren. | Folosiți aceleași roluri. Rolul **Tehnician** este folosit de intervențiile pe teren. |
+
+**Proces:** Plan0001

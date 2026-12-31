@@ -65,3 +65,5 @@ Coloanele **Tehnician** și **Categorie echipament** vin din fișa echipamentulu
 | Nu vedeți pagina **Echipament**. | Funcția apare numai dacă este instalată integrarea cu întreținerea. |
 | Un produs se lucrează mai multe bucăți odată. | Completați capacitatea pe produs; Odoo calculează durata pe cicluri. |
 | Vreți să vedeți gradul de utilizare. | Apăsați butoanele **EGE**, **Încărcare** sau **Performanță** de pe formular. |
+
+**Proces:** PD003

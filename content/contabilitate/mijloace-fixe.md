@@ -108,3 +108,5 @@ Casarea, vânzarea, reevaluarea, punerea în funcțiune din 231, închiderea lun
 | Durata firmei diferă de cea din catalog. | Modificați **Durată (luni)** înainte de confirmare și documentați politica. |
 | Bunul se recepționează fără factură. | Nu creați un al doilea activ când sosește factura. Stabiliți fluxul cu contabilul. |
 | Ați confirmat cu date greșite. | Nu ștergeți notele postate. Cereți contabilului corecția. |
+
+**Proces:** CB028

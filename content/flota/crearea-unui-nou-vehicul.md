@@ -58,3 +58,5 @@ Vehiculul apare în prima etapă, **Cerere nouă**. Mutați-l în altă etapă d
 | Șoferul viitor preia vehiculul. | Apăsați **Aplică șofer nou**. Odoo păstrează istoricul în **Istorie Șoferi**. |
 | Introduceți un kilometraj mai mic decât cel anterior. | Odoo refuză valoarea. Verificați cifra. |
 | Vedeți fila **Informații fiscale**. | Apare numai cu anumite funcții de contabilitate. Stabiliți completarea cu contabilul. |
+
+**Proces:** FLT003

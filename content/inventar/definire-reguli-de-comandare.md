@@ -88,3 +88,5 @@ Odoo afișează numărul comenzii generate. Dacă există deja o cerere de ofert
 | Nu vreți comandă acum. | Apăsați **Amână** pe rând. |
 
 Pentru reguli create automat, explicația cantității și limite simple de stoc, vedeți [Instrumente de reaprovizionare](instrumente-de-reaprovizionare.md).
+
+**Proces:** ST003

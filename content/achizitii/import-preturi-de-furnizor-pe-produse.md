@@ -117,3 +117,5 @@ Cererea de ofertă tipărită arată codul și numele articolului din catalogul 
 | Prețul pe cerere este 0. | Verificați în fișa produsului dacă există un preț pentru furnizor, cantitate și dată. |
 | Nu vedeți opțiunea de import. | Verificați drepturile de acces. |
 | La cererea de ofertă alegeți un articol nou din greșeală. | Alegeți articolul din listă, nu opțiunea **Creează**. |
+
+**Proces:** AC015
