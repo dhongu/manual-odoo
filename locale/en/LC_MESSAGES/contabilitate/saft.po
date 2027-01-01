@@ -1,0 +1,301 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Declarația SAF-T (D406)"
+msgstr "SAF-T return (D406)"
+
+msgid "Declarația D406 trimite către ANAF datele din contabilitate într-un singur fișier XML: conturi, parteneri, facturi, plăți și taxe. Odoo construiește fișierul din înregistrările confirmate, iar dumneavoastră îl verificați înainte de depunere."
+msgstr "The D406 return sends your accounting data to ANAF in a single XML file: accounts, partners, invoices, payments, and taxes. Odoo builds the file from the posted entries, and you check it before you file it."
+
+msgid "Articolul urmărește declarația de la calendarul fiscal până la depunere. Previzualizarea, validatorul și depunerea electronică apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "This article follows the return from the tax calendar to the filing. The preview, the validator, and the electronic filing appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Perioada este închisă: facturile sunt confirmate, extrasele sunt reconciliate, iar TVA este verificată în [decontul D300](decontul-de-tva-d300-generare-verificare-si-depunere.md)."
+msgstr "The period is closed: the invoices are posted, the bank statements are reconciled, and the VAT is checked in the [D300 return](decontul-de-tva-d300-generare-verificare-si-depunere.md)."
+
+msgid "Compania are CUI, adresă, cont bancar și o persoană de contact cu nume, prenume și telefon."
+msgstr "The company has a tax ID (CUI), an address, a bank account, and a contact person with last name, first name, and phone number."
+
+msgid "Dacă firma este înregistrată în scopuri de TVA, pe fișa ei din **Contacte** este bifat **TVA aplicabil**, iar codul fiscal începe cu RO."
+msgstr "If the company is registered for VAT, **VAT Payer (scpTVA)** is checked on its record in **Contacts**, and the tax ID starts with RO."
+
+msgid "Partenerii au țara, județul și codul fiscal completate, iar produsele au referință internă și categorie."
+msgstr "The partners have the country, county, and tax ID filled in, and the products have an internal reference and a category."
+
+msgid "Contabilul a stabilit baza contabilă fiscală a companiei și periodicitatea declarației."
+msgstr "The accountant has set the company's tax accounting basis and the frequency of the return."
+
+msgid "1. Verificați codurile SAF-T de pe taxe"
+msgstr "1\\. Check the SAF-T codes on the taxes"
+
+msgid "Fiecare linie cu TVA ajunge în declarație cu un cod ANAF, preluat din taxa folosită pe factură. Din acest motiv, un cod lipsă pe taxă se repetă pe toate facturile care o folosesc."
+msgstr "Each line with VAT goes into the return with an ANAF code, taken from the tax used on the invoice. For this reason, a code that is missing on the tax repeats on all the invoices that use it."
+
+msgid "Deschideți **Contabilitate → Configurare → Taxe** și selectați taxa pe care o verificați."
+msgstr "Open **Accounting → Configuration → Taxes** and select the tax that you check."
+
+msgid "În pagina **Opțiuni Avansate**, verificați **Tipul fiscal SAF-T românesc** și **Cod fiscal SAF-T român** ①."
+msgstr "On the **Advanced Options** tab, check **Romanian SAF-T Tax Type** and **Romanian SAF-T Tax Code** ①."
+
+msgid "![Taxa de 21% pentru achiziții, cu tipul fiscal și codul SAF-T completate](images/sft_00_cod_taxa.png)"
+msgstr "![The 21% purchase tax, with the tax type and the SAF-T code filled in](images/sft_00_cod_taxa.png)"
+
+msgid "Taxa de 21% pentru achiziții, cu tipul fiscal și codul SAF-T completate"
+msgstr "The 21% purchase tax, with the tax type and the SAF-T code filled in"
+
+msgid "Taxele standard din România au codurile completate, deci verificați în special taxele pe care le-ați creat sau le-ați copiat."
+msgstr "The standard Romanian taxes have the codes filled in, so check especially the taxes that you created or duplicated."
+
+msgid "2. Deschideți declarația din calendarul fiscal"
+msgstr "2\\. Open the return from the tax calendar"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Declarații fiscale**."
+msgstr "Open **Accounting → Accounting → Tax Returns**."
+
+msgid "Găsiți cardul **D406 — SAF-T** al perioadei, verificați termenul afișat lângă nume și apăsați **Previzualizare D406** ①."
+msgstr "Find the **D406 — SAF-T** card for the period, check the deadline shown next to the name, and click **D406 Preview** ①."
+
+msgid "![Calendarul declarațiilor fiscale, filtrat pe decembrie, cu D406 și butonul Previzualizare D406](images/sft_01_declaratii.png)"
+msgstr "![The tax return calendar, filtered on December, with D406 and the D406 Preview button](images/sft_01_declaratii.png)"
+
+msgid "Calendarul declarațiilor fiscale, filtrat pe decembrie, cu D406 și butonul Previzualizare D406"
+msgstr "The tax return calendar, filtered on December, with D406 and the D406 Preview button"
+
+msgid "Declarația se depune până în ultima zi a lunii următoare perioadei. Dacă ziua aceea nu este lucrătoare, termenul trece pe prima zi lucrătoare."
+msgstr "The return is filed by the last day of the month that follows the period. If that day is not a working day, the deadline moves to the first working day."
+
+msgid "Cardul **D406 — SAF-T Active** este declarația anuală a mijloacelor fixe și se depune până la termenul situațiilor financiare."
+msgstr "The **D406 — SAF-T Assets** card is the annual return for fixed assets and is filed by the deadline of the financial statements."
+
+msgid "**Atenție:** dacă termenul legal cade chiar în ajunul unei sărbători legale, calendarul poate afișa o dată mai târzie. Respectați termenul legal: 31 decembrie 2026 pentru luna noiembrie 2026 și 31 mai 2027 pentru activele anului 2026."
+msgstr "**Warning:** if the legal deadline falls on the eve of a public holiday, the calendar can show a later date. Respect the legal deadline: December 31, 2026 for November 2026, and May 31, 2027 for the assets of 2026."
+
+msgid "Periodicitatea se setează în **Contabilitate → Configurare → Tipurile de declarații**. Dacă rămâne necompletată, Odoo folosește periodicitatea decontului D300, iar pentru firmele neînregistrate în scopuri de TVA folosește trimestrul. Odoo recunoaște înregistrarea după prefixul RO al codului fiscal. Dacă perioada dumneavoastră de TVA este semestrul sau anul, D406 rămâne trimestrială, deci selectați trimestrul."
+msgstr "The frequency is set in **Accounting → Configuration → Return Types**. If it stays empty, Odoo uses the frequency of the D300 return, and for companies that are not VAT registered it uses the quarter. Odoo recognizes the registration by the RO prefix of the tax ID. If your VAT period is the half-year or the year, the D406 remains quarterly, so select the quarter."
+
+msgid "Dacă ați schimbat periodicitatea sau codul fiscal, apăsați ⋮ lângă titlul paginii și alegeți **Reîmprospătează**, pentru ca termenele să fie recalculate."
+msgstr "If you changed the frequency or the tax ID, click ⋮ next to the page title and choose **Refresh**, so that the deadlines are calculated again."
+
+msgid "3. Generați previzualizarea"
+msgstr "3\\. Generate the preview"
+
+msgid "Puteți deschide același ecran și din **Contabilitate → Raportare → Previzualizare D406**, cu butonul **Nou(ă)**."
+msgstr "You can also open the same screen from **Accounting → Reporting → D406 Preview**, with the **New** button."
+
+msgid "Selectați **Tip declarație** ①: **Lunar / trimestrial**, **Active (anual)** sau **Stocuri (la cerere)**."
+msgstr "Select the **Declaration Type** ①: **Monthly / Quarterly**, **Assets (annual)**, or **Stocks (on request)**."
+
+msgid "Verificați perioada în **De la** ② și **Până la** ③."
+msgstr "Check the period in **Date From** ② and **Date To** ③."
+
+msgid "Apăsați **Generează** ④."
+msgstr "Click **Generate** ④."
+
+msgid "![Previzualizare D406 nouă, cu tipul declarației, perioada și butonul Generează](images/sft_02_previzualizare_noua.png)"
+msgstr "![New D406 preview, with the declaration type, the period, and the Generate button](images/sft_02_previzualizare_noua.png)"
+
+msgid "Previzualizare D406 nouă, cu tipul declarației, perioada și butonul Generează"
+msgstr "New D406 preview, with the declaration type, the period, and the Generate button"
+
+msgid "Pentru o companie, un tip de declarație și o perioadă există o singură previzualizare. Dacă ați creat-o deja, deschideți-o pe cea existentă și apăsați **Regenerează**."
+msgstr "For one company, one declaration type, and one period, there is only one preview. If you already created it, open the existing one and click **Regenerate**."
+
+msgid "4. Corectați erorile și avertismentele"
+msgstr "4\\. Correct the errors and the warnings"
+
+msgid "Problemele găsite apar în pagina **Avertismente**, pe trei niveluri. Dacă există cel puțin o eroare, previzualizarea trece în starea **Erori**, iar fișierul nu se generează."
+msgstr "The problems found appear on the **Warnings** tab, on three levels. If there is at least one error, the preview moves to the **Errors** state and the file is not generated."
+
+msgid "Rezolvați întâi liniile **Eroare** ①, de exemplu un produs fără referință internă."
+msgstr "First solve the **Error** lines ①, for example a product without an internal reference."
+
+msgid "Apăsați **Corectează** ② pentru a deschide direct înregistrările cu problema."
+msgstr "Click **Correct** ② to open the records that have the problem directly."
+
+msgid "După corectare, reveniți în previzualizare și apăsați **Regenerează** ③."
+msgstr "After the correction, return to the preview and click **Regenerate** ③."
+
+msgid "![Pagina Avertismente, cu o eroare, butonul Corectează și butonul Regenerează](images/sft_03_avertismente.png)"
+msgstr "![The Warnings tab, with an error, the Fix button, and the Regenerate button](images/sft_03_avertismente.png)"
+
+msgid "Pagina Avertismente, cu o eroare, butonul Corectează și butonul Regenerează"
+msgstr "The Warnings tab, with an error, the Fix button, and the Regenerate button"
+
+msgid "Un **Avertisment** nu oprește generarea, dar poate arăta date care lipsesc din declarație. De exemplu, o tranzacție bancară nereconciliată nu ajunge în secțiunea plăților."
+msgstr "A **Warning** does not stop the generation, but it can show data that is missing from the return. For example, an unreconciled bank transaction does not go into the payments section."
+
+msgid "O **Informare** nu oprește nici ea generarea. Citiți-o totuși înainte de depunere, deoarece poate semnala date obligatorii ale firmei, cum sunt baza contabilă, contul bancar sau telefonul."
+msgstr "An **Information** line does not stop the generation either. Read it before filing all the same, because it can point to mandatory company data, such as the accounting basis, the bank account, or the phone number."
+
+msgid "5. Verificați conținutul declarației"
+msgstr "5\\. Check the content of the return"
+
+msgid "În starea **Generat**, paginile previzualizării arată exact datele din fișier, astfel încât le puteți compara cu rapoartele contabile."
+msgstr "In the **Generated** state, the tabs of the preview show exactly the data in the file, so you can compare them with the accounting reports."
+
+msgid "În pagina **Informații generale**, verificați că **Total debit** ① este egal cu **Total credit** ②."
+msgstr "On the **General Information** tab, check that **Total debit** ① is equal to **Total credit** ②."
+
+msgid "Comparați totalurile cu balanța de verificare a aceleiași perioade."
+msgstr "Compare the totals with the trial balance of the same period."
+
+msgid "Parcurgeți paginile **Plan de conturi**, **Clienți**, **Furnizori**, **Documente** și **TaxTable**."
+msgstr "Go through the **Chart of Accounts**, **Customers**, **Vendors**, **Documents**, and **TaxTable** tabs."
+
+msgid "![Declarația generată, cu totalurile egale și butoanele de descărcare și de depunere](images/sft_04_informatii_generale.png)"
+msgstr "![The generated return, with equal totals and the download and filing buttons](images/sft_04_informatii_generale.png)"
+
+msgid "Declarația generată, cu totalurile egale și butoanele de descărcare și de depunere"
+msgstr "The generated return, with equal totals and the download and filing buttons"
+
+msgid "Pentru a găsi liniile care au ajuns în declarație fără cod de taxă:"
+msgstr "To find the lines that went into the return without a tax code:"
+
+msgid "Apăsați butonul **Registru jurnal** din partea de sus și aplicați filtrul **Fără cod de taxă (000)** ①."
+msgstr "Click the **Journal Register** button at the top and apply the **No tax code (000)** filter ①."
+
+msgid "![Registrul jurnal filtrat pe liniile fără cod de taxă, cu coloanele de corecție](images/sft_05_fara_cod.png)"
+msgstr "![The journal register filtered on the lines without a tax code, with the correction columns](images/sft_05_fara_cod.png)"
+
+msgid "Registrul jurnal filtrat pe liniile fără cod de taxă, cu coloanele de corecție"
+msgstr "The journal register filtered on the lines without a tax code, with the correction columns"
+
+msgid "Codul 000 este normal pe liniile de TVA, de clienți, de furnizori și de bancă. Urmăriți liniile de venituri și de cheltuieli, unde codul ar trebui să existe. Verificați și conturile de impozite și contribuții, de exemplu 444, 446 și 4315."
+msgstr "Code 000 is normal on the VAT, customer, vendor, and bank lines. Look at the income and expense lines, where the code should exist. Also check the tax and contribution accounts, for example 444, 446, and 4315."
+
+msgid "Dacă taxa a fost omisă pe factură, corectați factura. Coloanele **Tip taxă SAF-T (corecție)** ② și **Cod taxă SAF-T (corecție)** se folosesc doar pentru linii care nu au nicio taxă și cu acordul contabilului."
+msgstr "If the tax was omitted on the invoice, correct the invoice. The **SAF-T Tax Type (correction)** ② and **SAF-T Tax Code (correction)** columns are used only for lines that have no tax, and with the accountant's approval."
+
+msgid "6. Rulați validatorul"
+msgstr "6\\. Run the validator"
+
+msgid "Validatorul caută problemele pe care ANAF le respinge frecvent și le afișează într-o singură listă."
+msgstr "The validator looks for the problems that ANAF often rejects and displays them in a single list."
+
+msgid "Deschideți **Contabilitate → Raportare → Validator SAF-T**."
+msgstr "Open **Accounting → Reporting → SAF-T Validator**."
+
+msgid "Completați tipul declarației și perioada ①, apoi apăsați **Validează** ② pentru a vedea lista problemelor."
+msgstr "Fill in the declaration type and the period ①, then click **Validate** ② to see the list of problems."
+
+msgid "![Validatorul SAF-T, cu o eroare și două avertismente pentru decembrie 2026](images/sft_06_validator.png)"
+msgstr "![The SAF-T validator, with one error and two warnings for December 2026](images/sft_06_validator.png)"
+
+msgid "Validatorul SAF-T, cu o eroare și două avertismente pentru decembrie 2026"
+msgstr "The SAF-T validator, with one error and two warnings for December 2026"
+
+msgid "Pentru a verifica și fișierul generat, descărcați-l cu **Descarcă XML**, apoi încărcați-l în **Fișier XML D406** ③ și validați din nou."
+msgstr "To also check the generated file, download it with **Download XML**, then upload it to **D406 XML File** ③ and validate again."
+
+msgid "Verificarea din Odoo nu înlocuiește validarea cu aplicația ANAF, dar vă ajută să ajungeți acolo cu mai puține erori."
+msgstr "The check in Odoo does not replace the validation with the ANAF application, but it helps you get there with fewer errors."
+
+msgid "7. Depuneți declarația"
+msgstr "7\\. File the return"
+
+msgid "În previzualizare, apăsați **Creează depunere ANAF**. Odoo deschide depunerea, cu fișierul atașat."
+msgstr "In the preview, click **Create ANAF submission**. Odoo opens the submission, with the file attached."
+
+msgid "Apăsați **Validare DUK** ① pentru a verifica fișierul cu regulile ANAF, înainte de a-l semna."
+msgstr "Click **Validate DUK** ① to check the file against the ANAF rules before you sign it."
+
+msgid "Verificați **Metodă depunere**. Pașii următori sunt pentru metoda **Manual (SPV / e-guvernare)**."
+msgstr "Check the **Submission Method**. The next steps are for the **Manual (SPV / e-Government)** method."
+
+msgid "Semnați fișierul și încărcați-l pe portalul ANAF, în afara Odoo."
+msgstr "Sign the file and upload it to the ANAF portal, outside Odoo."
+
+msgid "Completați **ID solicitare ANAF** cu indexul primit de la portal, apoi apăsați **Depune** ②."
+msgstr "Fill in **ANAF Request ID** with the index received from the portal, then click **Submit** ②."
+
+msgid "![Depunerea D406 în starea Ciornă, cu butoanele Validare DUK și Depune](images/sft_07_depunere.png)"
+msgstr "![The D406 submission in the Draft state, with the Validate DUK and Submit buttons](images/sft_07_depunere.png)"
+
+msgid "Depunerea D406 în starea Ciornă, cu butoanele Validare DUK și Depune"
+msgstr "The D406 submission in the Draft state, with the Validate DUK and Submit buttons"
+
+msgid "La depunerea manuală, butonul **Depune** nu trimite fișierul. El doar înregistrează că l-ați depus și trece declarația în starea **Depusă**."
+msgstr "For manual filing, the **Submit** button does not send the file. It only records that you filed it and moves the return to the **Submitted** state."
+
+msgid "Când primiți recipisa, atașați-o în **Recipisă ANAF**, pentru ca dovada să rămână lângă declarație."
+msgstr "When you receive the receipt, attach it in **ANAF Receipt**, so that the proof stays next to the return."
+
+msgid "Găsiți toate depunerile în **Contabilitate → Raportare → Declarații ANAF → Depuneri electronice**. Starea **Depusă** nu înseamnă că declarația este corectă. Urmăriți recipisa până când ANAF confirmă că nu există erori, iar dacă apar erori, corectați-le și retrimiteți declarația completă."
+msgstr "You find all the submissions in **Accounting → Reporting → ANAF Declarations → Electronic Submissions**. The **Submitted** state does not mean that the return is correct. Follow the receipt until ANAF confirms that there are no errors, and if errors appear, correct them and send the complete return again."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați modificat o factură după generare."
+msgstr "You changed an invoice after the generation."
+
+msgid "Apăsați **Regenerează**, deoarece previzualizarea păstrează datele de la ultima generare."
+msgstr "Click **Regenerate**, because the preview keeps the data of the last generation."
+
+msgid "ANAF a acceptat declarația, dar datele erau greșite."
+msgstr "ANAF accepted the return, but the data was wrong."
+
+msgid "Corectați înregistrările, apăsați **Regenerează**, apoi **Creează depunere ANAF**. Odoo marchează depunerea nouă ca **Rectificativă**. Ea conține toată declarația, nu doar corecțiile."
+msgstr "Correct the records, click **Regenerate**, then **Create ANAF submission**. Odoo marks the new submission as an **Amendment**. It contains the whole return, not only the corrections."
+
+msgid "Validatorul avertizează că lipsește nota de închidere a TVA."
+msgstr "The validator warns that the VAT closing entry is missing."
+
+msgid "Înregistrați închiderea TVA a perioadei, apoi regenerați declarația."
+msgstr "Record the VAT closing of the period, then regenerate the return."
+
+msgid "ANAF cere declarația de stocuri."
+msgstr "ANAF asks for the stock return."
+
+msgid "Creați câte o previzualizare cu tipul **Stocuri (la cerere)** pentru fiecare lună sau trimestru din solicitare și respectați termenul indicat de ANAF."
+msgstr "Create one preview with the **Stocks (on request)** type for each month or quarter in the request, and meet the deadline given by ANAF."
+
+msgid "Un partener persoană fizică nu are cod fiscal."
+msgstr "A partner who is a private individual has no tax ID."
+
+msgid "Întrebați contabilul ce identificare se raportează. Nu introduceți un cod inventat."
+msgstr "Ask the accountant which identification is reported. Do not enter an invented code."
+
+msgid "Funcția de previzualizare nu este instalată."
+msgstr "The preview feature is not installed."
+
+msgid "Deschideți **Cartea mare**, apăsați ⋮ lângă titlu și selectați **SAF-T (Declarația D406)**."
+msgstr "Open the **General Ledger**, click ⋮ next to the title, and select **SAF-T (D406 Declaration)**."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Decontul de TVA D300](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+msgstr "[D300 VAT return](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+
+msgid "[Jurnale de TVA](jurnale-de-tva-vanzari-si-cumparari.md)"
+msgstr "[VAT journals](jurnale-de-tva-vanzari-si-cumparari.md)"
+
+msgid "[Mijloace fixe](mijloace-fixe.md)"
+msgstr "[Fixed assets](mijloace-fixe.md)"
+
+msgid "**Proces:** CB016"
+msgstr "**Process:** CB016"
+

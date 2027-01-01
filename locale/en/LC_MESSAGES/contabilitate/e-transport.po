@@ -1,0 +1,286 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Declararea transporturilor în RO e-Transport"
+msgstr "Declaring transports in RO e-Transport"
+
+msgid "RO e-Transport este sistemul ANAF în care se declară anumite transporturi de bunuri, înainte ca marfa să plece. Pentru fiecare transport declarat, ANAF emite un cod UIT, pe care transportatorul îl are în timpul drumului."
+msgstr "RO e-Transport is the ANAF system in which certain transports of goods are declared before the goods leave. ANAF is the Romanian tax authority. For each declared transport, ANAF issues a UIT code, which the carrier has during the trip."
+
+msgid "În Odoo, declarația se trimite din recepție sau din livrare. Articolul urmărește o achiziție intracomunitară, în care firma dumneavoastră declară transportul."
+msgstr "In Odoo, the declaration is sent from the receipt or from the delivery. The article follows an intra-Community acquisition, in which your company declares the transport."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Echipa de implementare a conectat firma la ANAF, cu același acces folosit pentru [RO e-Factura](e-factura-si-spv.md)."
+msgstr "The implementation team connected the company to ANAF, with the same access used for [RO e-Factura](e-factura-si-spv.md)."
+
+msgid "Ați stabilit cu contabilul ce transporturi declară firma dumneavoastră, după regulile de mai jos."
+msgstr "You agreed with the accountant which transports your company declares, according to the rules below."
+
+msgid "Furnizorul și transportatorul au pe fișa lor adresa completă și codul fiscal."
+msgstr "The vendor and the carrier have the complete address and the tax ID on their form."
+
+msgid "Transportatorul v-a comunicat numărul vehiculului și punctul de trecere a frontierei."
+msgstr "The carrier gave you the vehicle number and the border crossing point."
+
+msgid "Ce transporturi se declară"
+msgstr "Which transports are declared"
+
+msgid "**Transporturile internaționale:** la achiziții și livrări intracomunitare, import și export se declară orice fel de bunuri."
+msgstr "**International transports:** for intra-Community acquisitions and deliveries, import and export, goods of any kind are declared."
+
+msgid "**Transporturile din România:** se declară numai bunurile cu risc fiscal ridicat."
+msgstr "**Transports within Romania:** only high fiscal risk goods are declared."
+
+msgid "Regula se aplică vehiculelor cu masa maximă autorizată de cel puțin 2,5 tone. Partida de bunuri trebuie să depășească 500 kg sau 10.000 de lei fără TVA. Există și excepții, pe care le confirmați cu contabilul."
+msgstr "The rule applies to vehicles with a maximum authorized mass of at least 2.5 tons. The batch of goods must exceed 500 kg or 10,000 lei without VAT. There are also exceptions, which you confirm with the accountant."
+
+msgid "**Atenție:** Odoo nu verifică aceste condiții. Blochează recepția numai pentru produsele pe care le-ați marcat cu risc fiscal ridicat, deci celelalte transporturi trebuie urmărite de dumneavoastră."
+msgstr "**Warning:** Odoo does not check these conditions. It blocks the receipt only for the products that you marked as high fiscal risk, so you must follow the other transports yourself."
+
+msgid "1. Completați datele produsului"
+msgstr "1\\. Fill in the product data"
+
+msgid "Declarația preia greutatea și codul tarifar de pe produs, deci completați-le înainte de prima recepție."
+msgstr "The declaration takes the weight and the tariff code from the product, so fill them in before the first receipt."
+
+msgid "Deschideți produsul, apoi completați **Masă** ① și **Cod SH** ② în pagina **Inventar**."
+msgstr "Open the product, then fill in **Weight** ① and **HS Code** ② on the **Inventory** tab."
+
+msgid "![Pagina Inventar a produsului, cu masa și codul SH](images/etr_01_produs.png)"
+msgstr "![The Inventory tab of the product, with the weight and the HS code](images/etr_01_produs.png)"
+
+msgid "Pagina Inventar a produsului, cu masa și codul SH"
+msgstr "The Inventory tab of the product, with the weight and the HS code"
+
+msgid "Pentru bunurile cu risc fiscal ridicat, deschideți pagina **Contabilitate** și bifați **Risc fiscal ridicat (e-Transport obligatoriu)**. Odoo blochează apoi validarea transferului până când ANAF confirmă UIT-ul."
+msgstr "For high fiscal risk goods, open the **Accounting** tab and select **High Fiscal Risk (e-Transport Required)**. Odoo then blocks the validation of the transfer until ANAF confirms the UIT."
+
+msgid "Dacă doriți ca valoarea bunurilor să se preia din comandă, activați **UIT: preia valoarea din comandă** în **Inventar → Configurare → Setări**, secțiunea **UIT**."
+msgstr "If you want the value of the goods to be taken from the order, enable **UIT: get price from order** in **Inventory → Configuration → Settings**, section **UIT**."
+
+msgid "2. Marcați recepția pentru e-Transport"
+msgstr "2\\. Mark the receipt for e-Transport"
+
+msgid "Confirmați comanda de achiziție și deschideți recepția ei."
+msgstr "Confirm the purchase order and open its receipt."
+
+msgid "Verificați **Dată planificată**, deoarece Odoo o trimite ca dată a transportului. Pentru o achiziție intracomunitară, este data intrării în România."
+msgstr "Check **Scheduled Date**, because Odoo sends it as the date of the transport. For an intra-Community acquisition, it is the date of entry into Romania."
+
+msgid "În pagina **Informații suplimentare**, bifați **eTransport necesar** ① pentru a deschide pagina **e-Transport**."
+msgstr "On the **Additional Info** tab, check **eTransport Required** ① to open the **eTransport** tab."
+
+msgid "Selectați firma care transportă marfa în **Transportator eTransport** ②."
+msgstr "Select the company that carries the goods in **Transport Partner** ②."
+
+msgid "![Recepția cu opțiunea eTransport necesar și transportatorul selectat](images/etr_02_informatii.png)"
+msgstr "![The receipt with the eTransport Required option and the selected carrier](images/etr_02_informatii.png)"
+
+msgid "Recepția cu opțiunea eTransport necesar și transportatorul selectat"
+msgstr "The receipt with the eTransport Required option and the selected carrier"
+
+msgid "Bifa nu trimite nimic la ANAF, ci doar vă permite să completați datele transportului."
+msgstr "The checkbox does not send anything to ANAF. It only lets you fill in the transport data."
+
+msgid "3. Completați datele transportului"
+msgstr "3\\. Fill in the transport data"
+
+msgid "În pagina **e-Transport**, selectați **Tip operațiune** ①, de exemplu **Achiziție intracomunitară**."
+msgstr "On the **eTransport** tab, select **eTransport Operation Type** ①, for example **Intra-community purchase**."
+
+msgid "Selectați scopul transportului în **Domeniul de aplicare** ②, de exemplu **Comercializare**."
+msgstr "Select the purpose of the transport in **Operation Scope** ②, for example **Marketing**."
+
+msgid "Completați **Numărul vehiculului** ③ și, dacă există, numerele remorcilor."
+msgstr "Fill in **Vehicle Number** ③ and, if there are any, the trailer numbers."
+
+msgid "Selectați **Tipul locației de start** ④. Pentru o achiziție intracomunitară, alegeți **Punct de trecere a frontierei** și apoi punctul prin care intră marfa."
+msgstr "Select **Start Location Type** ④. For an intra-Community acquisition, choose **Border Crossing Point** and then the point through which the goods enter."
+
+msgid "Verificați **Tip locație** la **Locația finală**. Pentru o recepție, alegeți **Locație**, adică depozitul dumneavoastră."
+msgstr "Check **Location Type** at **End Location**. For a receipt, choose **Location**, that is, your warehouse."
+
+msgid "Apăsați **Preia documentele implicite** ⑤ sau adăugați documentele care însoțesc marfa."
+msgstr "Click **Add Default Documents** ⑤ or add the documents that accompany the goods."
+
+msgid "![Pagina e-Transport completată pentru o achiziție intracomunitară](images/etr_03_pagina.png)"
+msgstr "![The eTransport tab filled in for an intra-community purchase](images/etr_03_pagina.png)"
+
+msgid "Pagina e-Transport completată pentru o achiziție intracomunitară"
+msgstr "The eTransport tab filled in for an intra-community purchase"
+
+msgid "Dacă aveți greutățile cântărite, bifați **Greutăți de transport măsurate** și introduceți-le, altfel Odoo le calculează din masa produselor."
+msgstr "If you have the weighed weights, select **Custom Shipping Weights** and enter them. Otherwise, Odoo calculates them from the weight of the products."
+
+msgid "4. Trimiteți declarația"
+msgstr "4\\. Send the declaration"
+
+msgid "Declarația se trimite cu cel mult 3 zile calendaristice înainte de data transportului."
+msgstr "The declaration is sent no more than 3 calendar days before the date of the transport."
+
+msgid "Apăsați **Trimiteți eTransport** ⑥ după ce ați verificat toate datele."
+msgstr "Click **Send eTransport** ⑥ after you have checked all the data."
+
+msgid "Dacă datele sunt complete, starea devine **Trimis**. ANAF procesează declarația separat, deci rezultatul nu apare imediat."
+msgstr "If the data is complete, the state becomes **Sent**. ANAF processes the declaration separately, so the result does not appear immediately."
+
+msgid "După câteva momente, apăsați **Preluare stare** pentru a citi răspunsul ANAF."
+msgstr "After a few moments, click **Fetch Status** to read the ANAF response."
+
+msgid "Când declarația este acceptată, starea devine **Validat**, iar codul UIT apare în pagina **Documente eTransport** ⑤."
+msgstr "When the declaration is accepted, the state becomes **Validated**, and the UIT code appears on the **eTransport Documents** ⑤ tab."
+
+msgid "![Recepția cu declarația validată, codul UIT și butoanele de corectare](images/etr_04_validat.png)"
+msgstr "![The receipt with the validated declaration, the UIT code and the correction buttons](images/etr_04_validat.png)"
+
+msgid "Recepția cu declarația validată, codul UIT și butoanele de corectare"
+msgstr "The receipt with the validated declaration, the UIT code and the correction buttons"
+
+msgid "Transmiteți transportatorului codul UIT înainte de plecare și cel târziu la intrarea mărfii în țară."
+msgstr "Send the UIT code to the carrier before departure and at the latest when the goods enter the country."
+
+msgid "De la data transportului, codul este valabil 15 zile la achizițiile intracomunitare și, de regulă, 5 zile la celelalte transporturi."
+msgstr "From the date of the transport, the code is valid for 15 days for intra-Community acquisitions and, as a rule, 5 days for the other transports."
+
+msgid "Dacă starea este **Eroare**, citiți mesajul din pagina **Documente eTransport**, corectați datele și trimiteți din nou."
+msgstr "If the state is **Error**, read the message on the **eTransport Documents** tab, correct the data and send again."
+
+msgid "5. Modificați sau confirmați UIT-ul"
+msgstr "5\\. Amend or confirm the UIT"
+
+msgid "Folosiți butoanele de pe recepție atunci când se schimbă ceva după validare:"
+msgstr "Use the buttons on the receipt when something changes after validation:"
+
+msgid "**Modificați eTransport** ① corectează datele declarației și păstrează același cod UIT. Folosiți-l înainte ca vehiculul să plece sau să intre în țară."
+msgstr "**Amend eTransport** ① corrects the declaration data and keeps the same UIT code. Use it before the vehicle leaves or enters the country."
+
+msgid "**Șterge UIT** ② anulează declarația, iar bunurile nu mai pot circula cu acest cod."
+msgstr "**Delete UIT** ② cancels the declaration, and the goods can no longer move with this code."
+
+msgid "**Confirmă UIT** ③ comunică rezultatul la destinație: **Confirmat**, **Confirmat parțial** sau **Refuzat**."
+msgstr "**Confirm UIT** ③ reports the result at destination: **Confirmed**, **Partially confirmed** or **Refused**."
+
+msgid "**Schimbă vehiculul** ④ declară un alt vehicul pentru același transport. Stabiliți cu transportatorul cine face actualizarea, înainte ca marfa să plece mai departe."
+msgstr "**Change Vehicle** ④ declares another vehicle for the same transport. Agree with the carrier who makes the update, before the goods continue their trip."
+
+msgid "Ultimele trei deschid o fereastră, iar cererea pleacă la ANAF numai după ce apăsați **Trimite la ANAF**."
+msgstr "The last three open a window, and the request goes to ANAF only after you click **Send to ANAF**."
+
+msgid "Dacă marfa nu a sosit sau a sosit parțial, comunicați rezultatul înainte să expire codul UIT. Altfel, ANAF consideră transportul confirmat."
+msgstr "If the goods did not arrive or arrived partially, report the result before the UIT code expires. Otherwise, ANAF considers the transport confirmed."
+
+msgid "6. Validați recepția"
+msgstr "6\\. Validate the receipt"
+
+msgid "La sosirea mărfii, comparați cantitățile primite cu cele din recepție și apăsați **Validează**."
+msgstr "When the goods arrive, compare the quantities received with those on the receipt and click **Validate**."
+
+msgid "Declarația e-Transport nu schimbă stocul și nu creează note contabile, pe care le înregistrează recepția și factura."
+msgstr "The e-Transport declaration does not change the stock and does not create journal entries, which are recorded by the receipt and the bill."
+
+msgid "7. Înregistrați UIT-ul primit de la un furnizor din România"
+msgstr "7\\. Record the UIT received from a vendor in Romania"
+
+msgid "La achizițiile interne, declarația este de regulă obligația furnizorului. Dumneavoastră păstrați doar codul primit de la el."
+msgstr "For domestic purchases, the declaration is as a rule the obligation of the vendor. You only keep the code received from the vendor."
+
+msgid "Bifați **eTransport necesar** în pagina **Informații suplimentare** a recepției."
+msgstr "Select **eTransport Required** on the **Additional Info** tab of the receipt."
+
+msgid "În pagina **e-Transport**, completați **UIT furnizor** ②."
+msgstr "On the **eTransport** tab, fill in **Supplier UIT** ②."
+
+msgid "![Recepția internă, cu mesajul despre declarația furnizorului și câmpul UIT furnizor](images/etr_05_uit_furnizor.png)"
+msgstr "![The domestic receipt, with the message about the vendor's declaration and the Supplier UIT field](images/etr_05_uit_furnizor.png)"
+
+msgid "Recepția internă, cu mesajul despre declarația furnizorului și câmpul UIT furnizor"
+msgstr "The domestic receipt, with the message about the vendor's declaration and the Supplier UIT field"
+
+msgid "Mesajul ① și câmpul apar dacă recepția conține produse cu risc fiscal ridicat. În acest caz, recepția nu este blocată și nu trebuie să apăsați **Trimiteți eTransport**."
+msgstr "The message ① and the field appear if the receipt contains high fiscal risk products. In this case, the receipt is not blocked and you do not have to click **Send eTransport**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Starea devine **Eroare**, cu mesajul „Tokenul de acces românesc nu a fost găsit”."
+msgstr "The state becomes **Error**, with the message “Romanian access token not found”."
+
+msgid "Conexiunea cu ANAF lipsește sau a expirat. Anunțați persoana care o administrează."
+msgstr "The connection with ANAF is missing or has expired. Tell the person who manages it."
+
+msgid "Validarea este blocată de mesajul **e-Transport obligatoriu — risc fiscal ridicat**."
+msgstr "Validation is blocked by the message **e-Transport required — high fiscal risk**."
+
+msgid "Trimiteți declarația și așteptați starea **Validat**."
+msgstr "Send the declaration and wait for the **Validated** state."
+
+msgid "Sistemul ANAF nu a funcționat la momentul transportului."
+msgstr "The ANAF system did not work at the time of the transport."
+
+msgid "Bifați **Declarație post-avarie** și trimiteți declarația până la sfârșitul zilei lucrătoare următoare repunerii în funcțiune. Bifa nu se folosește pentru o problemă a internetului sau a conexiunii firmei."
+msgstr "Select **Post-outage Declaration** and send the declaration by the end of the working day that follows the return to operation. The checkbox is not used for a problem with the internet or with the company's connection."
+
+msgid "Marfa vine din afara Uniunii Europene."
+msgstr "The goods come from outside the European Union."
+
+msgid "Selectați operațiunea **Importă** și biroul vamal. Vedeți și [Declarația vamală de import](declaratia-vamala-de-import-dvi-in-odoo.md)."
+msgstr "Select the **Import** operation and the customs office. See also [The import customs declaration](declaratia-vamala-de-import-dvi-in-odoo.md)."
+
+msgid "Transportul este o livrare către client."
+msgstr "The transport is a delivery to a customer."
+
+msgid "Completați aceleași pagini pe livrare și selectați operațiunea potrivită."
+msgstr "Fill in the same tabs on the delivery and select the appropriate operation."
+
+msgid "Mutați bunuri cu risc fiscal ridicat între gestiunile firmei."
+msgstr "You move high fiscal risk goods between the company's warehouses."
+
+msgid "Declarația este obligația firmei dumneavoastră. Bifați **eTransport necesar** pe transfer și completați pagina **e-Transport**."
+msgstr "The declaration is the obligation of your company. Check **eTransport Required** on the transfer and fill in the **eTransport** tab."
+
+msgid "Returnați marfa după recepție."
+msgstr "You return the goods after the receipt."
+
+msgid "Returul are nevoie de un cod UIT nou, dacă transportul se declară. Codul vechi nu se refolosește."
+msgstr "The return needs a new UIT code, if the transport is declared. The old code is not reused."
+
+msgid "Nu știți dacă transportul trebuie declarat."
+msgstr "You do not know whether the transport must be declared."
+
+msgid "Întrebați contabilul înainte de plecarea mărfii. Lipsa codului UIT se sancționează."
+msgstr "Ask the accountant before the goods leave. A missing UIT code is penalized."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Declarația Intrastat](generare-raport-intrastat.md)"
+msgstr "[The Intrastat declaration](generare-raport-intrastat.md)"
+
+msgid "[Declarația vamală de import (DVI)](declaratia-vamala-de-import-dvi-in-odoo.md)"
+msgstr "[The import customs declaration (DVI)](declaratia-vamala-de-import-dvi-in-odoo.md)"
+
+msgid "**Proces:** AC014"
+msgstr "**Process:** AC014"
+

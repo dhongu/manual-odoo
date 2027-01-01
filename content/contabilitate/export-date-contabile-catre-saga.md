@@ -2,7 +2,7 @@
 
 Acest articol descrie exportul lunii din Odoo și importul manual al fișierelor în SAGA. Meniul apare numai dacă funcția de export SAGA este instalată.
 
-Codurile SAGA și opțiunile de configurare le stabiliți cu consultantul, înainte de primul export.
+Codurile SAGA și opțiunile de configurare le stabiliți cu consultantul, înainte de primul export. Pașii sunt în articolul [Interfața SAGA: coduri și import de date](interfata-saga-coduri-si-import-de-date.md).
 
 ## Înainte de a începe
 
