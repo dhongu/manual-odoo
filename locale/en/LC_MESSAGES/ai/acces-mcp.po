@@ -1,0 +1,512 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Lucrul în Odoo dintr-un asistent AI"
+msgstr "Working in Odoo from an AI assistant"
+
+msgid ""
+"Claude, ChatGPT și alte aplicații AI se pot conecta la Odoo prin MCP, un "
+"standard prin care asistentul caută și modifică date la cererea "
+"dumneavoastră. Puteți întreba, de exemplu, ce oferte sunt deschise, fără "
+"să intrați în Odoo."
+msgstr ""
+"Claude, ChatGPT and other AI applications can connect to Odoo through "
+"MCP, a standard that lets the assistant search and change data at your "
+"request. You can ask, for example, which quotations are open, without "
+"opening Odoo."
+
+msgid ""
+"Asistentul vede ce vede și utilizatorul Odoo cu care este conectat. "
+"Datele din răspunsuri ajung la furnizorul aplicației AI."
+msgstr ""
+"The assistant sees what the connected Odoo user sees. The data in the "
+"answers reaches the provider of the AI application."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid ""
+"Stabiliți în companie ce date pot ajunge la furnizorul aplicației AI, mai"
+" ales dacă lucrați cu date personale."
+msgstr ""
+"Decide in your company what data may reach the provider of the AI "
+"application, especially if you work with personal data."
+
+msgid ""
+"Verificați că abonamentul la aplicația AI permite conectori proprii. "
+"Într-un cont de companie, conectorul poate fi adăugat uneori numai de "
+"proprietarul contului."
+msgstr ""
+"Check that your AI application plan allows custom connectors. In a "
+"company account, sometimes only the account owner can add the connector."
+
+msgid ""
+"Notați adresa de conectare: adresa Odoo urmată de `/mcp`, de exemplu "
+"`https://firma-dvs.odoo.com/mcp`."
+msgstr ""
+"Write down the connection address: the Odoo address followed by `/mcp`, "
+"for example `https://firma-dvs.odoo.com/mcp`."
+
+msgid "1. Alegeți utilizatorul"
+msgstr "1\\. Choose the user"
+
+msgid ""
+"Recomandăm un utilizator separat pentru asistent. Îi puteți limita "
+"drepturile fără să schimbați accesul unui coleg, iar modificările lui se "
+"recunosc ușor."
+msgstr ""
+"We recommend a separate user for the assistant. You can limit its rights "
+"without changing a colleague's access, and its changes are easy to "
+"recognize."
+
+msgid ""
+"Cereți administratorului să creeze utilizatorul, așa cum este descris în "
+"[Utilizatori și drepturi de acces](../administrare/utilizatori.md)."
+msgstr ""
+"Ask the administrator to create the user, as described in [Users and "
+"access rights](../administrare/utilizatori.md)."
+
+msgid "La **Rol**, alegeți **User** ①, nu **Administrator**."
+msgstr "Under **Role**, choose **User** ①, not **Administrator**."
+
+msgid "Dați drepturi numai în aplicațiile despre care veți pune întrebări."
+msgstr "Give rights only in the applications you will ask about."
+
+msgid ""
+"![Utilizatorul asistentului, cu ① rolul User și drepturi numai la "
+"Vânzări](images/mcp_01_utilizator.png)"
+msgstr ""
+"![The assistant's user, with ① the User role and rights only in "
+"Sales](images/mcp_01_utilizator.png)"
+
+msgid "Utilizatorul asistentului, cu ① rolul User și drepturi numai la Vânzări"
+msgstr "The assistant's user, with ① the User role and rights only in Sales"
+
+msgid ""
+"**Atenție:** un asistent conectat cu un cont de administrator poate citi "
+"și modifica aproape orice din Odoo."
+msgstr ""
+"**Warning:** an assistant connected with an administrator account can "
+"read and change almost anything in Odoo."
+
+msgid "2. Conectați Claude sau ChatGPT"
+msgstr "2\\. Connect Claude or ChatGPT"
+
+msgid "Intrați în Odoo, în același browser, cu utilizatorul ales la pasul 1."
+msgstr "Log in to Odoo, in the same browser, with the user chosen in step 1."
+
+msgid ""
+"În aplicația AI, deschideți lista de conectori și adăugați un conector "
+"propriu. În Claude, butonul se numește **Add custom connector**."
+msgstr ""
+"In the AI application, open the list of connectors and add a custom "
+"connector. In Claude, the button is called **Add custom connector**."
+
+msgid ""
+"Completați un nume, de exemplu „Odoo”, și adresa de conectare. Dacă apar "
+"câmpurile **Client ID** și **Client Secret**, lăsați-le goale."
+msgstr ""
+"Fill in a name, for example “Odoo”, and the connection address. If the "
+"**Client ID** and **Client Secret** fields appear, leave them empty."
+
+msgid "Apăsați **Connect**. Se deschide pagina Odoo **Acordă acces**."
+msgstr "Click **Connect**. The Odoo page **Grant Access** opens."
+
+msgid ""
+"Verificați numele aplicației care cere accesul și adresa afișată sub "
+"casetă."
+msgstr ""
+"Check the name of the application that asks for access and the address "
+"shown below the box."
+
+msgid "Alegeți cât timp este valabil accesul ①, apoi apăsați **Permite** ②."
+msgstr "Choose how long the access is valid ①, then click **Allow** ②."
+
+msgid ""
+"![Pagina Acordă acces, cu ① durata accesului și ② butonul "
+"Permite](images/mcp_02_acorda_acces.png)"
+msgstr ""
+"![The Grant Access page, with ① the access duration and ② the Allow "
+"button](images/mcp_02_acorda_acces.png)"
+
+msgid "Pagina Acordă acces, cu ① durata accesului și ② butonul Permite"
+msgstr "The Grant Access page, with ① the access duration and ② the Allow button"
+
+msgid ""
+"Aplicația AI revine la lista de conectori, iar Odoo apare conectat. "
+"Denumirile din aplicațiile AI se schimbă des și pot fi diferite de cele "
+"de mai sus."
+msgstr ""
+"The AI application returns to the list of connectors, where Odoo appears "
+"as connected. The names in AI applications change often and may differ "
+"from the ones above."
+
+msgid ""
+"**Atenție:** accesul acordat astfel permite și modificări, în limita "
+"drepturilor utilizatorului. Dacă nu ați cerut dumneavoastră conectarea, "
+"apăsați **Respinge**."
+msgstr ""
+"**Warning:** access granted this way also allows changes, within the "
+"rights of the user. If you did not ask for the connection yourself, click"
+" **Deny**."
+
+msgid "3. Conectați o aplicație cu cheie API"
+msgstr "3\\. Connect an application with an API key"
+
+msgid ""
+"Unele aplicații, de exemplu Claude Code, se pot conecta cu o cheie în "
+"locul paginii **Acordă acces**."
+msgstr ""
+"Some applications, for example Claude Code, can connect with a key "
+"instead of the **Grant Access** page."
+
+msgid ""
+"Intrați în Odoo cu utilizatorul asistentului, deoarece cheia aparține "
+"celui care o creează."
+msgstr ""
+"Log in to Odoo with the assistant's user, because the key belongs to the "
+"person who creates it."
+
+msgid ""
+"Apăsați pe poza utilizatorului, deschideți **Preferințele mele**, apoi "
+"fila **Securitate**."
+msgstr ""
+"Click the user picture, open **My Preferences**, then the **Security** "
+"tab."
+
+msgid ""
+"Apăsați **Create Read-only API Key** ②, dacă asistentul trebuie numai să "
+"citească. Pentru modificări, apăsați **Create API Key** ①."
+msgstr ""
+"Click **Create Read-only API Key** ②, if the assistant only needs to "
+"read. For changes, click **Create API Key** ①."
+
+msgid ""
+"![Fila Securitate, cu ① cheia obișnuită și ② cheia numai pentru "
+"citire](images/mcp_03_chei_api.png)"
+msgstr ""
+"![The Security tab, with ① the regular key and ② the read-only "
+"key](images/mcp_03_chei_api.png)"
+
+msgid "Fila Securitate, cu ① cheia obișnuită și ② cheia numai pentru citire"
+msgstr "The Security tab, with ① the regular key and ② the read-only key"
+
+msgid ""
+"Introduceți parola, apoi scrieți un nume după care să recunoașteți cheia "
+"①."
+msgstr "Enter your password, then write a name that helps you recognize the key ①."
+
+msgid "La **Scop**, alegeți **MCP** ②."
+msgstr "Under **Scope**, choose **MCP** ②."
+
+msgid "Alegeți durata ③, apoi apăsați **Create Key**."
+msgstr "Choose the duration ③, then click **Create Key**."
+
+msgid ""
+"![Cheia nouă, cu ① numele, ② scopul MCP și ③ "
+"durata](images/mcp_04_cheie_noua.png)"
+msgstr ""
+"![The new key, with ① the name, ② the MCP scope and ③ the "
+"duration](images/mcp_04_cheie_noua.png)"
+
+msgid "Cheia nouă, cu ① numele, ② scopul MCP și ③ durata"
+msgstr "The new key, with ① the name, ② the MCP scope and ③ the duration"
+
+msgid ""
+"Copiați cheia și datele de conectare în aplicația AI, apoi apăsați "
+"**Done, I have saved it**. Cheia nu mai poate fi afișată ulterior."
+msgstr ""
+"Copy the key and the connection details to the AI application, then click"
+" **Done, I have saved it**. The key cannot be shown again later."
+
+msgid ""
+"![Cheia și datele de conectare: adresa serverului, numele și "
+"antetul](images/mcp_05_detalii.png)"
+msgstr ""
+"![The key and the connection details: server address, name and "
+"header](images/mcp_05_detalii.png)"
+
+msgid "Cheia și datele de conectare: adresa serverului, numele și antetul"
+msgstr "The key and the connection details: server address, name and header"
+
+msgid ""
+"**Atenție:** în ecranul în limba română, antetul apare ca „Autorizare”. "
+"În aplicația AI, scrieți numele în engleză, `Authorization`, altfel "
+"conectarea este refuzată."
+msgstr ""
+"**Warning:** on the Romanian screen, the header appears as “Autorizare”. "
+"In the AI application, write the name in English, `Authorization`, "
+"otherwise the connection is refused."
+
+msgid ""
+"Pentru Claude Code, folosiți comanda de mai jos, cu adresa și cheia "
+"dumneavoastră:"
+msgstr "For Claude Code, use the command below, with your address and key:"
+
+msgid ""
+"Păstrați cheia ca pe o parolă. Nu o trimiteți pe e-mail și nu o scrieți "
+"într-o conversație."
+msgstr ""
+"Protect the key like a password. Do not send it by email and do not write"
+" it in a conversation."
+
+msgid "4. Puneți primele întrebări"
+msgstr "4\\. Ask the first questions"
+
+msgid ""
+"Deschideți o conversație nouă și verificați că Odoo este activat în lista"
+" de conectori a conversației."
+msgstr ""
+"Open a new conversation and check that Odoo is enabled in the "
+"conversation's list of connectors."
+
+msgid ""
+"Întrebați: „Cu ce utilizator ești conectat în Odoo?” Răspunsul trebuie să"
+" conțină numele ales la pasul 1."
+msgstr ""
+"Ask: “Which user are you connected with in Odoo?” The answer must contain"
+" the name chosen in step 1."
+
+msgid "Continuați cu o întrebare al cărei răspuns îl puteți verifica."
+msgstr "Continue with a question whose answer you can check."
+
+msgid "Ce vreți să aflați"
+msgstr "What you want to know"
+
+msgid "Ce scrieți"
+msgstr "What you write"
+
+msgid "Ofertele deschise"
+msgstr "Open quotations"
+
+msgid "„Ce oferte sunt neconfirmate și ce valoare au?”"
+msgstr "“Which quotations are not confirmed and what are they worth?”"
+
+msgid "Situația vânzărilor"
+msgstr "Sales situation"
+
+msgid "„Câte comenzi de vânzare avem în fiecare stare?”"
+msgstr "“How many sales orders do we have in each status?”"
+
+msgid "Cei mai buni clienți"
+msgstr "Best customers"
+
+msgid "„Primii cinci clienți după valoarea comenzilor confirmate luna trecută.”"
+msgstr "“The top five customers by value of the orders confirmed last month.”"
+
+msgid "O anumită comandă"
+msgstr "A specific order"
+
+msgid "„Ce produse are comanda S00001 și pentru ce client este?”"
+msgstr "“Which products are on order S00001 and which customer is it for?”"
+
+msgid "Deschideți aceeași listă în Odoo și comparați cifrele."
+msgstr "Open the same list in Odoo and compare the figures."
+
+msgid ""
+"Răspunsurile sunt mai bune dacă precizați perioada și cereți întâi "
+"totalurile, apoi detaliile. Când o cifră pare greșită, cereți câteva "
+"numere de documente și verificați-le în Odoo."
+msgstr ""
+"The answers are better if you state the period and ask for totals first, "
+"then for details. When a figure looks wrong, ask for a few document "
+"numbers and check them in Odoo."
+
+msgid ""
+"**Atenție:** asistentul poate interpreta greșit o întrebare. Nu luați o "
+"decizie pe baza unei cifre pe care nu ați verificat-o."
+msgstr ""
+"**Warning:** the assistant can misinterpret a question. Do not make a "
+"decision based on a figure you have not checked."
+
+msgid "5. Cereți o modificare"
+msgstr "5\\. Ask for a change"
+
+msgid ""
+"Descrieți exact ce trebuie schimbat, de exemplu: „Pe oferta S00001, scrie"
+" referința clientului PO-118.”"
+msgstr ""
+"Describe exactly what must change, for example: “On quotation S00001, "
+"write the customer reference PO-118.”"
+
+msgid "Citiți ce urmează să facă asistentul și aprobați acțiunea în aplicația AI."
+msgstr ""
+"Read what the assistant is about to do and approve the action in the AI "
+"application."
+
+msgid "Deschideți înregistrarea în Odoo și verificați modificarea."
+msgstr "Open the record in Odoo and check the change."
+
+msgid ""
+"Odoo nu mai cere o confirmare: modificarea se face imediat, în numele "
+"utilizatorului conectat."
+msgstr ""
+"Odoo does not ask for another confirmation: the change is made "
+"immediately, in the name of the connected user."
+
+msgid ""
+"**Atenție:** aplicațiile AI oferă și opțiunea de a aproba automat toate "
+"acțiunile. Nu o activați pentru creare și modificare."
+msgstr ""
+"**Warning:** AI applications also offer the option to approve all actions"
+" automatically. Do not turn it on for creating and changing records."
+
+msgid "6. Opriți accesul"
+msgstr "6\\. Stop the access"
+
+msgid ""
+"Intrați în Odoo cu utilizatorul asistentului și deschideți **Preferințele"
+" mele → Securitate**."
+msgstr ""
+"Log in to Odoo with the assistant's user and open **My Preferences → "
+"Security**."
+
+msgid "La **Chei API**, apăsați **Șterge** ① în dreptul conexiunii."
+msgstr "Under **API Keys**, click **Delete** ① next to the connection."
+
+msgid ""
+"![Conexiunile active la Chei API, cu ① butonul "
+"Șterge](images/mcp_06_stergere.png)"
+msgstr ""
+"![The active connections under API Keys, with ① the Delete "
+"button](images/mcp_06_stergere.png)"
+
+msgid "Conexiunile active la Chei API, cu ① butonul Șterge"
+msgstr "The active connections under API Keys, with ① the Delete button"
+
+msgid ""
+"Lista conține atât cheile create manual, cât și aplicațiile conectate "
+"prin **Acordă acces**. Accesul se oprește imediat. Dacă administratorul "
+"dezactivează utilizatorul, se opresc toate conexiunile lui."
+msgstr ""
+"The list contains both the keys created manually and the applications "
+"connected through **Grant Access**. The access stops immediately. If the "
+"administrator deactivates the user, all its connections stop."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Aplicația afișează eroarea 401"
+msgstr "The application shows error 401"
+
+msgid ""
+"Cheia este greșită, ștearsă sau expirată. Verificați numele antetului, "
+"apoi creați o cheie nouă sau conectați din nou aplicația."
+msgstr ""
+"The key is wrong, deleted or expired. Check the name of the header, then "
+"create a new key or connect the application again."
+
+msgid "Accesul a expirat"
+msgstr "The access has expired"
+
+msgid "Reluați conectarea. Durata maximă depinde de drepturile utilizatorului."
+msgstr "Connect again. The maximum duration depends on the rights of the user."
+
+msgid "Asistentul răspunde că un model nu există sau nu este accesibil"
+msgstr "The assistant answers that a model does not exist or is not accessible"
+
+msgid ""
+"Utilizatorul nu are drepturi în acea aplicație. Cereți administratorului "
+"dreptul necesar."
+msgstr ""
+"The user has no rights in that application. Ask the administrator for the"
+" right you need."
+
+msgid "Asistentul nu găsește datele unei alte companii"
+msgstr "The assistant does not find the data of another company"
+
+msgid ""
+"Căutarea folosește compania implicită a utilizatorului. Schimbați "
+"compania implicită sau folosiți un utilizator din cealaltă companie."
+msgstr ""
+"The search uses the default company of the user. Change the default "
+"company or use a user from the other company."
+
+msgid "Modificarea este refuzată cu un mesaj despre „read-only”"
+msgstr "The change is refused with a message about “read-only”"
+
+msgid ""
+"Cheia este numai pentru citire. Creați o cheie obișnuită, dacă asistentul"
+" trebuie să modifice date."
+msgstr ""
+"The key is read-only. Create a regular key, if the assistant must change "
+"data."
+
+msgid "Asistentul răspunde fără date din Odoo"
+msgstr "The assistant answers without data from Odoo"
+
+msgid "Activați conectorul în conversația curentă și repetați întrebarea."
+msgstr "Turn on the connector in the current conversation and repeat the question."
+
+msgid "Aplicația AI nu este acceptată"
+msgstr "The AI application is not accepted"
+
+msgid ""
+"Odoo acceptă la început ChatGPT, Claude, Claude Code și Grok. Pentru altă"
+" aplicație, administratorul deschide **Setări → Configurări generale** și"
+" caută **OAuth MCP**."
+msgstr ""
+"Odoo initially accepts ChatGPT, Claude, Claude Code and Grok. For another"
+" application, the administrator opens **Settings → General Settings** and"
+" searches for **MCP OAuth**."
+
+msgid "Adăugați în listă adresa indicată de furnizorul aplicației ①."
+msgstr "Add to the list the address given by the provider of the application ①."
+
+msgid ""
+"Dacă furnizorul nu oferă o astfel de adresă, bifați **Permite "
+"înregistrarea dinamică a clienților (DCR)** ②."
+msgstr ""
+"If the provider does not offer such an address, select **Allow Dynamic "
+"Client Registration (DCR)** ②."
+
+msgid ""
+"![Setările OAuth MCP, cu ① aplicațiile acceptate și ② înregistrarea "
+"dinamică](images/mcp_07_setari.png)"
+msgstr ""
+"![The MCP OAuth settings, with ① the accepted applications and ② the "
+"dynamic registration](images/mcp_07_setari.png)"
+
+msgid "Setările OAuth MCP, cu ① aplicațiile acceptate și ② înregistrarea dinamică"
+msgstr ""
+"The MCP OAuth settings, with ① the accepted applications and ② the "
+"dynamic registration"
+
+msgid ""
+"**Atenție:** cu a doua opțiune, orice aplicație poate cere accesul. "
+"Utilizatorul îl aprobă în continuare în pagina **Acordă acces**."
+msgstr ""
+"**Warning:** with the second option, any application can ask for access. "
+"The user still approves it on the **Grant Access** page."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Controlul accesului pentru asistentul AI](control-acces-mcp.md)"
+msgstr "[Access control for the AI assistant](control-acces-mcp.md)"
+
+msgid "[Întrebări adresate asistentului AI](intreaba-ai.md)"
+msgstr "[Asking the AI assistant](intreaba-ai.md)"
+
+msgid "[Utilizatori și drepturi de acces](../administrare/utilizatori.md)"
+msgstr "[Users and access rights](../administrare/utilizatori.md)"
+

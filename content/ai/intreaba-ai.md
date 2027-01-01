@@ -95,5 +95,6 @@ După confirmare, conversația arată înregistrarea actualizată, cu un link c�
 
 - [Scrierea textelor cu AI](scriere-texte-cu-ai.md)
 - [Agenți AI proprii](agenti-ai.md)
+- [Lucrul în Odoo dintr-un asistent AI](acces-mcp.md)
 
 **Proces:** AI002
