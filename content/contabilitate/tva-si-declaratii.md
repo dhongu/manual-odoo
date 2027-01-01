@@ -8,6 +8,10 @@ decontul-de-tva-d300-generare-verificare-si-depunere
 declaratia-394-d394-generare-verificare-si-depunere
 d390-declaratie-recapitulativa-ue
 saft
+declaratia-100
+impozit-micro
+impozit-la-sursa
+depunere-declaratii
 generare-raport-intrastat
 e-transport
 declaratia-vamala-de-import-dvi-in-odoo

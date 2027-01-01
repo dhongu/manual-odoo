@@ -1,0 +1,336 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Declarația 100 și rectificarea ei"
+msgstr "Return 100 and its amendment"
+
+msgid "Prin declarația 100 comunicați ANAF impozitele pe care firma și le calculează singură sau le reține la sursă, de exemplu impozitul pe veniturile microîntreprinderilor sau impozitul pe dividende. Odoo preia sumele din conturi și pregătește fișierul pentru depunere. Dacă descoperiți ulterior o sumă greșită, o corectați prin formularul 710, care are ecranul lui în Odoo."
+msgstr "With return 100 you report to ANAF the taxes that the company calculates itself or withholds at source, for example the micro-enterprise income tax or the dividend tax. Odoo takes the amounts from the accounts and prepares the file for filing. If you later discover a wrong amount, you correct it with form 710, which has its own screen in Odoo."
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The screens appear only if the features are installed in your database."
+
+msgid "Ce obligații calculează Odoo"
+msgstr "Which obligations Odoo calculates"
+
+msgid "Fiecare rând din declarație are un cod, numit creanță. Odoo completează automat numai rândurile pentru care contul arată fără echivoc despre ce impozit este vorba."
+msgstr "Each line in the return has a code, called the obligation code. Odoo fills in automatically only the lines for which the account shows unambiguously which tax it is."
+
+msgid "Creanța"
+msgstr "Obligation code"
+
+msgid "Obligația"
+msgstr "Obligation"
+
+msgid "Cum se completează"
+msgstr "How it is filled in"
+
+msgid "103"
+msgstr "103"
+
+msgid "Impozit pe profit / plăți anticipate"
+msgstr "Corporate income tax / advance payments"
+
+msgid "Automat, din contul de impozit pe profit. Nu se declară pentru decembrie în sistemul trimestrial."
+msgstr "Automatically, from the corporate income tax account. It is not declared for December under the quarterly system."
+
+msgid "121"
+msgstr "121"
+
+msgid "Impozit pe veniturile microîntreprinderilor"
+msgstr "Tax on micro-enterprise income"
+
+msgid "Automat, din contul de impozit pe venit. Vedeți [Impozitul pe veniturile microîntreprinderilor](impozit-micro.md)."
+msgstr "Automatically, from the income tax account. See [Micro-enterprise income tax](impozit-micro.md)."
+
+msgid "102"
+msgstr "102"
+
+msgid "Plăți anticipate ale instituțiilor de credit"
+msgstr "Advance payments of credit institutions"
+
+msgid "După configurarea făcută de consultant."
+msgstr "After the configuration done by the consultant."
+
+msgid "150"
+msgstr "150"
+
+msgid "Impozit pe dividende distribuite persoanelor juridice"
+msgstr "Tax on dividends distributed to legal entities"
+
+msgid "604"
+msgstr "604"
+
+msgid "Impozit pe dividende ale persoanelor fizice"
+msgstr "Tax on dividends of individuals"
+
+msgid "**Atenție:** în sistemul trimestrial, impozitul pe profit pentru trimestrul IV se declară prin D101, nu prin D100. Dacă nota lui este postată în decembrie, suma apare totuși pe rândul 103 și ajunge în fișier. Nu depuneți fișierul în această formă."
+msgstr "**Warning:** under the quarterly system, the corporate income tax for quarter IV is declared through D101, not through D100. If its entry is posted in December, the amount still appears on line 103 and goes into the file. Do not file the file in this form."
+
+msgid "La dividende, același cont de impozite poate conține și alte obligații. Din acest motiv, consultantul stabilește împreună cu contabilul ce analitice intră pe fiecare rând."
+msgstr "For dividends, the same tax account can also contain other obligations. For this reason, the consultant decides together with the accountant which analytic accounts go on each line."
+
+msgid "Raportul nu conține toate creanțele posibile. De exemplu, impozitul reținut pentru chirii (628) și cel pentru nerezidenți (631) nu apar în el. Pe acestea le completați în programul ANAF, împreună cu cele calculate de Odoo."
+msgstr "The report does not contain all possible obligations. For example, the tax withheld on rent (628) and the tax for non-residents (631) do not appear in it. Fill these in using the ANAF program, together with the ones calculated by Odoo."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Notele de impozit ale perioadei sunt postate. Raportul nu ia în calcul ciornele."
+msgstr "The tax entries of the period are posted. The report does not take drafts into account."
+
+msgid "Compania are cod fiscal, adresă, telefon și e-mail."
+msgstr "The company has a tax ID, an address, a phone number, and an email."
+
+msgid "Persoana care semnează declarațiile este completată în setările de contabilitate."
+msgstr "The person who signs the returns is filled in in the accounting settings."
+
+#, python-format
+msgid "Pentru microîntreprinderi, **Cota de impozit pe veniturile microîntreprinderilor** este 1% în **Contabilitate → Configurare → Setări**. Cota de 3% se folosește numai pentru perioade până la 31 decembrie 2025."
+msgstr "For micro-enterprises, the **Micro-Enterprise Tax Rate** is 1% in **Accounting → Configuration → Settings**. The 3% rate is used only for periods up to December 31, 2025."
+
+msgid "1. Deschideți raportul"
+msgstr "1\\. Open the report"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Declarație 100**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → Declaration 100**."
+
+msgid "Selectați **luna** ① pentru care declarați."
+msgstr "Select the **month** ① for which you are declaring."
+
+msgid "![Declarația 100 pentru decembrie 2026, cu impozitul pe veniturile microîntreprinderilor](images/d100_01_raport.png)"
+msgstr "![Return 100 for December 2026, with the micro-enterprise income tax](images/d100_01_raport.png)"
+
+msgid "Declarația 100 pentru decembrie 2026, cu impozitul pe veniturile microîntreprinderilor"
+msgstr "Return 100 for December 2026, with the micro-enterprise income tax"
+
+msgid "Alegeți întotdeauna o lună, chiar și pentru obligațiile trimestriale. Pentru trimestrul IV, de exemplu, selectați decembrie. Dacă o creanță trimestrială are sumă într-o lună din interiorul trimestrului, Odoo oprește exportul și vă spune pentru ce luni se poate declara."
+msgstr "Always choose a month, even for quarterly obligations. For quarter IV, for example, select December. If a quarterly obligation has an amount in a month inside the quarter, Odoo stops the export and tells you for which months it can be declared."
+
+msgid "2. Verificați sumele"
+msgstr "2\\. Check the amounts"
+
+msgid "Raportul arată ce s-a înregistrat în conturi în luna aleasă, deci o notă postată la altă dată nu apare."
+msgstr "The report shows what was recorded in the accounts in the selected month, so an entry posted on another date does not appear."
+
+msgid "Comparați **Suma datorată** ② cu nota de impozit și cu rulajul contului."
+msgstr "Compare **Amount Due** ② with the tax entry and with the account turnover."
+
+msgid "Verificați **Suma de plată**, adică suma pe care trebuie să o virați."
+msgstr "Check **Amount to Pay**, which is the amount that you must transfer."
+
+msgid "Căutați obligațiile care lipsesc, mai ales pe cele care nu se completează automat."
+msgstr "Look for missing obligations, especially those that are not filled in automatically."
+
+msgid "Dacă suma lipsește, verificați dacă nota este postată, dacă are data în luna selectată și dacă folosește contul din planul de conturi standard."
+msgstr "If the amount is missing, check that the entry is posted, that its date is in the selected month, and that it uses the account from the standard chart of accounts."
+
+msgid "**Atenție:** dacă firma trebuie să declare o creanță și în lunile sau trimestrele cu suma zero, Odoo nu o include în fișier. Completați acea declarație în programul ANAF."
+msgstr "**Warning:** if the company must declare an obligation also in the months or quarters with a zero amount, Odoo does not include it in the file. Fill in that return in the ANAF program."
+
+msgid "3. Exportați și depuneți"
+msgstr "3\\. Export and file"
+
+msgid "Pentru fișierul XML, apăsați **D100 file XML (Soft J)** ③."
+msgstr "For the XML file, click **D100 file XML (Soft J)** ③."
+
+msgid "Pentru formularul PDF al ANAF, apăsați **D100 file XDP (Soft A)**. Formatul descărcat depinde de **Tip export** din setări."
+msgstr "For the ANAF PDF form, click **D100 file XDP (Soft A)**. The downloaded format depends on the **Export Type** in the settings."
+
+msgid "Pentru a păstra dovada depunerii în Odoo, apăsați **Creează depunere ANAF** ④ și urmați pașii din [Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md)."
+msgstr "To keep proof of filing in Odoo, click **Create ANAF submission** ④ and follow the steps in [Validating and filing ANAF returns](depunere-declaratii.md)."
+
+msgid "În fișier, totalul de control este suma dintre suma datorată și suma de plată. De aceea este de regulă dublul impozitului. Nu este suma pe care o plătiți."
+msgstr "In the file, the control total is the sum of the amount due and the amount to pay. That is why it is usually double the tax. It is not the amount that you pay."
+
+msgid "Termene"
+msgstr "Deadlines"
+
+msgid "Termenul"
+msgstr "Deadline"
+
+msgid "Impozitul pe veniturile microîntreprinderilor"
+msgstr "Micro-enterprise income tax"
+
+msgid "25 a lunii următoare trimestrului. Pentru trimestrul IV 2026: 25 ianuarie 2027."
+msgstr "The 25th of the month following the quarter. For quarter IV 2026: January 25, 2027."
+
+msgid "Impozitul pe profit, sistem trimestrial, trimestrele I–III"
+msgstr "Corporate income tax, quarterly system, quarters I–III"
+
+msgid "25 a lunii următoare trimestrului. Trimestrul IV se regularizează prin [declarația 101](declaratia-101-si-registrul-de-evidenta-fiscala.md)."
+msgstr "The 25th of the month following the quarter. Quarter IV is settled through [return 101](declaratia-101-si-registrul-de-evidenta-fiscala.md)."
+
+msgid "Impozitul pe dividende"
+msgstr "Dividend tax"
+
+msgid "25 a lunii următoare celei în care s-au plătit dividendele."
+msgstr "The 25th of the month following the month in which the dividends were paid."
+
+msgid "Impozitul pe dividende distribuite, dar neplătite până la sfârșitul anului"
+msgstr "Tax on dividends distributed but not paid by the end of the year"
+
+msgid "25 ianuarie a anului următor."
+msgstr "January 25 of the following year."
+
+msgid "Dacă termenul cade într-o zi nelucrătoare, trece pe prima zi lucrătoare. Pentru obligațiile cu termen de 25 decembrie, respectați data de 21 decembrie. De exemplu, aceasta este situația dividendelor plătite în noiembrie. Dacă 21 decembrie este nelucrătoare, termenul este ultima zi lucrătoare dinainte."
+msgstr "If the deadline falls on a non-working day, it moves to the first working day. For obligations due on December 25, respect the date of December 21. For example, this is the case for dividends paid in November. If December 21 is a non-working day, the deadline is the last working day before it."
+
+msgid "**Atenție:** la 1 ianuarie 2027, validatorul ANAF cerea pentru trimestrul IV 2026 al microîntreprinderilor scadența 25 iunie 2027, deși legea prevede 25 ianuarie 2027. Plătiți impozitul la termenul legal. Înainte de depunere, actualizați validatorul, iar dacă eroarea persistă, întrebați contabilul cum depuneți declarația."
+msgstr "**Warning:** on January 1, 2027, the ANAF validator required the due date June 25, 2027 for quarter IV 2026 of micro-enterprises, although the law provides January 25, 2027. Pay the tax by the legal deadline. Before filing, update the validator, and if the error persists, ask the accountant how to file the return."
+
+#, python-format
+msgid "Dividendele distribuite începând cu 1 ianuarie 2026 se impozitează cu 16%. Pentru cele distribuite în 2025 rămâne cota de 10%, chiar dacă le plătiți mai târziu. Între firme românești nu se datorează impozit dacă beneficiarul deține cel puțin 10% de minimum un an și sunt îndeplinite celelalte condiții din Codul fiscal."
+msgstr "Dividends distributed starting January 1, 2026 are taxed at 16%. Those distributed in 2025 keep the 10% rate, even if you pay them later. Between Romanian companies no tax is due if the beneficiary has held at least 10% for at least one year and the other conditions in the Fiscal Code are met."
+
+msgid "4. Alegeți modul de corectare"
+msgstr "4\\. Choose how to correct"
+
+msgid "Modul de corectare depinde de ce ați greșit în declarația depusă."
+msgstr "The way to correct depends on what you got wrong in the filed return."
+
+msgid "Ce ați greșit"
+msgstr "What you got wrong"
+
+msgid "Cum corectați"
+msgstr "How to correct"
+
+msgid "Suma unei creanțe declarate"
+msgstr "The amount of a declared obligation"
+
+msgid "Formularul 710, după pasul 5."
+msgstr "Form 710, following step 5."
+
+msgid "Ați omis complet o creanță"
+msgstr "You completely omitted an obligation"
+
+msgid "O declarație 100 nouă pentru aceeași perioadă, numai cu acea creanță."
+msgstr "A new return 100 for the same period, only with that obligation."
+
+msgid "O sumă din altă declarație, de exemplu D112"
+msgstr "An amount from another return, for example D112"
+
+msgid "Declarația rectificativă a acelui formular, nu 710."
+msgstr "The amending return of that form, not 710."
+
+msgid "Corectați întâi înregistrarea din contabilitate. Formularul 710 nu creează note contabile, iar declarația și conturile trebuie să arate aceeași sumă."
+msgstr "First correct the entry in accounting. Form 710 does not create accounting entries, and the return and the accounts must show the same amount."
+
+msgid "5. Completați formularul 710"
+msgstr "5\\. Fill in form 710"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → D710 Declarație rectificativă** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → D710 Rectifying Statement** and click **New**."
+
+msgid "Completați **Lună** ① și **An** cu perioada pe care o corectați, nu cu luna în care lucrați."
+msgstr "Fill in **Month** ① and **Year** with the period that you are correcting, not with the month in which you are working."
+
+msgid "În **Semnat de**, verificați persoana care semnează."
+msgstr "In **Signed By**, check the person who signs."
+
+msgid "Apăsați **Adăugă o linie** și completați codul obligației, codul bugetar și scadența, exact ca în declarația inițială."
+msgstr "Click **Add a line** and fill in the obligation code, the budget code, and the due date, exactly as in the initial return."
+
+msgid "Verificați **Număr de evidență** ② cu cel din declarația inițială. Odoo îl calculează din creanță, perioadă și scadență."
+msgstr "Check the **Record Number** ② against the one in the initial return. Odoo calculates it from the obligation, the period, and the due date."
+
+msgid "Completați suma inițială și suma corectată ③."
+msgstr "Fill in the initial amount and the corrected amount ③."
+
+msgid "![Formularul 710 pentru septembrie 2026, cu suma inițială de 1.000 lei și cea corectată de 1.200 lei](images/d710_01_formular.png)"
+msgstr "![Form 710 for September 2026, with the initial amount of 1,000 lei and the corrected one of 1,200 lei](images/d710_01_formular.png)"
+
+msgid "Formularul 710 pentru septembrie 2026, cu suma inițială de 1.000 lei și cea corectată de 1.200 lei"
+msgstr "Form 710 for September 2026, with the initial amount of 1,000 lei and the corrected one of 1,200 lei"
+
+msgid "Suma corectată este suma totală corectă, nu diferența. În exemplu, s-au declarat 1.000 lei, iar impozitul corect este 1.200 lei. Se completează 1.000 și 1.200, nu 200."
+msgstr "The corrected amount is the correct total amount, not the difference. In the example, 1,000 lei were declared, and the correct tax is 1,200 lei. You fill in 1,000 and 1,200, not 200."
+
+msgid "Lăsați necompletate **Anulează declarația** și **Temei legal**. Ele se folosesc numai la corecțiile depuse după anularea rezervei verificării ulterioare, pe care le stabiliți cu contabilul."
+msgstr "Leave **Cancels the Declaration** and **Legal Basis** empty. They are used only for corrections filed after the reservation of subsequent verification has been lifted, which you determine with the accountant."
+
+msgid "**Atenție:** pentru creanța 121, fișierul din Odoo nu conține cota de impozit, iar validatorul ANAF îl respinge. Completați rectificarea impozitului pe veniturile microîntreprinderilor în programul ANAF."
+msgstr "**Warning:** for obligation 121, the file from Odoo does not contain the tax rate, and the ANAF validator rejects it. Fill in the amendment of the micro-enterprise income tax in the ANAF program."
+
+msgid "6. Exportați rectificarea"
+msgstr "6\\. Export the amendment"
+
+msgid "Apăsați **Confirmă**, apoi **Exportă XML**."
+msgstr "Click **Confirm**, then **Export XML**."
+
+msgid "Reîncărcați pagina și descărcați fișierul din **Fișier XML D710**."
+msgstr "Reload the page and download the file from **D710 XML File**."
+
+msgid "Validați fișierul în DUKIntegrator, semnați-l și încărcați-l pe portalul ANAF."
+msgstr "Validate the file in DUKIntegrator, sign it, and upload it to the ANAF portal."
+
+msgid "Păstrați recipisa împreună cu declarația inițială."
+msgstr "Keep the filing receipt together with the initial return."
+
+msgid "Dacă observați o greșeală înainte de depunere, apăsați **Readu în ciornă**, corectați linia și exportați din nou."
+msgstr "If you notice a mistake before filing, click **Reset to Draft**, correct the line, and export again."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare mesajul „Obligația … se raportează trimestrial…”."
+msgstr "The message “Obligation … is reported quarterly…” appears."
+
+msgid "Selectați ultima lună a trimestrului. Dacă suma nu aparține acelei luni, verificați data notei."
+msgstr "Select the last month of the quarter. If the amount does not belong to that month, check the date of the entry."
+
+msgid "Raportul este gol."
+msgstr "The report is empty."
+
+msgid "Verificați luna, starea notei și contul folosit. Odoo nu exportă o declarație fără obligații."
+msgstr "Check the month, the state of the entry, and the account used. Odoo does not export a return without obligations."
+
+msgid "Impozitul pe profit este în sistem anual cu plăți anticipate."
+msgstr "The corporate income tax is under the annual system with advance payments."
+
+msgid "Plata pentru trimestrul IV are termenul 21 decembrie. Odoo trece în fișier 25 ianuarie a anului următor, deci completați această declarație în programul ANAF."
+msgstr "The payment for quarter IV is due on December 21. Odoo puts January 25 of the following year in the file, so fill in this return in the ANAF program."
+
+msgid "Firma datorează impozitul minim pe cifra de afaceri."
+msgstr "The company owes the minimum turnover tax."
+
+msgid "Odoo nu îl trece în D100. Vedeți [Impozitul pe profit](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md)."
+msgstr "Odoo does not include it in D100. See [Corporate income tax](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md)."
+
+msgid "Lipsesc rândurile pentru dividende."
+msgstr "The dividend lines are missing."
+
+msgid "Cereți consultantului să configureze conturile pentru 150 și 604."
+msgstr "Ask the consultant to configure the accounts for 150 and 604."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Impozitul pe veniturile microîntreprinderilor](impozit-micro.md)"
+msgstr "[Micro-enterprise income tax](impozit-micro.md)"
+
+msgid "[Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md)"
+msgstr "[Validating and filing ANAF returns](depunere-declaratii.md)"
+
+msgid "[Impozitul reținut la sursă: D205 și D207](impozit-la-sursa.md)"
+msgstr "[Tax withheld at source: D205 and D207](impozit-la-sursa.md)"
+

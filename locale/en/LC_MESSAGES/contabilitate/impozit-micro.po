@@ -1,0 +1,304 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Impozitul pe veniturile microîntreprinderilor"
+msgstr "Micro-enterprise income tax"
+
+msgid "O microîntreprindere plătește impozit pe venituri, nu pe profit. Odoo adună veniturile trimestrului din contabilitate, scade veniturile care nu se impozitează, aplică cota și înregistrează nota contabilă. Suma ajunge apoi automat în [declarația 100](declaratia-100.md)."
+msgstr "A micro-enterprise pays tax on income, not on profit. Odoo adds up the income of the quarter from accounting, subtracts the income that is not taxed, applies the rate, and records the accounting entry. The amount then goes automatically into [return 100](declaratia-100.md)."
+
+msgid "Calculul acoperă situațiile obișnuite. Legea prevede și elemente pe care Odoo nu le poate deduce din conturi, iar pe acestea le verificați dumneavoastră la pasul 3. Ecranele apar numai dacă funcția este instalată în baza dumneavoastră."
+msgstr "The calculation covers the usual situations. The law also provides items that Odoo cannot derive from the accounts, and you check these at step 3. The screens appear only if the feature is installed in your database."
+
+msgid "Condițiile regimului"
+msgstr "Conditions of the regime"
+
+#, python-format
+msgid "Cota este 1% din 1 ianuarie 2026."
+msgstr "The rate is 1% from January 1, 2026."
+
+msgid "Cifra de afaceri nu depășește 100.000 EUR, împreună cu cea a întreprinderilor legate."
+msgstr "The turnover does not exceed EUR 100,000, together with that of the linked enterprises."
+
+msgid "Firma are cel puțin un salariat, în condițiile Codului fiscal."
+msgstr "The company has at least one employee, under the conditions of the Fiscal Code."
+
+msgid "Pentru încadrarea în anul 2027, plafonul se verifică la cursul de la 31 decembrie 2026. În cursul anului se folosește același curs, de la închiderea anului precedent. Celelalte condiții de încadrare le stabiliți cu contabilul."
+msgstr "For eligibility for 2027, the threshold is checked at the exchange rate of December 31, 2026. During the year the same rate is used, from the close of the previous year. Determine the other eligibility conditions with the accountant."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Facturile și celelalte venituri ale trimestrului sunt înregistrate și postate."
+msgstr "The invoices and the other income of the quarter are recorded and posted."
+
+msgid "Aveți drept de contabil."
+msgstr "You have accountant access rights."
+
+msgid "Contabilul a stabilit ce conturi de venituri nu intră în baza de impozitare."
+msgstr "The accountant has established which income accounts are not included in the taxable base."
+
+msgid "1. Configurați regimul fiscal"
+msgstr "1\\. Configure the tax regime"
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, la secțiunea **Regim Fiscal Micro-Întreprindere (RO)**."
+msgstr "Open **Accounting → Configuration → Settings**, in the **Micro-Enterprise Tax Regime (RO)** section."
+
+msgid "La **Regim fiscal** ①, alegeți impozitul pentru microîntreprinderi."
+msgstr "In **Tax Regime** ①, choose the micro-enterprise tax."
+
+msgid "Verificați **Prag micro (EUR)** ②."
+msgstr "Check **Micro Threshold (EUR)** ②."
+
+msgid "La **Conturi excluse din baza micro** ③, adăugați conturile stabilite cu contabilul, apoi apăsați **Salvează**."
+msgstr "In **Accounts Excluded from Micro Base** ③, add the accounts established with the accountant, then click **Save**."
+
+msgid "![Setările regimului fiscal, cu plafonul și conturile excluse](images/mic_00_setari.png)"
+msgstr "![The tax regime settings, with the threshold and the excluded accounts](images/mic_00_setari.png)"
+
+msgid "Setările regimului fiscal, cu plafonul și conturile excluse"
+msgstr "The tax regime settings, with the threshold and the excluded accounts"
+
+msgid "Dacă lista rămâne goală, Odoo aplică impozitul pe toate veniturile. Tabelul de mai jos este un punct de plecare pentru discuția cu contabilul:"
+msgstr "If the list remains empty, Odoo applies the tax to all income. The table below is a starting point for the discussion with the accountant:"
+
+msgid "Conturi"
+msgstr "Accounts"
+
+msgid "Recomandare"
+msgstr "Recommendation"
+
+msgid "711, 712, 721, 722"
+msgstr "711, 712, 721, 722"
+
+msgid "Se exclud: variația stocurilor, servicii în curs, producția de imobilizări."
+msgstr "Excluded: changes in inventories, services in progress, production of fixed assets."
+
+msgid "741, 7584"
+msgstr "741, 7584"
+
+msgid "Se exclud: subvenții."
+msgstr "Excluded: subsidies."
+
+msgid "765"
+msgstr "765"
+
+msgid "Se exclude: diferențe favorabile de curs. Vedeți pasul 3 pentru trimestrul IV."
+msgstr "Excluded: favorable exchange rate differences. See step 3 for quarter IV."
+
+msgid "761"
+msgstr "761"
+
+msgid "Se exclud numai dividendele care îndeplinesc condițiile legii."
+msgstr "Only the dividends that meet the conditions of the law are excluded."
+
+msgid "768, 758, 781, 786"
+msgstr "768, 758, 781, 786"
+
+msgid "Numai unele venituri se exclud. Folosiți conturi analitice separate."
+msgstr "Only some income is excluded. Use separate analytic accounts."
+
+msgid "709"
+msgstr "709"
+
+msgid "Nu îl adăugați. Odoo scade deja reducerile comerciale acordate din totalul veniturilor."
+msgstr "Do not add it. Odoo already subtracts the trade discounts granted from the total income."
+
+msgid "2. Calculați trimestrul"
+msgstr "2\\. Calculate the quarter"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Impozit Micro-Întreprindere** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Accounting → Micro-Enterprise Tax** and click **New**."
+
+msgid "Completați **An fiscal** și **Trimestru** ①, apoi alegeți jurnalul de operații diverse ②."
+msgstr "Fill in **Fiscal Year** and **Quarter** ①, then choose the miscellaneous operations journal ②."
+
+msgid "Apăsați **Calculează venituri** ③."
+msgstr "Click **Compute Revenues** ③."
+
+msgid "![Calculul nou pentru trimestrul IV 2026, cu trimestrul, jurnalul și butonul Calculează venituri](images/mic_01_calcul_nou.png)"
+msgstr "![The new calculation for quarter IV 2026, with the quarter, the journal, and the Compute Revenues button](images/mic_01_calcul_nou.png)"
+
+msgid "Calculul nou pentru trimestrul IV 2026, cu trimestrul, jurnalul și butonul Calculează venituri"
+msgstr "The new calculation for quarter IV 2026, with the quarter, the journal, and the Compute Revenues button"
+
+msgid "Fiecare trimestru se calculează separat, numai din veniturile lui. Impozitul trimestrelor anterioare nu se scade."
+msgstr "Each quarter is calculated separately, only from its own income. The tax of the previous quarters is not subtracted."
+
+msgid "3. Verificați baza de impozitare"
+msgstr "3\\. Check the taxable base"
+
+msgid "Comparați **Venituri totale din exploatare** ① cu rulajul conturilor de venituri din balanță."
+msgstr "Compare **Total Operating Revenues** ① with the turnover of the income accounts in the trial balance."
+
+msgid "Verificați **(-) Venituri excluse din baza micro** ②."
+msgstr "Check **(-) Revenues Excluded from Micro Base** ②."
+
+msgid "Verificați impozitul datorat ③. Câmpul poate apărea cu eticheta în engleză, **= Due This Quarter**."
+msgstr "Check the tax due ③. The field may appear with the English label, **= Due This Quarter**."
+
+msgid "![Calculul completat: 105.000 lei venituri, 5.000 lei excluși și 1.000 lei impozit](images/mic_02_calculat.png)"
+msgstr "![The completed calculation: 105,000 lei income, 5,000 lei excluded, and 1,000 lei tax](images/mic_02_calculat.png)"
+
+msgid "Calculul completat: 105.000 lei venituri, 5.000 lei excluși și 1.000 lei impozit"
+msgstr "The completed calculation: 105,000 lei income, 5,000 lei excluded, and 1,000 lei tax"
+
+#, python-format
+msgid "În exemplu, din venituri de 105.000 lei se exclude o subvenție de 5.000 lei. Rămâne o bază de 100.000 lei, iar impozitul de 1% este 1.000 lei."
+msgstr "In the example, a subsidy of 5,000 lei is excluded from income of 105,000 lei. This leaves a base of 100,000 lei, and the 1% tax is 1,000 lei."
+
+msgid "Legea cere să adăugați la bază și elemente pe care Odoo nu le calculează:"
+msgstr "The law requires you to also add to the base items that Odoo does not calculate:"
+
+msgid "reducerile comerciale primite după facturare, din contul 609;"
+msgstr "trade discounts received after invoicing, from account 609;"
+
+msgid "în trimestrul IV, diferența favorabilă dintre veniturile și cheltuielile din diferențe de curs, cumulată de la începutul anului;"
+msgstr "in quarter IV, the favorable difference between income and expenses from exchange rate differences, cumulated from the beginning of the year;"
+
+msgid "rezervele deduse anterior și folosite sau anulate în trimestru."
+msgstr "reserves previously deducted and used or canceled in the quarter."
+
+msgid "Dacă aveți astfel de sume, corectați veniturile direct pe calcul, cât timp este în **Ciornă**, și notați motivul în mesajele din dreapta. Nu mai apăsați apoi **Calculează venituri**, deoarece Odoo înlocuiește sumele modificate."
+msgstr "If you have such amounts, correct the income directly on the calculation, while it is in **Draft**, and write down the reason in the messages on the right. Do not click **Compute Revenues** again afterwards, because Odoo replaces the modified amounts."
+
+msgid "**Atenție:** verificați separat conturile excluse care au sold debitor pe trimestru, de exemplu 711 atunci când stocurile scad. În acest caz, Odoo nu le elimină din calcul, iar impozitul iese prea mic. Pentru vânzări de 100.000 lei și un sold debitor de 30.000 lei pe 711, baza corectă este 100.000 lei, nu 70.000 lei."
+msgstr "**Warning:** check separately the excluded accounts that have a debit balance for the quarter, for example 711 when inventories decrease. In this case, Odoo does not remove them from the calculation, and the tax comes out too low. For sales of 100,000 lei and a debit balance of 30,000 lei on 711, the correct base is 100,000 lei, not 70,000 lei."
+
+msgid "Pentru a corecta calculul, cât timp este în **Ciornă**:"
+msgstr "To correct the calculation, while it is in **Draft**:"
+
+msgid "adăugați soldul debitor înapoi la **Venituri totale din exploatare**: 70.000 + 30.000 = 100.000 lei;"
+msgstr "add the debit balance back to **Total Operating Revenues**: 70,000 + 30,000 = 100,000 lei;"
+
+msgid "la **(-) Venituri excluse din baza micro**, treceți numai suma conturilor excluse care au sold creditor."
+msgstr "in **(-) Revenues Excluded from Micro Base**, enter only the sum of the excluded accounts that have a credit balance."
+
+msgid "Dacă aveți în plus o subvenție de 10.000 lei, totalul devine 110.000 lei, excluderile 10.000 lei, iar baza rămâne 100.000 lei."
+msgstr "If you additionally have a subsidy of 10,000 lei, the total becomes 110,000 lei, the exclusions 10,000 lei, and the base remains 100,000 lei."
+
+msgid "4. Postați nota contabilă"
+msgstr "4\\. Post the accounting entry"
+
+msgid "Apăsați **Postează nota** ④. Odoo înregistrează impozitul la sfârșitul trimestrului, în debitul contului 698 și în creditul contului 4418."
+msgstr "Click **Post Entry** ④. Odoo records the tax at the end of the quarter, debiting account 698 and crediting account 4418."
+
+msgid "Apăsați **Vezi nota contabilă** pentru a verifica înregistrarea."
+msgstr "Click **View Accounting Entry** to check the entry."
+
+msgid "![Nota contabilă a impozitului: 698 în debit și 441180 în credit, 1.000 lei](images/mic_03_nota.png)"
+msgstr "![The accounting entry for the tax: 698 debited and 441180 credited, 1,000 lei](images/mic_03_nota.png)"
+
+msgid "Nota contabilă a impozitului: 698 în debit și 441180 în credit, 1.000 lei"
+msgstr "The accounting entry for the tax: 698 debited and 441180 credited, 1,000 lei"
+
+msgid "În planul de conturi din Odoo, contul 4418 are analiticul 441180. Declarația 100 citește acest analitic, deci nu creați un cont 4418 separat: suma ar ajunge în el și ar lipsi din declarație."
+msgstr "In the Odoo chart of accounts, account 4418 has the analytic account 441180. Return 100 reads this analytic account, so do not create a separate account 4418: the amount would go into it and would be missing from the return."
+
+msgid "5. Declarați și plătiți"
+msgstr "5\\. Declare and pay"
+
+msgid "Deschideți [declarația 100](declaratia-100.md) pentru ultima lună a trimestrului și verificați rândul 121."
+msgstr "Open [return 100](declaratia-100.md) for the last month of the quarter and check line 121."
+
+msgid "Depuneți declarația și plătiți impozitul până la termen."
+msgstr "File the return and pay the tax by the deadline."
+
+msgid "Termenul este 25 a lunii următoare trimestrului, atât pentru declarație, cât și pentru plată. Pentru trimestrul IV 2026, termenul este 25 ianuarie 2027. Termenul de 25 iunie pentru trimestrul IV a fost valabil numai pentru anii 2021–2025."
+msgstr "The deadline is the 25th of the month following the quarter, both for the return and for the payment. For quarter IV 2026, the deadline is January 25, 2027. The June 25 deadline for quarter IV was valid only for the years 2021–2025."
+
+msgid "Dacă validatorul ANAF semnalează altă scadență pentru trimestrul IV, vedeți secțiunea despre termene din [Declarația 100](declaratia-100.md)."
+msgstr "If the ANAF validator reports a different due date for quarter IV, see the section about deadlines in [Return 100](declaratia-100.md)."
+
+msgid "6. Urmăriți plafonul"
+msgstr "6\\. Monitor the threshold"
+
+msgid "Dacă depășiți plafonul în cursul anului, firma trece la impozit pe profit începând cu trimestrul în care l-a depășit. În cursul anului, la cifra de afaceri se adaugă și vânzările de mijloace fixe sau de terenuri, dacă cedați mai mult de un activ din aceeași subgrupă, respectiv mai mult de un teren."
+msgstr "If you exceed the threshold during the year, the company moves to corporate income tax starting with the quarter in which it exceeded it. During the year, sales of fixed assets or land are also added to the turnover, if you dispose of more than one asset from the same subgroup, or more than one plot of land, respectively."
+
+msgid "Dacă pierdeți condiția privind salariatul și nu o îndepliniți din nou în termenul legal, trecerea se face din trimestrul următor."
+msgstr "If you lose the employee condition and do not meet it again within the legal deadline, the transition takes place from the following quarter."
+
+#, python-format
+msgid "Odoo are o verificare automată a plafonului, oprită implicit. Ea este orientativă: folosește toate veniturile, nu doar cifra de afaceri, cursul zilei în locul celui de la sfârșitul anului precedent și nu include întreprinderile legate. Dacă este pornită, avertizează la 80% din plafon, iar la depășire schimbă regimul companiei. De aceea, verificați plafonul manual în fiecare trimestru și discutați cu contabilul înainte de a o porni."
+msgstr "Odoo has an automatic threshold check, turned off by default. It is indicative: it uses all income, not only the turnover, the exchange rate of the day instead of the one at the end of the previous year, and it does not include linked enterprises. If it is turned on, it warns at 80% of the threshold, and when the threshold is exceeded it changes the company's regime. For this reason, check the threshold manually every quarter and discuss with the accountant before turning it on."
+
+msgid "Când ieșiți din regim:"
+msgstr "When you leave the regime:"
+
+msgid "schimbați **Regim fiscal** în setări și nu mai postați calculul pentru trimestrul depășirii;"
+msgstr "change the **Tax Regime** in the settings and do not post the calculation for the quarter of the exceedance;"
+
+msgid "calculați [impozitul pe profit](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md) cu veniturile și cheltuielile de la începutul acelui trimestru;"
+msgstr "calculate the [corporate income tax](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md) with the income and expenses from the beginning of that quarter;"
+
+msgid "verificați cu contabilul diferența favorabilă de curs cumulată: se impozitează în primul trimestru de profit, cu excepția ieșirii în trimestrul I;"
+msgstr "check with the accountant the cumulated favorable exchange rate difference: it is taxed in the first quarter of corporate income tax, except when leaving in quarter I;"
+
+msgid "declarați la ANAF modificarea vectorului fiscal, în termenul confirmat de contabil."
+msgstr "declare to ANAF the change of the tax registration data (vector fiscal), within the deadline confirmed by the accountant."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați postat calculul, apoi ați modificat veniturile."
+msgstr "You posted the calculation, then changed the income."
+
+msgid "Apăsați **Anulează** și confirmați, apoi **Resetează la ciornă** și calculați din nou. Odoo anulează nota veche."
+msgstr "Click **Cancel** and confirm, then **Reset to Draft** and calculate again. Odoo cancels the old entry."
+
+msgid "Ați depus deja declarația 100 cu suma greșită."
+msgstr "You have already filed return 100 with the wrong amount."
+
+msgid "Corectați nota, apoi depuneți formularul 710. Vedeți [Declarația 100 și rectificarea ei](declaratia-100.md)."
+msgstr "Correct the entry, then file form 710. See [Return 100 and its amendment](declaratia-100.md)."
+
+msgid "Odoo anunță că impozitul este zero."
+msgstr "Odoo announces that the tax is zero."
+
+msgid "Verificați trimestrul și veniturile postate. Dacă nu aveți venituri, nota nu este necesară, dar depuneți declarația 100 cu suma zero din programul ANAF."
+msgstr "Check the quarter and the posted income. If you have no income, the entry is not necessary, but file return 100 with a zero amount from the ANAF program."
+
+msgid "Calculele mai vechi au scăzut impozitul trimestrelor anterioare."
+msgstr "Older calculations subtracted the tax of the previous quarters."
+
+msgid "Recalculați trimestrul și stabiliți cu contabilul diferența de înregistrat și de declarat."
+msgstr "Recalculate the quarter and determine with the accountant the difference to record and declare."
+
+msgid "Impozitul nu apare în declarația 100."
+msgstr "The tax does not appear in return 100."
+
+msgid "Verificați că ați selectat ultima lună a trimestrului și că nota folosește contul 441180."
+msgstr "Check that you selected the last month of the quarter and that the entry uses account 441180."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Declarația 100 și rectificarea ei](declaratia-100.md)"
+msgstr "[Return 100 and its amendment](declaratia-100.md)"
+
+msgid "[Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md)"
+msgstr "[Validating and filing ANAF returns](depunere-declaratii.md)"
+
+msgid "[Impozitul pe profit](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md)"
+msgstr "[Corporate income tax](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md)"
+

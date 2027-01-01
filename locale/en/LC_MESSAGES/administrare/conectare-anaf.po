@@ -1,0 +1,265 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Conectarea la ANAF: token SPV și certificat local"
+msgstr "Connecting to ANAF: SPV token and local certificate"
+
+msgid "Odoo comunică cu ANAF pe două căi, iar fiecare are nevoie de o autorizare proprie. Pentru e-Factura și mesajele SPV, Odoo folosește un **token SPV**, pe care îl obțineți o singură dată cu certificatul digital și care apoi se reînnoiește automat. Pentru operațiile care cer certificatul la fiecare folosire, Odoo comunică cu aplicația **Terrabit Connect**, instalată pe calculatorul la care este conectat certificatul."
+msgstr "Odoo communicates with ANAF in two ways, and each one needs its own authorization. For E-Factura and SPV messages, Odoo uses an **SPV token**, which you get once with the digital certificate and which is then renewed automatically. For operations that require the certificate at each use, Odoo communicates with the **Terrabit Connect** application, installed on the computer to which the certificate is connected."
+
+msgid "Acest articol este pentru administratorul bazei și pentru persoana care deține certificatul digital. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "This article is for the database administrator and for the person who holds the digital certificate. The screens appear only if the features are installed in your database."
+
+msgid "Ce conexiune vă trebuie"
+msgstr "Which connection you need"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Conexiunea folosită"
+msgstr "Connection used"
+
+msgid "Trimiterea facturilor în e-Factura și primirea facturilor de la furnizori"
+msgstr "Sending invoices to E-Factura and receiving invoices from vendors"
+
+msgid "Token SPV"
+msgstr "SPV token"
+
+msgid "Citirea listei de mesaje SPV"
+msgstr "Reading the list of SPV messages"
+
+msgid "Validarea unei declarații cu programul ANAF, direct din Odoo"
+msgstr "Validating a return with the ANAF program, directly from Odoo"
+
+msgid "Terrabit Connect"
+msgstr "Terrabit Connect"
+
+msgid "Încărcarea unei declarații prin stația contabilului"
+msgstr "Uploading a return through the accountant's workstation"
+
+msgid "Încărcarea manuală a declarației pe portalul ANAF"
+msgstr "Uploading the return manually to the ANAF portal"
+
+msgid "Nicio conexiune din Odoo"
+msgstr "No connection from Odoo"
+
+msgid "Multe firme au nevoie doar de token. Instalați Terrabit Connect dacă doriți să validați declarațiile fără să părăsiți Odoo."
+msgstr "Many companies need only the token. Install Terrabit Connect if you want to validate the returns without leaving Odoo."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drept de administrator în Odoo, iar pentru Terrabit Connect și drept de administrator în **Contabilitate**."
+msgstr "You have administrator rights in Odoo and, for Terrabit Connect, also administrator rights in **Accounting**."
+
+msgid "Codul fiscal al companiei este completat în **Setări → Utilizatori & Companii → Companii**."
+msgstr "The tax ID of the company is filled in at **Settings → Users & Companies → Companies**."
+
+msgid "Certificatul digital este valabil și este înrolat în SPV pentru firma dumneavoastră."
+msgstr "The digital certificate is valid and is enrolled in SPV for your company."
+
+msgid "Certificatul este conectat la calculatorul de pe care lucrați, iar programul lui este instalat."
+msgstr "The certificate is connected to the computer that you work on, and its software is installed."
+
+msgid "1. Obțineți tokenul SPV"
+msgstr "1\\. Get the SPV token"
+
+msgid "Aplicația este deja înregistrată la ANAF de către Terrabit, deci nu trebuie să vă creați un cont de dezvoltator. Trebuie doar să confirmați accesul cu certificatul firmei."
+msgstr "Terrabit has already registered the application with ANAF, so you do not have to create a developer account. You only have to confirm the access with the company's certificate."
+
+msgid "Conectați certificatul la calculator, apoi deschideți browserul."
+msgstr "Connect the certificate to the computer, then open the browser."
+
+msgid "Deschideți **Contabilitate → Configurare → Setări** și mergeți la detaliile e-Factura."
+msgstr "Open **Accounting → Configuration → Settings** and go to the E-Factura details."
+
+msgid "Apăsați **Generează token IAP** ①."
+msgstr "Click **Generate Token IAP** ①."
+
+msgid "![Setările e-Factura, cu butonul Generează token IAP și opțiunea Utilizează mediu de testare](images/anaf_02_token.png)"
+msgstr "![The E-Factura settings, with the Generate Token IAP button and the Use Test Environment option](images/anaf_02_token.png)"
+
+msgid "Setările e-Factura, cu butonul Generează token IAP și opțiunea Utilizează mediu de testare"
+msgstr "The E-Factura settings, with the Generate Token IAP button and the Use Test Environment option"
+
+msgid "În pagina care se deschide, verificați firma și adresa bazei Odoo. Dacă ambele sunt corecte, confirmați și continuați la ANAF."
+msgstr "On the page that opens, check the company and the address of the Odoo database. If both are correct, confirm and continue to ANAF."
+
+msgid "Alegeți certificatul firmei și introduceți codul PIN în fereastra programului de certificat."
+msgstr "Choose the company's certificate and enter the PIN code in the window of the certificate software."
+
+msgid "Reveniți în Odoo și reîncărcați pagina de setări."
+msgstr "Return to Odoo and reload the settings page."
+
+msgid "Câmpul **Token de acces** este acum completat, iar lângă el vedeți datele de expirare. Nu trebuie să copiați tokenul și nu trebuie să îl trimiteți nimănui: cine îl are poate lucra cu e-Factura în numele firmei."
+msgstr "The **Access Token** field is now filled in, and next to it you see the expiry dates. You do not have to copy the token and you must not send it to anyone: whoever has it can work with E-Factura on behalf of the company."
+
+msgid "Dacă baza este găzduită pe Odoo Online, butonul se numește **Generează token (Terrabit)**. Prima apăsare activează serviciul, iar a doua deschide pagina de autorizare. O autorizare reușită consumă un credit Terrabit, pe care îl verificați în **Setări → Credite Terrabit → Servicii și credite**. Reînnoirile nu consumă credite."
+msgstr "If the database is hosted on Odoo Online, the button is named **Generate Token (Terrabit)**. The first click activates the service, and the second one opens the authorization page. A successful authorization uses one Terrabit credit, which you check at **Settings → Terrabit Credits → Services and Credits**. Renewals do not use credits."
+
+msgid "2. Treceți de pe mediul de testare pe cel real"
+msgstr "2\\. Switch from the test environment to the live one"
+
+msgid "Opțiunea **Utilizează mediu de testare** ② este bifată implicit, pentru ca primele încercări să nu ajungă la ANAF ca facturi reale. Cât timp rămâne bifată, facturile trimise nu sunt considerate depuse."
+msgstr "The **Use Test Environment** ② option is selected by default, so that your first attempts do not reach ANAF as real invoices. While it stays selected, the invoices that you send are not considered filed."
+
+msgid "După ce ați terminat probele, debifați **Utilizează mediu de testare** și apăsați **Salvează**."
+msgstr "After you finish the tests, clear **Use Test Environment** and click **Save**."
+
+msgid "Trimiteți o factură reală și urmăriți răspunsul, după pașii din [e-Factura pentru clienți](../contabilitate/e-factura-clienti.md)."
+msgstr "Send a real invoice and follow the response, using the steps in [E-Factura for customers](../contabilitate/e-factura-clienti.md)."
+
+msgid "Pe o copie a bazei, folosită pentru teste, lăsați opțiunea bifată și nu generați un token nou. Autorizarea aparține bazei reale."
+msgstr "On a copy of the database, used for tests, leave the option selected and do not generate a new token. The authorization belongs to the live database."
+
+msgid "3. Urmăriți valabilitatea tokenului"
+msgstr "3\\. Watch the validity of the token"
+
+msgid "Tokenul de acces este valabil aproximativ 90 de zile. Serverul Terrabit îl reînnoiește înainte de expirare, așa că în mod obișnuit nu aveți nimic de făcut."
+msgstr "The access token is valid for about 90 days. The Terrabit server renews it before it expires, so usually you do not have to do anything."
+
+msgid "Reînnoirea se poate opri, de exemplu dacă ANAF retrage autorizarea. În acest caz, în setări apare mesajul „Token expirat — este necesară re-autorizarea cu certificatul digital.”, iar butonul de generare devine din nou vizibil. Reluați pasul 1 cu certificatul conectat."
+msgstr "The renewal can stop, for example if ANAF withdraws the authorization. In this case, the message “Token expired — re-authorization with digital certificate is required.” appears in the settings, and the generate button becomes visible again. Repeat step 1 with the certificate connected."
+
+msgid "Fiecare companie din bază are tokenul ei. Dacă lucrați cu mai multe companii, selectați compania din dreapta sus și repetați pașii pentru fiecare."
+msgstr "Each company in the database has its own token. If you work with several companies, select the company at the top right and repeat the steps for each one."
+
+msgid "4. Înregistrați stația cu certificatul"
+msgstr "4\\. Register the workstation with the certificate"
+
+msgid "Terrabit Connect rulează pe calculatorul contabilului și întreabă periodic Odoo dacă are ceva de lucru. Conexiunea pleacă întotdeauna de la calculator spre Odoo, deci nu trebuie să deschideți accesul din internet către rețeaua firmei."
+msgstr "Terrabit Connect runs on the accountant's computer and periodically asks Odoo whether it has any work to do. The connection always goes from the computer to Odoo, so you do not have to open access from the internet to the company network."
+
+msgid "Deschideți **Contabilitate → Configurare → Stație ANAF** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Configuration → ANAF Station** and click **New**."
+
+msgid "Scrieți un nume ușor de recunoscut, de exemplu „Calculator contabilitate”, și salvați. Odoo generează automat **Cheie API**."
+msgstr "Enter a name that is easy to recognize, for example “Accounting computer”, and save. Odoo automatically generates the **API Key**."
+
+msgid "Apăsați **Descarcă config** ③ pentru a salva fișierul de configurare al stației."
+msgstr "Click **Download config** ③ to save the configuration file of the workstation."
+
+msgid "![Stația cu data ultimei conectări, certificatul detectat și butoanele Ping și Descarcă config](images/anaf_01_statie.png)"
+msgstr "![The workstation with the date of the last connection, the detected certificate, and the Ping and Download config buttons](images/anaf_01_statie.png)"
+
+msgid "Stația cu data ultimei conectări, certificatul detectat și butoanele Ping și Descarcă config"
+msgstr "The workstation with the date of the last connection, the detected certificate, and the Ping and Download config buttons"
+
+msgid "Fișierul conține cheia stației. Copiați-l direct pe calculatorul contabilului și ștergeți copiile, la fel ca în cazul unei parole."
+msgstr "The file contains the key of the workstation. Copy it directly to the accountant's computer and delete the copies, as you would with a password."
+
+msgid "5. Instalați Terrabit Connect pe stație"
+msgstr "5\\. Install Terrabit Connect on the workstation"
+
+msgid "Instalați Terrabit Connect pe calculatorul la care este conectat certificatul. Cereți programul de instalare de la consultantul Terrabit."
+msgstr "Install Terrabit Connect on the computer to which the certificate is connected. Ask your Terrabit consultant for the installer."
+
+msgid "În setările aplicației, importați fișierul de configurare descărcat la pasul anterior și porniți aplicația."
+msgstr "In the application settings, import the configuration file downloaded at the previous step and start the application."
+
+msgid "Reveniți în Odoo, pe fișa stației, și reîncărcați pagina."
+msgstr "Return to Odoo, to the workstation record, and reload the page."
+
+msgid "Dacă legătura funcționează, **Văzut ultima dată** ① arată o oră din ultimele minute, iar **Certificat (subiect)** arată titularul certificatului. Verificați că titularul este persoana care semnează pentru firmă."
+msgstr "If the link works, **Last Seen** ① shows a time from the last few minutes, and **Certificate (Subject)** shows the holder of the certificate. Check that the holder is the person who signs for the company."
+
+msgid "Lăsați calculatorul pornit și aplicația deschisă atunci când lucrați cu declarațiile. Dacă stația este oprită, cererile așteaptă și se execută după ce o porniți din nou."
+msgstr "Leave the computer on and the application open while you work with returns. If the workstation is off, the requests wait and run after you start it again."
+
+msgid "Pentru validarea declarațiilor, pe stație mai sunt necesare Java și programul ANAF DUKIntegrator, cu pachetele declarațiilor pe care le depuneți. Pașii de lucru sunt în [Validarea și depunerea declarațiilor ANAF](../contabilitate/depunere-declaratii.md)."
+msgstr "To validate returns, the workstation also needs Java and the ANAF DUKIntegrator program, with the packages of the returns that you file. The work steps are in [Validating and filing ANAF returns](../contabilitate/depunere-declaratii.md)."
+
+msgid "6. Urmăriți cererile trimise stației"
+msgstr "6\\. Follow the requests sent to the workstation"
+
+msgid "Fiecare operațiune cerută din Odoo devine un job, pe care stația îl preia și îl execută."
+msgstr "Each operation requested from Odoo becomes a job, which the workstation picks up and runs."
+
+msgid "Deschideți **Contabilitate → Configurare → Joburi TC**."
+msgstr "Open **Accounting → Configuration → Joburi TC**."
+
+msgid "Verificați starea jobului: **În așteptare**, **Preluat**, **Finalizat** sau **Eroare**."
+msgstr "Check the state of the job: **Pending**, **Claimed**, **Done**, or **Error**."
+
+msgid "La **Eroare**, deschideți jobul și citiți pagina cu eroarea înainte de a-l relua."
+msgstr "For **Error**, open the job and read the tab with the error before you run it again."
+
+msgid "Nu reluați un job de încărcare la ANAF până când nu verificați în SPV că fișierul nu a ajuns deja. Altfel, puteți depune aceeași declarație de două ori."
+msgstr "Do not run an ANAF upload job again until you check in SPV that the file has not already arrived. Otherwise, you can file the same return twice."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare mesajul „Please set a VAT number for company …”."
+msgstr "The message “Please set a VAT number for company …” appears."
+
+msgid "Completați codul fiscal al companiei și apăsați din nou butonul."
+msgstr "Fill in the tax ID of the company and click the button again."
+
+msgid "Pagina de autorizare arată „Cont neasociat unei firme”."
+msgstr "The authorization page shows “Cont neasociat unei firme”."
+
+msgid "Nu continuați. Contactați suportul Terrabit."
+msgstr "Do not continue. Contact Terrabit support."
+
+msgid "Pagina de autorizare arată altă firmă sau altă adresă."
+msgstr "The authorization page shows another company or another address."
+
+msgid "Închideți pagina fără să confirmați și verificați compania selectată în Odoo."
+msgstr "Close the page without confirming and check the company selected in Odoo."
+
+msgid "Pe Odoo Online apare „Not enough credits”."
+msgstr "On Odoo Online, “Not enough credits” appears."
+
+msgid "Cumpărați credite din **Setări → Credite Terrabit → Servicii și credite**, apoi reluați autorizarea."
+msgstr "Buy credits from **Settings → Terrabit Credits → Services and Credits**, then repeat the authorization."
+
+msgid "**Văzut ultima dată** rămâne gol sau este mai vechi de o oră."
+msgstr "**Last Seen** stays empty or is older than one hour."
+
+msgid "Verificați că aplicația este pornită, apoi importați din nou fișierul de configurare."
+msgstr "Check that the application is running, then import the configuration file again."
+
+msgid "Cineva neautorizat a văzut cheia stației."
+msgstr "Someone unauthorized has seen the key of the workstation."
+
+msgid "Apăsați **Regenerează cheia**, descărcați o configurație nouă și importați-o pe stație. Cheia veche nu mai funcționează."
+msgstr "Click **Regenerate key**, download a new configuration, and import it on the workstation. The old key no longer works."
+
+msgid "Ați înlocuit certificatul digital."
+msgstr "You replaced the digital certificate."
+
+msgid "Conectați certificatul nou la stație și verificați titularul. Dacă tokenul SPV nu se mai reînnoiește, reluați pasul 1."
+msgstr "Connect the new certificate to the workstation and check the holder. If the SPV token is no longer renewed, repeat step 1."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[e-Factura pentru clienți](../contabilitate/e-factura-clienti.md)"
+msgstr "[E-Factura for customers](../contabilitate/e-factura-clienti.md)"
+
+msgid "[Mesaje SPV](../contabilitate/mesaje-spv.md)"
+msgstr "[SPV messages](../contabilitate/mesaje-spv.md)"
+
+msgid "[Validarea și depunerea declarațiilor ANAF](../contabilitate/depunere-declaratii.md)"
+msgstr "[Validating and filing ANAF returns](../contabilitate/depunere-declaratii.md)"
+

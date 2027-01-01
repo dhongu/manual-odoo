@@ -8,4 +8,5 @@ Pregătirea firmei în Odoo: datele companiei, localizarea românească, utiliza
 administrare/configurare-initiala
 administrare/utilizatori
 administrare/mai-multe-companii
+administrare/conectare-anaf
 ```
