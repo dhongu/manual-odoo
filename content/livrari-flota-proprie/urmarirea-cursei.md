@@ -5,7 +5,7 @@ Acest articol descrie cum urmăriți din birou o cursă plecată, cum înregistr
 ## Înainte de a începe
 
 - Cursa este în starea **Pe drum** sau **Finalizată**.
-- Aveți drept de utilizator în aplicația **Inventar**. Pentru corectarea unei stări aveți nevoie de drepturi de administrator de inventar.
+- Aveți rolul **Birou distribuție**. Fără el, vedeți cursa, dar nu puteți corecta o stare.
 
 ## 1. Urmăriți opririle
 
@@ -40,7 +40,7 @@ Odoo pregătește un retur pentru marfa refuzată, dar stocul crește abia după
 
 ## 4. Înregistrați rezultatele din birou
 
-Folosiți acest pas dacă șoferul nu are telefonul sau semnal.
+Folosiți acest pas dacă șoferul nu are telefonul sau semnal. Butoanele apar pentru rolurile **Birou distribuție** și **Planificator**.
 
 - În pagina **Opriri**, apăsați **Descărcată** pe rândul opririi.
 - Apăsați **Aprobă**, dacă clientul a primit marfa, sau **Refuză**, dacă a refuzat-o.
@@ -53,7 +53,7 @@ Butonul se aplică tuturor livrărilor opririi. Rezultatele înregistrate astfel
 
 ## 5. Corectați un rezultat
 
-Doar un administrator de inventar poate face acest pas.
+Doar rolul **Birou distribuție** poate face acest pas.
 
 - Deschideți livrarea și apăsați **Resetează starea**.
 - Confirmați.
@@ -82,6 +82,7 @@ După ultima oprire închisă, cursa devine **Finalizată**. Dacă s-a întors c
 |---|---|
 | „Nu sunt în camion: …” | Livrările au rămas în depozit. După finalizare, mutați-le în altă cursă. |
 | „…: nicio livrare nu poate trece în starea … din starea ei actuală.” | Rezultatul s-a schimbat din alt ecran. Reîncărcați pagina. |
+| „Doar biroul de distribuție poate reseta starea unei livrări.” | Cereți rolul **Birou distribuție** sau rugați un coleg din birou. |
 | „Marfa refuzată este deja înapoi în stoc cu …, deci starea nu se mai poate reseta.” | Corectați printr-un transfer nou. |
 | „Marfa colectată este deja înapoi în stoc cu …, deci starea nu se mai poate reseta.” | Corectați printr-un transfer nou. |
 | „Depozitul a verificat retururile din …, deci starea nu se mai poate reseta.” | Corectați printr-un transfer nou. |

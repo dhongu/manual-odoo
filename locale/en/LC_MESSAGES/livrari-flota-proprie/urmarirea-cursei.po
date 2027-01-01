@@ -26,8 +26,8 @@ msgstr "Before you start"
 msgid "Cursa este în starea **Pe drum** sau **Finalizată**."
 msgstr "The distribution has the status **On the Way** or **Done**."
 
-msgid "Aveți drept de utilizator în aplicația **Inventar**. Pentru corectarea unei stări aveți nevoie de drepturi de administrator de inventar."
-msgstr "You have user rights in the **Inventory** app. To correct a status, you need the rights of an inventory administrator."
+msgid "Aveți rolul **Birou distribuție**. Fără el, vedeți cursa, dar nu puteți corecta o stare."
+msgstr "You have the role **Distribution Office**. Without it, you can see the distribution, but you cannot correct a status."
 
 msgid "1. Urmăriți opririle"
 msgstr "1\\. Follow the stops"
@@ -89,8 +89,8 @@ msgstr "Odoo prepares a return for the refused goods, but the stock increases on
 msgid "4. Înregistrați rezultatele din birou"
 msgstr "4\\. Record the results from the office"
 
-msgid "Folosiți acest pas dacă șoferul nu are telefonul sau semnal."
-msgstr "Use this step if the driver does not have the phone or a signal."
+msgid "Folosiți acest pas dacă șoferul nu are telefonul sau semnal. Butoanele apar pentru rolurile **Birou distribuție** și **Planificator**."
+msgstr "Use this step if the driver does not have the phone or a signal. The buttons appear for the roles **Distribution Office** and **Planner**."
 
 msgid "În pagina **Opriri**, apăsați **Descărcată** pe rândul opririi."
 msgstr "In the tab **Stops**, click **Unloaded** on the row of the stop."
@@ -113,8 +113,8 @@ msgstr "**Warning:** do not close a stop while the driver completes it. Odoo doe
 msgid "5. Corectați un rezultat"
 msgstr "5\\. Correct a result"
 
-msgid "Doar un administrator de inventar poate face acest pas."
-msgstr "Only an inventory administrator can do this step."
+msgid "Doar rolul **Birou distribuție** poate face acest pas."
+msgstr "Only the role **Distribution Office** can do this step."
 
 msgid "Deschideți livrarea și apăsați **Resetează starea**."
 msgstr "Open the delivery and click **Reset Status**."
@@ -178,6 +178,12 @@ msgstr "\"…: no delivery can be set to … from its current status.\""
 
 msgid "Rezultatul s-a schimbat din alt ecran. Reîncărcați pagina."
 msgstr "The result changed on another screen. Refresh the page."
+
+msgid "„Doar biroul de distribuție poate reseta starea unei livrări.”"
+msgstr "\"Only the distribution office can reset the status of a delivery.\""
+
+msgid "Cereți rolul **Birou distribuție** sau rugați un coleg din birou."
+msgstr "Ask for the role **Distribution Office**, or ask a colleague from the office."
 
 msgid "„Marfa refuzată este deja înapoi în stoc cu …, deci starea nu se mai poate reseta.”"
 msgstr "\"The refused goods are already back in the stock with …, so the status can not be reset.\""

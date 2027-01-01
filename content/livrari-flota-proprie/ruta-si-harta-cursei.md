@@ -5,6 +5,7 @@ Acest articol descrie cum obțineți ordinea opririlor cu cei mai puțini kilome
 ## Înainte de a începe
 
 - Cursa are livrări, vehicul și starea **În planificare** sau **Pregătită**. Vedeți [Planificarea curselor zilei](planificarea-curselor.md).
+- Aveți rolul **Planificator**. Fără el, vedeți ruta, dar nu o puteți calcula sau schimba.
 - Adresa depozitului are coordonate.
 - Adresele cu program de recepție au intervalul de livrare completat.
 

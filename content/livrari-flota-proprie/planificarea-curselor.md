@@ -6,7 +6,7 @@ Acest articol descrie cum împărțiți livrările unei zile între camioane. Lu
 
 - Zonele, tipul de operație și vehiculele sunt configurate. Vedeți [Configurarea curselor](configurarea-curselor.md).
 - Comenzile de vânzare sunt confirmate, iar livrările au data planificată.
-- Aveți drept de utilizator în aplicația **Inventar**.
+- Aveți rolul **Planificator**. Vedeți [Configurarea curselor, pasul 9](configurarea-curselor.md).
 
 ## 1. Verificați zona de pe ofertă
 
@@ -129,6 +129,7 @@ Pentru a reveni, apăsați **Înapoi în planificare**.
 | „… pleacă din …, dar … pleacă din ….” | Alegeți o cursă din același depozit. |
 | „… are starea „Pe drum”, deci nu se mai pot adăuga livrări.” | Alegeți o cursă care nu a plecat. |
 | „Aceste livrări sunt validate și puteau ieși din … doar până la …” | Cereți unui administrator de inventar să facă mutarea. |
+| „Doar un planificator de curse poate muta livrările între curse.” | Cereți rolul **Planificator** sau rugați un planificator să facă mutarea. |
 | „… nu are livrări.” | Adăugați cel puțin o livrare, apoi marcați cursa pregătită. |
 | „Selectați cel puțin două curse de unit.” | Bifați încă o cursă. |
 | O comandă nouă vine după marcarea cursei | Livrarea rămâne la **Nealocate**. Trageți-o în cursă. |
