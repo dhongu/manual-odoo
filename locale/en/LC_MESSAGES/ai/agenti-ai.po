@@ -1,0 +1,366 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Agenți AI proprii"
+msgstr "Custom AI agents"
+
+msgid ""
+"Un agent AI este un asistent cu rol, instrucțiuni și documente proprii. "
+"Puteți crea, de exemplu, un agent care răspunde la întrebări despre "
+"garanție numai pe baza documentelor companiei."
+msgstr ""
+"An AI agent is an assistant with its own role, instructions, and "
+"documents. For example, you can create an agent that answers warranty "
+"questions based only on your company documents."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid ""
+"Verificați că aveți drepturi de administrator. Ceilalți utilizatori pot "
+"discuta cu agenții, dar nu îi pot modifica."
+msgstr ""
+"Make sure you have administrator rights. Other users can chat with the "
+"agents, but cannot change them."
+
+msgid ""
+"Alimentați soldul serviciului, așa cum este descris în [Soldul și "
+"consumul Odoo AI](configurarea-cheilor-ai.md)."
+msgstr ""
+"Top up the service balance, as described in [Odoo AI balance and usage"
+"](configurarea-cheilor-ai.md)."
+
+msgid ""
+"Pregătiți documentele din care agentul trebuie să răspundă și verificați "
+"că informațiile din ele sunt actuale."
+msgstr ""
+"Prepare the documents the agent must answer from and check that their "
+"information is up to date."
+
+msgid "1. Creați agentul"
+msgstr "1\\. Create the agent"
+
+msgid "Deschideți **AI → Agenți** și apăsați **Nou(ă)**."
+msgstr "Open **AI → Agents** and click **New**."
+
+msgid ""
+"Odoo creează agentul și deschide o pagină cu trei zone: conversațiile în "
+"stânga, discuția cu agentul în mijloc și setările lui în dreapta. "
+"Setările se salvează pe măsură ce le completați."
+msgstr ""
+"Odoo creates the agent and opens a page with three areas: the "
+"conversations on the left, the chat with the agent in the middle and its "
+"settings on the right. The settings are saved as you fill them in."
+
+msgid ""
+"În panoul din dreapta, înlocuiți **Agentul meu** cu numele dorit ①. "
+"Numele este văzut de utilizatori și, în chatul live, de vizitatorii site-"
+"ului."
+msgstr ""
+"In the panel on the right, replace **My agent** with the name you want ①."
+" The name is visible to users and, in the live chat, to website visitors."
+
+msgid ""
+"În fila **Instrucțiuni** ②, scrieți rolul agentului, subiectele permise, "
+"tonul și ce trebuie să facă atunci când nu știe răspunsul ③."
+msgstr ""
+"In the **Instructions** tab ②, describe the agent's role, the allowed "
+"topics, the tone and what it must do when it does not know the answer ③."
+
+msgid ""
+"![Pagina agentului, cu ① numele, ② filele de setări și ③ "
+"instrucțiunile](images/agt_01_agent.png)"
+msgstr ""
+"![The agent page, with ① the name, ② the settings tabs and ③ the "
+"instructions](images/agt_01_agent.png)"
+
+msgid "Pagina agentului, cu ① numele, ② filele de setări și ③ instrucțiunile"
+msgstr ""
+"The agent page, with ① the name, ② the settings tabs and ③ the "
+"instructions"
+
+msgid "2. Adăugați sursele"
+msgstr "2\\. Add the sources"
+
+msgid ""
+"În fila **Cunoștințe**, apăsați **Adaugă** și alegeți de unde provine "
+"informația."
+msgstr ""
+"In the **Knowledge** tab, click **Add** and choose where the information "
+"comes from."
+
+msgid ""
+"![Fereastra de adăugare a surselor, cu fișiere, linkuri, documente și "
+"articole](images/agt_02_surse.png)"
+msgstr ""
+"![The window for adding sources, with files, links, documents, and "
+"articles](images/agt_02_surse.png)"
+
+msgid ""
+"Fereastra de adăugare a surselor, cu fișiere, linkuri, documente și "
+"articole"
+msgstr "The window for adding sources, with files, links, documents, and articles"
+
+msgid "Opțiunea"
+msgstr "Option"
+
+msgid "Când o folosiți"
+msgstr "When to use it"
+
+msgid "**Încarcă un Fișier**"
+msgstr "**Upload a File**"
+
+msgid ""
+"documentul este pe calculator, de exemplu în format PDF, Word, Excel sau "
+"text"
+msgstr ""
+"the document is on your computer, for example in PDF, Word, Excel, or "
+"text format"
+
+msgid "**Adaugă un Link**"
+msgstr "**Add a Link**"
+
+msgid "informația se află pe o pagină web"
+msgstr "the information is on a web page"
+
+msgid "**Adaugă din aplicația Documente**"
+msgstr "**Add from Documents**"
+
+msgid "fișierul există deja în aplicația **Documente**"
+msgstr "the file already exists in the **Documents** app"
+
+msgid "**Adaugă din Cunoștințe**"
+msgstr "**Add from Knowledge**"
+
+msgid "informația este scrisă într-un articol din **Cunoștințe**"
+msgstr "the information is written in a **Knowledge** article"
+
+msgid ""
+"Activați **Limitează răspunsurile la surse** ①, dacă agentul trebuie să "
+"răspundă numai din documentele pe care i le dați."
+msgstr ""
+"Turn on **Restrict answers to Sources** ①, if the agent must answer only "
+"from the documents you give it."
+
+msgid ""
+"Așteptați până când starea sursei trece din „processing” în „indexed” ②, "
+"deoarece agentul nu folosește sursa mai devreme."
+msgstr ""
+"Wait until the status of the source changes from “processing” to "
+"“indexed” ②, because the agent does not use the source earlier."
+
+msgid ""
+"![Sursa procesată, cu ① limitarea răspunsurilor la surse și ② starea "
+"indexed](images/agt_03_indexat.png)"
+msgstr ""
+"![The processed source, with ① the restriction to sources and ② the "
+"indexed status](images/agt_03_indexat.png)"
+
+msgid "Sursa procesată, cu ① limitarea răspunsurilor la surse și ② starea indexed"
+msgstr ""
+"The processed source, with ① the restriction to sources and ② the indexed"
+" status"
+
+msgid ""
+"**Atenție:** oricine discută cu agentul poate afla informații din surse. "
+"Nu adăugați documente confidențiale la un agent folosit pe site."
+msgstr ""
+"**Warning:** anyone who chats with the agent can find out information "
+"from the sources. Do not add confidential documents to an agent used on "
+"the website."
+
+msgid "3. Alegeți ce poate face agentul"
+msgstr "3\\. Choose what the agent can do"
+
+msgid ""
+"În fila **Aptitudini**, la **Unelte**, dezactivați acțiunile de care "
+"agentul nu are nevoie. Numele uneltelor sunt afișate în engleză."
+msgstr ""
+"In the **Skills** tab, under **Tools**, turn off the actions that the "
+"agent does not need."
+
+msgid "Unealta"
+msgstr "Tool"
+
+msgid "Ce permite"
+msgstr "What it allows"
+
+msgid "**Generate Image**"
+msgstr "**Generate Image**"
+
+msgid "crearea de imagini"
+msgstr "creating images"
+
+msgid "**Web Search**"
+msgstr "**Web Search**"
+
+msgid "căutarea pe internet"
+msgstr "searching the internet"
+
+msgid "**Self Update**"
+msgstr "**Self Update**"
+
+msgid "modificarea propriilor setări, la cererea din conversație"
+msgstr "changing its own settings, when asked in the chat"
+
+msgid ""
+"La **Aptitudini**, apăsați **Adaugă** numai dacă agentul trebuie să "
+"lucreze cu datele din Odoo."
+msgstr ""
+"Under **Skills**, click **Add** only if the agent must work with the data"
+" in Odoo."
+
+msgid ""
+"De exemplu, **Search Database** îi permite să caute în baza de date, iar "
+"**Update Records** îi permite să modifice înregistrări."
+msgstr ""
+"For example, **Search Database** lets it search the database, and "
+"**Update Records** lets it change records."
+
+msgid ""
+"**Atenție:** un agent care răspunde la întrebări din documente nu are "
+"nevoie de aptitudini suplimentare. Nu adăugați **Update Records** sau "
+"**Create Records** la un agent folosit pe site."
+msgstr ""
+"**Warning:** an agent that answers questions from documents does not need"
+" additional skills. Do not add **Update Records** or **Create Records** "
+"to an agent used on the website."
+
+msgid "4. Testați agentul"
+msgstr "4\\. Test the agent"
+
+msgid ""
+"În zona din mijloc, puneți câteva întrebări al căror răspuns îl "
+"cunoașteți."
+msgstr "In the middle area, ask a few questions whose answers you know."
+
+msgid ""
+"Întrebați și ceva ce nu se găsește în surse, pentru a verifica dacă "
+"agentul recunoaște că nu știe."
+msgstr ""
+"Also ask something that is not in the sources, to check whether the agent"
+" admits that it does not know."
+
+msgid ""
+"Dacă răspunsurile nu sunt potrivite, completați instrucțiunile sau "
+"documentele, apăsați **Conversație** și repetați testul."
+msgstr ""
+"If the answers are not suitable, complete the instructions or the "
+"documents, click **Chat** and repeat the test."
+
+msgid ""
+"![Conversația de test, cu un răspuns luat din documentul despre "
+"garanție](images/agt_04_test.png)"
+msgstr ""
+"![The test conversation, with an answer taken from the warranty "
+"document](images/agt_04_test.png)"
+
+msgid "Conversația de test, cu un răspuns luat din documentul despre garanție"
+msgstr "The test conversation, with an answer taken from the warranty document"
+
+msgid "Fila **Usage** arată costul conversației deschise."
+msgstr "The **Usage** tab shows the cost of the open conversation."
+
+msgid "5. Folosiți agentul"
+msgstr "5\\. Use the agent"
+
+msgid ""
+"Apăsați **Ctrl+K** (**Cmd+K** pe Mac), tastați „@” și selectați agentul, "
+"pentru a începe o conversație din orice aplicație."
+msgstr ""
+"Press **Ctrl+K** (**Cmd+K** on Mac), type “@” and select the agent to "
+"start a conversation from any app."
+
+msgid ""
+"Puteți pune același agent și pe site, așa cum este descris în [Agentul AI"
+" în chatul live](ai-live-chat.md)."
+msgstr ""
+"You can also put the same agent on the website, as described in [The AI "
+"agent in live chat](ai-live-chat.md)."
+
+msgid ""
+"Agentul poate porni și singur. În fila **Declanșatoare**, alegeți "
+"momentul: după un program, la o dată din înregistrare, după creare sau "
+"după actualizare."
+msgstr ""
+"The agent can also start by itself. In the **Triggers** tab, choose the "
+"moment: on a schedule, on a date from the record, after creation or after"
+" an update."
+
+msgid ""
+"**Atenție:** un declanșator consumă din sold la fiecare rulare. Testați "
+"întâi agentul manual, apoi adăugați declanșatorul."
+msgstr ""
+"**Warning:** a trigger uses the balance every time it runs. Test the "
+"agent manually first, then add the trigger."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Sursa rămâne în „processing” sau trece în „failed”"
+msgstr "The source stays in “processing” or changes to “failed”"
+
+msgid ""
+"Verificați că fișierul conține text, nu numai imagini scanate, apoi "
+"reluați prelucrarea din meniul sursei."
+msgstr ""
+"Check that the file contains text, not only scanned images, then restart "
+"the processing from the source menu."
+
+msgid "Agentul dă informații vechi"
+msgstr "The agent gives outdated information"
+
+msgid ""
+"Înlocuiți documentul din fila **Cunoștințe** cu varianta actuală și "
+"repetați testul."
+msgstr ""
+"Replace the document in the **Knowledge** tab with the current version "
+"and repeat the test."
+
+msgid "Agentul răspunde din cunoștințe generale"
+msgstr "The agent answers from general knowledge"
+
+msgid ""
+"Activați **Limitează răspunsurile la surse** și precizați în instrucțiuni"
+" că nu are voie să răspundă din alte informații."
+msgstr ""
+"Turn on **Restrict answers to Sources** and state in the instructions "
+"that it may not answer from other information."
+
+msgid "Nu mai aveți nevoie de agent"
+msgstr "You no longer need the agent"
+
+msgid "Deschideți meniul din dreapta numelui și alegeți **Arhivează**."
+msgstr "Open the menu to the right of the name and choose **Archive**."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Agentul AI în chatul live](ai-live-chat.md)"
+msgstr "[The AI agent in live chat](ai-live-chat.md)"
+
+msgid "[Întrebări adresate asistentului AI](intreaba-ai.md)"
+msgstr "[Asking the AI assistant](intreaba-ai.md)"
+
+msgid "**Proces:** AI005"
+msgstr "**Process:** AI005"
+
