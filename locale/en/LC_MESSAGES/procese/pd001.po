@@ -1,0 +1,199 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "PD001 – Pregătirea fabricației"
+msgstr "PD001 – Preparing production"
+
+msgid "Firma descrie cum se fabrică un produs: materialele, operațiile și locurile de lucru. Comenzile de producție și costul pornesc de la aceste date."
+msgstr "The company describes how a product is manufactured: the materials, the operations and the work centers. The manufacturing orders and the cost start from this data."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Firma începe să fabrice un produs nou sau schimbă rețeta."
+msgstr "The company starts to manufacture a new product or changes the recipe."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Produsul are listă de materiale, operații și cost estimat verificat."
+msgstr "The product has a bill of materials, operations and a checked estimated cost."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare produs nou sau modificat."
+msgstr "At each new or changed product."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Centrele de lucru](../productie/definire-centre-de-lucru.md#3-completați-numele-și-codul)**"
+msgstr "**[Work centers](../productie/definire-centre-de-lucru.md#3-completați-numele-și-codul)**"
+
+msgid "*Tehnolog*"
+msgstr "*Process engineer*"
+
+msgid "Creați locurile de lucru, cu programul lor."
+msgstr "Create the work centers, with their working hours."
+
+msgid "Rezultă: Centru de lucru"
+msgstr "Result: Work center"
+
+msgid "**[Costul pe oră](../productie/definire-centre-de-lucru.md#4-setați-eficiența-timpii-și-costul)**"
+msgstr "**[Cost per hour](../productie/definire-centre-de-lucru.md#4-setați-eficiența-timpii-și-costul)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Stabiliți tariful pe oră al fiecărui centru."
+msgstr "Set the hourly rate of each work center."
+
+msgid "Rezultă: Tarif stabilit"
+msgstr "Result: Rate set"
+
+msgid "**[Lista de materiale](../productie/gestionare-liste-de-materiale.md#3-selectați-produsul-finit)**"
+msgstr "**[Bill of materials](../productie/gestionare-liste-de-materiale.md#3-selectați-produsul-finit)**"
+
+msgid "Alegeți produsul finit și cantitatea de referință."
+msgstr "Select the finished product and the reference quantity."
+
+msgid "Rezultă: Listă de materiale"
+msgstr "Result: Bill of materials"
+
+msgid "**[Componentele](../productie/gestionare-liste-de-materiale.md#4-adăugați-componentele)**"
+msgstr "**[Components](../productie/gestionare-liste-de-materiale.md#4-adăugați-componentele)**"
+
+msgid "Adăugați componentele și cantitatea fiecăreia."
+msgstr "Add the components and the quantity of each one."
+
+msgid "Rezultă: Componente complete"
+msgstr "Result: Complete components"
+
+msgid "**[Operațiile](../productie/gestionare-operatii-productie.md#3-completați-detaliile-operației)**"
+msgstr "**[Operations](../productie/gestionare-operatii-productie.md#3-completați-detaliile-operației)**"
+
+msgid "Adăugați operațiile, durata și, dacă aveți funcția de calitate, instrucțiunile."
+msgstr "Add the operations, the duration and, if you have the quality feature, the instructions."
+
+msgid "Rezultă: Operații definite"
+msgstr "Result: Operations defined"
+
+msgid "**[Verificarea costului](../productie/gestionare-liste-de-materiale.md#6-salvați-lista)**"
+msgstr "**[Checking the cost](../productie/gestionare-liste-de-materiale.md#6-salvați-lista)**"
+
+msgid "Verificați costul estimat al rețetei."
+msgstr "Check the estimated cost of the recipe."
+
+msgid "Rezultă: Cost estimat verificat"
+msgstr "Result: Checked estimated cost"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Tehnolog"
+msgstr "Process engineer"
+
+msgid "Definește materialele, operațiile și duratele."
+msgstr "Defines the materials, the operations and the durations."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Stabilește tariful pe oră și verifică costul estimat."
+msgstr "Sets the hourly rate and checks the estimated cost."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsul finit și componentele există și au costul completat. Vedeți [Gestionare produse](../inventar/gestionare-produse.md)."
+msgstr "The finished product and the components exist and have the cost filled in. See [Product management](../inventar/gestionare-produse.md)."
+
+msgid "Comenzile de lucru sunt activate, dacă firma urmărește operațiile."
+msgstr "Work orders are enabled, if the company tracks the operations."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Lista are toate componentele, cu unitățile de măsură corecte."
+msgstr "The bill of materials has all the components, with the correct units of measure."
+
+msgid "Cantitățile corespund cantității de referință a listei."
+msgstr "The quantities match the reference quantity of the bill of materials."
+
+msgid "Fiecare operație are centru de lucru și durată."
+msgstr "Each operation has a work center and a duration."
+
+msgid "Tariful pe oră este aprobat de contabil."
+msgstr "The hourly rate is approved by the accountant."
+
+msgid "Costul estimat este apropiat de calculul firmei."
+msgstr "The estimated cost is close to the company's calculation."
+
+msgid "O comandă de probă folosește componentele corecte."
+msgstr "A test order uses the correct components."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Lista este gata și începe fabricația."
+msgstr "The bill of materials is ready and production starts."
+
+msgid "[PD004 – Comenzi de producție](pd004.md)"
+msgstr "[PD004 – Manufacturing orders](pd004.md)"
+
+msgid "Produsul se vinde neasamblat, ca set."
+msgstr "The product is sold unassembled, as a kit."
+
+msgid "[PD015 – Vânzare de produse de tip kit](pd015.md)"
+msgstr "[PD015 – Sale of kit products](pd015.md)"
+
+msgid "Produsul are variante."
+msgstr "The product has variants."
+
+msgid "[ST002 – Variante și atribute](../inventar/variante-si-atribute.md)"
+msgstr "[ST002 – Variants and attributes](../inventar/variante-si-atribute.md)"
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Gestionare liste de materiale](../productie/gestionare-liste-de-materiale.md)"
+msgstr "[Manage bills of materials](../productie/gestionare-liste-de-materiale.md)"
+
+msgid "[Gestionare operații producție](../productie/gestionare-operatii-productie.md)"
+msgstr "[Manage manufacturing operations](../productie/gestionare-operatii-productie.md)"
+
+msgid "[Definire centre de lucru](../productie/definire-centre-de-lucru.md)"
+msgstr "[Define work centers](../productie/definire-centre-de-lucru.md)"
+

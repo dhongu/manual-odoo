@@ -1,0 +1,265 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "VZ003 – Comandă de vânzare - servicii"
+msgstr "VZ003 – Sales order - services"
+
+msgid "Clientul comandă un serviciu la preț stabilit. Serviciul nu are stoc, deci comanda nu are livrare."
+msgstr "The customer orders a service at an agreed price. The service has no stock, so the order has no delivery."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Clientul cere o ofertă pentru un serviciu."
+msgstr "The customer asks for a quotation for a service."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Serviciul este prestat, iar factura este confirmată și transmisă."
+msgstr "The service is performed and the invoice is confirmed and sent."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare comandă sau la fiecare etapă de prestare."
+msgstr "At each order or at each stage of the service."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Oferta](../vanzari/comanda-de-vanzare-servicii.md#2-creați-oferta-și-confirmați-comanda)**"
+msgstr "**[Quotation](../vanzari/comanda-de-vanzare-servicii.md#2-creați-oferta-și-confirmați-comanda)**"
+
+msgid "*Vânzător*"
+msgstr "*Salesperson*"
+
+msgid "Alegeți clientul, serviciul și cantitatea."
+msgstr "Select the customer, the service and the quantity."
+
+msgid "Rezultă: Ofertă"
+msgstr "Result: Quotation"
+
+msgid "**[Confirmarea comenzii](../vanzari/comanda-de-vanzare-servicii.md#2-creați-oferta-și-confirmați-comanda)**"
+msgstr "**[Order confirmation](../vanzari/comanda-de-vanzare-servicii.md#2-creați-oferta-și-confirmați-comanda)**"
+
+msgid "Confirmați după acceptul clientului. Odoo nu creează livrare."
+msgstr "Confirm after the customer accepts. Odoo does not create a delivery."
+
+msgid "Rezultă: Comandă de vânzare"
+msgstr "Result: Sales order"
+
+msgid "**[Prestarea serviciului](../vanzari/comanda-de-vanzare-servicii.md#dacă-facturați-pe-cantități-livrate)**"
+msgstr "**[Performing the service](../vanzari/comanda-de-vanzare-servicii.md#dacă-facturați-pe-cantități-livrate)**"
+
+msgid "*Prestator*"
+msgstr "*Service provider*"
+
+msgid "Prestați serviciul. La facturarea pe cantități livrate, cantitatea prestată se completează pe comandă."
+msgstr "Perform the service. If you invoice on delivered quantities, the performed quantity is filled in on the order."
+
+msgid "Rezultă: Cantitate prestată"
+msgstr "Result: Performed quantity"
+
+msgid "**[Factura](../vanzari/comanda-de-vanzare-servicii.md#3-creați-și-confirmați-factura)**"
+msgstr "**[Invoice](../vanzari/comanda-de-vanzare-servicii.md#3-creați-și-confirmați-factura)**"
+
+msgid "*Facturare*"
+msgstr "*Invoicing*"
+
+msgid "Creați factura și verificați taxa și contul de venit."
+msgstr "Create the invoice and check the tax and the income account."
+
+msgid "Rezultă: Factură postată"
+msgstr "Result: Posted bill"
+
+msgid "**[Transmiterea în e-Factura](../contabilitate/e-factura-clienti.md)**"
+msgstr "**[Sending to e-Factura](../contabilitate/e-factura-clienti.md)**"
+
+msgid "Trimiteți factura și urmăriți răspunsul ANAF."
+msgstr "Send the invoice and follow the ANAF response."
+
+msgid "Rezultă: Factură validată de ANAF"
+msgstr "Result: Invoice validated by ANAF"
+
+msgid "**[Verificarea notei contabile](../vanzari/comanda-de-vanzare-servicii.md#4-verificați-nota-contabilă)**"
+msgstr "**[Checking the journal entry](../vanzari/comanda-de-vanzare-servicii.md#4-verificați-nota-contabilă)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Verificați contul de venit și perioada."
+msgstr "Check the income account and the period."
+
+msgid "Rezultă: Venit verificat"
+msgstr "Result: Checked income"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Vânzător"
+msgstr "Salesperson"
+
+msgid "Întocmește oferta și confirmă comanda."
+msgstr "Prepares the quotation and confirms the order."
+
+msgid "Prestator"
+msgstr "Service provider"
+
+msgid "Prestează serviciul și comunică ce a lucrat."
+msgstr "Performs the service and reports the work done."
+
+msgid "Facturare"
+msgstr "Invoicing"
+
+msgid "Completează cantitatea prestată, creează și trimite factura."
+msgstr "Fills in the performed quantity, creates and sends the invoice."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Verifică venitul și TVA-ul."
+msgstr "Checks the income and the VAT."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Serviciul are tipul, taxa și categoria potrivite. Vedeți [Comandă de vânzare - servicii](../vanzari/comanda-de-vanzare-servicii.md#1-configurați-serviciul)."
+msgstr "The service has the correct type, tax and category. See [Sales order - services](../vanzari/comanda-de-vanzare-servicii.md#1-configurați-serviciul)."
+
+msgid "Politica de facturare este stabilită: la comandă sau după prestare."
+msgstr "The invoicing policy is set: at order or after performance."
+
+msgid "Categoria serviciilor are contul de venit stabilit cu contabilul."
+msgstr "The service category has the income account agreed with the accountant."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Factura, valoarea fără TVA"
+msgstr "Bill, amount without VAT"
+
+msgid "4111 Clienți"
+msgstr "4111 Customers"
+
+msgid "704 Venituri din servicii prestate"
+msgstr "704 Revenue from services rendered"
+
+msgid "Factura, TVA"
+msgstr "Bill, VAT"
+
+msgid "4427 TVA colectată"
+msgstr "4427 Output VAT"
+
+msgid "Dacă facturați înainte de prestare, TVA se datorează de la data facturii, iar contabilul înregistrează venitul la prestare, de exemplu prin 472. Serviciile prestate și nefacturate la sfârșitul lunii se înregistrează pe 418."
+msgstr "If you invoice before the service is performed, VAT is due from the invoice date, and the accountant records the income when the service is performed, for example through 472. The services performed and not invoiced at the end of the month are recorded on 418."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Comanda nu are livrare pentru serviciu."
+msgstr "The order has no delivery for the service."
+
+msgid "Cantitatea facturată este egală cu cantitatea prestată sau cu cea convenită în contract."
+msgstr "The invoiced quantity is equal to the performed quantity or to the one agreed in the contract."
+
+msgid "Factura are taxa pentru servicii, nu pe cea pentru bunuri."
+msgstr "The invoice has the tax for services, not the one for goods."
+
+msgid "Venitul este pe contul de servicii, nu pe cel de mărfuri."
+msgstr "The income is on the account for services, not on the one for goods."
+
+msgid "Factura este validată în e-Factura."
+msgstr "The invoice is validated in e-Factura."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Comanda are și produse din stoc."
+msgstr "The order also has products from stock."
+
+msgid "[VZ001 – Comenzi de vânzare - livrare integrală](vz001.md)"
+msgstr "[VZ001 – Sales orders - full delivery](vz001.md)"
+
+msgid "Clientul plătește un avans."
+msgstr "The customer pays an advance."
+
+msgid "[VZ007 – Vânzare cu factură de avans](vz007.md)"
+msgstr "[VZ007 – Sale with an advance invoice](vz007.md)"
+
+msgid "Clientul primește o reducere."
+msgstr "The customer receives a discount."
+
+msgid "[VZ005 – Comandă de vânzare cu reducere](vz005.md)"
+msgstr "[VZ005 – Sales order with a discount](vz005.md)"
+
+msgid "Serviciul se repetă lunar, pe bază de abonament."
+msgstr "The service repeats every month, based on a subscription."
+
+msgid "[AB003 – Comandă de vânzare abonament](../abonamente/comanda-de-vanzare-abonament.md)"
+msgstr "[AB003 – Subscription sales order](../abonamente/comanda-de-vanzare-abonament.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 281 și 282 – faptul generator și exigibilitatea TVA, inclusiv la facturarea înainte de prestare."
+msgstr "Law 227/2015 (Fiscal Code), art. 281 and 282 – the chargeable event and the chargeability of VAT, including for invoicing before the service is performed."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 278 – locul prestării serviciilor."
+msgstr "Law 227/2015 (Fiscal Code), art. 278 – the place of supply of services."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 319 – conținutul facturii și termenul de emitere."
+msgstr "Law 227/2015 (Fiscal Code), art. 319 – the content of the invoice and the deadline for issuing it."
+
+msgid "OUG 120/2021 – transmiterea facturilor în sistemul RO e-Factura."
+msgstr "OUG 120/2021 (emergency ordinance) – sending invoices to the RO e-Factura system."
+
+msgid "OMFP 1802/2014 – înregistrarea veniturilor din servicii în perioada prestării."
+msgstr "OMFP 1802/2014 – recording income from services in the period in which they are performed."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Comandă de vânzare - servicii](../vanzari/comanda-de-vanzare-servicii.md)"
+msgstr "[Sales order - services](../vanzari/comanda-de-vanzare-servicii.md)"
+

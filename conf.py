@@ -66,7 +66,10 @@ html_sidebars = {
 }
 
 # Căutarea găsește cuvintele și când sunt scrise fără diacritice („inchidere” → „închidere”).
+import json  # noqa: E402
+import re  # noqa: E402
 import unicodedata  # noqa: E402
+from pathlib import Path  # noqa: E402
 
 from docutils import nodes  # noqa: E402
 from sphinx.search import languages  # noqa: E402
@@ -117,11 +120,19 @@ def adauga_limbile(app, pagename, templatename, context, doctree):
         for cod, (nume, folder) in LIMBI.items()
     ]
     context["folder_limba"] = LIMBI[LIMBA][1]
+    if pagename.split("/")[0] == "procese":  # pagini generate: nu se modifică în acest repo
+        context["theme_top_of_page_buttons"] = []
     if doctree is not None:
         context["metatags"] = context.get("metatags", "") + "".join(
             f'\n<link rel="alternate" hreflang="{cod}" href="{ADRESA}{folder}{pagename}.html">'
             for cod, (_nume, folder) in LIMBI.items()
         )
+
+
+ETICHETE_PROCES = ("Proces:", "Procese:", "Process:", "Processes:")
+# {codul procesului: pagina lui}; o pagină poate acoperi mai multe coduri. Fișierul este generat, ca paginile.
+_pagini = Path(__file__).parent / "content" / "procese" / "pagini.json"
+PAGINI_PROCES = json.loads(_pagini.read_text(encoding="utf-8")) if _pagini.is_file() else {}
 
 
 def documentatia_odoo(app, doctree, docname):
@@ -134,7 +145,33 @@ def documentatia_odoo(app, doctree, docname):
             link["refuri"] = adresa.replace("/ro/", "/", 1)
 
 
+COD_PROCES = re.compile(r"[A-Za-z]+\d+")
+
+
+def leaga_codurile(app, doctree, docname):
+    """Codurile din „**Proces:** VZ001”, la finalul articolului, duc la pagina procesului, dacă există."""
+    if docname.split("/")[0] == "procese":
+        return
+    for paragraf in doctree.findall(nodes.paragraph):
+        copii = [n for n in paragraf.children if n.astext()]  # MyST pune un text gol înaintea îngroșării
+        inceput = copii[0] if copii else None
+        if not isinstance(inceput, nodes.strong) or inceput.astext() not in ETICHETE_PROCES:
+            continue
+        for text in [n for n in copii[1:] if isinstance(n, nodes.Text)]:
+            noi, pozitie, sir = [], 0, text.astext()
+            for m in COD_PROCES.finditer(sir):
+                pagina = PAGINI_PROCES.get(m[0])
+                if not pagina or pagina not in app.env.found_docs:
+                    continue
+                noi += [nodes.Text(sir[pozitie : m.start()])]
+                noi += [nodes.reference("", m[0], internal=True, refuri=app.builder.get_relative_uri(docname, pagina))]
+                pozitie = m.end()
+            if noi:
+                paragraf.replace(text, [*noi, nodes.Text(sir[pozitie:])])
+
+
 def setup(app):
+    app.connect("doctree-resolved", leaga_codurile)
     app.connect("doctree-resolved", documentatia_odoo)
     app.connect("html-page-context", adauga_limbile)
     app.connect("build-finished", traduce_etichetele)

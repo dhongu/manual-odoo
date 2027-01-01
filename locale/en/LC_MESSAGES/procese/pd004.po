@@ -1,0 +1,244 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "PD004 – Comenzi de producție"
+msgstr "PD004 – Manufacturing orders"
+
+msgid "Secția fabrică un produs după lista lui de materiale. Componentele se scad din stoc, iar produsul finit intră în stoc la costul de producție."
+msgstr "The production department manufactures a product from its bill of materials. The components leave the stock, and the finished product enters the stock at production cost."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Este nevoie de un produs fabricat, pentru stoc sau pentru o comandă."
+msgstr "A manufactured product is needed, for stock or for an order."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Produsul finit este în stoc, iar componentele sunt consumate."
+msgstr "The finished product is in stock and the components are consumed."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare lot de fabricație."
+msgstr "At each production batch."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Comanda de producție](../productie/comenzi-de-productie.md#2-completați-și-confirmați-comanda)**"
+msgstr "**[Manufacturing order](../productie/comenzi-de-productie.md#2-completați-și-confirmați-comanda)**"
+
+msgid "*Planificator*"
+msgstr "*Planner*"
+
+msgid "Alegeți produsul și cantitatea, apoi confirmați comanda."
+msgstr "Select the product and the quantity, then confirm the order."
+
+msgid "Rezultă: Comandă confirmată"
+msgstr "Result: Confirmed order"
+
+msgid "**[Verificarea componentelor](../productie/comenzi-de-productie.md#3-verificați-componentele)**"
+msgstr "**[Checking the components](../productie/comenzi-de-productie.md#3-verificați-componentele)**"
+
+msgid "Verificați dacă toate componentele sunt disponibile."
+msgstr "Check that all components are available."
+
+msgid "Rezultă: Componente rezervate"
+msgstr "Result: Reserved components"
+
+msgid "**[Execuția operațiilor](../productie/gestionare-comenzi-de-lucru.md)**"
+msgstr "**[Performing the operations](../productie/gestionare-comenzi-de-lucru.md)**"
+
+msgid "*Operator*"
+msgstr "*Operator*"
+
+msgid "Porniți și încheiați operațiile, dacă firma urmărește timpii."
+msgstr "Start and finish the operations, if the company tracks the times."
+
+msgid "Rezultă: Timpi înregistrați"
+msgstr "Result: Recorded times"
+
+msgid "**[Înregistrarea producției](../productie/comenzi-de-productie.md#4-introduceți-cantitatea-produsă)**"
+msgstr "**[Recording the production](../productie/comenzi-de-productie.md#4-introduceți-cantitatea-produsă)**"
+
+msgid "Introduceți cantitatea fabricată și încheiați comanda."
+msgstr "Enter the manufactured quantity and close the order."
+
+msgid "Rezultă: Comandă efectuată"
+msgstr "Result: Order done"
+
+msgid "**[Verificarea costului](../productie/comenzi-de-productie.md#5-verificați-mișcările-și-costul)**"
+msgstr "**[Checking the cost](../productie/comenzi-de-productie.md#5-verificați-mișcările-și-costul)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Verificați mișcările de stoc și costul pe unitate."
+msgstr "Check the stock moves and the unit cost."
+
+msgid "Rezultă: Cost verificat"
+msgstr "Result: Checked cost"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Planificator"
+msgstr "Planner"
+
+msgid "Creează și confirmă comanda de producție."
+msgstr "Creates and confirms the manufacturing order."
+
+msgid "Operator"
+msgstr "Operator"
+
+msgid "Fabrică produsul și înregistrează cantitatea."
+msgstr "Manufactures the product and records the quantity."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Verifică notele și producția neterminată."
+msgstr "Checks the entries and the unfinished production."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsul finit are o listă de materiale. Vedeți [Gestionare liste de materiale](../productie/gestionare-liste-de-materiale.md)."
+msgstr "The finished product has a bill of materials. See [Manage bills of materials](../productie/gestionare-liste-de-materiale.md)."
+
+msgid "Operațiile sunt definite, dacă manopera intră în cost. Vedeți [Gestionare operații producție](../productie/gestionare-operatii-productie.md)."
+msgstr "The operations are defined, if labor is included in the cost. See [Manage manufacturing operations](../productie/gestionare-operatii-productie.md)."
+
+msgid "Centrele de lucru au tariful pe oră stabilit cu contabilul și comparat periodic cu costul real. Vedeți [Definire centre de lucru](../productie/definire-centre-de-lucru.md)."
+msgstr "The work centers have the hourly rate agreed with the accountant and compared regularly with the real cost. See [Define work centers](../productie/definire-centre-de-lucru.md)."
+
+msgid "Categoriile de produse au conturile de materii prime și de produse finite stabilite cu contabilul."
+msgstr "The product categories have the raw material and finished product accounts agreed with the accountant."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Consumul materiilor prime"
+msgstr "Raw material consumption"
+
+msgid "601 Cheltuieli cu materiile prime"
+msgstr "601 Raw material expenses"
+
+msgid "301 Materii prime"
+msgstr "301 Raw materials"
+
+msgid "Obținerea produsului finit, la costul de producție"
+msgstr "Output of the finished product, at production cost"
+
+msgid "345 Produse finite"
+msgstr "345 Finished products"
+
+msgid "711 Venituri aferente costurilor stocurilor de produse"
+msgstr "711 Income related to the cost of inventories of products"
+
+msgid "Notele apar numai la categoriile de produse cu evaluare perpetuă a stocului. Costul produsului include materialele și operațiile, după tariful centrului de lucru. Salariile și celelalte cheltuieli se înregistrează separat, în contabilitate."
+msgstr "The entries appear only for product categories with perpetual stock valuation. The product cost includes the materials and the operations, at the work center rate. The salaries and other expenses are recorded separately, in accounting."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Lista de materiale de pe comandă este cea corectă."
+msgstr "The bill of materials on the order is the correct one."
+
+msgid "Componentele consumate în Odoo sunt cele consumate în secție."
+msgstr "The components consumed in Odoo are the ones consumed in production."
+
+msgid "Stocul produsului finit a crescut cu cantitatea fabricată."
+msgstr "The stock of the finished product increased by the manufactured quantity."
+
+msgid "Costul pe unitate este apropiat de costul estimat."
+msgstr "The unit cost is close to the estimated cost."
+
+msgid "Consumul este înregistrat pe 601 și 301, iar produsul finit pe 345 și 711."
+msgstr "The consumption is recorded on 601 and 301, and the finished product on 345 and 711."
+
+msgid "Comenzile neterminate la sfârșitul lunii sunt pe lista pentru contabil, pentru contul 331."
+msgstr "The orders not finished at the end of the month are on the list for the accountant, for account 331."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Produsul se fabrică pentru o comandă de client."
+msgstr "The product is manufactured for a customer order."
+
+msgid "[VZ020 – Vânzare de produse făcute la comandă (MTO)](vz020.md)"
+msgstr "[VZ020 – Selling made-to-order products (MTO)](vz020.md)"
+
+msgid "Produsul se desface în componente."
+msgstr "The product is taken apart into components."
+
+msgid "[PD008 – Gestionare comenzi de dezmembrare](pd008.md)"
+msgstr "[PD008 – Manage unbuild orders](pd008.md)"
+
+msgid "Lista de materiale trebuie corectată."
+msgstr "The bill of materials needs to be corrected."
+
+msgid "[PD001 – Gestionare liste de materiale](pd001.md)"
+msgstr "[PD001 – Manage bills of materials](pd001.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "OMFP 1802/2014 – evaluarea la cost de producție a produselor finite, consumul de materii prime și producția în curs de execuție."
+msgstr "OMFP 1802/2014 – valuation of finished products at production cost, consumption of raw materials and work in progress."
+
+msgid "OMFP 2634/2015 – bonul de consum și bonul de predare a produselor."
+msgstr "OMFP 2634/2015 – the consumption voucher and the product handover voucher."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Comenzi de producție](../productie/comenzi-de-productie.md)"
+msgstr "[Manufacturing orders](../productie/comenzi-de-productie.md)"
+
+msgid "[Gestionare comenzi de lucru](../productie/gestionare-comenzi-de-lucru.md)"
+msgstr "[Manage work orders](../productie/gestionare-comenzi-de-lucru.md)"
+

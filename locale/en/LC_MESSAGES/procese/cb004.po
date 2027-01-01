@@ -1,0 +1,238 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "CB004 – Reconcilierea extraselor bancare"
+msgstr "CB004 – Reconciling bank statements"
+
+msgid "Contabilul importă extrasul și leagă fiecare tranzacție de factura, plata sau contul ei."
+msgstr "The accountant imports the statement and links each transaction to its invoice, payment or account."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Banca a emis extrasul de cont."
+msgstr "The bank issued the bank statement."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Toate tranzacțiile sunt reconciliate, iar soldul din Odoo este egal cu cel din extras."
+msgstr "All transactions are reconciled, and the balance in Odoo is equal to the balance on the statement."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare extras de cont."
+msgstr "For each bank statement."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Importul extrasului](../contabilitate/reconcilieri-extrase-standard-odoo.md#1-importați-extrasul-din-fișier)**"
+msgstr "**[Importing the statement](../contabilitate/reconcilieri-extrase-standard-odoo.md#1-importați-extrasul-din-fișier)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Importați fișierul băncii și verificați coloanele."
+msgstr "Import the bank file and check the columns."
+
+msgid "Rezultă: Tranzacții importate"
+msgstr "Result: Transactions imported"
+
+msgid "**[Potrivirea automată](../contabilitate/reconcilieri-extrase-standard-odoo.md#2-verificați-ecranul-de-potrivire)**"
+msgstr "**[Automatic matching](../contabilitate/reconcilieri-extrase-standard-odoo.md#2-verificați-ecranul-de-potrivire)**"
+
+msgid "Verificați tranzacțiile potrivite de Odoo și soldul băncii."
+msgstr "Check the transactions matched by Odoo and the bank balance."
+
+msgid "Rezultă: Potriviri verificate"
+msgstr "Result: Matches checked"
+
+msgid "**[Facturile](../contabilitate/reconcilieri-extrase-standard-odoo.md#4-reconciliați-cu-o-factură)**"
+msgstr "**[The invoices](../contabilitate/reconcilieri-extrase-standard-odoo.md#4-reconciliați-cu-o-factură)**"
+
+msgid "Legați încasările și plățile rămase de facturile lor."
+msgstr "Link the remaining receipts and payments to their invoices."
+
+msgid "Rezultă: Facturi închise"
+msgstr "Result: Invoices closed"
+
+msgid "**[Diferențele](../contabilitate/reconcilieri-extrase-standard-odoo.md#5-tratați-suma-care-rămâne)**"
+msgstr "**[The differences](../contabilitate/reconcilieri-extrase-standard-odoo.md#5-tratați-suma-care-rămâne)**"
+
+msgid "Tratați suma rămasă: altă factură, avans sau plată greșită."
+msgstr "Handle the remaining amount: another invoice, an advance or a wrong payment."
+
+msgid "Rezultă: Rest explicat"
+msgstr "Result: Remainder explained"
+
+msgid "**[Comisioanele și dobânzile](../contabilitate/reconcilieri-extrase-standard-odoo.md#6-alocați-pe-conturi)**"
+msgstr "**[Fees and interest](../contabilitate/reconcilieri-extrase-standard-odoo.md#6-alocați-pe-conturi)**"
+
+msgid "Alocați pe conturi tranzacțiile fără factură."
+msgstr "Allocate the transactions without an invoice to accounts."
+
+msgid "Rezultă: Cheltuieli înregistrate"
+msgstr "Result: Expenses recorded"
+
+msgid "**[Controlul final](../contabilitate/reconcilieri-extrase-standard-odoo.md#8-verificați-factura)**"
+msgstr "**[Final check](../contabilitate/reconcilieri-extrase-standard-odoo.md#8-verificați-factura)**"
+
+msgid "Verificați facturile și tranzacțiile rămase deschise."
+msgstr "Check the invoices and the transactions left open."
+
+msgid "Rezultă: Extras reconciliat"
+msgstr "Result: Statement reconciled"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Importă extrasul, reconciliază tranzacțiile și verifică soldul."
+msgstr "Imports the statement, reconciles the transactions and checks the balance."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Jurnalul de bancă este configurat."
+msgstr "The bank journal is configured."
+
+msgid "Facturile perioadei sunt confirmate."
+msgstr "The invoices of the period are confirmed."
+
+msgid "Operațiunile care se repetă au un model de reconciliere. Vedeți [Modele de reconciliere](../contabilitate/modele-de-reconciliere.md)."
+msgstr "Recurring operations have a reconciliation model. See [Reconciliation models](../contabilitate/modele-de-reconciliere.md)."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Încasarea de la client"
+msgstr "Receipt from the customer"
+
+msgid "5121 Conturi la bănci în lei"
+msgstr "5121 Bank accounts in lei"
+
+msgid "4111 Clienți"
+msgstr "4111 Customers"
+
+msgid "Plata către furnizor"
+msgstr "Payment to the vendor"
+
+msgid "401 Furnizori"
+msgstr "401 Vendors"
+
+msgid "Comisionul băncii"
+msgstr "Bank fee"
+
+msgid "627 Cheltuieli cu serviciile bancare și asimilate"
+msgstr "627 Expenses with banking and similar services"
+
+msgid "Dobânda plătită"
+msgstr "Interest paid"
+
+msgid "666 Cheltuieli privind dobânzile"
+msgstr "666 Interest expenses"
+
+msgid "Tranzacția importată stă pe un cont de așteptare până la reconciliere. Pentru o sumă neclară folosiți temporar contul 473, cel mult trei luni."
+msgstr "The imported transaction stays on a suspense account until reconciliation. For an unclear amount, use account 473 temporarily, for at most three months."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Soldul băncii din Odoo este egal cu soldul din extras."
+msgstr "The bank balance in Odoo is equal to the balance on the statement."
+
+msgid "Nu rămân tranzacții deschise la sfârșitul lunii."
+msgstr "No transactions stay open at the end of the month."
+
+msgid "Contul 473 nu are sume mai vechi de trei luni."
+msgstr "Account 473 has no amounts older than three months."
+
+msgid "Avansurile de la clienți au factură de avans."
+msgstr "Customer advances have a down payment invoice."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Încasarea este un avans de la client."
+msgstr "The receipt is an advance from the customer."
+
+msgid "[CB029 – Facturi de avans cu TVA – Clienți (419) și Furnizori (4091)](cb029.md)"
+msgstr "[CB029 – Advance invoices with VAT – Customers (419) and Vendors (4091)](cb029.md)"
+
+msgid "Ați legat greșit o tranzacție."
+msgstr "You linked a transaction incorrectly."
+
+msgid "[Reconcilieri extrase standard Odoo](../contabilitate/reconcilieri-extrase-standard-odoo.md#7-anulați-o-reconciliere)"
+msgstr "[Bank statement reconciliation, standard Odoo](../contabilitate/reconcilieri-extrase-standard-odoo.md#7-anulați-o-reconciliere)"
+
+msgid "Aceleași comisioane apar în fiecare lună."
+msgstr "The same fees appear every month."
+
+msgid "[Modele de reconciliere](../contabilitate/modele-de-reconciliere.md)"
+msgstr "[Reconciliation models](../contabilitate/modele-de-reconciliere.md)"
+
+msgid "Sumele importate sunt greșite."
+msgstr "The imported amounts are wrong."
+
+msgid "[Reconcilieri extrase standard Odoo](../contabilitate/reconcilieri-extrase-standard-odoo.md#cazuri-speciale)"
+msgstr "[Bank statement reconciliation, standard Odoo](../contabilitate/reconcilieri-extrase-standard-odoo.md#cazuri-speciale)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 82/1991 – înregistrarea operațiunilor pe baza documentelor justificative."
+msgstr "Law 82/1991 – recording operations based on supporting documents."
+
+msgid "OMFP 1802/2014 – conturile 512, 581 și 473."
+msgstr "OMFP 1802/2014 – accounts 512, 581 and 473."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Reconcilieri extrase standard Odoo](../contabilitate/reconcilieri-extrase-standard-odoo.md)"
+msgstr "[Bank statement reconciliation, standard Odoo](../contabilitate/reconcilieri-extrase-standard-odoo.md)"
+

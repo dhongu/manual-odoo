@@ -1,0 +1,259 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "PD015 – Vânzare de produse de tip kit"
+msgstr "PD015 – Sale of kit products"
+
+msgid "Firma vinde mai multe produse sub un singur nume și la un singur preț. Pe livrare apar componentele, care se scad din stoc."
+msgstr "The company sells several products under one name and at one price. The components appear on the delivery and leave the stock."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Clientul comandă un set."
+msgstr "The customer orders a kit."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Componentele setului sunt livrate, iar setul este facturat."
+msgstr "The components of the kit are delivered and the kit is invoiced."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare comandă cu seturi."
+msgstr "At each order with kits."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Oferta](../inventar/configurare-produs-de-tip-set.md#3-vindeți-setul)**"
+msgstr "**[Quotation](../inventar/configurare-produs-de-tip-set.md#3-vindeți-setul)**"
+
+msgid "*Vânzător*"
+msgstr "*Salesperson*"
+
+msgid "Adăugați setul pe o singură linie și verificați prețul."
+msgstr "Add the kit on a single line and check the price."
+
+msgid "Rezultă: Ofertă"
+msgstr "Result: Quotation"
+
+msgid "**[Confirmarea comenzii](../productie/produs-de-tip-set.md#3-vindeți-setul)**"
+msgstr "**[Order confirmation](../productie/produs-de-tip-set.md#3-vindeți-setul)**"
+
+msgid "Confirmați comanda. Odoo creează livrarea cu toate componentele."
+msgstr "Confirm the order. Odoo creates the delivery with all the components."
+
+msgid "Rezultă: Comandă de vânzare"
+msgstr "Result: Sales order"
+
+msgid "**[Livrarea componentelor](../productie/produs-de-tip-set.md#4-livrați-numai-seturi-complete)**"
+msgstr "**[Delivering the components](../productie/produs-de-tip-set.md#4-livrați-numai-seturi-complete)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Verificați fiecare componentă și livrați numai seturi complete."
+msgstr "Check each component and deliver only complete kits."
+
+msgid "Rezultă: Livrare efectuată"
+msgstr "Result: Delivery done"
+
+msgid "**[Factura](../vanzari/comanda-de-vanzare-livrare-integrala.md#6-creați-factura)**"
+msgstr "**[Invoice](../vanzari/comanda-de-vanzare-livrare-integrala.md#6-creați-factura)**"
+
+msgid "*Facturare*"
+msgstr "*Invoicing*"
+
+msgid "Creați factura din comandă și confirmați-o."
+msgstr "Create the invoice from the order and confirm it."
+
+msgid "Rezultă: Factură postată"
+msgstr "Result: Posted bill"
+
+msgid "**[Transmiterea în e-Factura](../contabilitate/e-factura-clienti.md)**"
+msgstr "**[Sending to e-Factura](../contabilitate/e-factura-clienti.md)**"
+
+msgid "Trimiteți factura și urmăriți răspunsul ANAF."
+msgstr "Send the invoice and follow the ANAF response."
+
+msgid "Rezultă: Factură validată de ANAF"
+msgstr "Result: Invoice validated by ANAF"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Vânzător"
+msgstr "Salesperson"
+
+msgid "Vinde setul și confirmă comanda."
+msgstr "Sells the kit and confirms the order."
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Pregătește componentele și livrează seturi complete."
+msgstr "Prepares the components and delivers complete kits."
+
+msgid "Facturare"
+msgstr "Invoicing"
+
+msgid "Facturează setul."
+msgstr "Invoices the kit."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Setul există ca produs și are prețul completat. Vedeți [Configurare produs de tip set](../inventar/configurare-produs-de-tip-set.md#1-creați-produsul-set)."
+msgstr "The kit exists as a product and has the price filled in. See [Kit product configuration](../inventar/configurare-produs-de-tip-set.md#1-creați-produsul-set)."
+
+msgid "Setul are o listă de materiale de tip set. Vedeți [Configurare produs de tip set](../inventar/configurare-produs-de-tip-set.md#2-creați-lista-de-materiale-de-tip-set)."
+msgstr "The kit has a bill of materials of the kit type. See [Kit product configuration](../inventar/configurare-produs-de-tip-set.md#2-creați-lista-de-materiale-de-tip-set)."
+
+msgid "Componentele sunt urmărite în stoc și se aprovizionează separat."
+msgstr "The components are tracked in stock and are replenished separately."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Livrarea componentelor, la cost"
+msgstr "Delivery of the components, at cost"
+
+msgid "607 Cheltuieli privind mărfurile"
+msgstr "607 Cost of goods sold"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "Factura, valoarea fără TVA"
+msgstr "Bill, amount without VAT"
+
+msgid "4111 Clienți"
+msgstr "4111 Customers"
+
+msgid "707 Venituri din vânzarea mărfurilor"
+msgstr "707 Revenue from the sale of goods"
+
+msgid "Factura, TVA"
+msgstr "Bill, VAT"
+
+msgid "4427 TVA colectată"
+msgstr "4427 Output VAT"
+
+msgid "Conturile sunt pentru componente cumpărate ca mărfuri. Nota de la livrare se face pentru fiecare componentă, nu pentru set. Ea apare numai dacă firma folosește contabilitatea de stoc românească. Livrările nefacturate la sfârșitul lunii se înregistrează de contabil pe 418. Pentru componente cu cote de TVA diferite, întrebați contabilul."
+msgstr "The accounts are for components purchased as goods for resale. The entry at delivery is made for each component, not for the kit. It appears only if the company uses Romanian stock accounting. The accountant records the deliveries not invoiced at the end of the month on 418. For components with different VAT rates, ask the accountant."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Pe ofertă și pe factură apare setul, nu componentele."
+msgstr "The quotation and the invoice show the kit, not the components."
+
+msgid "Pe livrare apar toate componentele, cu cantitățile corecte."
+msgstr "The delivery shows all the components, with the correct quantities."
+
+msgid "Stocul fiecărei componente a scăzut."
+msgstr "The stock of each component decreased."
+
+msgid "Cantitatea livrată de pe comandă este numărul de seturi complete."
+msgstr "The delivered quantity on the order is the number of complete kits."
+
+msgid "Prețul setului acoperă costul componentelor."
+msgstr "The price of the kit covers the cost of the components."
+
+msgid "Factura este validată în e-Factura."
+msgstr "The invoice is validated in e-Factura."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Componentele nu ajung pentru toate seturile."
+msgstr "There are not enough components for all the kits."
+
+msgid "[VZ002 – Comandă de vânzare - livrare cu restanță](vz002.md)"
+msgstr "[VZ002 – Sales order - delivery with a backorder](vz002.md)"
+
+msgid "Setul se asamblează înainte de vânzare."
+msgstr "The kit is assembled before the sale."
+
+msgid "[PD004 – Comenzi de producție](pd004.md)"
+msgstr "[PD004 – Manufacturing orders](pd004.md)"
+
+msgid "Componentele trebuie aprovizionate."
+msgstr "The components need to be replenished."
+
+msgid "[ST003 – Definire reguli de comandare](st003.md)"
+msgstr "[ST003 – Define reordering rules](st003.md)"
+
+msgid "Clientul returnează produse."
+msgstr "The customer returns products."
+
+msgid "[VZ004 – Retur produse stocabile](vz004.md)"
+msgstr "[VZ004 – Return of storable products](vz004.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 281 și 282 – faptul generator și exigibilitatea TVA."
+msgstr "Law 227/2015 (Fiscal Code), art. 281 and 282 – the chargeable event and the chargeability of VAT."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 319 – conținutul facturii și termenul de emitere: cel târziu în a 15-a zi a lunii următoare celei în care are loc livrarea."
+msgstr "Law 227/2015 (Fiscal Code), art. 319 – the content of the invoice and the deadline for issuing it: no later than the 15th day of the month following the one in which the delivery takes place."
+
+msgid "OUG 120/2021 – transmiterea facturilor în sistemul RO e-Factura."
+msgstr "OUG 120/2021 (emergency ordinance) – sending invoices to the RO e-Factura system."
+
+msgid "OMFP 1802/2014 – înregistrarea veniturilor și a costului mărfurilor vândute."
+msgstr "OMFP 1802/2014 – recording the revenue and the cost of goods sold."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Produs de tip set](../productie/produs-de-tip-set.md)"
+msgstr "[Kit product](../productie/produs-de-tip-set.md)"
+
+msgid "[Configurare produs de tip set](../inventar/configurare-produs-de-tip-set.md)"
+msgstr "[Kit product configuration](../inventar/configurare-produs-de-tip-set.md)"
+

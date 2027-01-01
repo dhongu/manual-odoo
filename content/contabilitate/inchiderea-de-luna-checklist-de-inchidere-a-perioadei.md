@@ -9,7 +9,7 @@ Ecranul apare numai dacă funcția de închidere a perioadei este instalată.
 - Ați postat documentele lunii.
 - Ați reconciliat extrasele bancare.
 - Ați postat repartizările (471/472).
-- Ați postat impozitul (691 sau 698), la sfârșit de trimestru sau de an.
+- Ați postat impozitul (691, 697 sau 698), la sfârșit de trimestru sau de an.
 - Ați închis apoi veniturile și cheltuielile pe 121.
 
 ## 1. Configurați conturile de control

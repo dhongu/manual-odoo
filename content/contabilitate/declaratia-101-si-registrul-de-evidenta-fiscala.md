@@ -59,5 +59,6 @@ Faceți registrul pentru fiecare perioadă pe care o declarați: trimestrial și
 | Lipsește formularul PDF ANAF. | Alegeți exportul XDP și anunțați administratorul. |
 | Sponsorizare peste limită sau limită nefolosită. | Suma peste limită nu se mai reportează la sponsorizările din 2024 încoace. Limita nefolosită se poate redirecționa până la termenul D101. Verificați și sumele din anii anteriori. |
 | Ați făcut sponsorizări. | Depuneți și D107, până la același termen. |
+| Firma datorează impozitul minim pe cifra de afaceri. | Nu depuneți fișierul generat. Completați manual declarația. Vedeți [Impozitul minim pe cifra de afaceri](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md#impozitul-minim-pe-cifra-de-afaceri). |
 
 **Proces:** CB042

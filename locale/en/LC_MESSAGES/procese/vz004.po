@@ -1,0 +1,289 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "VZ004 – Retur produse stocabile"
+msgstr "VZ004 – Return of storable products"
+
+msgid "Clientul trimite înapoi produse livrate și facturate. Firma primește marfa în stoc și corectează factura printr-o notă de credit."
+msgstr "The customer sends back delivered and invoiced products. The company receives the goods in stock and corrects the invoice with a credit note."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Clientul anunță returul sau aduce marfa."
+msgstr "The customer announces the return or brings the goods."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Marfa este în stoc, nota de credit este confirmată, iar banii sunt restituiți sau compensați."
+msgstr "The goods are in stock, the credit note is confirmed, and the money is refunded or offset."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare retur."
+msgstr "At each return."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Identificarea comenzii](../vanzari/retur-produse-stocabile.md#1-deschideți-livrarea)**"
+msgstr "**[Finding the order](../vanzari/retur-produse-stocabile.md#1-deschideți-livrarea)**"
+
+msgid "*Vânzător*"
+msgstr "*Salesperson*"
+
+msgid "Căutați comanda și deschideți livrarea ei."
+msgstr "Find the order and open its delivery."
+
+msgid "Rezultă: Livrarea inițială"
+msgstr "Result: Original delivery"
+
+msgid "**[Pornirea returului](../vanzari/retur-produse-stocabile.md#2-porniți-returul)**"
+msgstr "**[Starting the return](../vanzari/retur-produse-stocabile.md#2-porniți-returul)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Porniți returul din livrare și completați cantitățile."
+msgstr "Start the return from the delivery and fill in the quantities."
+
+msgid "Rezultă: Retur în ciornă"
+msgstr "Result: Draft return"
+
+msgid "**[Recepția mărfii](../vanzari/retur-produse-stocabile.md#3-validați-returul)**"
+msgstr "**[Goods receipt](../vanzari/retur-produse-stocabile.md#3-validați-returul)**"
+
+msgid "Verificați marfa primită și validați returul."
+msgstr "Check the goods received and validate the return."
+
+msgid "Rezultă: Retur efectuat"
+msgstr "Result: Return done"
+
+msgid "**[Motivul returului](../vanzari/retur-produse-stocabile.md#4-alegeți-motivul-returului)**"
+msgstr "**[Return reason](../vanzari/retur-produse-stocabile.md#4-alegeți-motivul-returului)**"
+
+msgid "Notați motivul pe comandă, dacă firma îl urmărește."
+msgstr "Record the reason on the order, if the company tracks it."
+
+msgid "Rezultă: Comandă cu motiv"
+msgstr "Result: Order with a reason"
+
+msgid "**[Nota de credit](../vanzari/retur-produse-stocabile.md#5-creați-nota-de-credit)**"
+msgstr "**[Credit note](../vanzari/retur-produse-stocabile.md#5-creați-nota-de-credit)**"
+
+msgid "*Facturare*"
+msgstr "*Invoicing*"
+
+msgid "Creați nota de credit pentru cantitatea returnată și confirmați-o."
+msgstr "Create the credit note for the returned quantity and confirm it."
+
+msgid "Rezultă: Notă de credit postată"
+msgstr "Result: Posted credit note"
+
+msgid "**[Transmiterea în e-Factura](../contabilitate/e-factura-clienti.md)**"
+msgstr "**[Sending to e-Factura](../contabilitate/e-factura-clienti.md)**"
+
+msgid "Transmiteți nota de credit în cel mult 5 zile lucrătoare de la emitere."
+msgstr "Send the credit note within 5 working days of issue."
+
+msgid "Rezultă: Notă de credit transmisă"
+msgstr "Result: Credit note sent"
+
+msgid "**[Verificarea notei contabile](../vanzari/retur-produse-stocabile.md#7-verificați-nota-contabilă)**"
+msgstr "**[Checking the journal entry](../vanzari/retur-produse-stocabile.md#7-verificați-nota-contabilă)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Verificați conturile și legătura cu factura inițială."
+msgstr "Check the accounts and the link to the original invoice."
+
+msgid "Rezultă: Factură corectată"
+msgstr "Result: Corrected invoice"
+
+msgid "**[Restituirea sau compensarea](../vanzari/retur-produse-stocabile.md#cazuri-speciale)**"
+msgstr "**[Refund or offset](../vanzari/retur-produse-stocabile.md#cazuri-speciale)**"
+
+msgid "Restituiți banii sau, cu acordul clientului, folosiți suma la factura următoare."
+msgstr "Refund the money or, with the customer's agreement, use the amount for the next invoice."
+
+msgid "Rezultă: Suma închisă"
+msgstr "Result: Amount settled"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Vânzător"
+msgstr "Salesperson"
+
+msgid "Găsește comanda și notează motivul returului."
+msgstr "Finds the order and records the return reason."
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Verifică marfa și validează returul."
+msgstr "Checks the goods and validates the return."
+
+msgid "Facturare"
+msgstr "Invoicing"
+
+msgid "Creează, confirmă și trimite nota de credit."
+msgstr "Creates, confirms and sends the credit note."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Verifică notele contabile și restituirea banilor."
+msgstr "Checks the journal entries and the refund."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Livrarea este efectuată și factura este confirmată. Vedeți [Comandă de vânzare - livrare integrală](../vanzari/comanda-de-vanzare-livrare-integrala.md)."
+msgstr "The delivery is done and the invoice is confirmed. See [Sales order - full delivery](../vanzari/comanda-de-vanzare-livrare-integrala.md)."
+
+msgid "Lista motivelor de retur este completată, dacă firma urmărește motivele."
+msgstr "The list of return reasons is filled in, if the company tracks the reasons."
+
+msgid "Firma a stabilit unde se depozitează marfa returnată și cine o verifică."
+msgstr "The company decided where the returned goods are stored and who checks them."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Marfa reintră în stoc, la cost (în roșu)"
+msgstr "The goods return to stock, at cost (in red)"
+
+msgid "607 Cheltuieli privind mărfurile"
+msgstr "607 Cost of goods sold"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "Nota de credit, valoarea fără TVA (în roșu)"
+msgstr "Credit note, amount without VAT (in red)"
+
+msgid "4111 Clienți"
+msgstr "4111 Customers"
+
+msgid "707 Venituri din vânzarea mărfurilor"
+msgstr "707 Revenue from the sale of goods"
+
+msgid "Nota de credit, TVA (în roșu)"
+msgstr "Credit note, VAT (in red)"
+
+msgid "4427 TVA colectată"
+msgstr "4427 Output VAT"
+
+msgid "„În roșu” înseamnă aceeași notă ca la vânzare, cu semnul minus. Conturile sunt pentru mărfuri. Nota de la recepția returului apare numai dacă firma folosește contabilitatea de stoc românească. Pentru marfa vândută în anul anterior, stabiliți nota cu contabilul."
+msgstr "“In red” means the same entry as for the sale, with a minus sign. The accounts are for goods for resale. The entry at the receipt of the return appears only if the company uses Romanian stock accounting. For goods sold in the previous year, agree the entry with the accountant."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Cantitatea din retur este egală cu marfa primită fizic."
+msgstr "The returned quantity is equal to the goods physically received."
+
+msgid "Stocul a crescut cu cantitatea returnată."
+msgstr "The stock increased by the returned quantity."
+
+msgid "Pentru același retur există o singură notă de credit."
+msgstr "There is only one credit note for the same return."
+
+msgid "Nota de credit păstrează prețul și cota de TVA de pe factura inițială."
+msgstr "The credit note keeps the price and the VAT rate of the original invoice."
+
+msgid "Nota de credit este legată de factura inițială și este transmisă în e-Factura."
+msgstr "The credit note is linked to the original invoice and is sent to e-Factura."
+
+msgid "Suma de restituit este plătită sau compensată."
+msgstr "The amount to refund is paid or offset."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Produsul este reclamat în garanție."
+msgstr "The product is claimed under warranty."
+
+msgid "[Retururi și garanții (RMA)](../vanzari/retururi-si-garantii/01-retururi-si-garantii-rma.md)"
+msgstr "[Returns and warranties (RMA)](../vanzari/retururi-si-garantii/01-retururi-si-garantii-rma.md)"
+
+msgid "Restituiți banii în numerar."
+msgstr "You refund the money in cash."
+
+msgid "[Retur produse stocabile](../vanzari/retur-produse-stocabile.md#cazuri-speciale)"
+msgstr "[Return of storable products](../vanzari/retur-produse-stocabile.md#cazuri-speciale)"
+
+msgid "Firma returnează marfă unui furnizor."
+msgstr "The company returns goods to a vendor."
+
+msgid "[AC002 – Retur de produse stocabile](ac002.md)"
+msgstr "[AC002 – Return of storable products](ac002.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 287 lit. b) – reducerea bazei de impozitare la refuzul bunurilor sau la desființarea contractului prin acord scris."
+msgstr "Law 227/2015 (Fiscal Code), art. 287 letter b) – reduction of the taxable amount when the goods are refused or the contract is terminated by written agreement."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 330 alin. (2) – corectarea facturii printr-o factură cu valori negative."
+msgstr "Law 227/2015 (Fiscal Code), art. 330 para. (2) – correction of the invoice with an invoice with negative values."
+
+msgid "OUG 120/2021 – transmiterea notei de credit în sistemul RO e-Factura."
+msgstr "OUG 120/2021 (emergency ordinance) – sending the credit note to the RO e-Factura system."
+
+msgid "OUG 34/2014 – dreptul de retragere al consumatorului, la vânzările la distanță."
+msgstr "OUG 34/2014 (emergency ordinance) – the consumer's right of withdrawal, for distance sales."
+
+msgid "OMFP 1802/2014 – înregistrarea returului și corectarea veniturilor."
+msgstr "OMFP 1802/2014 – recording the return and correcting the revenue."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Retur produse stocabile](../vanzari/retur-produse-stocabile.md)"
+msgstr "[Return of storable products](../vanzari/retur-produse-stocabile.md)"
+
