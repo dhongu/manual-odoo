@@ -1,0 +1,211 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Închiderea casei și raportul Z"
+msgstr "Closing the register and the Z report"
+
+msgid "La sfârșitul zilei, casierul numără sertarul, emite raportul Z pe casa de marcat și închide casa în Odoo. Închiderea compară banii din sertar cu vânzările zilei și trece încasările în contabilitate."
+msgstr "At the end of the day, the cashier counts the cash drawer, issues the Z report on the fiscal cash register and closes the register in Odoo. The closing compares the money in the drawer with the sales of the day and records the collections in accounting."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Toate comenzile zilei sunt plătite sau anulate."
+msgstr "All the orders of the day are paid or canceled."
+
+msgid "Fiecare vânzare are bonul fiscal ieșit din casa de marcat."
+msgstr "For each sale, the fiscal receipt has come out of the fiscal cash register."
+
+msgid "Casierul are dreptul să închidă casa (vedeți [Configurarea punctului de vânzare și a metodelor de plată](configurare-pos.md))."
+msgstr "The cashier has the right to close the register (see [Configuring the point of sale and the payment methods](configurare-pos.md))."
+
+msgid "1. Numărați sertarul"
+msgstr "1\\. Count the cash drawer"
+
+msgid "Apăsați **☰** în partea de sus a ecranului, apoi **Închide casa** ①."
+msgstr "Click **☰** at the top of the screen, then **Close Register** ①."
+
+msgid "![Meniul casierului cu opțiunea Închide casa](images/z_02_meniu_casier.png)"
+msgstr "![The cashier menu with the Close Register option](images/z_02_meniu_casier.png)"
+
+msgid "Meniul casierului cu opțiunea Închide casa"
+msgstr "The cashier menu with the Close Register option"
+
+msgid "Fereastra de închidere arată sumele așteptate pe fiecare metodă de plată, calculate din vânzări și din mișcările de numerar."
+msgstr "The closing window shows the amounts expected for each payment method, calculated from the sales and from the cash movements."
+
+msgid "Numărați banii din sertar și completați suma la **Numărare numerar** ①."
+msgstr "Count the money in the drawer and fill in the amount in **Cash Count** ①."
+
+msgid "Comparați totalul plăților cu cardul cu raportul tipărit de terminalul băncii."
+msgstr "Compare the total of the card payments with the report printed by the bank terminal."
+
+msgid "Verificați **Diferență** ②. Dacă nu este zero, renumărați înainte de a merge mai departe."
+msgstr "Check **Difference** ②. If it is not zero, count again before you continue."
+
+msgid "![Fereastra Închidere casă cu suma numărată, diferența și nota de închidere](images/z_03_inchidere.png)"
+msgstr "![The Close Register window with the counted amount, the difference and the closing note](images/z_03_inchidere.png)"
+
+msgid "Fereastra Închidere casă cu suma numărată, diferența și nota de închidere"
+msgstr "The Close Register window with the counted amount, the difference and the closing note"
+
+msgid "2. Emiteți raportul Z"
+msgstr "2\\. Issue the Z report"
+
+msgid "Emiteți raportul Z pe casa de marcat în fiecare zi de lucru, după ultima vânzare."
+msgstr "Issue the Z report on the fiscal cash register on each working day, after the last sale."
+
+msgid "Dacă aparatul primește comenzi din Odoo, puteți apăsa **Tipărire Z** direct în fereastra de închidere."
+msgstr "If the device receives commands from Odoo, you can click **Print Z** directly in the closing window."
+
+msgid "**Tipărire X** scoate un raport intermediar, util pentru verificări în timpul zilei, și nu închide ziua fiscală. **Tipărire Z** închide ziua fiscală și nu se poate anula."
+msgstr "**Print X** produces an interim report, which is useful for checks during the day, and does not close the fiscal day. **Print Z** closes the fiscal day and cannot be canceled."
+
+msgid "Când legătura cu casa de marcat se face prin fișier, browserul descarcă fișierul comenzii, iar programul casei îl preia și tipărește raportul."
+msgstr "When the connection with the fiscal cash register is made through a file, the browser downloads the command file, and the program of the cash register picks it up and prints the report."
+
+msgid "3. Închideți casa"
+msgstr "3\\. Close the register"
+
+msgid "Dacă a rămas o diferență, scrieți explicația la **Notă închidere** ③, ca responsabilul și contabilul să o înțeleagă."
+msgstr "If a difference remains, write the explanation in **Closing note** ③, so that the manager and the accountant can understand it."
+
+msgid "Apăsați **Închide casa** ④ pentru a încheia ziua."
+msgstr "Click **Close Register** ④ to end the day."
+
+msgid "La o diferență, Odoo cere confirmarea. Apăsați **Continuă oricum** ① numai după ce ați renumărat banii."
+msgstr "If there is a difference, Odoo asks for confirmation. Click **Proceed Anyway** ① only after you have counted the money again."
+
+msgid "![Mesajul Diferență plăți cu butonul Continuă oricum](images/z_03b_diferenta.png)"
+msgstr "![The Payments Difference message with the Proceed Anyway button](images/z_03b_diferenta.png)"
+
+msgid "Mesajul Diferență plăți cu butonul Continuă oricum"
+msgstr "The Payments Difference message with the Proceed Anyway button"
+
+msgid "Odoo înregistrează diferența în contabilitate. Anunțați contabilul în aceeași zi pentru orice lipsă sau plus."
+msgstr "Odoo records the difference in accounting. Notify the accountant on the same day about any shortage or surplus."
+
+msgid "**Atenție:** nu completați lipsa din banii dumneavoastră și nu scoateți plusul din sertar, deoarece diferența reală nu s-ar mai vedea."
+msgstr "**Warning:** do not cover a shortage with your own money and do not take the surplus out of the drawer, because the real difference would no longer be visible."
+
+msgid "4. Rezolvați blocarea închiderii"
+msgstr "4\\. Solve a blocked closing"
+
+msgid "Odoo refuză închiderea dacă o comandă are starea **Eroare fiscalizare**, adică nu are bon fiscal confirmat. La casă apare doar mesajul **Eroare la închiderea sesiunii**, iar motivul exact se vede în sesiune."
+msgstr "Odoo refuses the closing if an order has the **Fiscalization Error** state, that is, it does not have a confirmed fiscal receipt. At the register, only the message **Closing session error** appears, and the exact reason is shown in the session."
+
+msgid "Deschideți **Punct de vânzare → Comenzi → Sesiuni** și alegeți sesiunea care nu se închide."
+msgstr "Open **Point of Sale → Orders → Sessions** and select the session that does not close."
+
+msgid "Apăsați **Închideți sesiunea & postați intrările** și citiți mesajul, care numește comenzile cu probleme."
+msgstr "Click **Close Session & Post Entries** and read the message, which names the orders with problems."
+
+msgid "![Mesajul care refuză închiderea sesiunii din cauza unei comenzi fără bon fiscal](images/z_04_blocare.png)"
+msgstr "![The message that refuses to close the session because of an order without a fiscal receipt](images/z_04_blocare.png)"
+
+msgid "Mesajul care refuză închiderea sesiunii din cauza unei comenzi fără bon fiscal"
+msgstr "The message that refuses to close the session because of an order without a fiscal receipt"
+
+msgid "Deschideți fiecare comandă numită în mesaj, la fila **Fiscalizare AMEF**, și verificați la aparat dacă bonul a ieșit."
+msgstr "Open each order named in the message, on the **AMEF Fiscalization** tab, and check on the device if the receipt has come out."
+
+msgid "Dacă bonul a ieșit, înregistrați seria și numărul lui (vedeți [Bon fiscal din punctul de vânzare](bon-pos.md#5-înregistrați-numărul-unui-bon-emis-de-casă))."
+msgstr "If the receipt has come out, register its series and number (see [Point of sale fiscal receipt](bon-pos.md#5-înregistrați-numărul-unui-bon-emis-de-casă))."
+
+msgid "Dacă bonul nu a ieșit, emiteți-l din comandă."
+msgstr "If the receipt has not come out, issue it from the order."
+
+msgid "Dacă aparatul este defect, treceți vânzarea în registrul special și dați clientului chitanță. Apoi responsabilul bifează **Eroare justificată** pe comandă."
+msgstr "If the device is defective, record the sale in the special register and give the customer a payment receipt. Then the manager selects **Justified Error** on the order."
+
+msgid "După ce ați rezolvat toate comenzile, închideți din nou sesiunea."
+msgstr "After you have solved all the orders, close the session again."
+
+msgid "**Atenție:** o comandă cu **Stare fiscalizare** goală nu blochează închiderea. Când legătura se face prin fișier, toate comenzile rămân așa, chiar dacă bonul nu a ieșit. De aceea, comparați zilnic comenzile cu casa de marcat."
+msgstr "**Warning:** an order with an empty **Fiscal State** does not block the closing. When the connection is made through a file, all orders stay like this, even if the receipt has not come out. For this reason, compare the orders with the fiscal cash register every day."
+
+msgid "5. Verificați sesiunea"
+msgstr "5\\. Check the session"
+
+msgid "În **Punct de vânzare → Comenzi → Sesiuni**, comparați soldul final numărat ① cu soldul teoretic ②."
+msgstr "In **Point of Sale → Orders → Sessions**, compare the counted ending balance ① with the theoretical balance ②."
+
+msgid "Verificați că starea este **Închis & Postat** ③, adică încasările au ajuns în contabilitate."
+msgstr "Check that the state is **Closed & Posted** ③, which means that the collections have reached accounting."
+
+msgid "![Lista sesiunilor cu soldul final, soldul teoretic și starea](images/rap_01_sesiuni.png)"
+msgstr "![The list of sessions with the ending balance, the theoretical balance and the state](images/rap_01_sesiuni.png)"
+
+msgid "Lista sesiunilor cu soldul final, soldul teoretic și starea"
+msgstr "The list of sessions with the ending balance, the theoretical balance and the state"
+
+msgid "Butonul **Elemente jurnal** din sesiune arată nota contabilă, cu veniturile, TVA-ul și încasările zilei. Contabilul o verifică."
+msgstr "The **Journal Items** button on the session shows the journal entry, with the income, the VAT and the collections of the day. The accountant checks it."
+
+msgid "Predați raportul Z tipărit la contabilitate. El se păstrează 5 ani, iar registrul special 10 ani."
+msgstr "Hand over the printed Z report to the accounting department. It is kept for 5 years, and the special register for 10 years."
+
+msgid "Treceți cifrele raportului Z în Odoo, pentru a le compara cu vânzările (vedeți [Închiderea casei: raportul Z în Odoo](inchidere-casa-raport-z.md))."
+msgstr "Enter the figures of the Z report in Odoo, so that you can compare them with the sales (see [Closing the register: the Z report in Odoo](inchidere-casa-raport-z.md))."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu vedeți **Închide casa**"
+msgstr "You do not see **Close Register**"
+
+msgid "Verificați drepturile casierului în setări, apoi apăsați **Reîncarcă datele** la casă."
+msgstr "Check the rights of the cashier in the settings, then click **Reload Data** at the register."
+
+msgid "Diferența depășește limita permisă"
+msgstr "The difference exceeds the allowed limit"
+
+msgid "Renumărați banii. Dacă diferența rămâne, închiderea o face un responsabil."
+msgstr "Count the money again. If the difference remains, a manager does the closing."
+
+msgid "Ați uitat să înregistrați o plată din casă"
+msgstr "You forgot to record a payment from the register"
+
+msgid "Apăsați **Scoate / Pune bani** în fereastra de închidere, înregistrați plata, apoi renumărați."
+msgstr "Click **Cash In/Out** in the closing window, record the payment, then count again."
+
+msgid "Casa de marcat are bonuri care nu sunt în Odoo"
+msgstr "The fiscal cash register has receipts that are not in Odoo"
+
+msgid "Nu modificați comenzile existente. Anunțați contabilul și responsabilul."
+msgstr "Do not change the existing orders. Tell the accountant and the manager."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Închiderea casei: raportul Z în Odoo](inchidere-casa-raport-z.md)"
+msgstr "[Closing the register: the Z report in Odoo](inchidere-casa-raport-z.md)"
+
+msgid "[Deschiderea casei și mișcările de numerar](deschidere-casa.md)"
+msgstr "[Opening the register and cash movements](deschidere-casa.md)"
+
+msgid "[Registrul de casă](../casierie/01-registrul-de-casa.md)"
+msgstr "[Cash register](../casierie/01-registrul-de-casa.md)"
+
+msgid "**Proces:** PS010"
+msgstr "**Process:** PS010"
+

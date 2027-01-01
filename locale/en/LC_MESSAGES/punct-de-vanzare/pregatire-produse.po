@@ -1,0 +1,169 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Pregătirea produselor pentru casă"
+msgstr "Preparing products for the register"
+
+msgid "Un produs apare la casă numai dacă este marcat pentru punctul de vânzare. Prețul, taxa și codul de bare de pe fișa lui ajung direct pe bon, de aceea merită verificate înainte de prima vânzare."
+msgstr "A product appears at the register only if it is marked for the point of sale. The price, the tax and the barcode on its form go directly onto the receipt, so it is worth checking them before the first sale."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsele există în Odoo și aveți dreptul de a le modifica."
+msgstr "The products exist in Odoo and you have the right to modify them."
+
+msgid "Ați hotărât ce cod de bare folosiți: cel tipărit de producător pe ambalaj sau unul intern, pentru produsele fără cod."
+msgstr "You have decided which barcode you use: the one printed on the packaging by the manufacturer or an internal one, for products without a code."
+
+msgid "1. Marcați produsul și verificați prețul"
+msgstr "1\\. Mark the product and check the price"
+
+msgid "Deschideți **Punct de vânzare → Produse → Produse** și alegeți produsul pe care vreți să îl vindeți la casă."
+msgstr "Open **Point of Sale → Products → Products** and select the product that you want to sell at the register."
+
+msgid "Bifați **Punct de vânzare** ①, apoi verificați **Preț vânzare** ② și **Taxe pe vânzări** ③."
+msgstr "Select **Point of Sale** ①, then check the **Sales Price** ② and the **Sales Taxes** ③."
+
+msgid "Completați **Referință** ④ cu codul intern și **Cod de bare** ⑤ cu numărul citit de scaner."
+msgstr "Fill in **Reference** ④ with the internal code and **Barcode** ⑤ with the number read by the scanner."
+
+msgid "![Fișa produsului cu bifa Punct de vânzare, prețul, taxa, referința și codul de bare](images/prod_01_general.png)"
+msgstr "![The product form with the Point of Sale option, the price, the tax, the reference and the barcode](images/prod_01_general.png)"
+
+msgid "Fișa produsului cu bifa Punct de vânzare, prețul, taxa, referința și codul de bare"
+msgstr "The product form with the Point of Sale option, the price, the tax, the reference and the barcode"
+
+msgid "În magazin, prețul de raft include TVA. Alegeți o taxă cu TVA inclus, astfel încât prețul de pe fișă să fie exact cel plătit de client."
+msgstr "In a store, the shelf price includes VAT. Select a tax with VAT included, so that the price on the form is exactly the price that the customer pays."
+
+msgid "Dacă produsul are variante, de exemplu mărimi sau culori, completați codul de bare pe fiecare variantă în parte."
+msgstr "If the product has variants, for example sizes or colors, fill in the barcode on each variant separately."
+
+msgid "2. Alegeți categoria de la casă"
+msgstr "2\\. Select the register category"
+
+msgid "Categoriile apar la casă ca butoane colorate, cu care casierul filtrează produsele. Ele sunt separate de categoriile folosite în contabilitate și în stoc."
+msgstr "The categories appear at the register as colored buttons, which the cashier uses to filter the products. They are separate from the categories used in accounting and in stock."
+
+msgid "Creați categoriile în **Punct de vânzare → Configurare → Categorii de produse POS**, de exemplu câte una pentru fiecare raion."
+msgstr "Create the categories in **Point of Sale → Configuration → PoS Product Categories**, for example one for each department."
+
+msgid "Pe fișa produsului, deschideți fila **Punct de vânzare** și alegeți **Categorie** ①."
+msgstr "On the product form, open the **Point of Sale** tab and select the **Category** ①."
+
+msgid "![Fila Punct de vânzare a produsului cu categoria Casă și birou](images/prod_02_categorie.png)"
+msgstr "![The Point of Sale tab of the product with the Home and office category](images/prod_02_categorie.png)"
+
+msgid "Fila Punct de vânzare a produsului cu categoria Casă și birou"
+msgstr "The Point of Sale tab of the product with the Home and office category"
+
+msgid "Pentru produsele vândute la kilogram, bifați și **De cântărit**, dacă aveți un cântar la casă."
+msgstr "For products sold by the kilogram, also select **To Weigh With Scale**, if you have a scale at the register."
+
+msgid "3. Tipăriți etichetele"
+msgstr "3\\. Print the labels"
+
+msgid "În lista de produse, selectați produsele ① pentru care vreți etichete."
+msgstr "In the list of products, select the products ① for which you want labels."
+
+msgid "Apăsați **Acțiuni** ②, apoi **Tipărire Etichete** ③."
+msgstr "Click **Actions** ②, then **Print Labels** ③."
+
+msgid "![Lista de produse cu două produse selectate și acțiunea Tipărire Etichete](images/prod_03_actiuni.png)"
+msgstr "![The list of products with two selected products and the Print Labels action](images/prod_03_actiuni.png)"
+
+msgid "Lista de produse cu două produse selectate și acțiunea Tipărire Etichete"
+msgstr "The list of products with two selected products and the Print Labels action"
+
+msgid "Completați numărul de copii pentru fiecare produs ① și alegeți formatul potrivit hârtiei din imprimantă ②."
+msgstr "Fill in the number of copies for each product ① and select the format that suits the paper in the printer ②."
+
+msgid "Dacă eticheta trebuie să arate alt preț decât cel de pe fișă, alegeți o listă la **Listă de prețuri** ③."
+msgstr "If the label must show a price other than the one on the product form, select a list as the **Pricelist** ③."
+
+msgid "Apăsați **Tipăriți** pentru a obține etichetele."
+msgstr "Click **Print** to get the labels."
+
+msgid "![Fereastra Tipărire Etichete cu numărul de copii, formatul și lista de prețuri](images/prod_04_etichete.png)"
+msgstr "![The Print Labels window with the number of copies, the format and the pricelist](images/prod_04_etichete.png)"
+
+msgid "Fereastra Tipărire Etichete cu numărul de copii, formatul și lista de prețuri"
+msgstr "The Print Labels window with the number of copies, the format and the pricelist"
+
+msgid "4. Verificați produsul la casă"
+msgstr "4\\. Check the product at the register"
+
+msgid "Înainte de a pune produsele pe raft, probați câteva dintre ele cu scanerul de la casă."
+msgstr "Before you put the products on the shelf, test a few of them with the scanner at the register."
+
+msgid "Deschideți punctul de vânzare și scanați codul de bare. Dacă nu aveți scaner, scrieți codul în câmpul de căutare ①."
+msgstr "Open the point of sale and scan the barcode. If you do not have a scanner, type the code in the search field ①."
+
+msgid "Verificați că apare produsul potrivit ② și că prețul este cel de pe etichetă."
+msgstr "Check that the correct product appears ② and that the price is the one on the label."
+
+msgid "![Ecranul de vânzare cu produsul găsit după codul de bare](images/prod_05_test.png)"
+msgstr "![The sales screen with the product found by its barcode](images/prod_05_test.png)"
+
+msgid "Ecranul de vânzare cu produsul găsit după codul de bare"
+msgstr "The sales screen with the product found by its barcode"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Produsul nou nu apare la casă"
+msgstr "The new product does not appear at the register"
+
+msgid "Verificați bifa **Punct de vânzare** de pe fișă, apoi apăsați **☰** și **Reîncarcă datele** la casă."
+msgstr "Check that **Point of Sale** is selected on the product form, then click **☰** and **Reload Data** at the register."
+
+msgid "Scanarea nu găsește produsul"
+msgstr "Scanning does not find the product"
+
+msgid "Comparați codul tipărit pe etichetă cu cel de pe fișa produsului și corectați-l unde diferă."
+msgstr "Compare the code printed on the label with the code on the product form and correct it where it differs."
+
+msgid "Prețul de la casă diferă de etichetă"
+msgstr "The price at the register differs from the label"
+
+msgid "Verificați taxa și lista de prețuri folosită la casă, apoi retipăriți eticheta."
+msgstr "Check the tax and the pricelist used at the register, then print the label again."
+
+msgid "Produsul are ambalaj cu garanție"
+msgstr "The product has packaging with a deposit"
+
+msgid "Adăugați și linia de garanție, ca în [Garanția SGR](../contabilitate/sgr.md)."
+msgstr "Also add the deposit line, as in [The SGR deposit: sale, return and settlement](../contabilitate/sgr.md)."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Prețuri, reduceri și promoții la casă](preturi-casa.md)"
+msgstr "[Prices, discounts and promotions at the register](preturi-casa.md)"
+
+msgid "[Bon fiscal din punctul de vânzare](bon-pos.md)"
+msgstr "[Point of sale fiscal receipt](bon-pos.md)"
+
+msgid "**Proces:** PS004"
+msgstr "**Process:** PS004"
+
