@@ -1,0 +1,250 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Planul de încărcare al cursei"
+msgstr "The loading plan of the distribution"
+
+msgid "Planul de încărcare arată unde stă fiecare cărucior sau palet în camion. Regula este simplă: **ultima oprire se încarcă prima**, în față. Astfel, șoferul găsește lângă ușă marfa primului client."
+msgstr "The loading plan shows the position of each cart or pallet in the truck. The rule is: **you load the last stop first**, at the front. Thus, the driver finds the goods of the first customer next to the door."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Cursa are vehicul și ordinea opririlor este stabilită. Vedeți [Ruta și harta cursei](ruta-si-harta-cursei.md)."
+msgstr "The distribution has a vehicle, and the order of the stops is set. See [The route and the map of the distribution](ruta-si-harta-cursei.md)."
+
+msgid "Ați configurat vehiculul și tipul de cărucior sau palet, cu pașii 1 și 2 de mai jos. Îi faceți o singură dată."
+msgstr "The vehicle and the type of cart or pallet are set up, with steps 1 and 2 below. You do these steps only once."
+
+msgid "1. Completați dimensiunile vehiculului"
+msgstr "1\\. Enter the dimensions of the vehicle"
+
+msgid "În aplicația **Flotă**, deschideți vehiculul, apoi pagina **Model**."
+msgstr "In the **Fleet** app, open the vehicle, then the tab **Model**."
+
+msgid "În grupul **Plan de încărcare**, selectați **Tip de spațiu de încărcare**. Odoo completează dimensiunile uzuale."
+msgstr "In the group **Loading Plan**, select the **Loading Space Type**. Odoo sets the usual dimensions."
+
+msgid "Măsurați vehiculul și corectați **Lungime de încărcare (m)** și **Lățime de încărcare (m)**. La dubiță, măsurați lățimea dintre pasajele roților."
+msgstr "Measure the vehicle and correct the **Loading Length (m)** and the **Loading Width (m)**. In a van, measure the width between the wheel arches."
+
+msgid "Verificați **Descărcare**: **Ușa din spate**, **Ușa din spate și ușa laterală dreapta** sau **Orice parte**."
+msgstr "Examine **Unloading**: **Rear door**, **Rear door and right side door** or **Any side**."
+
+msgid "![Vehiculul, pagina Model, grupul Plan de încărcare cu tipul și dimensiunile](images/plan_01_vehicul_dimensiuni.png)"
+msgstr "![Vehicle, tab Model, group Loading Plan with the type and the dimensions](images/plan_01_vehicul_dimensiuni.png)"
+
+msgid "Vehiculul, pagina Model, grupul Plan de încărcare cu tipul și dimensiunile"
+msgstr "Vehicle, tab Model, group Loading Plan with the type and the dimensions"
+
+msgid "Dacă vehiculul are ușă laterală, completați și **Distanța din față la ușa laterală (m)**. Ea diferă de la un model la altul."
+msgstr "If the vehicle has a side door, also enter the **Side Door from the Front (m)**. It is different from one model to another."
+
+msgid "Dacă nu știți dimensiunile, lăsați-le necompletate și completați **Rânduri de încărcare** și **Coloane de încărcare**."
+msgstr "If you do not know the dimensions, keep them empty and enter the **Loading Rows** and the **Loading Columns**."
+
+msgid "2. Alegeți tipul obișnuit de cărucior sau palet"
+msgstr "2\\. Select the usual type of cart or pallet"
+
+msgid "Deschideți **Inventar → Configurare → Setări**, secțiunea **Operații**."
+msgstr "Open **Inventory → Configuration → Settings**, section **Operations**."
+
+msgid "La **Plan de încărcare**, selectați tipul folosit cel mai des, apoi apăsați **Salvează**."
+msgstr "At **Loading Plan**, select the type that you use most frequently, then click **Save**."
+
+msgid "![Setarea Plan de încărcare, cu tipul Europallet și legătura Tipuri de pachete](images/plan_09_tip_implicit.png)"
+msgstr "![Setting Loading Plan, with the type Europallet and the link Package Types](images/plan_09_tip_implicit.png)"
+
+msgid "Setarea Plan de încărcare, cu tipul Europallet și legătura Tipuri de pachete"
+msgstr "Setting Loading Plan, with the type Europallet and the link Package Types"
+
+msgid "Cursele noi pornesc cu acest tip. Pentru alt tip, apăsați **Tipuri de pachete** și completați lungimea și lățimea."
+msgstr "New distributions start with this type. For another type, click **Package Types** and enter the length and the width."
+
+msgid "3. Completați numărul de cărucioare sau paleți"
+msgstr "3\\. Enter the number of carts or pallets"
+
+msgid "Deschideți livrarea, apoi pagina **Informații suplimentare**."
+msgstr "Open the delivery, then the tab **Additional Info**."
+
+msgid "Completați **Cărucioare / paleți**, în grupul **Cursă**."
+msgstr "Enter **Carts / Pallets**, in the group **Distribution**."
+
+msgid "![Livrarea, pagina Informații suplimentare, cu câmpul Cărucioare / paleți](images/plan_02_numar_pe_livrare.png)"
+msgstr "![Delivery, tab Additional Info, with the field Carts / Pallets](images/plan_02_numar_pe_livrare.png)"
+
+msgid "Livrarea, pagina Informații suplimentare, cu câmpul Cărucioare / paleți"
+msgstr "Delivery, tab Additional Info, with the field Carts / Pallets"
+
+msgid "Dacă livrările sunt într-un lot, puteți completa numărul direct pe lot. Numărul de pe lot le înlocuiește pe cele de pe livrări."
+msgstr "If the deliveries are in a batch, you can enter the number on the batch. The number of the batch replaces the numbers of the deliveries."
+
+msgid "**Sfat:** în **Livrări nealocate**, bifați mai multe rânduri și completați numărul o singură dată, pentru toate."
+msgstr "**Tip:** in **Unassigned Deliveries**, select several rows and enter the number only once, for all of them."
+
+msgid "După validarea livrării, Odoo înlocuiește cifra cu numărul real al cărucioarelor care au număr de serie. Dacă livrarea nu are astfel de cărucioare, rămâne cifra dumneavoastră."
+msgstr "After the validation of the delivery, Odoo replaces the number with the real number of carts that have a serial number. If the delivery has no such carts, your number stays."
+
+msgid "4. Citiți planul"
+msgstr "4\\. Read the plan"
+
+msgid "Deschideți cursa, apoi pagina **Plan de încărcare**."
+msgstr "Open the distribution, then the tab **Loading Plan**."
+
+msgid "Verificați **Tip de cărucior / palet**."
+msgstr "Examine the **Cart / Pallet Type**."
+
+msgid "Dacă paleții stau cu latura lungă de-a latul, bifați **Latura lungă de-a latul camionului** și salvați."
+msgstr "If the long side of the pallets is across the truck, select **Long Side across the Truck** and save."
+
+msgid "![Planul de încărcare, cu tipul de palet și poziția 1 încadrate](images/plan_03_plan_carucioare.png)"
+msgstr "![Loading plan, with the type of pallet and position 1 in frames](images/plan_03_plan_carucioare.png)"
+
+msgid "Planul de încărcare, cu tipul de palet și poziția 1 încadrate"
+msgstr "Loading plan, with the type of pallet and position 1 in frames"
+
+msgid "Camionul este văzut de sus, cu fața în stânga și ușa din spate în dreapta. Poziția 1 este în față, pe stânga. Cercul închis la culoare are numărul opririi."
+msgstr "You see the truck from above, with the front at the left and the rear door at the right. Position 1 is at the front, on the left. The dark circle has the number of the stop."
+
+msgid "Dacă vehiculul nu are dimensiuni, fața camionului este sus, iar desenul nu este la scară."
+msgstr "If the vehicle has no dimensions, the front of the truck is at the top, and the drawing is not to scale."
+
+msgid "5. Mutați un cărucior sau un palet"
+msgstr "5\\. Move a cart or a pallet"
+
+msgid "Trageți-l pe altă poziție. Pe un ecran tactil, apăsați pe el, apoi pe poziția nouă."
+msgstr "Drag the cart to another position. On a touch screen, touch the cart, then the new position."
+
+msgid "Dacă poziția este ocupată, cele două își schimbă locurile. Un ac arată ce ați mutat manual. Aceste cărucioare rămân pe loc când Odoo recalculează planul."
+msgstr "If another cart is in that position, the two change places. A pin shows what you moved manually. These carts stay in place when Odoo calculates the plan again."
+
+msgid "![Plan modificat manual, cu avertizările și butonul Rearanjează încadrate](images/plan_04_plan_modificat.png)"
+msgstr "![Plan changed manually, with the warnings and the button Arrange Again in frames](images/plan_04_plan_modificat.png)"
+
+msgid "Plan modificat manual, cu avertizările și butonul Rearanjează încadrate"
+msgstr "Plan changed manually, with the warnings and the button Arrange Again in frames"
+
+msgid "**Atenție:** **Rearanjează** șterge toate mutările manuale și așază din nou marfa după ordinea opririlor. Butonul cere confirmare."
+msgstr "**Warning:** **Arrange Again** deletes all the manual moves and arranges the goods again in the order of the stops. The button asks for a confirmation."
+
+msgid "6. Verificați avertizările"
+msgstr "6\\. Check the warnings"
+
+msgid "Avertizare"
+msgstr "Warning"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Cărucioare sau paleți fără loc în camion”"
+msgstr "\"Carts or pallets without a place on the truck\""
+
+msgid "Alegeți un vehicul mai mare sau mutați o livrare. Ce nu încape apare sub camion, la **Fără loc**."
+msgstr "Select a larger vehicle or move a delivery. What does not fit appears below the truck, at **Without a Place**."
+
+msgid "„… marfa ei nu poate fi scoasă. În drum stă marfa pentru oprirea ….”"
+msgstr "\"… its goods can not be taken out. In the way are the goods for stop ….\""
+
+msgid "Mutați marfa mai aproape de ușă sau acceptați reașezarea la client."
+msgstr "Move the goods nearer to the door or accept that the driver moves them at the customer."
+
+msgid "„Tipul acesta de cărucior sau palet nu încape în vehicul.”"
+msgstr "\"This type of cart or pallet does not fit in the vehicle.\""
+
+msgid "Alegeți alt tip, altă direcție sau alt vehicul."
+msgstr "Select another type, another direction or another vehicle."
+
+msgid "Avertizările nu opresc plecarea. Odoo nu verifică greutatea pe osie, înălțimea, stivuirea sau ancorarea mărfii."
+msgstr "The warnings do not stop the departure. Odoo does not check the axle load, the height, the stacking or the fastening of the goods."
+
+msgid "7. Tipăriți fișa de încărcare"
+msgstr "7\\. Print the loading page"
+
+msgid "Apăsați **Tipărește fișa de încărcare**, în partea de sus a cursei."
+msgstr "Click **Print Loading Page**, at the top of the distribution."
+
+msgid "![Cursa, cu butonul Tipărește fișa de încărcare încadrat](images/plan_08_tipareste_fisa.png)"
+msgstr "![Distribution, with the button Print Loading Page in a frame](images/plan_08_tipareste_fisa.png)"
+
+msgid "Cursa, cu butonul Tipărește fișa de încărcare încadrat"
+msgstr "Distribution, with the button Print Loading Page in a frame"
+
+msgid "Fișa are planul, avertizările și tabelul **Ordinea încărcării**. Primul rând din tabel este ultima oprire."
+msgstr "The page has the plan, the warnings and the table **Order of loading**. The first row of the table is the last stop."
+
+msgid "![Fișa de încărcare tipărită, cu planul și tabelul Ordinea încărcării](images/plan_07_fisa_incarcare.png)"
+msgstr "![Printed loading page, with the plan and the table Order of loading](images/plan_07_fisa_incarcare.png)"
+
+msgid "Fișa de încărcare tipărită, cu planul și tabelul Ordinea încărcării"
+msgstr "Printed loading page, with the plan and the table Order of loading"
+
+msgid "Pentru mai multe camioane, bifați cursele în listă și selectați **Tipăriți → Fișă de încărcare**. Fiecare cursă are pagina ei."
+msgstr "For several trucks, select the distributions in the list, then select **Print → Loading Page**. Each distribution has its own page."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație sau mesaj"
+msgstr "Situation or message"
+
+msgid "Butonul de tipărire lipsește"
+msgstr "The print button does not appear"
+
+msgid "Completați **Cărucioare / paleți** pe livrări sau pe lot."
+msgstr "Enter **Carts / Pallets** on the deliveries or on the batch."
+
+msgid "„Planul are nevoie de un vehicul cu dimensiuni și de un tip de cărucior sau palet cu lungime și lățime.”"
+msgstr "\"The plan needs a vehicle with dimensions, and a type of cart or pallet with length and width.\""
+
+msgid "Selectați vehiculul și tipul sau completați dimensiunile lor."
+msgstr "Select the vehicle and the type, or enter their dimensions."
+
+msgid "„Numărul de cărucioare sau paleți trebuie să fie între 0 și 500.”"
+msgstr "\"The number of carts or pallets must be between 0 and 500.\""
+
+msgid "Corectați numărul."
+msgstr "Correct the number."
+
+msgid "„Camionul poate avea cel mult 30 rânduri și 6 coloane.”"
+msgstr "\"The truck can have at most 30 rows and 6 columns.\""
+
+msgid "Micșorați numărul de rânduri sau de coloane."
+msgstr "Enter fewer rows or columns."
+
+msgid "„Planul de încărcare s-a schimbat. Deschideți din nou cursa.”"
+msgstr "\"The loading plan has changed. Open the distribution again.\""
+
+msgid "Alt utilizator a modificat cursa. Reîncărcați pagina și repetați mutarea."
+msgstr "Another user changed the distribution. Refresh the page and move the cart again."
+
+msgid "„Planul de încărcare pentru … nu se mai poate schimba.”"
+msgstr "\"The loading plan of … can not be changed any more.\""
+
+msgid "Cursa a plecat. Fișa se poate tipări în continuare."
+msgstr "The distribution left. You can still print the page."
+
+msgid "Ordinea opririlor s-a schimbat după tipărire"
+msgstr "The order of the stops changed after you printed the page"
+
+msgid "Tipăriți din nou fișa și înlocuiți-o pe cea veche."
+msgstr "Print the page again and replace the old one."
+
+msgid "Urmează [Încărcarea și plecarea cursei](incarcarea-si-plecarea.md)."
+msgstr "Continue with [Loading and departure of the distribution](incarcarea-si-plecarea.md)."
+
+msgid "**Proces:** DS005"
+msgstr "**Process:** DS005"
+

@@ -1,0 +1,340 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Planificarea curselor zilei"
+msgstr "Plan the distributions of the day"
+
+msgid "Acest articol descrie cum împărțiți livrările unei zile între camioane. Lucrați în principal în **Planificator**, un ecran cu câte o coloană pentru fiecare cursă."
+msgstr "This article describes how you divide the deliveries of a day between the trucks. You work mainly on the **Planning Board**, a screen with one column for each distribution."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Zonele, tipul de operație și vehiculele sunt configurate. Vedeți [Configurarea curselor](configurarea-curselor.md)."
+msgstr "The areas, the operation type and the vehicles are set up. See [Set up the distributions](configurarea-curselor.md)."
+
+msgid "Comenzile de vânzare sunt confirmate, iar livrările au data planificată."
+msgstr "The sales orders are confirmed, and the deliveries have a scheduled date."
+
+msgid "Aveți drept de utilizator în aplicația **Inventar**."
+msgstr "You have user rights in the **Inventory** app."
+
+msgid "1. Verificați zona de pe ofertă"
+msgstr "1\\. Check the area on the quotation"
+
+msgid "Agentul de vânzări face acest pas, înainte de confirmarea comenzii."
+msgstr "The salesperson does this step before the confirmation of the order."
+
+msgid "Deschideți oferta, apoi pagina **Alte informații**."
+msgstr "Open the quotation, then the tab **Other Info**."
+
+msgid "Verificați câmpul **Zonă de distribuție**. Odoo îl completează din adresa de livrare."
+msgstr "Examine the field **Distribution Area**. Odoo gets it from the delivery address."
+
+msgid "Dacă doar această comandă pleacă pe altă rută, selectați altă zonă."
+msgstr "If only this order leaves on another route, select another area."
+
+msgid "![Oferta, pagina Alte informații, cu câmpul Zonă de distribuție încadrat](images/base_04_zona_pe_comanda.png)"
+msgstr "![Quotation, tab Other Info, with the field Distribution Area in a frame](images/base_04_zona_pe_comanda.png)"
+
+msgid "Oferta, pagina Alte informații, cu câmpul Zonă de distribuție încadrat"
+msgstr "Quotation, tab Other Info, with the field Distribution Area in a frame"
+
+msgid "După confirmare, câmpul nu se mai modifică pe comandă. Schimbați zona pe livrare, în pagina **Informații suplimentare**."
+msgstr "After the confirmation, you cannot change the field on the order. Change the area on the delivery, in the tab **Additional Info**."
+
+msgid "2. Deschideți planificatorul"
+msgstr "2\\. Open the planning board"
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Planificator**."
+msgstr "Open **Inventory → Operations → Distribution Planning → Planning Board**."
+
+msgid "Pentru altă zi, schimbați **Data planificării** în bara de căutare."
+msgstr "For another day, change the **Planning Date** in the search bar."
+
+msgid "Ecranul se deschide pe următoarea zi lucrătoare. Coloana **Nealocate** conține livrările fără cursă. Celelalte coloane arată numărul cursei, zona și vehiculul."
+msgstr "The screen opens on the next working day. The column **Unassigned** has the deliveries without a distribution. The other columns show the number, the area and the vehicle of each distribution."
+
+msgid "![Planificatorul unei zile, cu coloana Nealocate și titlul unei curse încadrate](images/base_05_planificator_curse.png)"
+msgstr "![Planning board of a day, with the column Unassigned and the title of a distribution in frames](images/base_05_planificator_curse.png)"
+
+msgid "Planificatorul unei zile, cu coloana Nealocate și titlul unei curse încadrate"
+msgstr "Planning board of a day, with the column Unassigned and the title of a distribution in frames"
+
+msgid "3. Mutați livrările între curse"
+msgstr "3\\. Move the deliveries between distributions"
+
+msgid "Trageți cardul livrării în coloana cursei potrivite."
+msgstr "Drag the card of the delivery to the column of the correct distribution."
+
+msgid "Dacă livrarea este într-un lot, se mută tot lotul."
+msgstr "If the delivery is in a batch, the full batch moves."
+
+msgid "Pentru a scoate o livrare din cursă, trageți cardul în **Nealocate**."
+msgstr "To take a delivery out of a distribution, drag the card to **Unassigned**."
+
+msgid "O livrare scoasă de dumneavoastră nu mai este alocată automat. Decizia rămâne valabilă până când o puneți într-o cursă."
+msgstr "Odoo does not assign again a delivery that you took out. Your decision stays valid until you put the delivery in a distribution."
+
+msgid "Cardurile pot avea o avertizare. Odoo o afișează doar pe cea mai importantă:"
+msgstr "The cards can have a warning. Odoo shows only the most important one:"
+
+msgid "Avertizare"
+msgstr "Warning"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "**Fără adresă**"
+msgstr "**No address**"
+
+msgid "Completați adresa de livrare pe transfer. Fără ea, livrarea nu intră într-o cursă."
+msgstr "Enter the delivery address on the transfer. Without it, the delivery cannot be in a distribution."
+
+msgid "**Client în două curse**"
+msgstr "**Customer in two distributions**"
+
+msgid "Mutați livrările clientului în aceeași cursă, dacă încap."
+msgstr "Move the deliveries of the customer to the same distribution, if there is space."
+
+msgid "**Fără zonă**"
+msgstr "**No area**"
+
+msgid "Completați zona pe livrare și pe adresa clientului."
+msgstr "Enter the area on the delivery and on the address of the customer."
+
+msgid "4. Rezolvați livrările nealocate"
+msgstr "4\\. Assign the remaining deliveries"
+
+msgid "Lista arată livrările fără cursă din toate zilele."
+msgstr "The list shows the deliveries without a distribution, for all days."
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Livrări nealocate**."
+msgstr "Open **Inventory → Operations → Distribution Planning → Unassigned Deliveries**."
+
+msgid "Bifați rândurile care merg împreună."
+msgstr "Select the rows that go together."
+
+msgid "Completați **Zonă de distribuție** sau **Cursă** pe unul dintre ele și confirmați."
+msgstr "Enter the **Distribution Area** or the **Distribution** on one of them and confirm."
+
+msgid "![Lista livrărilor nealocate, cu coloanele Zonă de distribuție și Cursă încadrate](images/base_06_livrari_nealocate.png)"
+msgstr "![List of the unassigned deliveries, with the columns Distribution Area and Distribution in frames](images/base_06_livrari_nealocate.png)"
+
+msgid "Lista livrărilor nealocate, cu coloanele Zonă de distribuție și Cursă încadrate"
+msgstr "List of the unassigned deliveries, with the columns Distribution Area and Distribution in frames"
+
+msgid "Valoarea se aplică tuturor rândurilor bifate."
+msgstr "The value applies to all the selected rows."
+
+msgid "5. Creați o cursă, dacă lipsește"
+msgstr "5\\. Create a distribution, if it is missing"
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Curse** și apăsați **Nou(ă)**."
+msgstr "Open **Inventory → Operations → Distribution Planning → Distributions** and click **New**."
+
+msgid "Completați **Data plecării** și **Zonă**. Dacă aveți mai multe depozite, selectați și **Depozit**."
+msgstr "Enter the **Departure Date** and the **Area**. If you have several warehouses, also select the **Warehouse**."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "Cursa apare în planificator, ca o coloană goală, în ziua aleasă."
+msgstr "The distribution appears on the planning board as an empty column, on the selected day."
+
+msgid "6. Completați cursa"
+msgstr "6\\. Complete the distribution"
+
+msgid "În lista **Curse**, deschideți cursa."
+msgstr "In the list **Distributions**, open the distribution."
+
+msgid "Selectați **Vehicul**. Odoo completează **Șofer**."
+msgstr "Select the **Vehicle**. Odoo sets the **Driver**."
+
+msgid "Comparați **Cărucioare** cu **Capacitate în cărucioare**."
+msgstr "Compare **Carts** with **Cart Capacity**."
+
+msgid "![Cursa în planificare, cu câmpul Vehicul și butonul Marchează pregătită încadrate](images/base_07_cursa_planificata.png)"
+msgstr "![Distribution in planning, with the field Vehicle and the button Set to Ready in frames](images/base_07_cursa_planificata.png)"
+
+msgid "Cursa în planificare, cu câmpul Vehicul și butonul Marchează pregătită încadrate"
+msgstr "Distribution in planning, with the field Vehicle and the button Set to Ready in frames"
+
+msgid "Dacă numărul de cărucioare depășește capacitatea, apare o avertizare. Ea nu oprește cursa. Alegeți un vehicul mai mare sau mutați livrări în altă cursă."
+msgstr "If the number of carts is larger than the capacity, a warning appears. The warning does not stop the distribution. Select a larger vehicle or move deliveries to another distribution."
+
+msgid "Pagina **Opriri** are câte un rând pentru fiecare client și adresă. Doi clienți la aceeași adresă au două opriri, pentru că fiecare își primește marfa separat."
+msgstr "The tab **Stops** has one row for each customer and address. Two customers at the same address have two stops, because each customer receives their goods separately."
+
+msgid "Pentru ordinea opririlor, vedeți [Ruta și harta cursei](ruta-si-harta-cursei.md)."
+msgstr "For the order of the stops, see [The route and the map of the distribution](ruta-si-harta-cursei.md)."
+
+msgid "7. Adăugați sau scoateți livrări din cursă"
+msgstr "7\\. Add deliveries or take them out"
+
+msgid "Puteți schimba conținutul și din formularul cursei, până la plecare."
+msgstr "You can also change the content in the form of the distribution, until the departure."
+
+msgid "În pagina **Livrări** sau **Loturi**, apăsați **Adăugă o linie** și selectați documentele."
+msgstr "In the tab **Deliveries** or **Batches**, click **Add a line** and select the documents."
+
+msgid "Pentru a scoate un document, apăsați **X** pe rândul lui."
+msgstr "To take out a document, click **X** on its row."
+
+msgid "Salvați cursa. Odoo actualizează opririle."
+msgstr "Save the distribution. Odoo updates the stops."
+
+msgid "![Pagina Livrări a cursei, cu butonul X pe fiecare rând](images/base_09_livrari_cursa.png)"
+msgstr "![Tab Deliveries of the distribution, with the button X on each row](images/base_09_livrari_cursa.png)"
+
+msgid "Pagina Livrări a cursei, cu butonul X pe fiecare rând"
+msgstr "Tab Deliveries of the distribution, with the button X on each row"
+
+msgid "O livrare dintr-un lot se scoate doar împreună cu lotul, din pagina **Loturi**."
+msgstr "You can take out a delivery of a batch only together with the batch, in the tab **Batches**."
+
+msgid "8. Uniți două curse"
+msgstr "8\\. Merge two distributions"
+
+msgid "Unirea ajută când două curse mici încap într-un singur camion."
+msgstr "Merge the distributions when two small ones have space in one truck."
+
+msgid "În lista **Curse**, bifați cursele de unit."
+msgstr "In the list **Distributions**, select the distributions."
+
+msgid "Apăsați **Unește**."
+msgstr "Click **Merge**."
+
+msgid "![Lista curselor, cu două curse bifate și butonul Unește încadrat](images/base_21_unire_curse.png)"
+msgstr "![List of the distributions, with two selected and the button Merge in a frame](images/base_21_unire_curse.png)"
+
+msgid "Lista curselor, cu două curse bifate și butonul Unește încadrat"
+msgstr "List of the distributions, with two selected and the button Merge in a frame"
+
+msgid "Cursele trebuie să aibă aceeași dată și același depozit și să nu fi plecat. Rămâne cea mai veche cursă cu vehicul; dacă niciuna nu are vehicul, rămâne cea mai veche. Celelalte devin **Anulată**."
+msgstr "The distributions must have the same date and the same warehouse, and must not have left. The oldest distribution with a vehicle stays. If none has a vehicle, the oldest one stays. The others become **Cancelled**."
+
+msgid "9. Închideți o cursă care nu mai pleacă"
+msgstr "9\\. Close a distribution that does not leave"
+
+msgid "Deschideți cursa și apăsați **Închide cursa**."
+msgstr "Open the distribution and click **Close Distribution**."
+
+msgid "Confirmați."
+msgstr "Confirm."
+
+msgid "![Cursa în planificare, cu butonul Închide cursa încadrat](images/base_22_inchidere_cursa.png)"
+msgstr "![Distribution in planning, with the button Close Distribution in a frame](images/base_22_inchidere_cursa.png)"
+
+msgid "Cursa în planificare, cu butonul Închide cursa încadrat"
+msgstr "Distribution in planning, with the button Close Distribution in a frame"
+
+msgid "Livrările revin în lista celor nealocate și nu mai sunt alocate automat. În ziua respectivă, Odoo nu mai deschide altă cursă pentru aceeași zonă. Dacă aveți nevoie de una, creați-o manual."
+msgstr "The deliveries go back to the unassigned list, and Odoo does not assign them again. On that day, Odoo opens no other distribution for the same area. If you need one, create it manually."
+
+msgid "10. Marcați cursa pregătită"
+msgstr "10\\. Set the distribution to ready"
+
+msgid "După ce ați stabilit și ordinea opririlor, apăsați **Marchează pregătită**."
+msgstr "After you also set the order of the stops, click **Set to Ready**."
+
+msgid "Cursa trece în starea **Pregătită** și apare pe telefonul șoferului în ziua plecării. Odoo nu mai adaugă singur livrări în ea. Dumneavoastră le puteți muta în continuare."
+msgstr "The distribution changes to **Ready** and appears on the phone of the driver on the departure day. Odoo adds no more deliveries to it. You can still move deliveries."
+
+msgid "Pentru a reveni, apăsați **Înapoi în planificare**."
+msgstr "To go back, click **Back to Planning**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație sau mesaj"
+msgstr "Situation or message"
+
+msgid "„… este în lotul …. Mutați lotul, nu livrarea.”"
+msgstr "\"… is in the batch …. Move the batch, not the delivery.\""
+
+msgid "Schimbați cursa pe lot sau trageți cardul în planificator."
+msgstr "Change the distribution on the batch or drag the card on the planning board."
+
+msgid "„Lotul … are mai multe adrese, deci nu poate intra într-o cursă”"
+msgstr "\"The batch … has several addresses, so it can not be in a distribution\""
+
+msgid "Faceți câte un lot pentru fiecare adresă."
+msgstr "Create one batch for each address."
+
+msgid "„Lotul … are mai mulți clienți, deci nu poate intra într-o cursă”"
+msgstr "\"The batch … has several customers, so it can not be in a distribution\""
+
+msgid "Faceți câte un lot pentru fiecare client."
+msgstr "Create one batch for each customer."
+
+msgid "„… pleacă din …, dar … pleacă din ….”"
+msgstr "\"… leaves from …, but … leaves from ….\""
+
+msgid "Alegeți o cursă din același depozit."
+msgstr "Select a distribution from the same warehouse."
+
+msgid "„… are starea „Pe drum”, deci nu se mai pot adăuga livrări.”"
+msgstr "\"… is On the Way, so deliveries can not be added to it.\""
+
+msgid "Alegeți o cursă care nu a plecat."
+msgstr "Select a distribution that did not leave."
+
+msgid "„Aceste livrări sunt validate și puteau ieși din … doar până la …”"
+msgstr "\"These deliveries are validated and could leave … only until …\""
+
+msgid "Cereți unui administrator de inventar să facă mutarea."
+msgstr "Ask an inventory administrator to move them."
+
+msgid "„… nu are livrări.”"
+msgstr "\"… has no deliveries.\""
+
+msgid "Adăugați cel puțin o livrare, apoi marcați cursa pregătită."
+msgstr "Add a minimum of one delivery, then set the distribution to ready."
+
+msgid "„Selectați cel puțin două curse de unit.”"
+msgstr "\"Select at least two distributions to merge.\""
+
+msgid "Bifați încă o cursă."
+msgstr "Select one more distribution."
+
+msgid "O comandă nouă vine după marcarea cursei"
+msgstr "A new order comes after you set the distribution to ready"
+
+msgid "Livrarea rămâne la **Nealocate**. Trageți-o în cursă."
+msgstr "The delivery stays in **Unassigned**. Drag it to the distribution."
+
+msgid "Schimbați **Data planificată** pe o livrare"
+msgstr "You change the **Scheduled Date** of a delivery"
+
+msgid "Livrarea iese din cursă. Dacă este în lot, iese tot lotul."
+msgstr "The delivery leaves the distribution. If it is in a batch, the full batch leaves."
+
+msgid "Anulați o livrare"
+msgstr "You cancel a delivery"
+
+msgid "Livrarea iese din cursă."
+msgstr "The delivery leaves the distribution."
+
+msgid "Nu vedeți cursele închise sau terminate"
+msgstr "You do not see the closed or completed distributions"
+
+msgid "Scoateți filtrul **Nefinalizate** din lista **Curse**."
+msgstr "Delete the filter **Not Finished** from the list **Distributions**."
+
+msgid "**Proces:** DS004"
+msgstr "**Process:** DS004"
+

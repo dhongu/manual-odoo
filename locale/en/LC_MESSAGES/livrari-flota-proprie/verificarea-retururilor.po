@@ -1,0 +1,268 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Verificarea retururilor în depozit"
+msgstr "The return check in the warehouse"
+
+msgid "Camionul s-a întors cu cărucioare, ambalaje și marfă refuzată. Acest articol descrie cum comparați ce a înregistrat șoferul cu ce este în camion și cum puneți marfa înapoi în stoc."
+msgstr "The truck came back with carts, packages and refused goods. This article describes how you compare the records of the driver with the goods in the truck. It also describes how you put the goods back in the stock."
+
+msgid "**Stocul și soldul clientului se schimbă doar la validarea verificării.** Până atunci, tot ce a colectat șoferul este „pe drum”."
+msgstr "**The stock and the balance of the customer change only when you validate the check.** Until then, everything that the driver collected is \"on the way\"."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Toate opririle cursei sunt închise, iar cursa este **Finalizată**."
+msgstr "All the stops are closed, and the distribution is **Done**."
+
+msgid "Aveți drept de utilizator în aplicația **Inventar**."
+msgstr "You have user rights in the **Inventory** app."
+
+msgid "1. Deschideți verificarea"
+msgstr "1\\. Open the check"
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Verificări retururi**."
+msgstr "Open **Inventory → Operations → Distribution Planning → Return Checks**."
+
+msgid "Selectați cursa camionului."
+msgstr "Select the distribution of the truck."
+
+msgid "Ajungeți în același loc și din butonul **Verificare retururi** al cursei. Dacă nu s-a întors nimic, verificarea nu există."
+msgstr "You can also open the check with the button **Return Check** of the distribution. If nothing came back, the check does not exist."
+
+msgid "![Verificarea unei curse, înainte de numărare, cu Găsit 0 pe toate rândurile](images/verif_01_de_verificat.png)"
+msgstr "![Check of a distribution before the count, with Found 0 on all the rows](images/verif_01_de_verificat.png)"
+
+msgid "Verificarea unei curse, înainte de numărare, cu Găsit 0 pe toate rândurile"
+msgstr "Check of a distribution before the count, with Found 0 on all the rows"
+
+msgid "Coloana **Sursă** arată de unde vine rândul:"
+msgstr "The column **Source** shows the origin of the row:"
+
+msgid "Sursă"
+msgstr "Source"
+
+msgid "Ce este"
+msgstr "Meaning"
+
+msgid "**Colectate**"
+msgstr "**Collected**"
+
+msgid "cărucioarele și ambalajele luate de șofer"
+msgstr "the carts and the packages that the driver took"
+
+msgid "**Refuzat**"
+msgstr "**Refused**"
+
+msgid "marfa refuzată de client, parțial sau total"
+msgstr "the goods that the customer refused, partly or fully"
+
+msgid "**Retur pregătit**"
+msgstr "**Prepared Return**"
+
+msgid "returul stabilit de birou și luat de șofer"
+msgstr "the return that the office prepared and the driver took"
+
+msgid "**Neraportat**"
+msgstr "**Not Reported**"
+
+msgid "marfa adăugată de depozit, pe care șoferul nu a înregistrat-o"
+msgstr "the goods that the warehouse added and the driver did not record"
+
+msgid "2. Numărați marfa"
+msgstr "2\\. Count the goods"
+
+msgid "**Găsit** pornește de la 0, ca marfa să fie numărată cu adevărat."
+msgstr "**Found** starts from 0, so that you really count the goods."
+
+msgid "Scrieți în **Găsit** cantitatea din camion. La cărucior scrieți 1."
+msgstr "In **Found**, enter the quantity from the truck. For a cart, enter 1."
+
+msgid "Dacă marfa nu s-a întors, lăsați 0 și bifați dumneavoastră **Numărat**."
+msgstr "If the goods did not come back, keep 0 and select **Counted** yourself."
+
+msgid "Bifa **Numărat** se pune singură doar când scrieți o cantitate."
+msgstr "Odoo selects **Counted** only when you enter a quantity."
+
+msgid "**Atenție:** bifați **Numărat** la marfa lipsă înainte de pasul 3. Altfel, **Restul ca la șofer** o completează cu cantitatea șoferului, ca și cum s-ar fi întors."
+msgstr "**Warning:** select **Counted** for the missing goods before step 3. If not, **The Rest as Reported** enters the quantity of the driver, as if the goods came back."
+
+msgid "3. Completați rândurile corecte"
+msgstr "3\\. Complete the correct rows"
+
+msgid "Pentru un rând care corespunde, apăsați **Ca la șofer**."
+msgstr "For a row that agrees, click **As Reported**."
+
+msgid "Pentru toate rândurile nenumărate, apăsați **Restul ca la șofer**."
+msgstr "For all the rows that are not counted, click **The Rest as Reported**."
+
+msgid "Al doilea buton nu modifică rândurile cu **Numărat** bifat."
+msgstr "The second button does not change the rows that have **Counted** selected."
+
+msgid "4. Adăugați marfa nelistată"
+msgstr "4\\. Add the goods that are not in the list"
+
+msgid "Adăugați un rând și selectați oprirea și produsul."
+msgstr "Add a row and select the stop and the product."
+
+msgid "La cărucior, selectați și numărul de serie."
+msgstr "For a cart, also select the serial number."
+
+msgid "Scrieți cantitatea în **Găsit**."
+msgstr "Enter the quantity in **Found**."
+
+msgid "5. Explicați diferențele"
+msgstr "5\\. Explain the differences"
+
+msgid "Citiți coloana **Diferență**. Rândurile cu minus sunt roșii."
+msgstr "Read the column **Difference**. The rows with a negative difference are red."
+
+msgid "Scrieți explicația în **Notă**."
+msgstr "Write the explanation in **Note**."
+
+msgid "![Diferențe la un cărucior și la lăzi și un cărucior adăugat ca neraportat](images/verif_02_diferente.png)"
+msgstr "![Differences for a cart and for crates, and a cart added as not reported](images/verif_02_diferente.png)"
+
+msgid "Diferențe la un cărucior și la lăzi și un cărucior adăugat ca neraportat"
+msgstr "Differences for a cart and for crates, and a cart added as not reported"
+
+msgid "6. Validați"
+msgstr "6\\. Validate"
+
+msgid "Apăsați **Validează**. Dacă există diferențe, citiți mesajul și confirmați."
+msgstr "Click **Validate**. If there are differences, read the message and confirm."
+
+msgid "![Verificarea validată, cu diferențele, data și utilizatorul](images/verif_03_verificat.png)"
+msgstr "![Validated check, with the differences, the date and the user](images/verif_03_verificat.png)"
+
+msgid "Verificarea validată, cu diferențele, data și utilizatorul"
+msgstr "Validated check, with the differences, the date and the user"
+
+msgid "Odoo validează toate retururile cursei, cu cantitățile găsite:"
+msgstr "Odoo validates all the returns of the distribution with the found quantities:"
+
+msgid "marfa și cărucioarele găsite sunt din nou în stoc;"
+msgstr "the goods and the carts that you found are in the stock again;"
+
+msgid "căruciorul negăsit rămâne în evidență la client;"
+msgstr "a cart that you did not find stays at the customer in the records;"
+
+msgid "soldul de ambalaje al clientului scade cu cantitatea găsită;"
+msgstr "the package balance of the customer decreases by the found quantity;"
+
+msgid "pentru marfa lipsă nu rămâne niciun retur deschis."
+msgstr "no return stays open for the missing goods."
+
+msgid "Diferențele apar și în mesajele cursei, unde le vede biroul."
+msgstr "The differences also appear in the messages of the distribution, where the office sees them."
+
+msgid "![Cursa finalizată, cu butonul Verificare retururi în starea Verificat](images/verif_04_cursa.png)"
+msgstr "![Completed distribution, with the button Return Check in the status Checked](images/verif_04_cursa.png)"
+
+msgid "Cursa finalizată, cu butonul Verificare retururi în starea Verificat"
+msgstr "Completed distribution, with the button Return Check in the status Checked"
+
+msgid "**Atenție:** după validare, verificarea nu se mai modifică, iar livrările nu se mai pot reseta."
+msgstr "**Warning:** after the validation, you cannot change the check, and you cannot reset the deliveries."
+
+msgid "Produse cu număr de lot sau de serie"
+msgstr "Products with a lot or serial number"
+
+msgid "Dacă un client a refuzat doar o parte dintr-un produs urmărit pe lot sau serie, Odoo nu știe ce numere s-au întors. Returul acestui produs se validează separat."
+msgstr "A customer can refuse only a part of a product that has lot or serial numbers. Then Odoo does not know which numbers came back. You validate the return of this product separately."
+
+msgid "Apăsați **Validează**. Mesajul numește produsul și returul."
+msgstr "Click **Validate**. The message gives the product and the return."
+
+msgid "Deschideți returul, selectați numerele de serie sau loturile și validați-l acolo."
+msgstr "Open the return, select the serial numbers or the lots, and validate it there."
+
+msgid "Reveniți la verificare și validați restul."
+msgstr "Go back to the check and validate the other rows."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație sau mesaj"
+msgstr "Situation or message"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Cursa nu este finalizată…”"
+msgstr "\"The trip is not finished…\""
+
+msgid "Închideți toate opririle, apoi verificați."
+msgstr "Close all the stops, then do the check."
+
+msgid "„Retururile s-au schimbat de când ați deschis pagina…”"
+msgstr "\"The returns have changed since this page was opened…\""
+
+msgid "Apăsați **Reîmprospătează**. Ce ați numărat rămâne."
+msgstr "Click **Refresh**. Your counted quantities stay."
+
+msgid "„…: s-au livrat doar …, deci pe acest retur nu se pot întoarce mai multe.”"
+msgstr "\"…: only … were delivered, so more can not come back on this return.\""
+
+msgid "Verificați produsul și cantitatea."
+msgstr "Examine the product and the quantity."
+
+msgid "„… este deja în această verificare.”"
+msgstr "\"… is already on this check.\""
+
+msgid "Folosiți rândul existent al căruciorului."
+msgstr "Use the existing row of the cart."
+
+msgid "„… nu este un număr de serie al acestui produs.”"
+msgstr "\"… is not a serial number of this product.\""
+
+msgid "Selectați produsul și numărul potrivite."
+msgstr "Select the correct product and number."
+
+msgid "„…: scrieți cantitatea găsită sau ștergeți linia.”"
+msgstr "\"…: write the quantity found, or delete the line.\""
+
+msgid "Completați **Găsit** sau ștergeți rândul adăugat de dumneavoastră."
+msgstr "Complete **Found** or delete the row that you added."
+
+msgid "„…: un număr de serie se găsește o singură dată sau deloc.”"
+msgstr "\"…: a serial number is found once, or not at all.\""
+
+msgid "Scrieți 1 sau 0."
+msgstr "Enter 1 or 0."
+
+msgid "„Ce a înregistrat șoferul nu se poate șterge. Scrieți 0 dacă nu s-a întors.”"
+msgstr "\"What the driver recorded can not be deleted. Write 0 if it did not come back.\""
+
+msgid "Lăsați rândul, cu **Găsit** 0 și **Numărat** bifat."
+msgstr "Keep the row, with **Found** 0 and **Counted** selected."
+
+msgid "„Verificarea este validată, deci nu se mai poate modifica.”"
+msgstr "\"The check is validated, so it can not be changed.\""
+
+msgid "Corectați printr-un transfer de stoc."
+msgstr "Correct with a stock transfer."
+
+msgid "Căruciorul lipsă este găsit mai târziu"
+msgstr "You find the missing cart later"
+
+msgid "Creați un retur din livrarea cu care a plecat căruciorul și validați-l."
+msgstr "Create a return from the delivery that sent the cart, and validate it."
+
+msgid "**Proces:** DS008"
+msgstr "**Process:** DS008"
+

@@ -1,0 +1,214 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Urmărirea cursei și corectarea rezultatelor"
+msgstr "Follow the distribution and correct the results"
+
+msgid "Acest articol descrie cum urmăriți din birou o cursă plecată, cum înregistrați rezultatele când șoferul nu le poate trimite și cum corectați o greșeală."
+msgstr "This article describes how the office follows a distribution that left. It also describes how you record the results when the driver cannot send them, and how you correct an error."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Cursa este în starea **Pe drum** sau **Finalizată**."
+msgstr "The distribution has the status **On the Way** or **Done**."
+
+msgid "Aveți drept de utilizator în aplicația **Inventar**. Pentru corectarea unei stări aveți nevoie de drepturi de administrator de inventar."
+msgstr "You have user rights in the **Inventory** app. To correct a status, you need the rights of an inventory administrator."
+
+msgid "1. Urmăriți opririle"
+msgstr "1\\. Follow the stops"
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Curse**, apoi cursa."
+msgstr "Open **Inventory → Operations → Distribution Planning → Distributions**, then the distribution."
+
+msgid "Deschideți pagina **Opriri**."
+msgstr "Open the tab **Stops**."
+
+msgid "Pentru fiecare oprire vedeți rezultatul, ora, cine a primit marfa, motivele și returul."
+msgstr "For each stop, you see the result, the time, the person who received the goods, the reasons and the return."
+
+msgid "![Opririle unei curse, cu numele primitorului, motivul de refuz și returul încadrate](images/sofer_08_birou.png)"
+msgstr "![Stops of a distribution, with the name of the recipient, the refusal reason and the return in frames](images/sofer_08_birou.png)"
+
+msgid "Opririle unei curse, cu numele primitorului, motivul de refuz și returul încadrate"
+msgstr "Stops of a distribution, with the name of the recipient, the refusal reason and the return in frames"
+
+msgid "Din meniul de coloane puteți afișa **Nota șoferului** și **Poziție**. Linkul **Hartă** deschide locul predării."
+msgstr "From the column menu, you can show **Note of the Driver** and **Position**. The link **Map** opens the place of the handover."
+
+msgid "Pozele și semnătura sunt pe fiecare livrare, în discuția documentului. Documentul de livrare semnat apare după câteva minute."
+msgstr "The photos and the signature are on each delivery, in the messages of the document. The signed delivery document appears after some minutes."
+
+msgid "2. Verificați ce s-a colectat"
+msgstr "2\\. Check what the driver collected"
+
+msgid "Deschideți pagina **Colectate**."
+msgstr "Open the tab **Collected**."
+
+msgid "![Pagina Colectate, cu cantitatea permisă și cea colectată](images/colect_04_birou.png)"
+msgstr "![Tab Collected, with the permitted quantity and the collected quantity](images/colect_04_birou.png)"
+
+msgid "Pagina Colectate, cu cantitatea permisă și cea colectată"
+msgstr "Tab Collected, with the permitted quantity and the collected quantity"
+
+msgid "Rândurile gri arată ce a rămas la client."
+msgstr "The gray rows show what stayed at the customer."
+
+msgid "3. Tratați refuzurile"
+msgstr "3\\. Process the refusals"
+
+msgid "La refuzul unei livrări întregi, persoana desemnată primește o activitate pe cursă."
+msgstr "When a customer refuses a full delivery, the selected person gets an activity on the distribution."
+
+msgid "Citiți motivul și nota șoferului."
+msgstr "Read the reason and the note of the driver."
+
+msgid "Stabiliți cu clientul dacă reprogramați livrarea sau anulați vânzarea."
+msgstr "Agree with the customer on a new delivery date, or cancel the sale."
+
+msgid "După ce depozitul verifică marfa, decideți în contabilitate dacă emiteți o factură storno."
+msgstr "After the warehouse checks the goods, decide with the accountant if you create a credit note."
+
+msgid "Odoo pregătește un retur pentru marfa refuzată, dar stocul crește abia după verificarea din depozit. Factura storno nu se creează automat."
+msgstr "Odoo prepares a return for the refused goods, but the stock increases only after the check in the warehouse. Odoo does not create the credit note."
+
+msgid "4. Înregistrați rezultatele din birou"
+msgstr "4\\. Record the results from the office"
+
+msgid "Folosiți acest pas dacă șoferul nu are telefonul sau semnal."
+msgstr "Use this step if the driver does not have the phone or a signal."
+
+msgid "În pagina **Opriri**, apăsați **Descărcată** pe rândul opririi."
+msgstr "In the tab **Stops**, click **Unloaded** on the row of the stop."
+
+msgid "Apăsați **Aprobă**, dacă clientul a primit marfa, sau **Refuză**, dacă a refuzat-o."
+msgstr "Click **Approve** if the customer received the goods, or **Refuse** if the customer refused them."
+
+msgid "![Cursa pe drum, cu butoanele opririi încadrate](images/base_14_cursa_pe_drum.png)"
+msgstr "![Distribution on the way, with the buttons of the stop in frames](images/base_14_cursa_pe_drum.png)"
+
+msgid "Cursa pe drum, cu butoanele opririi încadrate"
+msgstr "Distribution on the way, with the buttons of the stop in frames"
+
+msgid "Butonul se aplică tuturor livrărilor opririi. Rezultatele înregistrate astfel nu au poză, semnătură sau marfă colectată."
+msgstr "The button applies to all the deliveries of the stop. These results have no photo, signature or collected goods."
+
+msgid "**Atenție:** nu închideți o oprire pe care șoferul o completează. Formularul lui nu se mai salvează, iar telefonul afișează un mesaj."
+msgstr "**Warning:** do not close a stop while the driver completes it. Odoo does not save the form of the driver, and the phone shows a message."
+
+msgid "5. Corectați un rezultat"
+msgstr "5\\. Correct a result"
+
+msgid "Doar un administrator de inventar poate face acest pas."
+msgstr "Only an inventory administrator can do this step."
+
+msgid "Deschideți livrarea și apăsați **Resetează starea**."
+msgstr "Open the delivery and click **Reset Status**."
+
+msgid "Confirmați."
+msgstr "Confirm."
+
+msgid "![Livrarea aprobată, cu butonul Resetează starea încadrat](images/base_16_resetare_stare.png)"
+msgstr "![Approved delivery, with the button Reset Status in a frame](images/base_16_resetare_stare.png)"
+
+msgid "Livrarea aprobată, cu butonul Resetează starea încadrat"
+msgstr "Approved delivery, with the button Reset Status in a frame"
+
+msgid "Odoo face următoarele:"
+msgstr "Odoo does the following:"
+
+msgid "duce livrarea, împreună cu tot lotul ei, la starea anterioară;"
+msgstr "sets the delivery, together with its full batch, to the previous status;"
+
+msgid "șterge datele predării și anulează retururile nevalidate create de șofer;"
+msgstr "deletes the handover data and cancels the returns of the driver that are not validated;"
+
+msgid "redeschide cursa, dacă era finalizată."
+msgstr "opens the distribution again, if it was done."
+
+msgid "Retururile pregătite de birou nu se anulează. Ele așteaptă din nou răspunsul șoferului. După resetare, șoferul deschide oprirea și o completează din nou."
+msgstr "Odoo does not cancel the returns that the office prepared. They wait for a new answer from the driver. After the reset, the driver opens the stop and completes it again."
+
+msgid "**Atenție:** resetați starea înainte ca depozitul să valideze verificarea retururilor. După aceea, corectați cantitățile printr-un transfer de stoc."
+msgstr "**Warning:** reset the status before the warehouse validates the return check. After that, correct the quantities with a stock transfer."
+
+msgid "Rezultat"
+msgstr "Result"
+
+msgid "După ultima oprire închisă, cursa devine **Finalizată**. Dacă s-a întors ceva cu camionul, apare butonul **Verificare retururi**."
+msgstr "After the last stop is closed, the distribution becomes **Done**. If something came back with the truck, the button **Return Check** appears."
+
+msgid "![Cursa finalizată, cu opririle și rezultatele lor](images/base_15_cursa_finalizata.png)"
+msgstr "![Completed distribution, with the stops and their results](images/base_15_cursa_finalizata.png)"
+
+msgid "Cursa finalizată, cu opririle și rezultatele lor"
+msgstr "Completed distribution, with the stops and their results"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație sau mesaj"
+msgstr "Situation or message"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Nu sunt în camion: …”"
+msgstr "\"Not on the truck: …\""
+
+msgid "Livrările au rămas în depozit. După finalizare, mutați-le în altă cursă."
+msgstr "The deliveries stayed in the warehouse. After the distribution is done, move them to another distribution."
+
+msgid "„…: nicio livrare nu poate trece în starea … din starea ei actuală.”"
+msgstr "\"…: no delivery can be set to … from its current status.\""
+
+msgid "Rezultatul s-a schimbat din alt ecran. Reîncărcați pagina."
+msgstr "The result changed on another screen. Refresh the page."
+
+msgid "„Marfa refuzată este deja înapoi în stoc cu …, deci starea nu se mai poate reseta.”"
+msgstr "\"The refused goods are already back in the stock with …, so the status can not be reset.\""
+
+msgid "Corectați printr-un transfer nou."
+msgstr "Correct with a new transfer."
+
+msgid "„Marfa colectată este deja înapoi în stoc cu …, deci starea nu se mai poate reseta.”"
+msgstr "\"The collected goods are already back in the stock with …, so the status can not be reset.\""
+
+msgid "„Depozitul a verificat retururile din …, deci starea nu se mai poate reseta.”"
+msgstr "\"The warehouse has checked the returns of …, so the status can not be reset.\""
+
+msgid "„… nu poate fi mutată: a plecat deja cu ….”"
+msgstr "\"… can not be moved: it already left with ….\""
+
+msgid "Livrarea a fost transportată. Pentru marfa refuzată folosiți returul."
+msgstr "The truck carried the delivery. For the refused goods, use the return."
+
+msgid "Clientul a refuzat o singură livrare din mai multe"
+msgstr "The customer refused only one of several deliveries"
+
+msgid "Șoferul scrie toate cantitățile ei la **Refuză o parte din marfă**. Livrarea devine **Refuzată**, iar oprirea **Refuzată parțial**."
+msgstr "The driver writes all its quantities at **Refuse a part of the goods**. The delivery becomes **Refused**, and the stop **Partly Refused**."
+
+msgid "Documentul semnat nu apare"
+msgstr "The signed document does not appear"
+
+msgid "Citiți discuția livrării. Semnătura este salvată, iar documentul se poate tipări de pe livrare."
+msgstr "Read the messages of the delivery. Odoo saved the signature, and you can print the document from the delivery."
+
+msgid "**Proces:** DS006"
+msgstr "**Process:** DS006"
+
