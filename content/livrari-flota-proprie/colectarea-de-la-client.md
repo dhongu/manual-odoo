@@ -76,6 +76,7 @@ Retururile din listă sunt create de birou, înainte de cursă.
 | „Scrieți cantitatea sau 0.” | Completați rândul sau apăsați **Nimic altceva de luat**. |
 | „Cantitatea este mai mare decât poate returna clientul.” | Scrieți cel mult cantitatea permisă. |
 | „Lista de colectat s-a schimbat. Deschideți din nou oprirea.” | Deschideți oprirea din nou. Formularul este păstrat; verificați-l și trimiteți-l. |
-| Clientul spune că are un cărucior, dar lista este goală | Scrieți numărul în **Notă**. Depozitul corectează evidența. |
+| Ați greșit și oprirea este închisă | Sunați la birou. După redeschidere, completați din nou formularul, împreună cu **De colectat**. |
+| Clientul spune că are un cărucior, dar lista este goală | Scrieți numărul în **Notă**. Biroul corectează evidența. |
 
 **Proces:** DS007
