@@ -318,14 +318,20 @@
 <li class="toctree-l3"><a class="reference internal" href="vanzari/formular-de-oferta-tiparire.html">Quotation template - printing and sending</a></li>
 <li class="toctree-l3"><a class="reference internal" href="vanzari/configurare-liste-de-pret.html">Pricelist configuration</a></li>
 <li class="toctree-l3"><a class="reference internal" href="vanzari/comanda-de-vanzare-cu-reducere.html">Sales order with a discount</a></li>
+<li class="toctree-l3"><a class="reference internal" href="vanzari/cod-produs-client.html">Customer product code</a></li>
+<li class="toctree-l3"><a class="reference internal" href="vanzari/faze-comenzi.html">Sales order phases</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="vanzari/comenzi-si-livrari.html">Orders and deliveries</a><input aria-label="Toggle navigation of Orders and deliveries" class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" role="switch" type="checkbox"/><label for="toctree-checkbox-14"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="vanzari/comanda-de-vanzare-livrare-integrala.html">Sales order - full delivery</a></li>
 <li class="toctree-l3"><a class="reference internal" href="vanzari/comanda-de-vanzare-livrare-cu-restanta.html">Sales order - delivery with a backorder</a></li>
+<li class="toctree-l3"><a class="reference internal" href="vanzari/livrare-fara-restanta.html">Partial delivery without a backorder</a></li>
+<li class="toctree-l3"><a class="reference internal" href="vanzari/livrare-directa.html">Dropshipping from the vendor to the customer</a></li>
 <li class="toctree-l3"><a class="reference internal" href="vanzari/comanda-de-vanzare-servicii.html">Sales order - services</a></li>
+<li class="toctree-l3"><a class="reference internal" href="vanzari/facturare-pe-etape.html">Invoicing by project stages</a></li>
 <li class="toctree-l3"><a class="reference internal" href="vanzari/vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="vanzari/retur-produse-stocabile.html">Return of storable products</a></li>
+<li class="toctree-l3"><a class="reference internal" href="vanzari/retragere.html">Customer withdrawal from the contract</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="vanzari/comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
@@ -369,6 +375,8 @@
 <li class="toctree-l3"><a class="reference internal" href="achizitii/cerere-de-oferta-comparativa-oferte-alternative.html">Comparative request for quotation (alternative quotations)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="achizitii/import-preturi-de-furnizor-pe-produse.html">Import vendor prices for products</a></li>
 <li class="toctree-l3"><a class="reference internal" href="achizitii/aprovizionare-la-comanda-mto.html">Make to order (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="achizitii/comenzi-din-deviz.html">Purchase orders from an estimate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="achizitii/produse-fara-furnizor.html">Products without a vendor</a></li>
 </ul>
 </li>
 </ul>
@@ -390,6 +398,9 @@
 <li class="toctree-l3"><a class="reference internal" href="inventar/transfer-intre-depozite-in-doi-pasi.html">Two-step transfer between warehouses</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inventar/transfer-intre-depozite-in-doi-pasi-flux.html">Two-step transfer between warehouses: the workflow</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inventar/bon-de-consum.html">Consumption voucher</a></li>
+<li class="toctree-l3"><a class="reference internal" href="inventar/consum-pe-proiect.html">Material consumption on a project</a></li>
+<li class="toctree-l3"><a class="reference internal" href="inventar/custodie.html">Goods received in custody</a></li>
+<li class="toctree-l3"><a class="reference internal" href="inventar/trasabilitate-loturi.html">Lots, expiration dates and traceability</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inventar/documente-gestiune.html">Goods received note, delivery notice and other inventory and transport documents</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inventar/definire-reguli-de-comandare.html">Define reordering rules</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inventar/instrumente-de-reaprovizionare.html">Replenishment tools</a></li>
@@ -839,9 +850,25 @@
 <td><p><a class="reference internal" href="procese/ac008.html"><span class="std std-doc">Receive products with the mobile terminal (scanning)</span></a></p></td>
 <td><p><a class="reference internal" href="achizitii/receptie-produse-cu-terminal-mobil-scanare.html"><span class="std std-doc">Product receipt with a mobile terminal (scanning)</span></a></p></td>
 </tr>
-<tr class="row-even"><td><p>AC010</p></td>
+<tr class="row-even"><td><p>AC009</p></td>
+<td><p>Purchase on consignment (settlement after sorting)</p></td>
+<td><p><a class="reference internal" href="inventar/custodie.html"><span class="std std-doc">Goods received in custody</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>AC010</p></td>
 <td><p><a class="reference internal" href="procese/ac010.html"><span class="std std-doc">Comparative request for quotation (alternative quotations)</span></a></p></td>
 <td><p><a class="reference internal" href="achizitii/cerere-de-oferta-comparativa-oferte-alternative.html"><span class="std std-doc">Comparative request for quotation (alternative quotations)</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>AC011</p></td>
+<td><p>Purchase order consolidation on multiple lines, with delayed trigger</p></td>
+<td><p><a class="reference internal" href="achizitii/comenzi-din-deviz.html"><span class="std std-doc">Purchase orders from an estimate</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>AC012</p></td>
+<td><p>Vendor routing per sub-component (exception to the default vendor)</p></td>
+<td><p><a class="reference internal" href="achizitii/comenzi-din-deviz.html"><span class="std std-doc">Purchase orders from an estimate</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>AC013</p></td>
+<td><p>Warning for a missing default vendor when a purchase order is generated automatically</p></td>
+<td><p><a class="reference internal" href="achizitii/produse-fara-furnizor.html"><span class="std std-doc">Products without a vendor</span></a></p></td>
 </tr>
 <tr class="row-odd"><td><p>AC014</p></td>
 <td><p>UIT code generation on receipt</p></td>
@@ -1809,21 +1836,41 @@
 <td><p><a class="reference internal" href="procese/st007.html"><span class="std std-doc">Stock sheet and analytic stock balance</span></a></p></td>
 <td><p><a class="reference internal" href="inventar/fisa-de-magazie-si-balanta-analitica-a-stocurilor.html"><span class="std std-doc">Stock sheet and analytic stock balance</span></a></p></td>
 </tr>
-<tr class="row-odd"><td><p>ST011</p></td>
+<tr class="row-odd"><td><p>ST008</p></td>
+<td><p>LOT report: full lot history</p></td>
+<td><p><a class="reference internal" href="inventar/trasabilitate-loturi.html"><span class="std std-doc">Lots, expiration dates and traceability</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>ST009</p></td>
+<td><p>Management of consigned stock (owned by the vendor)</p></td>
+<td><p><a class="reference internal" href="inventar/custodie.html"><span class="std std-doc">Goods received in custody</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>ST010</p></td>
+<td><p>Lot tracking setup (FEFO + manual override)</p></td>
+<td><p><a class="reference internal" href="inventar/trasabilitate-loturi.html"><span class="std std-doc">Lots, expiration dates and traceability</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>ST011</p></td>
 <td><p>Configure a landed cost product</p></td>
 <td><p><a class="reference internal" href="inventar/configurare-produs-pret-aditional.html"><span class="std std-doc">Landed cost product configuration</span></a></p></td>
 </tr>
-<tr class="row-even"><td><p>ST012</p></td>
+<tr class="row-odd"><td><p>ST012</p></td>
 <td><p><a class="reference internal" href="procese/st012.html"><span class="std std-doc">Consumption voucher</span></a></p></td>
 <td><p><a class="reference internal" href="inventar/bon-de-consum.html"><span class="std std-doc">Consumption voucher</span></a></p></td>
 </tr>
-<tr class="row-odd"><td><p>ST013</p></td>
+<tr class="row-even"><td><p>ST013</p></td>
 <td><p><a class="reference internal" href="procese/st013.html"><span class="std std-doc">Inventory Items (303/603/8035)</span></a></p></td>
 <td><p><a class="reference internal" href="inventar/obiecte-de-inventar-303-603-8035.html"><span class="std std-doc">Inventory Items (303/603/8035)</span></a><br><a class="reference internal" href="inventar/obiecte-de-inventar-scoatere-si-reconciliere.html"><span class="std std-doc">Inventory items: removal from stock and reconciliation</span></a></p></td>
 </tr>
-<tr class="row-even"><td><p>ST014</p></td>
+<tr class="row-odd"><td><p>ST014</p></td>
 <td><p><a class="reference internal" href="procese/pd015.html"><span class="std std-doc">Kit product configuration</span></a></p></td>
 <td><p><a class="reference internal" href="inventar/configurare-produs-de-tip-set.html"><span class="std std-doc">Kit product configuration</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>ST015</p></td>
+<td><p>Consumption voucher per project</p></td>
+<td><p><a class="reference internal" href="inventar/consum-pe-proiect.html"><span class="std std-doc">Material consumption on a project</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>ST016</p></td>
+<td><p>Return from project consumption</p></td>
+<td><p><a class="reference internal" href="inventar/consum-pe-proiect.html"><span class="std std-doc">Material consumption on a project</span></a></p></td>
 </tr>
 </tbody>
 </table>
@@ -1907,13 +1954,33 @@
 <td><p>Quotation template</p></td>
 <td><p><a class="reference internal" href="vanzari/formular-de-oferta.html"><span class="std std-doc">Quotation template</span></a><br><a class="reference internal" href="vanzari/formular-de-oferta-tiparire.html"><span class="std std-doc">Quotation template - printing and sending</span></a></p></td>
 </tr>
+<tr class="row-odd"><td><p>VZ017</p></td>
+<td><p>Direct delivery (dropshipping)</p></td>
+<td><p><a class="reference internal" href="vanzari/livrare-directa.html"><span class="std std-doc">Dropshipping from the vendor to the customer</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>VZ018</p></td>
+<td><p>Item description per customer on documents</p></td>
+<td><p><a class="reference internal" href="vanzari/cod-produs-client.html"><span class="std std-doc">Customer product code</span></a></p></td>
+</tr>
 <tr class="row-odd"><td><p>VZ020</p></td>
 <td><p><a class="reference internal" href="procese/vz020.html"><span class="std std-doc">Selling made-to-order products (MTO)</span></a></p></td>
 <td><p><a class="reference internal" href="vanzari/vanzare-de-produse-facute-la-comanda-mto.html"><span class="std std-doc">Selling made-to-order products (MTO)</span></a></p></td>
 </tr>
 <tr class="row-even"><td><p>VZ021</p></td>
 <td><p><a class="reference internal" href="procese/vz002.html"><span class="std std-doc">Sales order - partial delivery without a backorder</span></a></p></td>
-<td><p><a class="reference internal" href="vanzari/comanda-de-vanzare-livrare-cu-restanta.html"><span class="std std-doc">Sales order - delivery with a backorder</span></a></p></td>
+<td><p><a class="reference internal" href="vanzari/livrare-fara-restanta.html"><span class="std std-doc">Partial delivery without a backorder</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>VZ022</p></td>
+<td><p>Invoicing by milestones per project</p></td>
+<td><p><a class="reference internal" href="vanzari/facturare-pe-etape.html"><span class="std std-doc">Invoicing by project stages</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>VZ023</p></td>
+<td><p>Commercial confirmation (“customer acceptance”) without immediate impact on stock</p></td>
+<td><p><a class="reference internal" href="vanzari/faze-comenzi.html"><span class="std std-doc">Sales order phases</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>VZ024</p></td>
+<td><p>Withdrawal of products from an order (right of withdrawal)</p></td>
+<td><p><a class="reference internal" href="vanzari/retragere.html"><span class="std std-doc">Customer withdrawal from the contract</span></a></p></td>
 </tr>
 </tbody>
 </table>

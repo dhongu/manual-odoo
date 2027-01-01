@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/19.0/vanzari/comanda-de-vanzare-cu-reducere.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/19.0/en/vanzari/comanda-de-vanzare-cu-reducere.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Comenzi și livrări" href="comenzi-si-livrari.html"><link rel="prev" title="Configurare liste de preț" href="configurare-liste-de-pret.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/19.0/en/vanzari/comanda-de-vanzare-cu-reducere.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Codul produsului la client" href="cod-produs-client.html"><link rel="prev" title="Configurare liste de preț" href="configurare-liste-de-pret.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/19.0/vanzari/comanda-de-vanzare-cu-reducere.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -318,14 +318,20 @@
 <li class="toctree-l3"><a class="reference internal" href="formular-de-oferta-tiparire.html">Formular de ofertă - tipărire și trimitere</a></li>
 <li class="toctree-l3"><a class="reference internal" href="configurare-liste-de-pret.html">Configurare liste de preț</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Comandă de vânzare cu reducere</a></li>
+<li class="toctree-l3"><a class="reference internal" href="cod-produs-client.html">Codul produsului la client</a></li>
+<li class="toctree-l3"><a class="reference internal" href="faze-comenzi.html">Faze ale comenzilor de vânzare</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="comenzi-si-livrari.html">Comenzi și livrări</a><input aria-label="Afișează sau ascunde capitolul Comenzi și livrări" class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" role="switch" type="checkbox"/><label for="toctree-checkbox-14"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html">Comandă de vânzare - livrare integrală</a></li>
 <li class="toctree-l3"><a class="reference internal" href="comanda-de-vanzare-livrare-cu-restanta.html">Comandă de vânzare - livrare cu restanță</a></li>
+<li class="toctree-l3"><a class="reference internal" href="livrare-fara-restanta.html">Livrare parțială fără comandă restantă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="livrare-directa.html">Livrare directă de la furnizor la client</a></li>
 <li class="toctree-l3"><a class="reference internal" href="comanda-de-vanzare-servicii.html">Comandă de vânzare - servicii</a></li>
+<li class="toctree-l3"><a class="reference internal" href="facturare-pe-etape.html">Facturare pe etape de proiect</a></li>
 <li class="toctree-l3"><a class="reference internal" href="vanzare-de-produse-facute-la-comanda-mto.html">Vânzare de produse făcute la comandă (MTO)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="retur-produse-stocabile.html">Retur produse stocabile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="retragere.html">Retragerea clientului din contract</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html">Comandă de vânzare cu factură de avans</a></li>
@@ -369,6 +375,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/cerere-de-oferta-comparativa-oferte-alternative.html">Cerere de ofertă comparativă (oferte alternative)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/import-preturi-de-furnizor-pe-produse.html">Import prețuri de furnizor pe produse</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/aprovizionare-la-comanda-mto.html">Aprovizionare la comandă (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/comenzi-din-deviz.html">Comenzi către furnizori din deviz</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/produse-fara-furnizor.html">Produse fără furnizor</a></li>
 </ul>
 </li>
 </ul>
@@ -390,6 +398,9 @@
 <li class="toctree-l3"><a class="reference internal" href="../inventar/transfer-intre-depozite-in-doi-pasi.html">Transfer între depozite în doi pași</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../inventar/transfer-intre-depozite-in-doi-pasi-flux.html">Transfer între depozite în doi pași: fluxul de lucru</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../inventar/bon-de-consum.html">Bon de consum</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../inventar/consum-pe-proiect.html">Consum de materiale pe proiect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../inventar/custodie.html">Bunuri primite în custodie</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../inventar/trasabilitate-loturi.html">Loturi, termene de expirare și trasabilitate</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../inventar/documente-gestiune.html">NIR, aviz de însoțire și alte documente de gestiune și transport</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../inventar/definire-reguli-de-comandare.html">Definire reguli de comandare</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../inventar/instrumente-de-reaprovizionare.html">Instrumente de reaprovizionare</a></li>
@@ -862,12 +873,12 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="comenzi-si-livrari.html">
+          <a class="next-page" href="cod-produs-client.html">
               <div class="page-info">
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Comenzi și livrări</div>
+                <div class="title">Codul produsului la client</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>

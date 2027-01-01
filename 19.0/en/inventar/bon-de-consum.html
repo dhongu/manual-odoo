@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/19.0/inventar/bon-de-consum.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/19.0/en/inventar/bon-de-consum.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Goods received note, delivery notice and other inventory and transport documents" href="documente-gestiune.html"><link rel="prev" title="Two-step transfer between warehouses: the workflow" href="transfer-intre-depozite-in-doi-pasi-flux.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/19.0/en/inventar/bon-de-consum.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Material consumption on a project" href="consum-pe-proiect.html"><link rel="prev" title="Two-step transfer between warehouses: the workflow" href="transfer-intre-depozite-in-doi-pasi-flux.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/19.0/en/inventar/bon-de-consum.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -318,14 +318,20 @@
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/formular-de-oferta-tiparire.html">Quotation template - printing and sending</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/configurare-liste-de-pret.html">Pricelist configuration</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-de-vanzare-cu-reducere.html">Sales order with a discount</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/cod-produs-client.html">Customer product code</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/faze-comenzi.html">Sales order phases</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../vanzari/comenzi-si-livrari.html">Orders and deliveries</a><input aria-label="Toggle navigation of Orders and deliveries" class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" role="switch" type="checkbox"/><label for="toctree-checkbox-14"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-de-vanzare-livrare-integrala.html">Sales order - full delivery</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-de-vanzare-livrare-cu-restanta.html">Sales order - delivery with a backorder</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/livrare-fara-restanta.html">Partial delivery without a backorder</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/livrare-directa.html">Dropshipping from the vendor to the customer</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-de-vanzare-servicii.html">Sales order - services</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/facturare-pe-etape.html">Invoicing by project stages</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/retur-produse-stocabile.html">Return of storable products</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/retragere.html">Customer withdrawal from the contract</a></li>
 </ul>
 </li>
 <li class="toctree-l2"><a class="reference internal" href="../vanzari/comanda-de-vanzare-cu-factura-de-avans.html">Sales order with a down payment invoice</a></li>
@@ -369,6 +375,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/cerere-de-oferta-comparativa-oferte-alternative.html">Comparative request for quotation (alternative quotations)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/import-preturi-de-furnizor-pe-produse.html">Import vendor prices for products</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/aprovizionare-la-comanda-mto.html">Make to order (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/comenzi-din-deviz.html">Purchase orders from an estimate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/produse-fara-furnizor.html">Products without a vendor</a></li>
 </ul>
 </li>
 </ul>
@@ -390,6 +398,9 @@
 <li class="toctree-l3"><a class="reference internal" href="transfer-intre-depozite-in-doi-pasi.html">Two-step transfer between warehouses</a></li>
 <li class="toctree-l3"><a class="reference internal" href="transfer-intre-depozite-in-doi-pasi-flux.html">Two-step transfer between warehouses: the workflow</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Consumption voucher</a></li>
+<li class="toctree-l3"><a class="reference internal" href="consum-pe-proiect.html">Material consumption on a project</a></li>
+<li class="toctree-l3"><a class="reference internal" href="custodie.html">Goods received in custody</a></li>
+<li class="toctree-l3"><a class="reference internal" href="trasabilitate-loturi.html">Lots, expiration dates and traceability</a></li>
 <li class="toctree-l3"><a class="reference internal" href="documente-gestiune.html">Goods received note, delivery notice and other inventory and transport documents</a></li>
 <li class="toctree-l3"><a class="reference internal" href="definire-reguli-de-comandare.html">Define reordering rules</a></li>
 <li class="toctree-l3"><a class="reference internal" href="instrumente-de-reaprovizionare.html">Replenishment tools</a></li>
@@ -876,12 +887,12 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="documente-gestiune.html">
+          <a class="next-page" href="consum-pe-proiect.html">
               <div class="page-info">
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Goods received note, delivery notice and other inventory and transport documents</div>
+                <div class="title">Material consumption on a project</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
