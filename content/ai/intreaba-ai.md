@@ -68,5 +68,6 @@ Primele două acțiuni deschid fereastra de redactare, astfel încât puteți co
 
 - [Scrierea textelor cu AI](scriere-texte-cu-ai.md)
 - [Agenți AI proprii](agenti-ai.md)
+- [Lucrul în Odoo dintr-un asistent AI](acces-mcp.md)
 
 **Proces:** AI002
