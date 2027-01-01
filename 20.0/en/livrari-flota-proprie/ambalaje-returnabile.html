@@ -829,7 +829,7 @@
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>You have administrator rights in the <strong>Inventory</strong> app.</p></li>
+<li><p>You have administrator rights in the <strong>Inventory</strong> app. A person with the role <strong>Distribution Office</strong> can also do steps 5 and 6. For step 7, you also need the rights of an Odoo administrator.</p></li>
 <li><p>You know which carts and how many crates each customer has on the start date.</p></li>
 <li><p>For carts, <strong>Lots &amp; Serial Numbers</strong> is selected in <strong>Inventory → Configuration → Settings</strong>.</p></li>
 </ul>
@@ -922,22 +922,25 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>The option <strong>Returnable Package</strong> does not appear</p></td>
+<tr class="row-even"><td><p>The button <strong>Add Past Transfers</strong> does not appear</p></td>
+<td><p>Ask an inventory administrator to do step 4.</p></td>
+</tr>
+<tr class="row-odd"><td><p>The option <strong>Returnable Package</strong> does not appear</p></td>
 <td><p>Set the product type to <strong>Goods</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>“There are no past transfers to add.”</p></td>
+<tr class="row-even"><td><p>“There are no past transfers to add.”</p></td>
 <td><p>All the transfers are in the history or have a correction. You have nothing more to do.</p></td>
 </tr>
-<tr class="row-even"><td><p>“Only corrections can be added by hand.”</p></td>
+<tr class="row-odd"><td><p>“Only corrections can be added by hand.”</p></td>
 <td><p>Delete the column <strong>Type</strong> from the import file.</p></td>
 </tr>
-<tr class="row-odd"><td><p>“Write the reason of the correction.”</p></td>
+<tr class="row-even"><td><p>“Write the reason of the correction.”</p></td>
 <td><p>Enter the <strong>Reason</strong>.</p></td>
 </tr>
-<tr class="row-even"><td><p>“… is not a returnable package that is counted.”</p></td>
+<tr class="row-odd"><td><p>“… is not a returnable package that is counted.”</p></td>
 <td><p>The product does not have the option, or it is a cart. For carts, use <strong>Cart Corrections</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>“… is not a cart.”</p></td>
+<tr class="row-even"><td><p>“… is not a cart.”</p></td>
 <td><p>Select a serial number of a returnable package.</p></td>
 </tr>
 </tbody>

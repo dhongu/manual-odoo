@@ -834,7 +834,7 @@
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Aveți drepturi de administrator în aplicația <strong>Inventar</strong>.</p></li>
+<li><p>Aveți drepturi de administrator în aplicația <strong>Inventar</strong>. Pașii 5 și 6 îi poate face și o persoană cu rolul <strong>Birou distribuție</strong>. Pentru pasul 7 aveți nevoie și de drepturi de administrator Odoo.</p></li>
 <li><p>Știți ce cărucioare și câte lăzi are fiecare client la data pornirii.</p></li>
 <li><p>Pentru cărucioare, <strong>Loturi &amp; Numere seriale</strong> este bifat în <strong>Inventar → Configurare → Setări</strong>.</p></li>
 </ul>
@@ -927,22 +927,25 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Bifa <strong>Ambalaj returnabil</strong> nu apare</p></td>
+<tr class="row-even"><td><p>Butonul <strong>Adaugă transferurile anterioare</strong> nu apare</p></td>
+<td><p>Cereți unui administrator de inventar să facă pasul 4.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Bifa <strong>Ambalaj returnabil</strong> nu apare</p></td>
 <td><p>Setați tipul produsului pe <strong>Bunuri</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>„Nu există transferuri anterioare de adăugat.”</p></td>
+<tr class="row-even"><td><p>„Nu există transferuri anterioare de adăugat.”</p></td>
 <td><p>Toate sunt deja în istoric sau au o corecție. Nu mai aveți nimic de făcut.</p></td>
 </tr>
-<tr class="row-even"><td><p>„Manual se pot adăuga doar corecții.”</p></td>
+<tr class="row-odd"><td><p>„Manual se pot adăuga doar corecții.”</p></td>
 <td><p>Scoateți coloana <strong>Tip</strong> din fișierul de import.</p></td>
 </tr>
-<tr class="row-odd"><td><p>„Scrieți motivul corecției.”</p></td>
+<tr class="row-even"><td><p>„Scrieți motivul corecției.”</p></td>
 <td><p>Completați <strong>Motiv</strong>.</p></td>
 </tr>
-<tr class="row-even"><td><p>„… nu este un ambalaj returnabil care se numără.”</p></td>
+<tr class="row-odd"><td><p>„… nu este un ambalaj returnabil care se numără.”</p></td>
 <td><p>Produsul nu are bifa sau este cărucior. Pentru cărucioare folosiți <strong>Corecții cărucioare</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>„… nu este un cărucior.”</p></td>
+<tr class="row-even"><td><p>„… nu este un cărucior.”</p></td>
 <td><p>Alegeți un număr de serie al unui ambalaj returnabil.</p></td>
 </tr>
 </tbody>
