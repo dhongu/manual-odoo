@@ -1,0 +1,193 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Consum de materiale pe proiect"
+msgstr "Material consumption on a project"
+
+msgid "Când materialele ies din stoc pentru o lucrare, bonul de consum poate fi legat de proiect. Astfel, costul materialelor apare în rentabilitatea proiectului, alături de celelalte venituri și cheltuieli."
+msgstr "When materials leave stock for a job, the consumption voucher can be linked to the project. This way, the cost of the materials appears in the profitability of the project, together with the other revenues and expenses."
+
+msgid "Articolul completează [Bonul de consum](bon-de-consum.md) cu legătura către proiect și cu returul materialelor nefolosite."
+msgstr "This article supplements the [Consumption voucher](bon-de-consum.md) with the link to the project and with the return of unused materials."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicația **Proiect** este instalată, iar proiectul are un cont analitic."
+msgstr "The **Project** app is installed, and the project has an analytic account."
+
+msgid "Contabilitatea analitică este activată în **Contabilitate → Configurare → Setări**."
+msgstr "Analytic accounting is enabled in **Accounting → Configuration → Settings**."
+
+msgid "Tipul de operație **Consume** are opțiunea **Costuri analitice** activată. Echipa de implementare o verifică înainte de prima folosire."
+msgstr "The **Consume** operation type has the **Analytic Costs** option enabled. The implementation team checks it before the first use."
+
+msgid "Categoria materialului are contul de stoc și contul de cheltuieli verificate de contabil."
+msgstr "The material category has the stock account and the expense account checked by the accountant."
+
+msgid "1. Creați bonul"
+msgstr "1\\. Create the voucher"
+
+msgid "Deschideți **Inventar → Operații → Transferuri → Intern** și apăsați **Nou(ă)**."
+msgstr "Open **Inventory → Operations → Transfers → Internal** and click **New**."
+
+msgid "În **Tip operație** ①, selectați **Consume**."
+msgstr "In **Operation Type** ①, select **Consume**."
+
+msgid "Verificați **Locația destinație** ②, care trebuie să fie locația de consum."
+msgstr "Check the **Destination Location** ②, which must be the consumption location."
+
+msgid "Adăugați materialul și introduceți cantitatea în **Necesar** ③."
+msgstr "Add the material and enter the quantity in **Demand** ③."
+
+msgid "![Bonul de consum pentru 12 profile, cu tipul de operație și locația de consum](images/cpr_01_bon.png)"
+msgstr "![The consumption voucher for 12 profiles, with the operation type and the consumption location](images/cpr_01_bon.png)"
+
+msgid "Bonul de consum pentru 12 profile, cu tipul de operație și locația de consum"
+msgstr "The consumption voucher for 12 profiles, with the operation type and the consumption location"
+
+msgid "Numele tipului de operație poate fi diferit în baza dumneavoastră, de exemplu **Consum**."
+msgstr "The name of the operation type can be different in your database, for example **Consumption**."
+
+msgid "2. Alegeți proiectul"
+msgstr "2\\. Choose the project"
+
+msgid "Deschideți pagina **Informații suplimentare**."
+msgstr "Open the **Additional Info** tab."
+
+msgid "În **Proiect** ①, selectați proiectul pentru care se folosesc materialele."
+msgstr "In **Project** ①, select the project for which the materials are used."
+
+msgid "![Pagina Informații suplimentare, cu proiectul selectat](images/cpr_02_proiect.png)"
+msgstr "![The Additional Info tab, with the project selected](images/cpr_02_proiect.png)"
+
+msgid "Pagina Informații suplimentare, cu proiectul selectat"
+msgstr "The Additional Info tab, with the project selected"
+
+msgid "**Atenție:** selectați proiectul înainte de validare, deoarece Odoo înregistrează costul proiectului în momentul validării."
+msgstr "**Warning:** select the project before validation, because Odoo records the project cost at the moment of validation."
+
+msgid "3. Validați consumul"
+msgstr "3\\. Validate the consumption"
+
+msgid "Dacă bonul este în ciornă, apăsați **Marchează de efectuat**."
+msgstr "If the voucher is a draft, click **Mark as Todo**."
+
+msgid "Verificați cantitatea, apoi apăsați **Validează**."
+msgstr "Check the quantity, then click **Validate**."
+
+msgid "Materialele ies din stoc, iar valoarea lor trece pe cheltuieli. În exemplu, 12 profile la 45 de lei înseamnă 540 de lei, în contul 6028."
+msgstr "The materials leave stock, and their value goes to expenses. In the example, 12 profiles at 45 lei means 540 lei, in account 6028."
+
+msgid "![Nota contabilă a consumului, 6028 = 3028](images/cpr_03_nota.png)"
+msgstr "![The journal entry of the consumption, 6028 = 3028](images/cpr_03_nota.png)"
+
+msgid "Nota contabilă a consumului, 6028 = 3028"
+msgstr "The journal entry of the consumption, 6028 = 3028"
+
+msgid "În același timp, Odoo înregistrează 540 de lei pe contul analitic al proiectului."
+msgstr "At the same time, Odoo records 540 lei on the analytic account of the project."
+
+msgid "4. Returnați materialele nefolosite"
+msgstr "4\\. Return the unused materials"
+
+msgid "La sfârșitul lucrării, materialele rămase se întorc în stoc. Returul se face din bonul inițial, astfel încât costul proiectului scade cu aceeași valoare."
+msgstr "At the end of the job, the remaining materials go back to stock. The return is made from the initial voucher, so that the project cost decreases by the same value."
+
+msgid "Deschideți bonul de consum și apăsați **Retur**."
+msgstr "Open the consumption voucher and click **Return**."
+
+msgid "Introduceți cantitatea rămasă ①, apoi apăsați **Retur** ②."
+msgstr "Enter the remaining quantity ①, then click **Return** ②."
+
+msgid "![Fereastra de retur, cu 2 profile din cele 12 consumate](images/cpr_04_retur.png)"
+msgstr "![The return window, with 2 of the 12 consumed profiles](images/cpr_04_retur.png)"
+
+msgid "Fereastra de retur, cu 2 profile din cele 12 consumate"
+msgstr "The return window, with 2 of the 12 consumed profiles"
+
+msgid "Pe transferul nou, verificați că proiectul este completat, apoi apăsați **Validează**."
+msgstr "On the new transfer, check that the project is filled in, then click **Validate**."
+
+msgid "Odoo stornează consumul pentru cantitatea returnată. În exemplu, două profile reduc costul cu 90 de lei."
+msgstr "Odoo reverses the consumption for the returned quantity. In the example, two profiles reduce the cost by 90 lei."
+
+msgid "5. Verificați costurile proiectului"
+msgstr "5\\. Check the project costs"
+
+msgid "Deschideți aplicația **Proiect**."
+msgstr "Open the **Project** app."
+
+msgid "Apăsați meniul cu trei puncte de pe cardul proiectului, apoi **Tablou de bord**."
+msgstr "Click the three-dot menu on the project card, then **Dashboard**."
+
+msgid "![Tabloul de bord al proiectului, cu 450 de lei costuri cu materialele](images/cpr_06_tablou.png)"
+msgstr "![The project dashboard, with 450 lei of material costs](images/cpr_06_tablou.png)"
+
+msgid "Tabloul de bord al proiectului, cu 450 de lei costuri cu materialele"
+msgstr "The project dashboard, with 450 lei of material costs"
+
+msgid "Secțiunea **Rentabilitatea** arată materialele la valoarea rămasă după retur: 540 de lei consumați minus 90 de lei returnați. Apăsați **Materiale** pentru a vedea documentele."
+msgstr "The **Profitability** section shows the materials at the value that remains after the return: 540 lei consumed minus 90 lei returned. Click **Materials** to see the documents."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Câmpul **Proiect** nu apare pe bon."
+msgstr "The **Project** field does not appear on the voucher."
+
+msgid "Verificați dacă aplicația **Proiect** este instalată."
+msgstr "Check if the **Project** app is installed."
+
+msgid "Bonul este validat, dar proiectul nu are costuri."
+msgstr "The voucher is validated, but the project has no costs."
+
+msgid "Verificați contul analitic al proiectului și opțiunea **Costuri analitice** a tipului de operație. Pentru bonul deja validat, faceți retur și reluați consumul."
+msgstr "Check the analytic account of the project and the **Analytic Costs** option of the operation type. For a voucher that is already validated, make a return and repeat the consumption."
+
+msgid "Secțiunea **Rentabilitatea** nu apare."
+msgstr "The **Profitability** section does not appear."
+
+msgid "Proiectul nu este facturabil. Activați opțiunea **Facturabil** în setările proiectului."
+msgstr "The project is not billable. Enable the **Billable** option in the project settings."
+
+msgid "Materialele se folosesc pe mai multe proiecte."
+msgstr "The materials are used on several projects."
+
+msgid "Creați câte un bon pentru fiecare proiect."
+msgstr "Create one voucher for each project."
+
+msgid "Returul se face cu un transfer separat."
+msgstr "The return is made with a separate transfer."
+
+msgid "Folosiți butonul **Retur** de pe bonul inițial, astfel încât returul să păstreze proiectul și valoarea consumului."
+msgstr "Use the **Return** button on the initial voucher, so that the return keeps the project and the value of the consumption."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Bon de consum](bon-de-consum.md)"
+msgstr "[Consumption voucher](bon-de-consum.md)"
+
+msgid "**Procese:** ST015, ST016"
+msgstr "**Processes:** ST015, ST016"
+

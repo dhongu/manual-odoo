@@ -1,0 +1,196 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Faze ale comenzilor de vânzare"
+msgstr "Sales order phases"
+
+msgid "Starea standard a comenzii spune doar dacă este ofertă sau comandă confirmată. Cu ajutorul fazelor, urmăriți și pașii proprii ai firmei, de exemplu acceptarea de către client, livrarea sau facturarea."
+msgstr "The standard state of an order tells you only if it is a quotation or a confirmed order. With phases, you also track your company's own steps, for example the customer's acceptance, the delivery, or the invoicing."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Funcția pentru fazele comenzilor este instalată în baza dumneavoastră."
+msgstr "The order phases feature is installed in your database."
+
+msgid "Ați stabilit cu echipa de vânzări ce faze folosiți și cine le schimbă."
+msgstr "You have agreed with the sales team which phases you use and who changes them."
+
+msgid "Câmpul fazei și meniul de configurare pot apărea cu numele în engleză, **Phase** și **Sale Order phase**."
+msgstr "The names of the phase field and of the configuration menu are **Phase** and **Sale Order phase**."
+
+msgid "1. Creați fazele"
+msgstr "1\\. Create the phases"
+
+msgid "Deschideți **Vânzări → Configurare → Sale Order phase** și apăsați **Nou(ă)**."
+msgstr "Open **Sales → Configuration → Sale Order phase** and click **New**."
+
+msgid "Introduceți numele fazei și alegeți o culoare, ca să o recunoașteți ușor în listă."
+msgstr "Enter the name of the phase and choose a color, so that you can recognize it easily in the list."
+
+msgid "Bifați evenimentul la care Odoo trece singur comanda în această fază."
+msgstr "Select the event at which Odoo automatically moves the order to this phase."
+
+msgid "![Lista fazelor, cu evenimentul bifat pentru fiecare](images/faz_01_lista.png)"
+msgstr "![The list of phases, with the event selected for each one](images/faz_01_lista.png)"
+
+msgid "Lista fazelor, cu evenimentul bifat pentru fiecare"
+msgstr "The list of phases, with the event selected for each one"
+
+msgid "Cele mai folosite bife sunt:"
+msgstr "The most used checkboxes are:"
+
+msgid "**Trimite email**, pentru oferta trimisă clientului;"
+msgstr "**Send Email**, for the quotation sent to the customer;"
+
+msgid "**Confirmat**, pentru comanda confirmată;"
+msgstr "**Confirmed**, for the confirmed order;"
+
+msgid "**Facturat**, pentru comanda facturată;"
+msgstr "**Invoiced**, for the invoiced order;"
+
+msgid "**Canceled**, pentru comanda anulată."
+msgstr "**Canceled**, for the canceled order."
+
+msgid "O fază fără nicio bifă se schimbă numai manual. În exemplu, așa este **Acceptată de client**, pentru că numai agentul știe când a primit acceptul."
+msgstr "A phase without any checkbox selected changes only manually. In the example, **Accepted by customer** is such a phase, because only the sales agent knows when the customer accepted."
+
+msgid "![Faza Confirmată, cu bifa evenimentului la care se aplică](images/faz_02_faza.png)"
+msgstr "![The Confirmed phase, with the checkbox of the event to which it applies](images/faz_02_faza.png)"
+
+msgid "Faza Confirmată, cu bifa evenimentului la care se aplică"
+msgstr "The Confirmed phase, with the checkbox of the event to which it applies"
+
+msgid "2. Legați faza de livrare"
+msgstr "2\\. Link the phase to the delivery"
+
+msgid "Faza pentru livrare se alege pe tipul de operație, deoarece depozitul poate avea mai mulți pași."
+msgstr "You select the delivery phase on the operation type, because the warehouse can have several steps."
+
+msgid "Deschideți **Inventar → Configurare → Tipuri operații** și selectați operația de livrare."
+msgstr "Open **Inventory → Configuration → Operations Types** and select the delivery operation."
+
+msgid "În **Phase** ①, selectați faza, de exemplu **Livrată**."
+msgstr "In **Phase** ①, select the phase, for example **Delivered**."
+
+msgid "![Tipul de operație Comenzi de livrare, legat de faza Livrată](images/faz_03_tip.png)"
+msgstr "![The Delivery Orders operation type, linked to the Delivered phase](images/faz_03_tip.png)"
+
+msgid "Tipul de operație Comenzi de livrare, legat de faza Livrată"
+msgstr "The Delivery Orders operation type, linked to the Delivered phase"
+
+msgid "După validarea livrării, comanda trece în faza aleasă."
+msgstr "After you validate the delivery, the order moves to the selected phase."
+
+msgid "3. Înregistrați acceptul clientului"
+msgstr "3\\. Record the customer's acceptance"
+
+msgid "Clientul poate accepta oferta prin telefon sau prin e-mail, înainte ca dumneavoastră să confirmați comanda."
+msgstr "The customer can accept the quotation by phone or by email, before you confirm the order."
+
+msgid "Deschideți oferta și selectați faza **Acceptată de client** ①."
+msgstr "Open the quotation and select the **Accepted by customer** phase ①."
+
+msgid "Salvați și verificați că documentul este în continuare **Ofertă** ②."
+msgstr "Save and check that the document is still a **Quotation** ②."
+
+msgid "![Oferta acceptată de client, încă neconfirmată](images/faz_04_acceptata.png)"
+msgstr "![The quotation accepted by the customer, not confirmed yet](images/faz_04_acceptata.png)"
+
+msgid "Oferta acceptată de client, încă neconfirmată"
+msgstr "The quotation accepted by the customer, not confirmed yet"
+
+msgid "Faza nu confirmă comanda și nu rezervă marfa. Ea arată doar colegilor că oferta este acceptată și poate fi pregătită."
+msgstr "The phase does not confirm the order and does not reserve goods. It only shows your colleagues that the quotation is accepted and can be prepared."
+
+msgid "4. Confirmați comanda"
+msgstr "4\\. Confirm the order"
+
+msgid "Verificați prețurile, cantitățile și termenul, apoi apăsați **Confirmă**."
+msgstr "Check the prices, the quantities, and the deadline, then click **Confirm**."
+
+msgid "Faza devine **Confirmată** ①, iar Odoo creează livrarea ②."
+msgstr "The phase becomes **Confirmed** ①, and Odoo creates the delivery ②."
+
+msgid "![Comanda confirmată, cu faza schimbată automat și cu livrarea creată](images/faz_05_confirmata.png)"
+msgstr "![The confirmed order, with the phase changed automatically and the delivery created](images/faz_05_confirmata.png)"
+
+msgid "Comanda confirmată, cu faza schimbată automat și cu livrarea creată"
+msgstr "The confirmed order, with the phase changed automatically and the delivery created"
+
+msgid "Mai departe, faza se schimbă singură la livrare și la facturare."
+msgstr "From then on, the phase changes automatically at delivery and at invoicing."
+
+msgid "5. Urmăriți comenzile după fază"
+msgstr "5\\. Track the orders by phase"
+
+msgid "Deschideți **Vânzări → Comenzi** și verificați coloana **Phase** din listă."
+msgstr "Open **Sales → Orders** and check the **Phase** column in the list."
+
+msgid "![Lista ofertelor și a comenzilor, cu faza fiecăreia](images/faz_06_lista.png)"
+msgstr "![The list of quotations and orders, with the phase of each one](images/faz_06_lista.png)"
+
+msgid "Lista ofertelor și a comenzilor, cu faza fiecăreia"
+msgstr "The list of quotations and orders, with the phase of each one"
+
+msgid "Ofertele acceptate, dar neconfirmate, sunt primele care trebuie rezolvate."
+msgstr "Handle the quotations that are accepted but not confirmed first."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Faza nu se schimbă la un eveniment."
+msgstr "The phase does not change at an event."
+
+msgid "Verificați că evenimentul este bifat pe o singură fază. Pentru livrare, verificați tipul de operație."
+msgstr "Check that the event is selected on only one phase. For the delivery, check the operation type."
+
+msgid "Comanda are altă fază decât situația reală."
+msgstr "The order has a different phase from the real situation."
+
+msgid "Selectați manual faza corectă. Următorul eveniment o poate schimba din nou."
+msgstr "Select the correct phase manually. The next event can change it again."
+
+msgid "Coloana **Phase** nu apare în listă."
+msgstr "The **Phase** column does not appear in the list."
+
+msgid "Afișați-o din pictograma de la capătul antetului."
+msgstr "Show it from the icon at the end of the header."
+
+msgid "Ați schimbat faza în **Confirmată**, dar livrarea nu există."
+msgstr "You changed the phase to **Confirmed**, but there is no delivery."
+
+msgid "Faza nu confirmă comanda. Apăsați butonul **Confirmă**."
+msgstr "The phase does not confirm the order. Click the **Confirm** button."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Formular de ofertă](formular-de-oferta.md)"
+msgstr "[Quotation template](formular-de-oferta.md)"
+
+msgid "[Livrare integrală](comanda-de-vanzare-livrare-integrala.md)"
+msgstr "[Full delivery](comanda-de-vanzare-livrare-integrala.md)"
+
+msgid "**Proces:** VZ023"
+msgstr "**Process:** VZ023"
+
