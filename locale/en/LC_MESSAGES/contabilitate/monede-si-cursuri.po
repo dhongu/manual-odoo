@@ -1,0 +1,166 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Monede și cursuri de schimb"
+msgstr "Currencies and exchange rates"
+
+msgid "Ca să emiteți sau să primiți documente în valută, activați moneda și păstrați cursurile ei la zi. Odoo transformă fiecare document în lei, la cursul valabil la data lui."
+msgstr "To issue or receive documents in foreign currency, activate the currency and keep its rates up to date. Odoo converts each document to lei, at the rate valid on its date."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Moneda companiei este **RON**."
+msgstr "The company currency is **RON**."
+
+msgid "Aveți dreptul **Administrator** în aplicația **Contabilitate**."
+msgstr "You have the **Administrator** right in the **Accounting** app."
+
+msgid "Contabilul a stabilit ce curs folosiți, de regulă cel publicat de Banca Națională a României (BNR)."
+msgstr "The accountant decided which rate you use, usually the one published by the National Bank of Romania (BNR)."
+
+msgid "1. Activați moneda"
+msgstr "1\\. Activate the currency"
+
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Valute**."
+msgstr "Open **Accounting → Configuration → Accounting → Currencies**."
+
+msgid "Căutați moneda și porniți comutatorul **Activ** ①, pentru ca ea să poată fi aleasă pe oferte, comenzi și facturi."
+msgstr "Search for the currency and turn on the **Active** toggle ①, so that it can be selected on quotations, orders and invoices."
+
+msgid "![Lista valutelor cu monedele active în partea de sus](images/val_01_lista.png)"
+msgstr "![The list of currencies with the active currencies at the top](images/val_01_lista.png)"
+
+msgid "Lista valutelor cu monedele active în partea de sus"
+msgstr "The list of currencies with the active currencies at the top"
+
+msgid "Activați numai monedele pe care le folosiți, astfel încât operatorii să nu aleagă din greșeală alta."
+msgstr "Activate only the currencies that you use, so that the operators do not select another one by mistake."
+
+msgid "2. Activați actualizarea automată a cursului"
+msgstr "2\\. Activate the automatic rate update"
+
+msgid "Odoo poate prelua singur cursurile de la BNR, deci nu mai trebuie să le introduceți manual."
+msgstr "Odoo can get the rates from the BNR by itself, so you no longer have to enter them manually."
+
+msgid "Deschideți **Contabilitate → Configurare → Setări** și găsiți secțiunea **Valute**."
+msgstr "Open **Accounting → Configuration → Settings** and find the **Currencies** section."
+
+msgid "Bifați **Cursuri valutare automate** și alegeți Banca Națională a României la **Service** ①."
+msgstr "Tick **Automatic Currency Rates** and select the National Bank of Romania in **Service** ①."
+
+msgid "La **Interval** ②, alegeți **Zilnic**. Cu **Manual**, cursurile se aduc doar când apăsați butonul de actualizare."
+msgstr "In **Interval** ②, select **Daily**. With **Manual**, the rates are brought in only when you click the update button."
+
+msgid "Verificați data de la **Următoarea execuție** ③, apoi apăsați **Salvează**."
+msgstr "Check the date in **Next Run** ③, then click **Save**."
+
+msgid "![Cursurile valutare automate, cu serviciul, intervalul și următoarea execuție](images/val_03_automat.png)"
+msgstr "![Automatic currency rates, with the service, interval and next run](images/val_03_automat.png)"
+
+msgid "Cursurile valutare automate, cu serviciul, intervalul și următoarea execuție"
+msgstr "Automatic currency rates, with the service, interval and next run"
+
+msgid "3. Verificați sau introduceți cursul manual"
+msgstr "3\\. Check or enter the rate manually"
+
+msgid "Deschideți moneda din lista de valute și verificați că este activă ①."
+msgstr "Open the currency from the list of currencies and check that it is active ①."
+
+msgid "Pe pagina **Tarife**, verificați data și cursul celor mai noi linii, ca să știți dacă actualizarea funcționează."
+msgstr "On the **Rates** tab, check the date and the rate of the newest lines, so that you know whether the update works."
+
+msgid "Pentru a introduce un curs, apăsați **Adăugă o linie** ② și completați ziua următoare publicării. Cursul publicat vineri se scrie cu data de sâmbătă și se aplică până luni inclusiv."
+msgstr "To enter a rate, click **Add a line** ② and fill in the day after publication. The rate published on Friday is entered with the date of Saturday and applies up to and including Monday."
+
+msgid "Scrieți cursul în coloana **Bază/Unitate** ③, de exemplu **5,12** lei pentru un euro. Cealaltă coloană se calculează singură."
+msgstr "Enter the rate in the **Base/Unit** column ③, for example **5.12** lei for one euro. The other column is calculated automatically."
+
+msgid "![Cursurile monedei EUR, cu data și valoarea în lei](images/val_02_curs.png)"
+msgstr "![The rates of the EUR currency, with the date and the value in lei](images/val_02_curs.png)"
+
+msgid "Cursurile monedei EUR, cu data și valoarea în lei"
+msgstr "The rates of the EUR currency, with the date and the value in lei"
+
+msgid "**Atenție:** nu scrieți cursul în coloana **Unitate/Bază**. Ea arată câți euro valorează un leu, deci o valoare ca 5,12 ar strica toate conversiile."
+msgstr "**Warning:** do not enter the rate in the **Unit/Base** column. It shows how many euros one leu is worth, so a value such as 5.12 would break all conversions."
+
+msgid "4. Folosiți moneda pe documente"
+msgstr "4\\. Use the currency on documents"
+
+msgid "Alegeți moneda pe factură înainte de a adăuga liniile, ca prețurile să fie introduse direct în valută."
+msgstr "Select the currency on the invoice before you add the lines, so that the prices are entered directly in foreign currency."
+
+msgid "Verificați cursul folosit, mai ales la facturile primite cu dată mai veche."
+msgstr "Check the rate used, especially on received bills with an older date."
+
+msgid "Dacă nu există curs în ziua documentului, Odoo folosește ultimul curs dinaintea ei, de exemplu în weekend sau de sărbători."
+msgstr "If there is no rate on the day of the document, Odoo uses the last rate before it, for example on weekends or holidays."
+
+msgid "La plata facturii, cursul este de obicei altul, iar Odoo înregistrează singur diferența în jurnalul **Diferență curs**."
+msgstr "When the invoice is paid, the rate is usually different, and Odoo records the difference by itself in the **Exchange Difference** journal."
+
+msgid "5. Urmăriți soldurile în valută"
+msgstr "5\\. Follow the balances in foreign currency"
+
+msgid "La sfârșitul lunii, creanțele, datoriile, banca și casa în valută se reevaluează la cursul BNR din ultima zi bancară. Avansurile nu se reevaluează. Pașii sunt în [Reevaluare valutară lunară](reevaluare-valutara-lunara-omfp-1802-fara-stornare.md)."
+msgstr "At the end of the month, receivables, payables, bank and cash in foreign currency are revalued at the BNR rate of the last banking day. Advances are not revalued. The steps are in [Monthly currency revaluation](reevaluare-valutara-lunara-omfp-1802-fara-stornare.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare mesajul „Această monedă este setată pentru o companie și, prin urmare, nu poate fi dezactivată.”"
+msgstr "The message “This currency is set on a company and therefore cannot be deactivated.” appears"
+
+msgid "Este moneda firmei. Păstrați-o activă."
+msgstr "It is the currency of the company. Keep it active."
+
+msgid "Cursul nu s-a actualizat"
+msgstr "The rate was not updated"
+
+msgid "Apăsați butonul de actualizare din setări. Dacă nu merge, introduceți cursul manual și anunțați echipa de implementare."
+msgstr "Click the update button in the settings. If it does not work, enter the rate manually and tell the implementation team."
+
+msgid "Cursul de pe factura furnizorului diferă de cel din Odoo"
+msgstr "The rate on the vendor invoice differs from the one in Odoo"
+
+msgid "Contabilul stabilește cursul corect, mai ales pentru TVA."
+msgstr "The accountant sets the correct rate, especially for VAT."
+
+msgid "Ați corectat un curs introdus greșit"
+msgstr "You corrected a rate that was entered wrong"
+
+msgid "Documentele confirmate își păstrează sumele. Întrebați contabilul dacă trebuie refăcute."
+msgstr "Confirmed documents keep their amounts. Ask the accountant whether they must be redone."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Achiziție produse în altă monedă](../achizitii/achizitie-produse-in-alta-moneda.md)"
+msgstr "[Purchase of products in another currency](../achizitii/achizitie-produse-in-alta-moneda.md)"
+
+msgid "[Fișa partenerului în valută](fisa-partenerului-in-valuta.md)"
+msgstr "[Partner ledger in foreign currency](fisa-partenerului-in-valuta.md)"
+
+msgid "**Proces:** PB003"
+msgstr "**Process:** PB003"
+

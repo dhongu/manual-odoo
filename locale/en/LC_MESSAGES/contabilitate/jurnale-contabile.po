@@ -1,0 +1,205 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurarea jurnalelor"
+msgstr "Configuring journals"
+
+msgid "Jurnalul grupează înregistrările de același fel și dă numărul fiecărui document. Seria facturilor, conturile implicite și metodele de plată se stabilesc toate pe jurnal."
+msgstr "The journal groups entries of the same kind and gives each document its number. The invoice series, the default accounts and the payment methods are all set on the journal."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Planul de conturi este verificat (vedeți [Administrarea planului de conturi](plan-de-conturi.md))."
+msgstr "The chart of accounts is checked (see [Managing the chart of accounts](plan-de-conturi.md))."
+
+msgid "Aveți decizia internă cu seriile și numerele de facturi ale firmei."
+msgstr "You have the internal decision with the invoice series and numbers of the company."
+
+msgid "Aveți lista conturilor bancare și a caselor firmei, inclusiv cele în valută."
+msgstr "You have the list of bank accounts and cash registers of the company, including those in foreign currency."
+
+msgid "Aveți dreptul **Administrator** în aplicația **Contabilitate**."
+msgstr "You have the **Administrator** right in the **Accounting** app."
+
+msgid "1. Verificați jurnalele existente"
+msgstr "1\\. Check the existing journals"
+
+msgid "Localizarea românească aduce jurnalele de bază, deci pentru început verificați-le pe acestea."
+msgstr "The Romanian localization brings the basic journals, so check these first."
+
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Jurnale**."
+msgstr "Open **Accounting → Configuration → Accounting → Journals**."
+
+msgid "Comparați lista cu activitatea firmei și notați ce jurnale lipsesc, de exemplu câte unul pentru fiecare cont bancar."
+msgstr "Compare the list with the activity of the company and write down which journals are missing, for example one for each bank account."
+
+msgid "![Lista jurnalelor cu tipul, prefixul și contul implicit](images/jur_01_lista.png)"
+msgstr "![The list of journals with the type, prefix and default account](images/jur_01_lista.png)"
+
+msgid "Lista jurnalelor cu tipul, prefixul și contul implicit"
+msgstr "The list of journals with the type, prefix and default account"
+
+msgid "Tipul jurnalului decide unde îl puteți folosi:"
+msgstr "The journal type determines where you can use it:"
+
+msgid "**Vânzări** și **Achiziții**: facturile emise și facturile primite;"
+msgstr "**Sales** and **Purchase**: issued invoices and received bills;"
+
+msgid "**Bancă**, **Numerar** și **Carte de credit**: încasările și plățile;"
+msgstr "**Bank**, **Cash** and **Credit Card**: incoming and outgoing payments;"
+
+msgid "**Diverse**: notele contabile, diferențele de curs, închiderile de lună."
+msgstr "**Miscellaneous**: journal entries, exchange differences, month closings."
+
+msgid "2. Configurați un jurnal de vânzări"
+msgstr "2\\. Configure a sales journal"
+
+msgid "Creați un jurnal separat dacă firma folosește mai multe serii de facturi, de exemplu una pentru magazin și una pentru distribuție."
+msgstr "Create a separate journal if the company uses several invoice series, for example one for the shop and one for distribution."
+
+msgid "Apăsați **Nou(ă)**, scrieți denumirea și alegeți **Vânzări** la **Tip** ①."
+msgstr "Click **New**, enter the name and select **Sales** in **Type** ①."
+
+msgid "Completați **Prefix Secvență** ② cu seria facturilor. Prefixul trebuie să fie diferit de al celorlalte jurnale ale companiei."
+msgstr "Fill in **Sequence Prefix** ② with the invoice series. The prefix must be different from the prefixes of the other journals of the company."
+
+msgid "La **Cont de Venituri Implicit** ③, alegeți contul folosit când produsul nu are unul propriu."
+msgstr "In **Default Income Account** ③, select the account that is used when the product does not have its own."
+
+msgid "Bifați **Secvență dedicată notelor de credit** ④ dacă facturile storno au numerotare separată."
+msgstr "Select **Dedicated Credit Note Sequence** ④ if the reversal invoices have separate numbering."
+
+msgid "![Jurnalul de vânzări cu tipul, prefixul, contul de venituri și secvența notelor de credit](images/jur_02_vanzari.png)"
+msgstr "![The sales journal with the type, prefix, income account and credit note sequence](images/jur_02_vanzari.png)"
+
+msgid "Jurnalul de vânzări cu tipul, prefixul, contul de venituri și secvența notelor de credit"
+msgstr "The sales journal with the type, prefix, income account and credit note sequence"
+
+msgid "3. Stabiliți primul număr de factură"
+msgstr "3\\. Set the first invoice number"
+
+msgid "Odoo propune un număr de forma prefix, an și număr de ordine. Dacă firma continuă o serie începută în alt program, schimbați numărul pe prima factură."
+msgstr "Odoo proposes a number made of the prefix, the year and a sequence number. If the company continues a series that started in another program, change the number on the first invoice."
+
+msgid "Creați prima factură în jurnalul nou și lăsați-o în ciornă."
+msgstr "Create the first invoice in the new journal and leave it in draft."
+
+msgid "Înlocuiți numărul propus cu cel dorit, de exemplu **FCTD-00150**, apoi confirmați factura."
+msgstr "Replace the proposed number with the one you want, for example **FCTD-00150**, then confirm the invoice."
+
+msgid "Creați a doua factură și verificați că numărul continuă corect, în exemplul nostru cu **FCTD-00151**."
+msgstr "Create the second invoice and check that the number continues correctly, in our example with **FCTD-00151**."
+
+msgid "**Atenție:** verificați cu grijă prima factură, deoarece toate numerele următoare îi preiau forma."
+msgstr "**Warning:** check the first invoice carefully, because all the following numbers take its format."
+
+msgid "4. Completați configurările avansate"
+msgstr "4\\. Complete the advanced settings"
+
+msgid "Aici se află opțiunile de protecție și datele cerute de declarația 394."
+msgstr "Here are the protection options and the data required by declaration 394."
+
+msgid "Deschideți pagina **Configurari Avansate** a jurnalului de vânzări."
+msgstr "Open the **Advanced Settings** page of the sales journal."
+
+msgid "Bifați **Securizează înregistrările postate cu Hash** ① numai la cererea contabilului. Facturile securizate nu mai pot reveni în ciornă."
+msgstr "Select **Secure Posted Entries with Hash** ① only if the accountant asks for it. Secured invoices can no longer be reset to draft."
+
+msgid "La **D394 – Plaje de facturi**, adăugați seria și intervalul de numere din decizia internă, dacă firma depune această declarație."
+msgstr "In **D394 – Invoice ranges**, add the series and the number range from the internal decision, if the company submits this declaration."
+
+msgid "![Configurările avansate ale jurnalului de vânzări, cu securizarea și plajele pentru D394](images/jur_03_avansate.png)"
+msgstr "![The advanced settings of the sales journal, with securing and the D394 ranges](images/jur_03_avansate.png)"
+
+msgid "Configurările avansate ale jurnalului de vânzări, cu securizarea și plajele pentru D394"
+msgstr "The advanced settings of the sales journal, with securing and the D394 ranges"
+
+msgid "5. Configurați jurnalele de bancă și de casă"
+msgstr "5\\. Configure the bank and cash journals"
+
+msgid "Fiecare cont bancar și fiecare casă au jurnalul lor, pentru ca soldul din Odoo să poată fi comparat cu extrasul sau cu registrul de casă."
+msgstr "Each bank account and each cash register has its own journal, so that the balance in Odoo can be compared with the bank statement or with the cash register book."
+
+msgid "Creați un jurnal de tip **Bancă** și alegeți la **Cont bancar** ① analiticul băncii din contul 5121, respectiv 5124 la conturile în valută."
+msgstr "Create a journal of type **Bank** and, in **Bank Account** ①, select the bank's analytical account under 5121, or under 5124 for foreign currency accounts."
+
+msgid "Completați **Numar de cont bancar** ③ cu IBAN-ul, deoarece el apare pe facturi și se folosește la importul extraselor."
+msgstr "Fill in **Bank Account Number** ③ with the IBAN, because it appears on invoices and is used when importing statements."
+
+msgid "La un cont în valută, completați și **Moneda**, pentru ca extrasul să fie ținut în moneda contului."
+msgstr "For an account in foreign currency, also fill in **Currency**, so that the statement is kept in the currency of the account."
+
+msgid "Verificați cu contabilul **Cont Suspensie** ②, **Cont Profit** și **Cont Pierderi**, folosite la sumele încă nelămurite și la diferențe."
+msgstr "Check **Suspense Account** ②, **Profit Account** and **Loss Account** with the accountant. They are used for unclarified amounts and for differences."
+
+msgid "Creați un jurnal de tip **Numerar** pentru fiecare casă, cu analiticul ei din contul 5311 sau 5314."
+msgstr "Create a journal of type **Cash** for each cash register, with its analytic account under account 5311 or 5314."
+
+msgid "![Jurnalul de bancă cu contul bancar, contul de suspensie și IBAN-ul](images/jur_04_banca.png)"
+msgstr "![The bank journal with the bank account, suspense account and IBAN](images/jur_04_banca.png)"
+
+msgid "Jurnalul de bancă cu contul bancar, contul de suspensie și IBAN-ul"
+msgstr "The bank journal with the bank account, suspense account and IBAN"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare mesajul „Codurile jurnalului trebuie să fie unice pentru fiecare companie.”"
+msgstr "The message “Journal codes must be unique per company.” appears"
+
+msgid "Prefixul este folosit de alt jurnal. Alegeți altul, de exemplu cu o literă în plus."
+msgstr "Another journal uses the prefix. Select another one, for example with one more letter."
+
+msgid "Seria reîncepe de la 1 în fiecare an"
+msgstr "The series starts again from 1 each year"
+
+msgid "Numărul conține anul. Stabiliți forma dorită pe prima factură a anului."
+msgstr "The number contains the year. Set the format you want on the first invoice of the year."
+
+msgid "Un jurnal nu mai este folosit"
+msgstr "A journal is no longer used"
+
+msgid "Deschideți-l, apăsați ⋮ și alegeți **Arhivează**. Documentele vechi rămân neschimbate."
+msgstr "Open it, click ⋮ and select **Archive**. The old documents remain unchanged."
+
+msgid "Ați greșit jurnalul pe o factură confirmată"
+msgstr "You selected the wrong journal on a confirmed invoice"
+
+msgid "Nu schimbați numărul. Corecția o stabilește contabilul, de regulă prin storno."
+msgstr "Do not change the number. The accountant decides on the correction, usually by reversal."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Configurarea metodelor de plată](metode-de-plata.md)"
+msgstr "[Configuring payment methods](metode-de-plata.md)"
+
+msgid "[Modele de reconciliere](modele-de-reconciliere.md)"
+msgstr "[Reconciliation models](modele-de-reconciliere.md)"
+
+msgid "[Declarația 394: generare, verificare și depunere](declaratia-394-d394-generare-verificare-si-depunere.md)"
+msgstr "[Declaration 394 (D394) – generation, checking and submission](declaratia-394-d394-generare-verificare-si-depunere.md)"
+
+msgid "**Proces:** PB002"
+msgstr "**Process:** PB002"
+

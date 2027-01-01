@@ -3,6 +3,8 @@
 ```{toctree}
 :maxdepth: 1
 
+categorii-de-produse
+produs-serviciu
 gestionare-produse
 gestionare-produse-functii-suplimentare
 variante-si-atribute
