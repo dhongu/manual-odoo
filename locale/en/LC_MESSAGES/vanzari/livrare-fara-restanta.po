@@ -1,0 +1,157 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Livrare parțială fără comandă restantă"
+msgstr "Partial delivery without a backorder"
+
+msgid "Uneori livrați mai puțin decât a comandat clientul, iar restul nu se mai trimite. În acest caz, închideți livrarea fără comandă restantă și facturați numai ce a plecat."
+msgstr "Sometimes you deliver less than the customer ordered, and you do not send the rest. In this case, close the delivery without a backorder and invoice only the goods that left."
+
+msgid "Dacă restul se livrează mai târziu, urmați [Livrare cu restanță](comanda-de-vanzare-livrare-cu-restanta.md)."
+msgstr "If you deliver the rest later, follow [Delivery with a backorder](comanda-de-vanzare-livrare-cu-restanta.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Comanda de vânzare este confirmată și are o livrare în lucru."
+msgstr "The sales order is confirmed and has a delivery in progress."
+
+msgid "Clientul a acceptat că nu mai primește restul cantității."
+msgstr "The customer has accepted that the rest of the quantity will not be delivered."
+
+msgid "Produsul are politica de facturare **Cantități livrate**. Cu politica **Cantități comandate**, Odoo propune la facturare toată cantitatea din comandă."
+msgstr "The product has the **Delivered quantities** invoicing policy. With the **Ordered quantities** policy, Odoo proposes to invoice the whole quantity of the order."
+
+msgid "1. Introduceți cantitatea livrată"
+msgstr "1\\. Enter the delivered quantity"
+
+msgid "Pe comanda de vânzare, apăsați butonul inteligent **Livrare** pentru a deschide transferul."
+msgstr "On the sales order, click the **Delivery** smart button to open the transfer."
+
+msgid "Comparați **Necesar** ① cu marfa pe care o trimiteți."
+msgstr "Compare **Demand** ① with the goods that you send."
+
+msgid "În **Cantitate** ②, introduceți cât livrați efectiv, apoi apăsați **Validează** ③."
+msgstr "In **Quantity** ②, enter the quantity that you actually deliver, then click **Validate** ③."
+
+msgid "![Livrarea cu 100 de bucăți cerute și 70 pregătite](images/nrs_01_livrare.png)"
+msgstr "![The delivery with a demand of 100 pieces and 70 prepared](images/nrs_01_livrare.png)"
+
+msgid "Livrarea cu 100 de bucăți cerute și 70 pregătite"
+msgstr "The delivery with a demand of 100 pieces and 70 prepared"
+
+msgid "2. Renunțați la rest"
+msgstr "2\\. Give up the rest"
+
+msgid "Odoo observă diferența și întreabă ce faceți cu produsele rămase."
+msgstr "Odoo finds the difference and asks what to do with the remaining products."
+
+msgid "Apăsați **Fără restanță** ①, deoarece restul cantității nu se mai livrează."
+msgstr "Click **No Backorder** ①, because the remaining quantity will not be delivered."
+
+msgid "![Fereastra de restanță, cu butonul Fără restanță](images/nrs_02_fereastra.png)"
+msgstr "![The backorder window, with the No Backorder button](images/nrs_02_fereastra.png)"
+
+msgid "Fereastra de restanță, cu butonul Fără restanță"
+msgstr "The backorder window, with the No Backorder button"
+
+msgid "**Atenție:** după această alegere, Odoo nu mai urmărește restul cantității, deci creați o comandă nouă dacă vă răzgândiți."
+msgstr "**Warning:** after this choice, Odoo no longer tracks the rest of the quantity, so create a new order if you change your mind."
+
+msgid "Livrarea trece în starea **Efectuat**, cu 70 de bucăți livrate din 100."
+msgstr "The delivery moves to the **Done** state, with 70 of 100 pieces delivered."
+
+msgid "![Livrarea efectuată, cu 70 de bucăți](images/nrs_03_efectuat.png)"
+msgstr "![The done delivery, with 70 pieces](images/nrs_03_efectuat.png)"
+
+msgid "Livrarea efectuată, cu 70 de bucăți"
+msgstr "The done delivery, with 70 pieces"
+
+msgid "3. Verificați comanda"
+msgstr "3\\. Check the order"
+
+msgid "Comanda păstrează cantitatea cerută inițial ① și arată separat cantitatea livrată ②, astfel încât diferența rămâne vizibilă."
+msgstr "The order keeps the initially ordered quantity ① and shows the delivered quantity separately ②, so that the difference remains visible."
+
+msgid "![Comanda de vânzare, cu 100 de bucăți comandate și 70 livrate](images/nrs_04_comanda.png)"
+msgstr "![The sales order, with 100 pieces ordered and 70 delivered](images/nrs_04_comanda.png)"
+
+msgid "Comanda de vânzare, cu 100 de bucăți comandate și 70 livrate"
+msgstr "The sales order, with 100 pieces ordered and 70 delivered"
+
+msgid "4. Facturați ce ați livrat"
+msgstr "4\\. Invoice what you delivered"
+
+msgid "Apăsați **Crează factura**, selectați **Factură normală** și apăsați **Creează ciornă**."
+msgstr "Click **Create Invoice**, select **Regular invoice**, and click **Create Draft**."
+
+msgid "Verificați că factura are cantitatea livrată ①, apoi apăsați **Confirmă**."
+msgstr "Check that the invoice has the delivered quantity ①, then click **Confirm**."
+
+msgid "![Factura cu cele 70 de bucăți livrate](images/nrs_05_factura.png)"
+msgstr "![The invoice with the 70 delivered pieces](images/nrs_05_factura.png)"
+
+msgid "Factura cu cele 70 de bucăți livrate"
+msgstr "The invoice with the 70 delivered pieces"
+
+msgid "După facturare, comanda nu mai are nimic de facturat."
+msgstr "After invoicing, the order has nothing left to invoice."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați apăsat din greșeală **Creați restanță**."
+msgstr "You clicked **Create Backorder** by mistake."
+
+msgid "Deschideți livrarea rămasă și apăsați **Anulează**, ca restul să nu mai apară în lucru."
+msgstr "Open the remaining delivery and click **Cancel**, so that the rest no longer appears as open work."
+
+msgid "Factura propune toată cantitatea comandată."
+msgstr "The invoice proposes the whole ordered quantity."
+
+msgid "Produsul are politica **Cantități comandate**, deci corectați cantitatea pe factura în ciornă. Reduceți apoi cantitatea din comandă la cea livrată, ca restul să nu fie facturat ulterior."
+msgstr "The product has the **Ordered quantities** policy, so correct the quantity on the draft invoice. Then reduce the quantity on the order to the delivered quantity, so that the rest is not invoiced later."
+
+msgid "Clientul a plătit un avans mai mare decât valoarea livrată."
+msgstr "The customer paid a down payment that is greater than the delivered value."
+
+msgid "Odoo poate propune o notă de credit în locul facturii. Nu o confirmați și nu restituiți banii înainte de verificarea contabilului."
+msgstr "Odoo can propose a credit note instead of the invoice. Do not confirm it and do not refund the money before the accountant checks it."
+
+msgid "Clientul dorește totuși restul."
+msgstr "The customer wants the rest after all."
+
+msgid "Creați o comandă nouă pentru diferență, deoarece livrarea inițială este închisă."
+msgstr "Create a new order for the difference, because the initial delivery is closed."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Livrare cu restanță](comanda-de-vanzare-livrare-cu-restanta.md)"
+msgstr "[Delivery with a backorder](comanda-de-vanzare-livrare-cu-restanta.md)"
+
+msgid "[Livrare integrală](comanda-de-vanzare-livrare-integrala.md)"
+msgstr "[Full delivery](comanda-de-vanzare-livrare-integrala.md)"
+
+msgid "**Proces:** VZ021"
+msgstr "**Process:** VZ021"
+
