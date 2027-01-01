@@ -39,6 +39,7 @@ procese/vanzari
 | AC007 | [Reaprovizionare la comandă (MTO)](procese/vz020.md) | [Aprovizionare la comandă (MTO)](achizitii/aprovizionare-la-comanda-mto.md) |
 | AC008 | [Recepție produse cu terminalul mobil (scanare)](procese/ac008.md) | [Recepție produse cu terminal mobil (scanare)](achizitii/receptie-produse-cu-terminal-mobil-scanare.md) |
 | AC010 | [Cerere de ofertă comparativă (oferte alternative)](procese/ac010.md) | [Cerere de ofertă comparativă (oferte alternative)](achizitii/cerere-de-oferta-comparativa-oferte-alternative.md) |
+| AC014 | Generare cod UIT pe recepție | [Declararea transporturilor în RO e-Transport](contabilitate/e-transport.md) |
 | AC015 | Import prețuri de furnizor pe produse | [Import prețuri de furnizor pe produse](achizitii/import-preturi-de-furnizor-pe-produse.md) |
 
 ## CRM
@@ -72,8 +73,11 @@ procese/vanzari
 | CB013 | [Închidere de lună](procese/cb047.md) | [Închiderea de lună – checklist de închidere a perioadei](contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)<br>[Închiderea veniturilor și cheltuielilor prin contul 121](contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md)<br>[Situații lunare, validare și blocarea perioadei](contabilitate/situatii-lunare-validare-si-blocarea-perioadei.md) |
 | CB014 | [Generare declarația 300](procese/cb044.md) | [Decontul de TVA (D300) – generare, verificare și depunere](contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md) |
 | CB015 | [Generare declarația 394](procese/cb046.md) | [Declarația 394 (D394) – generare, verificare și depunere](contabilitate/declaratia-394-d394-generare-verificare-si-depunere.md) |
+| CB016 | Generare declarația SAF-T | [Declarația SAF-T (D406)](contabilitate/saft.md) |
+| CB017 | Acordare bunuri de protocol | [Bunuri oferite ca protocol](contabilitate/bunuri-de-protocol.md) |
 | CB019 | [Generare raport Intrastat](procese/cb019.md) | [Generare raport Intrastat](contabilitate/generare-raport-intrastat.md) |
 | CB020 | [Modele de reconciliere](procese/cb004.md) | [Modele de reconciliere](contabilitate/modele-de-reconciliere.md) |
+| CB021 | Centre de cost și bugete pe proiecte | [Contabilitate analitică și bugete](contabilitate/analitic.md) |
 | CB022 | [Decont de cheltuieli din avans de trezorerie (542) și diurnă](procese/cb022.md) | [Decont cu card de firmă și sold 542](contabilitate/decont-de-cheltuieli-card-de-firma-si-sold-542.md)<br>[Decont de cheltuieli din avans de trezorerie (542) și diurnă](contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md) |
 | CB023 | Cheltuieli și venituri înregistrate în avans (4711/4721) | [Cheltuieli și venituri înregistrate în avans (4711/4721)](contabilitate/cheltuieli-si-venituri-inregistrate-in-avans-4711-4721.md) |
 | CB024 | Reevaluare valutară lunară (OMFP 1802, fără stornare) | [Reevaluare valutară lunară (OMFP 1802, fără stornare)](contabilitate/reevaluare-valutara-lunara-omfp-1802-fara-stornare.md) |
@@ -85,7 +89,11 @@ procese/vanzari
 | CB030 | [Confirmarea soldurilor cu partenerii (Extras de cont)](procese/cb030.md) | [Confirmarea soldurilor cu partenerii (Extras de cont)](contabilitate/confirmarea-soldurilor-cu-partenerii-extras-de-cont.md)<br>[Confirmări de sold: trimitere și răspunsuri](contabilitate/confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.md) |
 | CB031 | [D390 — Declarație recapitulativă UE](procese/cb031.md) | [D390 — Declarație recapitulativă UE](contabilitate/d390-declaratie-recapitulativa-ue.md) |
 | CB033 | [Import note salarii](procese/cb033.md) | [Import note salarii](contabilitate/import-note-salarii.md) |
+| CB034 | Factură de avans pentru imobilizări | [Avans pentru imobilizări](contabilitate/avans-pentru-imobilizari.md) |
+| CB035 | Plăți salarii confidențiale în extrasele bancare | [Plata salariilor în extrasele bancare](contabilitate/import-extrase-bancare.md) |
 | CB036 | [Subvenții și fonduri nerambursabile](procese/cb036.md) | [Subvenții: cererea de rambursare și finalizarea](contabilitate/subventii-cereri-de-rambursare.md)<br>[Subvenții și fonduri nerambursabile](contabilitate/subventii-si-fonduri-nerambursabile.md) |
+| CB037 | Alimentare carduri de firmă ale angajaților | [Alimentarea cardurilor de firmă](contabilitate/alimentarea-cardurilor.md) |
+| CB038 | Copiere cont și distribuție analitică pe liniile facturii de furnizor | [Contabilitate analitică și bugete](contabilitate/analitic.md) |
 | CB041 | [Închiderea veniturilor și cheltuielilor prin contul 121](procese/cb047.md) | [Închiderea veniturilor și cheltuielilor prin contul 121](contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md) |
 | CB042 | [Impozitul pe profit: calcul, D101 și registrul de evidență fiscală](procese/cb042.md) | [Declarația 101 și registrul de evidență fiscală](contabilitate/declaratia-101-si-registrul-de-evidenta-fiscala.md)<br>[Impozitul pe profit: calcul, D101 și registrul de evidență fiscală](contabilitate/impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md) |
 | CB043 | Jurnale de TVA – vânzări și cumpărări | [Jurnale de TVA – vânzări și cumpărări](contabilitate/jurnale-de-tva-vanzari-si-cumparari.md) |

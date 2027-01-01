@@ -1,0 +1,244 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Contabilitate analitică și bugete"
+msgstr "Analytic accounting and budgets"
+
+msgid "Contabilitatea analitică arată pentru ce s-au făcut veniturile și cheltuielile: un departament, un proiect sau un centru de cost. Ea folosește aceleași documente ca evidența financiară, deci nu introduceți datele de două ori."
+msgstr "Analytic accounting shows what the income and the expenses were made for: a department, a project, or a cost center. It uses the same documents as the financial records, so you do not enter the data twice."
+
+msgid "Articolul folosește un exemplu cu trei centre de cost: Magazin, Depozit și Administrativ."
+msgstr "This article uses an example with three cost centers: Store, Warehouse, and Administration."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "În **Contabilitate → Configurare → Setări** este activată opțiunea **Contabilitate analitică**."
+msgstr "In **Accounting → Configuration → Settings**, the **Analytic Accounting** option is enabled."
+
+msgid "Pentru bugete, este activată și opțiunea **Managementul bugetului**."
+msgstr "For budgets, the **Budget Management** option is also enabled."
+
+msgid "Ați stabilit cu conducerea ce urmăriți și cine completează informația pe documente."
+msgstr "You have agreed with the management what you track and who fills in the information on the documents."
+
+msgid "1. Creați planul analitic"
+msgstr "1\\. Create the analytic plan"
+
+msgid "Un plan grupează conturile după un criteriu. Puteți avea mai multe planuri, de exemplu unul pentru centre de cost și altul pentru proiecte, iar o cheltuială poate apărea în fiecare dintre ele."
+msgstr "A plan groups the accounts by one criterion. You can have several plans, for example one for cost centers and another for projects, and an expense can appear in each of them."
+
+msgid "Deschideți **Contabilitate → Configurare → Planuri analitice** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Configuration → Analytic Plans** and click **New**."
+
+msgid "Introduceți numele planului, de exemplu **Centre de cost**."
+msgstr "Enter the name of the plan, for example **Cost centers**."
+
+msgid "Selectați **Aplicabilitate implicită** ①:"
+msgstr "Select the **Default Applicability** ①:"
+
+msgid "**Facultativ**, dacă utilizatorul poate lăsa câmpul gol;"
+msgstr "**Optional**, if the user can leave the field empty;"
+
+msgid "**Obligatoriu**, dacă documentul nu se poate confirma fără el;"
+msgstr "**Mandatory**, if the document cannot be confirmed without it;"
+
+msgid "**Indisponibil**, dacă planul nu se folosește pe documente."
+msgstr "**Unavailable**, if the plan is not used on documents."
+
+msgid "![Planul Centre de cost, cu aplicabilitatea implicită și conturile analitice](images/anl_01_plan.png)"
+msgstr "![The Cost centers plan, with the default applicability and the analytic accounts](images/anl_01_plan.png)"
+
+msgid "Planul Centre de cost, cu aplicabilitatea implicită și conturile analitice"
+msgstr "The Cost centers plan, with the default applicability and the analytic accounts"
+
+msgid "În pagina **Aplicabilitate** puteți stabili reguli mai precise, pe tip de document sau pe prefix de cont. De exemplu, planul poate fi obligatoriu numai pe facturile de furnizor."
+msgstr "On the **Applicability** tab, you can set more precise rules, by document type or by account prefix. For example, the plan can be mandatory only on vendor bills."
+
+msgid "2. Creați conturile analitice"
+msgstr "2\\. Create the analytic accounts"
+
+msgid "În plan, apăsați **Conturi analitice** ②, apoi **Nou(ă)**."
+msgstr "In the plan, click **Analytic Accounts** ②, then **New**."
+
+msgid "Introduceți numele contului și o referință scurtă, pe care utilizatorii o pot căuta ușor pe documente."
+msgstr "Enter the account name and a short reference that users can easily search for on documents."
+
+msgid "![Lista conturilor analitice din planul Centre de cost, cu soldurile lor](images/anl_02_conturi.png)"
+msgstr "![The list of analytic accounts in the Cost centers plan, with their balances](images/anl_02_conturi.png)"
+
+msgid "Lista conturilor analitice din planul Centre de cost, cu soldurile lor"
+msgstr "The list of analytic accounts in the Cost centers plan, with their balances"
+
+msgid "Nu folosiți conturile analitice în locul conturilor contabile. Salariile sau energia se văd deja din planul de conturi, iar analiticul spune doar cărei activități îi aparțin."
+msgstr "Do not use analytic accounts instead of accounting accounts. Salaries or energy are already visible from the chart of accounts, and the analytic account only says which activity they belong to."
+
+msgid "3. Repartizați o factură"
+msgstr "3\\. Distribute an invoice"
+
+msgid "Pe linia facturii, apăsați în coloana **Analitic** ① pentru a deschide fereastra de repartizare."
+msgstr "On the invoice line, click in the **Analytic** column ① to open the distribution window."
+
+msgid "Selectați contul și introduceți procentul ②, apoi adăugați câte o linie pentru fiecare cont analitic."
+msgstr "Select the account and enter the percentage ②, then add one line for each analytic account."
+
+msgid "Verificați că totalul planului este 100%, apoi închideți fereastra și confirmați factura."
+msgstr "Check that the plan total is 100%, then close the window and confirm the invoice."
+
+msgid "![Factura de curățenie, repartizată 60% pe Magazin și 40% pe Depozit](images/anl_03_linie.png)"
+msgstr "![The cleaning invoice, distributed 60% to Store and 40% to Warehouse](images/anl_03_linie.png)"
+
+msgid "Factura de curățenie, repartizată 60% pe Magazin și 40% pe Depozit"
+msgstr "The cleaning invoice, distributed 60% to Store and 40% to Warehouse"
+
+msgid "În exemplu, factura de 1.200 de lei se împarte în 720 de lei pentru Magazin și 480 de lei pentru Depozit. Repartizarea folosește valoarea fără TVA."
+msgstr "In the example, the invoice of 1,200 lei is split into 720 lei for Store and 480 lei for Warehouse. The distribution uses the amount without VAT."
+
+msgid "Dacă nu vedeți coloana, afișați-o din pictograma de la capătul antetului. Același câmp există și pe comenzi, pe notele contabile și pe modelele de reconciliere."
+msgstr "If you do not see the column, display it from the icon at the end of the header. The same field also exists on orders, on journal entries, and on reconciliation models."
+
+msgid "Dacă în baza dumneavoastră este instalată copierea pe toate liniile, meniul facturii de furnizor în ciornă are două acțiuni suplimentare. Copiați întâi contul, apoi distribuția analitică."
+msgstr "If the copy-to-all-lines feature is installed in your database, the menu of a draft vendor bill has two additional actions. First copy the account, then the analytic distribution."
+
+msgid "4. Automatizați repartizarea"
+msgstr "4\\. Automate the distribution"
+
+msgid "Pentru cheltuielile care se împart mereu la fel, creați un model, astfel încât Odoo să completeze singur analiticul."
+msgstr "For expenses that are always split in the same way, create a model, so that Odoo fills in the analytic distribution by itself."
+
+msgid "Deschideți **Contabilitate → Configurare → Modele de distribuție analitică** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Configuration → Analytic Distribution Models** and click **New**."
+
+msgid "Completați condiția după care se aplică modelul: **Prefixuri conturi** ①, **Partener** sau **Produs**."
+msgstr "Fill in the condition for applying the model: **Accounts Prefixes** ①, **Partner**, or **Product**."
+
+msgid "În **Distribuție analitică** ②, introduceți conturile analitice și procentele lor."
+msgstr "In **Analytic Distribution** ②, enter the analytic accounts and their percentages."
+
+msgid "![Modelul care repartizează cheltuielile cu prefixul 605 pe trei centre de cost](images/anl_04_model.png)"
+msgstr "![The model that distributes the expenses with prefix 605 to three cost centers](images/anl_04_model.png)"
+
+msgid "Modelul care repartizează cheltuielile cu prefixul 605 pe trei centre de cost"
+msgstr "The model that distributes the expenses with prefix 605 to three cost centers"
+
+msgid "Modelul din exemplu se aplică pe liniile cu conturi care încep cu 605. Odoo completează liniile noi, iar utilizatorul poate schimba repartizarea înainte de confirmare."
+msgstr "The model in the example applies to lines with accounts that start with 605. Odoo fills in the new lines, and the user can change the distribution before confirmation."
+
+msgid "5. Creați un buget"
+msgstr "5\\. Create a budget"
+
+msgid "Bugetul compară sumele planificate cu cele înregistrate pe conturile analitice, astfel încât vedeți cât mai puteți cheltui."
+msgstr "The budget compares the planned amounts with the amounts recorded on the analytic accounts, so that you see how much you can still spend."
+
+msgid "Deschideți **Contabilitate → Contabilitate → Buget analitic** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Accounting → Analytic Budget** and click **New**."
+
+msgid "Introduceți numele bugetului, apoi selectați **Tip buget** ① și **Perioadă** ②."
+msgstr "Enter the name of the budget, then select the **Budget Type** ① and the **Period** ②."
+
+msgid "Adăugați câte o linie pentru fiecare cont analitic și completați suma în **Bugetat** ③."
+msgstr "Add one line for each analytic account and fill in the amount in **Budgeted** ③."
+
+msgid "Apăsați **Deschis** pentru ca Odoo să înceapă compararea cu sumele înregistrate."
+msgstr "Click **Open** so that Odoo starts the comparison with the recorded amounts."
+
+msgid "![Bugetul anului 2027, cu sumele bugetate, angajate și realizate](images/anl_05_buget.png)"
+msgstr "![The 2027 budget, with the budgeted, committed, and achieved amounts](images/anl_05_buget.png)"
+
+msgid "Bugetul anului 2027, cu sumele bugetate, angajate și realizate"
+msgstr "The 2027 budget, with the budgeted, committed, and achieved amounts"
+
+msgid "Coloana **Realizat** ④ arată sumele din facturile și notele confirmate. Coloana **Angajat** adaugă și comenzile de achiziție confirmate, astfel încât vedeți din timp o depășire."
+msgstr "The **Achieved** column ④ shows the amounts from the posted invoices and entries. The **Committed** column also adds the confirmed purchase orders, so that you see an overrun in time."
+
+msgid "Apăsați **Raport buget** ⑤ pentru analiza pe perioade și pe conturi."
+msgstr "Click **Budget Report** ⑤ for the analysis by periods and by accounts."
+
+msgid "Când planul se schimbă în timpul anului, apăsați **Revizuire**. Odoo creează o versiune nouă și o păstrează pe cea veche."
+msgstr "When the plan changes during the year, click **Revise**. Odoo creates a new version and keeps the old one."
+
+msgid "6. Analizați rezultatele"
+msgstr "6\\. Analyze the results"
+
+msgid "Deschideți **Contabilitate → Raportare → Raport analitic**, care arată sumele pe luni."
+msgstr "Open **Accounting → Reporting → Analytic Report**, which shows the amounts by month."
+
+msgid "Păstrați filtrul **Conturi de profit și pierdere** ① pentru a vedea numai veniturile și cheltuielile."
+msgstr "Keep the **P&L Accounts** filter ① to see only the income and the expenses."
+
+msgid "Apăsați pe rândul **Total** ② și selectați planul, pentru a detalia pe centre de cost."
+msgstr "Click the **Total** row ② and select the plan to break it down by cost center."
+
+msgid "![Raportul analitic, cu totalurile pe Magazin și pe Depozit](images/anl_06_raport.png)"
+msgstr "![The analytic report, with the totals for Store and Warehouse](images/anl_06_raport.png)"
+
+msgid "Raportul analitic, cu totalurile pe Magazin și pe Depozit"
+msgstr "The analytic report, with the totals for Store and Warehouse"
+
+msgid "Cheltuielile apar cu minus, iar veniturile cu plus. Pentru detaliu pe fiecare document, folosiți **Contabilitate → Contabilitate → Elemente analitice**."
+msgstr "Expenses appear with a minus sign, and income with a plus sign. For the detail of each document, use **Accounting → Accounting → Analytic Items**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Totalul raportului analitic este mai mic decât cheltuielile din balanță."
+msgstr "The total of the analytic report is lower than the expenses in the trial balance."
+
+msgid "Unele linii nu au analitic. Căutați-le în **Contabilitate → Examinare → Elemente jurnal** și completați distribuția."
+msgstr "Some lines have no analytic distribution. Find them in **Accounting → Review → Journal Items** and fill in the distribution."
+
+msgid "Factura confirmată are o repartizare greșită."
+msgstr "The posted invoice has a wrong distribution."
+
+msgid "Schimbați distribuția pe linia facturii. Notele financiare rămân aceleași, dar verificați dacă perioada este blocată."
+msgstr "Change the distribution on the invoice line. The financial entries stay the same, but check whether the period is locked."
+
+msgid "Factura nu se poate confirma din cauza distribuției analitice."
+msgstr "The invoice cannot be confirmed because of the analytic distribution."
+
+msgid "Un plan este obligatoriu. Completați 100% pe acel plan."
+msgstr "A plan is mandatory. Fill in 100% on that plan."
+
+msgid "Doriți costurile unui proiect."
+msgstr "You want the costs of a project."
+
+msgid "Legați proiectul de un cont analitic și folosiți acel cont pe documente."
+msgstr "Link the project to an analytic account and use that account on the documents."
+
+msgid "Modelul nu completează linia."
+msgstr "The model does not fill in the line."
+
+msgid "Verificați prefixul contului, partenerul și compania din model."
+msgstr "Check the account prefix, the partner, and the company in the model."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Rapoarte standard Odoo](rapoarte-standard-odoo.md)"
+msgstr "[Standard Odoo reports](rapoarte-standard-odoo.md)"
+
+msgid "[Modele de reconciliere](modele-de-reconciliere.md)"
+msgstr "[Reconciliation models](modele-de-reconciliere.md)"
+
+msgid "**Procese:** CB021, CB038"
+msgstr "**Processes:** CB021, CB038"
+

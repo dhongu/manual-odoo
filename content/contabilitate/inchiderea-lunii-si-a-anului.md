@@ -5,6 +5,7 @@
 
 import-note-salarii
 cheltuieli-si-venituri-inregistrate-in-avans-4711-4721
+bunuri-de-protocol
 reevaluare-valutara-lunara-omfp-1802-fara-stornare
 inchiderea-de-luna-checklist-de-inchidere-a-perioadei
 situatii-lunare-validare-si-blocarea-perioadei
