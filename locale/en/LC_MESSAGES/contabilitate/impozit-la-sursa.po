@@ -1,0 +1,269 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Impozitul reținut la sursă: D205 și D207"
+msgstr "Tax withheld at source: D205 and D207"
+
+msgid "Când plătiți dividende, chirii sau anumite servicii, firma reține impozitul din suma datorată și îl virează la stat în numele beneficiarului. Plata se declară în cursul anului, iar după încheierea lui comunicați ANAF cât ați reținut pentru fiecare beneficiar, prin declarațiile 205 și 207."
+msgstr "When you pay dividends, rent, or certain services, the company withholds the tax from the amount due and transfers it to the state on behalf of the beneficiary. The payment is declared during the year, and after the year ends you report to ANAF how much you withheld for each beneficiary, through returns 205 and 207."
+
+msgid "Odoo pregătește ambele declarații din contul de impozite, apoi dumneavoastră completați datele care nu se găsesc în contabilitate. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "Odoo prepares both returns from the tax account, then you fill in the data that is not found in accounting. The screens appear only if the features are installed in your database."
+
+msgid "Ce declarație folosiți"
+msgstr "Which return to use"
+
+msgid "Beneficiarul"
+msgstr "Beneficiary"
+
+msgid "Declarația"
+msgstr "Return"
+
+msgid "Persoană fizică rezidentă în România"
+msgstr "Individual resident in Romania"
+
+msgid "D205"
+msgstr "D205"
+
+msgid "Persoană fizică sau firmă nerezidentă"
+msgstr "Non-resident individual or company"
+
+msgid "D207"
+msgstr "D207"
+
+msgid "Firmă românească ce primește dividende"
+msgstr "Romanian company receiving dividends"
+
+msgid "Niciuna dintre ele. Impozitul se declară numai în [D100](declaratia-100.md)."
+msgstr "Neither of them. The tax is declared only in [D100](declaratia-100.md)."
+
+msgid "Ambele declarații se depun până în ultima zi a lunii februarie a anului următor. Pentru anul 2026, 28 februarie 2027 este duminică, deci termenul este luni, 1 martie 2027."
+msgstr "Both returns are filed by the last day of February of the following year. For 2026, February 28, 2027 is a Sunday, so the deadline is Monday, March 1, 2027."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Toate notele anului sunt postate."
+msgstr "All the entries of the year are posted."
+
+msgid "Impozitul reținut este înregistrat în creditul contului 446, cu beneficiarul completat ca partener pe acea linie."
+msgstr "The withheld tax is recorded as a credit to account 446, with the beneficiary filled in as the partner on that line."
+
+msgid "Partenerii au țara completată. Persoanele fizice nu sunt marcate ca firmă."
+msgstr "The partners have the country filled in. Individuals are not marked as a company."
+
+msgid "Aveți CNP-ul sau NIF-ul fiecărui rezident și codul fiscal străin al fiecărui nerezident."
+msgstr "You have the CNP (personal identification number) or NIF (tax identification number) of each resident and the foreign tax ID of each non-resident."
+
+msgid "Pentru fiecare beneficiar, știți suma la care s-a aplicat cota de impozit."
+msgstr "For each beneficiary, you know the amount to which the tax rate was applied."
+
+msgid "**Atenție:** la plata dividendelor înregistrată prin ecranul de dividende, Odoo trece impozitul într-o singură sumă, fără partener. Aceste sume nu se importă, deci adăugați beneficiarii manual, după pasul 2."
+msgstr "**Warning:** when the dividend payment is recorded through the dividend screen, Odoo records the tax as a single amount, without a partner. These amounts are not imported, so add the beneficiaries manually, after step 2."
+
+msgid "1. Creați declarația 205 și importați beneficiarii"
+msgstr "1\\. Create return 205 and import the beneficiaries"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Declarație 205** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → Declaration 205** and click **New**."
+
+msgid "Verificați **An fiscal**. Odoo propune anul încheiat."
+msgstr "Check the **Fiscal Year**. Odoo proposes the year that has ended."
+
+msgid "Apăsați **Importă din contabilitate (446x)** și confirmați."
+msgstr "Click **Import from Accounting (446x)** and confirm."
+
+msgid "Odoo adaugă câte un rând pentru fiecare persoană fizică rezidentă, cu impozitul total reținut în an."
+msgstr "Odoo adds one line for each resident individual, with the total tax withheld during the year."
+
+msgid "![Declarația 205 după import: doi beneficiari, cu impozitul completat și baza zero](images/d205_01_import.png)"
+msgstr "![Return 205 after the import: two beneficiaries, with the tax filled in and a zero base](images/d205_01_import.png)"
+
+msgid "Declarația 205 după import: doi beneficiari, cu impozitul completat și baza zero"
+msgstr "Return 205 after the import: two beneficiaries, with the tax filled in and a zero base"
+
+msgid "Importul șterge rândurile existente. Dacă îl repetați după ce ați făcut completări, pierdeți modificările, așa că postați întâi toate notele și importați o singură dată."
+msgstr "The import deletes the existing lines. If you repeat it after you have filled in data, you lose the changes, so post all the entries first and import only once."
+
+msgid "2. Completați datele beneficiarilor"
+msgstr "2\\. Fill in the beneficiary data"
+
+msgid "Din contabilitate, Odoo știe numai impozitul. Baza de impozitare rămâne zero, iar tipul de venit este provizoriu „16 — Alte surse”, deci trebuie să verificați fiecare rând."
+msgstr "From accounting, Odoo knows only the tax. The taxable base remains zero, and the income type is provisionally “16 — Other sources”, so you must check each line."
+
+msgid "Completați **CNP / NIF din România**."
+msgstr "Fill in **Romanian CNP / NIF**."
+
+msgid "Alegeți **Tip venit** ①, de exemplu **08 — Dividende**."
+msgstr "Choose the **Income Type** ①, for example **08 — Dividends**."
+
+msgid "Completați **Bază impozabilă** ② cu suma la care s-a aplicat cota: dividendul brut, iar la chirii chiria brută minus 20%."
+msgstr "Fill in **Taxable Base** ② with the amount to which the rate was applied: the gross dividend, and for rent the gross rent minus 20%."
+
+msgid "La dividende, completați și sumele distribuite și cele plătite."
+msgstr "For dividends, also fill in the distributed amounts and the paid amounts."
+
+msgid "Pentru un beneficiar care lipsește, apăsați **Adăugă o linie** și completați toate câmpurile."
+msgstr "For a missing beneficiary, click **Add a line** and fill in all the fields."
+
+msgid "![Declarația 205 completată pentru dividende, cu baza totală de 80.000 lei](images/d205_02_completata.png)"
+msgstr "![Return 205 filled in for dividends, with a total base of 80,000 lei](images/d205_02_completata.png)"
+
+msgid "Declarația 205 completată pentru dividende, cu baza totală de 80.000 lei"
+msgstr "Return 205 filled in for dividends, with a total base of 80,000 lei"
+
+msgid "Verificați fiecare rând înmulțind baza cu cota. În exemplu, 50.000 lei cu 16% înseamnă 8.000 lei, exact impozitul importat. Dacă rezultatul diferă, fie baza este greșită, fie în cont există și un impozit de alt tip pentru aceeași persoană."
+msgstr "Check each line by multiplying the base by the rate. In the example, 50,000 lei at 16% means 8,000 lei, exactly the imported tax. If the result differs, either the base is wrong, or the account also contains a tax of another type for the same person."
+
+msgid "Dacă aceeași persoană a primit venituri de tipuri diferite, împărțiți impozitul importat pe câte un rând pentru fiecare tip de venit."
+msgstr "If the same person received income of different types, split the imported tax into one line for each income type."
+
+msgid "Pentru dividendele distribuite de la 1 ianuarie 2026 cota este 16%, iar pentru cele distribuite în 2025 este 10%. Dividendele distribuite și neplătite se declară pentru anul în care au fost distribuite."
+msgstr "For dividends distributed from January 1, 2026 the rate is 16%, and for those distributed in 2025 it is 10%. Dividends distributed and not paid are declared for the year in which they were distributed."
+
+#, python-format
+msgid "La chiriile plătite de firmă unei persoane fizice în 2026, impozitul este 10% din chiria brută redusă cu 20%. Pentru o chirie brută de 1.000 lei, baza este 800 lei, iar impozitul este 80 lei. Arenda și închirierea pe termen scurt au alte reguli, pe care le stabiliți cu contabilul."
+msgstr "For rent paid by the company to an individual in 2026, the tax is 10% of the gross rent reduced by 20%. For a gross rent of 1,000 lei, the base is 800 lei, and the tax is 80 lei. Agricultural land leases (arendă) and short-term rentals have other rules, which you determine with the accountant."
+
+msgid "3. Confirmați și exportați declarația 205"
+msgstr "3\\. Confirm and export return 205"
+
+msgid "Comparați **Total bază impozabilă** ③ și **Total impozit reținut** cu situația dividendelor, a chiriilor și cu contul 446."
+msgstr "Compare **Total Taxable Base** ③ and **Total Withholding Tax** with the statement of dividends and rents and with account 446."
+
+msgid "Comparați impozitul total cu sumele declarate lunar în D100."
+msgstr "Compare the total tax with the amounts declared monthly in D100."
+
+msgid "Apăsați **Confirmă** ④, apoi **Export XML ANAF**."
+msgstr "Click **Confirm** ④, then **Export XML ANAF**."
+
+msgid "Validați fișierul în DUKIntegrator, semnați-l și încărcați-l pe portalul ANAF. Butonul **Validare DUK** din Odoo nu acceptă aceste două declarații."
+msgstr "Validate the file in DUKIntegrator, sign it, and upload it to the ANAF portal. The **Validate DUK** button in Odoo does not accept these two returns."
+
+msgid "4. Pregătiți declarația 207"
+msgstr "4\\. Prepare return 207"
+
+msgid "Pașii sunt asemănători, dar declarația include și firme, iar țara de rezidență este obligatorie."
+msgstr "The steps are similar, but the return also includes companies, and the country of residence is mandatory."
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Declarație 207** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → Declaration 207** and click **New**."
+
+msgid "Verificați țara și codul fiscal străin al fiecărui beneficiar."
+msgstr "Check the country and the foreign tax ID of each beneficiary."
+
+msgid "Alegeți **Tip venit** ①. La import, Odoo propune „07 — Servicii prestate de nerezidenți”."
+msgstr "Choose the **Income Type** ①. On import, Odoo proposes “07 — Services rendered by non-residents”."
+
+msgid "Completați **Bază impozabilă** ② și **Bază legală**: Codul fiscal sau convenția de evitare a dublei impuneri."
+msgstr "Fill in **Tax Base** ② and **Legal Basis**: the Fiscal Code or the double taxation avoidance treaty."
+
+msgid "![Declarația 207 completată pentru un prestator din Germania](images/d207_01_completata.png)"
+msgstr "![Return 207 filled in for a service provider from Germany](images/d207_01_completata.png)"
+
+msgid "Declarația 207 completată pentru un prestator din Germania"
+msgstr "Return 207 filled in for a service provider from Germany"
+
+msgid "Comparați totalurile ③, apoi apăsați **Confirmă** ④."
+msgstr "Compare the totals ③, then click **Confirm** ④."
+
+msgid "Apăsați **Export XML ANAF** sau **Export PDF ANAF (Soft A)**. Formularul PDF se deschide și se validează în Adobe Reader."
+msgstr "Click **Export XML ANAF** or **Export PDF ANAF (Soft A)**. The PDF form is opened and validated in Adobe Reader."
+
+msgid "5. Verificați convențiile și scutirile"
+msgstr "5\\. Check the treaties and exemptions"
+
+msgid "O cotă redusă prin convenție nu este același lucru cu o scutire. Pentru cota redusă, alegeți codul de venit al convenției, de exemplu codul 22 pentru dividende. Codurile 12–21 sunt pentru venituri scutite: completați venitul brut la bază și lăsați impozitul zero."
+msgstr "A reduced rate under a treaty is not the same thing as an exemption. For the reduced rate, choose the treaty income code, for example code 22 for dividends. Codes 12–21 are for exempt income: fill in the gross income in the base and leave the tax at zero."
+
+msgid "Cota sau scutirea din convenție se aplică numai dacă beneficiarul v-a prezentat certificatul de rezidență fiscală la momentul plății, în original sau în copie legalizată. Certificatul trebuie să fie valabil pentru anul în care s-a obținut venitul și să fie însoțit de traducere autorizată. Fără el, rețineți impozitul la cota din Codul fiscal, iar diferența se poate restitui după ce primiți documentul."
+msgstr "The rate or exemption under the treaty applies only if the beneficiary presented the tax residence certificate to you at the time of payment, in original or as a legalized copy. The certificate must be valid for the year in which the income was obtained and be accompanied by an authorized translation. Without it, withhold the tax at the rate in the Fiscal Code, and the difference can be refunded after you receive the document."
+
+msgid "Scutirile din Codul fiscal au și alte condiții, de exemplu participația minimă și durata ei la dividendele plătite unei firme din Uniunea Europeană. Verificați-le cu contabilul înainte de plată."
+msgstr "The exemptions in the Fiscal Code also have other conditions, for example the minimum shareholding and its duration for dividends paid to a company in the European Union. Check them with the accountant before payment."
+
+msgid "Păstrați certificatele împreună cu declarația. Dacă lipsesc la un control, impozitul nereținut cade în sarcina firmei."
+msgstr "Keep the certificates together with the return. If they are missing at an inspection, the tax that was not withheld is borne by the company."
+
+msgid "6. Rectificați o declarație acceptată"
+msgstr "6\\. Amend an accepted return"
+
+msgid "Cele două declarații se rectifică diferit, așa că verificați ce beneficiari includeți:"
+msgstr "The two returns are amended differently, so check which beneficiaries you include:"
+
+msgid "În D205 rectificativă, treceți numai beneficiarii corectați sau omiși. Pentru a elimina un beneficiar declarat din greșeală, treceți zero la sume."
+msgstr "In an amending D205, enter only the corrected or omitted beneficiaries. To remove a beneficiary declared by mistake, enter zero in the amounts."
+
+msgid "În D207 rectificativă, treceți toți beneficiarii, deoarece declarația nouă o înlocuiește pe cea inițială."
+msgstr "In an amending D207, enter all the beneficiaries, because the new return replaces the initial one."
+
+msgid "Confirmați regula cu contabilul înainte de depunere, deoarece instrucțiunile formularelor se pot schimba de la un an la altul."
+msgstr "Confirm the rule with the accountant before filing, because the instructions of the forms can change from one year to another."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Importul nu găsește niciun beneficiar."
+msgstr "The import finds no beneficiary."
+
+msgid "Verificați că liniile de pe 446 au partener, că notele sunt postate și că partenerii au țara corectă."
+msgstr "Check that the lines on 446 have a partner, that the entries are posted, and that the partners have the correct country."
+
+msgid "Lipsește o singură persoană."
+msgstr "A single person is missing."
+
+msgid "Verificați dacă partenerul este marcat ca firmă. Îl puteți adăuga și manual."
+msgstr "Check whether the partner is marked as a company. You can also add them manually."
+
+msgid "Odoo cere țara de rezidență a unor parteneri."
+msgstr "Odoo asks for the country of residence of some partners."
+
+msgid "Completați țara pe fișa partenerului și repetați importul."
+msgstr "Fill in the country on the partner record and repeat the import."
+
+msgid "Ați descoperit o greșeală înainte de depunere."
+msgstr "You discovered a mistake before filing."
+
+msgid "Apăsați **Resetează la ciornă**, corectați și exportați din nou."
+msgstr "Click **Reset to Draft**, correct, and export again."
+
+msgid "ANAF a acceptat declarația, dar datele erau greșite."
+msgstr "ANAF accepted the return, but the data was wrong."
+
+msgid "Corectați datele și bifați **Declarație rectificativă**. Conținutul diferă între cele două declarații: vedeți pasul 6."
+msgstr "Correct the data and tick **Corrective Declaration** (in D207, “Rectifying Declaration”). The content differs between the two returns: see step 6."
+
+msgid "Chiria s-a plătit exclusiv în natură sau s-a reținut din garanție."
+msgstr "The rent was paid exclusively in kind or was withheld from the security deposit."
+
+msgid "Întrebați contabilul. Impozitul nu se reține, dar suma se declară în D205."
+msgstr "Ask the accountant. The tax is not withheld, but the amount is declared in D205."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Declarația 100 și rectificarea ei](declaratia-100.md)"
+msgstr "[Return 100 and its amendment](declaratia-100.md)"
+
+msgid "[Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md)"
+msgstr "[Validating and filing ANAF returns](depunere-declaratii.md)"
+

@@ -1,0 +1,295 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Validarea și depunerea declarațiilor ANAF"
+msgstr "Validating and filing ANAF returns"
+
+msgid "Odoo păstrează pentru fiecare declarație o fișă de depunere: fișierul trimis, rezultatul validării, indexul primit de la ANAF și recipisa. Astfel, la un control sau la o rectificare, găsiți într-un singur loc ce s-a depus, când și de către cine."
+msgstr "For each return, Odoo keeps a submission record: the file sent, the validation result, the index received from ANAF, and the receipt. This way, during an audit or an amendment, you find in one place what was filed, when, and by whom."
+
+msgid "Pașii sunt aceiași pentru toate declarațiile care au butonul **Creează depunere ANAF**, de exemplu [D300](decontul-de-tva-d300-generare-verificare-si-depunere.md), [D100](declaratia-100.md) sau [D406](saft.md). Exemplul de mai jos folosește D100. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The steps are the same for all the returns that have the **Create ANAF submission** button, for example [D300](decontul-de-tva-d300-generare-verificare-si-depunere.md), [D100](declaratia-100.md), or [D406](saft.md). The example below uses D100. The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Declarația este verificată, iar perioada este corectă."
+msgstr "The return is checked, and the period is correct."
+
+msgid "Aveți certificatul digital înrolat în SPV pentru firmă."
+msgstr "You have the digital certificate enrolled in SPV for the company."
+
+msgid "Pentru validarea din Odoo, stația contabilului este conectată, după pașii din [Conectarea la ANAF](../administrare/conectare-anaf.md)."
+msgstr "For validation from Odoo, the accountant's workstation is connected, using the steps in [Connecting to ANAF](../administrare/conectare-anaf.md)."
+
+msgid "Pe stație sunt instalate Java și DUKIntegrator, cu pachetele actualizate ale declarațiilor. Calea către ele este completată în Terrabit Connect."
+msgstr "Java and DUKIntegrator are installed on the workstation, with the updated packages of the returns. The path to them is filled in in Terrabit Connect."
+
+msgid "1. Stabiliți regulile de depunere"
+msgstr "1\\. Set the filing rules"
+
+msgid "Setările se fac o singură dată pe companie și stabilesc ce propune Odoo la fiecare depunere nouă."
+msgstr "The settings are made once per company and determine what Odoo proposes for each new submission."
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, la secțiunea **Depunere electronică declarație ANAF**."
+msgstr "Open **Accounting → Configuration → Settings**, at the **ANAF Electronic Declaration Submission** section."
+
+msgid "Alegeți **Metodă depunere implicită** ①."
+msgstr "Choose the **Default Submission Method** ①."
+
+msgid "Dacă doriți ca nicio declarație să nu fie înregistrată ca depusă fără validare, bifați **Necesită validare DUK înainte de depunere** ②."
+msgstr "If you want no return to be recorded as filed without validation, select **Require DUK Validation Before Submit** ②."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Setările de depunere, cu metoda implicită și validarea obligatorie](images/dep_00_setari.png)"
+msgstr "![The submission settings, with the default method and the mandatory validation](images/dep_00_setari.png)"
+
+msgid "Setările de depunere, cu metoda implicită și validarea obligatorie"
+msgstr "The submission settings, with the default method and the mandatory validation"
+
+msgid "Metodă"
+msgstr "Method"
+
+msgid "Ce înseamnă"
+msgstr "What it means"
+
+msgid "**Manual (SPV / e-guvernare)**"
+msgstr "**Manual (SPV / e-Government)**"
+
+msgid "Semnați și încărcați fișierul pe portalul ANAF, iar în Odoo înregistrați rezultatul."
+msgstr "You sign and upload the file to the ANAF portal, and you record the result in Odoo."
+
+msgid "**Terrabit Agent (SPV upload)**"
+msgstr "**Terrabit Agent (SPV upload)**"
+
+msgid "Odoo trimite fișierul către stația contabilului, care îl încarcă cu certificatul conectat."
+msgstr "Odoo sends the file to the accountant's workstation, which uploads it with the connected certificate."
+
+msgid "**certSIGN Cloud (API)**"
+msgstr "**certSIGN Cloud (API)**"
+
+msgid "Nu este activată încă. Nu o selectați."
+msgstr "It is not activated yet. Do not select it."
+
+msgid "**Atenție:** validarea obligatorie se aplică tuturor declarațiilor companiei, dar Odoo poate valida numai D100, D101, D112, D300, D390, D394, D406 și D700. Dacă depuneți și D205 sau D207 prin această fișă, lăsați opțiunea nebifată."
+msgstr "**Warning:** the mandatory validation applies to all the returns of the company, but Odoo can validate only D100, D101, D112, D300, D390, D394, D406, and D700. If you also file D205 or D207 through this record, leave the option cleared."
+
+msgid "2. Creați depunerea"
+msgstr "2\\. Create the submission"
+
+msgid "Deschideți raportul declarației și selectați perioada."
+msgstr "Open the report of the return and select the period."
+
+msgid "Apăsați **Creează depunere ANAF**. Odoo generează fișierul și deschide depunerea în starea **Ciornă**."
+msgstr "Click **Create ANAF submission**. Odoo generates the file and opens the submission in the **Draft** state."
+
+msgid "Verificați **Tip declarație** ① și perioada."
+msgstr "Check the **Declaration Type** ① and the period."
+
+msgid "Verificați **Fișier depunere** ②. Îl puteți descărca pentru a-l compara cu raportul."
+msgstr "Check the **Submission File** ②. You can download it to compare it with the report."
+
+msgid "![Depunerea D100 în starea Ciornă, cu fișierul atașat și butoanele Validare DUK și Depune](images/dep_01_depunere.png)"
+msgstr "![The D100 submission in the Draft state, with the file attached and the Validate DUK and Submit buttons](images/dep_01_depunere.png)"
+
+msgid "Depunerea D100 în starea Ciornă, cu fișierul atașat și butoanele Validare DUK și Depune"
+msgstr "The D100 submission in the Draft state, with the file attached and the Validate DUK and Submit buttons"
+
+msgid "**Amprentă fișier (SHA-256)** identifică exact fișierul atașat. Dacă două fișiere au aceeași amprentă, conținutul lor este identic."
+msgstr "**File Hash (SHA-256)** identifies exactly the attached file. If two files have the same hash, their content is identical."
+
+msgid "Pentru un fișier pregătit în alt program, deschideți **Contabilitate → Raportare → Declarații ANAF → Depuneri electronice**, apăsați **Nou(ă)**, completați tipul și perioada, apoi atașați fișierul."
+msgstr "For a file prepared in another program, open **Accounting → Reporting → ANAF Declarations → Electronic Submissions**, click **New**, fill in the type and the period, then attach the file."
+
+msgid "3. Validați fișierul"
+msgstr "3\\. Validate the file"
+
+msgid "Validarea rulează programul oficial ANAF pe stația contabilului, deci găsește aceleași erori pe care le-ar semnala ANAF la structură și la calcule. Ea nu verifică dacă sumele corespund documentelor dumneavoastră."
+msgstr "The validation runs the official ANAF program on the accountant's workstation, so it finds the same errors that ANAF would report for the structure and the calculations. It does not check whether the amounts match your documents."
+
+msgid "Apăsați **Validare DUK** ③. Insigna din dreapta devine **În așteptarea validării**."
+msgstr "Click **Validate DUK** ③. The badge on the right becomes **Pending Validation**."
+
+msgid "Așteptați câteva minute, apoi reîncărcați pagina."
+msgstr "Wait a few minutes, then reload the page."
+
+msgid "Rezultat"
+msgstr "Result"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "**Valid**"
+msgstr "**Valid**"
+
+msgid "Continuați cu depunerea. Fișierul PDF generat de validator se află în **PDF DUK**."
+msgstr "Continue with the filing. The PDF file generated by the validator is in **DUK PDF**."
+
+msgid "**Invalid**"
+msgstr "**Invalid**"
+
+msgid "Citiți **Erori DUK**, corectați datele în contabilitate, regenerați fișierul și validați din nou."
+msgstr "Read **DUK Errors**, correct the data in accounting, regenerate the file, and validate again."
+
+msgid "**Eroare**"
+msgstr "**Error**"
+
+msgid "Validarea nu a putut rula. Verificați stația, Java și DUKIntegrator."
+msgstr "The validation could not run. Check the workstation, Java, and DUKIntegrator."
+
+msgid "Rezultatul aparține fișierului validat. Dacă înlocuiți fișierul, Odoo păstrează pe ecran rezultatul vechi, așa că apăsați din nou **Validare DUK** înainte de a continua."
+msgstr "The result belongs to the validated file. If you replace the file, Odoo keeps the old result on the screen, so click **Validate DUK** again before you continue."
+
+msgid "4. Depuneți declarația"
+msgstr "4\\. File the return"
+
+msgid "La metoda manuală, Odoo nu trimite nimic către ANAF. Dumneavoastră încărcați declarația pe portal, iar butonul **Depune** înregistrează acest lucru."
+msgstr "With the manual method, Odoo does not send anything to ANAF. You upload the return to the portal, and the **Submit** button records this."
+
+msgid "Semnați declarația și încărcați-o pe portalul ANAF, în afara Odoo."
+msgstr "Sign the return and upload it to the ANAF portal, outside Odoo."
+
+msgid "Copiați indexul primit în **ID solicitare ANAF**."
+msgstr "Copy the index that you received into **ANAF Request ID**."
+
+msgid "Apăsați **Depune** ④."
+msgstr "Click **Submit** ④."
+
+msgid "Depunerea trece în starea **Depusă**, iar Odoo completează **Depus de** și **Dată/oră depunere**. Ora este cea la care ați apăsat butonul. Pentru respectarea termenului contează data din recipisă, deci încărcați declarația pe portal înainte de termen. Declarația trebuie și validată: dacă ANAF o invalidează pentru erori de completare, data inițială se păstrează numai dacă depuneți una validă până la sfârșitul lunii în care cade termenul."
+msgstr "The submission moves to the **Submitted** state, and Odoo fills in **Submitted By** and **Submission Date/Time**. The time is the time when you clicked the button. The date on the receipt is what counts for meeting the deadline, so upload the return to the portal before the deadline. The return must also be validated: if ANAF invalidates it because of completion errors, the initial date is kept only if you file a valid return by the end of the month in which the deadline falls."
+
+msgid "La metoda **Terrabit Agent (SPV upload)**, apăsați **Depune** numai dacă doriți ca declarația să plece efectiv. Stația o încarcă la ANAF, iar Odoo completează indexul după ce primește răspunsul."
+msgstr "With the **Terrabit Agent (SPV upload)** method, click **Submit** only if you want the return to be actually sent. The workstation uploads it to ANAF, and Odoo fills in the index after it receives the response."
+
+msgid "5. Atașați recipisa"
+msgstr "5\\. Attach the receipt"
+
+msgid "Starea **Depusă** nu înseamnă că ANAF a acceptat declarația. Dovada este recipisa, pe care o primiți în SPV."
+msgstr "The **Submitted** state does not mean that ANAF accepted the return. The proof is the receipt, which you receive in SPV."
+
+msgid "Descărcați recipisa din SPV și citiți-o până la capăt, pentru a vedea dacă semnalează erori."
+msgstr "Download the receipt from SPV and read it to the end, to see whether it reports errors."
+
+msgid "Atașați-o în **Recipisă ANAF** ②, pe aceeași fișă cu indexul ①."
+msgstr "Attach it in **ANAF Receipt** ②, on the same record as the index ①."
+
+msgid "Dacă recipisa nu are erori, apăsați **Marchează acceptată** ③."
+msgstr "If the receipt has no errors, click **Mark as Accepted** ③."
+
+msgid "![Depunerea cu indexul ANAF, recipisa atașată și butonul Marchează acceptată](images/dep_02_recipisa.png)"
+msgstr "![The submission with the ANAF index, the attached receipt, and the Mark as Accepted button](images/dep_02_recipisa.png)"
+
+msgid "Depunerea cu indexul ANAF, recipisa atașată și butonul Marchează acceptată"
+msgstr "The submission with the ANAF index, the attached receipt, and the Mark as Accepted button"
+
+msgid "Butonul apare numai după ce ați atașat recipisa. Odoo nu citește conținutul ei, deci responsabilitatea verificării rămâne a dumneavoastră."
+msgstr "The button appears only after you attach the receipt. Odoo does not read its content, so you remain responsible for checking it."
+
+msgid "6. Urmăriți toate depunerile"
+msgstr "6\\. Follow all the submissions"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Depuneri electronice**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → Electronic Submissions**."
+
+msgid "Urmăriți coloana **Status**, care reunește validarea și depunerea: **XML generat**, **Validat DUK**, **DUK invalid**, **Trimis la ANAF**, **Validat ANAF** sau **Respins ANAF**."
+msgstr "Watch the **Status** column, which combines the validation and the filing: **XML Generated**, **DUK Validated**, **DUK Invalid**, **Sent to ANAF**, **ANAF Accepted**, or **ANAF Rejected**."
+
+msgid "Înainte de termen, căutați declarațiile rămase în **XML generat** sau **DUK invalid**. După termen, căutați-le pe cele rămase în **Trimis la ANAF**, pentru care nu ați atașat încă recipisa."
+msgstr "Before the deadline, look for the returns that are still in **XML Generated** or **DUK Invalid**. After the deadline, look for those that are still in **Sent to ANAF**, for which you have not yet attached the receipt."
+
+msgid "7. Corectați o declarație acceptată"
+msgstr "7\\. Correct an accepted return"
+
+msgid "O depunere acceptată nu se mai poate readuce în ciornă, deoarece este dovada a ceea ce a primit ANAF."
+msgstr "An accepted submission can no longer be reset to draft, because it is the proof of what ANAF received."
+
+msgid "Corectați întâi înregistrările din contabilitate."
+msgstr "First correct the entries in accounting."
+
+msgid "Deschideți depunerea acceptată și apăsați **Creează rectificativă** ①."
+msgstr "Open the accepted submission and click **Create Amendment** ①."
+
+msgid "Pe depunerea nouă, înlocuiți fișierul. Odoo copiază fișierul vechi, care conține încă greșeala."
+msgstr "On the new submission, replace the file. Odoo copies the old file, which still contains the mistake."
+
+msgid "Reluați pașii 3–5 cu fișierul corectat."
+msgstr "Repeat steps 3–5 with the corrected file."
+
+msgid "![Depunerea acceptată, cu butonul Creează rectificativă](images/dep_03_acceptata.png)"
+msgstr "![The accepted submission, with the Create Amendment button](images/dep_03_acceptata.png)"
+
+msgid "Depunerea acceptată, cu butonul Creează rectificativă"
+msgstr "The accepted submission, with the Create Amendment button"
+
+msgid "Depunerea nouă este marcată **Rectificativă** și păstrează legătura cu cea inițială. Modul de rectificare diferă de la o declarație la alta. De exemplu, o sumă greșită din D100 se corectează prin formularul 710, descris în [Declarația 100 și rectificarea ei](declaratia-100.md). Regulile pentru D205 și D207 sunt în [Impozitul reținut la sursă](impozit-la-sursa.md)."
+msgstr "The new submission is marked **Amendment** and keeps the link to the initial one. The way you amend a return differs from one return to another. For example, a wrong amount in D100 is corrected with form 710, described in [Return 100 and its amendment](declaratia-100.md). The rules for D205 and D207 are in [Withholding tax](impozit-la-sursa.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Apare mesajul „Validarea DUK este obligatorie înainte de depunere…”."
+msgstr "The message “DUK validation is required before submitting. Run 'Validate DUK' and make sure it passes first.” appears."
+
+msgid "Validați fișierul. Dacă declarația nu se poate valida din Odoo, cereți administratorului să schimbe setarea."
+msgstr "Validate the file. If the return cannot be validated from Odoo, ask the administrator to change the setting."
+
+msgid "Apare mesajul „Nu este înregistrat niciun agent ANAF activ…”."
+msgstr "The message “No active ANAF agent is registered for this company. Install and register the Terrabit agent on the accountant's workstation first.” appears."
+
+msgid "Înregistrați stația sau validați fișierul direct în DUKIntegrator."
+msgstr "Register the workstation or validate the file directly in DUKIntegrator."
+
+msgid "Apare mesajul „Pentru depunerea manuală introduceți ID-ul solicitării ANAF…”."
+msgstr "The message “For manual submission, enter the ANAF request ID received when uploading to SPV/e-Government, then press Submit again.” appears."
+
+msgid "Completați indexul primit de la portal, apoi apăsați din nou **Depune**."
+msgstr "Fill in the index received from the portal, then click **Submit** again."
+
+msgid "Validarea rămâne în așteptare mai mult de câteva minute."
+msgstr "The validation stays pending for more than a few minutes."
+
+msgid "Verificați că stația este pornită și că **Văzut ultima dată** este recent."
+msgstr "Check that the workstation is on and that **Last Seen** is recent."
+
+msgid "Validatorul semnalează o structură necunoscută sau un termen care nu corespunde legii."
+msgstr "The validator reports an unknown structure or a deadline that does not match the law."
+
+msgid "Actualizați pachetul declarației în DUKIntegrator și repetați validarea. Dacă eroarea persistă, întrebați contabilul."
+msgstr "Update the package of the return in DUKIntegrator and repeat the validation. If the error persists, ask the accountant."
+
+msgid "ANAF a respins declarația."
+msgstr "ANAF rejected the return."
+
+msgid "Corectați cauza, apăsați **Resetează la ciornă**, atașați fișierul nou și reluați validarea."
+msgstr "Correct the cause, click **Reset to Draft**, attach the new file, and repeat the validation."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Conectarea la ANAF: token SPV și certificat local](../administrare/conectare-anaf.md)"
+msgstr "[Connecting to ANAF: SPV token and local certificate](../administrare/conectare-anaf.md)"
+
+msgid "[Declarația 100 și rectificarea ei](declaratia-100.md)"
+msgstr "[Return 100 and its amendment](declaratia-100.md)"
+
+msgid "[Mesaje SPV](mesaje-spv.md)"
+msgstr "[SPV messages](mesaje-spv.md)"
+
