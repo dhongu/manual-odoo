@@ -1,0 +1,139 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Câmpuri completate de AI"
+msgstr "Fields filled in by AI"
+
+msgid "Un câmp AI este un câmp adăugat cu **Studio**, a cărui valoare este generată de asistent după instrucțiunile dumneavoastră. Îl puteți folosi, de exemplu, pentru descrierea comercială a unui produs sau pentru clasificarea unei solicitări."
+msgstr "An AI field is a field added with **Studio**, whose value the assistant generates from your instructions. You can use it, for example, for a product's sales description or to classify a request."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Verificați că aplicația **Studio** este instalată și că aveți drepturi de administrator."
+msgstr "Check that the **Studio** app is installed and that you have administrator rights."
+
+msgid "Conectați contul ChatGPT, așa cum este descris în [Conectarea conturilor AI](configurarea-cheilor-ai.md)."
+msgstr "Connect the ChatGPT account, as described in [Connecting AI accounts](configurarea-cheilor-ai.md)."
+
+msgid "Stabiliți din ce câmpuri existente poate deduce asistentul valoarea și completați-le pe câteva înregistrări."
+msgstr "Decide which existing fields the assistant can deduce the value from, and fill them in on a few records."
+
+msgid "1. Adăugați câmpul în formular"
+msgstr "1\\. Add the field to the form"
+
+msgid "Deschideți o înregistrare de tipul dorit, de exemplu un produs, apoi apăsați pictograma **Studio** din bara de sus."
+msgstr "Open a record of the desired type, for example a product, then click the **Studio** icon in the top bar."
+
+msgid "Din secțiunea **Câmpuri noi**, trageți elementul **Domeniul AI** în locul din formular în care vreți câmpul."
+msgstr "From the **New Fields** section, drag the **AI Field** element to the place in the form where you want the field."
+
+msgid "![Studio deschis pe formularul produsului, cu ① elementul Domeniul AI](images/cmp_01_studio.png)"
+msgstr "![Studio open on the product form, with ① the AI Field element](images/cmp_01_studio.png)"
+
+msgid "Studio deschis pe formularul produsului, cu ① elementul Domeniul AI"
+msgstr "Studio open on the product form, with ① the AI Field element"
+
+msgid "2. Scrieți instrucțiunile"
+msgstr "2\\. Write the instructions"
+
+msgid "La **Tip Câmp**, selectați forma valorii, de exemplu **Text pe mai multe linii** pentru o descriere."
+msgstr "At **Field Type**, select the form of the value, for example **Multiline Text** for a description."
+
+msgid "La **Prompt**, scrieți ce trebuie să genereze asistentul, cu lungimea și tonul dorite."
+msgstr "At **Prompt**, write what the assistant must generate, with the desired length and tone."
+
+msgid "Tastați „/” în locul în care vreți o valoare din înregistrare, selectați câmpul, apoi apăsați **Inserează**."
+msgstr "Type “/” where you want a value from the record, select the field, then click **Insert**."
+
+msgid "![Câmpul AI nou, cu ① tipul, ② instrucțiunile care conțin câmpul Nume și ③ butonul Adăugați câmp](images/cmp_02_prompt.png)"
+msgstr "![The new AI field, with ① the type, ② the instructions containing the Name field, and ③ the Add Field button](images/cmp_02_prompt.png)"
+
+msgid "Câmpul AI nou, cu ① tipul, ② instrucțiunile care conțin câmpul Nume și ③ butonul Adăugați câmp"
+msgstr "The new AI field, with ① the type, ② the instructions containing the Name field, and ③ the Add Field button"
+
+msgid "Apăsați **Adăugați câmp**, apoi schimbați **Eticheta** în panoul din stânga, pentru ca utilizatorii să recunoască rolul câmpului."
+msgstr "Click **Add Field**, then change the **Label** in the left panel, so that users recognize the role of the field."
+
+msgid "Apăsați **Închide**, pentru a ieși din **Studio**."
+msgstr "Click **Close** to leave **Studio**."
+
+msgid "Asistentul folosește câmpurile inserate în prompt, deci introduceți toate datele de care depinde răspunsul."
+msgstr "The assistant uses the fields inserted in the prompt, so include all the data the answer depends on."
+
+msgid "3. Generați valoarea"
+msgstr "3\\. Generate the value"
+
+msgid "Deschideți înregistrarea și apăsați pictograma AI de lângă câmp, pentru a calcula valoarea."
+msgstr "Open the record and click the AI icon next to the field to compute the value."
+
+msgid "![Produsul cu descrierea generată, cu ① pictograma AI și ② textul completat](images/cmp_03_valoare.png)"
+msgstr "![The product with the generated description, with ① the AI icon and ② the filled-in text](images/cmp_03_valoare.png)"
+
+msgid "Produsul cu descrierea generată, cu ① pictograma AI și ② textul completat"
+msgstr "The product with the generated description, with ① the AI icon and ② the filled-in text"
+
+msgid "Citiți textul, corectați-l dacă este nevoie, apoi salvați înregistrarea."
+msgstr "Read the text, correct it if needed, then save the record."
+
+msgid "Pentru câmpurile de tip text, text pe mai multe linii și HTML, Odoo completează și automat valoarea, în fundal. Completarea automată cuprinde înregistrările noi și aproximativ ultimele 50 de înregistrări existente."
+msgstr "For text, multiline text, and HTML fields, Odoo also fills in the value automatically, in the background. Automatic filling covers new records and approximately the last 50 existing records."
+
+msgid "La celelalte tipuri de câmpuri și la înregistrările mai vechi, valoarea se calculează numai când apăsați pictograma."
+msgstr "For other field types and for older records, the value is computed only when you click the icon."
+
+msgid "**Atenție:** fiecare valoare generată este o cerere plătită din contul AI. Pe liste cu multe înregistrări noi, urmăriți consumul în contul furnizorului."
+msgstr "**Warning:** each generated value is a paid request from the AI account. On lists with many new records, monitor the usage in the provider account."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Textul generat este prea general"
+msgstr "The generated text is too general"
+
+msgid "Inserați în prompt mai multe câmpuri, de exemplu categoria și descrierea produsului."
+msgstr "Insert more fields in the prompt, for example the product category and description."
+
+msgid "S-au schimbat datele din care a fost generat textul"
+msgstr "The data the text was generated from has changed"
+
+msgid "Apăsați din nou pictograma AI, pentru a recalcula valoarea."
+msgstr "Click the AI icon again to recompute the value."
+
+msgid "Vreți să modificați instrucțiunile"
+msgstr "You want to change the instructions"
+
+msgid "Redeschideți **Studio**, selectați câmpul și schimbați textul de la **Prompt**."
+msgstr "Reopen **Studio**, select the field, and change the text at **Prompt**."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[AI în tichetele de asistență](ai-in-helpdesk.md)"
+msgstr "[AI in helpdesk tickets](ai-in-helpdesk.md)"
+
+msgid "[Scrierea textelor cu AI](scriere-texte-cu-ai.md)"
+msgstr "[Writing text with AI](scriere-texte-cu-ai.md)"
+
+msgid "**Proces:** AI008"
+msgstr "**Process:** AI008"
+

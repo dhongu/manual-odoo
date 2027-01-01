@@ -1,0 +1,190 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Sortarea documentelor cu AI"
+msgstr "Sorting documents with AI"
+
+msgid "Asistentul AI poate citi documentele dintr-un dosar și le poate muta în dosarul potrivit, după regulile pe care le scrieți. Sortarea este utilă pentru un dosar în care ajung documente de mai multe feluri, de exemplu facturi și contracte scanate."
+msgstr "The AI assistant can read the documents in a folder and move them to the right folder, following the rules you write. Sorting is useful for a folder that receives several kinds of documents, for example scanned invoices and contracts."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Verificați că aveți drepturi de administrator, deoarece numai administratorii pot configura sortarea."
+msgstr "Check that you have administrator rights, because only administrators can configure sorting."
+
+msgid "Conectați contul ChatGPT, așa cum este descris în [Conectarea conturilor AI](configurarea-cheilor-ai.md)."
+msgstr "Connect the ChatGPT account, as described in [Connecting AI accounts](configurarea-cheilor-ai.md)."
+
+msgid "Creați din timp dosarele de destinație în aplicația **Documente**, deoarece trebuie să le indicați în reguli."
+msgstr "Create the destination folders in the **Documents** app in advance, because you need to indicate them in the rules."
+
+msgid "1. Deschideți setările de sortare"
+msgstr "1\\. Open the sorting settings"
+
+msgid "În aplicația **Documente**, deschideți dosarul în care ajung documentele nesortate."
+msgstr "In the **Documents** app, open the folder that receives the unsorted documents."
+
+msgid "Apăsați rotița de lângă numele dosarului și selectați **Sortare automată**."
+msgstr "Click the gear icon next to the folder name and select **Auto-sort**."
+
+msgid "![Meniul dosarului, cu ① opțiunea Sortare automată](images/srt_01_meniu.png)"
+msgstr "![The folder menu, with ① the Auto-sort option](images/srt_01_meniu.png)"
+
+msgid "Meniul dosarului, cu ① opțiunea Sortare automată"
+msgstr "The folder menu, with ① the Auto-sort option"
+
+msgid "Odoo deschide fereastra cu regulile, în care găsiți un text de pornire pe care îl puteți modifica sau înlocui."
+msgstr "Odoo opens the rules window, where you find a starting text that you can edit or replace."
+
+msgid "2. Scrieți regulile"
+msgstr "2\\. Write the rules"
+
+msgid "Scrieți câte o regulă pentru fiecare fel de document, de exemplu „Dacă documentul este o factură, mută-l în”."
+msgstr "Write one rule for each kind of document, for example “If the document is an invoice, move it to”."
+
+msgid "Pentru a indica dosarul, tastați „/” și selectați **Selector Înregistrări**."
+msgstr "To indicate the folder, type “/” and select **Records Selector**."
+
+msgid "Căutați dosarul, selectați-l, apoi apăsați **Inserează**."
+msgstr "Search for the folder, select it, then click **Insert**."
+
+msgid "![Alegerea dosarului de destinație, cu ① butonul Inserează](images/srt_03_dosar.png)"
+msgstr "![Choosing the destination folder, with ① the Insert button](images/srt_03_dosar.png)"
+
+msgid "Alegerea dosarului de destinație, cu ① butonul Inserează"
+msgstr "Choosing the destination folder, with ① the Insert button"
+
+msgid "La **Ce acțiuni poate efectua AI-ul?**, păstrați numai acțiunile de care aveți nevoie."
+msgstr "At **What actions can the AI take?**, keep only the actions you need."
+
+msgid "Acțiunea"
+msgstr "Action"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "**AI: Mută în Dosar**"
+msgstr "**AI: Move To Folder**"
+
+msgid "mută documentul într-unul dintre dosarele din reguli"
+msgstr "moves the document to one of the folders in the rules"
+
+msgid "**Creați Factură Client**"
+msgstr "**Create Customer Invoice**"
+
+msgid "creează o factură de client pornind de la document"
+msgstr "creates a customer invoice from the document"
+
+msgid "**Creează Factură Furnizor**"
+msgstr "**Create Vendor Bill**"
+
+msgid "creează o factură de furnizor pornind de la document"
+msgstr "creates a vendor bill from the document"
+
+msgid "Apăsați **Salvează**, pentru a activa regulile pe dosar."
+msgstr "Click **Save** to activate the rules on the folder."
+
+msgid "![Regulile completate, cu ① textul și dosarele, ② acțiunile permise și ③ butonul Salvează](images/srt_02_reguli.png)"
+msgstr "![The completed rules, with ① the text and folders, ② the allowed actions, and ③ the Save button](images/srt_02_reguli.png)"
+
+msgid "Regulile completate, cu ① textul și dosarele, ② acțiunile permise și ③ butonul Salvează"
+msgstr "The completed rules, with ① the text and folders, ② the allowed actions, and ③ the Save button"
+
+msgid "Asistentul mută documente numai în dosarele inserate cu selectorul. Dacă scrieți numai numele dosarului, Odoo afișează un avertisment în fereastră."
+msgstr "The assistant moves documents only to the folders inserted with the selector. If you write only the folder name, Odoo shows a warning in the window."
+
+msgid "**Atenție:** păstrați la început numai acțiunea **AI: Mută în Dosar**. Adăugați crearea facturilor după ce ați verificat că documentele sunt recunoscute corect."
+msgstr "**Warning:** at first, keep only the **AI: Move To Folder** action. Add invoice creation after you have checked that the documents are recognized correctly."
+
+msgid "3. Sortați documentele existente"
+msgstr "3\\. Sort the existing documents"
+
+msgid "Regulile se aplică documentelor adăugate de acum înainte. Pentru cele care se află deja în dosar, porniți sortarea manual:"
+msgstr "The rules apply to documents added from now on. For those already in the folder, start the sorting manually:"
+
+msgid "Selectați documentele, apoi apăsați **Sortează cu AI** în bara de sus."
+msgstr "Select the documents, then click **Sort With AI** in the top bar."
+
+msgid "![Un document selectat, cu ① butonul Sortează cu AI](images/srt_04_sorteaza.png)"
+msgstr "![A selected document, with ① the Sort With AI button](images/srt_04_sorteaza.png)"
+
+msgid "Un document selectat, cu ① butonul Sortează cu AI"
+msgstr "A selected document, with ① the Sort With AI button"
+
+msgid "Odoo mută fiecare document și afișează o notificare cu dosarul de destinație. Dacă selectați peste 50 de documente, sortarea este programată și rulează în fundal."
+msgstr "Odoo moves each document and shows a notification with the destination folder. If you select more than 50 documents, the sorting is scheduled and runs in the background."
+
+msgid "![Documentul mutat, cu notificarea care arată dosarul ales](images/srt_05_rezultat.png)"
+msgstr "![The moved document, with the notification showing the chosen folder](images/srt_05_rezultat.png)"
+
+msgid "Documentul mutat, cu notificarea care arată dosarul ales"
+msgstr "The moved document, with the notification showing the chosen folder"
+
+msgid "4. Verificați rezultatul"
+msgstr "4\\. Check the result"
+
+msgid "Deschideți dosarele de destinație și verificați primele documente sortate, în special pe cele scanate."
+msgstr "Open the destination folders and check the first sorted documents, especially the scanned ones."
+
+msgid "Dacă un document a ajuns în alt dosar, mutați-l manual și completați regula cu un criteriu mai clar."
+msgstr "If a document ended up in another folder, move it manually and complete the rule with a clearer criterion."
+
+msgid "Documentele primite prin e-mail sunt sortate cu o mică întârziere, deoarece Odoo le prelucrează în fundal."
+msgstr "Documents received by email are sorted with a short delay, because Odoo processes them in the background."
+
+msgid "**Atenție:** conținutul documentelor este trimis furnizorului AI. Nu activați sortarea pe dosare cu acte de identitate, salarii sau alte date sensibile fără acordul companiei."
+msgstr "**Warning:** the content of the documents is sent to the AI provider. Do not enable sorting on folders with identity documents, salaries, or other sensitive data without the company's consent."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Documentul rămâne în dosarul inițial"
+msgstr "The document stays in the initial folder"
+
+msgid "Verificați că regulile acoperă acel fel de document și porniți sortarea manual."
+msgstr "Check that the rules cover that kind of document and start the sorting manually."
+
+msgid "Nu mai vreți sortare pe dosar"
+msgstr "You no longer want sorting on the folder"
+
+msgid "Deschideți **Sortare automată** și apăsați **Șterge**."
+msgstr "Open **Auto-sort** and click **Delete**."
+
+msgid "Butonul **Sortează cu AI** nu apare"
+msgstr "The **Sort With AI** button does not appear"
+
+msgid "Verificați că ați salvat regulile pe dosarul în care se află documentele."
+msgstr "Check that you saved the rules on the folder that contains the documents."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Conectarea conturilor AI](configurarea-cheilor-ai.md)"
+msgstr "[Connecting AI accounts](configurarea-cheilor-ai.md)"
+
+msgid "[Gestionarea documentelor](../documente/gestionare-documente.md)"
+msgstr "[Manage documents](../documente/gestionare-documente.md)"
+
+msgid "**Proces:** AI007"
+msgstr "**Process:** AI007"
+

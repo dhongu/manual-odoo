@@ -1,0 +1,160 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "AI în tichetele de asistență"
+msgstr "AI in helpdesk tickets"
+
+msgid "În aplicația **Serviciu de asistență tehnică**, asistentul AI rezumă tichetele, propune răspunsuri și poate completa automat câmpuri, cum este prioritatea. Echipa verifică textul și îl trimite clientului."
+msgstr "In the **Helpdesk** app, the AI assistant summarizes tickets, suggests replies, and can automatically fill in fields, such as the priority. The team checks the text and sends it to the customer."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Administratorul a conectat contul ChatGPT, așa cum este descris în [Conectarea conturilor AI](configurarea-cheilor-ai.md)."
+msgstr "The administrator has connected the ChatGPT account, as described in [Connecting AI accounts](configurarea-cheilor-ai.md)."
+
+msgid "Verificați că există cel puțin o echipă, cu etapele ei, așa cum este descris în [Crearea echipelor](../helpdesk/creare-echipe-helpdesk.md)."
+msgstr "Check that there is at least one team, with its stages, as described in [Create helpdesk teams](../helpdesk/creare-echipe-helpdesk.md)."
+
+msgid "Pentru automatizarea de la pasul 2 aveți nevoie de drepturi de administrator."
+msgstr "For the automation in step 2, you need administrator rights."
+
+msgid "1. Pregătiți răspunsul către client"
+msgstr "1\\. Prepare the reply to the customer"
+
+msgid "Deschideți tichetul și apăsați pictograma AI din bara de sus, pentru a începe conversația despre el."
+msgstr "Open the ticket and click the AI icon in the top bar to start a conversation about it."
+
+msgid "Cereți întâi un rezumat, dacă tichetul are multe mesaje, apoi cereți un răspuns pentru client."
+msgstr "First ask for a summary, if the ticket has many messages, then ask for a reply to the customer."
+
+msgid "Apăsați **Trimite ca Mesaj** sub răspunsul potrivit, pentru a-l deschide în fereastra de redactare."
+msgstr "Click **Send as Message** under the suitable reply to open it in the composer window."
+
+msgid "![Tichetul cu răspunsul propus, cu ① pictograma AI și ② acțiunea Trimite ca Mesaj](images/hd_01_tichet.png)"
+msgstr "![The ticket with the suggested reply, with ① the AI icon and ② the Send as Message action](images/hd_01_tichet.png)"
+
+msgid "Tichetul cu răspunsul propus, cu ① pictograma AI și ② acțiunea Trimite ca Mesaj"
+msgstr "The ticket with the suggested reply, with ① the AI icon and ② the Send as Message action"
+
+msgid "Corectați textul și trimiteți-l, după ce ați verificat că soluția se potrivește produsului clientului."
+msgstr "Correct the text and send it, after you have checked that the solution fits the customer's product."
+
+msgid "Pentru informații destinate numai colegilor, folosiți **Înregistrează ca Notă**, pe care clientul nu o vede."
+msgstr "For information intended only for colleagues, use **Log as Note**, which the customer does not see."
+
+msgid "**Atenție:** asistentul cunoaște tichetul, nu și procedurile companiei. Pentru răspunsuri bazate pe documentația proprie, creați un [agent AI](agenti-ai.md) cu sursele potrivite și puneți-i întrebarea lui."
+msgstr "**Warning:** the assistant knows the ticket, but not the company procedures. For answers based on your own documentation, create an [AI agent](agenti-ai.md) with the right sources and ask it the question."
+
+msgid "2. Completați automat prioritatea"
+msgstr "2\\. Fill in the priority automatically"
+
+msgid "Cu o regulă de automatizare, asistentul poate citi descrierea fiecărui tichet nou și îi poate stabili prioritatea."
+msgstr "With an automation rule, the assistant can read the description of each new ticket and set its priority."
+
+msgid "Deschideți tichetele echipei, apăsați rotița de pe o coloană și selectați **Automatizări**."
+msgstr "Open the team's tickets, click the gear icon on a column, and select **Automations**."
+
+msgid "![Meniul coloanei din lista tichetelor, cu ① opțiunea Automatizări](images/hd_03_meniu.png)"
+msgstr "![The column menu in the ticket list, with ① the Automations option](images/hd_03_meniu.png)"
+
+msgid "Meniul coloanei din lista tichetelor, cu ① opțiunea Automatizări"
+msgstr "The column menu in the ticket list, with ① the Automations option"
+
+msgid "Apăsați **Nou(ă)**, dați un nume regulii și selectați **La creare** în câmpul **Declanșați**."
+msgstr "Click **New**, name the rule, and select **On create** in the **Trigger** field."
+
+msgid "Apăsați **Adăuga o acțiune** și selectați tipul **Actualizare înregistrare**."
+msgstr "Click **Add an action** and select the **Update Record** type."
+
+msgid "Alegeți câmpul **Prioritate**, apoi schimbați modul de completare în **Actualizează cu AI**."
+msgstr "Choose the **Priority** field, then change the fill mode to **Update with AI**."
+
+msgid "Scrieți criteriile, tastați „/” și inserați câmpul **Descriere**, pentru ca asistentul să citească solicitarea clientului."
+msgstr "Write the criteria, type “/”, and insert the **Description** field, so that the assistant reads the customer's request."
+
+msgid "![Acțiunea regulii, cu ① tipul, ② câmpul actualizat, ③ Actualizează cu AI, ④ criteriile și ⑤ salvarea](images/hd_04_actiune.png)"
+msgstr "![The rule action, with ① the type, ② the updated field, ③ Update with AI, ④ the criteria, and ⑤ saving](images/hd_04_actiune.png)"
+
+msgid "Acțiunea regulii, cu ① tipul, ② câmpul actualizat, ③ Actualizează cu AI, ④ criteriile și ⑤ salvarea"
+msgstr "The rule action, with ① the type, ② the updated field, ③ Update with AI, ④ the criteria, and ⑤ saving"
+
+msgid "Apăsați **Salvează & Închide**, apoi salvați regula."
+msgstr "Click **Save & Close**, then save the rule."
+
+msgid "3. Verificați regula"
+msgstr "3\\. Check the rule"
+
+msgid "Creați un tichet de probă cu o descriere clară, apoi verificați numărul de stele de la **Prioritate**."
+msgstr "Create a test ticket with a clear description, then check the number of stars at **Priority**."
+
+msgid "![Tichetul de probă, cu ① prioritatea stabilită automat](images/hd_05_prioritate.png)"
+msgstr "![The test ticket, with ① the automatically set priority](images/hd_05_prioritate.png)"
+
+msgid "Tichetul de probă, cu ① prioritatea stabilită automat"
+msgstr "The test ticket, with ① the automatically set priority"
+
+msgid "Comparați câteva tichete reale cu prioritatea pe care ați fi ales-o manual și completați criteriile, dacă diferă."
+msgstr "Compare a few real tickets with the priority you would have chosen manually, and complete the criteria if they differ."
+
+msgid "**Atenție:** o regulă cu **La creare** se aplică tuturor tichetelor noi. Pentru o singură echipă, apăsați **Adaugă condiție** pe regulă și filtrați după echipă."
+msgstr "**Warning:** a rule with **On create** applies to all new tickets. For a single team, click **Add condition** on the rule and filter by team."
+
+msgid "4. Răspundeți înainte de apariția tichetului"
+msgstr "4\\. Answer before a ticket is created"
+
+msgid "Un agent AI pus în live chat poate rezolva întrebările simple fără tichet. Configurarea este descrisă în [Agentul AI în live chat](ai-live-chat.md), deoarece agentul se alege pe canalul de chat, nu pe echipa de asistență."
+msgstr "An AI agent placed in live chat can solve simple questions without a ticket. The setup is described in [The AI agent in live chat](ai-live-chat.md), because the agent is chosen on the chat channel, not on the helpdesk team."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Prioritatea nu se completează"
+msgstr "The priority is not filled in"
+
+msgid "Verificați că regula este activă și că tichetul are descriere, apoi verificați contul ChatGPT."
+msgstr "Check that the rule is active and that the ticket has a description, then check the ChatGPT account."
+
+msgid "Aveți nevoie de o clasificare proprie"
+msgstr "You need your own classification"
+
+msgid "Adăugați pe tichet un [câmp AI](campuri-ai.md) cu instrucțiunile dumneavoastră."
+msgstr "Add an [AI field](campuri-ai.md) with your instructions to the ticket."
+
+msgid "Răspunsul propus nu este în limba clientului"
+msgstr "The suggested reply is not in the customer's language"
+
+msgid "Precizați limba în cerere, de exemplu „răspunde în engleză”."
+msgstr "Specify the language in the request, for example “reply in English”."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Câmpuri completate de AI](campuri-ai.md)"
+msgstr "[Fields filled in by AI](campuri-ai.md)"
+
+msgid "[Lucrul cu tichetele primite](../helpdesk/operare-tichete-receptionate.md)"
+msgstr "[Handle received tickets](../helpdesk/operare-tichete-receptionate.md)"
+
+msgid "**Proces:** AI009"
+msgstr "**Process:** AI009"
+
