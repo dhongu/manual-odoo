@@ -161,4 +161,4 @@ Istoricul este în **Vânzări → Raportare → Rulări verificare livrări**. 
 | O anomalie veche apare **Rezolvată**, deși documentul nu s-a schimbat | Transferul a fost creat de mai mult de **Zile de vechime** și nu mai este verificat. Căutați separat în **Inventar** livrările vechi nevalidate sau măriți valoarea. |
 | Prima rulare găsește prea multe anomalii | Micșorați **Zile de vechime** și ajustați pragurile. |
 | Nu sosește e-mailul | Verificați bifa zilnică, destinatarii, existența anomaliilor și serverul de e-mail. |
-| Folosiți un asistent AI extern, conectat la Odoo | Este o configurare separată. Datele ajung la furnizorul acelui asistent. |
+| Folosiți un asistent AI extern, conectat la Odoo | Este o configurare separată, descrisă în [Lucrul în Odoo dintr-un asistent AI](../ai/acces-mcp.md). Datele ajung la furnizorul acelui asistent. |
