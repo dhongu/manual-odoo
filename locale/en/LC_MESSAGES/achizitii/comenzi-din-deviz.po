@@ -1,0 +1,181 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Comenzi către furnizori din deviz"
+msgstr "Purchase orders from an estimate"
+
+msgid "La lucrările pe bază de deviz, componentele se cumpără de la mai mulți furnizori, iar cantitățile finale se știu abia după măsurători. Odoo creează cererile de ofertă din devizul acceptat, iar dumneavoastră le confirmați când aveți măsurile exacte."
+msgstr "In jobs that are based on an estimate, you buy the components from several vendors, and you know the final quantities only after the measurements. Odoo creates the requests for quotation from the accepted estimate, and you confirm them when you have the exact measurements."
+
+msgid "Articolul folosește un exemplu cu o lucrare de tâmplărie: profile de la un furnizor, geamuri de la altul și uși de la al treilea."
+msgstr "This article uses an example with a joinery job: profiles from one vendor, glass panes from a second vendor, and doors from a third."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Ruta **Reaprovizionare la comandă (MTO)** este activă. Vedeți [Aprovizionare la comandă (MTO)](aprovizionare-la-comanda-mto.md)."
+msgstr "The **Replenish on Order (MTO)** route is active. See [Make to order (MTO)](aprovizionare-la-comanda-mto.md)."
+
+msgid "Fiecare componentă cumpărată separat este un produs, cu bifa **Achiziții** și cu ruta MTO."
+msgstr "Each component that you buy separately is a product, with the **Purchase** checkbox selected and with the MTO route."
+
+msgid "Devizul este introdus ca ofertă de vânzare, cu câte o linie pentru fiecare componentă."
+msgstr "The estimate is entered as a sales quotation, with one line for each component."
+
+msgid "1. Stabiliți furnizorul fiecărei componente"
+msgstr "1\\. Set the vendor of each component"
+
+msgid "Odoo împarte cererile după furnizorul de pe fișa produsului, unde se află și prețul de achiziție. Dacă o componentă vine de la alt furnizor decât restul lucrării, ea trebuie să fie un produs separat."
+msgstr "Odoo splits the requests by the vendor on the product form, where the purchase price is also set. If a component comes from a different vendor than the rest of the job, it must be a separate product."
+
+msgid "Deschideți fișa produsului, pagina **Achiziții**."
+msgstr "Open the product form, on the **Purchase** tab."
+
+msgid "Adăugați furnizorul, prețul și termenul de livrare ①."
+msgstr "Add the vendor, the price, and the delivery lead time ①."
+
+msgid "![Fișa produsului Geam ușă glisantă, cu furnizorul lui](images/dvz_01_furnizor.png)"
+msgstr "![Product form of the sliding door glass, with its vendor](images/dvz_01_furnizor.png)"
+
+msgid "Fișa produsului Geam ușă glisantă, cu furnizorul lui"
+msgstr "Product form of the sliding door glass, with its vendor"
+
+msgid "În exemplu, geamul ușii glisante se cumpără de la furnizorul ușii, nu de la cel al geamurilor obișnuite. De aceea are un produs și un furnizor propriu."
+msgstr "In the example, you buy the glass for the sliding door from the door vendor, not from the vendor of the ordinary glass panes. That is why it has its own product and vendor."
+
+msgid "2. Confirmați devizul"
+msgstr "2\\. Confirm the estimate"
+
+msgid "Verificați liniile ofertei împreună cu clientul, apoi apăsați **Confirmă**."
+msgstr "Check the quotation lines together with the customer, then click **Confirm**."
+
+msgid "![Devizul cu patru componente, înainte de confirmare](images/dvz_02_oferta.png)"
+msgstr "![The estimate with four components, before confirmation](images/dvz_02_oferta.png)"
+
+msgid "Devizul cu patru componente, înainte de confirmare"
+msgstr "The estimate with four components, before confirmation"
+
+msgid "Odoo creează câte o cerere de ofertă pentru fiecare furnizor și grupează în ea toate componentele lui."
+msgstr "Odoo creates one request for quotation for each vendor and groups all the components of that vendor in it."
+
+msgid "Apăsați butonul inteligent **Achiziții** pentru a vedea cererile."
+msgstr "Click the **Purchase** smart button to see the requests."
+
+msgid "![Cele trei cereri de ofertă create din deviz, câte una pentru fiecare furnizor](images/dvz_03_cereri.png)"
+msgstr "![The three requests for quotation created from the estimate, one for each vendor](images/dvz_03_cereri.png)"
+
+msgid "Cele trei cereri de ofertă create din deviz, câte una pentru fiecare furnizor"
+msgstr "The three requests for quotation created from the estimate, one for each vendor"
+
+msgid "3. Comandați componentele sigure"
+msgstr "3\\. Order the components that are certain"
+
+msgid "Unele componente nu depind de măsurători, deci le puteți comanda imediat."
+msgstr "Some components do not depend on measurements, so you can order them immediately."
+
+msgid "Deschideți cererea furnizorului și verificați cantitățile, prețurile și data de sosire."
+msgstr "Open the vendor's request and check the quantities, the prices, and the arrival date."
+
+msgid "Apăsați **Trimiteți CdO** dacă așteptați o confirmare de preț, apoi apăsați **Confirmă comanda**."
+msgstr "Click **Send RFQ** if you expect a price confirmation, then click **Confirm Order**."
+
+msgid "4. Păstrați în ciornă ce depinde de măsurători"
+msgstr "4\\. Keep in draft what depends on measurements"
+
+msgid "Cererea pentru geamuri rămâne în starea **CdO** până când echipa măsoară pe șantier. Cât timp este în această stare, puteți schimba orice linie."
+msgstr "The request for the glass panes stays in the **RFQ** state until the team takes the measurements on site. While it is in this state, you can change any line."
+
+msgid "![Cererea pentru geamuri, păstrată în ciornă cu cantitățile din deviz](images/dvz_04_sticla.png)"
+msgstr "![The request for the glass panes, kept in draft with the quantities from the estimate](images/dvz_04_sticla.png)"
+
+msgid "Cererea pentru geamuri, păstrată în ciornă cu cantitățile din deviz"
+msgstr "The request for the glass panes, kept in draft with the quantities from the estimate"
+
+msgid "**Atenție:** dacă furnizorul are deja o cerere în ciornă, Odoo poate adăuga în ea și componentele altei comenzi de vânzare. Verificați butonul **Vânzare** de pe cerere înainte de a o confirma."
+msgstr "**Warning:** if the vendor already has a draft request, Odoo can also add to it the components of another sales order. Check the **Sale** button on the request before you confirm it."
+
+msgid "5. Corectați cererea după măsurători"
+msgstr "5\\. Correct the request after the measurements"
+
+msgid "Deschideți cererea și actualizați **Cantitate** ① pe liniile care s-au schimbat."
+msgstr "Open the request and update **Quantity** ① on the lines that changed."
+
+msgid "Dacă dimensiunile diferă, treceți-le în descrierea liniei, ca furnizorul să le vadă pe comandă."
+msgstr "If the dimensions are different, write them in the line description, so that the vendor sees them on the order."
+
+msgid "Apăsați **Confirmă comanda** ②."
+msgstr "Click **Confirm Order** ②."
+
+msgid "![Cererea pentru geamuri, cu cantitatea corectată de la 6 la 7 bucăți](images/dvz_05_final.png)"
+msgstr "![The request for the glass panes, with the quantity corrected from 6 to 7 pieces](images/dvz_05_final.png)"
+
+msgid "Cererea pentru geamuri, cu cantitatea corectată de la 6 la 7 bucăți"
+msgstr "The request for the glass panes, with the quantity corrected from 6 to 7 pieces"
+
+msgid "Modificarea cererii nu schimbă comanda de vânzare. Dacă clientul plătește diferența, actualizați și comanda lui."
+msgstr "A change to the request does not change the sales order. If the customer pays the difference, update the customer's order too."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "O componentă nu apare pe nicio cerere."
+msgstr "A component does not appear on any request."
+
+msgid "Verificați pe fișa produsului ruta MTO, bifa **Achiziții** și furnizorul."
+msgstr "On the product form, check the MTO route, the **Purchase** checkbox, and the vendor."
+
+msgid "La confirmarea devizului apare mesajul „Nu a fost găsită nicio regulă care să se reumple”."
+msgstr "When you confirm the estimate, the message “No rule has been found to replenish” appears."
+
+msgid "O componentă nu are furnizor. Vedeți [Produse fără furnizor](produse-fara-furnizor.md)."
+msgstr "A component has no vendor. See [Products without a vendor](produse-fara-furnizor.md)."
+
+msgid "Componenta s-a comandat de la furnizorul greșit."
+msgstr "The component was ordered from the wrong vendor."
+
+msgid "Cât timp cererea este în ciornă, ștergeți linia și adăugați produsul pe cererea furnizorului corect. Corectați și fișa produsului."
+msgstr "While the request is in draft, delete the line and add the product to the request of the correct vendor. Correct the product form too."
+
+msgid "Același geam se cumpără de la furnizori diferiți, după tipul de tâmplărie."
+msgstr "You buy the same glass pane from different vendors, depending on the type of joinery."
+
+msgid "Creați câte un produs pentru fiecare caz, fiecare cu furnizorul lui."
+msgstr "Create one product for each case, each with its own vendor."
+
+msgid "Clientul renunță la o componentă după confirmare."
+msgstr "The customer gives up a component after confirmation."
+
+msgid "Modificați comanda de vânzare și cererea de ofertă. Odoo nu reduce singur o comandă deja trimisă furnizorului."
+msgstr "Change the sales order and the request for quotation. Odoo does not automatically reduce an order that was already sent to the vendor."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Aprovizionare la comandă (MTO)](aprovizionare-la-comanda-mto.md)"
+msgstr "[Make to order (MTO)](aprovizionare-la-comanda-mto.md)"
+
+msgid "[Cerere de ofertă comparativă](cerere-de-oferta-comparativa-oferte-alternative.md)"
+msgstr "[Comparative request for quotation](cerere-de-oferta-comparativa-oferte-alternative.md)"
+
+msgid "**Procese:** AC011, AC012"
+msgstr "**Processes:** AC011, AC012"
+
