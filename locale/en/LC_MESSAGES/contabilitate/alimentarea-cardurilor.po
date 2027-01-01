@@ -1,0 +1,220 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Alimentarea cardurilor de firmă"
+msgstr "Topping up company cards"
+
+msgid "Un card de firmă cu cont separat se alimentează din contul curent, apoi se folosește pentru plăți. În Odoo, cardul are propriul jurnal și propriul extras, astfel încât vedeți oricând soldul lui."
+msgstr "A company card with a separate account is topped up from the current account, then used for payments. In Odoo, the card has its own journal and its own statement, so you can see its balance at any time."
+
+msgid "Mutarea banilor între cele două conturi apare în două extrase. Contul de viramente interne 581 face legătura între ele, fără ca suma să fie înregistrată de două ori."
+msgstr "The movement of money between the two accounts appears in two statements. The internal transfers account 581 links them, without the amount being recorded twice."
+
+msgid "Articolul se aplică atunci când cardul are cont și extras proprii. Dacă plățile cu cardul ies direct din contul curent, nu aveți nevoie de un jurnal separat."
+msgstr "This article applies when the card has its own account and statement. If the card payments go out directly from the current account, you do not need a separate journal."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți IBAN-ul contului de card și puteți descărca extrasul lui."
+msgstr "You have the IBAN of the card account and you can download its statement."
+
+msgid "În **Contabilitate → Configurare → Setări**, opțiunea **Transfer intern** are contul 581001."
+msgstr "In **Accounting → Configuration → Settings**, the **Internal Transfer** option has account 581001."
+
+msgid "Ați citit [Modele de reconciliere](modele-de-reconciliere.md)."
+msgstr "You have read [Reconciliation models](modele-de-reconciliere.md)."
+
+msgid "1. Creați jurnalul cardului"
+msgstr "1\\. Create the card journal"
+
+msgid "Deschideți **Contabilitate → Configurare → Jurnale** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Configuration → Journals** and click **New**."
+
+msgid "Introduceți un nume care arată cine folosește cardul, pentru a-l recunoaște ușor în tabloul de bord."
+msgstr "Enter a name that shows who uses the card, so that you recognize it easily on the dashboard."
+
+msgid "La **Tip** ①, selectați **Bancă**, apoi completați **Prefix Secvență** ②, de exemplu CRD01."
+msgstr "In **Type** ①, select **Bank**, then fill in **Sequence Prefix** ②, for example CRD01."
+
+msgid "Verificați **Cont bancar** ③. Odoo creează un analitic nou al contului 5121."
+msgstr "Check **Bank Account** ③. Odoo creates a new analytic account of account 5121."
+
+msgid "Completați **Număr de cont bancar** ④ cu IBAN-ul cardului."
+msgstr "Fill in **Bank Account Number** ④ with the IBAN of the card."
+
+msgid "La **Feed-uri bancare** ⑤, selectați importul manual sau sincronizarea online."
+msgstr "In **Bank Feeds** ⑤, select manual import or online synchronization."
+
+msgid "![Jurnalul cardului, cu prefixul, contul bancar propriu și importul manual](images/crd_01_jurnal.png)"
+msgstr "![The card journal, with the prefix, its own bank account and manual import](images/crd_01_jurnal.png)"
+
+msgid "Jurnalul cardului, cu prefixul, contul bancar propriu și importul manual"
+msgstr "The card journal, with the prefix, its own bank account and manual import"
+
+msgid "Creați câte un jurnal pentru fiecare card cu cont propriu, pentru ca soldurile să nu se amestece."
+msgstr "Create one journal for each card with its own account, so that the balances do not mix."
+
+msgid "2. Creați modelul pentru alimentare"
+msgstr "2\\. Create the model for the top-up"
+
+msgid "Modelul este comun ambelor jurnale, deoarece contrapartida este aceeași."
+msgstr "The model is shared by both journals, because the counterpart is the same."
+
+msgid "Din meniul cardului băncii, deschideți **Modele** și apăsați **Nou(ă)**."
+msgstr "From the menu of the bank card, open **Models** and click **New**."
+
+msgid "În **Jurnale** ①, selectați contul curent și cardul."
+msgstr "In **Journals** ①, select the current account and the card."
+
+msgid "În **Eticheta** ②, selectați **Conține** și introduceți textul folosit de bancă."
+msgstr "In **Label** ②, select **Contains** and enter the text used by the bank."
+
+msgid "În **Elemente corespondente** ③, adăugați contul 581001, cu **Procentaj de sold** 100."
+msgstr "In **Counterpart Items** ③, add account 581001, with **Percentage of balance** 100."
+
+msgid "![Modelul Alimentare card, pentru ambele jurnale, cu contul 581001](images/crd_02_model.png)"
+msgstr "![The Card top-up model, for both journals, with account 581001](images/crd_02_model.png)"
+
+msgid "Modelul Alimentare card, pentru ambele jurnale, cu contul 581001"
+msgstr "The Card top-up model, for both journals, with account 581001"
+
+msgid "3. Înregistrați ieșirea din contul curent"
+msgstr "3\\. Record the outflow from the current account"
+
+msgid "Importați extrasul contului curent, apoi deschideți tranzacțiile lui în **Potrivire bancă**."
+msgstr "Import the statement of the current account, then open its transactions in **Bank Matching**."
+
+msgid "Pe linia alimentării, apăsați **Alimentare card** ① pentru a o trece pe contul 581."
+msgstr "On the top-up line, click **Card top-up** ① to move it to account 581."
+
+msgid "![Tranzacția de alimentare din contul curent, cu butonul modelului](images/crd_03_buton.png)"
+msgstr "![The top-up transaction from the current account, with the model button](images/crd_03_buton.png)"
+
+msgid "Tranzacția de alimentare din contul curent, cu butonul modelului"
+msgstr "The top-up transaction from the current account, with the model button"
+
+msgid "Nota este 581 = 5121, pentru suma alimentată."
+msgstr "The entry is 581 = 5121, for the amount topped up."
+
+msgid "4. Înregistrați extrasul cardului"
+msgstr "4\\. Record the card statement"
+
+msgid "Importați extrasul cardului în jurnalul creat la pasul 1 și deschideți tranzacțiile lui."
+msgstr "Import the card statement into the journal created at step 1 and open its transactions."
+
+msgid "Pe linia încasării din contul curent, apăsați același buton, **Alimentare card**."
+msgstr "On the line of the incoming payment from the current account, click the same button, **Card top-up**."
+
+msgid "Pentru plățile la furnizori, apăsați **Setează partenerul**, apoi reconciliați plata cu factura sau folosiți **Datorat**."
+msgstr "For payments to vendors, click **Set Partner**, then reconcile the payment with the invoice or use **Payable**."
+
+msgid "Pentru comisioanele băncii, apăsați **Setează contul** și selectați 627000."
+msgstr "For bank fees, click **Set Account** and select 627000."
+
+msgid "Pentru numerarul retras de la bancomat, apăsați **Setează contul** și selectați 542000."
+msgstr "For cash withdrawn from an ATM, click **Set Account** and select 542000."
+
+msgid "![Extrasul cardului, cu alimentarea, o plată la furnizor, comisionul și retragerea](images/crd_04_card.png)"
+msgstr "![The card statement, with the top-up, a vendor payment, the fee and the withdrawal](images/crd_04_card.png)"
+
+msgid "Extrasul cardului, cu alimentarea, o plată la furnizor, comisionul și retragerea"
+msgstr "The card statement, with the top-up, a vendor payment, the fee and the withdrawal"
+
+msgid "Nota alimentării pe card este 5121 = 581, pe analiticul cardului."
+msgstr "The entry of the top-up on the card is 5121 = 581, on the analytic account of the card."
+
+msgid "Numerarul retras este un avans dat angajatului și se justifică prin [decont](decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md). Editați linia și completați angajatul ca partener, astfel încât să îi puteți urmări soldul."
+msgstr "The cash withdrawn is an advance given to the employee and is justified by an [expense report](decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md). Edit the line and fill in the employee as the partner, so that you can track their balance."
+
+msgid "5. Verificați contul 581"
+msgstr "5\\. Check account 581"
+
+msgid "Deschideți **Contabilitate → Examinare → Elemente jurnal** și căutați contul 581001 ①."
+msgstr "Open **Accounting → Review → Journal Items** and search for account 581001 ①."
+
+msgid "Comparați totalul debitor cu totalul creditor ②, care trebuie să fie egale."
+msgstr "Compare the total debit with the total credit ②, which must be equal."
+
+msgid "![Elementele de jurnal pe 581001, cu 1.000 de lei pe debit și pe credit](images/crd_05_sold581.png)"
+msgstr "![The journal items on 581001, with 1,000 lei on debit and on credit](images/crd_05_sold581.png)"
+
+msgid "Elementele de jurnal pe 581001, cu 1.000 de lei pe debit și pe credit"
+msgstr "The journal items on 581001, with 1,000 lei on debit and on credit"
+
+msgid "Un sold rămas după înregistrarea ambelor extrase arată că una dintre mișcări lipsește sau a fost pusă pe alt cont."
+msgstr "A balance left after both statements are recorded shows that one of the movements is missing or was put on another account."
+
+msgid "De regulă, contul 581 nu are sold. El poate rămâne temporar numai pentru bani plecați în ultima zi și intrați pe card în luna următoare. Justificați-l cu extrasul următor, iar la sfârșitul anului întrebați contabilul."
+msgstr "Usually, account 581 has no balance. It can remain temporarily only for money that left on the last day and reached the card in the following month. Justify it with the next statement, and at the end of the year ask the accountant."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Cardul este legat direct de contul curent."
+msgstr "The card is linked directly to the current account."
+
+msgid "Nu creați jurnal și nu folosiți 581. Plățile apar în extrasul contului curent."
+msgstr "Do not create a journal and do not use 581. The payments appear in the statement of the current account."
+
+msgid "Jurnalul cardului folosește deja alt cont, de exemplu 5125."
+msgstr "The card journal already uses another account, for example 5125."
+
+msgid "Nu îl schimbați singur. Întrebați contabilul ce cont păstrați pentru un card cu extras propriu."
+msgstr "Do not change it yourself. Ask the accountant which account to keep for a card with its own statement."
+
+msgid "Suma de pe card este dată angajatului ca avans de decontat."
+msgstr "The amount on the card is given to the employee as an advance to be settled."
+
+msgid "Se urmărește pe contul 542, pe angajat. Vedeți [Decont cu card de firmă și sold 542](decont-de-cheltuieli-card-de-firma-si-sold-542.md)."
+msgstr "It is tracked on account 542, per employee. See [Expense report with a company card and 542 balance](decont-de-cheltuieli-card-de-firma-si-sold-542.md)."
+
+msgid "Plata cu cardul are numai bon fiscal cu CUI."
+msgstr "The card payment has only a fiscal receipt with the VAT number."
+
+msgid "Vedeți [Înregistrarea plății unui bon fiscal cu CUI](inregistrare-plata-bon-fiscal-cu-cui.md)."
+msgstr "See [Record the payment of a fiscal receipt with the VAT number](inregistrare-plata-bon-fiscal-cu-cui.md)."
+
+msgid "Alimentarea este în altă monedă decât contul curent."
+msgstr "The top-up is in a currency other than that of the current account."
+
+msgid "Poate apărea diferență de curs. Verificați nota cu contabilul."
+msgstr "An exchange rate difference can appear. Check the entry with the accountant."
+
+msgid "Nu găsiți angajatul la **Setează partenerul**."
+msgstr "You cannot find the employee in **Set Partner**."
+
+msgid "Deschideți linia pentru editare și selectați partenerul acolo."
+msgstr "Open the line for editing and select the partner there."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Reconcilieri extrase standard Odoo](reconcilieri-extrase-standard-odoo.md)"
+msgstr "[Bank statement reconciliation, standard Odoo](reconcilieri-extrase-standard-odoo.md)"
+
+msgid "[Decont cu card de firmă și sold 542](decont-de-cheltuieli-card-de-firma-si-sold-542.md)"
+msgstr "[Expense report with a company card and 542 balance](decont-de-cheltuieli-card-de-firma-si-sold-542.md)"
+
+msgid "**Proces:** CB037"
+msgstr "**Process:** CB037"
+
