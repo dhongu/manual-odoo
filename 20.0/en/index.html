@@ -294,6 +294,7 @@
 <li class="toctree-l2"><a class="reference internal" href="administrare/configurare-initiala.html">Initial company configuration</a></li>
 <li class="toctree-l2"><a class="reference internal" href="administrare/utilizatori.html">Users and access rights</a></li>
 <li class="toctree-l2"><a class="reference internal" href="administrare/mai-multe-companii.html">Working with multiple companies</a></li>
+<li class="toctree-l2"><a class="reference internal" href="administrare/conectare-anaf.html">Connecting to ANAF: SPV token and local certificate</a></li>
 </ul>
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="contacte.html">Contacts</a><input aria-label="Toggle navigation of Contacts" class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" role="switch" type="checkbox"/><label for="toctree-checkbox-10"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -551,6 +552,10 @@
 <li class="toctree-l3"><a class="reference internal" href="contabilitate/declaratia-394-d394-generare-verificare-si-depunere.html">Declaration 394 (D394) – generation, checking and submission</a></li>
 <li class="toctree-l3"><a class="reference internal" href="contabilitate/d390-declaratie-recapitulativa-ue.html">D390 — EU recapitulative statement</a></li>
 <li class="toctree-l3"><a class="reference internal" href="contabilitate/saft.html">SAF-T return (D406)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="contabilitate/declaratia-100.html">Return 100 and its amendment</a></li>
+<li class="toctree-l3"><a class="reference internal" href="contabilitate/impozit-micro.html">Micro-enterprise income tax</a></li>
+<li class="toctree-l3"><a class="reference internal" href="contabilitate/impozit-la-sursa.html">Tax withheld at source: D205 and D207</a></li>
+<li class="toctree-l3"><a class="reference internal" href="contabilitate/depunere-declaratii.html">Validating and filing ANAF returns</a></li>
 <li class="toctree-l3"><a class="reference internal" href="contabilitate/generare-raport-intrastat.html">Generate the Intrastat report</a></li>
 <li class="toctree-l3"><a class="reference internal" href="contabilitate/e-transport.html">Declaring transports in RO e-Transport</a></li>
 <li class="toctree-l3"><a class="reference internal" href="contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">The import customs declaration (DVI) in Odoo</a></li>
@@ -907,6 +912,19 @@
 <li class="toctree-l3"><a class="reference internal" href="administrare/mai-multe-companii.html#verificati-separarea-datelor">7. Check the data separation</a></li>
 <li class="toctree-l3"><a class="reference internal" href="administrare/mai-multe-companii.html#cazuri-speciale">Special cases</a></li>
 <li class="toctree-l3"><a class="reference internal" href="administrare/mai-multe-companii.html#articole-conexe">Related articles</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="administrare/conectare-anaf.html">Connecting to ANAF: SPV token and local certificate</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="administrare/conectare-anaf.html#ce-conexiune-va-trebuie">Which connection you need</a></li>
+<li class="toctree-l3"><a class="reference internal" href="administrare/conectare-anaf.html#inainte-de-a-incepe">Before you start</a></li>
+<li class="toctree-l3"><a class="reference internal" href="administrare/conectare-anaf.html#obtineti-tokenul-spv">1. Get the SPV token</a></li>
+<li class="toctree-l3"><a class="reference internal" href="administrare/conectare-anaf.html#treceti-de-pe-mediul-de-testare-pe-cel-real">2. Switch from the test environment to the live one</a></li>
+<li class="toctree-l3"><a class="reference internal" href="administrare/conectare-anaf.html#urmariti-valabilitatea-tokenului">3. Watch the validity of the token</a></li>
+<li class="toctree-l3"><a class="reference internal" href="administrare/conectare-anaf.html#inregistrati-statia-cu-certificatul">4. Register the workstation with the certificate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="administrare/conectare-anaf.html#instalati-terrabit-connect-pe-statie">5. Install Terrabit Connect on the workstation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="administrare/conectare-anaf.html#urmariti-cererile-trimise-statiei">6. Follow the requests sent to the workstation</a></li>
+<li class="toctree-l3"><a class="reference internal" href="administrare/conectare-anaf.html#cazuri-speciale">Special cases</a></li>
+<li class="toctree-l3"><a class="reference internal" href="administrare/conectare-anaf.html#articole-conexe">Related articles</a></li>
 </ul>
 </li>
 </ul>
@@ -1273,6 +1291,10 @@
 <li class="toctree-l3"><a class="reference internal" href="contabilitate/declaratia-394-d394-generare-verificare-si-depunere.html">Declaration 394 (D394) – generation, checking and submission</a></li>
 <li class="toctree-l3"><a class="reference internal" href="contabilitate/d390-declaratie-recapitulativa-ue.html">D390 — EU recapitulative statement</a></li>
 <li class="toctree-l3"><a class="reference internal" href="contabilitate/saft.html">SAF-T return (D406)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="contabilitate/declaratia-100.html">Return 100 and its amendment</a></li>
+<li class="toctree-l3"><a class="reference internal" href="contabilitate/impozit-micro.html">Micro-enterprise income tax</a></li>
+<li class="toctree-l3"><a class="reference internal" href="contabilitate/impozit-la-sursa.html">Tax withheld at source: D205 and D207</a></li>
+<li class="toctree-l3"><a class="reference internal" href="contabilitate/depunere-declaratii.html">Validating and filing ANAF returns</a></li>
 <li class="toctree-l3"><a class="reference internal" href="contabilitate/generare-raport-intrastat.html">Generate the Intrastat report</a></li>
 <li class="toctree-l3"><a class="reference internal" href="contabilitate/e-transport.html">Declaring transports in RO e-Transport</a></li>
 <li class="toctree-l3"><a class="reference internal" href="contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">The import customs declaration (DVI) in Odoo</a></li>
