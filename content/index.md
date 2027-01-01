@@ -26,6 +26,7 @@ proiecte
 planificare
 helpdesk
 munca-de-teren
+service
 marketing-e-mail
 marketing-social
 sondaje
