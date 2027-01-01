@@ -1,0 +1,205 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Portalul șoferului: acces și dovada livrării"
+msgstr "The driver portal: access and proof of delivery"
+
+msgid "Șoferul lucrează pe telefon, în portalul Odoo. Acest articol descrie cum îi dați acces și ce stabiliți că trebuie să înregistreze la fiecare client."
+msgstr "The driver works on the phone, in the Odoo portal. This article describes how you give access to the driver and how you set what the driver must record at each customer."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Cursele și vehiculele sunt configurate. Vedeți [Configurarea curselor](configurarea-curselor.md)."
+msgstr "The distributions and the vehicles are set up. See [Set up the distributions](configurarea-curselor.md)."
+
+msgid "Șoferul există în aplicația **Contacte** și are o adresă de e-mail proprie."
+msgstr "The driver exists in the **Contacts** app and has their own email address."
+
+msgid "Aveți drepturi de administrator în aplicația **Inventar**. Pentru setări și pentru accesul la portal aveți nevoie și de drepturi de administrator Odoo."
+msgstr "You have administrator rights in the **Inventory** app. For the settings and the portal access, you also need the rights of an Odoo administrator."
+
+msgid "1. Dați șoferului acces la portal"
+msgstr "1\\. Give the driver access to the portal"
+
+msgid "Deschideți contactul șoferului în aplicația **Contacte**."
+msgstr "Open the contact of the driver in the **Contacts** app."
+
+msgid "Selectați **Acțiuni → Permite acces portal**."
+msgstr "Select **Actions → Grant portal access**."
+
+msgid "În fereastra deschisă, verificați adresa de e-mail și apăsați **Primește acces**."
+msgstr "In the window, make sure that the email address is correct and click **Grant Access**."
+
+msgid "Odoo trimite șoferului un e-mail cu invitația. Șoferul își alege singur parola."
+msgstr "Odoo sends the driver an email with the invitation. The driver sets their own password."
+
+msgid "2. Legați șoferul de vehicul"
+msgstr "2\\. Connect the driver to the vehicle"
+
+msgid "În aplicația **Flotă**, deschideți vehiculul."
+msgstr "In the **Fleet** app, open the vehicle."
+
+msgid "În câmpul **Șofer**, selectați contactul care are acces la portal."
+msgstr "In the field **Driver**, select the contact that has access to the portal."
+
+msgid "Odoo completează șoferul pe cursă când selectați vehiculul. Șoferul vede doar cursele în care este el în câmpul **Șofer**."
+msgstr "When you select the vehicle on a distribution, Odoo sets the driver. Drivers see only the distributions that have their contact in the field **Driver**."
+
+msgid "**Atenție:** dacă pe cursă este alt contact cu același nume, șoferul nu vede cursa."
+msgstr "**Warning:** if the distribution has another contact with the same name, the driver does not see the distribution."
+
+msgid "3. Stabiliți dovada livrării"
+msgstr "3\\. Set the proof of delivery"
+
+msgid "Deschideți **Inventar → Configurare → Setări**, secțiunea **Operații**."
+msgstr "Open **Inventory → Configuration → Settings**, section **Operations**."
+
+msgid "La **Dovada livrării**, bifați ce este obligatoriu în fiecare caz."
+msgstr "At **Proof of Delivery**, select what is mandatory in each case."
+
+msgid "![Setarea Dovada livrării, cu bifele Poză, Semnătură și Nume pentru cele trei cazuri](images/sofer_01_setari.png)"
+msgstr "![Setting Proof of Delivery, with Photo, Signature and Name for the three cases](images/sofer_01_setari.png)"
+
+msgid "Setarea Dovada livrării, cu bifele Poză, Semnătură și Nume pentru cele trei cazuri"
+msgstr "Setting Proof of Delivery, with Photo, Signature and Name for the three cases"
+
+msgid "Valorile de pornire sunt:"
+msgstr "The initial values are:"
+
+msgid "Caz"
+msgstr "Case"
+
+msgid "Poză"
+msgstr "Photo"
+
+msgid "Semnătură"
+msgstr "Signature"
+
+msgid "Nume"
+msgstr "Name"
+
+msgid "**Livrare obișnuită**"
+msgstr "**Regular delivery**"
+
+msgid "obligatorie"
+msgstr "mandatory"
+
+msgid "obligatoriu"
+msgstr "mandatory"
+
+msgid "**Descărcare noaptea**"
+msgstr "**Night unloading**"
+
+msgid "opțională"
+msgstr "optional"
+
+msgid "opțional"
+msgstr "optional"
+
+msgid "**Nimeni la primire**"
+msgstr "**Nobody present**"
+
+msgid "Cazul **Descărcare noaptea** se aplică adreselor care au această bifă. Cazul **Nimeni la primire** se aplică atunci când șoferul bifează că nu este nimeni care să primească marfa."
+msgstr "The case **Night unloading** applies to the addresses that have this option. The case **Nobody present** applies when the driver selects that nobody is there to receive the goods."
+
+msgid "4. Alegeți cine urmărește refuzurile"
+msgstr "4\\. Select who follows the refusals"
+
+msgid "La **Refuzuri urmărite de**, selectați persoana care primește o activitate pentru fiecare livrare refuzată integral."
+msgstr "At **Refusals Followed by**, select the person who gets an activity for each delivery that is fully refused."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "Dacă lăsați câmpul gol, activitatea ajunge la responsabilul lotului sau al livrării. Dacă nici ei nu sunt completați, o primește cel care a creat cursa."
+msgstr "If the field is empty, the person responsible for the batch or for the delivery gets the activity. If they are not set, the person who created the distribution gets it."
+
+msgid "**Sfat:** completați câmpul. La cursele deschise automat nu există un utilizator care a creat cursa, deci activitatea se poate pierde."
+msgstr "**Tip:** complete the field. No user creates the distributions that Odoo opens, so the activity can be lost."
+
+msgid "5. Verificați listele de motive"
+msgstr "5\\. Check the lists of reasons"
+
+msgid "Șoferul alege motivul dintr-o listă, fără să scrie text."
+msgstr "The driver selects the reason from a list and does not write text."
+
+msgid "Deschideți **Inventar → Configurare → Gestiunea depozitului → Motive pentru lipsa primitorului**."
+msgstr "Open **Inventory → Configuration → Warehouse Management → Nobody Present Reasons**."
+
+msgid "Adăugați, redenumiți sau reordonați motivele."
+msgstr "Add the reasons, change their names or change their order."
+
+msgid "![Lista motivelor pentru lipsa primitorului, cu butonul Nou(ă) încadrat](images/sofer_11_motive_lipsa.png)"
+msgstr "![List of the reasons for an absent recipient, with the button New in a frame](images/sofer_11_motive_lipsa.png)"
+
+msgid "Lista motivelor pentru lipsa primitorului, cu butonul Nou(ă) încadrat"
+msgstr "List of the reasons for an absent recipient, with the button New in a frame"
+
+msgid "Deschideți **Inventar → Configurare → Gestiunea depozitului → Motive de refuz** și procedați la fel."
+msgstr "Open **Inventory → Configuration → Warehouse Management → Refusal reasons** and do the same."
+
+msgid "Odoo vine cu motivele uzuale: **Lăsată în locul convenit**, **Locația este închisă** și **Clientul nu răspunde**, respectiv **Deteriorat la transport**, **Dimensiune greșită**, **Client absent** și **Șantier nepregătit**."
+msgstr "Odoo has the usual reasons: **Left at the agreed place**, **The location is closed** and **The customer does not answer** for an absent recipient. For a refusal: **Damaged in transport**, **Wrong size**, **Customer absent** and **Site not ready**."
+
+msgid "6. Pregătiți telefonul șoferului"
+msgstr "6\\. Prepare the phone of the driver"
+
+msgid "Cereți șoferului să intre în portal din browserul telefonului și să păstreze pagina la favorite."
+msgstr "Ask the driver to sign in to the portal in the browser of the phone. The driver saves the page as a bookmark."
+
+msgid "Cereți-i să nu folosească o filă privată. Într-o filă privată, formularul netrimis nu se păstrează."
+msgstr "Ask the driver not to use a private tab. In a private tab, the phone does not keep a form that is not sent."
+
+msgid "La prima livrare, browserul poate cere accesul la cameră și la poziție. Poziția este opțională."
+msgstr "At the first delivery, the browser can ask for access to the camera and to the position. The position is optional."
+
+msgid "**Atenție:** pozele, semnătura, numele și poziția sunt date personale. Informați șoferii și clienții și stabiliți cât timp le păstrați. Semnătura de pe telefon este o dovadă internă, nu o semnătură electronică calificată."
+msgstr "**Warning:** the photos, the signature, the name and the position are personal data. Inform the drivers and the customers, and set how long you keep the data. The signature on the phone is an internal proof, not a qualified electronic signature."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Șoferul vede „Nu aveți nicio cursă azi.”"
+msgstr "The driver sees \"You have no trip today.\""
+
+msgid "Verificați data, starea **Pregătită** și câmpul **Șofer** de pe cursă."
+msgstr "Examine the date, the status **Ready** and the field **Driver** of the distribution."
+
+msgid "Șoferul nu a primit invitația"
+msgstr "The driver did not get the invitation"
+
+msgid "Deschideți din nou **Permite acces portal** și apăsați **Invită din nou**."
+msgstr "Open **Grant portal access** again and click **Re-Invite**."
+
+msgid "Un șofer pleacă din firmă"
+msgstr "A driver leaves the company"
+
+msgid "Deschideți **Permite acces portal** și apăsați **Revocă accesul**."
+msgstr "Open **Grant portal access** and click **Revoke Access**."
+
+msgid "Pentru lucrul zilnic al șoferului, vedeți [Ziua șoferului](ziua-soferului.md)."
+msgstr "For the daily work of the driver, see [The day of the driver](ziua-soferului.md)."
+
+msgid "**Proces:** DS002"
+msgstr "**Process:** DS002"
+

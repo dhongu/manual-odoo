@@ -1,0 +1,250 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Ambalaje returnabile: pornirea evidenței"
+msgstr "Returnable packages: start the records"
+
+msgid "Cărucioarele, lăzile și tăvile pleacă odată cu marfa și trebuie să se întoarcă. Acest articol descrie cum pregătiți produsele și cum introduceți situația de la data pornirii."
+msgstr "Carts, crates and trays leave with the goods and must come back. This article describes how you prepare the products and how you enter the situation on the start date."
+
+msgid "Odoo ține evidența în două feluri:"
+msgstr "Odoo keeps the records in two ways:"
+
+msgid "**Cărucioarele** se urmăresc bucată cu bucată, după numărul de serie. Știți la ce adresă este fiecare."
+msgstr "**Carts** are tracked one by one, with a serial number. You know the address of each cart."
+
+msgid "**Lăzile și tăvile** se numără. Fiecare client are un sold, același pentru toate adresele lui."
+msgstr "**Crates and trays** are counted. Each customer has one balance for all their addresses."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drepturi de administrator în aplicația **Inventar**."
+msgstr "You have administrator rights in the **Inventory** app."
+
+msgid "Știți ce cărucioare și câte lăzi are fiecare client la data pornirii."
+msgstr "You know which carts and how many crates each customer has on the start date."
+
+msgid "Pentru cărucioare, **Loturi & Numere seriale** este bifat în **Inventar → Configurare → Setări**."
+msgstr "For carts, **Lots & Serial Numbers** is selected in **Inventory → Configuration → Settings**."
+
+msgid "1. Pregătiți lăzile și tăvile"
+msgstr "1\\. Prepare the crates and the trays"
+
+msgid "Deschideți **Inventar → Produse → Produse** și apăsați **Nou(ă)**."
+msgstr "Open **Inventory → Products → Products** and click **New**."
+
+msgid "Completați numele și păstrați tipul **Bunuri**."
+msgstr "Enter the name and keep the type **Goods**."
+
+msgid "La **Trasabilitate**, selectați **După cantitate**. Dacă nu folosiți numere de serie, activați **Urmărește stocul**."
+msgstr "At **Tracking**, select **By Quantity**. If you do not use serial numbers, activate **Track Inventory**."
+
+msgid "Bifați **Ambalaj returnabil**."
+msgstr "Select **Returnable Package**."
+
+msgid "![Produsul Ladă plastic 60x40, cu opțiunea Ambalaj returnabil încadrată](images/base_19_ambalaj_returnabil.png)"
+msgstr "![Product Plastic Crate 60x40, with the option Returnable Package in a frame](images/base_19_ambalaj_returnabil.png)"
+
+msgid "Produsul Ladă plastic 60x40, cu opțiunea Ambalaj returnabil încadrată"
+msgstr "Product Plastic Crate 60x40, with the option Returnable Package in a frame"
+
+msgid "Creați câte un produs pentru fiecare fel de ladă sau tavă."
+msgstr "Create one product for each type of crate or tray."
+
+msgid "2. Pregătiți cărucioarele"
+msgstr "2\\. Prepare the carts"
+
+msgid "Creați produsul ca la pasul 1 și bifați **Ambalaj returnabil**."
+msgstr "Create the product as in step 1 and select **Returnable Package**."
+
+msgid "La **Trasabilitate**, selectați **Prin număr serial unic**."
+msgstr "At **Tracking**, select **By Unique Serial Number**."
+
+msgid "Introduceți în stoc cărucioarele aflate în depozit, fiecare cu numărul lui de serie."
+msgstr "Add the carts that are in the warehouse to the stock, each with its serial number."
+
+msgid "**Sfat:** scrieți același număr și pe cărucior, pe o etichetă pe care șoferul o poate citi."
+msgstr "**Tip:** put the same number on the cart, on a label that the driver can read."
+
+msgid "3. Alegeți cum porniți soldurile"
+msgstr "3\\. Select how you start the balances"
+
+msgid "Pentru fiecare client și ambalaj folosiți o singură cale:"
+msgstr "For each customer and package, use only one method:"
+
+msgid "**Transferurile anterioare**, dacă livrările vechi din Odoo au deja linii cu lăzi și tăvi;"
+msgstr "**The past transfers**, if the old deliveries in Odoo already have lines with crates and trays;"
+
+msgid "**Soldul inițial**, dacă țineați evidența în altă parte."
+msgstr "**The opening balance**, if you kept the records in another place."
+
+msgid "Nu le combinați pentru același sold. Odoo lasă deoparte soldurile care au deja o corecție, ca nimic să nu se numere de două ori."
+msgstr "Do not use both methods for the same balance. Odoo ignores the balances that already have a correction, so that nothing is counted twice."
+
+msgid "4. Adăugați transferurile anterioare"
+msgstr "4\\. Add the past transfers"
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Istoric ambalaje**."
+msgstr "Open **Inventory → Operations → Distribution Planning → Package History**."
+
+msgid "Apăsați **Adaugă transferurile anterioare**."
+msgstr "Click **Add Past Transfers**."
+
+msgid "În **Transferuri din data**, completați prima zi care contează. Fără dată, intră toate transferurile."
+msgstr "In **Transfers From**, enter the first day that counts. Without a date, Odoo adds all the transfers."
+
+msgid "Comparați **Sold acum** cu **Sold după**, apoi apăsați **Adaugă la solduri**."
+msgstr "Compare **Balance Now** with **Balance After**, then click **Add to the Balances**."
+
+msgid "![Fereastra cu transferurile anterioare, cu data și butonul Adaugă la solduri încadrate](images/amb_08_transferuri_anterioare.png)"
+msgstr "![Window with the past transfers, with the date and the button Add to the Balances in frames](images/amb_08_transferuri_anterioare.png)"
+
+msgid "Fereastra cu transferurile anterioare, cu data și butonul Adaugă la solduri încadrate"
+msgstr "Window with the past transfers, with the date and the button Add to the Balances in frames"
+
+msgid "Rândurile gri au o corecție și nu intră în calcul. Un transfer se adaugă o singură dată, deci puteți deschide fereastra din nou fără risc."
+msgstr "The gray rows have a correction and do not count. Odoo adds a transfer only once, so you can open the window again without risk."
+
+msgid "Stocul nu se modifică și nu se facturează nimic."
+msgstr "The stock does not change and Odoo creates no invoice."
+
+msgid "5. Introduceți soldurile inițiale"
+msgstr "5\\. Enter the opening balances"
+
+msgid "În **Istoric ambalaje**, apăsați **Nou(ă)**."
+msgstr "In **Package History**, click **New**."
+
+msgid "Completați clientul, ambalajul, cantitatea și **Motiv**, de exemplu „Sold inițial”."
+msgstr "Enter the customer, the package, the quantity and the **Reason**, for example \"Opening balance\"."
+
+msgid "Salvați și repetați pentru fiecare client și ambalaj."
+msgstr "Save. Do this again for each customer and package."
+
+msgid "![Corecție cu soldul inițial: client, ambalaj, cantitate și motiv încadrate](images/amb_07_corectie_sold.png)"
+msgstr "![Correction with the opening balance: customer, package, quantity and reason in frames](images/amb_07_corectie_sold.png)"
+
+msgid "Corecție cu soldul inițial: client, ambalaj, cantitate și motiv încadrate"
+msgstr "Correction with the opening balance: customer, package, quantity and reason in frames"
+
+msgid "Dacă aveți multe solduri, importați-le dintr-un fișier. Nu puneți în fișier coloana **Tip**."
+msgstr "If you have many balances, import them from a file. Do not put the column **Type** in the file."
+
+msgid "**Atenție:** o linie salvată nu se mai modifică și nu se șterge. Dacă ați greșit, adăugați o linie nouă, cu diferența."
+msgstr "**Warning:** you cannot change or delete a saved line. If you made an error, add a new line with the difference."
+
+msgid "6. Introduceți cărucioarele aflate la clienți"
+msgstr "6\\. Enter the carts that are at customers"
+
+msgid "Creați numerele de serie ale cărucioarelor care nu sunt în depozit."
+msgstr "Create the serial numbers of the carts that are not in the warehouse."
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Corecții cărucioare** și apăsați **Nou(ă)**."
+msgstr "Open **Inventory → Operations → Distribution Planning → Cart Corrections** and click **New**."
+
+msgid "Completați căruciorul, adresa la care se află și motivul."
+msgstr "Enter the cart, its address and the reason."
+
+msgid "![Corecțiile de cărucioare, cu numărul de serie, adresa și motivul](images/amb_09_corectii_carucioare.png)"
+msgstr "![Cart corrections, with the serial number, the address and the reason](images/amb_09_corectii_carucioare.png)"
+
+msgid "Corecțiile de cărucioare, cu numărul de serie, adresa și motivul"
+msgstr "Cart corrections, with the serial number, the address and the reason"
+
+msgid "Corecția spune doar unde este căruciorul. Stocul nu se modifică."
+msgstr "The correction shows only where the cart is. The stock does not change."
+
+msgid "7. Stabiliți dacă soldul expiră"
+msgstr "7\\. Set if the balance expires"
+
+msgid "Implicit, soldul nu expiră. Activați expirarea doar dacă firma a stabilit cu clienții un termen de returnare."
+msgstr "At the start, the balance does not expire. Activate the expiry only if your company has a return deadline that the customers accepted."
+
+msgid "Deschideți **Inventar → Configurare → Setări**, secțiunea **Operații**."
+msgstr "Open **Inventory → Configuration → Settings**, section **Operations**."
+
+msgid "Bifați **Soldul de ambalaje expiră** și completați numărul de luni întregi."
+msgstr "Select **Package Balance Expires** and enter the number of full months."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Setarea Soldul de ambalaje expiră, bifată, cu 3 luni întregi](images/amb_01_setare_expirare.png)"
+msgstr "![Setting Package Balance Expires, selected, with 3 full months](images/amb_01_setare_expirare.png)"
+
+msgid "Setarea Soldul de ambalaje expiră, bifată, cu 3 luni întregi"
+msgstr "Setting Package Balance Expires, selected, with 3 full months"
+
+msgid "Cu 3 luni, ambalajele livrate în ianuarie se pot returna până la sfârșitul lunii aprilie. Ce expiră iese din sold, dar Odoo nu facturează nimic."
+msgstr "With 3 months, the customer can return the packages of January until the end of April. The expired packages leave the balance, but Odoo creates no invoice."
+
+msgid "Regula de calcul este descrisă în articolul [Soldul de ambalaje și cărucioarele la clienți](soldul-de-ambalaje.md)."
+msgstr "The article [The package balance and the carts at customers](soldul-de-ambalaje.md) describes the calculation."
+
+msgid "Rezultat"
+msgstr "Result"
+
+msgid "Deschideți **Solduri de ambalaje** și **Cărucioare la clienți**, din același meniu. Comparați câțiva clienți cu evidența veche înainte de prima cursă."
+msgstr "Open **Package Balances** and **Carts at Customers**, in the same menu. Before the first distribution, compare some customers with the old records."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Bifa **Ambalaj returnabil** nu apare"
+msgstr "The option **Returnable Package** does not appear"
+
+msgid "Setați tipul produsului pe **Bunuri**."
+msgstr "Set the product type to **Goods**."
+
+msgid "„Nu există transferuri anterioare de adăugat.”"
+msgstr "\"There are no past transfers to add.\""
+
+msgid "Toate sunt deja în istoric sau au o corecție. Nu mai aveți nimic de făcut."
+msgstr "All the transfers are in the history or have a correction. You have nothing more to do."
+
+msgid "„Manual se pot adăuga doar corecții.”"
+msgstr "\"Only corrections can be added by hand.\""
+
+msgid "Scoateți coloana **Tip** din fișierul de import."
+msgstr "Delete the column **Type** from the import file."
+
+msgid "„Scrieți motivul corecției.”"
+msgstr "\"Write the reason of the correction.\""
+
+msgid "Completați **Motiv**."
+msgstr "Enter the **Reason**."
+
+msgid "„… nu este un ambalaj returnabil care se numără.”"
+msgstr "\"… is not a returnable package that is counted.\""
+
+msgid "Produsul nu are bifa sau este cărucior. Pentru cărucioare folosiți **Corecții cărucioare**."
+msgstr "The product does not have the option, or it is a cart. For carts, use **Cart Corrections**."
+
+msgid "„… nu este un cărucior.”"
+msgstr "\"… is not a cart.\""
+
+msgid "Alegeți un număr de serie al unui ambalaj returnabil."
+msgstr "Select a serial number of a returnable package."
+
+msgid "**Proces:** DS003"
+msgstr "**Process:** DS003"
+

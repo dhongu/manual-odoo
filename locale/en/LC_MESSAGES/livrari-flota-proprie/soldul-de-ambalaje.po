@@ -1,0 +1,289 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Soldul de ambalaje și cărucioarele la clienți"
+msgstr "The package balance and the carts at customers"
+
+msgid "Acest articol descrie cum vedeți ce ambalaje au clienții, cum găsiți cărucioarele ținute prea mult și cum corectați evidența."
+msgstr "This article describes how you see the packages that the customers have and how you find the carts that they keep too long. It also describes how you correct the records."
+
+msgid "Evidența se completează singură din livrările și retururile validate. Nu completați nimic separat."
+msgstr "Odoo keeps the records from the validated deliveries and returns. You do not enter anything separately."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Evidența este pornită. Vedeți [Ambalaje returnabile](ambalaje-returnabile.md)."
+msgstr "The records are started. See [Returnable packages](ambalaje-returnabile.md)."
+
+msgid "Aveți drept de utilizator în aplicația **Inventar**. Corecțiile cer drepturi de administrator de inventar."
+msgstr "You have user rights in the **Inventory** app. For corrections, you need the rights of an inventory administrator."
+
+msgid "1. Consultați soldurile"
+msgstr "1\\. See the balances"
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Solduri de ambalaje**."
+msgstr "Open **Inventory → Operations → Distribution Planning → Package Balances**."
+
+msgid "![Soldurile de ambalaje, cu Poate returna, Expiră la sfârșitul lunii și Istoric încadrate](images/amb_02_solduri.png)"
+msgstr "![Package balances, with May Return, Expires at Month End and History in frames](images/amb_02_solduri.png)"
+
+msgid "Soldurile de ambalaje, cu Poate returna, Expiră la sfârșitul lunii și Istoric încadrate"
+msgstr "Package balances, with May Return, Expires at Month End and History in frames"
+
+msgid "Coloană"
+msgstr "Column"
+
+msgid "Ce arată"
+msgstr "What it shows"
+
+msgid "**Poate returna**"
+msgstr "**May Return**"
+
+msgid "soldul de acum al clientului, pentru toate adresele lui"
+msgstr "the current balance of the customer, for all their addresses"
+
+msgid "**Expiră la sfârșitul lunii**"
+msgstr "**Expires at Month End**"
+
+msgid "cât iese din sold dacă nu se întoarce nimic până atunci"
+msgstr "the quantity that leaves the balance if nothing comes back until then"
+
+msgid "**Livrat**, **Returnat**, **Expirat**, **Corectat**"
+msgstr "**Delivered**, **Returned**, **Expired**, **Corrected**"
+
+msgid "din ce se compune soldul"
+msgstr "the parts of the balance"
+
+msgid "Soldul nu scade sub zero. Dacă un client returnează mai mult decât are, soldul devine zero."
+msgstr "The balance does not go below zero. If a customer returns more than they have, the balance becomes zero."
+
+msgid "2. Verificați din ce vine un sold"
+msgstr "2\\. See the origin of a balance"
+
+msgid "Apăsați **Istoric** pe rândul clientului."
+msgstr "Click **History** on the row of the customer."
+
+msgid "La un retur mai mare decât soldul, **Cantitate transferată** arată câte ambalaje s-au întors, iar **Cantitate** arată câte s-au scăzut."
+msgstr "For a return that is larger than the balance, **Moved** shows how many packages came back. **Quantity** shows how many Odoo subtracted."
+
+msgid "![Istoricul ambalajelor, cu livrări, retururi, o expirare și o corecție](images/amb_03_istoric.png)"
+msgstr "![History of the packages, with deliveries, returns, an expiry and a correction](images/amb_03_istoric.png)"
+
+msgid "Istoricul ambalajelor, cu livrări, retururi, o expirare și o corecție"
+msgstr "History of the packages, with deliveries, returns, an expiry and a correction"
+
+msgid "Ajungeți la sold și din fișa clientului, cu butonul **Ambalaje de returnat**."
+msgstr "You can also open the balance from the form of the customer, with the button **Packages to Return**."
+
+msgid "3. Înțelegeți expirarea"
+msgstr "3\\. Understand the expiry"
+
+msgid "Expirarea este oprită implicit. Dacă firma a activat-o, returul scade întâi ambalajele cele mai vechi. Exemplu cu 3 luni:"
+msgstr "At the start, the expiry is not active. If your company activated it, a return first decreases the oldest packages. Example with 3 months:"
+
+msgid "Data"
+msgstr "Date"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Cantitate"
+msgstr "Quantity"
+
+msgid "Sold"
+msgstr "Balance"
+
+msgid "ianuarie"
+msgstr "January"
+
+msgid "livrare"
+msgstr "delivery"
+
+msgid "+100"
+msgstr "+100"
+
+msgid "100"
+msgstr "100"
+
+msgid "martie"
+msgstr "March"
+
+msgid "+40"
+msgstr "+40"
+
+msgid "140"
+msgstr "140"
+
+msgid "retur"
+msgstr "return"
+
+msgid "−70"
+msgstr "−70"
+
+msgid "70"
+msgstr "70"
+
+msgid "sfârșit de aprilie"
+msgstr "end of April"
+
+msgid "expiră restul din ianuarie"
+msgstr "the remaining packages of January expire"
+
+msgid "−30"
+msgstr "−30"
+
+msgid "40"
+msgstr "40"
+
+msgid "Odoo nu facturează ambalajele expirate. Dacă firma le facturează, creați factura separat."
+msgstr "Odoo does not invoice the expired packages. If your company invoices them, create the invoice separately."
+
+msgid "4. Găsiți cărucioarele"
+msgstr "4\\. Find the carts"
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Cărucioare la clienți**."
+msgstr "Open **Inventory → Operations → Distribution Planning → Carts at Customers**."
+
+msgid "Pentru cărucioarele ținute prea mult, aplicați filtrul **Mai mult de 30 de zile**."
+msgstr "For the carts that customers keep too long, apply the filter **More than 30 Days**."
+
+msgid "![Cărucioarele aflate la clienți, cu numărul de zile și coloana În verificare încadrate](images/amb_04_carucioare_la_clienti.png)"
+msgstr "![Carts at customers, with the number of days and the column Waiting for Check in frames](images/amb_04_carucioare_la_clienti.png)"
+
+msgid "Cărucioarele aflate la clienți, cu numărul de zile și coloana În verificare încadrate"
+msgstr "Carts at customers, with the number of days and the column Waiting for Check in frames"
+
+msgid "Lista arată adresa, livrarea și numărul de zile. Un rând portocaliu este un cărucior luat de șofer, pe care depozitul nu l-a verificat încă. Filtrele **În verificare** și **Necolectate** separă cele două situații."
+msgstr "The list shows the address, the delivery and the number of days. An orange row is a cart that the driver took and the warehouse did not check yet. The filters **Waiting for Check** and **Not Collected** separate the two situations."
+
+msgid "Pe fișa clientului, butonul **Cărucioare** arată doar cărucioarele lui."
+msgstr "On the form of the customer, the button **Carts** shows only their carts."
+
+msgid "Dacă știți numărul căruciorului, deschideți direct numărul de serie. Mesajul de sus arată dacă este în verificare."
+msgstr "If you know the number of the cart, open the serial number directly. The message at the top shows if the cart waits for the check."
+
+msgid "![Căruciorul luat de șofer, cu mesajul că depozitul nu l-a verificat](images/amb_05_carucior_in_verificare.png)"
+msgstr "![Cart that the driver took, with the message that the warehouse did not check it](images/amb_05_carucior_in_verificare.png)"
+
+msgid "Căruciorul luat de șofer, cu mesajul că depozitul nu l-a verificat"
+msgstr "Cart that the driver took, with the message that the warehouse did not check it"
+
+msgid "5. Corectați un sold"
+msgstr "5\\. Correct a balance"
+
+msgid "Corectați soldul doar după ce ați stabilit cantitatea cu clientul."
+msgstr "Correct the balance only after you agree on the quantity with the customer."
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Istoric ambalaje** și apăsați **Nou(ă)**."
+msgstr "Open **Inventory → Operations → Distribution Planning → Package History** and click **New**."
+
+msgid "Selectați clientul și ambalajul."
+msgstr "Select the customer and the package."
+
+msgid "Scrieți cantitatea: cu plus, clientul poate returna mai mult; cu minus, mai puțin."
+msgstr "Enter the quantity. With plus, the customer can return more. With minus, the customer can return less."
+
+msgid "Completați **Motiv** și salvați."
+msgstr "Enter the **Reason** and save."
+
+msgid "O corecție salvată nu se modifică și nu se șterge. Pentru a o îndrepta, adăugați încă una."
+msgstr "You cannot change or delete a saved correction. To correct it, add another one."
+
+msgid "6. Corectați locul unui cărucior"
+msgstr "6\\. Correct the place of a cart"
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Corecții cărucioare** și apăsați **Nou(ă)**."
+msgstr "Open **Inventory → Operations → Distribution Planning → Cart Corrections** and click **New**."
+
+msgid "Selectați căruciorul și completați motivul."
+msgstr "Select the cart and enter the reason."
+
+msgid "Selectați adresa la care se află. Fără adresă, căruciorul nu mai este la niciun client."
+msgstr "Select the address where the cart is. Without an address, the cart is not at a customer."
+
+msgid "**Atenție:** corecția nu schimbă stocul. Dacă un cărucior pierdut apare din nou în depozit, adăugați-l în stoc printr-un retur."
+msgstr "**Warning:** the correction does not change the stock. If a lost cart appears again in the warehouse, add it to the stock with a return."
+
+msgid "7. Verificați ambalajele care pleacă într-o zi"
+msgstr "7\\. See the packages that leave on a day"
+
+msgid "Acest tabel ajută depozitul să pregătească lăzile și tăvile."
+msgstr "This table helps the warehouse to prepare the crates and the trays."
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Ambalaje returnabile**."
+msgstr "Open **Inventory → Operations → Distribution Planning → Returnable Packages**."
+
+msgid "Pentru o singură zi, filtrați după **Data planificării**."
+msgstr "For one day only, filter by **Planning Date**."
+
+msgid "![Ambalajele returnabile care pleacă, pe zonă și client](images/base_20_ambalaje_pe_client.png)"
+msgstr "![Returnable packages that leave, for each area and customer](images/base_20_ambalaje_pe_client.png)"
+
+msgid "Ambalajele returnabile care pleacă, pe zonă și client"
+msgstr "Returnable packages that leave, for each area and customer"
+
+msgid "Tabelul include și livrările nealocate. Înainte de validare arată cantitatea planificată, iar după validare cantitatea plecată."
+msgstr "The table also includes the unassigned deliveries. Before the validation, it shows the planned quantity. After the validation, it shows the quantity that left."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație sau mesaj"
+msgstr "Situation or message"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„… are doar … x …, deci corecția este prea mare.”"
+msgstr "\"… has only … x …, so the correction is too large.\""
+
+msgid "Micșorați cantitatea. Soldul nu poate fi negativ."
+msgstr "Decrease the quantity. The balance cannot be negative."
+
+msgid "„Cantitatea unei corecții nu poate fi zero.”"
+msgstr "\"The quantity of a correction can not be zero.\""
+
+msgid "Scrieți cantitatea, cu plus sau cu minus."
+msgstr "Enter the quantity, with plus or with minus."
+
+msgid "„Căruciorul … a fost mișcat după această dată, deci corecția nu are efect.”"
+msgstr "\"The cart … was moved after this date, so the correction has no effect.\""
+
+msgid "Alegeți o dată mai târzie decât ultima lui mișcare."
+msgstr "Select a date after its last move."
+
+msgid "Un ambalaj livrat nu apare în sold"
+msgstr "A delivered package does not appear in the balance"
+
+msgid "Verificați dacă era pe livrare și dacă produsul are bifa **Ambalaj returnabil**."
+msgstr "Make sure that it was on the delivery, and that the product has the option **Returnable Package**."
+
+msgid "Clientul spune că a predat un cărucior"
+msgstr "The customer says that they returned a cart"
+
+msgid "Verificați filtrul **În verificare** și verificarea cursei din ziua respectivă."
+msgstr "Examine the filter **Waiting for Check** and the return check of that day."
+
+msgid "Aceeași adresă este folosită de doi clienți"
+msgstr "Two customers use the same address"
+
+msgid "Soldul aparține firmei de pe comanda de vânzare."
+msgstr "The balance belongs to the company on the sales order."
+
+msgid "**Proces:** DS009"
+msgstr "**Process:** DS009"
+

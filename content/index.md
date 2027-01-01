@@ -15,6 +15,7 @@ crm
 vanzari
 achizitii
 inventar
+livrari-flota-proprie
 productie
 contabilitate
 resurse-umane

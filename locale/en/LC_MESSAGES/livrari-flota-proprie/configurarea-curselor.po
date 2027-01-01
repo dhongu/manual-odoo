@@ -1,0 +1,259 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurarea curselor: zone, vehicule și rută"
+msgstr "Set up the distributions: areas, vehicles and route"
+
+msgid "Acest articol descrie setările necesare înainte de prima cursă. O faceți o singură dată, apoi completați doar adresele și vehiculele noi."
+msgstr "This article describes the settings that you need before the first distribution. You do this only once. Then you complete only the new addresses and vehicles."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drepturi de administrator în aplicația **Inventar**. Pentru setări aveți nevoie și de drepturi de administrator Odoo."
+msgstr "You have administrator rights in the **Inventory** app. For the settings, you also need the rights of an Odoo administrator."
+
+msgid "Aveți drept de modificare a vehiculelor în aplicația **Flotă**."
+msgstr "You can change vehicles in the **Fleet** app."
+
+msgid "Vehiculele există în aplicația **Flotă** și au șoferul completat."
+msgstr "The vehicles exist in the **Fleet** app and have a driver."
+
+msgid "1. Activați loturile de livrări"
+msgstr "1\\. Activate the delivery batches"
+
+msgid "Un lot grupează mai multe livrări pentru același client și aceeași adresă. Dacă pregătiți fiecare livrare separat, treceți la pasul 2."
+msgstr "A batch groups several deliveries for the same customer and the same address. If you prepare each delivery separately, continue with step 2."
+
+msgid "Deschideți **Inventar → Configurare → Setări**, secțiunea **Operații**."
+msgstr "Open **Inventory → Configuration → Settings**, section **Operations**."
+
+msgid "Bifați **Transferuri batch, val și cluster**, apoi apăsați **Salvează**."
+msgstr "Select **Batch, Wave & Cluster Transfers**, then click **Save**."
+
+msgid "2. Creați zonele de distribuție"
+msgstr "2\\. Create the distribution areas"
+
+msgid "Fiecare zonă primește cursa ei."
+msgstr "Each area gets its own distribution."
+
+msgid "Deschideți **Inventar → Configurare → Gestiunea depozitului → Zone de distribuție**."
+msgstr "Open **Inventory → Configuration → Warehouse Management → Distribution Areas**."
+
+msgid "Apăsați **Nou(ă)** și completați **Nume** și **Cod**."
+msgstr "Click **New** and enter the **Name** and the **Code**."
+
+msgid "În **Minim livrări**, completați de la câte livrări se deschide automat o cursă pentru zonă."
+msgstr "In **Minimum Deliveries**, enter the number of deliveries from which Odoo opens a distribution for the area."
+
+msgid "Un lot se numără ca o singură livrare. Codul apare lângă numărul cursei."
+msgstr "A batch counts as one delivery. The code appears next to the number of the distribution."
+
+msgid "![Lista zonelor de distribuție, cu coloana Minim livrări încadrată](images/base_01_zone_distributie.png)"
+msgstr "![List of the distribution areas, with the column Minimum Deliveries in a frame](images/base_01_zone_distributie.png)"
+
+msgid "Lista zonelor de distribuție, cu coloana Minim livrări încadrată"
+msgstr "List of the distribution areas, with the column Minimum Deliveries in a frame"
+
+msgid "3. Activați cursele pe operația de livrare"
+msgstr "3\\. Activate the distributions on the delivery operation"
+
+msgid "Deschideți **Inventar → Configurare → Gestiunea depozitului → Tipuri operații**."
+msgstr "Open **Inventory → Configuration → Warehouse Management → Operations Types**."
+
+msgid "Selectați operația folosită pentru livrările cu mașinile proprii."
+msgstr "Select the operation that you use for the deliveries with your own vehicles."
+
+msgid "Bifați **Folosește curse**."
+msgstr "Select **Use Distributions**."
+
+msgid "![Tipul de operație Comenzi de livrare, cu opțiunea Folosește curse bifată](images/base_02_tip_operatie_curse.png)"
+msgstr "![Operation type Delivery Orders, with the option Use Distributions selected](images/base_02_tip_operatie_curse.png)"
+
+msgid "Tipul de operație Comenzi de livrare, cu opțiunea Folosește curse bifată"
+msgstr "Operation type Delivery Orders, with the option Use Distributions selected"
+
+msgid "**Sfat:** dacă trimiteți marfă și prin curier, folosiți pentru curier un tip de operație separat, fără această bifă."
+msgstr "**Tip:** if you also send goods with a carrier, use a separate operation type for the carrier, without this option."
+
+msgid "4. Completați adresele de livrare"
+msgstr "4\\. Complete the delivery addresses"
+
+msgid "Deschideți adresa de livrare în aplicația **Contacte**, apoi pagina **Vânzări & Achiziții**."
+msgstr "Open the delivery address in the **Contacts** app, then the tab **Sales & Purchase**."
+
+msgid "În grupul **Cursă**, selectați **Zonă de distribuție**."
+msgstr "In the group **Distribution**, select the **Distribution Area**."
+
+msgid "Dacă marfa se poate lăsa noaptea, bifați **Descărcare noaptea**."
+msgstr "If the goods can be left during the night, select **Night Unloading**."
+
+msgid "![Adresa unui client, cu Zonă de distribuție și Descărcare noaptea încadrate](images/base_03_zona_pe_adresa.png)"
+msgstr "![Address of a customer, with Distribution Area and Night Unloading in frames](images/base_03_zona_pe_adresa.png)"
+
+msgid "Adresa unui client, cu Zonă de distribuție și Descărcare noaptea încadrate"
+msgstr "Address of a customer, with Distribution Area and Night Unloading in frames"
+
+msgid "Dacă destinatarul primește marfa doar într-un interval, completați **Livrare de la** și **Livrare până la**, în grupul **Interval de livrare**."
+msgstr "If the recipient receives goods only in an interval, enter **Delivery from** and **Delivery until**, in the group **Delivery window**."
+
+msgid "![Grupul Interval de livrare, cu Livrare de la 8h și Livrare până la 10h](images/ruta_01_interval_livrare.png)"
+msgstr "![Group Delivery window, with Delivery from 8h and Delivery until 10h](images/ruta_01_interval_livrare.png)"
+
+msgid "Grupul Interval de livrare, cu Livrare de la 8h și Livrare până la 10h"
+msgstr "Group Delivery window, with Delivery from 8h and Delivery until 10h"
+
+msgid "Fără interval, Odoo consideră că adresa primește marfa la orice oră. Intervalul nu se aplică la adresele cu **Descărcare noaptea**."
+msgstr "Without an interval, the address can receive goods at any hour. The interval does not apply to addresses with **Night Unloading**."
+
+msgid "5. Verificați coordonatele adreselor"
+msgstr "5\\. Check the coordinates of the addresses"
+
+msgid "Ruta se calculează din coordonate. Depozitul trebuie să aibă coordonate; fără ele, ruta nu se poate calcula."
+msgstr "Odoo calculates the route from coordinates. The warehouse must have coordinates. Without them, Odoo cannot calculate the route."
+
+msgid "Deschideți contactul adresei depozitului, apoi pagina **Atribuire partener**."
+msgstr "Open the contact of the warehouse address, then the tab **Partner Assignment**."
+
+msgid "Dacă latitudinea și longitudinea sunt zero, apăsați **Calculați coordonatele pe baza adresei**."
+msgstr "If the latitude and the longitude are zero, click **Compute based on address**."
+
+msgid "Repetați pasul pentru adresele de livrare pe care Odoo nu le găsește singur."
+msgstr "Do this step again for the delivery addresses that Odoo does not find."
+
+msgid "La calculul rutei, Odoo caută automat coordonatele lipsă ale adreselor de livrare."
+msgstr "When you calculate the route, Odoo looks for the missing coordinates of the delivery addresses."
+
+msgid "6. Completați vehiculele"
+msgstr "6\\. Complete the vehicles"
+
+msgid "În aplicația **Flotă**, deschideți vehiculul și verificați **Șofer**."
+msgstr "In the **Fleet** app, open the vehicle and make sure that the **Driver** is correct."
+
+msgid "În pagina **Model**, completați **Capacitate în cărucioare**, dacă livrați pe cărucioare."
+msgstr "If you deliver on carts, enter the **Cart Capacity** in the tab **Model**."
+
+msgid "În pagina **Planificarea rutelor**, completați **Ora de plecare** și **Ora de întoarcere**."
+msgstr "In the tab **Route planning**, enter the **Start hour** and the **End hour**."
+
+msgid "![Vehiculul, pagina Planificarea rutelor, cu ora de plecare și ora de întoarcere încadrate](images/ruta_07_vehicul_program.png)"
+msgstr "![Vehicle, tab Route planning, with the start hour and the end hour in frames](images/ruta_07_vehicul_program.png)"
+
+msgid "Vehiculul, pagina Planificarea rutelor, cu ora de plecare și ora de întoarcere încadrate"
+msgstr "Vehicle, tab Route planning, with the start hour and the end hour in frames"
+
+msgid "Cursa propune șoferul și ora de plecare de pe vehicul. Dimensiunile spațiului de încărcare sunt descrise în articolul [Planul de încărcare al cursei](plan-de-incarcare.md)."
+msgstr "The distribution gets the driver and the departure time from the vehicle. The article [The loading plan of the distribution](plan-de-incarcare.md) describes the dimensions of the loading space."
+
+msgid "7. Completați setările rutei"
+msgstr "7\\. Complete the settings of the route"
+
+msgid "Deschideți **Inventar → Configurare → Setări**, secțiunea **Planificarea rutelor**."
+msgstr "Open **Inventory → Configuration → Settings**, section **Route planning**."
+
+msgid "La **Distanțe pe drum (OSRM)**, completați **Server OSRM** cu adresa serverului de hărți al firmei."
+msgstr "At **Road distances (OSRM)**, enter the address of the map server of your company in **OSRM server**."
+
+msgid "Completați **Timp de descărcare pe oprire (min)** și, dacă este cazul, **Timp de descărcare la 100 kg (min)**."
+msgstr "Enter the **Unloading time per stop (min)** and, if necessary, the **Unloading time per 100 kg (min)**."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Setările rutei, cu serverul de hărți și timpul de descărcare încadrate](images/ruta_06_setari_rute.png)"
+msgstr "![Settings of the route, with the map server and the unloading time in frames](images/ruta_06_setari_rute.png)"
+
+msgid "Setările rutei, cu serverul de hărți și timpul de descărcare încadrate"
+msgstr "Settings of the route, with the map server and the unloading time in frames"
+
+msgid "Fără server de hărți, Odoo estimează distanțele din linii drepte și afișează o avertizare."
+msgstr "Without a map server, Odoo estimates the distances from straight lines and shows a warning."
+
+msgid "**Ocol pe minut de întârziere (km)** arată câți kilometri în plus acceptați ca să ajungeți cu un minut mai devreme la o adresă cu interval. O valoare mai mare respectă mai bine intervalele, dar lungește ruta."
+msgstr "**Detour per minute late (km)** shows how many more kilometers you accept to arrive one minute earlier at an address with an interval. A larger value respects the intervals better, but makes the route longer."
+
+msgid "8. Stabiliți până când se mută o livrare validată"
+msgstr "8\\. Set the limit to move a validated delivery"
+
+msgid "Acest pas este opțional. Limita protejează marfa pregătită deja pentru un anumit camion."
+msgstr "This step is optional. The limit protects the goods that are already prepared for a truck."
+
+msgid "În **Inventar → Configurare → Setări**, găsiți **Mutarea livrărilor validate**."
+msgstr "In **Inventory → Configuration → Settings**, find **Move Validated Deliveries**."
+
+msgid "La **Ultima zi**, selectați **Ziua dinaintea plecării** sau **Ziua plecării**."
+msgstr "At **Last day**, select **The day before the departure** or **The departure day**."
+
+msgid "Completați **Oră**, apoi apăsați **Salvează**."
+msgstr "Enter the **Hour**, then click **Save**."
+
+msgid "![Setarea Mutarea livrărilor validate, cu Ziua dinaintea plecării și ora 18:00](images/base_18_ultima_ora_mutare.png)"
+msgstr "![Setting Move Validated Deliveries, with The day before the departure and 18:00](images/base_18_ultima_ora_mutare.png)"
+
+msgid "Setarea Mutarea livrărilor validate, cu Ziua dinaintea plecării și ora 18:00"
+msgstr "Setting Move Validated Deliveries, with The day before the departure and 18:00"
+
+msgid "După acest moment, doar un administrator de inventar mai poate scoate din cursă o livrare validată. Livrările nevalidate se mută în continuare. Fără o zi aleasă, mutarea este permisă până la plecare."
+msgstr "After this time, only an inventory administrator can take a validated delivery out of a distribution. You can still move the deliveries that are not validated. If you select no day, you can move the deliveries until the departure."
+
+msgid "Cum se deschid cursele automat"
+msgstr "How Odoo opens the distributions"
+
+msgid "Odoo verifică din oră în oră livrările din următoarea zi lucrătoare. Pentru fiecare zonă și depozit, deschide o cursă și adaugă livrările în ea."
+msgstr "Each hour, Odoo examines the deliveries of the next working day. For each area and warehouse, it opens a distribution and adds the deliveries to it."
+
+msgid "Următoarea zi lucrătoare se ia din programul de lucru al companiei și din sărbătorile legale. Fără program de lucru, Odoo folosește ziua următoare din calendar."
+msgstr "Odoo finds the next working day from the working schedule of the company and the public holidays. Without a working schedule, Odoo uses the next calendar day."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Codul zonei trebuie să fie unic în companie.”"
+msgstr "\"The code of the area must be unique in the company.\""
+
+msgid "Alegeți alt cod. Codul poate fi folosit și de o zonă arhivată."
+msgstr "Use another code. An archived area can also have the code."
+
+msgid "„Ultima oră pentru mutarea livrărilor validate trebuie să fie între 00:00 și 23:59.”"
+msgstr "\"The last hour to move validated deliveries must be between 00:00 and 23:59.\""
+
+msgid "Corectați **Oră**."
+msgstr "Correct the **Hour**."
+
+msgid "Zona nu primește cursă"
+msgstr "The area gets no distribution"
+
+msgid "Verificați **Minim livrări**. Sub acest număr, livrările rămân nealocate."
+msgstr "Examine **Minimum Deliveries**. Below this number, the deliveries stay unassigned."
+
+msgid "Livrările nu apar în planificator"
+msgstr "The deliveries are not on the planning board"
+
+msgid "Verificați **Folosește curse** pe tipul de operație."
+msgstr "Make sure that **Use Distributions** is selected on the operation type."
+
+msgid "Urmează [configurarea portalului șoferului](configurarea-portalului-soferului.md)."
+msgstr "Continue with [the setup of the driver portal](configurarea-portalului-soferului.md)."
+
+msgid "**Proces:** DS002"
+msgstr "**Process:** DS002"
+

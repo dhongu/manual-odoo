@@ -1,0 +1,217 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Ruta și harta cursei"
+msgstr "The route and the map of the distribution"
+
+msgid "Acest articol descrie cum obțineți ordinea opririlor cu cei mai puțini kilometri, orele de sosire și traseul pe hartă. Ruta pleacă din depozit și se întoarce acolo."
+msgstr "This article describes how you get the shortest order of the stops, the arrival times and the route on the map. The route starts at the warehouse and ends there."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Cursa are livrări, vehicul și starea **În planificare** sau **Pregătită**. Vedeți [Planificarea curselor zilei](planificarea-curselor.md)."
+msgstr "The distribution has deliveries, a vehicle and the status **Planning** or **Ready**. See [Plan the distributions of the day](planificarea-curselor.md)."
+
+msgid "Adresa depozitului are coordonate."
+msgstr "The address of the warehouse has coordinates."
+
+msgid "Adresele cu program de recepție au intervalul de livrare completat."
+msgstr "The addresses that receive goods only in an interval have the delivery window."
+
+msgid "1. Calculați ruta"
+msgstr "1\\. Calculate the route"
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Curse**, apoi cursa."
+msgstr "Open **Inventory → Operations → Distribution Planning → Distributions**, then the distribution."
+
+msgid "Verificați **Ora plecării**. Odoo o propune de pe vehicul, dar o puteți schimba."
+msgstr "Examine the **Departure Time**. Odoo gets it from the vehicle, but you can change it."
+
+msgid "În pagina **Opriri**, apăsați **Calculează ruta**."
+msgstr "In the tab **Stops**, click **Calculate Route**."
+
+msgid "![Opririle ordonate, cu butoanele Calculează ruta și Actualizează orele și coloana Sosire încadrate](images/ruta_02_ruta_calculata.png)"
+msgstr "![Stops in order, with the buttons Calculate Route and Update Times and the column Arrival in frames](images/ruta_02_ruta_calculata.png)"
+
+msgid "Opririle ordonate, cu butoanele Calculează ruta și Actualizează orele și coloana Sosire încadrate"
+msgstr "Stops in order, with the buttons Calculate Route and Update Times and the column Arrival in frames"
+
+msgid "Odoo ordonează opririle și completează coloana **Sosire**. Lângă butoane apar distanța, durata și ora întoarcerii la depozit."
+msgstr "Odoo puts the stops in order and completes the column **Arrival**. Next to the buttons, you see the distance, the duration and the time of return to the warehouse."
+
+msgid "Orele sunt în fusul orar al companiei. Semnul **(+1)** arată o sosire în ziua de după plecare."
+msgstr "The times are in the time zone of the company. The sign **(+1)** shows an arrival on the day after the departure."
+
+msgid "**Atenție:** dacă ați marcat deja cursa pregătită, Odoo cere confirmarea. O ordine nouă schimbă și ordinea încărcării, deci anunțați depozitul."
+msgstr "**Warning:** if the distribution is already ready, Odoo asks for a confirmation. A new order of the stops also changes the order of loading, so inform the warehouse."
+
+msgid "2. Verificați harta"
+msgstr "2\\. Check the map"
+
+msgid "Deschideți pagina **Hartă**."
+msgstr "Open the tab **Map**."
+
+msgid "Verificați că fiecare oprire este în localitatea corectă. Pătratul este depozitul."
+msgstr "Make sure that each stop is in the correct town. The square is the warehouse."
+
+msgid "Pentru a vedea traseul pe telefon sau pe alt ecran, apăsați **Deschide în Google Maps**."
+msgstr "To see the route on a phone or on another screen, click **Open in Google Maps**."
+
+msgid "![Harta cursei, cu opririle numerotate și butonul Deschide în Google Maps încadrat](images/ruta_03_harta.png)"
+msgstr "![Map of the distribution, with the numbered stops and the button Open in Google Maps in a frame](images/ruta_03_harta.png)"
+
+msgid "Harta cursei, cu opririle numerotate și butonul Deschide în Google Maps încadrat"
+msgstr "Map of the distribution, with the numbered stops and the button Open in Google Maps in a frame"
+
+msgid "Odoo trimite către Google doar coordonatele, fără numele clienților. La peste 9 opriri apar mai multe linkuri, câte unul pentru fiecare parte a traseului."
+msgstr "Odoo sends only the coordinates to Google, without the names of the customers. With more than 9 stops, you see several links, one for each part of the route."
+
+msgid "3. Schimbați ordinea, dacă este nevoie"
+msgstr "3\\. Change the order, if necessary"
+
+msgid "Trageți oprirea pe noua poziție și salvați."
+msgstr "Drag the stop to the new position and save."
+
+msgid "Apăsați **Actualizează orele**."
+msgstr "Click **Update Times**."
+
+msgid "Cele două butoane au efecte diferite:"
+msgstr "The two buttons have different effects:"
+
+msgid "**Actualizează orele** păstrează ordinea dumneavoastră și recalculează doar orele și distanța;"
+msgstr "**Update Times** keeps your order and calculates again only the times and the distance;"
+
+msgid "**Calculează ruta** ordonează din nou toate opririle."
+msgstr "**Calculate Route** puts all the stops in order again."
+
+msgid "![Ordinea schimbată manual, cu mesajul care cere actualizarea orelor](images/ruta_04_ordine_schimbata.png)"
+msgstr "![Order changed manually, with the message that asks for an update of the times](images/ruta_04_ordine_schimbata.png)"
+
+msgid "Ordinea schimbată manual, cu mesajul care cere actualizarea orelor"
+msgstr "Order changed manually, with the message that asks for an update of the times"
+
+msgid "Mesajul albastru apare după orice schimbare care face orele inexacte: altă ordine, o livrare adăugată sau scoasă, altă oră de plecare, altă adresă sau alt interval. Odoo nu schimbă singur ordinea."
+msgstr "The blue message appears after each change that makes the times incorrect. Examples are another order, an added or removed delivery, another departure time, another address or another interval. Odoo does not change the order by itself."
+
+msgid "4. Rezolvați întârzierile"
+msgstr "4\\. Correct the delays"
+
+msgid "O oprire la care camionul ajunge prea târziu rămâne pe rută. Coloana **Întârziere (min)** arată minutele, iar mesajul galben numește adresele."
+msgstr "A stop where the truck arrives too late stays on the route. The column **Late (min)** shows the minutes, and the yellow message gives the addresses."
+
+msgid "![Cursa cu două opriri întârziate, cu mesajul galben și coloana Întârziere încadrate](images/ruta_05_oprire_intarziata.png)"
+msgstr "![Distribution with two late stops, with the yellow message and the column Late in frames](images/ruta_05_oprire_intarziata.png)"
+
+msgid "Cursa cu două opriri întârziate, cu mesajul galben și coloana Întârziere încadrate"
+msgstr "Distribution with two late stops, with the yellow message and the column Late in frames"
+
+msgid "Alegeți o soluție:"
+msgstr "Select a solution:"
+
+msgid "setați **Ora plecării** mai devreme;"
+msgstr "set an earlier **Departure Time**;"
+
+msgid "mutați oprirea mai sus în listă;"
+msgstr "move the stop up in the list;"
+
+msgid "bifați **Ignoră intervalul** pe oprire, dacă v-ați înțeles cu clientul."
+msgstr "select **Ignore Window** on the stop, if the customer agrees."
+
+msgid "Apăsați **Actualizează orele** sau **Calculează ruta**."
+msgstr "Click **Update Times** or **Calculate Route**."
+
+msgid "Bifa **Ignoră intervalul** este valabilă doar pentru această cursă."
+msgstr "The option **Ignore Window** is valid only for this distribution."
+
+msgid "Rezultat"
+msgstr "Result"
+
+msgid "Toate opririle au o oră de sosire, iar mesajul albastru a dispărut. Ordinea opririlor este folosită și de [planul de încărcare](plan-de-incarcare.md), și de telefonul șoferului."
+msgstr "All the stops have an arrival time, and the blue message does not appear. [The loading plan](plan-de-incarcare.md) and the phone of the driver also use the order of the stops."
+
+msgid "În lista **Curse** puteți afișa coloanele **Distanță (km)** și **Întoarcere la depozit**, din meniul de coloane aflat în dreapta listei."
+msgstr "In the list **Distributions**, you can show the columns **Distance (km)** and **Back at the Warehouse**. Use the column menu at the right of the list."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație sau mesaj"
+msgstr "Situation or message"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Adresa depozitului … nu are coordonate”"
+msgstr "\"The address of the warehouse … has no coordinates\""
+
+msgid "Completați coordonatele pe contactul depozitului, în pagina **Atribuire partener**."
+msgstr "Enter the coordinates on the contact of the warehouse, in the tab **Partner Assignment**."
+
+msgid "„Fără coordonate, în afara rutei: …”"
+msgstr "\"No coordinates, not on the route: …\""
+
+msgid "Completați adresa sau coordonatele, apoi calculați din nou. Până atunci, adresele stau la finalul listei."
+msgstr "Complete the address or the coordinates, then calculate again. Until then, the addresses are at the end of the list."
+
+msgid "„Nicio adresă din … nu are coordonate.”"
+msgstr "\"No address of … has coordinates.\""
+
+msgid "Completați strada și localitatea pe adresele de livrare."
+msgstr "Enter the street and the town on the delivery addresses."
+
+msgid "„Niciun server de hărți nu a răspuns…”"
+msgstr "\"No road map server answered…\""
+
+msgid "Distanțele sunt estimate din linii drepte. Anunțați administratorul Odoo."
+msgstr "The distances are estimates from straight lines. Inform the Odoo administrator."
+
+msgid "„Încărcătura are … kg, peste cele … kg ale vehiculului.”"
+msgstr "\"The load is … kg, over the … kg of the vehicle.\""
+
+msgid "Alegeți alt vehicul sau mutați livrări."
+msgstr "Select another vehicle or move deliveries."
+
+msgid "„Camionul se întoarce la …, după ora de întoarcere a vehiculului.”"
+msgstr "\"The truck comes back at …, after the end hour of the vehicle.\""
+
+msgid "Plecați mai devreme sau mutați livrări în altă cursă."
+msgstr "Leave earlier or move deliveries to another distribution."
+
+msgid "„Lotul este în …. Calculați ruta pe cursă.”"
+msgstr "\"The batch is on …. Calculate the route on the distribution.\""
+
+msgid "Deschideți cursa și calculați ruta acolo."
+msgstr "Open the distribution and calculate the route there."
+
+msgid "„Cursa a plecat, deci ruta nu se mai poate recalcula.”"
+msgstr "\"The trip has started, so the route can not be calculated again.\""
+
+msgid "Ruta rămâne cea de la plecare."
+msgstr "The route stays as it was at the departure."
+
+msgid "Camionul pleacă seara"
+msgstr "The truck leaves in the evening"
+
+msgid "Odoo folosește intervalele din dimineața următoare, dacă încep în cel mult 12 ore de la plecare."
+msgstr "Odoo uses the intervals of the next morning, if they start within 12 hours from the departure."
+
+msgid "Avertizările nu opresc plecarea cursei. Odoo nu verifică timpii de condus și de odihnă și nici restricțiile de tonaj de pe traseu."
+msgstr "The warnings do not stop the departure. Odoo does not check the driving and rest times or the weight limits on the road."
+
+msgid "**Proces:** DS004"
+msgstr "**Process:** DS004"
+

@@ -1,0 +1,172 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Încărcarea și plecarea cursei"
+msgstr "Loading and departure of the distribution"
+
+msgid "Acest articol descrie lucrul depozitului în ziua plecării: pregătirea ambalajelor, validarea livrărilor, încărcarea camionului și pornirea cursei."
+msgstr "This article describes the work of the warehouse on the departure day. You prepare the packages, validate the deliveries, load the truck and start the distribution."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Cursa este în starea **Pregătită** și are vehicul. Vedeți [Planificarea curselor zilei](planificarea-curselor.md)."
+msgstr "The distribution has the status **Ready** and a vehicle. See [Plan the distributions of the day](planificarea-curselor.md)."
+
+msgid "Aveți [fișa de încărcare](plan-de-incarcare.md) tipărită, dacă livrați pe cărucioare sau paleți."
+msgstr "If you deliver on carts or pallets, you have the printed [loading page](plan-de-incarcare.md)."
+
+msgid "Aveți drept de utilizator în aplicația **Inventar**."
+msgstr "You have user rights in the **Inventory** app."
+
+msgid "1. Adăugați ambalajele pe livrare"
+msgstr "1\\. Add the packages to the delivery"
+
+msgid "Ambalajele care nu sunt pe livrare nu apar în soldul clientului. Adăugați-le înainte de validare."
+msgstr "Packages that are not on the delivery do not appear in the balance of the customer. Add them before the validation."
+
+msgid "Deschideți livrarea din pagina **Livrări** a cursei."
+msgstr "Open the delivery from the tab **Deliveries** of the distribution."
+
+msgid "În pagina **Operații**, adăugați câte o linie pentru fiecare fel de ladă sau tavă."
+msgstr "In the tab **Operations**, add one line for each type of crate or tray."
+
+msgid "Adăugați cărucioarele și completați numărul de serie al fiecăruia."
+msgstr "Add the carts and enter the serial number of each cart."
+
+msgid "![Livrarea cu marfă, lăzi, tăvi și un cărucior, cu butonul Validează încadrat](images/amb_06_ambalaje_pe_livrare.png)"
+msgstr "![Delivery with goods, crates, trays and one cart, with the button Validate in a frame](images/amb_06_ambalaje_pe_livrare.png)"
+
+msgid "Livrarea cu marfă, lăzi, tăvi și un cărucior, cu butonul Validează încadrat"
+msgstr "Delivery with goods, crates, trays and one cart, with the button Validate in a frame"
+
+msgid "2. Validați livrarea"
+msgstr "2\\. Validate the delivery"
+
+msgid "Verificați cantitățile și apăsați **Validează**. Un lot se validează la fel, de pe lot."
+msgstr "Make sure that the quantities are correct and click **Validate**. For a batch, do the same on the batch."
+
+msgid "Marfa iese din stoc. **Starea distribuției** devine **Așteaptă încărcarea**, iar ambalajele apar la client."
+msgstr "The goods leave the stock. The **Distribution Status** becomes **Waiting for Loading**, and the packages appear at the customer."
+
+msgid "Dacă livrați doar o parte, restanța nu intră în cursă. O găsiți în **Livrări nealocate**, cu aceeași zonă."
+msgstr "If you deliver only a part, the backorder is not in the distribution. You find it in **Unassigned Deliveries**, with the same area."
+
+msgid "**Atenție:** dacă validați separat o livrare dintr-un lot, ea iese din lot, dar rămâne în cursă. Marcați-o separat ca încărcată."
+msgstr "**Warning:** if you validate one delivery of a batch separately, it leaves the batch but stays in the distribution. Set it to loaded separately."
+
+msgid "3. Încărcați camionul"
+msgstr "3\\. Load the truck"
+
+msgid "Urmați tabelul **Ordinea încărcării** din fișă: ultima oprire se încarcă prima."
+msgstr "Follow the table **Order of loading** on the page: you load the last stop first."
+
+msgid "După ce marfa este în camion, apăsați **Încărcată** pe livrare sau pe lot."
+msgstr "After the goods are in the truck, click **Loaded** on the delivery or on the batch."
+
+msgid "![Livrarea validată, cu butonul Încărcată și Starea distribuției încadrate](images/base_12_livrare_de_incarcat.png)"
+msgstr "![Validated delivery, with the button Loaded and the Distribution Status in frames](images/base_12_livrare_de_incarcat.png)"
+
+msgid "Livrarea validată, cu butonul Încărcată și Starea distribuției încadrate"
+msgstr "Validated delivery, with the button Loaded and the Distribution Status in frames"
+
+msgid "Puteți apăsa **Încărcată** și pe rândul livrării, în pagina **Livrări** a cursei. Dacă livrarea este într-un lot, se marchează tot lotul."
+msgstr "You can also click **Loaded** on the row of the delivery, in the tab **Deliveries** of the distribution. If the delivery is in a batch, the full batch becomes loaded."
+
+msgid "4. Porniți cursa"
+msgstr "4\\. Start the distribution"
+
+msgid "Deschideți cursa și comparați grupul **Livrări pe stări** cu ce este în camion."
+msgstr "Open the distribution and compare the group **Deliveries by Status** with the goods in the truck."
+
+msgid "Apăsați **Pornește cursa**."
+msgstr "Click **Start Trip**."
+
+msgid "![Cursa pregătită, cu butonul Pornește cursa și numărul livrărilor încărcate](images/base_13_cursa_pregatita.png)"
+msgstr "![Distribution that is ready, with the button Start Trip and the number of loaded deliveries](images/base_13_cursa_pregatita.png)"
+
+msgid "Cursa pregătită, cu butonul Pornește cursa și numărul livrărilor încărcate"
+msgstr "Distribution that is ready, with the button Start Trip and the number of loaded deliveries"
+
+msgid "Livrările încărcate trec în starea **Pe drum**. Cursa poate fi pornită și de șofer, de pe telefon. Stabiliți în firmă cine apasă butonul."
+msgstr "The loaded deliveries change to **On the Way**. The driver can also start the trip on the phone. Decide in your company who clicks the button."
+
+msgid "**Atenție:** după plecare, livrările nu se mai pot muta în altă cursă, iar ruta și planul de încărcare nu se mai schimbă."
+msgstr "**Warning:** after the departure, you cannot move the deliveries to another distribution. The route and the loading plan do not change any more."
+
+msgid "Ce se întâmplă cu marfa rămasă în depozit"
+msgstr "What happens to the goods that stay in the warehouse"
+
+msgid "Dacă o livrare validată nu a fost încărcată, cursa poate pleca fără ea. Mesajul „Nu sunt în camion” o numește."
+msgstr "If a validated delivery is not loaded, the distribution can leave without it. The message \"Not on the truck\" gives its name."
+
+msgid "Așteptați până când cursa devine **Finalizată**."
+msgstr "Wait until the distribution becomes **Done**."
+
+msgid "Deschideți livrarea, pagina **Informații suplimentare**, și selectați altă **Cursă**. Dacă este într-un lot, schimbați cursa pe lot."
+msgstr "Open the delivery, tab **Additional Info**, and select another **Distribution**. If it is in a batch, change the distribution on the batch."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație sau mesaj"
+msgstr "Situation or message"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "„Cursa nu poate pleca. Aceste transferuri nu sunt validate: …”"
+msgstr "\"The trip can not start. These transfers are not validated: …\""
+
+msgid "Validați transferurile sau scoateți-le din cursă."
+msgstr "Validate the transfers or take them out of the distribution."
+
+msgid "„Cursa nu poate pleca. Nicio livrare nu este marcată ca încărcată.”"
+msgstr "\"The trip can not start. No delivery is marked as loaded.\""
+
+msgid "Apăsați **Încărcată** pe livrările din camion."
+msgstr "Click **Loaded** on the deliveries that are in the truck."
+
+msgid "„Treceți … în starea Pregătită înainte de plecare.”"
+msgstr "\"Set … to Ready before you start the trip.\""
+
+msgid "Apăsați **Marchează pregătită**, apoi porniți cursa."
+msgstr "Click **Set to Ready**, then start the distribution."
+
+msgid "„Validați aceste transferuri înainte de încărcare: …”"
+msgstr "\"Validate these transfers before you load them: …\""
+
+msgid "Validați toate livrările din lot, apoi apăsați **Încărcată**."
+msgstr "Validate all the deliveries of the batch, then click **Loaded**."
+
+msgid "„Camionul a plecat deja, deci aceste livrări nu mai pot fi încărcate: …”"
+msgstr "\"The truck has already left, so these deliveries can not be loaded: …\""
+
+msgid "După finalizarea cursei, mutați livrarea în altă cursă."
+msgstr "After the distribution is done, move the delivery to another distribution."
+
+msgid "Ați apăsat **Încărcată** din greșeală"
+msgstr "You clicked **Loaded** in error"
+
+msgid "Un administrator de inventar apasă **Resetează starea** pe livrare."
+msgstr "An inventory administrator clicks **Reset Status** on the delivery."
+
+msgid "Urmează [Ziua șoferului](ziua-soferului.md)."
+msgstr "Continue with [The day of the driver](ziua-soferului.md)."
+
+msgid "**Proces:** DS005"
+msgstr "**Process:** DS005"
+
