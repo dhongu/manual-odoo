@@ -1,0 +1,297 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "TVA la încasare"
+msgstr "VAT on payment (cash basis VAT)"
+
+msgid "În sistemul obișnuit, TVA devine exigibilă la livrare sau la prestare ori, dacă sunt mai devreme, la emiterea facturii sau la încasarea avansului. În sistemul TVA la încasare, TVA de pe vânzările dumneavoastră se datorează abia când clientul plătește. Pentru cumpărături, deducerea se amână până când plătiți dumneavoastră. Sistemul se aplică și la cumpărăturile de la un furnizor care îl folosește, chiar dacă firma dumneavoastră nu este înscrisă."
+msgstr "In the standard system, VAT becomes chargeable on the supply of the goods or services or, if earlier, when the invoice is issued or an advance is received. In the VAT on payment system, the VAT on your sales is due only when the customer pays. For purchases, the deduction is postponed until you pay. The system also applies to purchases from a supplier that uses it, even if your company is not registered."
+
+msgid "Între factură și plată, TVA stă în contul 4428 „TVA neexigibilă”: 442810 pentru vânzări și 442820 pentru achiziții. La fiecare încasare sau plată, Odoo face automat o notă care mută partea proporțională în 4427 (TVA colectată) sau în 4426 (TVA deductibilă). Aceste note sunt în jurnalul **Taxe pe bază de numerar**."
+msgstr "Between the invoice and the payment, the VAT stays in account 4428 “Non-chargeable VAT”: 442810 for sales and 442820 for purchases. At each receipt or payment, Odoo automatically makes an entry that moves the proportional part to 4427 (output VAT) or to 4426 (deductible VAT). These entries are in the **Cash Basis Taxes** journal."
+
+msgid "Dacă firma dumneavoastră poate aplica sistemul și de la ce dată stabiliți cu contabilul. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "Decide with your accountant whether your company can apply the system and from which date. The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Firma folosește planul de conturi românesc."
+msgstr "The company uses the Romanian chart of accounts."
+
+msgid "Știți dacă firma dumneavoastră este înscrisă în sistem și de la ce dată."
+msgstr "You know whether your company is registered in the system and from which date."
+
+msgid "Știți care furnizori aplică sistemul. Verificați Registrul ANAF la data emiterii facturii. Dacă furnizorul este înscris, dar a omis mențiunea „TVA la încasare”, deduceți tot la plată."
+msgstr "You know which suppliers apply the system. Check the ANAF Register on the invoice issue date. If the supplier is registered but left out the mention “TVA la încasare” (VAT on payment), you still deduct on payment."
+
+msgid "Aveți drepturi de administrator în Contabilitate pentru configurare."
+msgstr "You have administrator rights in Accounting for the configuration."
+
+msgid "Cine este la încasare"
+msgstr "Who is on VAT on payment"
+
+msgid "Contează regimul celui care emite factura, iar la achiziții și regimul firmei dumneavoastră. Regimul clientului nu schimbă nimic la vânzare."
+msgstr "What counts is the regime of the invoice issuer and, for purchases, also the regime of your company. The customer's regime changes nothing on a sale."
+
+msgid "Firma dumneavoastră"
+msgstr "Your company"
+
+msgid "Operațiunea"
+msgstr "Transaction"
+
+msgid "Rezultat"
+msgstr "Result"
+
+msgid "Obișnuită"
+msgstr "Standard regime"
+
+msgid "Vânzare, oricare ar fi clientul"
+msgstr "Sale, to any customer"
+
+msgid "TVA obișnuit, pe 4427."
+msgstr "Standard VAT, on 4427."
+
+msgid "Achiziție de la furnizor obișnuit"
+msgstr "Purchase from a supplier on the standard regime"
+
+msgid "TVA obișnuit, pe 4426."
+msgstr "Standard VAT, on 4426."
+
+msgid "Achiziție de la furnizor în sistem"
+msgstr "Purchase from a supplier in the system"
+
+msgid "TVA pe 442820, deductibil la plată."
+msgstr "VAT on 442820, deductible on payment."
+
+msgid "În sistem"
+msgstr "In the system"
+
+msgid "Vânzare cu locul livrării sau al prestării în România"
+msgstr "Sale with the place of supply in Romania"
+
+msgid "TVA pe 442810, datorat la încasare."
+msgstr "VAT on 442810, due on receipt."
+
+msgid "Orice achiziție internă"
+msgstr "Any domestic purchase"
+
+msgid "Câteva operațiuni urmează regulile generale: cele scutite, taxarea inversă, regimurile speciale (agenții de turism, bunuri second-hand, aur de investiții), operațiunile cu locul în afara României și livrările către persoane afiliate. Afilierea se verifică la emiterea facturii, iar Odoo nu o recunoaște singur. Pe factura către o persoană afiliată, alegeți în **Poziție fiscală** valoarea **Regimul național (TVA)**, apoi apăsați **Actualizează taxele și conturile**."
+msgstr "Some transactions follow the general rules: exempt transactions, reverse charge, special schemes (travel agencies, second-hand goods, investment gold), transactions with the place of supply outside Romania and supplies to related persons. The relationship is checked when the invoice is issued, and Odoo does not detect it by itself. On the invoice to a related person, select **National Regime (VAT)** in **Fiscal Position**, then click **Update Taxes and Accounts**."
+
+msgid "1. Configurați compania"
+msgstr "1\\. Configure the company"
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea **Taxe**."
+msgstr "Open **Accounting → Configuration → Settings**, the **Taxes** section."
+
+msgid "Dacă firma este în sistem, bifați **Compania aplică TVA la încasare** ①. Pentru o firmă obișnuită, lăsați bifa goală."
+msgstr "If the company is in the system, select **Company Applies VAT on Payment** ①. For a company on the standard regime, leave the box empty."
+
+msgid "Verificați **Baza de numerar** și **Jurnalul bazei de numerar a taxei** ②."
+msgstr "Check **Cash Basis** and **Tax Cash Basis Journal** ②."
+
+msgid "Citiți **Configurare TVA la încasare (RO)** ③. Dacă lipsește ceva, apăsați **Completează configurarea** ④. Butonul completează numai câmpurile goale."
+msgstr "Read **VAT on Payment Setup (RO)** ③. If something is missing, click **Complete the setup** ④. The button fills in only the empty fields."
+
+msgid "Apăsați **Salvează**. Verificarea citește valorile salvate."
+msgstr "Click **Save**. The check reads the saved values."
+
+msgid "![Setările de TVA la încasare: bifa firmei, jurnalul și verificarea](images/tvi_01.png)"
+msgstr "![The VAT on payment settings: the company checkbox, the journal and the check](images/tvi_01.png)"
+
+msgid "Setările de TVA la încasare: bifa firmei, jurnalul și verificarea"
+msgstr "The VAT on payment settings: the company checkbox, the journal and the check"
+
+msgid "Avertismentul galben despre taxele nemapate arată ce taxe nu au echivalent la încasare, de exemplu taxele de import sau cele cu deducere zero. Pe factură, acestea rămân exigibile la emitere. Verificați cu contabilul dacă lista conține o taxă pe care o folosiți pe operațiuni care trebuie să fie la încasare."
+msgstr "The yellow warning about unmapped taxes shows which taxes have no VAT on payment equivalent, for example import taxes or taxes with zero deduction. On an invoice, these remain chargeable on issue. Check with your accountant whether the list contains a tax that you use on transactions that must be on VAT on payment."
+
+msgid "Câmpul **Cont tehnic pentru baza TVA la încasare** poate rămâne gol. Atunci baza impozabilă apare în notele de TVA pe contul de venituri sau cheltuieli din factură, cu aceeași sumă pe debit și pe credit. Alt cont se alege numai împreună cu contabilul și nu trebuie să fie din grupa 442."
+msgstr "The **Cash Basis Tax Base Account** field can stay empty. The tax base then appears in the VAT entries on the income or expense account of the invoice, with the same amount on debit and on credit. Choose another account only together with your accountant, and not from group 442."
+
+msgid "Bifa nu are dată. Schimbați-o exact la data de la care se aplică regimul nou, după ce ați confirmat facturile în ciornă."
+msgstr "The checkbox has no date. Change it exactly on the date from which the new regime applies, after you confirm the draft invoices."
+
+msgid "2. Verificați taxele"
+msgstr "2\\. Check the taxes"
+
+#, python-format
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Taxe** și deschideți taxa de 21% cu descrierea „TVA la colectare - colectat 21%”."
+msgstr "Open **Accounting → Configuration → Accounting → Taxes** and open the 21% tax with the description “VAT on collection - collected 21%”."
+
+msgid "În fila **Opțiuni Avansate**, verificați **Exigibilitatea taxei** ①: **Pe baza plății**."
+msgstr "On the **Advanced Options** tab, check **Tax Exigibility** ①: **Based on Payment**."
+
+msgid "Verificați **Cont de tranziție a bazei de numerar** ②: 442810 la vânzări, 442820 la achiziții."
+msgstr "Check **Cash Basis Transition Account** ②: 442810 for sales, 442820 for purchases."
+
+msgid "La taxele de vânzare, scrieți în **Etichetă în factură** ③ textul „TVA 21% la încasare” și salvați."
+msgstr "On the sales taxes, enter the text “TVA 21% la încasare” (21% VAT on payment) in **Label on Invoices** ③ and save."
+
+msgid "![Taxa la încasare: exigibilitatea, contul de tranziție și eticheta din factură](images/tvi_02.png)"
+msgstr "![The VAT on payment tax: exigibility, transition account and invoice label](images/tvi_02.png)"
+
+msgid "Taxa la încasare: exigibilitatea, contul de tranziție și eticheta din factură"
+msgstr "The VAT on payment tax: exigibility, transition account and invoice label"
+
+msgid "Eticheta contează: ea se tipărește pe fiecare linie a facturii, iar factura emisă în sistem trebuie să poarte mențiunea „TVA la încasare”. Eticheta livrată cu planul de conturi este în engleză, „VAT collected 21%”, și nu conține mențiunea. Faceți la fel pentru fiecare cotă pe care o folosiți."
+msgstr "The label matters: it is printed on each invoice line, and an invoice issued in the system must carry the mention “TVA la încasare”. The label delivered with the chart of accounts is in English, “VAT collected 21%”, and does not contain the mention. Do the same for each rate that you use."
+
+msgid "Nu trebuie să alegeți aceste taxe de mână. Poziția fiscală **Sistem de colectare TVA** înlocuiește taxele obișnuite cu cele la încasare. Odoo o pune singur pe documentele firmei înscrise și pe facturile de la furnizorii în sistem."
+msgstr "You do not need to select these taxes by hand. The **VAT collection system** fiscal position replaces the standard taxes with the VAT on payment taxes. Odoo sets it automatically on the documents of a registered company and on the bills from suppliers in the system."
+
+msgid "3. Verificați furnizorii în sistem"
+msgstr "3\\. Check the suppliers in the system"
+
+msgid "Dacă firma dumneavoastră este în sistem, nu aveți nimic de completat pe parteneri. O firmă obișnuită are nevoie de regimul fiecărui furnizor."
+msgstr "If your company is in the system, you have nothing to fill in on partners. A company on the standard regime needs the regime of each supplier."
+
+msgid "Deschideți **Contabilitate → Furnizori → Furnizori** și furnizorul."
+msgstr "Open **Accounting → Vendors → Vendors** and the supplier."
+
+msgid "În fila **Monitorizare ANAF**, apăsați **Sincronizează cu ANAF**."
+msgstr "On the **ANAF Monitoring** tab, click **Sync with ANAF**."
+
+msgid "Verificați **Perioade TVA** ①: un rând **TVA la încasare (RTVAI)** și datele lui."
+msgstr "Check **VAT Periods** ①: a **VAT on Payment (RTVAI)** line and its dates."
+
+msgid "![Perioada de TVA la încasare a furnizorului](images/tvi_03.png)"
+msgstr "![The supplier's VAT on payment period](images/tvi_03.png)"
+
+msgid "Perioada de TVA la încasare a furnizorului"
+msgstr "The supplier's VAT on payment period"
+
+msgid "Odoo alege regimul după **Data facturii**, adică data emiterii de către furnizor, nu data primirii. Dacă nu aveți sincronizarea cu ANAF, puneți de mână pe furnizor, în fila **Vânzări & Achiziții**, **Poziție fiscală** = **Sistem de colectare TVA**. O poziție pusă de mână are întâietate și nu se închide singură când furnizorul iese din sistem."
+msgstr "Odoo chooses the regime by the **Bill Date**, which is the date the supplier issued the bill, not the date you received it. If you do not have the ANAF synchronisation, set **Fiscal Position** = **VAT collection system** by hand on the supplier, on the **Sales & Purchase** tab. A position set by hand takes priority and does not end by itself when the supplier leaves the system."
+
+msgid "Nu puneți poziția **Sistem de colectare TVA** pe un client numai pentru că el este în sistem. La o firmă obișnuită, Odoo corectează factura de vânzare și scrie în istoric „TVA la încasare înlocuit cu TVA obișnuit: firma nu aplică sistemul TVA la încasare la vânzările ei.”"
+msgstr "Do not set the **VAT collection system** position on a customer only because the customer is in the system. For a company on the standard regime, Odoo corrects the sales invoice and writes in the history “VAT on payment replaced by the domestic VAT: the company does not apply the VAT on payment system to its sales.”"
+
+msgid "4. Emiteți factura de vânzare"
+msgstr "4\\. Issue the sales invoice"
+
+#, python-format
+msgid "Exemplul: firma este în sistem și facturează pe 10 noiembrie 2026 către Client Alfa Demo SRL servicii de 1.000 lei, plus TVA 21% de 210 lei."
+msgstr "Example: the company is in the system and, on 10 November 2026, invoices Client Alfa Demo SRL for services of 1,000 lei, plus 21% VAT of 210 lei."
+
+msgid "Creați factura ca de obicei și apăsați **Confirmă**."
+msgstr "Create the invoice as usual and click **Confirm**."
+
+msgid "Deschideți fila **Elemente jurnal** și verificați că TVA este pe 442810 ①, nu pe 4427."
+msgstr "Open the **Journal Items** tab and check that the VAT is on 442810 ①, not on 4427."
+
+msgid "După prima încasare apare butonul **Înregistrări pe bază de numerar** ②."
+msgstr "After the first receipt, the **Cash Basis Entries** button appears ②."
+
+msgid "![Factura de vânzare cu TVA pe 442810](images/tvi_04.png)"
+msgstr "![The sales invoice with VAT on 442810](images/tvi_04.png)"
+
+msgid "Factura de vânzare cu TVA pe 442810"
+msgstr "The sales invoice with VAT on 442810"
+
+msgid "Tipăriți factura și verificați că mențiunea „TVA la încasare” apare pe linii, în coloana **Taxe**. Dacă lipsește, corectați eticheta taxei, ca la pasul 2."
+msgstr "Print the invoice and check that the mention “TVA la încasare” appears on the lines, in the **Taxes** column. If it is missing, correct the tax label, as in step 2."
+
+msgid "5. Încasați factura, parțial și total"
+msgstr "5\\. Receive the payment, in part and in full"
+
+msgid "Importați sau introduceți extrasul de bancă și reconciliați linia cu factura. Vedeți [Reconcilieri și extrase](reconcilieri-extrase-standard-odoo.md)."
+msgstr "Import or enter the bank statement and reconcile the line with the invoice. See [Reconciliations and statements](reconcilieri-extrase-standard-odoo.md)."
+
+msgid "Compensarea și cesiunea de creanță sunt tot încasări, deci TVA devine exigibilă și la ele."
+msgstr "Set-off and assignment of receivables also count as receipts, so the VAT becomes chargeable on them too."
+
+msgid "Nota de TVA apare la reconcilierea banilor cu factura. Dacă jurnalul de bancă nu folosește un cont de plăți în așteptare, butonul **Plătește** trece factura doar în starea „În plată” și nu face nota de TVA. Ea apare când reconciliați linia din extras."
+msgstr "The VAT entry appears when the money is reconciled with the invoice. If the bank journal does not use an outstanding payments account, the **Pay** button only moves the invoice to the “In Payment” state and does not make the VAT entry. The entry appears when you reconcile the statement line."
+
+msgid "La prima încasare, de 605 lei pe 20 noiembrie, TVA exigibil este 605 × 21 / 121 = 105 lei, la o bază de 500 lei. Din butonul **Înregistrări pe bază de numerar** deschideți nota și verificați:"
+msgstr "At the first receipt, of 605 lei on 20 November, the chargeable VAT is 605 × 21 / 121 = 105 lei, on a base of 500 lei. Open the entry from the **Cash Basis Entries** button and check:"
+
+msgid "TVA iese din 442810 ①;"
+msgstr "the VAT leaves 442810 ①;"
+
+msgid "TVA intră în 4427 ②;"
+msgstr "the VAT enters 4427 ②;"
+
+msgid "baza de 500 lei apare pe ambele părți ale contului de venituri ③."
+msgstr "the base of 500 lei appears on both sides of the income account ③."
+
+msgid "![Nota de TVA la încasarea parțială](images/tvi_05.png)"
+msgstr "![The VAT entry at the partial receipt](images/tvi_05.png)"
+
+msgid "Nota de TVA la încasarea parțială"
+msgstr "The VAT entry at the partial receipt"
+
+msgid "La încasarea restului de 605 lei, pe 10 decembrie, apare a doua notă. Lista arată câte o notă pentru fiecare încasare ①. Factura nu mai are sold în 442810."
+msgstr "When you receive the remaining 605 lei, on 10 December, a second entry appears. The list shows one entry for each receipt ①. The invoice has no balance left in 442810."
+
+msgid "![Cele două note de TVA ale facturii](images/tvi_06.png)"
+msgstr "![The two VAT entries of the invoice](images/tvi_06.png)"
+
+msgid "Cele două note de TVA ale facturii"
+msgstr "The two VAT entries of the invoice"
+
+msgid "Fiecare notă intră în decontul de TVA al perioadei încasării, nu al facturii. Aici, 105 lei intră în noiembrie și 105 lei în decembrie."
+msgstr "Each entry goes into the VAT return of the period of the receipt, not of the invoice. Here, 105 lei go into November and 105 lei into December."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Factura nu are nota de TVA după încasare."
+msgstr "The invoice has no VAT entry after the receipt."
+
+msgid "Verificați că linia de extras este reconciliată cu factura și că taxa de pe factură este cea la încasare."
+msgstr "Check that the statement line is reconciled with the invoice and that the tax on the invoice is the VAT on payment tax."
+
+msgid "Factura de vânzare către un partener străin, cu TVA din România."
+msgstr "Sales invoice to a foreign partner, with Romanian VAT."
+
+msgid "Odoo nu pune poziția. Alegeți **Sistem de colectare TVA**, apăsați **Actualizează taxele și conturile** și verificați 442810."
+msgstr "Odoo does not set the position. Select **VAT collection system**, click **Update Taxes and Accounts** and check 442810."
+
+msgid "Aveți altă poziție pe partener, de exemplu taxare inversă."
+msgstr "The partner has another position, for example reverse charge."
+
+msgid "Poziția rămâne. Vedeți [Taxare inversă](taxare-inversa.md)."
+msgstr "The position stays. See [Reverse charge](taxare-inversa.md)."
+
+msgid "Vindeți din magazin sau din comandă către un furnizor în sistem, iar firma dumneavoastră este obișnuită."
+msgstr "You sell from the shop or from an order to a supplier in the system, and your company is on the standard regime."
+
+msgid "Factura se corectează singură. Pe bonul din magazin fără factură, alegeți **Regimul național (TVA)** înainte de plată."
+msgstr "The invoice is corrected automatically. On a shop receipt without an invoice, select **National Regime (VAT)** before payment."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[TVA la încasare: achiziții, ieșirea din sistem și verificare](tva-incasare-achizitii.md)"
+msgstr "[VAT on payment: purchases, leaving the system and checks](tva-incasare-achizitii.md)"
+
+msgid "[Jurnale de TVA: vânzări și cumpărări](jurnale-de-tva-vanzari-si-cumparari.md)"
+msgstr "[VAT journals: sales and purchases](jurnale-de-tva-vanzari-si-cumparari.md)"
+
+msgid "[Decontul de TVA (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+msgstr "[The VAT return (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+
+msgid "Continuați cu [achizițiile, ieșirea din sistem și verificarea](tva-incasare-achizitii.md)."
+msgstr "Continue with [purchases, leaving the system and checks](tva-incasare-achizitii.md)."
+

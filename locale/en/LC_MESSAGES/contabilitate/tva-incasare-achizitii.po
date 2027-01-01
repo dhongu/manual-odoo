@@ -1,0 +1,233 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "TVA la încasare: achiziții, ieșirea din sistem și verificare"
+msgstr "VAT on payment: purchases, leaving the system and checks"
+
+msgid "La cumpărături, TVA la încasare înseamnă că deduceți TVA numai pentru ce ați plătit. Regula se aplică în două situații: furnizorul aplică sistemul, sau firma dumneavoastră îl aplică. După ieșirea din sistem, facturile emise sau primite cât l-ați aplicat rămân la încasare, așa că soldul contului 4428 trebuie urmărit până se închide."
+msgstr "For purchases, VAT on payment means that you deduct VAT only for what you have paid. The rule applies in two situations: the supplier applies the system, or your company applies it. After you leave the system, the invoices issued or received while you applied it remain on VAT on payment, so follow the balance of account 4428 until it is cleared."
+
+msgid "Acest articol continuă [TVA la încasare](tva-incasare.md), unde se află configurarea și vânzările. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "This article continues [VAT on payment](tva-incasare.md), which covers the configuration and the sales. The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Configurarea din primul articol este făcută și verificată."
+msgstr "The configuration from the first article is done and checked."
+
+msgid "Pentru furnizorii în sistem, regimul lor este actualizat de la ANAF sau pus pe partener."
+msgstr "For suppliers in the system, their regime is updated from ANAF or set on the partner."
+
+msgid "Extrasul de bancă este disponibil pentru reconciliere."
+msgstr "The bank statement is available for reconciliation."
+
+msgid "1. Înregistrați achiziția de la un furnizor în sistem"
+msgstr "1\\. Record the purchase from a supplier in the system"
+
+#, python-format
+msgid "Exemplul: firma obișnuită primește de la Furnizor Beta Demo SRL factura BETA-0045 din 12 noiembrie 2026, de 1.000 lei plus TVA 21% de 210 lei."
+msgstr "Example: a company on the standard regime receives from Furnizor Beta Demo SRL the bill BETA-0045 dated 12 November 2026, of 1,000 lei plus 21% VAT of 210 lei."
+
+msgid "Creați factura de furnizor, cu **Data facturii** egală cu data emiterii, și apăsați **Confirmă**. Odoo pune singur poziția **Sistem de colectare TVA** și taxa la încasare."
+msgstr "Create the vendor bill, with the **Bill Date** equal to the issue date, and click **Confirm**. Odoo automatically sets the **VAT collection system** position and the VAT on payment tax."
+
+msgid "În fila **Elemente jurnal**, verificați TVA pe 442820 ①."
+msgstr "On the **Journal Items** tab, check the VAT on 442820 ①."
+
+msgid "După plată, deschideți **Înregistrări pe bază de numerar** ②."
+msgstr "After the payment, open **Cash Basis Entries** ②."
+
+msgid "![Factura de furnizor cu TVA pe 442820](images/tva2_01.png)"
+msgstr "![The vendor bill with VAT on 442820](images/tva2_01.png)"
+
+msgid "Factura de furnizor cu TVA pe 442820"
+msgstr "The vendor bill with VAT on 442820"
+
+msgid "Reconciliați apoi plata din extras cu factura, ca la vânzare. La plata a 605 lei pe 27 noiembrie, nota mută TVA în 4426 ① din 442820 ②, adică 105 lei. Baza de 500 lei apare pe ambele părți ale contului de cheltuieli ③. Restul de 105 lei rămâne în 442820 până la plata restului."
+msgstr "Then reconcile the payment on the statement with the bill, as for a sale. When you pay 605 lei on 27 November, the entry moves the VAT to 4426 ① from 442820 ②, that is 105 lei. The base of 500 lei appears on both sides of the expense account ③. The remaining 105 lei stay in 442820 until you pay the rest."
+
+msgid "![Nota de TVA la plata parțială a furnizorului](images/tva2_02.png)"
+msgstr "![The VAT entry at the partial payment to the supplier](images/tva2_02.png)"
+
+msgid "Nota de TVA la plata parțială a furnizorului"
+msgstr "The VAT entry at the partial payment to the supplier"
+
+msgid "Dacă furnizorul nu aplică sistemul la data facturii, Odoo nu lasă confirmarea unei facturi cu taxă la încasare și afișează „Partenerul … nu aplică TVA la încasare la data facturii.” Alegeți taxa obișnuită sau actualizați regimul furnizorului."
+msgstr "If the supplier does not apply the system on the invoice date, Odoo does not let you confirm a bill with a VAT on payment tax and shows “The partner … does not apply VAT on payment at the invoice date.” Select the standard tax or update the supplier's regime."
+
+msgid "2. Cumpărați când firma dumneavoastră este în sistem"
+msgstr "2\\. Buy when your company is in the system"
+
+msgid "Dacă ați bifat **Compania aplică TVA la încasare**, toate achizițiile interne sunt la încasare, și de la furnizorii obișnuiți. Odoo pune poziția singur."
+msgstr "If you selected **Company Applies VAT on Payment**, all domestic purchases are on VAT on payment, including those from suppliers on the standard regime. Odoo sets the position automatically."
+
+msgid "Exemplul: pe 5 decembrie 2026, Furnizor Gama Demo SRL facturează 400 lei plus TVA 84 lei. Factura pune 84 lei în 442820. La plata a 484 lei pe 18 decembrie, nota trece 84 lei în 4426, iar baza de 400 lei apare în decontul pe decembrie."
+msgstr "Example: on 5 December 2026, Furnizor Gama Demo SRL invoices 400 lei plus 84 lei VAT. The bill puts 84 lei in 442820. When you pay 484 lei on 18 December, the entry moves 84 lei to 4426, and the base of 400 lei appears in the December VAT return."
+
+msgid "3. Ieșiți din sistem"
+msgstr "3\\. Leave the system"
+
+msgid "Data de la care ieșirea produce efecte depinde de motiv:"
+msgstr "The date from which leaving takes effect depends on the reason:"
+
+msgid "**La cerere:** din prima zi a perioadei fiscale următoare celei în care ați depus notificarea. Notificarea se depune între 1 și 20 ale lunii. În primul an de aplicare nu puteți renunța."
+msgstr "**On request:** from the first day of the tax period after the one in which you filed the notification. File the notification between the 1st and the 20th of the month. You cannot opt out in the first year of application."
+
+msgid "**La depășirea plafonului** (5.500.000 lei din 2027): aplicați sistemul și în perioada fiscală următoare celei a depășirii, apoi ieșiți. Notificarea se depune până la 20 a lunii următoare perioadei în care ați depășit plafonul."
+msgstr "**When you exceed the ceiling** (5,500,000 lei from 2027): you also apply the system in the tax period after the one in which you exceeded it, then you leave. File the notification by the 20th of the month after the period in which you exceeded the ceiling."
+
+msgid "În Odoo, faceți schimbarea așa:"
+msgstr "In Odoo, make the change like this:"
+
+msgid "Confirmați mai întâi facturile în ciornă."
+msgstr "First confirm the draft invoices."
+
+msgid "La data stabilită, deschideți **Contabilitate → Configurare → Setări**, debifați **Compania aplică TVA la încasare** și apăsați **Salvează**."
+msgstr "On the set date, open **Accounting → Configuration → Settings**, clear **Company Applies VAT on Payment** and click **Save**."
+
+msgid "De la această dată, vânzările noi au TVA obișnuit, pe 4427. Facturile confirmate înainte nu se modifică și soldul 4428 nu se mută singur."
+msgstr "From this date, new sales have standard VAT, on 4427. Invoices confirmed earlier do not change and the 4428 balance does not move by itself."
+
+msgid "În exemplu, ieșirea este la 1 ianuarie 2027. Factura de 2.000 lei plus TVA 420 lei din 15 decembrie 2026 rămâne la încasare. La încasarea a 1.210 lei pe 1 ianuarie 2027 ①, nota trece 210 lei din 442810 ② în 4427 ③. O factură nouă de 500 lei din 1 ianuarie are TVA de 105 lei direct pe 4427."
+msgstr "In the example, the company leaves the system on 1 January 2027. The invoice of 2,000 lei plus 420 lei VAT dated 15 December 2026 remains on VAT on payment. When 1,210 lei is received on 1 January 2027 ①, the entry moves 210 lei from 442810 ② to 4427 ③. A new invoice of 500 lei dated 1 January has VAT of 105 lei directly on 4427."
+
+msgid "![Încasare după ieșirea din sistem](images/tva2_03.png)"
+msgstr "![Receipt after leaving the system](images/tva2_03.png)"
+
+msgid "Încasare după ieșirea din sistem"
+msgstr "Receipt after leaving the system"
+
+msgid "Pentru un storno la o factură emisă în sistem, deschideți factura și apăsați **Notă credit**. Nota păstrează taxa la încasare și 442810. Dacă factura este deja încasată, parțial sau total, verificați de mână contul de TVA."
+msgstr "To reverse an invoice issued in the system, open the invoice and click **Credit Note**. The credit note keeps the VAT on payment tax and 442810. If the invoice is already paid, in part or in full, check the VAT account by hand."
+
+msgid "4. Urmăriți ce rămâne neexigibil"
+msgstr "4\\. Follow what remains non-chargeable"
+
+msgid "Deschideți **Contabilitate → Raportare → Registre → Cartea mare**."
+msgstr "Open **Accounting → Reporting → Ledgers → General Ledger**."
+
+msgid "Alegeți perioada și căutați 442810 ① și 442820 ②."
+msgstr "Select the period and look for 442810 ① and 442820 ②."
+
+msgid "![Soldurile de TVA neexigibilă în cartea mare](images/tva2_04.png)"
+msgstr "![The non-chargeable VAT balances in the general ledger](images/tva2_04.png)"
+
+msgid "Soldurile de TVA neexigibilă în cartea mare"
+msgstr "The non-chargeable VAT balances in the general ledger"
+
+msgid "În exemplu, în 442810 rămân 210 lei în credit, din factura din decembrie. În 442820 rămân 105 lei în debit, din factura Beta. Deschideți fiecare cont și verificați că soldul se explică prin facturi neîncasate sau neplătite. [Jurnalele de TVA](jurnale-de-tva-vanzari-si-cumparari.md) au coloana **TVA neexigibilă (TVA la încasare)** pentru aceeași comparație."
+msgstr "In the example, 210 lei remain as a credit in 442810, from the December invoice. In 442820, 105 lei remain as a debit, from the Beta bill. Open each account and check that the balance is explained by unpaid customer invoices or vendor bills. The [VAT journals](jurnale-de-tva-vanzari-si-cumparari.md) have the **Non-Eligible VAT (Cash Basis)** column for the same comparison."
+
+msgid "Soldul nu devine exigibil singur după un termen. Devine însă exigibil și la compensare sau la cesiunea creanței. La falimentul clientului, TVA neexigibilă se anulează. Analizați separat facturile vechi rămase neîncasate."
+msgstr "The balance does not become chargeable by itself after a time limit. It does become chargeable on set-off or on assignment of the receivable. If the customer goes bankrupt, the non-chargeable VAT is cancelled. Analyse old unpaid invoices separately."
+
+msgid "5. Verificați în D300"
+msgstr "5\\. Check in D300"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Declarație 300** și alegeți luna încasării sau a plății."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → D300 Declaration** and select the month of the receipt or of the payment."
+
+msgid "Deschideți grupele de livrări și achiziții interne."
+msgstr "Open the groups of domestic supplies and acquisitions."
+
+msgid "Verificați rândul 9 ① și rândul 24 ②."
+msgstr "Check row 9 ① and row 24 ②."
+
+msgid "![Decontul de TVA cu suma proporțională la încasare și la plată](images/tva2_05.png)"
+msgstr "![The VAT return with the proportional amount on receipt and on payment](images/tva2_05.png)"
+
+msgid "Decontul de TVA cu suma proporțională la încasare și la plată"
+msgstr "The VAT return with the proportional amount on receipt and on payment"
+
+msgid "În noiembrie, rd. 9 are baza 500 și TVA 105 din încasarea de la client, iar rd. 24 are baza 500 și TVA 105 din plata furnizorului. Nu există rânduri principale separate pentru TVA la încasare. Pentru rândurile de TVA neexigibilă din fișierul ANAF, vedeți [D300](decontul-de-tva-d300-generare-verificare-si-depunere.md)."
+msgstr "In November, row 9 has a base of 500 and VAT of 105 from the customer receipt, and row 24 has a base of 500 and VAT of 105 from the supplier payment. There are no separate main rows for VAT on payment. For the non-chargeable VAT rows in the ANAF file, see [D300](decontul-de-tva-d300-generare-verificare-si-depunere.md)."
+
+msgid "6. Desfaceți o reconciliere dintr-o lună declarată"
+msgstr "6\\. Undo a reconciliation from a declared month"
+
+msgid "Se întâmplă când o încasare a fost pusă pe factura greșită, iar decontul lunii este deja depus. Nu deblocați perioada."
+msgstr "This happens when a receipt was put on the wrong invoice and the VAT return for the month is already filed. Do not unlock the period."
+
+msgid "Deschideți factura. În zona plăților, apăsați butonul **ⓘ** de lângă „Plătit pe …”, apoi **Anulare reconciliere**."
+msgstr "Open the invoice. In the payments area, click the **ⓘ** button next to “Paid on …”, then **Unreconcile**."
+
+msgid "Odoo face o notă inversă în prima zi de după data de blocare a TVA. Nota declarată rămâne neschimbată. Factura primește o notă internă ① care spune ce notă declarată se regularizează, prin care notă și la ce dată."
+msgstr "Odoo makes a reversal entry on the first day after the VAT lock date. The declared entry stays unchanged. The invoice gets an internal note ① that says which declared entry is adjusted, with which entry and on what date."
+
+msgid "![Nota internă de regularizare de pe factură](images/tva2_06.png)"
+msgstr "![The internal adjustment note on the invoice](images/tva2_06.png)"
+
+msgid "Nota internă de regularizare de pe factură"
+msgstr "The internal adjustment note on the invoice"
+
+msgid "În exemplu, data de blocare este 30 noiembrie 2026, iar nota inversă are data 1 decembrie 2026. Data de blocare o puneți după depunerea decontului, din [Blocarea perioadei](situatii-lunare-validare-si-blocarea-perioadei.md)."
+msgstr "In the example, the lock date is 30 November 2026, and the reversal entry is dated 1 December 2026. Set the lock date after you file the return, from [Locking the period](situatii-lunare-validare-si-blocarea-perioadei.md)."
+
+msgid "Nota inversă păstrează rândul cotei: suma apare cu minus la rd. 9 al perioadei curente, nu la un rând de regularizări. Dacă decontul depus a fost greșit, corecția se declară la regularizări: rd. 16 la vânzări, rd. 33 la achiziții. Totalul TVA este același, dar rândul diferă, deci verificați decontul înainte de depunere. Dacă mutați încasarea pe altă factură la încasare, cu aceeași cotă și aceeași sumă, totalul TVA nu se schimbă."
+msgstr "The reversal entry keeps the row of the rate: the amount appears with a minus sign on row 9 of the current period, not on an adjustment row. If the filed return was wrong, declare the correction on the adjustment rows: row 16 for sales, row 33 for purchases. The total VAT is the same, but the row differs, so check the return before you file it. If you move the receipt to another VAT on payment invoice, with the same rate and the same amount, the total VAT does not change."
+
+msgid "Folosiți butonul de pe factură. Desfacerea din ecranul de reconciliere bancară poate fi refuzată, cu mesajul că operațiunea ar afecta o declarație fiscală deja emisă."
+msgstr "Use the button on the invoice. Undoing from the bank reconciliation screen can be refused, with the message “The operation is refused as it would impact an already issued tax statement.”"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Bon fiscal de la un furnizor în sistem, la o firmă obișnuită."
+msgstr "Fiscal receipt from a supplier in the system, at a company on the standard regime."
+
+msgid "Odoo pune TVA obișnuit, pe 4426, la data bonului. Este corect numai dacă bonul este achitat la acea dată. Cu o taxă la încasare aleasă de mână, confirmarea se oprește."
+msgstr "Odoo sets standard VAT, on 4426, on the receipt date. This is correct only if the receipt is paid on that date. With a VAT on payment tax selected by hand, the confirmation stops."
+
+msgid "Cheltuială cu TVA deductibil 50%, la încasare, cota 21%."
+msgstr "Expense with 50% deductible VAT, on VAT on payment, 21% rate."
+
+msgid "Folosiți **21% ND 50% la încasare**. Partea nedeductibilă merge pe 6352 la factură, restul așteaptă plata. La un mijloc fix sau un stoc, corectați contul părții nedeductibile."
+msgstr "Use **21% ND 50% on payment**. The non-deductible part goes to 6352 on the bill, the rest waits for the payment. For a fixed asset or a stock item, correct the account of the non-deductible part."
+
+msgid "Aceeași situație la 11%."
+msgstr "The same situation at 11%."
+
+msgid "Nu există taxă pereche. Banda galbenă de pe factură avertizează. Stabiliți cu contabilul înregistrarea."
+msgstr "There is no paired tax. The yellow banner on the bill warns you. Decide the entry with your accountant."
+
+msgid "Furnizorul iese din sistem."
+msgstr "The supplier leaves the system."
+
+msgid "Sincronizați-l cu ANAF. Dacă i-ați pus poziția de mână, scoateți-o."
+msgstr "Synchronise the supplier with ANAF. If you set the position by hand, remove it."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[TVA la încasare](tva-incasare.md)"
+msgstr "[VAT on payment](tva-incasare.md)"
+
+msgid "[Decontul de TVA (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+msgstr "[The VAT return (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+
+msgid "[Declarația 394](declaratia-394-d394-generare-verificare-si-depunere.md)"
+msgstr "[Form 394](declaratia-394-d394-generare-verificare-si-depunere.md)"
+
+msgid "[Blocarea perioadei și validarea situațiilor lunare](situatii-lunare-validare-si-blocarea-perioadei.md)"
+msgstr "[Locking the period and validating the monthly statements](situatii-lunare-validare-si-blocarea-perioadei.md)"
+

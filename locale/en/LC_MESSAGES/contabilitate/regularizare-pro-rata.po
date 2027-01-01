@@ -1,0 +1,215 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Regularizarea anuală a pro-ratei TVA"
+msgstr "Annual VAT pro rata adjustment"
+
+msgid "În cursul anului deduceți achizițiile comune cu o pro-rata provizorie. După încheierea anului calculați pro-rata definitivă, din operațiunile realizate efectiv. Diferența de TVA se regularizează printr-o notă contabilă datată în decembrie, care intră în ultimul decont al anului."
+msgstr "During the year, you deduct the shared purchases with a provisional pro rata. After the year ends, you calculate the final pro rata from the transactions actually carried out. The VAT difference is adjusted through a journal entry dated in December, which goes into the last VAT return of the year."
+
+msgid "Faceți regularizarea înainte de a depune și de a închide decontul pe decembrie sau pe trimestrul IV. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "Do the adjustment before you file and close the VAT return for December or for the fourth quarter. The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Toate facturile de furnizor ale anului sunt confirmate și [pre-verificate](deductibilitate-tva.md)."
+msgstr "All vendor bills of the year are confirmed and [pre-checked](deductibilitate-tva.md)."
+
+msgid "Pro-rata provizorie a anului este confirmată."
+msgstr "The provisional pro rata of the year is confirmed."
+
+msgid "Aveți procentul definitiv. Odoo nu îl calculează din vânzări."
+msgstr "You have the final percentage. Odoo does not calculate it from the sales."
+
+msgid "Contul 635 folosit pentru pro-rata nu este și contul impozitului suplimentar pe sectoare (6351). Vedeți [configurarea](deductibilitate-tva.md)."
+msgstr "The account 635 used for the pro rata is not also the account of the additional sector tax (6351). See the [configuration](deductibilitate-tva.md)."
+
+msgid "Verificați în jurnalul de operațiuni diverse că nu există deja o regularizare pentru același an. Ecranul nu verifică acest lucru."
+msgstr "Check in the miscellaneous operations journal that there is no adjustment for the same year already. The screen does not check this."
+
+msgid "1. Introduceți pro-rata definitivă"
+msgstr "1\\. Enter the final pro rata"
+
+msgid "Deschideți **Contabilitate → Configurare → Configurare TVA deductibil → TVA pro-rata** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Configuration → VAT Deductibility Configuration → VAT Pro-rata** and click **New**."
+
+msgid "Completați anul, alegeți **Tip pro-rata**: **Definitivă**, scrieți procentul și apăsați **Confirmă**."
+msgstr "Fill in the year, set **Pro-rata type** to **Final**, enter the percentage and click **Confirm**."
+
+#, python-format
+msgid "Rotunjiți procentul definitiv în sus, la număr întreg: 69,2% devine 70%. Odoo nu îl rotunjește. Metoda de calcul se anexează la decont."
+msgstr "Round the final percentage up to a whole number: 69.2% becomes 70%. Odoo does not round it. Attach the calculation method to the VAT return."
+
+msgid "În exemplu, provizoria este 80%, iar definitiva 70%. Lista păstrează ambele pro-rate confirmate."
+msgstr "In the example, the provisional pro rata is 80% and the final one is 70%. The list keeps both confirmed pro ratas."
+
+msgid "După această confirmare, pre-verificarea pe anul încheiat semnalează liniile deduse cu 80%. Este normal. Nu modificați acele facturi, deoarece diferența se corectează prin nota de mai jos."
+msgstr "After this confirmation, the pre-check for the closed year flags the lines deducted at 80%. This is normal. Do not change those bills, because the difference is corrected by the entry below."
+
+msgid "2. Calculați diferența"
+msgstr "2\\. Calculate the difference"
+
+msgid "Ecranul **Regularizare Anuală Pro-rata TVA** nu are intrare în meniu. Cereți consultantului sau administratorului linkul direct și salvați-l la favorite."
+msgstr "The **Annual VAT Pro-rata Regularization** screen has no menu entry. Ask your consultant or administrator for the direct link and save it to your favourites."
+
+msgid "Verificați **Anul fiscal** ①. Odoo propune anul anterior."
+msgstr "Check **Fiscal Year** ①. Odoo proposes the previous year."
+
+msgid "Alegeți **Pro-rata provizorie** ② și **Pro-rata definitivă** ③."
+msgstr "Select **Provisional Pro-rata** ② and **Final Pro-rata** ③."
+
+msgid "Apăsați **Calculează** ④."
+msgstr "Click **Compute** ④."
+
+msgid "![Fereastra de regularizare cu anul 2026 și cele două pro-rate alese](images/ded_09_regularizare.png)"
+msgstr "![The adjustment window with the year 2026 and the two pro ratas selected](images/ded_09_regularizare.png)"
+
+msgid "Fereastra de regularizare cu anul 2026 și cele două pro-rate alese"
+msgstr "The adjustment window with the year 2026 and the two pro ratas selected"
+
+msgid "Calculul pornește de la tot TVA-ul liniilor marcate **Pro-rata** din facturile de furnizor postate, după data contabilă. Notele de credit îl scad. Liniile cu afectare directă nu intră."
+msgstr "The calculation starts from all the VAT on the lines marked **Pro-rata** in the posted vendor bills, by accounting date. Credit notes reduce it. Lines with direct allocation are not included."
+
+msgid "**Atenție la TVA la încasare:** calculul include și TVA de pe facturile încă neplătite, care nu este dedusă. Dacă aveți astfel de facturi în pro-rata, calculați diferența separat și faceți nota manual."
+msgstr "**Warning for VAT on payment:** the calculation also includes the VAT on bills not yet paid, which is not deducted. If you have such bills in the pro rata, calculate the difference separately and make the entry by hand."
+
+msgid "În exemplu, TVA-ul comun este 315 lei: 210 din chirie și 105 din curățenie. S-au dedus 252 lei (80%). Cu 70% trebuiau deduși 220,50 lei ①. Diferența este de 31,50 lei dedusă în plus."
+msgstr "In the example, the shared VAT is 315 lei: 210 from the rent and 105 from the cleaning. 252 lei were deducted (80%). At 70%, 220.50 lei should have been deducted ①. The difference is 31.50 lei deducted in excess."
+
+msgid "3. Generați nota"
+msgstr "3\\. Generate the entry"
+
+msgid "Alegeți **Jurnal ajustare** ②, un jurnal de operațiuni diverse."
+msgstr "Select **Adjustment Journal** ②, a miscellaneous operations journal."
+
+msgid "Verificați **Data ajustare**: trebuie să fie în decembrie. Odoo propune 31 decembrie."
+msgstr "Check **Adjustment Date**: it must be in December. Odoo proposes 31 December."
+
+msgid "Verificați **Cont TVA deductibilă (4426)** ③ și **Cont TVA nedeductibilă (635x)** ④. Al doilea este contul 635 din jurnalul de achiziții."
+msgstr "Check **Deductible VAT Account (4426)** ③ and **Non-Deductible VAT Account (635x)** ④. The second is account 635 from the purchase journal."
+
+msgid "Apăsați **Generează notă contabilă** ⑤."
+msgstr "Click **Generate Accounting Note** ⑤."
+
+msgid "![Rezultatul calculului, cu 31,50 lei dedus în plus și datele notei](images/ded_10_rezultat.png)"
+msgstr "![The calculation result, with 31.50 lei deducted in excess and the entry data](images/ded_10_rezultat.png)"
+
+msgid "Rezultatul calculului, cu 31,50 lei dedus în plus și datele notei"
+msgstr "The calculation result, with 31.50 lei deducted in excess and the entry data"
+
+msgid "Odoo postează nota și o deschide. Sensul ei depinde de rezultat:"
+msgstr "Odoo posts the entry and opens it. Its direction depends on the result:"
+
+msgid "Rezultat"
+msgstr "Result"
+
+msgid "Nota"
+msgstr "Entry"
+
+msgid "Definitiva este mai mare: ați dedus prea puțin."
+msgstr "The final percentage is higher: you deducted too little."
+
+msgid "4426 = 635"
+msgstr "4426 = 635"
+
+msgid "Definitiva este mai mică: ați dedus prea mult."
+msgstr "The final percentage is lower: you deducted too much."
+
+msgid "635 = 4426"
+msgstr "635 = 4426"
+
+msgid "Nu există diferență."
+msgstr "There is no difference."
+
+msgid "Nu se generează notă."
+msgstr "No entry is generated."
+
+msgid "![Nota de regularizare: 31,50 lei în debitul 635100 și în creditul 442600](images/ded_11_nota.png)"
+msgstr "![The adjustment entry: 31.50 lei debit of 635100 and credit of 442600](images/ded_11_nota.png)"
+
+msgid "Nota de regularizare: 31,50 lei în debitul 635100 și în creditul 442600"
+msgstr "The adjustment entry: 31.50 lei debit of 635100 and credit of 442600"
+
+msgid "4. Verificați decontul"
+msgstr "4\\. Check the VAT return"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Declarație 300** și alegeți decembrie ①."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → D300 Declaration** and select December ①."
+
+msgid "Verificați rd. 31 ②, rd. 34 ③ și rd. 35 ④."
+msgstr "Check row 31 ②, row 34 ③ and row 35 ④."
+
+msgid "![Declarația 300 pe decembrie 2026: rd. 31 este 934,50, rd. 34 este -31,50, rd. 35 este 903,00](images/ded_12_d300.png)"
+msgstr "![The D300 return for December 2026: row 31 is 934.50, row 34 is -31.50, row 35 is 903.00](images/ded_12_d300.png)"
+
+msgid "Declarația 300 pe decembrie 2026: rd. 31 este 934,50, rd. 34 este -31,50, rd. 35 este 903,00"
+msgstr "The D300 return for December 2026: row 31 is 934.50, row 34 is -31.50, row 35 is 903.00"
+
+msgid "Linia 4426 a notei ajunge singură la rd. 34 **Ajustări pro-rata / ajustări de taxă**. Rândul 35 devine 903 lei, adică 934,50 minus 31,50. După această verificare, [închideți luna](inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)."
+msgstr "The 4426 line of the entry goes automatically to row 34 **Pro-Rata Adjustments / Tax Adjustments**. Row 35 becomes 903 lei, that is 934.50 minus 31.50. After this check, [close the month](inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare cererea de a data ajustarea în decembrie."
+msgstr "You are asked to date the adjustment in December."
+
+msgid "Puneți în **Data ajustare** o zi din decembrie a anului regularizat."
+msgstr "In **Adjustment Date**, enter a day in December of the year being adjusted."
+
+msgid "Decontul pe decembrie este deja depus sau perioada blocată."
+msgstr "The December VAT return is already filed or the period is locked."
+
+msgid "Înscrieți diferența la regularizări, în decontul perioadei în care constatați eroarea. Ecranul acceptă numai o dată din decembrie, deci faceți nota manual."
+msgstr "Enter the difference on the adjustment rows, in the return of the period in which you find the error. The screen accepts only a December date, so make the entry by hand."
+
+msgid "Ați generat nota cu un procent greșit."
+msgstr "You generated the entry with a wrong percentage."
+
+msgid "Stornați nota, corectați pro-rata, apoi calculați din nou și verificați suma."
+msgstr "Reverse the entry, correct the pro rata, then calculate again and check the amount."
+
+msgid "Diferența este zero, deși procentele diferă."
+msgstr "The difference is zero, although the percentages differ."
+
+msgid "Facturile au deja procentul definitiv. Nu înregistrați nimic."
+msgstr "The bills already have the final percentage. Do not record anything."
+
+msgid "Aveți imobilizări sau investiții cu destinație mixtă."
+msgstr "You have fixed assets or investments with mixed use."
+
+msgid "După primul an, ajustați anual o cincime din TVA la bunurile mobile și o douăzecime la imobile. Odoo nu face acest calcul."
+msgstr "After the first year, adjust each year one fifth of the VAT for movable goods and one twentieth for immovable property. Odoo does not make this calculation."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[TVA deductibil integral, parțial sau nedeductibil](deductibilitate-tva.md)"
+msgstr "[Fully, partially or non-deductible VAT](deductibilitate-tva.md)"
+
+msgid "[Decontul de TVA (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+msgstr "[The VAT return (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+
+msgid "[Închiderea lunii și a anului](inchiderea-lunii-si-a-anului.md)"
+msgstr "[Month and year closing](inchiderea-lunii-si-a-anului.md)"
+

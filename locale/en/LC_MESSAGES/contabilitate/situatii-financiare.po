@@ -1,0 +1,244 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Situațiile financiare anuale"
+msgstr "The annual financial statements"
+
+msgid "Pentru o entitate mică, situațiile financiare anuale cuprind bilanțul prescurtat (F10), contul de profit și pierdere (F20) și notele explicative. Le însoțesc datele informative (F30), situația activelor imobilizate (F40), raportul administratorilor, propunerea de repartizare a profitului și declarația de răspundere a conducerii. Odoo calculează F10, F20 și o parte din F30 și produce fișierul XML pe care îl validați și îl depuneți. Semnarea și transmiterea se fac în afara Odoo."
+msgstr "For a small entity, the annual financial statements include the abbreviated balance sheet (F10), the profit and loss account (F20) and the explanatory notes. They come with the informative data (F30), the statement of fixed assets (F40), the administrators' report, the proposal for profit distribution and the management's statement of responsibility. Odoo calculates F10, F20 and part of F30, and produces the XML file that you validate and submit. Signing and sending are done outside Odoo."
+
+msgid "Odoo generează deocamdată numai formularul pentru entități mici (S1003). Dacă firma este microentitate sau entitate mijlocie ori mare, completați formularul potrivit în afara Odoo. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "For now, Odoo generates only the form for small entities (S1003). If the company is a micro-entity or a medium-sized or large entity, fill in the suitable form outside Odoo. The screens appear only if the functions are installed in your database."
+
+msgid "Exemplul folosește Compania Demo SRL, anul 2026: cifra de afaceri de 150.000 lei și profit net de 22.113 lei. Firma este în primul an de activitate, a ales formatul pentru entități mici și plătește impozit pe profit de 16%. Microentitatea este o categorie contabilă, după mărime, și nu este același lucru cu microîntreprinderea, care este un regim fiscal."
+msgstr "The example uses Compania Demo SRL, year 2026: a turnover of 150,000 lei and a net profit of 22,113 lei. The company is in its first year of activity, chose the format for small entities and pays 16% corporate income tax. A micro-entity is an accounting category, based on size, and it is not the same as a micro-enterprise, which is a tax regime."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Documentele anului sunt confirmate, extrasele sunt reconciliate, iar TVA, amortizarea și impozitul sunt înregistrate."
+msgstr "The documents of the year are confirmed, the bank statements are reconciled, and VAT, depreciation and the tax are recorded."
+
+msgid "Rezultatul anului precedent este trecut din contul 121 în contul 117."
+msgstr "The result of the previous year is moved from account 121 to account 117."
+
+msgid "Facturile plătite sunt reconciliate cu plățile. Altfel, F30 le arată ca plăți restante."
+msgstr "The paid invoices are reconciled with the payments. Otherwise, F30 shows them as overdue payments."
+
+msgid "Compania are CUI, adresă cu județ și cod CAEN (în secțiunea **Declarații ANAF România** din setări)."
+msgstr "The company has a tax ID (CUI), an address with county and a CAEN code (in the **Romanian ANAF Declarations** section of the settings)."
+
+msgid "Nota de [închidere a veniturilor și cheltuielilor](inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md) poate fi făcută înainte sau după generare. Contul de profit și pierdere nu o ia în calcul."
+msgstr "The [closing entry for income and expenses](inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md) can be made before or after the generation. The profit and loss account does not include it."
+
+msgid "1. Completați datele de depunere"
+msgstr "1\\. Fill in the submission data"
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea **Situații financiare anuale România**. Aceste date nu reies din contabilitate, deci le completați o singură dată."
+msgstr "Open **Accounting → Configuration → Settings**, section **Romanian Annual Financial Statements**. These data do not come from the accounting records, so you fill them in only once."
+
+msgid "Selectați **Formă de proprietate** ①."
+msgstr "Select **Ownership Form** ①."
+
+msgid "Completați **Administrator** ② și **Întocmitor** ③, cu numele și calitatea. Pentru calitățile de membru CECCAR completați și CIF-ul."
+msgstr "Fill in **Administrator** ② and **Preparer** ③, with name and capacity. For the CECCAR member capacities, also fill in the tax ID (CIF)."
+
+msgid "Verificați **Categoria entității** ④. Completați și **Nr. Registrul Comerțului**, apoi salvați."
+msgstr "Check **Entity Category** ④. Also fill in **Trade Register Number**, then save."
+
+msgid "![Setările situațiilor financiare: proprietate, administrator, întocmitor și categoria entității](images/sfn_1.png)"
+msgstr "![The financial statement settings: ownership, administrator, preparer and entity category](images/sfn_1.png)"
+
+msgid "Setările situațiilor financiare: proprietate, administrator, întocmitor și categoria entității"
+msgstr "The financial statement settings: ownership, administrator, preparer and entity category"
+
+msgid "Exportul se oprește dacă lipsește unul dintre aceste câmpuri sau codul CAEN."
+msgstr "The export stops if one of these fields or the CAEN code is missing."
+
+msgid "2. Verificați bilanțul (F10)"
+msgstr "2\\. Check the balance sheet (F10)"
+
+msgid "Deschideți **Contabilitate → Raportare → Rapoarte de extras → Situații financiare anuale**."
+msgstr "Open **Accounting → Reporting → Statement Reports → Annual Financial Statements**."
+
+msgid "Alegeți data **31.12.2026** ①. Raportul se deschide la data curentă."
+msgstr "Select the date **12/31/2026** ①. The report opens at the current date."
+
+msgid "Rămâneți pe **Cod 10 - Bilanț** ②."
+msgstr "Stay on **Code 10 - Balance Sheet** ②."
+
+msgid "Comparați totalurile cu balanța de verificare, inclusiv **CAPITALURI - TOTAL | 51** ③."
+msgstr "Compare the totals with the trial balance, including **EQUITY - TOTAL | 51** ③."
+
+msgid "![Bilanțul la 31.12.2026, cu data, fila Cod 10 și totalul capitalurilor](images/sfn_2.png)"
+msgstr "![The balance sheet at 12/31/2026, with the date, the Code 10 tab and the equity total](images/sfn_2.png)"
+
+msgid "Bilanțul la 31.12.2026, cu data, fila Cod 10 și totalul capitalurilor"
+msgstr "The balance sheet at 12/31/2026, with the date, the Code 10 tab and the equity total"
+
+msgid "**Atenție la TVA de recuperat (contul 4424).** Bilanțul nu o arată la **Creanțe**, ci o scade din **Datorii**. În exemplu, balanța are active de 268.500 lei, iar bilanțul arată 266.400 lei. Diferența de 2.100 lei este TVA de recuperat, iar datoriile apar cu 44.287 lei în loc de 46.387 lei. Bilanțul rămâne echilibrat, deci exportul nu vă avertizează. Nu faceți notă contabilă, ci corectați formularul înainte de depunere: măriți cu soldul contului 4424 creanțele, totalul activelor circulante și datoriile sub un an. În exemplu, creanțele devin 33.600 lei, activele circulante 218.500 lei, iar datoriile 46.387 lei. Activele circulante nete și capitalurile nu se schimbă. Validați apoi din nou."
+msgstr "**Warning about VAT to be recovered (account 4424).** The balance sheet does not show it under **Receivables**, but subtracts it from **Payables**. In the example, the trial balance has assets of 268,500 lei, and the balance sheet shows 266,400 lei. The difference of 2,100 lei is the VAT to be recovered, and the payables appear as 44,287 lei instead of 46,387 lei. The balance sheet stays balanced, so the export does not warn you. Do not make a journal entry. Correct the form before submission: increase the receivables, the total current assets and the payables within one year by the balance of account 4424. In the example, the receivables become 33,600 lei, the current assets 218,500 lei, and the payables 46,387 lei. Net current assets and equity do not change. Then validate again."
+
+msgid "Un avertisment galben apare dacă rezultatul din bilanț diferă de cel din contul de profit și pierdere. De obicei, rezultatul anului precedent a rămas în 121."
+msgstr "A yellow warning appears if the result in the balance sheet differs from the one in the profit and loss account. Usually, the result of the previous year stayed in 121."
+
+msgid "3. Verificați contul de profit și pierdere (F20)"
+msgstr "3\\. Check the profit and loss account (F20)"
+
+msgid "Deschideți fila **Cod 20 - Contul de profit și pierdere** ①."
+msgstr "Open the **Code 20 - Profit and Loss** tab ①."
+
+msgid "Verificați rezultatul net ②. În exemplu, veniturile de 150.000 lei minus cheltuielile de 123.675 lei și impozitul de 4.212 lei dau un profit de 22.113 lei."
+msgstr "Check the net result ②. In the example, the income of 150,000 lei minus the expenses of 123,675 lei and the tax of 4,212 lei gives a profit of 22,113 lei."
+
+msgid "![Contul de profit și pierdere pe 2026, cu profitul net](images/sfn_3.png)"
+msgstr "![The profit and loss account for 2026, with the net profit](images/sfn_3.png)"
+
+msgid "Contul de profit și pierdere pe 2026, cu profitul net"
+msgstr "The profit and loss account for 2026, with the net profit"
+
+msgid "Verificați în această filă. Meniul separat de profit și pierdere poate deschide altă variantă, cea pentru microentități."
+msgstr "Check on this tab. The separate profit and loss menu can open another variant, the one for micro-entities."
+
+msgid "4. Verificați datele informative (F30)"
+msgstr "4\\. Check the informative data (F30)"
+
+msgid "Deschideți fila **Cod 30 - Date informative (pre-completare)** ① și desfășurați rândul de titlu."
+msgstr "Open the **Code 30 - Informative Data (auto-fill)** tab ① and expand the title row."
+
+msgid "Citiți banda galbenă ②. Rândurile enumerate nu ajung în fișier, deci le completați manual în formularul ANAF."
+msgstr "Read the yellow banner ②. The rows listed there do not go into the file, so fill them in manually in the ANAF form."
+
+msgid "Citiți banda albastră ③. Rândurile enumerate ajung în fișier numai cu o parte din coloane."
+msgstr "Read the blue banner ③. The rows listed there go into the file only with some of the columns."
+
+msgid "![Datele informative, cu cele două benzi și butonul Completează rânduri manuale](images/sfn_4.png)"
+msgstr "![The informative data, with the two banners and the Fill manual rows button](images/sfn_4.png)"
+
+msgid "Datele informative, cu cele două benzi și butonul Completează rânduri manuale"
+msgstr "The informative data, with the two banners and the Fill manual rows button"
+
+msgid "**Atenție la datorii.** Rândul „VIII. Datorii cu scadența sub 1 an” arată doar furnizorii, 31.000 lei. Lipsesc 15.387 lei, contribuții și impozite. Completați datoriile pe feluri, după balanța de verificare."
+msgstr "**Warning about payables.** The row \"VIII. Payables due within 1 year\" shows only the suppliers, 31,000 lei. 15,387 lei of contributions and taxes are missing. Fill in the payables by type, according to the trial balance."
+
+msgid "Plățile restante și scadențele sunt calculate după reconcilierile existente în momentul în care deschideți raportul. O plată primită în 2027 și reconciliată cu o factură din 2026 poate schimba cifrele, deci verificați-le față de situația de la 31 decembrie."
+msgstr "Overdue payments and due dates are calculated from the reconciliations that exist when you open the report. A payment received in 2027 and reconciled with a 2026 invoice can change the figures, so check them against the situation at 31 December."
+
+msgid "5. Completați rândurile manuale"
+msgstr "5\\. Fill in the manual rows"
+
+msgid "Numărul de salariați, structura capitalului și cheltuielile de cercetare nu pot fi deduse din contabilitate."
+msgstr "The number of employees, the capital structure and the research expenses cannot be derived from the accounting records."
+
+msgid "Apăsați **Completează rânduri manuale**, butonul ④ din imaginea de mai sus."
+msgstr "Click **Fill manual rows**, button ④ in the image above."
+
+msgid "Completați numărul mediu de salariați ① și numărul efectiv la 31 decembrie ②."
+msgstr "Fill in the average number of employees ① and the actual number at 31 December ②."
+
+msgid "Reveniți la listă și verificați că ambele valori au rămas salvate."
+msgstr "Go back to the list and check that both values are saved."
+
+msgid "![Rândurile manuale, cu numărul mediu și numărul efectiv de salariați](images/sfn_5.png)"
+msgstr "![The manual rows, with the average and the actual number of employees](images/sfn_5.png)"
+
+msgid "Rândurile manuale, cu numărul mediu și numărul efectiv de salariați"
+msgstr "The manual rows, with the average and the actual number of employees"
+
+msgid "Fără salariați, ignorați avertismentul „Numărul mediu de salariați (F30 rd. 19) este 0”."
+msgstr "If you have no employees, ignore the warning \"The average number of employees (F30 row 19) is 0.\""
+
+msgid "6. Generați fișierul, validați și depuneți"
+msgstr "6\\. Generate the file, validate and submit"
+
+msgid "Reveniți pe fila **Cod 10 - Bilanț** și apăsați **Export depunere ANAF (set complet)** ①. Acesta este fișierul de depus. Butonul ② produce un fișier de lucru pentru un singur formular, care nu se depune."
+msgstr "Go back to the **Code 10 - Balance Sheet** tab and click **Export ANAF submission (full set)** ①. This is the file to submit. Button ② produces a working file for a single form, which you do not submit."
+
+msgid "![Cele două butoane de export de pe bilanț](images/sfn_6.png)"
+msgstr "![The two export buttons on the balance sheet](images/sfn_6.png)"
+
+msgid "Cele două butoane de export de pe bilanț"
+msgstr "The two export buttons on the balance sheet"
+
+msgid "Înainte de export, Odoo verifică dacă totalurile se leagă între ele. Dacă nu, se oprește și enumeră regulile încălcate. Fișierul are formularele F10, F20 și F30. Formularul 40 este obligatoriu, dar nu intră în fișier, deci îl completați manual."
+msgstr "Before the export, Odoo checks that the totals agree with each other. If they do not, it stops and lists the broken rules. The file contains forms F10, F20 and F30. Form 40 is mandatory but is not included in the file, so fill it in manually."
+
+msgid "Fișierul duce coloana de la sfârșitul exercițiului. Verificați în formularul ANAF coloana de la începutul exercițiului. În primul an de activitate, ea este zero."
+msgstr "The file carries the column for the end of the financial year. In the ANAF form, check the column for the start of the financial year. In the first year of activity, it is zero."
+
+msgid "Validați fișierul cu DUKIntegrator și cu validatorul de bilanț S1003, descărcat de pe site-ul ANAF."
+msgstr "Validate the file with DUKIntegrator and with the S1003 balance sheet validator, downloaded from the ANAF website."
+
+msgid "După aprobarea în adunarea generală, atașați la PDF-ul ANAF fișierul XML și arhiva zip cu documentele cerute de lege și cu prima pagină semnată."
+msgstr "After approval by the general meeting, attach to the ANAF PDF the XML file and the zip archive with the documents required by law and with the signed first page."
+
+msgid "Semnați PDF-ul cu certificat digital calificat și depuneți-l pe e-guvernare.ro."
+msgstr "Sign the PDF with a qualified digital certificate and submit it on e-guvernare.ro."
+
+msgid "Termenul pentru societăți a fost 31 mai inclusiv la exercițiul 2025. Verificați ordinul pentru exercițiul 2026 înainte de depunere."
+msgstr "For companies, the deadline for the 2025 financial year was 31 May inclusive. Check the order for the 2026 financial year before submission."
+
+msgid "Păstrați fișierul și recipisa împreună cu dosarul anului."
+msgstr "Keep the file and the receipt together with the file of the year."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What you do"
+
+msgid "Firma nu a avut nicio activitate de la înființare."
+msgstr "The company has had no activity since it was founded."
+
+msgid "Depuneți [declarația de inactivitate](situatii-financiare-note-si-raport.md) în locul bilanțului."
+msgstr "Submit the [inactivity declaration](situatii-financiare-note-si-raport.md) instead of the balance sheet."
+
+msgid "Apare avertismentul despre categoria entității."
+msgstr "The warning about the entity category appears."
+
+msgid "Verificați categoria. Fișierul S1003 nu este potrivit pentru microentități sau entități mari."
+msgstr "Check the category. The S1003 file is not suitable for micro-entities or large entities."
+
+msgid "Exportul se oprește cu „Antetul depunerii ANAF e incomplet”."
+msgstr "The export stops with \"The ANAF submission header is incomplete\"."
+
+msgid "Completați câmpurile enumerate în mesaj."
+msgstr "Fill in the fields listed in the message."
+
+msgid "Ați modificat un document după export."
+msgstr "You changed a document after the export."
+
+msgid "Generați din nou fișierul și validați-l din nou."
+msgstr "Generate the file again and validate it again."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Registrul-inventar anual](registru-inventar.md)"
+msgstr "[The annual inventory register](registru-inventar.md)"
+
+msgid "[Note explicative, raportul administratorilor și declarația de inactivitate](situatii-financiare-note-si-raport.md)"
+msgstr "[Explanatory notes, administrators' report and inactivity declaration](situatii-financiare-note-si-raport.md)"
+
+msgid "[Impozitul pe profit](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md)"
+msgstr "[Corporate income tax](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md)"
+
+msgid "[Depunerea declarațiilor](depunere-declaratii.md)"
+msgstr "[Submitting declarations](depunere-declaratii.md)"
+

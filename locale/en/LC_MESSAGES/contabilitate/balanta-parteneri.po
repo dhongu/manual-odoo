@@ -1,0 +1,232 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Balanța analitică pe parteneri"
+msgstr "Analytical partner trial balance"
+
+msgid "Balanța de verificare arată fiecare cont de terți cu un singur total. **Balanța analitică pe parteneri** desface același cont pe clienți și furnizori, cu solduri inițiale, rulaje și solduri finale. O folosiți la închiderea lunii și a anului, la pregătirea confirmărilor de sold și când banca cere situația creanțelor și a datoriilor."
+msgstr "The trial balance shows each partner account with a single total. The **analytical partner trial balance** splits the same account by customers and suppliers, with opening balances, turnover and closing balances. Use it at month-end and year-end closing, when you prepare balance confirmations, and when the bank asks for the list of receivables and payables."
+
+msgid "Raportul nu face note contabile. El conține numai conturile de terți, fără bancă, venituri sau cheltuieli, deci totalul debit nu este egal cu totalul credit. Ecranele apar numai dacă funcția este instalată în baza dumneavoastră."
+msgstr "The report does not create journal entries. It contains only the partner accounts, without bank, income or expense accounts, so the total debit is not equal to the total credit. The screens appear only if the function is installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Documentele perioadei sunt confirmate, iar plățile sunt reconciliate."
+msgstr "The documents of the period are confirmed, and the payments are reconciled."
+
+msgid "Notele manuale pe conturile de terți au partenerul completat."
+msgstr "The manual entries on partner accounts have the partner filled in."
+
+msgid "Firma are România ca țară și aveți drepturi de contabil."
+msgstr "The company has Romania as country, and you have accountant access rights."
+
+msgid "1. Alegeți raportul și perioada"
+msgstr "1\\. Select the report and the period"
+
+msgid "Deschideți **Contabilitate → Raportare → Registre → Balanța de verificare**."
+msgstr "Open **Accounting → Reporting → Ledgers → Trial Balance**."
+
+msgid "Apăsați **Raport:** și alegeți **Balanță analitică pe parteneri (5 coloane) (RO)** ①."
+msgstr "Click **Report:** and select **Partner Trial Balance (5 columns) (RO)** ①."
+
+msgid "Alegeți perioada cu butonul de dată. În exemplu, decembrie 2026."
+msgstr "Select the period with the date button. In the example, December 2026."
+
+msgid "![Lista de variante a balanței, cu balanța pe parteneri cu 5 coloane încadrată](images/blp_01_alegere.png)"
+msgstr "![The list of trial balance variants, with the 5-column partner trial balance framed](images/blp_01_alegere.png)"
+
+msgid "Lista de variante a balanței, cu balanța pe parteneri cu 5 coloane încadrată"
+msgstr "The list of trial balance variants, with the 5-column partner trial balance framed"
+
+msgid "Varianta cu 5 coloane arată soldul inițial al anului, sumele precedente, rulajul perioadei, suma totală și soldul final. Varianta cu 4 coloane cuprinde sumele precedente în soldul inițial al perioadei."
+msgstr "The 5-column variant shows the opening balance of the year, the previous amounts, the turnover of the period, the total amount and the closing balance. The 4-column variant includes the previous amounts in the opening balance of the period."
+
+msgid "2. Verificați conturile incluse"
+msgstr "2\\. Check the included accounts"
+
+msgid "Butonul **Cont** ② arată ce intră în raport. Implicit sunt bifate **Creanță**, **Datorie**, **Avansuri (409, 419)** și **Alte conturi de terți (405, 408, 413, 418, 451-456)** ①."
+msgstr "The **Account** button ② shows what goes into the report. By default, **Receivable**, **Payable**, **Advances (409, 419)** and **Other partner accounts (405, 408, 413, 418, 451-456)** are selected ①."
+
+msgid "![Filtrul Cont, cu avansurile și alte conturi de terți bifate](images/blp_02_conturi.png)"
+msgstr "![The Account filter, with advances and other partner accounts selected](images/blp_02_conturi.png)"
+
+msgid "Filtrul Cont, cu avansurile și alte conturi de terți bifate"
+msgstr "The Account filter, with advances and other partner accounts selected"
+
+msgid "Variantele **necomerciale** rămân nebifate. Astfel, salariile de pe 421 nu apar pe fiecare angajat într-un document trimis în afara firmei. Dacă banca cere numai clienți și furnizori, debifați **Alte conturi de terți**."
+msgstr "The **Non Trade** variants remain unselected. As a result, the salaries on 421 do not appear for each employee in a document that you send outside the company. If the bank asks only for customers and suppliers, clear **Other partner accounts**."
+
+msgid "3. Citiți balanța"
+msgstr "3\\. Read the trial balance"
+
+msgid "![Balanța pe parteneri pe decembrie 2026, cu rândul contului 401 și rândul Fără partener](images/blp_03_balanta.png)"
+msgstr "![The partner trial balance for December 2026, with the row of account 401 and the Without partner row](images/blp_03_balanta.png)"
+
+msgid "Balanța pe parteneri pe decembrie 2026, cu rândul contului 401 și rândul Fără partener"
+msgstr "The partner trial balance for December 2026, with the row of account 401 and the Without partner row"
+
+msgid "Sub fiecare cont apar partenerii, cu codul fiscal. Rândul contului 401 ① arată la sold final 295 lei debit și 7.228 lei credit:"
+msgstr "Under each account, the partners appear with their tax ID. The row of account 401 ① shows a closing balance of 295 lei debit and 7,228 lei credit:"
+
+msgid "Carburanți Demo a primit 900 lei pentru o factură de 605 lei, deci are 295 lei pe debit;"
+msgstr "Carburanți Demo received 900 lei for an invoice of 605 lei, so it has 295 lei on the debit side;"
+
+msgid "ceilalți furnizori au de primit 7.228 lei, pe credit."
+msgstr "the other suppliers must still receive 7,228 lei, on the credit side."
+
+msgid "Soldurile debitoare și creditoare nu se compensează între parteneri. Un furnizor cu sold debitor este de regulă un avans sau o plată în plus, pe care trebuie să o lămuriți."
+msgstr "Debit and credit balances are not offset between partners. A supplier with a debit balance is usually an advance or an overpayment, which you must clarify."
+
+msgid "Rândul **Fără partener** ② adună notele fără partener. În exemplu, 250 lei pe 462 sunt o sumă încasată și neidentificată. Apăsați pe suma de pe rând, deschideți nota și completați partenerul înainte de a trimite balanța."
+msgstr "The **Without partner** row ② collects the entries that have no partner. In the example, 250 lei on 462 is an amount received but not identified. Click the amount on the row, open the entry and fill in the partner before you send the trial balance."
+
+msgid "Pentru PDF, apăsați **Tipăriți** ③. Pentru Excel, apăsați pictograma roții de lângă titlu și alegeți **XLSX**."
+msgstr "For a PDF, click **Print** ③. For Excel, click the gear icon next to the title and select **XLSX**."
+
+msgid "4. Filtrați un partener"
+msgstr "4\\. Filter a partner"
+
+msgid "Apăsați **Parteneri** ① și alegeți furnizorul. Rămân numai rândurile lui, pe toate conturile."
+msgstr "Click **Partners** ① and select the supplier. Only its rows remain, on all accounts."
+
+msgid "![Balanța filtrată pe Distribuție Demo SRL: datorie pe 401 și avans pe 409](images/blp_04_partener.png)"
+msgstr "![The trial balance filtered on Distribuție Demo SRL: a payable on 401 and an advance on 409](images/blp_04_partener.png)"
+
+msgid "Balanța filtrată pe Distribuție Demo SRL: datorie pe 401 și avans pe 409"
+msgstr "The trial balance filtered on Distribuție Demo SRL: a payable on 401 and an advance on 409"
+
+msgid "Distribuție Demo are o datorie de 2.630 lei pe 401 ② și un avans de 500 lei pe 409 ③. Cele două rămân distincte. Scoateți filtrul înainte de a exporta balanța completă."
+msgstr "Distribuție Demo has a payable of 2,630 lei on 401 ② and an advance of 500 lei on 409 ③. The two remain separate. Remove the filter before you export the full trial balance."
+
+msgid "5. Comparați cu balanța de verificare"
+msgstr "5\\. Compare with the trial balance"
+
+msgid "Alegeți la **Raport:** varianta **Balanța de verificare (5 coloane) (RO)**, pe aceeași perioadă. Comparați conturile 401 ①, 409 ②, 411 ③ și 462 ④."
+msgstr "In **Report:**, select the **Trial Balance (5 columns) (RO)** variant, for the same period. Compare accounts 401 ①, 409 ②, 411 ③ and 462 ④."
+
+msgid "![Balanța de verificare pe decembrie 2026, cu conturile de terți încadrate](images/blp_05_verificare.png)"
+msgstr "![The trial balance for December 2026, with the partner accounts framed](images/blp_05_verificare.png)"
+
+msgid "Balanța de verificare pe decembrie 2026, cu conturile de terți încadrate"
+msgstr "The trial balance for December 2026, with the partner accounts framed"
+
+msgid "Ce comparați"
+msgstr "What you compare"
+
+msgid "Rezultatul în exemplu"
+msgstr "Result in the example"
+
+msgid "Sume precedente și rulaj"
+msgstr "Previous amounts and turnover"
+
+msgid "Identice. La 401: 1.000 și 2.420, apoi 900 și 6.413."
+msgstr "Identical. On 401: 1,000 and 2,420, then 900 and 6,413."
+
+msgid "Sold final net"
+msgstr "Net closing balance"
+
+msgid "La 401, 7.228 credit minus 295 debit dă 6.933 credit, ca în balanța de verificare."
+msgstr "On 401, 7,228 credit minus 295 debit gives 6,933 credit, as in the trial balance."
+
+msgid "Total credit al raportului"
+msgstr "Total credit of the report"
+
+msgid "Nu se compară: balanța pe parteneri are numai terți."
+msgstr "Not comparable: the partner trial balance has only partner accounts."
+
+msgid "Soldurile de pe rândul contului pot arăta diferit, deoarece balanța de verificare le prezintă net. Dacă rulajele sau soldul net diferă, verificați filtrul **Cont** și perioada."
+msgstr "The balances on the account row can look different, because the trial balance shows them net. If the turnover or the net balance differs, check the **Account** filter and the period."
+
+msgid "6. Legați balanța de fișa partenerului și de confirmări"
+msgstr "6\\. Link the trial balance to the partner ledger and the confirmations"
+
+msgid "**Contabilitate → Raportare → Rapoarte partener → Registru Partener** arată un sold net pe partener. Bifați **Avansuri (409, 419)** la butonul **Cont** ①, deoarece aici intrarea este nebifată implicit."
+msgstr "**Accounting → Reporting → Partner Reports → Partner Ledger** shows one net balance for each partner. Select **Advances (409, 419)** in the **Account** button ①, because this option is not selected by default here."
+
+msgid "![Registrul Partener cu avansurile bifate](images/blp_06_registru.png)"
+msgstr "![The Partner Ledger with advances selected](images/blp_06_registru.png)"
+
+msgid "Registrul Partener cu avansurile bifate"
+msgstr "The Partner Ledger with advances selected"
+
+msgid "La Distribuție Demo ② soldul este -2.130 lei: avansul de 500 minus datoria de 2.630. La Carburanți Demo ③ este 295 lei. Săgeata din stânga partenerului arată liniile, cu contul fiecăreia. În bilanț, datoria și avansul rămân separate."
+msgstr "For Distribuție Demo ② the balance is -2,130 lei: the advance of 500 minus the payable of 2,630. For Carburanți Demo ③ it is 295 lei. The arrow to the left of the partner shows the lines, with the account of each one. In the balance sheet, the payable and the advance remain separate."
+
+msgid "Pentru inventarierea anuală, folosiți balanța ca listă de parteneri cu sold, apoi trimiteți [extrasele de cont](confirmarea-soldurilor-cu-partenerii-extras-de-cont.md). În extras, avansurile apar pe un rând separat și nu intră în sold."
+msgstr "For the annual stocktaking, use the trial balance as the list of partners with a balance, then send the [account statements](confirmarea-soldurilor-cu-partenerii-extras-de-cont.md). In the statement, advances appear on a separate row and are not included in the balance."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What you do"
+
+msgid "Lipsesc avansurile."
+msgstr "The advances are missing."
+
+msgid "Bifați **Avansuri (409, 419)** la **Cont**."
+msgstr "Select **Advances (409, 419)** in **Account**."
+
+msgid "Țineți sumele neclarificate pe 473."
+msgstr "You keep unclarified amounts on 473."
+
+msgid "Contul nu apare în raport. Verificați-l în [fișa de cont](fisa-de-cont.md)."
+msgstr "The account does not appear in the report. Check it in the [account ledger](fisa-de-cont.md)."
+
+msgid "Apar conturile de salarii."
+msgstr "The salary accounts appear."
+
+msgid "Debifați variantele necomerciale. Dacă un cont de personal tot apare, marcați-l **Necomercial** în planul de conturi."
+msgstr "Clear the non trade variants. If a personnel account still appears, mark it **Non Trade** in the chart of accounts."
+
+msgid "Un cont cu parteneri arată numai zerouri."
+msgstr "An account with partners shows only zeros."
+
+msgid "Avansul sau stornarea s-a închis complet în perioadă."
+msgstr "The advance or the reversal was closed completely within the period."
+
+msgid "Un client are sold creditor pe 411."
+msgstr "A customer has a credit balance on 411."
+
+msgid "Alocați încasarea pe factură. Dacă este un avans, emiteți factura de avans până la 15 a lunii următoare încasării; TVA este exigibilă la încasare."
+msgstr "Allocate the receipt to the invoice. If it is an advance, issue the advance invoice by the 15th of the month after the receipt; VAT is chargeable on receipt."
+
+msgid "Banca cere un cont care lipsește, de exemplu un împrumut."
+msgstr "The bank asks for an account that is missing, for example a loan."
+
+msgid "Anexați balanța de verificare analitică pentru acel cont."
+msgstr "Attach the analytical trial balance for that account."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Confirmarea soldurilor cu partenerii](confirmarea-soldurilor-cu-partenerii-extras-de-cont.md)"
+msgstr "[Partner balance confirmation](confirmarea-soldurilor-cu-partenerii-extras-de-cont.md)"
+
+msgid "[Fișa partenerului în valută](fisa-partenerului-in-valuta.md)"
+msgstr "[Partner ledger in foreign currency](fisa-partenerului-in-valuta.md)"
+
+msgid "[Rapoarte standard Odoo](rapoarte-standard-odoo.md)"
+msgstr "[Standard Odoo reports](rapoarte-standard-odoo.md)"
+
+msgid "[Închiderea lunii și a anului](inchiderea-lunii-si-a-anului.md)"
+msgstr "[Month-end and year-end closing](inchiderea-lunii-si-a-anului.md)"
+
