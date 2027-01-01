@@ -115,3 +115,5 @@ După validare, contabilul verifică tipurile și conturile, apoi apasă **Gener
 | Vreți să renunțați la inventar. | Apăsați **Anulează inventar**. Documentul revine în ciornă și liniile se pierd. |
 | Ați validat inventarul cu o cantitate greșită. | Un document validat nu se anulează. Faceți un inventar nou. |
 | Butonul **Validare inventar** nu apare. | La numărarea oarbă, apăsați întâi **Terminare numărare**. Verificați și rolul de administrator. |
+
+**Proces:** ST006
