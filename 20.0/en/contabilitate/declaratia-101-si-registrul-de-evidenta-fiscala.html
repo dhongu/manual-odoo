@@ -743,7 +743,7 @@
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>You have a posted calculation, with the <strong>Annual</strong> period for D101.</p></li>
+<li><p>You have a posted calculation, with the <strong>Annual</strong> period for D101. Exception: for the minimum turnover tax, the calculation stays in <strong>Draft</strong>.</p></li>
 <li><p>The company has the CUI (tax identification number), the address, the county and the CAEN code (activity code) filled in.</p></li>
 <li><p>In <strong>Accounting → Configuration → Settings</strong>, check the contact person and the <strong>Export Type</strong>.</p></li>
 </ul>
@@ -787,7 +787,7 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>The export button does not appear.</p></td>
-<td><p>Check that the period is <strong>Annual</strong> and that the calculation is posted.</p></td>
+<td><p>Check that the period is <strong>Annual</strong> and the calculation is posted. If you owe the minimum tax, do not post the calculation.</p></td>
 </tr>
 <tr class="row-odd"><td><p>A message about the CUI, the CAEN code or the county.</p></td>
 <td><p>Fill in the company data.</p></td>
@@ -802,7 +802,7 @@
 <td><p>The amount over the limit is no longer carried forward for sponsorships from 2024 onwards. The unused limit can be redirected until the D101 deadline. Check with the accountant, including the amounts from previous years.</p></td>
 </tr>
 <tr class="row-odd"><td><p>The company owes the minimum turnover tax.</p></td>
-<td><p>Do not submit the generated file. Fill in the declaration manually. See <a class="reference internal" href="impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.html#impozitul-minim-pe-cifra-de-afaceri"><span class="std std-ref">Minimum turnover tax</span></a>.</p></td>
+<td><p>Leave the calculation in <strong>Draft</strong>. Odoo does not generate D101 in this case. Fill in the declaration manually. See <a class="reference internal" href="impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.html#impozitul-minim-pe-cifra-de-afaceri"><span class="std std-ref">Minimum turnover tax</span></a>.</p></td>
 </tr>
 <tr class="row-even"><td><p>You made sponsorships.</p></td>
 <td><p>Also submit D107, by the same deadline.</p></td>
