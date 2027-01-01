@@ -57,6 +57,23 @@ procese/vanzari
 |---|---|---|
 | CH001 | [Înregistrare cheltuială nouă](procese/ch001.md) | [Aprobarea și rambursarea cheltuielilor](cheltuieli/aprobare-si-rambursare-cheltuieli.md)<br>[Înregistrare cheltuială nouă](cheltuieli/inregistrare-cheltuiala-noua.md) |
 
+## Configurare de bază
+
+| Cod | Proces | Articole |
+|---|---|---|
+| PB000 | Configurare inițială bază de date | [Configurarea inițială a companiei](administrare/configurare-initiala.md) |
+| PB001 | Gestionare Utilizatori | [Utilizatori și drepturi de acces](administrare/utilizatori.md) |
+| PB002 | Gestionare Jurnale | [Configurarea jurnalelor](contabilitate/jurnale-contabile.md) |
+| PB003 | Gestionare Monede | [Monede și cursuri de schimb](contabilitate/monede-si-cursuri.md) |
+| PB004 | Gestionare Metode de plată | [Configurarea metodelor de plată](contabilitate/metode-de-plata.md) |
+| PB005 | Gestionare Categorii de produse | [Categorii de produse](inventar/categorii-de-produse.md) |
+| PB006 | Definire Produs de Tip Serviciu | [Produse de tip serviciu](inventar/produs-serviciu.md) |
+| PB007 | Termene de plată | [Termene de plată în rate și în zile lucrătoare](contabilitate/termene-plata.md) |
+| PB009 | Gestionare Metode de Expediere | [Calculul costului de transport](vanzari/cost-transport.md) |
+| PB014 | Configurare Categorie de Produs Servicii Transport | [Calculul costului de transport](vanzari/cost-transport.md) |
+| PB015 | Aviz, Receptie, Transferuri, Facturi | [NIR, aviz de însoțire și alte documente de gestiune și transport](inventar/documente-gestiune.md) |
+| PB016 | Configurare multi-company | [Lucrul cu mai multe companii](administrare/mai-multe-companii.md) |
+
 ## Contabilitate
 
 | Cod | Proces | Articole |
@@ -69,6 +86,7 @@ procese/vanzari
 | CB007 | Registru de casă | [Registrul de casă](casierie/01-registrul-de-casa.md) |
 | CB008 | [Înregistrare avans client pe pro-forma](procese/cb008.md) | [Înregistrare avans client pe pro-formă](contabilitate/inregistrare-avans-client-pe-pro-forma.md) |
 | CB009 | [Urmărire plăți facturi scadente](procese/cb009.md) | [Urmărire plăți facturi scadente](contabilitate/urmarire-plati-facturi-scadente.md) |
+| CB010 | Inițializare conturi contabile | [Administrarea planului de conturi](contabilitate/plan-de-conturi.md)<br>[Preluarea soldurilor inițiale](contabilitate/solduri-initiale.md) |
 | CB011 | Înregistrare plată bon fiscal cu CUI | [Înregistrare plată bon fiscal cu CUI](contabilitate/inregistrare-plata-bon-fiscal-cu-cui.md) |
 | CB012 | Rapoarte standard Odoo | [Rapoarte standard Odoo](contabilitate/rapoarte-standard-odoo.md) |
 | CB013 | [Închidere de lună](procese/cb047.md) | [Închiderea de lună – checklist de închidere a perioadei](contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)<br>[Închiderea veniturilor și cheltuielilor prin contul 121](contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md)<br>[Situații lunare, validare și blocarea perioadei](contabilitate/situatii-lunare-validare-si-blocarea-perioadei.md) |

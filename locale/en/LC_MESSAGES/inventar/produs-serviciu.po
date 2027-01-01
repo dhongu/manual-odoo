@@ -1,0 +1,175 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Produse de tip serviciu"
+msgstr "Service products"
+
+msgid "Serviciile pe care le vindeți sau le cumpărați se definesc tot ca produse, dar fără stoc. Astfel, montajul, consultanța sau transportul apar pe oferte, pe comenzi și pe facturi la fel ca bunurile."
+msgstr "The services that you sell or purchase are also defined as products, but without stock. This way, installation, consulting or transport appear on quotations, orders and invoices in the same way as goods."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți dreptul de a crea produse."
+msgstr "You have the access right to create products."
+
+msgid "Contabilul a stabilit cota de TVA și conturile pentru fiecare fel de serviciu."
+msgstr "The accountant has set the VAT rate and the accounts for each type of service."
+
+msgid "Ați hotărât dacă facturați serviciul la comandă sau după ce este prestat."
+msgstr "You have decided whether you invoice the service at order or after it is provided."
+
+msgid "1. Pregătiți categoria serviciilor"
+msgstr "1\\. Prepare the service category"
+
+msgid "O categorie separată ține serviciile departe de conturile de marfă."
+msgstr "A separate category keeps the services away from the goods accounts."
+
+msgid "Deschideți **Inventar → Configurare → Produse → Categorii** și creați o categorie, de exemplu **Servicii de montaj**."
+msgstr "Open **Inventory → Configuration → Products → Categories** and create a category, for example **Installation services**."
+
+msgid "Înlocuiți contul de venituri propus cu cel indicat de contabil, de regulă **704** pentru servicii prestate."
+msgstr "Replace the proposed income account with the one indicated by the accountant, usually **704** for services provided."
+
+msgid "Înlocuiți contul de cheltuieli, de exemplu cu **628** pentru serviciile cumpărate de la terți."
+msgstr "Replace the expense account, for example with **628** for services purchased from third parties."
+
+msgid "**Atenție:** o categorie nouă pornește de la conturile de marfă, 707 și 607. Dacă nu le schimbați, veniturile din servicii ajung în contul mărfurilor."
+msgstr "**Warning:** a new category starts from the goods accounts, 707 and 607. If you do not change them, the income from services goes into the goods account."
+
+msgid "2. Creați serviciul"
+msgstr "2\\. Create the service"
+
+msgid "Deschideți **Inventar → Produse → Produse** și apăsați **Nou(ă)**."
+msgstr "Open **Inventory → Products → Products** and click **New**."
+
+msgid "Scrieți denumirea așa cum trebuie să apară pe factură."
+msgstr "Enter the name as it must appear on the invoice."
+
+msgid "La **Tip produs** ①, alegeți **Serviciu**, iar câmpurile legate de stoc dispar de pe formular."
+msgstr "In **Product Type** ①, select **Service**, and the stock-related fields disappear from the form."
+
+msgid "Păstrați bifat **Vânzări** dacă vindeți serviciul și **Achiziții** dacă îl și cumpărați."
+msgstr "Keep **Sales** selected if you sell the service and **Purchase** if you also buy it."
+
+msgid "3. Stabiliți facturarea, prețul și taxele"
+msgstr "3\\. Set the invoicing, the price and the taxes"
+
+msgid "La **Politică de facturare** ②, alegeți **Cantități comandate** dacă facturați imediat după confirmarea comenzii."
+msgstr "In **Invoicing Policy** ②, select **Ordered quantities** if you invoice immediately after the order is confirmed."
+
+msgid "Alegeți **Cantități livrate** dacă facturați numai ce ați prestat și ați notat pe comandă."
+msgstr "Select **Delivered quantities** if you invoice only what you have provided and recorded on the order."
+
+msgid "Completați **Preț vânzare** ③ fără TVA, dacă prețurile firmei sunt stabilite fără taxă."
+msgstr "Fill in **Sales Price** ③ without VAT, if the company prices are set without tax."
+
+msgid "Verificați **Taxe pe vânzări** ④ și **Taxe de achiziție** ⑤. Pentru servicii, taxa are litera **S**, de exemplu **21% S**."
+msgstr "Check **Sales Taxes** ④ and **Purchase Taxes** ⑤. For services, the tax has the letter **S**, for example **21% S**."
+
+msgid "Alegeți **Categorie** ⑥ și completați **Referință** ⑦ cu un cod intern, ca să găsiți serviciul mai repede."
+msgstr "Select **Category** ⑥ and fill in **Reference** ⑦ with an internal code, so that you find the service faster."
+
+msgid "![Un serviciu cu politica de facturare, prețul, taxele, categoria și referința](images/srv_01_general.png)"
+msgstr "![A service with the invoicing policy, the price, the taxes, the category and the reference](images/srv_01_general.png)"
+
+msgid "Un serviciu cu politica de facturare, prețul, taxele, categoria și referința"
+msgstr "A service with the invoicing policy, the price, the taxes, the category and the reference"
+
+msgid "Taxele se completează singure după ce alegeți **Serviciu**, dacă taxele implicite pentru servicii sunt stabilite în setări. Dacă apare o taxă cu litera **G**, schimbați-o."
+msgstr "The taxes are filled in automatically after you select **Service**, if the default taxes for services are set in the settings. If a tax with the letter **G** appears, change it."
+
+msgid "4. Stabiliți controlul facturilor de furnizor"
+msgstr "4\\. Set the vendor bill control"
+
+msgid "Dacă și cumpărați serviciul, Odoo compară factura furnizorului cu o cantitate de referință."
+msgstr "If you also purchase the service, Odoo compares the vendor bill with a reference quantity."
+
+msgid "Deschideți pagina **Achiziții** ① a serviciului."
+msgstr "Open the **Purchase** ① tab of the service."
+
+msgid "La **Politică control** ②, alegeți **Pe cantitățile comandate** dacă factura poate veni înainte de prestare."
+msgstr "In **Control Policy** ②, select **On ordered quantities** if the bill can arrive before the service is provided."
+
+msgid "Alegeți **Pe cantitățile primite** dacă înregistrați factura numai după ce confirmați pe comandă cantitatea prestată."
+msgstr "Select **On received quantities** if you record the bill only after you confirm the provided quantity on the order."
+
+msgid "![Pagina Achiziții a serviciului, cu politica de control a facturilor](images/srv_02_achizitii.png)"
+msgstr "![The Purchase tab of the service, with the bill control policy](images/srv_02_achizitii.png)"
+
+msgid "Pagina Achiziții a serviciului, cu politica de control a facturilor"
+msgstr "The Purchase tab of the service, with the bill control policy"
+
+msgid "5. Verificați serviciul pe o comandă"
+msgstr "5\\. Check the service on an order"
+
+msgid "Creați o ofertă cu serviciul și verificați prețul și cota de TVA."
+msgstr "Create a quotation with the service and check the price and the VAT rate."
+
+msgid "Confirmați comanda. Pentru un serviciu, Odoo nu creează livrare din stoc."
+msgstr "Confirm the order. For a service, Odoo does not create a delivery from stock."
+
+msgid "Creați factura în ciornă și verificați pe linie contul de venit, deoarece el vine de pe categorie."
+msgstr "Create the draft invoice and check the income account on the line, because it comes from the category."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul de facturare nu apare pe comandă"
+msgstr "The invoicing button does not appear on the order"
+
+msgid "Serviciul se facturează după cantitatea livrată. Completați cantitatea prestată pe linia comenzii."
+msgstr "The service is invoiced according to the delivered quantity. Fill in the provided quantity on the order line."
+
+msgid "Serviciul este prestat unei firme din alt stat"
+msgstr "The service is provided to a company in another country"
+
+msgid "Nu schimbați taxa pe produs. Poziția fiscală a clientului o înlocuiește pe document."
+msgstr "Do not change the tax on the product. The fiscal position of the customer replaces it on the document."
+
+msgid "Serviciul este transportul adăugat pe comandă"
+msgstr "The service is the transport added to the order"
+
+msgid "Vedeți [Calculul costului de transport](../vanzari/cost-transport.md)."
+msgstr "See [Calculating shipping costs](../vanzari/cost-transport.md)."
+
+msgid "Facturați după orele lucrate"
+msgstr "You invoice by the hours worked"
+
+msgid "Serviciul se leagă de proiecte și de pontaj. Opțiunile apar doar dacă aplicațiile sunt instalate."
+msgstr "The service is linked to projects and timesheets. The options appear only if the apps are installed."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Categorii de produse](categorii-de-produse.md)"
+msgstr "[Product categories](categorii-de-produse.md)"
+
+msgid "[Comanda de vânzare servicii](../vanzari/comanda-de-vanzare-servicii.md)"
+msgstr "[Sales order - services](../vanzari/comanda-de-vanzare-servicii.md)"
+
+msgid "[Achiziție de servicii](../achizitii/achizitie-de-servicii.md)"
+msgstr "[Purchase of services](../achizitii/achizitie-de-servicii.md)"
+
+msgid "**Proces:** PB006"
+msgstr "**Process:** PB006"
+

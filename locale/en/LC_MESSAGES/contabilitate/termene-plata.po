@@ -1,0 +1,193 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Termene de plată în rate și în zile lucrătoare"
+msgstr "Payment terms in installments and in working days"
+
+msgid "Termenul de plată calculează scadența facturii după condițiile convenite cu partenerul. El poate împărți factura în rate și poate ține cont de weekenduri și de sărbătorile legale."
+msgstr "The payment term calculates the due date of the invoice according to the conditions agreed with the partner. It can split the invoice into installments and can take weekends and public holidays into account."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți dreptul **Administrator** în aplicația **Contabilitate**."
+msgstr "You have the **Administrator** right in the **Accounting** app."
+
+msgid "Condițiile de plată sunt stabilite prin contract sau prin comandă."
+msgstr "The payment conditions are set in a contract or in an order."
+
+msgid "Generarea ratelor și zilele lucrătoare sunt funcții suplimentare. Dacă butoanele lipsesc, discutați cu echipa de implementare."
+msgstr "Installment generation and working days are additional functions. If the buttons are missing, talk to the implementation team."
+
+msgid "1. Creați un termen de plată"
+msgstr "1\\. Create a payment term"
+
+msgid "Deschideți **Contabilitate → Configurare → Facturare → Termene plată** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Configuration → Invoicing → Payment Terms** and click **New**."
+
+msgid "Scrieți o denumire ① clară, deoarece clientul o vede pe ofertă și pe factură."
+msgstr "Enter a clear name ①, because the customer sees it on the quotation and on the invoice."
+
+msgid "La **Datorat** ②, completați procentul sau suma fiecărei tranșe. Procentele trebuie să însumeze 100."
+msgstr "In **Due** ②, fill in the percentage or the amount of each installment. The percentages must add up to 100."
+
+msgid "La **După** ③, completați numărul de zile și momentul de la care se numără, de exemplu de la data facturii."
+msgstr "In **After** ③, fill in the number of days and the moment from which they are counted, for example from the invoice date."
+
+msgid "Verificați scadențele din **Previzualizare** ④, unde Odoo calculează un exemplu pentru 1.000 de lei."
+msgstr "Check the due dates in **Preview** ④, where Odoo calculates an example for 1,000 lei."
+
+msgid "![Un termen de plată cu avans de 30% și restul în 60 de zile](images/term_01_formular.png)"
+msgstr "![A payment term with a 30% advance and the rest in 60 days](images/term_01_formular.png)"
+
+msgid "Un termen de plată cu avans de 30% și restul în 60 de zile"
+msgstr "A payment term with a 30% advance and the rest in 60 days"
+
+msgid "2. Generați rate lunare"
+msgstr "2\\. Generate monthly installments"
+
+msgid "Când plata se face în mai multe rate egale, asistentul scrie liniile în locul dumneavoastră."
+msgstr "When the payment is made in several equal installments, the wizard writes the lines for you."
+
+msgid "Creați termenul doar cu denumirea, apoi apăsați **Generare rate**."
+msgstr "Create the term with only the name, then click **Create Rate**."
+
+msgid "La **Tip** ①, alegeți **Procent** dacă termenul se folosește la facturi cu valori diferite sau **Sumă fixă** pentru o sumă convenită."
+msgstr "In **Type** ①, select **Percent** if the term is used for invoices with different values or **Fixed Amount** for an agreed amount."
+
+msgid "Completați ziua din lună ② în care este scadentă fiecare rată și numărul de rate ③."
+msgstr "Fill in the day of the month ② on which each installment is due and the number of installments ③."
+
+msgid "La **Avans** ④, scrieți procentul sau suma scadentă la data facturii. Este prima tranșă a facturii, nu un avans încasat înainte de livrare."
+msgstr "In **Advance** ④, enter the percentage or the amount due on the invoice date. It is the first installment of the invoice, not an advance collected before delivery."
+
+msgid "Apăsați **Aplică** ⑤, iar liniile vechi ale termenului sunt înlocuite cu cele calculate de asistent."
+msgstr "Click **Apply** ⑤, and the old lines of the term are replaced with the ones calculated by the wizard."
+
+msgid "![Asistentul de generare a ratelor, cu avans de 30% și trei rate pe data de 15](images/term_02_rate.png)"
+msgstr "![The installment generation wizard, with a 30% advance and three installments on the 15th](images/term_02_rate.png)"
+
+msgid "Asistentul de generare a ratelor, cu avans de 30% și trei rate pe data de 15"
+msgstr "The installment generation wizard, with a 30% advance and three installments on the 15th"
+
+msgid "Verificați sumele și datele ratelor ① înainte de a folosi termenul. Ultima rată preia diferența din rotunjiri."
+msgstr "Check the amounts and the dates of the installments ① before you use the term. The last installment takes the rounding difference."
+
+msgid "![Termenul generat, cu avansul și cele trei rate lunare](images/term_03_rezultat.png)"
+msgstr "![The generated term, with the advance and the three monthly installments](images/term_03_rezultat.png)"
+
+msgid "Termenul generat, cu avansul și cele trei rate lunare"
+msgstr "The generated term, with the advance and the three monthly installments"
+
+msgid "Prima rată este scadentă în luna următoare facturii, iar coloana **Luni în plus** mută fiecare rată următoare cu încă o lună."
+msgstr "The first installment is due in the month after the invoice, and the **Extra Months** column moves each following installment by one more month."
+
+msgid "3. Numărați doar zilele lucrătoare"
+msgstr "3\\. Count only working days"
+
+msgid "Unele contracte prevăd plata în zile lucrătoare, caz în care weekendurile și sărbătorile nu se numără."
+msgstr "Some contracts provide for payment in working days, in which case weekends and holidays are not counted."
+
+msgid "Pe linia termenului, alegeți **Zile lucrătoare** în coloana **Numărare** ①."
+msgstr "On the term line, select **Working Days** in the **Count** column ①."
+
+msgid "Bifați **Mută pe următoarea zi lucrătoare** ② dacă scadența nu trebuie să cadă într-o zi liberă."
+msgstr "Select **Move to the Next Working Day** ② if the due date must not fall on a day off."
+
+msgid "Verificați rezultatul în previzualizare ③. În exemplu, 10 zile lucrătoare de la 1 ianuarie 2027 duc la 19 ianuarie."
+msgstr "Check the result in the preview ③. In the example, 10 working days from January 1, 2027 lead to January 19."
+
+msgid "![Un termen de 10 zile lucrătoare, cu scadența calculată în previzualizare](images/term_04_lucratoare.png)"
+msgstr "![A term of 10 working days, with the due date calculated in the preview](images/term_04_lucratoare.png)"
+
+msgid "Un termen de 10 zile lucrătoare, cu scadența calculată în previzualizare"
+msgstr "A term of 10 working days, with the due date calculated in the preview"
+
+msgid "Sărbătorile se introduc în **Concediu → Configurare → Sărbători legale**, fără să completați o resursă. Adăugați-le pe cele din anul următor înainte de sfârșitul anului, pentru ca facturile din decembrie să aibă scadența corectă."
+msgstr "Holidays are entered in **Time Off → Configuration → Public Holidays**, without filling in a resource. Add those of the following year before the end of the year, so that the December invoices have the correct due date."
+
+msgid "4. Folosiți termenul pe parteneri și pe documente"
+msgstr "4\\. Use the term on partners and on documents"
+
+msgid "Alegeți termenul pe fișa clientului, pagina **Vânzări & Achiziții**, pentru ca Odoo să îl propună pe documentele noi."
+msgstr "Select the term on the customer form, **Sales & Purchase** tab, so that Odoo proposes it on new documents."
+
+msgid "Pe o factură în ciornă, alegeți termenul la **Termeni de plată** ① și verificați data facturii ②."
+msgstr "On a draft invoice, select the term in **Payment Terms** ① and check the invoice date ②."
+
+msgid "Apăsați **Rate** ③ pentru a vedea fiecare scadență cu suma ei."
+msgstr "Click **Rates** ③ to see each due date with its amount."
+
+msgid "![Factura cu termenul de plată, data facturii și butonul Rate](images/term_05_factura.png)"
+msgstr "![The invoice with the payment term, the invoice date and the Rates button](images/term_05_factura.png)"
+
+msgid "Factura cu termenul de plată, data facturii și butonul Rate"
+msgstr "The invoice with the payment term, the invoice date and the Rates button"
+
+msgid "Scadențele se calculează de la data facturii, iar facturile deja confirmate și le păstrează chiar dacă modificați termenul ulterior."
+msgstr "The due dates are calculated from the invoice date, and invoices that are already confirmed keep them even if you change the term later."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ziua ratei este 29, 30 sau 31"
+msgstr "The installment day is 29, 30 or 31"
+
+msgid "În lunile mai scurte, rata este scadentă în ultima zi a lunii."
+msgstr "In shorter months, the installment is due on the last day of the month."
+
+msgid "Termenul depășește 60 de zile"
+msgstr "The term is longer than 60 days"
+
+msgid "Odoo afișează un avertisment la termenele lungi în zile lucrătoare. Între firme, legea limitează astfel de termene, deci verificați cu contabilul dacă sunt permise."
+msgstr "Odoo shows a warning for long terms in working days. Between companies, the law limits such terms, so check with the accountant whether they are allowed."
+
+msgid "Termenul de plată nu se poate schimba pe client sau pe factură"
+msgstr "The payment term cannot be changed on the customer or on the invoice"
+
+msgid "Firma folosește restricția termenelor. Administratorul acordă dreptul **Poate modifica termenele de plată**."
+msgstr "The company uses the restriction of payment terms. The administrator grants the **Can modify payment terms** right."
+
+msgid "Clientul plătește mai puțin decât o rată"
+msgstr "The customer pays less than one installment"
+
+msgid "Încasarea stinge ratele în ordinea scadenței, iar restul rămâne de încasat."
+msgstr "The payment settles the installments in the order of their due dates, and the rest remains to be collected."
+
+msgid "Oferiți reducere la plata anticipată"
+msgstr "You offer a discount for early payment"
+
+msgid "Bifați **Discount anticipat** pe termen. Înainte de prima factură, contabilul verifică în setări conturile discountului și stabilește corecția de TVA."
+msgstr "Select **Early Discount** on the term. Before the first invoice, the accountant checks the discount accounts in the settings and sets the VAT correction."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Urmărire plăți facturi scadente](urmarire-plati-facturi-scadente.md)"
+msgstr "[Follow up on payments of due invoices](urmarire-plati-facturi-scadente.md)"
+
+msgid "[Date comerciale contact](../contacte/date-comerciale-contact.md)"
+msgstr "[Commercial data of a contact](../contacte/date-comerciale-contact.md)"
+
+msgid "**Proces:** PB007"
+msgstr "**Process:** PB007"
+

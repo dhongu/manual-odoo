@@ -1,0 +1,196 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Lucrul cu mai multe companii"
+msgstr "Working with multiple companies"
+
+msgid "O singură bază Odoo poate ține mai multe firme, fiecare cu contabilitatea, jurnalele și depozitele ei. Utilizatorii trec dintr-o firmă în alta fără să se autentifice din nou, iar clienții și produsele pot fi comune."
+msgstr "A single Odoo database can hold several companies, each with its own accounting, journals and warehouses. Users switch from one company to another without logging in again, and customers and products can be shared."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți rolul **Administrator** și acces la toate companiile pe care le configurați."
+msgstr "You have the **Administrator** role and access to all the companies that you configure."
+
+msgid "Fiecare firmă are propriul cod fiscal. Un punct de lucru fără contabilitate separată se ține ca depozit, nu ca o companie nouă."
+msgstr "Each company has its own fiscal code. A secondary business location without separate accounting is kept as a warehouse, not as a new company."
+
+msgid "Ați hotărât cu contabilul ce jurnale și ce serii de facturi folosește fiecare firmă."
+msgstr "You have decided with the accountant which journals and which invoice series each company uses."
+
+msgid "1. Creați compania nouă"
+msgstr "1\\. Create the new company"
+
+msgid "Deschideți **Setări → Utilizatori & Companii → Companii**."
+msgstr "Open **Settings → Users & Companies → Companies**."
+
+msgid "Apăsați **Nou(ă)** ① și completați datele firmei, ca în [Configurarea inițială a companiei](configurare-initiala.md)."
+msgstr "Click **New** ① and fill in the company data, as in [Initial company configuration](configurare-initiala.md)."
+
+msgid "Salvați și verificați că noua firmă apare în listă ②."
+msgstr "Save and check that the new company appears in the list ②."
+
+msgid "![Lista companiilor cu butonul Nou(ă) și firma adăugată](images/mc_01_companii.png)"
+msgstr "![List of companies with the New button and the added company](images/mc_01_companii.png)"
+
+msgid "Lista companiilor cu butonul Nou(ă) și firma adăugată"
+msgstr "List of companies with the New button and the added company"
+
+msgid "2. Dați acces utilizatorilor"
+msgstr "2\\. Give the users access"
+
+msgid "Un utilizator vede numai documentele firmelor la care are acces, de aceea adăugați firma nouă mai întâi pe fișa dumneavoastră."
+msgstr "A user sees only the documents of the companies that they have access to, so add the new company to your own user form first."
+
+msgid "Deschideți **Setări → Utilizatori & Companii → Utilizatori** și alegeți utilizatorul."
+msgstr "Open **Settings → Users & Companies → Users** and select the user."
+
+msgid "La **Companii** ①, adăugați toate firmele în care lucrează persoana."
+msgstr "In **Companies** ①, add all the companies that the person works in."
+
+msgid "La **Companie implicită** ②, alegeți firma cu care începe lucrul după autentificare."
+msgstr "In **Default Company** ②, select the company that the person starts working in after login."
+
+msgid "![Fișa utilizatorului cu firmele permise și compania implicită](images/mc_02_utilizator.png)"
+msgstr "![User form with the allowed companies and the default company](images/mc_02_utilizator.png)"
+
+msgid "Fișa utilizatorului cu firmele permise și compania implicită"
+msgstr "User form with the allowed companies and the default company"
+
+msgid "3. Alegeți firma în care lucrați"
+msgstr "3\\. Select the company that you work in"
+
+msgid "Apăsați pe numele firmei ① din bara de sus, pentru a deschide lista firmelor."
+msgstr "Click the company name ① in the top bar to open the list of companies."
+
+msgid "Apăsați pe numele altei firme ca să lucrați doar în ea."
+msgstr "Click the name of another company to work only in that company."
+
+msgid "Bifați căsuța din stânga unei firme dacă vreți să vedeți împreună documentele mai multor firme."
+msgstr "Select the checkbox to the left of a company if you want to see the documents of several companies together."
+
+msgid "![Selectorul de companii din bara de sus, cu cele două firme](images/mc_03_selector.png)"
+msgstr "![Company selector in the top bar, with the two companies](images/mc_03_selector.png)"
+
+msgid "Selectorul de companii din bara de sus, cu cele două firme"
+msgstr "Company selector in the top bar, with the two companies"
+
+msgid "**Atenție:** documentele noi se creează în firma al cărei nume apare în bara de sus. Verificați numele înainte de a emite o factură."
+msgstr "**Warning:** new documents are created in the company whose name appears in the top bar. Check the name before you issue an invoice."
+
+msgid "4. Pregătiți contabilitatea firmei noi"
+msgstr "4\\. Prepare the accounting of the new company"
+
+msgid "Planul de conturi, jurnalele și taxele sunt separate pe fiecare firmă, deci se configurează și pentru firma nouă."
+msgstr "The chart of accounts, the journals and the taxes are separate for each company, so you configure them for the new company too."
+
+msgid "Treceți în firma nouă și deschideți **Contabilitate → Configurare → Setări**."
+msgstr "Switch to the new company and open **Accounting → Configuration → Settings**."
+
+msgid "La **Localizare Fiscală**, alegeți pachetul **România**, apoi verificați moneda și taxele implicite."
+msgstr "In **Fiscal Localization**, select the **Romania** package, then check the currency and the default taxes."
+
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Jurnale** și stabiliți seriile de facturi ale firmei."
+msgstr "Open **Accounting → Configuration → Accounting → Journals** and set the invoice series of the company."
+
+msgid "Firmele pot folosi același prefix de jurnal, deoarece fiecare își numerotează separat documentele. Un prefix diferit ajută însă la recunoașterea facturilor."
+msgstr "The companies can use the same journal prefix, because each company numbers its documents separately. However, a different prefix helps you recognize the invoices."
+
+msgid "5. Creați depozitul firmei noi"
+msgstr "5\\. Create the warehouse of the new company"
+
+msgid "Odoo nu creează singur un depozit pentru o firmă adăugată ulterior. Fără depozit, firma nu poate face recepții și livrări."
+msgstr "Odoo does not automatically create a warehouse for a company that you add later. Without a warehouse, the company cannot make receipts and deliveries."
+
+msgid "Rămâneți în firma nouă și deschideți **Inventar → Configurare → Gestiunea depozitului → Depozite**."
+msgstr "Stay in the new company and open **Inventory → Configuration → Warehouse Management → Warehouses**."
+
+msgid "Apăsați **Nou(ă)**, completați denumirea și un cod scurt, apoi salvați."
+msgstr "Click **New**, fill in the name and a short code, then save."
+
+msgid "Dacă meniul **Depozite** lipsește, aveți nevoie de dreptul **Administrator** în aplicația **Inventar**, pe fișa dumneavoastră de utilizator."
+msgstr "If the **Warehouses** menu is missing, you need the **Administrator** right in the **Inventory** app, on your user form."
+
+msgid "6. Hotărâți ce folosiți în comun"
+msgstr "6\\. Decide what you share"
+
+msgid "Câmpul **Companie** stabilește cine vede un produs sau un contact. Când câmpul este gol, înregistrarea este vizibilă în toate firmele."
+msgstr "The **Company** field determines who sees a product or a contact. When the field is empty, the record is visible in all companies."
+
+msgid "Lăsați **Companie** necompletat la clienții, furnizorii și produsele folosite de mai multe firme."
+msgstr "Leave **Company** empty for the customers, vendors and products used by several companies."
+
+msgid "Completați firma la înregistrările care trebuie să rămână doar ale ei."
+msgstr "Fill in the company on the records that must remain only its own."
+
+msgid "Verificați în fiecare firmă conturile de pe categoriile de produse, deoarece ele se păstrează separat."
+msgstr "Check in each company the accounts on the product categories, because they are kept separately."
+
+msgid "7. Verificați separarea datelor"
+msgstr "7\\. Check the data separation"
+
+msgid "Autentificați-vă cu un utilizator care are acces la o singură firmă și verificați că nu vede facturile, comenzile și jurnalele celeilalte."
+msgstr "Log in with a user who has access to only one company and check that they do not see the invoices, orders and journals of the other one."
+
+msgid "Creați câte o factură în ciornă în fiecare firmă și verificați antetul, seria și conturile, apoi ștergeți ciornele."
+msgstr "Create a draft invoice in each company and check the header, the series and the accounts, then delete the drafts."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare un mesaj despre companii incompatibile la salvarea unui document"
+msgstr "A message about incompatible companies appears when you save a document"
+
+msgid "Clientul, produsul sau jurnalul aparține altei firme. Alegeți o înregistrare a firmei curente sau una comună."
+msgstr "The customer, product or journal belongs to another company. Select a record of the current company or a shared one."
+
+msgid "Un raport contabil are sume din ambele firme"
+msgstr "An accounting report has amounts from both companies"
+
+msgid "Ați bifat mai multe firme în bara de sus. Lăsați selectată doar firma dorită."
+msgstr "You have selected several companies in the top bar. Keep only the required company selected."
+
+msgid "Firmele își vând marfă una alteia"
+msgstr "The companies sell goods to each other"
+
+msgid "Emiteți documente în ambele firme, ca între doi parteneri obișnuiți. Automatizarea lor se stabilește cu echipa de implementare."
+msgstr "Issue documents in both companies, as between two ordinary partners. Discuss their automation with the implementation team."
+
+msgid "Selectorul de firme nu apare"
+msgstr "The company selector does not appear"
+
+msgid "Utilizatorul are acces la o singură firmă. Adăugați-o și pe a doua la **Companii**."
+msgstr "The user has access to only one company. Add the second company in **Companies** too."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Utilizatori și drepturi de acces](utilizatori.md)"
+msgstr "[Users and access rights](utilizatori.md)"
+
+msgid "[Configurarea jurnalelor](../contabilitate/jurnale-contabile.md)"
+msgstr "[Configuring journals](../contabilitate/jurnale-contabile.md)"
+
+msgid "**Proces:** PB016"
+msgstr "**Process:** PB016"
+

@@ -1,0 +1,202 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Utilizatori și drepturi de acces"
+msgstr "Users and access rights"
+
+msgid "Fiecare persoană care lucrează în Odoo are utilizatorul ei, cu drepturi potrivite cu munca pe care o face. Astfel, documentele păstrează numele celui care le-a creat, iar datele sensibile rămân vizibile doar celor care au nevoie de ele."
+msgstr "Each person who works in Odoo has their own user, with rights that match the work they do. This way, documents keep the name of the person who created them, and sensitive data stays visible only to those who need it."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți rolul **Administrator** în Odoo."
+msgstr "You have the **Administrator** role in Odoo."
+
+msgid "Cunoașteți adresa de e-mail a persoanei, deoarece ea devine numele de autentificare."
+msgstr "You know the email address of the person, because it becomes the login name."
+
+msgid "Ați stabilit ce aplicații folosește persoana și dacă vede documentele tuturor sau doar pe ale ei."
+msgstr "You have established which apps the person uses and whether they see everyone's documents or only their own."
+
+msgid "Serverul de e-mail este configurat, dacă vreți ca utilizatorul să primească invitația din Odoo."
+msgstr "The email server is configured, if you want the user to receive the invitation from Odoo."
+
+msgid "1. Creați utilizatorul"
+msgstr "1\\. Create the user"
+
+msgid "Deschideți **Setări → Utilizatori & Companii → Utilizatori**, unde se află toate persoanele cu acces la bază."
+msgstr "Open **Settings → Users & Companies → Users**, where you find all the people with access to the database."
+
+msgid "Verificați în listă dacă persoana are deja un utilizator ②, apoi apăsați **Nou(ă)** ①."
+msgstr "Check in the list whether the person already has a user ②, then click **New** ①."
+
+msgid "Completați numele și adresa de e-mail. Verificați adresa înainte de a salva, deoarece Odoo poate trimite invitația chiar atunci."
+msgstr "Fill in the name and the email address. Check the address before you save, because Odoo can send the invitation right then."
+
+msgid "![Lista utilizatorilor cu butonul Nou(ă) și un utilizator cu rolul Operator](images/user_01_lista.png)"
+msgstr "![List of users with the New button and a user with the User role](images/user_01_lista.png)"
+
+msgid "Lista utilizatorilor cu butonul Nou(ă) și un utilizator cu rolul Operator"
+msgstr "List of users with the New button and a user with the User role"
+
+msgid "Numărul de utilizatori interni influențează abonamentul Odoo, deci verificați condițiile lui înainte de a adăuga persoane noi."
+msgstr "The number of internal users affects the Odoo subscription, so check its terms before you add new people."
+
+msgid "2. Alegeți drepturile de acces"
+msgstr "2\\. Select the access rights"
+
+msgid "Drepturile se aleg separat pentru fiecare aplicație. Un câmp cu valoarea **No** înseamnă că utilizatorul nu vede aplicația respectivă."
+msgstr "You select the rights separately for each app. A field with the value **No** means that the user does not see that app."
+
+msgid "Pe pagina **Drepturi de acces**, păstrați **Rol** pe **Operator**. Rolul **Administrator** dă acces la setările întregii baze."
+msgstr "On the **Access Rights** tab, keep **Role** set to **User**. The **Administrator** role gives access to the settings of the whole database."
+
+msgid "În secțiunea **Vânzări**, alegeți **Utilizator: Numai documente proprii** dacă agentul trebuie să vadă doar ofertele și comenzile lui."
+msgstr "In the **Sales** section, select **User: Own Documents Only** if the salesperson must see only their own quotations and orders."
+
+msgid "În secțiunea **Lanț aprovizionare**, alegeți dreptul pentru **Achiziții** și pentru **Inventar**."
+msgstr "In the **Supply Chain** section, select the right for **Purchase** and for **Inventory**."
+
+msgid "În secțiunea **Contabilitate**, lăsați **No** pentru persoanele care nu lucrează cu facturi și plăți."
+msgstr "In the **Accounting** section, leave **No** for the people who do not work with invoices and payments."
+
+msgid "Salvați fișa, pentru ca drepturile alese să se aplice utilizatorului."
+msgstr "Save the form, so that the selected rights apply to the user."
+
+msgid "![Pagina Drepturi de acces a unui operator, cu drepturi la Vânzări și Inventar](images/user_02_drepturi.png)"
+msgstr "![The Access Rights tab of an operator, with rights for Sales and Inventory](images/user_02_drepturi.png)"
+
+msgid "Pagina Drepturi de acces a unui operator, cu drepturi la Vânzări și Inventar"
+msgstr "The Access Rights tab of an operator, with rights for Sales and Inventory"
+
+msgid "Dați fiecărei persoane numai drepturile necesare pentru munca ei. Puteți adăuga un drept oricând, dar accesul greșit la salarii sau la conturi bancare se observă târziu."
+msgstr "Give each person only the rights needed for their work. You can add a right at any time, but wrong access to salaries or bank accounts is noticed late."
+
+msgid "3. Trimiteți invitația sau stabiliți parola"
+msgstr "3\\. Send the invitation or set the password"
+
+msgid "Un utilizator nou apare cu starea **Invitat** până când se autentifică prima dată."
+msgstr "A new user appears with the **Invited** state until they log in for the first time."
+
+msgid "Apăsați **Trimite o invitație pe email**, pentru ca persoana să primească un link și să își aleagă singură parola."
+msgstr "Click **Send an Invitation Email**, so that the person receives a link and chooses their own password."
+
+msgid "Dacă nu puteți trimite e-mailuri, deschideți pagina **Securitate** și apăsați **Schimbă parola** ①."
+msgstr "If you cannot send emails, open the **Security** tab and click **Change Password** ①."
+
+msgid "Comunicați parola pe o cale sigură și cereți persoanei să o schimbe după prima autentificare."
+msgstr "Give the password through a secure channel and ask the person to change it after the first login."
+
+msgid "![Pagina Securitate cu butonul Schimbă parola și autentificarea cu doi factori](images/user_03_securitate.png)"
+msgstr "![The Security tab with the Change Password button and two-factor authentication](images/user_03_securitate.png)"
+
+msgid "Pagina Securitate cu butonul Schimbă parola și autentificarea cu doi factori"
+msgstr "The Security tab with the Change Password button and two-factor authentication"
+
+msgid "4. Întăriți securitatea conturilor"
+msgstr "4\\. Strengthen account security"
+
+msgid "Autentificarea cu doi factori cere, pe lângă parolă, un cod de pe telefon. Ea protejează contul chiar dacă parola a fost aflată de altcineva."
+msgstr "Two-factor authentication asks for a code from the phone, in addition to the password. It protects the account even if someone else has found out the password."
+
+msgid "Pe pagina **Securitate**, apăsați **Invitați să utilizați 2FA**, pentru ca utilizatorul să primească instrucțiunile."
+msgstr "On the **Security** tab, click **Invite to use 2FA**, so that the user receives the instructions."
+
+msgid "Pentru toată firma, deschideți **Setări → Configurări generale**, secțiunea **Permisiuni**, și bifați **Aplică autentificarea cu doi factori**."
+msgstr "For the whole company, open **Settings → General Settings**, the **Permissions** section, and select **Enforce two-factor authentication**."
+
+msgid "În aceeași secțiune, păstrați bifată opțiunea **Resetare parolă**, astfel încât utilizatorii să își recupereze singuri parola."
+msgstr "In the same section, keep the **Password Reset** option selected, so that users can recover their password themselves."
+
+msgid "![Secțiunea Permisiuni cu resetarea parolei și autentificarea cu doi factori](images/user_04_permisiuni.png)"
+msgstr "![Permissions section with password reset and two-factor authentication](images/user_04_permisiuni.png)"
+
+msgid "Secțiunea Permisiuni cu resetarea parolei și autentificarea cu doi factori"
+msgstr "Permissions section with password reset and two-factor authentication"
+
+msgid "5. Verificați ce vede utilizatorul"
+msgstr "5\\. Check what the user sees"
+
+msgid "Rugați persoana să se autentifice și să deschidă aplicațiile cu care va lucra."
+msgstr "Ask the person to log in and to open the apps that they will work with."
+
+msgid "Verificați că vede documentele de care are nevoie și că nu vede meniuri în plus."
+msgstr "Check that they see the documents they need and that they do not see extra menus."
+
+msgid "Dacă lipsește ceva, schimbați dreptul pe fișa utilizatorului și cereți-i să reîncarce pagina, ca să vadă modificarea."
+msgstr "If something is missing, change the right on the user form and ask the person to reload the page, so that they see the change."
+
+msgid "6. Dezactivați utilizatorul care pleacă"
+msgstr "6\\. Deactivate a user who leaves"
+
+msgid "Utilizatorul care a lucrat în Odoo nu se șterge, deoarece documentele lui trebuie să își păstreze autorul."
+msgstr "Do not delete a user who has worked in Odoo, because their documents must keep their author."
+
+msgid "Deschideți fișa utilizatorului, apăsați ⚙ și alegeți **Arhivează**."
+msgstr "Open the user form, click ⚙ and select **Archive**."
+
+msgid "Mutați activitățile și oportunitățile lui deschise la un coleg."
+msgstr "Move their open activities and opportunities to a colleague."
+
+msgid "După arhivare, persoana nu se mai poate autentifica, iar istoricul documentelor rămâne neschimbat."
+msgstr "After archiving, the person can no longer log in, and the history of the documents remains unchanged."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare mesajul „Nu puteți avea doi utilizatori cu aceeași autentificare!”"
+msgstr "The message \"You can not have two users with the same login!\" appears"
+
+msgid "Adresa este folosită deja, eventual de un utilizator arhivat. Căutați-l cu filtrul **Utilizatori inactivi**."
+msgstr "The address is already used, possibly by an archived user. Search for it with the **Inactive Users** filter."
+
+msgid "Persoana nu a primit invitația"
+msgstr "The person has not received the invitation"
+
+msgid "Verificați adresa și serverul de e-mail, apoi apăsați din nou **Trimite o invitație pe email**."
+msgstr "Check the address and the email server, then click **Send an Invitation Email** again."
+
+msgid "Un client are nevoie doar de facturile și comenzile lui"
+msgstr "A customer only needs their own invoices and orders"
+
+msgid "Dați-i acces la portal din fișa contactului, nu un utilizator intern."
+msgstr "Give them portal access from the contact form, not an internal user."
+
+msgid "Utilizatorul trebuie să lucreze în mai multe firme"
+msgstr "The user must work in several companies"
+
+msgid "Vedeți [Lucrul cu mai multe companii](mai-multe-companii.md)."
+msgstr "See [Working with multiple companies](mai-multe-companii.md)."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Configurarea inițială a companiei](configurare-initiala.md)"
+msgstr "[Initial company configuration](configurare-initiala.md)"
+
+msgid "[Creare fișă angajat](../resurse-umane/creare-fisa-angajat.md)"
+msgstr "[Create an employee form](../resurse-umane/creare-fisa-angajat.md)"
+
+msgid "**Proces:** PB001"
+msgstr "**Process:** PB001"
+

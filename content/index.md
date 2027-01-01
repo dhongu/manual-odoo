@@ -9,6 +9,7 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „decont” 
 
 procese
 procese-esentiale
+administrare
 contacte
 crm
 vanzari

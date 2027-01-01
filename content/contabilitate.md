@@ -1,10 +1,11 @@
 # Contabilitate
 
-E-Factura și mesajele din SPV, extrasele bancare, urmărirea încasărilor, avansurile, rapoartele, confirmarea soldurilor și declarațiile de TVA.
+Configurarea contabilității, e-Factura și mesajele din SPV, extrasele bancare, urmărirea încasărilor, avansurile, rapoartele, confirmarea soldurilor și declarațiile de TVA.
 
 ```{toctree}
 :maxdepth: 2
 
+contabilitate/configurarea-contabilitatii
 contabilitate/e-factura-si-spv
 contabilitate/banca-si-incasari
 contabilitate/facturi-avansuri-si-plati

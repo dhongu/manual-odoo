@@ -1,0 +1,232 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Calculul costului de transport"
+msgstr "Calculating shipping costs"
+
+msgid "Metoda de livrare adaugă transportul pe comandă, cu un preț calculat după reguli stabilite de firmă. Costul poate fi fix, poate depinde de greutate și de valoare sau de categoria produselor din magazinul online."
+msgstr "The delivery method adds the transport to the order, with a price calculated according to rules set by the company. The cost can be fixed, or it can depend on weight and value or on the category of the products in the online store."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Opțiunea **Metode de livrare** este bifată în **Inventar → Configurare → Setări**."
+msgstr "The **Delivery Methods** option is selected in **Inventory → Configuration → Settings**."
+
+msgid "Produsele au greutatea completată, dacă prețul transportului depinde de ea."
+msgstr "The products have their weight filled in, if the transport price depends on it."
+
+msgid "Contabilul a stabilit contul și cota de TVA pentru transportul facturat clienților."
+msgstr "The accountant has set the account and the VAT rate for the transport invoiced to customers."
+
+msgid "Aveți dreptul **Administrator** în aplicația **Vânzări** sau **Inventar**."
+msgstr "You have the **Administrator** access right in the **Sales** or **Inventory** app."
+
+msgid "1. Pregătiți categoria și serviciul de transport"
+msgstr "1\\. Prepare the transport category and service"
+
+msgid "Transportul apare pe factură ca un serviciu, deci are nevoie de un produs propriu."
+msgstr "Transport appears on the invoice as a service, so it needs its own product."
+
+msgid "Deschideți **Inventar → Configurare → Produse → Categorii** și creați categoria **Servicii transport**."
+msgstr "Open **Inventory → Configuration → Products → Categories** and create the **Transport services** category."
+
+msgid "Completați contul de venituri și contul de cheltuieli indicate de contabil, de exemplu **704** și **624**."
+msgstr "Fill in the income account and the expense account indicated by the accountant, for example **704** and **624**."
+
+msgid "Creați un produs de tip **Serviciu**, de exemplu **Transport marfă**, și alegeți categoria de mai sus."
+msgstr "Create a product of the **Service** type, for example **Freight transport**, and select the category above."
+
+msgid "Alegeți taxa de vânzare stabilită de contabil. Transportul facturat odată cu marfa urmează de regulă cota mărfii."
+msgstr "Select the sales tax set by the accountant. Transport invoiced together with the goods usually follows the rate of the goods."
+
+msgid "Dacă pe aceeași factură sunt produse cu 21% și cu 11%, contabilul stabilește cum se împarte transportul."
+msgstr "If the same invoice has products at 21% and at 11%, the accountant decides how the transport is split."
+
+msgid "2. Creați metoda de livrare"
+msgstr "2\\. Create the delivery method"
+
+msgid "Deschideți **Vânzări → Configurare → Comenzi de vânzare → Metode de livrare** și apăsați **Nou(ă)**."
+msgstr "Open **Sales → Configuration → Sales Orders → Delivery Methods** and click **New**."
+
+msgid "Scrieți denumirea pe care o vor vedea operatorii și clienții."
+msgstr "Enter the name that the operators and customers will see."
+
+msgid "La **Furnizor** ①, alegeți cum se calculează prețul:"
+msgstr "In **Provider** ①, select how the price is calculated:"
+
+msgid "**Preț fixat**: aceeași sumă la fiecare comandă;"
+msgstr "**Fixed Price**: the same amount on each order;"
+
+msgid "**Bazat pe reguli**: prețul depinde de greutate, volum, valoare sau cantitate."
+msgstr "**Based on Rules**: the price depends on weight, volume, value or quantity."
+
+msgid "La **Livrare produs** ②, alegeți serviciul de transport creat mai sus."
+msgstr "In **Delivery Product** ②, select the transport service created above."
+
+msgid "La **Preț fixat**, completați suma cerută la fiecare comandă. Dacă oferiți transport gratuit la comenzile mari, bifați **Gratuit dacă valoarea comenzii este mai mare** și scrieți pragul."
+msgstr "In **Fixed Price**, fill in the amount charged on each order. If you offer free transport on large orders, select **Free if order amount is above** and enter the threshold."
+
+msgid "3. Adăugați regulile de preț"
+msgstr "3\\. Add the price rules"
+
+msgid "Fiecare regulă are o condiție și un preț, iar Odoo le citește de sus în jos și o aplică pe prima care se potrivește."
+msgstr "Each rule has a condition and a price, and Odoo reads them from top to bottom and applies the first one that matches."
+
+msgid "Pe pagina **Prețuri** ③, apăsați **Adăugă o linie**."
+msgstr "On the **Pricing** ③ tab, click **Add a line**."
+
+msgid "Alegeți condiția, de exemplu greutatea de cel mult 50 kg, apoi prețul de bază."
+msgstr "Select the condition, for example a weight of at most 50 kg, and then the base price."
+
+msgid "Dacă prețul crește cu greutatea, completați și prețul pe kilogram."
+msgstr "If the price increases with the weight, also fill in the price per kilogram."
+
+msgid "Adăugați la sfârșit o regulă pentru valorile mari, astfel încât orice comandă să aibă un preț."
+msgstr "Add a rule for large values at the end, so that every order has a price."
+
+msgid "![Metoda de livrare bazată pe reguli, cu două praguri de greutate](images/trp_01_reguli.png)"
+msgstr "![The rule-based delivery method, with two weight thresholds](images/trp_01_reguli.png)"
+
+msgid "Metoda de livrare bazată pe reguli, cu două praguri de greutate"
+msgstr "The rule-based delivery method, with two weight thresholds"
+
+msgid "În exemplu, până la 50 kg transportul costă 30 de lei. Peste 50 kg se adaugă 0,80 lei pentru fiecare kilogram din greutatea totală."
+msgstr "In the example, up to 50 kg the transport costs 30 lei. Above 50 kg, 0.80 lei is added for each kilogram of the total weight."
+
+msgid "4. Limitați metoda, dacă este nevoie"
+msgstr "4\\. Limit the method, if needed"
+
+msgid "Pe pagina **Disponibilitate**, alegeți țările, județele sau codurile poștale în care livrați."
+msgstr "On the **Availability** tab, select the countries, counties or postal codes where you deliver."
+
+msgid "Completați masa sau volumul maxim pe care îl poate transporta mașina."
+msgstr "Fill in the maximum weight or volume that the vehicle can carry."
+
+msgid "Metoda apare numai la comenzile care respectă toate condițiile."
+msgstr "The method appears only on orders that meet all the conditions."
+
+msgid "5. Adăugați transportul pe comandă"
+msgstr "5\\. Add the transport to the order"
+
+msgid "Deschideți oferta și completați toate produsele, apoi apăsați **Adăugați transportul**."
+msgstr "Open the quotation and fill in all the products, and then click **Add shipping**."
+
+msgid "Alegeți metoda ① și verificați greutatea totală ②."
+msgstr "Select the method ① and check the total weight ②."
+
+msgid "Verificați costul calculat ③ și apăsați **Adaugă** ④."
+msgstr "Check the calculated cost ③ and click **Add** ④."
+
+msgid "![Fereastra de adăugare a transportului, cu metoda, greutatea și costul](images/trp_02_asistent.png)"
+msgstr "![The window for adding the transport, with the method, the weight and the cost](images/trp_02_asistent.png)"
+
+msgid "Fereastra de adăugare a transportului, cu metoda, greutatea și costul"
+msgstr "The window for adding the transport, with the method, the weight and the cost"
+
+msgid "Pentru 63 kg, costul este de 30 + 63 × 0,80 = 80,40 lei. El apare ca o linie separată pe ofertă ①."
+msgstr "For 63 kg, the cost is 30 + 63 × 0.80 = 80.40 lei. It appears as a separate line on the quotation ①."
+
+msgid "![Oferta cu linia de transport adăugată](images/trp_03_linie.png)"
+msgstr "![The quotation with the added transport line](images/trp_03_linie.png)"
+
+msgid "Oferta cu linia de transport adăugată"
+msgstr "The quotation with the added transport line"
+
+msgid "**Atenție:** linia nu se recalculează singură după ce schimbați produsele. Apăsați **Actualizare cost livrare** înainte de a trimite oferta."
+msgstr "**Warning:** the line is not recalculated automatically after you change the products. Click **Update shipping cost** before you send the quotation."
+
+msgid "6. Stabiliți tarife pe categorie pentru magazinul online"
+msgstr "6\\. Set rates by category for the online store"
+
+msgid "Mobila și electronicele se transportă diferit, așa că pot avea tarife diferite în magazinul online, printr-o funcție suplimentară."
+msgstr "Furniture and electronics are transported differently, so they can have different rates in the online store, through an additional feature."
+
+msgid "Creați o metodă și alegeți **Tarif pe categorie de produs (site)** la **Furnizor** ①."
+msgstr "Create a method and select **Category price (website)** in **Provider** ①."
+
+msgid "Completați **Tarif implicit** ②, folosit când niciun tarif nu se potrivește."
+msgstr "Fill in **Default price** ②, used when no rate matches."
+
+msgid "La **Cost manevrare** ③, scrieți suma cerută pentru manevrare sau **0** dacă nu o oferiți."
+msgstr "In **Handling cost** ③, enter the amount charged for handling or **0** if you do not offer it."
+
+msgid "Apăsați **Adăugă o linie** ④, alegeți categoriile de pe site și prețul lor."
+msgstr "Click **Add a line** ④, select the website categories and their price."
+
+msgid "![Metoda cu tarife pe categorie, tariful implicit și costul de manevrare](images/trp_04_categorie.png)"
+msgstr "![The method with rates by category, the default price and the handling cost](images/trp_04_categorie.png)"
+
+msgid "Metoda cu tarife pe categorie, tariful implicit și costul de manevrare"
+msgstr "The method with rates by category, the default price and the handling cost"
+
+msgid "Dacă în coș sunt produse din mai multe categorii, se aplică cel mai mare tarif, nu suma lor. În exemplu, un monitor și două scaune au transportul de 120 de lei."
+msgstr "If the cart has products from several categories, the highest rate applies, not their sum. In the example, a monitor and two chairs have a transport cost of 120 lei."
+
+msgid "Categoriile folosite aici sunt cele de pe site, nu categoriile contabile ale produselor. După verificare, publicați metoda pentru ca ea să apară în magazin."
+msgstr "The categories used here are the website categories, not the accounting categories of the products. After you check it, publish the method so that it appears in the store."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Metoda nu apare pe comandă"
+msgstr "The method does not appear on the order"
+
+msgid "Comanda nu respectă condițiile de pe pagina **Disponibilitate**. Verificați adresa și greutatea."
+msgstr "The order does not meet the conditions on the **Availability** tab. Check the address and the weight."
+
+msgid "Costul este 0 sau prea mic"
+msgstr "The cost is 0 or too low"
+
+msgid "Lipsește greutatea de pe produse. Completați-o și actualizați costul."
+msgstr "The weight is missing from the products. Fill it in and update the cost."
+
+msgid "Prețul depinde de distanță"
+msgstr "The price depends on the distance"
+
+msgid "Calculul pe kilometri folosește un serviciu extern de hărți și se configurează cu echipa de implementare."
+msgstr "Calculation per kilometer uses an external map service and is configured with the implementation team."
+
+msgid "Livrați prin curier"
+msgstr "You deliver by courier"
+
+msgid "Vedeți [Generare AWB curieri: configurare](generare-awb-curieri-configurare.md)."
+msgstr "See [Courier AWB generation: configuration](generare-awb-curieri-configurare.md)."
+
+msgid "Transportul este inclus în prețul mărfii"
+msgstr "Transport is included in the price of the goods"
+
+msgid "Nu adăugați metoda pe comandă sau folosiți una cu prețul 0."
+msgstr "Do not add the method to the order, or use one with a price of 0."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Produse de tip serviciu](../inventar/produs-serviciu.md)"
+msgstr "[Service products](../inventar/produs-serviciu.md)"
+
+msgid "[Comanda de vânzare cu livrare integrală](comanda-de-vanzare-livrare-integrala.md)"
+msgstr "[Sales order - full delivery](comanda-de-vanzare-livrare-integrala.md)"
+
+msgid "**Procese:** PB009, PB014"
+msgstr "**Processes:** PB009, PB014"
+
