@@ -26,8 +26,8 @@ msgstr "For fiscal year 2026, D101 is submitted and the tax is paid by June 25, 
 msgid "Înainte de a începe"
 msgstr "Before you start"
 
-msgid "Aveți un calcul postat, cu perioada **Anual** pentru D101."
-msgstr "You have a posted calculation, with the **Annual** period for D101."
+msgid "Aveți un calcul postat, cu perioada **Anual** pentru D101. Excepție: la impozitul minim pe cifra de afaceri, calculul rămâne în **Ciornă**."
+msgstr "You have a posted calculation, with the **Annual** period for D101. Exception: for the minimum turnover tax, the calculation stays in **Draft**."
 
 msgid "Firma are CUI, adresă, județ și cod CAEN completate."
 msgstr "The company has the CUI (tax identification number), the address, the county and the CAEN code (activity code) filled in."
@@ -119,8 +119,8 @@ msgstr "What to do"
 msgid "Butonul de export nu apare."
 msgstr "The export button does not appear."
 
-msgid "Verificați că perioada este **Anual** și calculul este postat."
-msgstr "Check that the period is **Annual** and that the calculation is posted."
+msgid "Verificați că perioada este **Anual** și calculul este postat. Dacă datorați impozitul minim, nu postați calculul."
+msgstr "Check that the period is **Annual** and the calculation is posted. If you owe the minimum tax, do not post the calculation."
 
 msgid "Mesaj despre CUI, CAEN sau județ."
 msgstr "A message about the CUI, the CAEN code or the county."
@@ -157,6 +157,12 @@ msgstr "You made sponsorships."
 
 msgid "Depuneți și D107, până la același termen."
 msgstr "Also submit D107, by the same deadline."
+
+msgid "Firma datorează impozitul minim pe cifra de afaceri."
+msgstr "The company owes the minimum turnover tax."
+
+msgid "Lăsați calculul în **Ciornă**. Odoo nu generează D101 în acest caz. Completați manual declarația. Vedeți [Impozitul minim pe cifra de afaceri](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md#impozitul-minim-pe-cifra-de-afaceri)."
+msgstr "Leave the calculation in **Draft**. Odoo does not generate D101 in this case. Fill in the declaration manually. See [Minimum turnover tax](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md#impozitul-minim-pe-cifra-de-afaceri)."
 
 msgid "**Proces:** CB042"
 msgstr "**Process:** CB042"

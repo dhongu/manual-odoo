@@ -6,7 +6,7 @@ Pentru anul fiscal 2026, D101 se depune și impozitul se plătește până la 25
 
 ## Înainte de a începe
 
-- Aveți un calcul postat, cu perioada **Anual** pentru D101.
+- Aveți un calcul postat, cu perioada **Anual** pentru D101. Excepție: la impozitul minim pe cifra de afaceri, calculul rămâne în **Ciornă**.
 - Firma are CUI, adresă, județ și cod CAEN completate.
 - În **Contabilitate → Configurare → Setări**, verificați persoana de contact și **Tip export**.
 
@@ -52,12 +52,13 @@ Faceți registrul pentru fiecare perioadă pe care o declarați: trimestrial și
 
 | Situație | Ce faceți |
 |---|---|
-| Butonul de export nu apare. | Verificați că perioada este **Anual** și calculul este postat. |
+| Butonul de export nu apare. | Verificați că perioada este **Anual** și calculul este postat. Dacă datorați impozitul minim, nu postați calculul. |
 | Mesaj despre CUI, CAEN sau județ. | Completați datele firmei. |
 | Exportul este refuzat la un an cu pierdere mare. | Completați declarația manual, în formularul ANAF. |
 | Apare rândul „Diferență față de calculul de impozit”. | Recalculați și regenerați registrul. |
 | Lipsește formularul PDF ANAF. | Alegeți exportul XDP și anunțați administratorul. |
 | Sponsorizare peste limită sau limită nefolosită. | Suma peste limită nu se mai reportează la sponsorizările din 2024 încoace. Limita nefolosită se poate redirecționa până la termenul D101. Verificați și sumele din anii anteriori. |
 | Ați făcut sponsorizări. | Depuneți și D107, până la același termen. |
+| Firma datorează impozitul minim pe cifra de afaceri. | Lăsați calculul în **Ciornă**. Odoo nu generează D101 în acest caz. Completați manual declarația. Vedeți [Impozitul minim pe cifra de afaceri](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md#impozitul-minim-pe-cifra-de-afaceri). |
 
 **Proces:** CB042

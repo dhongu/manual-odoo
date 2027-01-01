@@ -1,0 +1,271 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "AC001 – Achiziție integrală produse stocabile"
+msgstr "AC001 – Full purchase of storable products"
+
+msgid "Firma comandă marfă de la un furnizor, o primește integral și înregistrează factura pe baza comenzii."
+msgstr "The company orders goods from a vendor, receives them in full and records the bill from the order."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Stocul trebuie completat sau un departament cere marfă."
+msgstr "The stock needs to be replenished or a department requests goods."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Marfa este în stoc, iar factura furnizorului este confirmată."
+msgstr "The goods are in stock and the vendor bill is confirmed."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare aprovizionare."
+msgstr "At each replenishment."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Cererea de ofertă](../achizitii/achizitie-integrala-produse-stocabile.md#1-creați-cererea-de-ofertă)**"
+msgstr "**[Request for quotation](../achizitii/achizitie-integrala-produse-stocabile.md#1-creați-cererea-de-ofertă)**"
+
+msgid "*Achizitor*"
+msgstr "*Buyer*"
+
+msgid "Alegeți furnizorul, produsele, cantitățile și prețurile."
+msgstr "Select the vendor, the products, the quantities and the prices."
+
+msgid "Rezultă: Cerere de ofertă"
+msgstr "Result: Request for quotation"
+
+msgid "**[Trimiterea la furnizor](../achizitii/achizitie-integrala-produse-stocabile.md#2-trimiteți-cererea-furnizorului)**"
+msgstr "**[Sending to the vendor](../achizitii/achizitie-integrala-produse-stocabile.md#2-trimiteți-cererea-furnizorului)**"
+
+msgid "Trimiteți cererea prin e-mail. Etapa este opțională."
+msgstr "Send the request by email. This stage is optional."
+
+msgid "Rezultă: Cerere trimisă"
+msgstr "Result: Request sent"
+
+msgid "**[Confirmarea comenzii](../achizitii/achizitie-integrala-produse-stocabile.md#3-confirmați-comanda-de-achiziție)**"
+msgstr "**[Order confirmation](../achizitii/achizitie-integrala-produse-stocabile.md#3-confirmați-comanda-de-achiziție)**"
+
+msgid "Confirmați după acceptul furnizorului. Odoo creează recepția."
+msgstr "Confirm after the vendor accepts. Odoo creates the receipt."
+
+msgid "Rezultă: Comandă de achiziție"
+msgstr "Result: Purchase order"
+
+msgid "**[Recepția mărfii](../achizitii/achizitie-integrala-produse-stocabile.md#4-recepționați-marfa)**"
+msgstr "**[Goods receipt](../achizitii/achizitie-integrala-produse-stocabile.md#4-recepționați-marfa)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Comparați marfa cu documentul primit și validați recepția."
+msgstr "Compare the goods with the document received and validate the receipt."
+
+msgid "Rezultă: Recepție efectuată"
+msgstr "Result: Receipt done"
+
+msgid "**[Factura furnizorului](../achizitii/achizitie-integrala-produse-stocabile.md#5-creați-factura-furnizorului)**"
+msgstr "**[Vendor bill](../achizitii/achizitie-integrala-produse-stocabile.md#5-creați-factura-furnizorului)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Lucrați pe factura primită prin e-Factura. Creați factura din comandă numai dacă nu a sosit prin SPV."
+msgstr "Work on the bill received through e-Factura. Create the bill from the order only if it did not arrive through SPV."
+
+msgid "Rezultă: Factură în ciornă"
+msgstr "Result: Draft bill"
+
+msgid "**[Confirmarea facturii](../achizitii/achizitie-integrala-produse-stocabile.md#6-confirmați-factura)**"
+msgstr "**[Bill confirmation](../achizitii/achizitie-integrala-produse-stocabile.md#6-confirmați-factura)**"
+
+msgid "Completați data și numărul facturii, apoi confirmați."
+msgstr "Fill in the bill date and number, then confirm."
+
+msgid "Rezultă: Factură postată"
+msgstr "Result: Posted bill"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Achizitor"
+msgstr "Buyer"
+
+msgid "Cere oferta și confirmă comanda."
+msgstr "Requests the quotation and confirms the order."
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Primește marfa și validează recepția."
+msgstr "Receives the goods and validates the receipt."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Înregistrează factura și verifică nota contabilă."
+msgstr "Records the bill and checks the journal entry."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Furnizorul are datele fiscale complete și termenul de plată."
+msgstr "The vendor has complete tax data and the payment term."
+
+msgid "Produsele se pot cumpăra și sunt urmărite în stoc. Vedeți [Gestionare produse](../inventar/gestionare-produse.md)."
+msgstr "The products can be purchased and are tracked in stock. See [Product management](../inventar/gestionare-produse.md)."
+
+msgid "Regulile de comandă sunt stabilite, dacă Odoo propune singur aprovizionarea. Vedeți [Definire reguli de comandare](../inventar/definire-reguli-de-comandare.md)."
+msgstr "The reordering rules are set, if Odoo proposes the replenishment by itself. See [Define reordering rules](../inventar/definire-reguli-de-comandare.md)."
+
+msgid "Categoriile de produse au conturile de stoc stabilite cu contabilul."
+msgstr "The product categories have the stock accounts agreed with the accountant."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Factura, valoarea fără TVA"
+msgstr "Bill, amount without VAT"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "401 Furnizori"
+msgstr "401 Vendors"
+
+msgid "Factura, TVA"
+msgstr "Bill, VAT"
+
+msgid "4426 TVA deductibilă"
+msgstr "4426 Input VAT"
+
+msgid "Conturile din tabel sunt pentru mărfuri. La recepția obișnuită, Odoo nu generează notă contabilă. Dacă factura nu sosește până la sfârșitul lunii, contabilul înregistrează marfa pe 408."
+msgstr "The accounts in the table are for goods for resale. At a normal receipt, Odoo does not create a journal entry. If the bill does not arrive by the end of the month, the accountant records the goods on 408."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Cantitatea recepționată este egală cu marfa primită fizic."
+msgstr "The received quantity is equal to the goods physically received."
+
+msgid "Stocul produselor a crescut cu cantitatea recepționată."
+msgstr "The product stock increased by the received quantity."
+
+msgid "Factura din Odoo are același număr, aceeași dată și același total ca originalul."
+msgstr "The bill in Odoo has the same number, date and total as the original."
+
+msgid "Factura primită prin e-Factura nu este înregistrată de două ori."
+msgstr "The bill received through e-Factura is not recorded twice."
+
+msgid "Cota de TVA este cea de pe factura furnizorului."
+msgstr "The VAT rate is the one on the vendor bill."
+
+msgid "Toate recepțiile lunii au factură sau sunt pe lista pentru 408."
+msgstr "All receipts of the month have a bill or are on the list for 408."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Marfa vine cu aviz, iar factura sosește mai târziu."
+msgstr "The goods come with a delivery note and the bill arrives later."
+
+msgid "[AC003 – Achiziție produse stocabile cu recepție pe bază de aviz](ac003.md)"
+msgstr "[AC003 – Purchase of storable products with receipt on delivery notice](ac003.md)"
+
+msgid "Furnizorul facturează în altă monedă."
+msgstr "The vendor bills in another currency."
+
+msgid "[AC004 – Achiziție produse în altă monedă](ac004.md)"
+msgstr "[AC004 – Purchase of products in another currency](ac004.md)"
+
+msgid "Transportul sau alte costuri se adaugă la valoarea mărfii."
+msgstr "The transport or other costs are added to the value of the goods."
+
+msgid "[AC006 – Adăugare cost adițional](ac006.md)"
+msgstr "[AC006 – Add a landed cost](ac006.md)"
+
+msgid "Marfa se cumpără pentru o comandă de client."
+msgstr "The goods are purchased for a customer order."
+
+msgid "[AC007 – Reaprovizionare la comandă (MTO)](vz020.md)"
+msgstr "[AC007 – Replenish on order (MTO)](vz020.md)"
+
+msgid "Factura a sosit prin SPV, cum este regula între firmele din România."
+msgstr "The bill arrived through SPV, as is the rule between Romanian companies."
+
+msgid "[CB003 – Gestionare facturi furnizori prin Mesaje SPV](cb003.md)"
+msgstr "[CB003 – Manage vendor bills with SPV messages](cb003.md)"
+
+msgid "Marfa se returnează furnizorului."
+msgstr "The goods are returned to the vendor."
+
+msgid "[AC002 – Retur de produse stocabile](ac002.md)"
+msgstr "[AC002 – Return of storable products](ac002.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 297 și 299 – dreptul de deducere a TVA și condițiile de exercitare."
+msgstr "Law 227/2015 (Fiscal Code), art. 297 and 299 – the right to deduct VAT and the conditions for using it."
+
+msgid "OUG 120/2021 – primirea facturilor prin sistemul RO e-Factura."
+msgstr "OUG 120/2021 (emergency ordinance) – receiving invoices through the RO e-Factura system."
+
+msgid "OMFP 1802/2014 – înregistrarea stocurilor la cost de achiziție și a facturilor nesosite."
+msgstr "OMFP 1802/2014 – recording stock at acquisition cost and invoices not yet received."
+
+msgid "OMFP 2634/2015 – nota de recepție și constatare de diferențe (NIR)."
+msgstr "OMFP 2634/2015 – the goods receipt note (NIR)."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Achiziție integrală produse stocabile](../achizitii/achizitie-integrala-produse-stocabile.md)"
+msgstr "[Full purchase of storable products](../achizitii/achizitie-integrala-produse-stocabile.md)"
+

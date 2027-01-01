@@ -56,7 +56,7 @@ Dacă luna cheltuielii este închisă, întrebați contabilul.
 
 Odoo creează o chitanță de cumpărare confirmată, cu angajatul la **Furnizor**. Pentru suma de rambursat, Odoo folosește contul de datorii din fișa de contact a angajatului.
 
-**Atenție:** contul implicit este 401, pentru furnizori. Datoria față de angajat se ține pe 4281. Înainte de prima cheltuială, contabilul face o dată această setare:
+**Atenție:** contul implicit este 401, pentru furnizori. Datoria față de angajat se ține pe 4281. Înainte de prima cheltuială, contabilul face această setare, o dată pentru fiecare angajat:
 
 - creează un analitic 4281 de tip **De plătit**, cu reconciliere;
 - îl pune pe contactul angajatului, la contul de datorii.

@@ -28,6 +28,7 @@ Liniile trimise sunt în **Așteaptă răspuns**. Dacă primirea e-mailurilor es
 - Deschideți **Contabilitate → Clienți → Răspunsuri la confirmările de sold**.
 - Citiți răspunsul cu butonul de mesaje de la capătul liniei.
 - Apăsați bifa pentru **Confirmat** sau X pentru **Neconfirmat**.
+- Pentru extrasele trimise în afara Odoo, butoanele nu apar. Păstrați răspunsul scris.
 - Păstrați răspunsul semnat la documentele inventarierii. Bifa din Odoo nu îl înlocuiește. Păstrați și extrasul trimis, cu dovada trimiterii.
 
 Dacă partenerul nu răspunde, soldul nu este confirmat. Reveniți cu o solicitare sau faceți un punctaj scris cu partenerul. Stabiliți cu contabilul ce documente păstrați.

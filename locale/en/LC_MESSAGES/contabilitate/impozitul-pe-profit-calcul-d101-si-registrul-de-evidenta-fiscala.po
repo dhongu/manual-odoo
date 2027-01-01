@@ -252,6 +252,69 @@ msgstr "Account 691 is closed to 121 at the P&L closing. If the month-end closin
 msgid "Pentru export și registru, vedeți [Declarația 101 și registrul de evidență fiscală](declaratia-101-si-registrul-de-evidenta-fiscala.md)."
 msgstr "For the export and the register, see [Declaration 101 and the fiscal records register](declaratia-101-si-registrul-de-evidenta-fiscala.md)."
 
+msgid "Impozitul minim pe cifra de afaceri"
+msgstr "Minimum turnover tax"
+
+msgid "Verificați regula dacă cifra de afaceri din anul precedent a depășit 50 de milioane de euro. Cifra de afaceri se calculează după Codul fiscal, nu se ia din bilanț. Unele firme sunt exceptate, de exemplu băncile și unele firme din energie, petrol și gaze."
+msgstr "Check the rule if the turnover of the previous year exceeded 50 million euro. The turnover is calculated according to the Fiscal Code, not taken from the balance sheet. Some companies are exempt, for example banks and some companies in energy, oil and gas."
+
+msgid "Pentru 2026, cota este 0,5% și se aplică la veniturile totale, după scăderile prevăzute de lege. Regula se aplică până la 31 decembrie 2026."
+msgstr "For 2026, the rate is 0.5% and applies to the total income, after the deductions provided by law. The rule applies until December 31, 2026."
+
+msgid "Odoo nu calculează acest impozit. Faceți comparația la fiecare trimestru I–III și la sfârșitul anului, cu sume cumulate de la începutul anului. Dacă firma plătește impozitul anual, face plăți anticipate sau are alt an fiscal, verificați regula cu contabilul."
+msgstr "Odoo does not calculate this tax. Make the comparison for each of quarters I–III and at the end of the year, with amounts cumulated from the start of the year. If the company pays the tax annually, makes advance payments or has a different fiscal year, check the rule with the accountant."
+
+msgid "Calculați impozitul minim împreună cu contabilul."
+msgstr "Calculate the minimum tax together with the accountant."
+
+msgid "Comparați-l cu **Impozit după credite** din calculul Odoo. Nu folosiți suma de plată a perioadei."
+msgstr "Compare it with **Tax After Credits** from the Odoo calculation. Do not use the amount to pay for the period."
+
+msgid "Dacă impozitul minim nu este mai mare, continuați cu pasul 5."
+msgstr "If the minimum tax is not higher, continue with step 5."
+
+msgid "Dacă impozitul minim este mai mare:"
+msgstr "If the minimum tax is higher:"
+
+msgid "Verificați că aveți conturile 697 și 4417. Dacă lipsesc, creați 697 cu tipul **Cheltuieli** și 4417 cu tipul **Datorii Curente**."
+msgstr "Check that you have accounts 697 and 4417. If they are missing, create 697 with the type **Expenses** and 4417 with the type **Current Liabilities**."
+
+msgid "Nu postați calculul. Lăsați-l în **Ciornă**. Dacă l-ați postat deja, apăsați **Anulează**, apoi **Resetează la ciornă**."
+msgstr "Do not post the calculation. Leave it in **Draft**. If you already posted it, click **Cancel**, then **Reset to Draft**."
+
+msgid "Înregistrați și postați manual nota 697 = 4417, cu data ultimei zile a perioadei. Suma este impozitul minim cumulat, minus impozitul datorat pentru trimestrele anterioare."
+msgstr "Record and post the entry 697 = 4417 manually, with the date of the last day of the period. The amount is the cumulative minimum tax, minus the tax due for the previous quarters."
+
+msgid "Pe calcul, apăsați din nou **Calculează din contabilitate**. Completați din nou ajustările introduse manual. Baza impozabilă trebuie să rămână aceeași."
+msgstr "On the calculation, click **Compute from Accounting** again. Fill in again the adjustments that you entered manually. The taxable base must stay the same."
+
+msgid "Generați registrul din acest calcul. Odoo trece impozitul minim în rezultatul contabil și la cheltuielile nedeductibile. Nu modificați sumele."
+msgstr "Generate the register from this calculation. Odoo includes the minimum tax in the accounting result and in the non-deductible expenses. Do not change the amounts."
+
+msgid "Închideți 697 pe 121."
+msgstr "Close 697 on 121."
+
+msgid "Completați manual declarația: D100 pentru trimestrele I–III, D101 la sfârșitul anului."
+msgstr "Fill in the declaration manually: D100 for quarters I–III, D101 at the end of the year."
+
+msgid "**Atenție:** nu apăsați **Postează nota Dr 691 = Cr 441**. Odoo ar înregistra și impozitul pe profit."
+msgstr "**Warning:** do not click **Post Accounting Note (Dr 691 = Cr 441)**. Odoo would also record the corporate income tax."
+
+msgid "**Atenție:** Odoo nu trece impozitul minim în D100 și nu generează D101 dintr-un calcul în ciornă. Dacă generați D100 pentru alte obligații, adăugați impozitul minim înainte de depunere."
+msgstr "**Warning:** Odoo does not include the minimum tax in D100 and does not generate D101 from a draft calculation. If you generate D100 for other obligations, add the minimum tax before submission."
+
+msgid "Rândurile finale ale registrului pornesc de la impozitul de 16%, nu de la impozitul minim. Nu folosiți suma de plată sau de recuperat din registru. Notați separat impozitul minim datorat."
+msgstr "The final rows of the register start from the 16% tax, not from the minimum tax. Do not use the amount to pay or to recover from the register. Write down the minimum tax due separately."
+
+msgid "Dacă ați dedus o pierdere, scădeți-o din evidența proprie. Odoo o scade din listă numai la postare, deci anul următor propune din nou aceeași sumă. Corectați suma manual."
+msgstr "If you deducted a loss, subtract it in your own records. Odoo subtracts it from the list only at posting, so the next year it proposes the same amount again. Correct the amount manually."
+
+msgid "La perioada următoare, treceți în **Impozit datorat pentru trimestrele anterioare (cumulat)** tot impozitul datorat, inclusiv impozitul minim."
+msgstr "For the next period, enter in **Tax Due for Prior Quarters (YTD)** all the tax due, including the minimum tax."
+
+msgid "Contabilul stabilește scăderile din impozitul minim, tratamentul unei diferențe negative și mutarea sumelor din trimestrele anterioare între 691 și 697."
+msgstr "The accountant decides the deductions from the minimum tax, the treatment of a negative difference and the transfer of the amounts of the previous quarters between 691 and 697."
+
 msgid "Cazuri speciale"
 msgstr "Special cases"
 
@@ -291,17 +354,17 @@ msgstr "A message about donations (6582) appears."
 msgid "Adăugați regula de ajustare indicată sau mutați suma pe contul de sponsorizare."
 msgstr "Add the adjustment rule that the message shows, or move the amount to the sponsorship account."
 
-msgid "Impozit minim pe cifra de afaceri (peste 50 de milioane de euro în anul precedent; 0,5% pentru 2026)."
-msgstr "Minimum turnover tax (over 50 million euros in the previous year; 0.5% for 2026)."
+msgid "Cifra de afaceri din anul precedent a depășit 50 de milioane de euro."
+msgstr "The turnover of the previous year exceeded 50 million euro."
 
-msgid "Se datorează numai dacă impozitul pe profit este mai mic decât impozitul minim. Nu postați nota automată pe 691. Înregistrați manual 697 = 4411 și completați manual declarația. Creați contul 697 dacă lipsește."
-msgstr "It is due only if the corporate income tax is lower than the minimum tax. Do not post the automatic entry on 691. Record 697 = 4411 manually and fill in the declaration manually. Create account 697 if it is missing."
+msgid "Vedeți [Impozitul minim pe cifra de afaceri](#impozitul-minim-pe-cifra-de-afaceri)."
+msgstr "See [Minimum turnover tax](#impozitul-minim-pe-cifra-de-afaceri)."
 
 msgid "Închideți exercițiul din checklist."
 msgstr "You close the fiscal year from the checklist."
 
-msgid "Postați nota de impozit, apoi închideți 691 pe 121, apoi validați luna decembrie."
-msgstr "Post the tax entry, then close 691 to 121, then validate December."
+msgid "Postați nota de impozit, apoi închideți 691 sau 697 pe 121, apoi validați luna decembrie."
+msgstr "Post the tax entry, then close 691 or 697 on 121, then validate the month of December."
 
 msgid "**Proces:** CB042"
 msgstr "**Process:** CB042"

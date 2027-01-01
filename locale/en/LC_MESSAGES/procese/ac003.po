@@ -1,0 +1,253 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "AC003 – Achiziție produse stocabile cu recepție pe bază de aviz"
+msgstr "AC003 – Purchase of storable products with receipt on delivery notice"
+
+msgid "Marfa sosește cu aviz de însoțire, iar factura vine mai târziu. Datoria stă pe 408 până la sosirea facturii."
+msgstr "The goods arrive with a delivery note and the bill comes later. The debt stays on 408 until the bill arrives."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Furnizorul livrează marfa fără factură."
+msgstr "The vendor delivers the goods without a bill."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Factura este înregistrată, iar contul 408 este închis pentru recepție."
+msgstr "The bill is recorded and account 408 is closed for the receipt."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare livrare cu aviz."
+msgstr "At each delivery with a delivery note."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Comanda de achiziție](../achizitii/achizitie-integrala-produse-stocabile.md#3-confirmați-comanda-de-achiziție)**"
+msgstr "**[Purchase order](../achizitii/achizitie-integrala-produse-stocabile.md#3-confirmați-comanda-de-achiziție)**"
+
+msgid "*Achizitor*"
+msgstr "*Buyer*"
+
+msgid "Creați și confirmați comanda la furnizor."
+msgstr "Create and confirm the order to the vendor."
+
+msgid "Rezultă: Comandă de achiziție"
+msgstr "Result: Purchase order"
+
+msgid "**[Recepția pe aviz](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md#2-bifați-recepția-pe-aviz)**"
+msgstr "**[Receipt on a delivery note](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md#2-bifați-recepția-pe-aviz)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Bifați recepția pe aviz și scrieți numărul avizului."
+msgstr "Select the receipt on a delivery note and enter the delivery note number."
+
+msgid "Rezultă: Recepție pregătită"
+msgstr "Result: Receipt ready"
+
+msgid "**[Validarea recepției](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md#3-validați-recepția)**"
+msgstr "**[Receipt validation](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md#3-validați-recepția)**"
+
+msgid "Comparați marfa cu avizul și validați. Odoo înregistrează datoria pe 408."
+msgstr "Compare the goods with the delivery note and validate. Odoo records the debt on 408."
+
+msgid "Rezultă: Recepție efectuată, notă pe 408"
+msgstr "Result: Receipt done, entry on 408"
+
+msgid "**[NIR-ul](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md#4-tipăriți-nir-ul)**"
+msgstr "**[Goods receipt note (NIR)](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md#4-tipăriți-nir-ul)**"
+
+msgid "Tipăriți NIR-ul și obțineți semnăturile comisiei."
+msgstr "Print the NIR and get the signatures of the reception committee."
+
+msgid "Rezultă: NIR semnat"
+msgstr "Result: Signed NIR"
+
+msgid "**[Factura furnizorului](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md#5-creați-factura-când-o-primiți)**"
+msgstr "**[Vendor bill](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md#5-creați-factura-când-o-primiți)**"
+
+msgid "*Contabil*"
+msgstr "*Accountant*"
+
+msgid "Înregistrați factura la primire, legată de comandă."
+msgstr "Record the bill when you receive it, linked to the order."
+
+msgid "Rezultă: Factură postată"
+msgstr "Result: Posted bill"
+
+msgid "**[Verificarea contului 408](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md#6-verificați-nota-contabilă-a-facturii)**"
+msgstr "**[Checking account 408](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md#6-verificați-nota-contabilă-a-facturii)**"
+
+msgid "Verificați că 408 s-a închis pentru marfa facturată."
+msgstr "Check that 408 is closed for the billed goods."
+
+msgid "Rezultă: 408 închis"
+msgstr "Result: 408 closed"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Achizitor"
+msgstr "Buyer"
+
+msgid "Confirmă comanda și cere factura la timp."
+msgstr "Confirms the order and requests the bill on time."
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Primește marfa pe aviz și tipărește NIR-ul."
+msgstr "Receives the goods on a delivery note and prints the NIR."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Înregistrează factura și urmărește contul 408."
+msgstr "Records the bill and follows account 408."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Contul 408 este completat în setări, de către contabil."
+msgstr "Account 408 is filled in by the accountant in the settings."
+
+msgid "Produsele au o categorie cu evaluare perpetuă a stocului. Vedeți [Gestionare produse](../inventar/gestionare-produse.md)."
+msgstr "The products have a category with perpetual stock valuation. See [Product management](../inventar/gestionare-produse.md)."
+
+msgid "Gestionarul știe când bifează recepția pe aviz."
+msgstr "The warehouse keeper knows when to select the receipt on a delivery note."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Recepția pe aviz"
+msgstr "Receipt on a delivery note"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "408 Furnizori - facturi nesosite"
+msgstr "408 Vendors - invoices not yet received"
+
+msgid "Factura, valoarea fără TVA"
+msgstr "Bill, amount without VAT"
+
+msgid "401 Furnizori"
+msgstr "401 Vendors"
+
+msgid "Factura, TVA"
+msgstr "Bill, VAT"
+
+msgid "4426 TVA deductibilă"
+msgstr "4426 Input VAT"
+
+msgid "Conturile sunt pentru mărfuri. O diferență de preț între comandă și factură merge pe contul de stoc. Dacă marfa este deja vândută, anunțați contabilul. TVA se deduce pe baza facturii, nu a avizului. Contabilul stabilește dacă înregistrează și TVA neexigibilă: 4428 = 408 la recepție, apoi 4426 = 4428 la factură."
+msgstr "The accounts are for goods for resale. A price difference between the order and the bill goes to the stock account. If the goods are already sold, tell the accountant. VAT is deducted based on the bill, not on the delivery note. The accountant decides whether to also record the non-chargeable VAT: 4428 = 408 at receipt, then 4426 = 4428 at the bill."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Recepția are bifa de aviz și numărul avizului."
+msgstr "The receipt has the delivery note option selected and the delivery note number."
+
+msgid "Cantitatea recepționată este egală cu marfa primită fizic."
+msgstr "The received quantity is equal to the goods physically received."
+
+msgid "Marfa a intrat în stoc o singură dată."
+msgstr "The goods entered the stock only once."
+
+msgid "După factură, contul 408 nu mai are sold pentru recepție."
+msgstr "After the bill, account 408 has no balance for the receipt."
+
+msgid "La sfârșitul lunii, soldul 408 corespunde listei recepțiilor nefacturate."
+msgstr "At the end of the month, the balance of 408 matches the list of unbilled receipts."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Factura sosește odată cu marfa."
+msgstr "The bill arrives together with the goods."
+
+msgid "[AC001 – Achiziție integrală produse stocabile](ac001.md)"
+msgstr "[AC001 – Full purchase of storable products](ac001.md)"
+
+msgid "Marfa se returnează furnizorului."
+msgstr "The goods are returned to the vendor."
+
+msgid "[AC002 – Retur de produse stocabile](ac002.md)"
+msgstr "[AC002 – Return of storable products](ac002.md)"
+
+msgid "Factura este în altă monedă."
+msgstr "The bill is in another currency."
+
+msgid "[AC004 – Achiziție produse în altă monedă](ac004.md)"
+msgstr "[AC004 – Purchase of products in another currency](ac004.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "Legea 227/2015 (Codul fiscal), art. 297 și 299 – dreptul de deducere a TVA pe baza facturii."
+msgstr "Law 227/2015 (Fiscal Code), art. 297 and 299 – the right to deduct VAT based on the invoice."
+
+msgid "Legea 227/2015 (Codul fiscal), art. 319 – termenul de emitere a facturii de către furnizor."
+msgstr "Law 227/2015 (Fiscal Code), art. 319 – the deadline for the vendor to issue the invoice."
+
+msgid "OMFP 1802/2014 – evidența facturilor nesosite în contul 408."
+msgstr "OMFP 1802/2014 – keeping invoices not yet received on account 408."
+
+msgid "OMFP 2634/2015 – avizul de însoțire a mărfii și nota de recepție (NIR)."
+msgstr "OMFP 2634/2015 – the delivery note and the goods receipt note (NIR)."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Achiziție produse stocabile cu recepție pe bază de aviz](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md)"
+msgstr "[Purchase of storable products with receipt on delivery notice](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md)"
+

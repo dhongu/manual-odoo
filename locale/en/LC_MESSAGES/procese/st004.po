@@ -1,0 +1,208 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "ST004 – Transferuri interne de stoc"
+msgstr "ST004 – Internal stock transfers"
+
+msgid "Firma mută marfa dintr-o locație de stoc în alta. Odoo arată unde se află marfa și păstrează istoricul mutărilor."
+msgstr "The company moves goods from one stock location to another. Odoo shows where the goods are and keeps the history of the moves."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Marfa trebuie mutată în altă locație a firmei."
+msgstr "The goods must be moved to another location of the company."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Marfa este în locația nouă, iar transferul este efectuat."
+msgstr "The goods are in the new location and the transfer is done."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare mutare."
+msgstr "At each move."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Transferul](../inventar/transferuri-interne-de-stoc.md#2-completați-transferul)**"
+msgstr "**[Transfer](../inventar/transferuri-interne-de-stoc.md#2-completați-transferul)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Alegeți locația sursă, locația destinație și produsele."
+msgstr "Select the source location, the destination location and the products."
+
+msgid "Rezultă: Transfer în ciornă"
+msgstr "Result: Draft transfer"
+
+msgid "**[Rezervarea mărfii](../inventar/transferuri-interne-de-stoc.md#3-marcați-transferul)**"
+msgstr "**[Reserving the goods](../inventar/transferuri-interne-de-stoc.md#3-marcați-transferul)**"
+
+msgid "Marcați transferul de efectuat. Odoo rezervă marfa."
+msgstr "Mark the transfer as to do. Odoo reserves the goods."
+
+msgid "Rezultă: Transfer pregătit"
+msgstr "Result: Transfer ready"
+
+msgid "**[Mutarea și validarea](../inventar/transferuri-interne-de-stoc.md#4-validați-transferul)**"
+msgstr "**[Move and validation](../inventar/transferuri-interne-de-stoc.md#4-validați-transferul)**"
+
+msgid "Mutați marfa, verificați cantitatea și validați. Între adrese diferite, întocmiți avizul înainte de plecare."
+msgstr "Move the goods, check the quantity and validate. Between different addresses, prepare the delivery note before departure."
+
+msgid "Rezultă: Transfer efectuat"
+msgstr "Result: Transfer done"
+
+msgid "**[Documentul](../inventar/transferuri-interne-de-stoc.md#5-tipăriți-documentul)**"
+msgstr "**[Document](../inventar/transferuri-interne-de-stoc.md#5-tipăriți-documentul)**"
+
+msgid "În aceeași incintă, folosiți bonul de predare, transfer, restituire. Obțineți semnăturile."
+msgstr "On the same premises, use the handover, transfer and return voucher. Get the signatures."
+
+msgid "Rezultă: Document semnat"
+msgstr "Result: Signed document"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Creează transferul, mută marfa și validează."
+msgstr "Creates the transfer, moves the goods and validates."
+
+msgid "Contabil"
+msgstr "Accountant"
+
+msgid "Stabilește regulile pentru mutarea între gestiuni."
+msgstr "Sets the rules for moves between storage units."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Locațiile de stocare sunt activate și create."
+msgstr "The storage locations are enabled and created."
+
+msgid "Produsele au stoc în locația sursă."
+msgstr "The products have stock in the source location."
+
+msgid "Contabilul a stabilit dacă mutarea între gestiuni are notă contabilă."
+msgstr "The accountant decided whether a move between storage units has a journal entry."
+
+msgid "Notele contabile"
+msgstr "The journal entries"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Ieșirea spre altă gestiune, dacă firma folosește contul de transfer"
+msgstr "Issue to another storage unit, if the company uses the transfer account"
+
+msgid "482 Decontări între subunități"
+msgstr "482 Settlements between subunits"
+
+msgid "371 Mărfuri"
+msgstr "371 Goods for resale"
+
+msgid "Intrarea în gestiunea destinatară"
+msgstr "Receipt in the destination storage unit"
+
+msgid "Mutarea în aceeași gestiune nu are notă contabilă. Contul 482 este prevăzut pentru subunități cu contabilitate proprie, iar contabilul decide dacă îl folosiți. Conturile sunt pentru mărfuri."
+msgstr "A move within the same storage unit has no journal entry. Account 482 is intended for subunits with their own accounting, and the accountant decides whether you use it. The accounts are for goods for resale."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Stocul din locația sursă a scăzut, iar cel din destinație a crescut cu aceeași cantitate."
+msgstr "The stock in the source location decreased and the stock in the destination increased by the same quantity."
+
+msgid "Stocul total al firmei nu s-a modificat."
+msgstr "The total stock of the company did not change."
+
+msgid "Cantitatea din Odoo este egală cu marfa mutată fizic."
+msgstr "The quantity in Odoo is equal to the goods physically moved."
+
+msgid "Niciun transfer nu rămâne uitat în așteptare."
+msgstr "No transfer is left waiting."
+
+msgid "Între adrese diferite, marfa are aviz cu mențiunea „Fără factură”."
+msgstr "Between different addresses, the goods have a delivery note with the mention “Fără factură” (without invoice)."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "Marfa pleacă spre un depozit de la altă adresă."
+msgstr "The goods leave for a warehouse at another address."
+
+msgid "[Transfer între depozite în doi pași: fluxul de lucru](../inventar/transfer-intre-depozite-in-doi-pasi-flux.md)"
+msgstr "[Two-step transfer between warehouses: the workflow](../inventar/transfer-intre-depozite-in-doi-pasi-flux.md)"
+
+msgid "Materialele se consumă în firmă."
+msgstr "The materials are consumed in the company."
+
+msgid "[ST012 – Bon de consum](st012.md)"
+msgstr "[ST012 – Consumption voucher](st012.md)"
+
+msgid "Stocul din Odoo diferă de marfa de pe raft."
+msgstr "The stock in Odoo differs from the goods on the shelf."
+
+msgid "[ST005 – Inventariere fizică](st005.md)"
+msgstr "[ST005 – Physical inventory](st005.md)"
+
+msgid "Baza legală"
+msgstr "Legal basis"
+
+msgid "OMFP 2634/2015 – bonul de predare, transfer, restituire și avizul de însoțire a mărfii."
+msgstr "OMFP 2634/2015 – the handover, transfer and return voucher and the delivery note."
+
+msgid "OUG 41/2022 – declararea transporturilor în sistemul RO e-Transport, dacă marfa sau transportul intră sub obligație."
+msgstr "OUG 41/2022 (emergency ordinance) – declaring transports in the RO e-Transport system, if the goods or the transport are subject to the obligation."
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Transferuri interne de stoc](../inventar/transferuri-interne-de-stoc.md)"
+msgstr "[Internal stock transfers](../inventar/transferuri-interne-de-stoc.md)"
+

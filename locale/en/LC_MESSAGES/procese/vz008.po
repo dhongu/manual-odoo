@@ -1,0 +1,214 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "VZ008 – Generare AWB curieri"
+msgstr "VZ008 – Courier AWB generation"
+
+msgid "Marfa pleacă la client prin curier. Odoo cere curierului numărul de transport (AWB) și eticheta, din datele comenzii."
+msgstr "The goods are sent to the customer by courier. Odoo requests the waybill number (AWB) and the label from the courier, using the order data."
+
+msgid "**Începe când**"
+msgstr "**Starts when**"
+
+msgid "Clientul alege livrarea prin curier."
+msgstr "The customer chooses delivery by courier."
+
+msgid "**Se încheie când**"
+msgstr "**Ends when**"
+
+msgid "Coletul are eticheta lipită și este predat curierului."
+msgstr "The parcel has the label attached and is handed over to the courier."
+
+msgid "**Frecvență**"
+msgstr "**Frequency**"
+
+msgid "La fiecare comandă livrată prin curier."
+msgstr "At each order delivered by courier."
+
+msgid "Fluxul"
+msgstr "The flow"
+
+msgid "Apăsați pe o etapă pentru pașii și capturile din manual."
+msgstr "Click a stage for the steps and the screenshots in the manual."
+
+msgid "**[Oferta](../vanzari/generare-awb-curieri.md#2-creați-oferta)**"
+msgstr "**[Quotation](../vanzari/generare-awb-curieri.md#2-creați-oferta)**"
+
+msgid "*Vânzător*"
+msgstr "*Salesperson*"
+
+msgid "Alegeți clientul, produsele și cantitățile."
+msgstr "Select the customer, the products and the quantities."
+
+msgid "Rezultă: Ofertă"
+msgstr "Result: Quotation"
+
+msgid "**[Metoda de livrare](../vanzari/generare-awb-curieri.md#4-selectați-metoda-de-livrare)**"
+msgstr "**[Delivery method](../vanzari/generare-awb-curieri.md#4-selectați-metoda-de-livrare)**"
+
+msgid "Alegeți curierul, verificați rambursul și adăugați costul transportului."
+msgstr "Select the courier, check the cash on delivery and add the shipping cost."
+
+msgid "Rezultă: Ofertă cu transport"
+msgstr "Result: Quotation with shipping"
+
+msgid "**[Confirmarea comenzii](../vanzari/generare-awb-curieri.md#8-confirmați-comanda)**"
+msgstr "**[Order confirmation](../vanzari/generare-awb-curieri.md#8-confirmați-comanda)**"
+
+msgid "Confirmați comanda. Odoo creează livrarea."
+msgstr "Confirm the order. Odoo creates the delivery."
+
+msgid "Rezultă: Comandă de vânzare"
+msgstr "Result: Sales order"
+
+msgid "**[Datele coletului](../vanzari/generare-awb-curieri.md#10-verificați-detaliile-transportatorului)**"
+msgstr "**[Parcel data](../vanzari/generare-awb-curieri.md#10-verificați-detaliile-transportatorului)**"
+
+msgid "*Gestionar*"
+msgstr "*Warehouse keeper*"
+
+msgid "Verificați adresa, telefonul, greutatea și numărul de colete."
+msgstr "Check the address, the phone number, the weight and the number of parcels."
+
+msgid "Rezultă: Date pregătite pentru curier"
+msgstr "Result: Data ready for the courier"
+
+msgid "**[Generarea AWB-ului](../vanzari/generare-awb-curieri.md#12-generați-awb-ul)**"
+msgstr "**[Generating the AWB](../vanzari/generare-awb-curieri.md#12-generați-awb-ul)**"
+
+msgid "Validați livrarea. Odoo primește numărul AWB de la curier."
+msgstr "Validate the delivery. Odoo receives the AWB number from the courier."
+
+msgid "Rezultă: AWB"
+msgstr "Result: AWB"
+
+msgid "**[Eticheta](../vanzari/generare-awb-curieri.md#13-tipăriți-eticheta)**"
+msgstr "**[Label](../vanzari/generare-awb-curieri.md#13-tipăriți-eticheta)**"
+
+msgid "Tipăriți eticheta, lipiți-o pe colet și predați coletul."
+msgstr "Print the label, attach it to the parcel and hand over the parcel."
+
+msgid "Rezultă: Colet predat"
+msgstr "Result: Parcel handed over"
+
+msgid "Cine participă"
+msgstr "Who takes part"
+
+msgid "Rol"
+msgstr "Role"
+
+msgid "Ce face"
+msgstr "What it does"
+
+msgid "Vânzător"
+msgstr "Salesperson"
+
+msgid "Alege curierul, verifică rambursul și confirmă comanda."
+msgstr "Selects the courier, checks the cash on delivery and confirms the order."
+
+msgid "Gestionar"
+msgstr "Warehouse keeper"
+
+msgid "Verifică datele coletului, generează AWB-ul și predă coletul."
+msgstr "Checks the parcel data, generates the AWB and hands over the parcel."
+
+msgid "Administrator"
+msgstr "Administrator"
+
+msgid "Configurează curierii și datele de acces."
+msgstr "Configures the couriers and the access data."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Metoda de livrare cu curier este configurată. Vedeți [Generare AWB curieri: configurare](../vanzari/generare-awb-curieri-configurare.md)."
+msgstr "The courier delivery method is configured. See [Courier AWB generation: configuration](../vanzari/generare-awb-curieri-configurare.md)."
+
+msgid "Produsele au greutatea completată. Vedeți [Gestionare produse](../inventar/gestionare-produse.md)."
+msgstr "The products have the weight filled in. See [Product management](../inventar/gestionare-produse.md)."
+
+msgid "Adresele de livrare au strada, localitatea și telefonul completate."
+msgstr "The delivery addresses have the street, the city and the phone number filled in."
+
+msgid "Firma a stabilit când cere ramburs."
+msgstr "The company decided when it requests cash on delivery."
+
+msgid "Verificări de acceptanță"
+msgstr "Acceptance checks"
+
+msgid "Procesul funcționează corect dacă:"
+msgstr "The process works correctly if:"
+
+msgid "Numărul AWB apare pe livrare și există în portalul curierului."
+msgstr "The AWB number appears on the delivery and exists in the courier's portal."
+
+msgid "Suma de încasat la livrare este cea corectă sau este 0, dacă marfa este plătită."
+msgstr "The amount to collect at delivery is correct, or is 0 if the goods are paid."
+
+msgid "Adresa și telefonul de pe etichetă sunt ale destinatarului."
+msgstr "The address and phone number on the label are those of the recipient."
+
+msgid "Greutatea și numărul de colete corespund coletului real."
+msgstr "The weight and the number of parcels match the real parcel."
+
+msgid "Fiecare livrare are un singur AWB valabil."
+msgstr "Each delivery has only one valid AWB."
+
+msgid "Rambursul primit de la curier corespunde cu factura clientului."
+msgstr "The cash on delivery received from the courier matches the customer invoice."
+
+msgid "Alte situații"
+msgstr "Other situations"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Mergeți la"
+msgstr "Go to"
+
+msgid "AWB-ul este greșit."
+msgstr "The AWB is wrong."
+
+msgid "[Generare AWB curieri](../vanzari/generare-awb-curieri.md#anulați-un-awb-greșit)"
+msgstr "[Courier AWB generation](../vanzari/generare-awb-curieri.md#anulați-un-awb-greșit)"
+
+msgid "Trimiteți mai multe comenzi deodată."
+msgstr "You send several orders at once."
+
+msgid "[Generare AWB curieri](../vanzari/generare-awb-curieri.md#mai-multe-comenzi-deodată)"
+msgstr "[Courier AWB generation](../vanzari/generare-awb-curieri.md#mai-multe-comenzi-deodată)"
+
+msgid "Urmează factura clientului."
+msgstr "The customer invoice follows."
+
+msgid "[VZ001 – Comenzi de vânzare - livrare integrală](vz001.md)"
+msgstr "[VZ001 – Sales orders - full delivery](vz001.md)"
+
+msgid "Clientul returnează produse."
+msgstr "The customer returns products."
+
+msgid "[VZ004 – Retur produse stocabile](vz004.md)"
+msgstr "[VZ004 – Return of storable products](vz004.md)"
+
+msgid "Articolele din manual"
+msgstr "Articles in the manual"
+
+msgid "[Generare AWB curieri](../vanzari/generare-awb-curieri.md)"
+msgstr "[Courier AWB generation](../vanzari/generare-awb-curieri.md)"
+
+msgid "[Generare AWB curieri: configurare](../vanzari/generare-awb-curieri-configurare.md)"
+msgstr "[Courier AWB generation: configuration](../vanzari/generare-awb-curieri-configurare.md)"
+
