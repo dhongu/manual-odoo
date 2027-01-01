@@ -17,7 +17,6 @@ achizitii
 inventar
 productie
 contabilitate
-casierie
 resurse-umane
 punct-de-vanzare
 website
