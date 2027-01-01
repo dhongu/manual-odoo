@@ -32,5 +32,6 @@ sondaje
 documente
 flota
 mesagerie
+ai
 proces-afaceri
 ```

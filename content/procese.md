@@ -18,6 +18,20 @@ procese/stoc
 procese/vanzari
 ```
 
+## AI
+
+| Cod | Proces | Articole |
+|---|---|---|
+| AI001 | Configurare chei API pentru AI | [Conectarea conturilor AI](ai/configurarea-cheilor-ai.md) |
+| AI002 | Ask AI — Asistentul AI | [Întrebări adresate asistentului AI](ai/intreaba-ai.md) |
+| AI003 | Scriere și îmbunătățire text cu AI | [Scrierea textelor cu AI](ai/scriere-texte-cu-ai.md) |
+| AI004 | Transcriere vocală cu AI | [Transcrierea întâlnirilor](ai/transcriere-vocala.md) |
+| AI005 | Configurare agenți AI | [Agenți AI proprii](ai/agenti-ai.md) |
+| AI006 | AI Live Chat | [Agentul AI în live chat](ai/ai-live-chat.md) |
+| AI007 | Sortare automată documente cu AI | [Sortarea documentelor cu AI](ai/sortare-documente-cu-ai.md) |
+| AI008 | Câmpuri AI | [Câmpuri completate de AI](ai/campuri-ai.md) |
+| AI009 | AI în fluxuri de suport Helpdesk | [AI în tichetele de asistență](ai/ai-in-helpdesk.md) |
+
 ## Abonamente
 
 | Cod | Proces | Articole |

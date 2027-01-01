@@ -1,0 +1,243 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Conectarea conturilor AI"
+msgstr "Connecting AI accounts"
+
+msgid ""
+"Funcțiile AI din Odoo folosesc un cont ChatGPT sau Google Gemini, pe care"
+" îl conectați cu o cheie API. Cheia este un cod secret, generat în contul"
+" de la furnizor, prin care Odoo trimite cererile în numele companiei."
+msgstr ""
+"The AI features in Odoo use a ChatGPT or Google Gemini account, which you"
+" connect with an API key. The key is a secret code, generated in your "
+"provider account, that lets Odoo send requests for your company."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid ""
+"Verificați că aveți drepturi de administrator, deoarece numai "
+"administratorii pot modifica setările aplicației **AI**."
+msgstr ""
+"Make sure you have administrator rights, since only administrators can "
+"change the settings of the **AI** app."
+
+msgid ""
+"Creați un cont pentru acces prin API la OpenAI, la Google sau la ambii "
+"furnizori, apoi generați câte o cheie."
+msgstr ""
+"Create an account for API access with OpenAI, with Google, or with both "
+"providers, then generate a key for each."
+
+msgid ""
+"Stabiliți în companie ce date pot fi trimise unui furnizor extern, mai "
+"ales dacă lucrați cu date personale."
+msgstr ""
+"Decide within your company what data can be sent to an external provider,"
+" especially if you work with personal data."
+
+msgid ""
+"**Atenție:** furnizorul facturează separat cererile făcute cu cheia "
+"dumneavoastră. Verificați tarifele și limitele de consum în contul de la "
+"furnizor, înainte de a da acces întregii echipe."
+msgstr ""
+"**Warning:** the provider bills separately for the requests made with "
+"your key. Check the rates and usage limits in your provider account "
+"before giving the whole team access."
+
+msgid "1. Alegeți furnizorul potrivit"
+msgstr "1\\. Choose the right provider"
+
+msgid ""
+"Tabelul arată ce cont cere fiecare funcție, cu agenții creați implicit de"
+" Odoo."
+msgstr ""
+"The table shows which account each feature requires, with the agents that"
+" Odoo creates by default."
+
+msgid "Funcția"
+msgstr "Feature"
+
+msgid "Contul necesar"
+msgstr "Required account"
+
+msgid "**Întreabă AI**, din bara de sus sau din căutare"
+msgstr "**Ask AI**, from the top bar or from the search"
+
+msgid "Google Gemini"
+msgstr "Google Gemini"
+
+msgid "Conversația despre o înregistrare, textele și e-mailurile"
+msgstr "Chatting about a record, writing texts and emails"
+
+msgid "ChatGPT"
+msgstr "ChatGPT"
+
+msgid "Transcrierea vocală și rezumatul ei"
+msgstr "Voice transcription and its summary"
+
+msgid "Sortarea documentelor, câmpurile AI și automatizările"
+msgstr "Document sorting, AI fields and automations"
+
+msgid "Agenții creați de dumneavoastră"
+msgstr "Agents that you create"
+
+msgid "contul cerut de modelul ales pe agent"
+msgstr "the account required by the model selected on the agent"
+
+msgid "Dacă vreți toate funcțiile din acest capitol, conectați ambele conturi."
+msgstr "If you want all the features in this chapter, connect both accounts."
+
+msgid "2. Introduceți cheile"
+msgstr "2\\. Enter the keys"
+
+msgid ""
+"Deschideți **AI → Configurare → Setări** și căutați secțiunea cu "
+"furnizorii."
+msgstr "Open **AI → Configuration → Settings** and look for the providers section."
+
+msgid ""
+"Pentru OpenAI, bifați **Folosește propriul cont ChatGPT**, apoi lipiți "
+"cheia în câmpul care apare."
+msgstr ""
+"For OpenAI, check **Use your own ChatGPT account**, then paste the key "
+"into the field that appears."
+
+msgid ""
+"Pentru Google, bifați **Folosește propriul cont Google Gemini**, apoi "
+"lipiți cheia generată în contul Google."
+msgstr ""
+"For Google, check **Use your own Google Gemini account**, then paste the "
+"key generated in your Google account."
+
+msgid ""
+"Apăsați **Salvează**, pentru ca setările să devină active pentru toți "
+"utilizatorii."
+msgstr "Click **Save** to activate the settings for all users."
+
+msgid ""
+"![Setările aplicației AI, cu ① contul ChatGPT, ② contul Google Gemini și "
+"③ butonul Salvează](images/che_01_setari.png)"
+msgstr ""
+"![The AI app settings, with ① the ChatGPT account, ② the Google Gemini "
+"account, and ③ the Save button](images/che_01_setari.png)"
+
+msgid ""
+"Setările aplicației AI, cu ① contul ChatGPT, ② contul Google Gemini și ③ "
+"butonul Salvează"
+msgstr ""
+"The AI app settings, with ① the ChatGPT account, ② the Google Gemini "
+"account, and ③ the Save button"
+
+msgid ""
+"**Atenție:** nu trimiteți cheia prin e-mail sau prin chat. Oricine o are "
+"poate face cereri care se plătesc din contul companiei."
+msgstr ""
+"**Warning:** do not send the key by email or chat. Anyone who has it can "
+"make requests that are paid from your company account."
+
+msgid "3. Verificați conexiunea"
+msgstr "3\\. Check the connection"
+
+msgid ""
+"Apăsați pictograma AI din bara de sus a ecranului principal și scrieți o "
+"întrebare scurtă, pentru a verifica Google Gemini."
+msgstr ""
+"Click the AI icon in the top bar of the home screen and type a short "
+"question to check Google Gemini."
+
+msgid ""
+"Deschideți o comandă sau un contact, apăsați aceeași pictogramă și cereți"
+" un rezumat, pentru a verifica ChatGPT."
+msgstr ""
+"Open an order or a contact, click the same icon, and ask for a summary to"
+" check ChatGPT."
+
+msgid ""
+"Dacă primiți un răspuns în ambele conversații, cheile sunt acceptate și "
+"puteți folosi funcțiile AI."
+msgstr ""
+"If you get a reply in both conversations, the keys are accepted and you "
+"can use the AI features."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situația"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid ""
+"Apare mesajul „Set up your google API key in the settings to use this AI "
+"feature.”"
+msgstr ""
+"The message “Set up your google API key in the settings to use this AI "
+"feature.” appears"
+
+msgid ""
+"Lipsește cheia furnizorului numit în mesaj. Apăsați **Go to Settings** și"
+" introduceți cheia, dacă sunteți administrator."
+msgstr ""
+"The key of the provider named in the message is missing. Click **Go to "
+"Settings** and enter the key, if you are an administrator."
+
+msgid "Apare mesajul „Cheia API pare incorectă”"
+msgstr ""
+"The message “Oops! Your API key seems incorrect. Update it from the "
+"Settings.” appears"
+
+msgid ""
+"Copiați din nou cheia din contul furnizorului, fără spații la început sau"
+" la sfârșit."
+msgstr ""
+"Copy the key again from your provider account, without spaces at the "
+"beginning or end."
+
+msgid "Ați șters cheia din contul furnizorului"
+msgstr "You deleted the key from your provider account"
+
+msgid ""
+"Generați o cheie nouă și înlocuiți-o în setări, deoarece cheia ștearsă nu"
+" mai este acceptată."
+msgstr ""
+"Generate a new key and replace it in the settings, since the deleted key "
+"is no longer accepted."
+
+msgid ""
+"![Fereastra afișată când lipsește cheia, cu butonul Go to "
+"Settings](images/che_03_lipsa.png)"
+msgstr ""
+"![Window shown when the key is missing, with the Go to Settings "
+"button](images/che_03_lipsa.png)"
+
+msgid "Fereastra afișată când lipsește cheia, cu butonul Go to Settings"
+msgstr "Window shown when the key is missing, with the Go to Settings button"
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Întrebări adresate asistentului AI](intreaba-ai.md)"
+msgstr "[Asking the AI assistant](intreaba-ai.md)"
+
+msgid "[Agenți AI proprii](agenti-ai.md)"
+msgstr "[Custom AI agents](agenti-ai.md)"
+
+msgid "**Proces:** AI001"
+msgstr "**Process:** AI001"
+
