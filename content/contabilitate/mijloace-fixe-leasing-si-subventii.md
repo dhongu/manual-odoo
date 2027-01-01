@@ -5,6 +5,7 @@
 
 mijloace-fixe
 mijloace-fixe-operatiuni
+avans-pentru-imobilizari
 leasing-financiar-si-operational
 leasing-operational
 leasing-operatiuni
