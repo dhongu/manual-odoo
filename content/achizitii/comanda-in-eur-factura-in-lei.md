@@ -35,3 +35,5 @@ Totalul și TVA-ul din Odoo trebuie să fie identice cu factura primită. Dacă 
 | Comandă în EUR cu **Aviz**, factură în lei. | Cereți contabilului să verifice contul 408. Dacă s-a schimbat cursul între recepție și factură, pe 408 poate rămâne un sold. |
 | Un preț din factura în lei este modificat manual. | La schimbarea datei, Odoo pornește de la prețul comenzii. Modificați prețul la final. |
 | Unitatea de pe factură diferă de cea din comandă. | Modificați întâi unitatea, apoi completați din nou **Data facturii**. |
+
+**Proces:** AC016

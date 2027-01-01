@@ -131,3 +131,5 @@ Transferul trece în starea **Efectuat**. Cantitatea apare ca livrată pe comand
 | Anulați comanda de vânzare după confirmarea achiziției. | Transferul de livrare directă nevalidat se anulează. Comanda de achiziție rămâne, cu o activitate de avertizare. Anunțați furnizorul și anulați-o manual. |
 | Anulați comanda de vânzare înainte de confirmarea achiziției. | Odoo nu vă avertizează pe cererea de ofertă. Anulați și cererea, manual. |
 | Apare **Eroare acces** când deschideți comanda de achiziție. | Cereți administratorului și drepturi de vânzări sau de inventar. |
+
+**Proces:** VZ017

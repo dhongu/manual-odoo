@@ -1,59 +1,59 @@
 # Închiderea casei: raportul Z în Odoo
 
-Raportul Z din Odoo compară totalurile de pe casa de marcat cu comenzile din sesiune. Jurnalul electronic exportat din casă compară apoi bon cu bon.
+Raportul Z din Odoo compară totalurile tipărite de casa de marcat cu vânzările din punctul de vânzare. Cu el găsiți repede bonurile lipsă, bonurile emise de două ori și plățile trecute pe altă metodă.
 
-**Atenție:** raportul Z din Odoo este doar o comparație. Vânzările sunt deja înregistrate la închiderea sesiunii. Nu le mai înregistrați o dată după raportul Z.
-
-Retururile nu apar pe raportul Z al casei.
+**Atenție:** raportul este doar o comparație. Vânzările sunt înregistrate în contabilitate la închiderea casei sau prin nota zilnică, deci nu le mai înregistrați după raportul Z. Documentul contabil rămâne raportul Z tipărit.
 
 ## Înainte de a începe
 
-- Sesiunea este închisă.
-- Aveți raportul Z tipărit de casă.
+- Casa este închisă în Odoo (vedeți [Închiderea casei și raportul Z](inchidere-casa.md)).
+- Aveți la îndemână raportul Z tipărit de casa de marcat.
 
-## 1. Creați raportul Z
+## 1. Creați raportul
 
 - Deschideți **Punct de vânzare → Fiscalizare AMEF → Rapoarte Z** și apăsați **Nou(ă)**.
-- Alegeți **Punct de lucru** și **Sesiune POS**, apoi completați **Număr raport Z (AMEF)**.
-- Apăsați **Calculează din sesiune**.
+- Alegeți **Punct de lucru** ① și **Sesiune POS** ②, adică ziua de lucru pe care o verificați.
+- Completați **Număr raport Z (AMEF)** ③ cu numărul de pe raportul tipărit.
+- Apăsați **Calculează din sesiune** ④ pentru a aduce vânzările din Odoo.
 
-Odoo completează **Bonuri**, **Total calculat (POS)** și defalcarea pe cote de TVA și pe tipuri de plată.
+![Raportul Z cu sesiunea, numărul, totalul declarat și sumele pe tipuri de plată](images/z_05_raport_z.png)
 
-## 2. Treceți cifrele casei
+Odoo completează **Total calculat (POS)** și îl defalcă pe cote de TVA și pe tipuri de plată. Retururile nu se emit pe casa de marcat, de aceea apar separat, la **Retururi (în afara aparatului)**.
 
-- Completați **Total declarat (raport Z)** cu totalul de pe raportul casei.
-- În fila **Defalcare pe tipuri de plată**, completați suma declarată pentru fiecare tip.
+## 2. Treceți cifrele casei de marcat
 
-![Raportul Z cu totalul calculat, totalul declarat și sumele pe numerar și card](images/z_05_raport_z.png)
+- Completați **Total declarat (raport Z)** ⑤ cu totalul de pe raportul tipărit.
+- În fila **Defalcare pe tipuri de plată**, completați suma declarată pentru fiecare tip ⑥.
+- În fila **Defalcare pe cote TVA**, comparați totalurile calculate cu cele de pe raportul tipărit.
 
-## 3. Reconciliați și închideți raportul
+## 3. Reconciliați
 
-- Apăsați **Reconciliază**.
+- Apăsați **Reconciliază** ⑦ pentru a compara cele două seturi de cifre.
 
-Starea devine **Reconciliat** când sumele se potrivesc și **Diferențe** în caz contrar.
+Starea devine **Reconciliat** când sumele se potrivesc și **Diferențe** în caz contrar. O diferență nu schimbă vânzările, dar trebuie explicată.
 
-- Lămuriți diferențele, apoi apăsați **Închide**.
+- Căutați cauza diferențelor, cu ajutorul tabelului de la sfârșitul articolului, apoi apăsați **Închide**.
 
 ## 4. Importați jurnalul electronic al casei
 
-Folosiți acest pas dacă aveți exportul casei de marcat, ca arhivă `.zip` sau fișier `.p7b`.
+Jurnalul electronic compară bon cu bon, nu doar totalurile zilei. Folosiți acest pas dacă aveți exportul casei de marcat, ca arhivă `.zip` sau fișier `.p7b`.
 
-- Deschideți **Punct de vânzare → Fiscalizare AMEF → Jurnale electronice AMEF** și apăsați **Nou(ă)**.
-- Alegeți **Punct de lucru** și completați **Perioadă de la** și **Perioadă până la**.
-- Încărcați fișierul la **Arhivă (.zip sau .p7b)** și apăsați **Importă arhiva**.
+- Deschideți **Punct de vânzare → Fiscalizare AMEF → Jurnale electronice AMEF** și apăsați **Nou(ă)** ①.
+- Alegeți **Punct de lucru** ②, apoi completați **Perioadă de la** și **Perioadă până la** ③ cu intervalul exportului.
+- Încărcați fișierul la **Arhivă (.zip sau .p7b)** ④ și apăsați **Importă arhiva** ⑤.
 
-Odoo citește bonurile, le potrivește cu comenzile și actualizează raportul Z al zilei cu cifrele casei.
+Odoo potrivește bonurile cu comenzile și trece cifrele casei de marcat pe raportul Z al zilei.
 
 ![Jurnalul electronic importat, cu două bonuri reconciliate și unul lipsă](images/z_06_jurnal_casa.png)
 
-- Deschideți butonul **Discrepanțe** și lămuriți fiecare rând.
+- Apăsați **Discrepanțe** ⑥ și lămuriți fiecare rând, după starea lui.
 
 | Stare | Ce înseamnă |
 |---|---|
-| **Reconciliat** | Bonul este în casă și în Odoo, cu aceleași sume. |
+| **Reconciliat** | Bonul este în casa de marcat și în Odoo, cu aceleași sume. |
 | **Sumă diferită** sau **TVA diferit** | Bonul există în ambele, dar cifrele diferă. |
-| **Lipsă în Odoo** | Bonul este în casă, dar nu are comandă în Odoo. Anunțați contabilul: vânzarea lipsește din contabilitate. |
-| **Lipsă în arhiva fiscală** | Comanda este în Odoo, dar bonul nu este în exportul casei. Anunțați contabilul: vânzarea poate să nu aibă bon fiscal. |
+| **Lipsă în Odoo** | Bonul este în casa de marcat, dar nu are comandă în Odoo. Anunțați contabilul. |
+| **Lipsă în arhiva fiscală** | Comanda este în Odoo, dar bonul nu este în exportul casei de marcat. Anunțați contabilul. |
 
 **Atenție:** importul actualizează și un raport Z deja închis. După import, verificați din nou starea raportului.
 
@@ -61,6 +61,16 @@ Odoo citește bonurile, le potrivește cu comenzile și actualizează raportul Z
 
 | Situație | Ce faceți |
 |---|---|
-| Fișierele sunt de la altă casă | Alegeți punctul de vânzare cu NUI-ul casei respective. |
-| Arhiva are fișiere de la mai multe case | Importați fiecare casă separat. |
-| Totaluri de TVA pe casă de marcat | Deschideți **Fiscalizare AMEF → Vânzări TVA pe casă de marcat**. |
+| Totalul diferă cu suma unei singure vânzări | Căutați comanda care nu are bon sau bonul care a fost emis de două ori. |
+| Totalul se potrivește, dar plățile nu | Verificați metoda de plată a comenzilor și **Cod ECR** de pe fiecare metodă. |
+| Casa de marcat a fost defectă o parte din zi | Vânzările din registrul special nu apar pe raportul Z. Notați-le ca diferență explicată. |
+| Numai o cotă de TVA diferă | Verificați **Cod ECR** de pe taxă și programarea casei de marcat. |
+| Arhiva are fișiere de la mai multe case | Importați separat fișierele fiecărei case de marcat. |
+| Fișierele sunt de la altă casă de marcat | Alegeți punctul de vânzare care are NUI-ul acelui aparat. |
+
+## Articole conexe
+
+- [Închiderea casei și raportul Z](inchidere-casa.md)
+- [Rapoartele punctului de vânzare](rapoarte-pos.md)
+
+**Proces:** PS010

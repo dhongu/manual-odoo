@@ -1,74 +1,99 @@
 # Închiderea casei și raportul Z
 
-Casierul deschide sesiunea cu numerarul din sertar și o închide cu numerarul numărat. Apoi raportul Z de pe casa de marcat se compară cu vânzările din Odoo.
+La sfârșitul zilei, casierul numără sertarul, emite raportul Z pe casa de marcat și închide casa în Odoo. Închiderea compară banii din sertar cu vânzările zilei și trece în contabilitate vânzările care nu au ajuns încă acolo.
 
 ## Înainte de a începe
 
-- Punctul de vânzare are bonul fiscal configurat (vedeți [Bon fiscal din punctul de vânzare](bon-pos.md)).
-- Administratorul a bifat în setări **Autentificare cu angajați** și a trecut casierii în lista **Casier**.
-- Opțiunea **Casierii închid casa** este bifată pentru casierii care închid singuri.
-- **Fiscalizare AMEF obligatorie** este bifată, iar seria și NUI-ul casei sunt completate.
+- Toate comenzile zilei sunt plătite sau anulate.
+- Fiecare vânzare are bonul fiscal ieșit din casa de marcat.
+- Casierul are dreptul să închidă casa (vedeți [Configurarea punctului de vânzare și a metodelor de plată](configurare-pos.md)).
 
-![Setările de autentificare cu listele de angajați și opțiunea Casierii închid casa](images/z_00_interfata_casierii.png)
+## 1. Numărați sertarul
 
-![Secțiunea Conformitate fiscală RO cu seria și NUI-ul aparatului fiscal](images/z_00_setari_amef.png)
+- Apăsați **☰** în partea de sus a ecranului, apoi **Închide casa** ①.
 
-## 1. Deschideți sesiunea
+![Meniul casierului cu opțiunea Închide casa](images/z_02_meniu_casier.png)
 
-- Deschideți punctul de vânzare și autentificați-vă cu numele de casier.
-- În fereastra **Control deschidere**, numărați sertarul și completați **Numerar deschidere**.
-- Apăsați **Deschide casa**.
+Fereastra de închidere arată sumele așteptate pe fiecare metodă de plată, calculate din vânzări și din mișcările de numerar.
 
-![Fereastra Control deschidere cu numerarul de deschidere și butonul Deschide casa](images/z_01_deschidere.png)
+- Numărați banii din sertar și completați suma la **Numărare numerar** ①.
+- Comparați totalul plăților cu cardul cu raportul tipărit de terminalul băncii. Dacă diferă, căutați întâi comanda încasată pe altă metodă. Dacă nu găsiți cauza, treceți suma de pe raport la **Card Număr** și anunțați contabilul.
+- Verificați **Diferență** ②. Dacă nu este zero, renumărați înainte de a merge mai departe.
 
-Cu transportul prin fișier, browserul descarcă un fișier cu numerarul de deschidere pentru casă.
+![Fereastra Închidere casă cu suma numărată, diferența și nota de închidere](images/z_03_inchidere.png)
 
-## 2. Închideți sesiunea
+Comparați banii cu totalul de pe rândul **Numerar**. Rândul **Deschidere** arată soldul înregistrat al casei, care include deja mișcările și retururile zilei, deci poate fi diferit de suma de dimineață.
 
-- Deschideți meniul punctului de vânzare și apăsați **Închide casa**.
+## 2. Emiteți raportul Z
 
-![Meniul punctului de vânzare al casierului, cu opțiunea Închide casa](images/z_02_meniu_casier.png)
+- Emiteți raportul Z pe casa de marcat în fiecare zi de lucru, după ultima vânzare.
+- Dacă aparatul primește comenzi din Odoo, puteți apăsa **Tipărire Z** direct în fereastra de închidere.
 
-- Numărați sertarul și completați suma la **Numărare numerar**.
-- Verificați **Diferență**, scrieți explicația în **Notă închidere** și anunțați contabilul pentru orice diferență.
-- Pentru numerarul introdus sau scos din casă, întocmiți dispoziție de încasare sau de plată.
-- Apăsați **Închide casa**.
+**Tipărire X** scoate un raport intermediar, util pentru verificări în timpul zilei, și nu închide ziua fiscală. **Tipărire Z** închide ziua fiscală și nu se poate anula.
 
-![Fereastra Închidere casă cu numerarul așteptat, cel numărat și diferența](images/z_03_inchidere.png)
+Când legătura cu casa de marcat se face prin fișier, browserul descarcă fișierul comenzii, iar programul casei îl preia și tipărește raportul.
 
-**Sfat:** pentru plafonul de numerar din casierie, vedeți **Plafoane de numerar**.
+## 3. Închideți casa
 
-## 3. Rezolvați blocarea închiderii
+- Dacă a rămas o diferență, scrieți explicația la **Notă închidere** ③, ca responsabilul și contabilul să o înțeleagă.
+- Apăsați **Închide casa** ④ pentru a încheia ziua.
+- La o diferență, Odoo cere confirmarea. Apăsați **Continuă oricum** ① numai după ce ați renumărat banii.
 
-Odoo refuză închiderea dacă o comandă are starea **Eroare fiscalizare**, iar eroarea nu este justificată. Mesajul numește comenzile.
+![Mesajul Diferență plăți cu butonul Continuă oricum](images/z_03b_diferenta.png)
+
+Odoo înregistrează diferența de numerar în contabilitate. Diferența la card se înregistrează numai dacă jurnalul băncii are completate conturile pentru diferențe. Anunțați contabilul în aceeași zi pentru orice lipsă sau plus.
+
+**Atenție:** nu completați lipsa din banii dumneavoastră și nu scoateți plusul din sertar, deoarece diferența reală nu s-ar mai vedea.
+
+Închideți casa în aceeași zi cu raportul Z, înainte de miezul nopții. Nota contabilă primește data la care închideți casa.
+
+## 4. Rezolvați blocarea închiderii
+
+Odoo refuză închiderea dacă o comandă are starea **Eroare fiscalizare**, adică nu are bon fiscal confirmat. Mesajul apare la casă și numește comenzile cu probleme.
 
 ![Mesajul care refuză închiderea sesiunii din cauza unei comenzi fără bon fiscal](images/z_04_blocare.png)
 
-- Deschideți comanda, fila **Fiscalizare AMEF**.
-- Dacă bonul a ieșit din casă, completați seria și numărul și apăsați **Înregistrează bon fiscal**.
-- Dacă bonul nu a ieșit, emiteți-l.
-- Dacă aparatul este defect, treceți vânzarea în registrul special și dați chitanță. Abia apoi responsabilul bifează **Eroare justificată** și scrie motivul.
-- Închideți din nou sesiunea.
+- Notați comenzile din mesaj și apăsați **Ok**.
+- În **Punct de vânzare → Comenzi → Comenzi**, deschideți fiecare comandă notată, la fila **Fiscalizare AMEF**, și verificați la aparat dacă bonul a ieșit.
+- Dacă bonul a ieșit, înregistrați seria și numărul lui (vedeți [Bon fiscal din punctul de vânzare](bon-pos.md#5-înregistrați-numărul-unui-bon-emis-de-casă)).
+- Dacă bonul nu a ieșit, emiteți-l din comandă.
+- Dacă aparatul este defect, treceți vânzarea în registrul special și dați clientului chitanță. Apoi responsabilul bifează **Eroare justificată** pe comandă.
+- După ce ați rezolvat toate comenzile, reveniți la casă și închideți-o din nou.
 
-**Atenție:** o comandă cu **Stare fiscalizare** goală nu blochează închiderea. Cu transportul prin fișier, comenzile vândute din punctul de vânzare rămân așa, chiar dacă bonul nu a ieșit. Comparați comenzile zilei cu banda casei înainte de închidere.
+**Atenție:** o comandă cu **Stare fiscalizare** goală nu blochează închiderea. Când legătura se face prin fișier, toate comenzile rămân așa, chiar dacă bonul nu a ieșit. De aceea, comparați zilnic comenzile cu casa de marcat.
 
-## 4. Emiteți raportul Z
+## 5. Verificați sesiunea
 
-- Emiteți raportul Z pe casa de marcat la sfârșitul fiecărei zile de lucru, după procedura aparatului.
-- Închideți și sesiunea zilnic, ca să se potrivească cu raportul Z.
-- Păstrați raportul Z tipărit cel puțin 5 ani, apoi treceți datele în Odoo (vedeți [Închiderea casei: raportul Z în Odoo](inchidere-casa-raport-z.md)).
+- Deschideți **Punct de vânzare → Comenzi → Sesiuni** și alegeți sesiunea zilei.
+- Verificați că starea este **Închis & Postat** ③ și că **Data închiderii** ④ este cea corectă.
+- Comparați **Sold la închidere** cu suma numărată în sertar.
+- Apăsați **Plăți** ① pentru încasările pe metode și **Facturi** ② pentru facturile și notele contabile ale zilei.
+
+![Sesiunea închisă, cu butoanele Plăți și Facturi, starea și data închiderii](images/rap_01_sesiuni.png)
+
+Vânzările fără factură și retururile fără factură au câte o notă separată în lista deschisă de **Facturi**. Contabilul le verifică.
+
+Dacă notele se fac zilnic, o parte din vânzări pot fi deja în contabilitate când închideți casa. La închidere, Odoo adaugă numai vânzările rămase (vedeți [configurarea](configurare-pos.md#6-alegeți-când-se-fac-notele-contabile)).
+
+- Predați raportul Z tipărit la contabilitate. El se păstrează 5 ani, calculați de la 1 iulie a anului următor. Registrul special păstrați-l 10 ani.
+- Treceți cifrele raportului Z în Odoo, pentru a le compara cu vânzările (vedeți [Închiderea casei: raportul Z în Odoo](inchidere-casa-raport-z.md)).
 
 ## Cazuri speciale
 
 | Situație | Ce faceți |
 |---|---|
-| Nu vedeți **Închide casa** | Verificați rolul de casier și opțiunea din setări, apoi reîncărcați pagina. |
-| Diferența depășește limita permisă | Renumărați; dacă rămâne, închiderea o face un responsabil. |
-| Vânzare din magazin fără punct de vânzare | Vedeți [Închiderea casei: vânzările din magazin](inchidere-casa-vanzari-magazin.md). |
+| Nu vedeți **Închide casa** | Verificați drepturile casierului în setări, apoi apăsați **Reîncarcă datele** la casă. |
+| Diferența depășește limita permisă | Renumărați banii și verificați raportul terminalului. Dacă diferența rămâne, închiderea o face un responsabil. |
+| Ați uitat să înregistrați o plată din casă | Apăsați **Scoate / Pune bani** în fereastra de închidere, înregistrați plata, apoi renumărați. |
+| Magazinul vinde și după miezul nopții | În ultima zi a lunii, emiteți raportul Z și închideți casa înainte de ora 24. Apoi redeschideți casa pentru vânzările din luna nouă. |
+| Magazinul vinde și fără punct de vânzare | Verificați separat acele documente (vedeți [Închiderea casei: vânzările din magazin](inchidere-casa-vanzari-magazin.md)). |
+| Casa de marcat are bonuri care nu sunt în Odoo | Nu modificați comenzile existente. Anunțați contabilul și responsabilul. |
 
 ## Articole conexe
 
 - [Închiderea casei: raportul Z în Odoo](inchidere-casa-raport-z.md)
-- [Închiderea casei: vânzările din magazin](inchidere-casa-vanzari-magazin.md)
-- [Retururi în magazin](retururi-pos.md)
+- [Deschiderea casei și mișcările de numerar](deschidere-casa.md)
 - [Monetarul și închiderea zilei](../casierie/05-monetarul-si-inchiderea-zilei.md)
+- [Registrul de casă](../casierie/01-registrul-de-casa.md)
+
+**Proces:** PS010

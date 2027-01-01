@@ -1,0 +1,372 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Prețuri, reduceri și promoții la casă"
+msgstr "Prices, discounts and promotions at the register"
+
+msgid ""
+"La casă, prețul vine de pe fișa produsului, dintr-o listă de prețuri sau "
+"dintr-o promoție aplicată automat. Casierul poate da și o reducere pe "
+"linie, dar numai dacă îi permiteți în setări."
+msgstr ""
+"At the register, the price comes from the product form, from a pricelist "
+"or from a promotion that is applied automatically. The cashier can also "
+"give a line discount, but only if you allow it in the settings."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid ""
+"Produsele sunt pregătite pentru casă (vedeți [Pregătirea produselor "
+"pentru casă](pregatire-produse.md))."
+msgstr ""
+"The products are prepared for the register (see [Preparing products for "
+"the register](pregatire-produse.md))."
+
+msgid ""
+"Ați stabilit cine poate da reduceri și cât de mari, deoarece setările se "
+"fac pe baza acestei decizii."
+msgstr ""
+"You have decided who can give discounts and how large they can be, "
+"because the settings are made according to this decision."
+
+msgid "1. Stabiliți ce se permite la casă"
+msgstr "1\\. Set what is allowed at the register"
+
+msgid ""
+"Deschideți **Punct de vânzare → Configurare → Setări** și alegeți punctul"
+" de vânzare pe care îl configurați."
+msgstr ""
+"Open **Point of Sale → Configuration → Settings** and select the point of"
+" sale that you are configuring."
+
+msgid ""
+"În secțiunea **Prețuri**, bifați **Liste de prețuri flexibile** ① dacă "
+"folosiți mai multe liste la aceeași casă."
+msgstr ""
+"In the **Pricing** section, select **Flexible Pricelists** ① if you use "
+"several pricelists on the same register."
+
+msgid ""
+"La **Disponibil** ②, adăugați listele pe care le poate alege casierul, "
+"iar la **Implicit**, lista folosită în mod obișnuit."
+msgstr ""
+"In **Available** ②, add the pricelists that the cashier can select, and "
+"in **Default**, the pricelist that is usually used."
+
+msgid "Bifați **Reduceri de linie** ③ dacă permiteți reduceri date de casier."
+msgstr "Select **Line Discounts** ③ if you allow discounts given by the cashier."
+
+msgid ""
+"Bifați **Control preț** ④ dacă vreți ca numai responsabilii să poată "
+"schimba prețul."
+msgstr ""
+"Select **Price Control** ④ if you want only managers to be able to change"
+" the price."
+
+msgid "Apăsați **Salvează** pentru a păstra setările."
+msgstr "Click **Save** to keep the settings."
+
+msgid ""
+"![Secțiunea Prețuri cu listele disponibile, reducerile de linie și "
+"controlul prețului](images/pr_01_setari.png)"
+msgstr ""
+"![The Pricing section with the available pricelists, the line discounts "
+"and the price control](images/pr_01_setari.png)"
+
+msgid ""
+"Secțiunea Prețuri cu listele disponibile, reducerile de linie și "
+"controlul prețului"
+msgstr ""
+"The Pricing section with the available pricelists, the line discounts and"
+" the price control"
+
+msgid ""
+"Când **Control preț** este activ, butonul **Preț** apare blocat pentru "
+"casieri. Dacă bifați și **Inclusiv managerii**, nici responsabilii nu mai"
+" pot schimba prețul."
+msgstr ""
+"When **Price Control** is active, the **Price** button is locked for "
+"cashiers. If you also select **Managers included**, managers can no "
+"longer change the price either."
+
+msgid ""
+"**Atenție:** Odoo nu limitează procentul reducerii de linie. Dacă aveți o"
+" limită, comunicați-o casierilor și verificați zilnic reducerile. "
+"Angajații cu rolul **Restricționat** nu pot da reduceri."
+msgstr ""
+"**Warning:** Odoo does not limit the percentage of the line discount. If "
+"you have a limit, tell the cashiers and check the discounts daily. "
+"Employees with the **Restrictive** role cannot give discounts."
+
+msgid "2. Creați o listă de prețuri"
+msgstr "2\\. Create a pricelist"
+
+msgid ""
+"O listă de prețuri păstrează condițiile unui grup de clienți, de exemplu "
+"reducerea pentru clienții fideli."
+msgstr ""
+"A pricelist keeps the conditions of a group of customers, for example the"
+" discount for loyal customers."
+
+msgid ""
+"Deschideți **Punct de vânzare → Produse → Liste de prețuri** și apăsați "
+"**Nou(ă)**."
+msgstr "Open **Point of Sale → Products → Pricelists** and click **New**."
+
+msgid "Completați denumirea ① așa cum vreți să o vadă casierul."
+msgstr "Fill in the name ① as you want the cashier to see it."
+
+#, python-format
+msgid "Adăugați o regulă ②, de exemplu 10% reducere la toate produsele."
+msgstr "Add a rule ②, for example a 10% discount on all products."
+
+msgid ""
+"![Lista de prețuri Clienți fideli cu o reducere de 10% la toate "
+"produsele](images/pr_05_lista.png)"
+msgstr ""
+"![The Loyal customers pricelist with a 10% discount on all "
+"products](images/pr_05_lista.png)"
+
+msgid "Lista de prețuri Clienți fideli cu o reducere de 10% la toate produsele"
+msgstr "The Loyal customers pricelist with a 10% discount on all products"
+
+msgid ""
+"Tipurile de reguli sunt explicate în [Configurare liste de "
+"preț](../vanzari/configurare-liste-de-pret.md)."
+msgstr ""
+"The types of rules are explained in [Pricelist configuration](../vanzari"
+"/configurare-liste-de-pret.md)."
+
+msgid "3. Creați o promoție"
+msgstr "3\\. Create a promotion"
+
+msgid ""
+"O promoție se aplică singură atunci când comanda îndeplinește condiția, "
+"deci casierul nu trebuie să o țină minte."
+msgstr ""
+"A promotion is applied automatically when the order meets the condition, "
+"so the cashier does not have to remember it."
+
+msgid ""
+"Deschideți **Punct de vânzare → Produse → Reducere și loialitate** și "
+"apăsați **Nou(ă)**."
+msgstr "Open **Point of Sale → Products → Discount & Loyalty** and click **New**."
+
+msgid "Completați denumirea ① și alegeți tipul programului ②."
+msgstr "Fill in the name ① and select the program type ②."
+
+#, python-format
+msgid ""
+"Adăugați condiția ③, de exemplu o valoare minimă de 100 de lei, și "
+"recompensa ④, de exemplu 5% reducere la comandă."
+msgstr ""
+"Add the condition ③, for example a minimum value of 100 lei, and the "
+"reward ④, for example a 5% discount on the order."
+
+msgid ""
+"Deschideți fila **Setări** ⑤ și verificați că este bifat **Punct de "
+"vânzare**, altfel promoția nu ajunge la casă."
+msgstr ""
+"Open the **Settings** tab ⑤ and check that **Point of Sale** is selected,"
+" otherwise the promotion does not reach the register."
+
+msgid ""
+"![Programul Reducere 5% peste 100 lei cu condiția și "
+"recompensa](images/pr_06_program.png)"
+msgstr ""
+"![The 5% discount over 100 lei program with the condition and the "
+"reward](images/pr_06_program.png)"
+
+msgid "Programul Reducere 5% peste 100 lei cu condiția și recompensa"
+msgstr "The 5% discount over 100 lei program with the condition and the reward"
+
+msgid ""
+"Completați perioada la **Date de disponibilitate**, ca promoția să se "
+"oprească singură. Cardurile cadou se creează din **Punct de vânzare → "
+"Produse → Carduri cadou și portofel electronic**."
+msgstr ""
+"Fill in the period in **Availability Dates**, so that the promotion stops"
+" by itself. Gift cards are created from **Point of Sale → Products → Gift"
+" cards & eWallet**."
+
+msgid ""
+"**Atenție:** dacă vindeți ambalaje SGR, nu folosiți reduceri la toate "
+"produsele sau la toată comanda. Alegeți categorii fără articolul SGR, "
+"deoarece garanția nu se reduce."
+msgstr ""
+"**Warning:** if you sell SGR packaging, do not use discounts on all "
+"products or on the whole order. Choose categories without the SGR item, "
+"because the deposit must not be reduced."
+
+msgid "4. Schimbați lista de prețuri pe o comandă"
+msgstr "4\\. Change the pricelist on an order"
+
+msgid "La casă, apăsați **⋮**, apoi butonul care poartă numele listei curente."
+msgstr ""
+"At the register, click **⋮**, then the button that has the name of the "
+"current pricelist."
+
+msgid ""
+"Alegeți lista potrivită clientului ①, iar Odoo recalculează prețurile de "
+"pe comandă."
+msgstr ""
+"Select the pricelist that suits the customer ①, and Odoo recalculates the"
+" prices on the order."
+
+msgid ""
+"![Fereastra Selectați lista de prețuri, cu lista Clienți "
+"fideli](images/pr_02_lista.png)"
+msgstr ""
+"![The Select the pricelist window, with the Loyal customers "
+"pricelist](images/pr_02_lista.png)"
+
+msgid "Fereastra Selectați lista de prețuri, cu lista Clienți fideli"
+msgstr "The Select the pricelist window, with the Loyal customers pricelist"
+
+msgid ""
+"Dacă lista este trecută pe fișa clientului, nu mai trebuie să o alegeți: "
+"ea se aplică odată cu alegerea clientului."
+msgstr ""
+"If the pricelist is set on the customer form, you do not have to select "
+"it: it is applied when you select the customer."
+
+msgid "5. Dați o reducere pe linie"
+msgstr "5\\. Give a line discount"
+
+msgid "Selectați produsul de pe comandă la care dați reducerea."
+msgstr "Select the product on the order for which you give the discount."
+
+msgid ""
+"Pe tastatura care apare sub comandă, apăsați **%** ① și introduceți "
+"procentul."
+msgstr ""
+"On the keypad that appears under the order, click **%** ① and enter the "
+"percentage."
+
+msgid ""
+"Verificați reducerea afișată pe linie ② și totalul, înainte de a trece la"
+" plată."
+msgstr ""
+"Check the discount displayed on the line ② and the total, before you go "
+"to the payment."
+
+msgid "![Comanda cu o reducere de 5% pe linia agendei](images/pr_03_reducere.png)"
+msgstr ""
+"![The order with a 5% discount on the diary "
+"line](images/pr_03_reducere.png)"
+
+msgid "Comanda cu o reducere de 5% pe linia agendei"
+msgstr "The order with a 5% discount on the diary line"
+
+msgid ""
+"Pentru o reducere la toată comanda, administratorul bifează **Reduceri "
+"globale** în setările punctului de vânzare. Nu o folosiți pe comenzile cu"
+" garanție SGR."
+msgstr ""
+"For a discount on the whole order, the administrator selects **Global "
+"Discounts** in the point of sale settings. Do not use it on orders with "
+"an SGR deposit."
+
+msgid "6. Verificați promoția"
+msgstr "6\\. Check the promotion"
+
+msgid "Probați promoția la casă înainte de a o anunța clienților."
+msgstr "Test the promotion at the register before you announce it to customers."
+
+msgid "Adăugați produse până când comanda ajunge la valoarea cerută de promoție."
+msgstr ""
+"Add products until the order reaches the amount that the promotion "
+"requires."
+
+msgid "Verificați că Odoo a adăugat singur linia de reducere ①."
+msgstr "Check that Odoo has added the discount line ① automatically."
+
+msgid ""
+"![Comanda peste 100 de lei, cu linia de reducere de 5% adăugată "
+"automat](images/pr_04_promotie.png)"
+msgstr ""
+"![The order over 100 lei, with the 5% discount line added "
+"automatically](images/pr_04_promotie.png)"
+
+msgid "Comanda peste 100 de lei, cu linia de reducere de 5% adăugată automat"
+msgstr "The order over 100 lei, with the 5% discount line added automatically"
+
+msgid "Dacă promoția cere un cod, apăsați **⋮**, apoi **Introduceți codul**."
+msgstr "If the promotion requires a code, click **⋮**, then **Enter Code**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Promoția nu apare la casă"
+msgstr "The promotion does not appear at the register"
+
+msgid ""
+"Verificați în program bifa **Punct de vânzare**, perioada și condiția, "
+"apoi apăsați **☰** și **Reîncarcă datele** la casă."
+msgstr ""
+"Check the **Point of Sale** option, the period and the condition in the "
+"program, then click **☰** and **Reload Data** at the register."
+
+msgid "Comanda are și garanție SGR"
+msgstr "The order also has an SGR deposit"
+
+msgid ""
+"Garanția trebuie să rămână întreagă, dar Odoo nu o protejează. Creați "
+"promoțiile și regulile de preț fără articolul SGR și nu dați reducere pe "
+"linia lui (vedeți [Garanția SGR](../contabilitate/sgr.md))."
+msgstr ""
+"The deposit must stay whole, but Odoo does not protect it. Create "
+"promotions and price rules without the SGR item and do not give a "
+"discount on its line (see [The SGR deposit](../contabilitate/sgr.md))."
+
+msgid "Clientul returnează un produs cu reducere"
+msgstr "The customer returns a discounted product"
+
+msgid ""
+"Faceți returul din comanda inițială, pentru ca Odoo să restituie prețul "
+"plătit, nu cel de pe fișă."
+msgstr ""
+"Make the return from the original order, so that Odoo refunds the price "
+"paid, not the price on the product form."
+
+msgid "Reducerea trebuie anulată"
+msgstr "The discount must be canceled"
+
+msgid "Selectați linia, apăsați **%** și introduceți 0."
+msgstr "Select the line, click **%** and enter 0."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Configurare liste de preț](../vanzari/configurare-liste-de-pret.md)"
+msgstr "[Pricelist configuration](../vanzari/configurare-liste-de-pret.md)"
+
+msgid "[Bon fiscal din punctul de vânzare](bon-pos.md)"
+msgstr "[Point of sale fiscal receipt](bon-pos.md)"
+
+msgid "[Rapoartele punctului de vânzare](rapoarte-pos.md)"
+msgstr "[Point of sale reports](rapoarte-pos.md)"
+
+msgid "**Proces:** PS011"
+msgstr "**Process:** PS011"
+
