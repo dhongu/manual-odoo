@@ -6,12 +6,12 @@ msgstr ""
 "POT-Creation-Date: 2026-01-01 00:00+0000\n"
 "PO-Revision-Date: 2026-01-01 00:00+0000\n"
 "Last-Translator: Terrabit Solutions\n"
-"Language: en\n"
 "Language-Team: Terrabit Solutions\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: en\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.19.0\n"
 
 msgid "Configurarea curselor: zone, vehicule și rută"
@@ -209,6 +209,54 @@ msgstr "Setting Move Validated Deliveries, with The day before the departure and
 msgid "După acest moment, doar un administrator de inventar mai poate scoate din cursă o livrare validată. Livrările nevalidate se mută în continuare. Fără o zi aleasă, mutarea este permisă până la plecare."
 msgstr "After this time, only an inventory administrator can take a validated delivery out of a distribution. You can still move the deliveries that are not validated. If you select no day, you can move the deliveries until the departure."
 
+msgid "9. Alegeți rolurile"
+msgstr "9\\. Choose the roles"
+
+msgid "Un utilizator de inventar fără rol vede cursele, validează livrările și apasă **Încărcată**. Pentru restul are nevoie de un rol."
+msgstr "An inventory user without a role sees the distributions, validates the deliveries and clicks **Loaded**. For the other steps, the user needs a role."
+
+msgid "Deschideți **Setări → Utilizatori & Companii → Utilizatori**, apoi utilizatorul."
+msgstr "Open **Settings → Users & Companies → Users**, then the user."
+
+msgid "În **Drepturi de acces**, la **Lanț aprovizionare**, selectați rolurile din tabel."
+msgstr "In **Access Rights**, in **Supply Chain**, select the roles from the table."
+
+msgid "![Drepturile unui utilizator, cu rolurile Planificare curse și Birou distribuție](images/base_23_roluri.png)"
+msgstr "![Rights of a user, with the roles Distribution Planning and Distribution Office](images/base_23_roluri.png)"
+
+msgid "Drepturile unui utilizator, cu rolurile Planificare curse și Birou distribuție"
+msgstr "Rights of a user, with the roles Distribution Planning and Distribution Office"
+
+msgid "Câmp și valoare"
+msgstr "Field and value"
+
+msgid "Ce poate face"
+msgstr "What the user can do"
+
+msgid "**Planificare curse**: **Planificator**"
+msgstr "**Distribution Planning**: **Planner**"
+
+msgid "deschide curse, mută livrări, alege camionul și șoferul, calculează ruta, aranjează cărucioarele în camion, pornește cursa și înregistrează rezultate"
+msgstr "opens distributions, moves deliveries, selects the truck and the driver, calculates the route, arranges the carts on the truck, starts the distribution and records results"
+
+msgid "**Birou distribuție**: **Birou**"
+msgstr "**Distribution Office**: **Office**"
+
+msgid "înregistrează sau resetează rezultatul unei opriri, corectează soldurile de ambalaje"
+msgstr "records or resets the result of a stop, corrects the package balances"
+
+msgid "**Verificarea retururilor**: **Verificare depozit**"
+msgstr "**Distribution Return Check**: **Warehouse Check**"
+
+msgid "numără ce s-a întors cu camionul și validează retururile"
+msgstr "counts what came back with the truck and validates the returns"
+
+msgid "O persoană poate avea mai multe roluri. Administratorul de inventar le are pe toate."
+msgstr "One person can have more than one role. The inventory administrator has all of them."
+
+msgid "Dacă ați actualizat modulele de la o versiune mai veche, utilizatorii de inventar existenți au primit rolurile **Planificator** și **Verificare depozit**. Scoateți-le persoanelor care nu fac acești pași."
+msgstr "If you upgraded the modules from an older version, the existing inventory users received the roles **Planner** and **Warehouse Check**. Remove them from the persons who do not do these steps."
+
 msgid "Cum se deschid cursele automat"
 msgstr "How Odoo opens the distributions"
 
@@ -239,6 +287,12 @@ msgstr "\"The last hour to move validated deliveries must be between 00:00 and 2
 msgid "Corectați **Oră**."
 msgstr "Correct the **Hour**."
 
+msgid "Un utilizator nu vede **Planificator** în meniu"
+msgstr "A user does not see **Planning Board** in the menu"
+
+msgid "Alegeți-i rolul **Planificator**, apoi cereți-i să reîncarce pagina."
+msgstr "Give them the role **Planner**, then ask them to load the page again."
+
 msgid "Zona nu primește cursă"
 msgstr "The area gets no distribution"
 
@@ -256,4 +310,3 @@ msgstr "Continue with [the setup of the driver portal](configurarea-portalului-s
 
 msgid "**Proces:** DS002"
 msgstr "**Process:** DS002"
-

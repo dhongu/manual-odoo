@@ -96,6 +96,25 @@ Acest pas este opțional. Limita protejează marfa pregătită deja pentru un an
 
 După acest moment, doar un administrator de inventar mai poate scoate din cursă o livrare validată. Livrările nevalidate se mută în continuare. Fără o zi aleasă, mutarea este permisă până la plecare.
 
+## 9. Alegeți rolurile
+
+Un utilizator de inventar fără rol vede cursele, validează livrările și apasă **Încărcată**. Pentru restul are nevoie de un rol.
+
+- Deschideți **Setări → Utilizatori & Companii → Utilizatori**, apoi utilizatorul.
+- În **Drepturi de acces**, la **Lanț aprovizionare**, selectați rolurile din tabel.
+
+![Drepturile unui utilizator, cu rolurile Planificare curse și Birou distribuție](images/base_23_roluri.png)
+
+| Câmp și valoare | Ce poate face |
+| --- | --- |
+| **Planificare curse**: **Planificator** | deschide curse, mută livrări, alege camionul și șoferul, calculează ruta, aranjează cărucioarele în camion, pornește cursa și înregistrează rezultate |
+| **Birou distribuție**: **Birou** | înregistrează sau resetează rezultatul unei opriri, corectează soldurile de ambalaje |
+| **Verificarea retururilor**: **Verificare depozit** | numără ce s-a întors cu camionul și validează retururile |
+
+O persoană poate avea mai multe roluri. Administratorul de inventar le are pe toate.
+
+Dacă ați actualizat modulele de la o versiune mai veche, utilizatorii de inventar existenți au primit rolurile **Planificator** și **Verificare depozit**. Scoateți-le persoanelor care nu fac acești pași.
+
 ## Cum se deschid cursele automat
 
 Odoo verifică din oră în oră livrările din următoarea zi lucrătoare. Pentru fiecare zonă și depozit, deschide o cursă și adaugă livrările în ea.
@@ -108,6 +127,7 @@ Următoarea zi lucrătoare se ia din programul de lucru al companiei și din să
 |---|---|
 | „Codul zonei trebuie să fie unic în companie.” | Alegeți alt cod. Codul poate fi folosit și de o zonă arhivată. |
 | „Ultima oră pentru mutarea livrărilor validate trebuie să fie între 00:00 și 23:59.” | Corectați **Oră**. |
+| Un utilizator nu vede **Planificator** în meniu | Alegeți-i rolul **Planificator**, apoi cereți-i să reîncarce pagina. |
 | Zona nu primește cursă | Verificați **Minim livrări**. Sub acest număr, livrările rămân nealocate. |
 | Livrările nu apar în planificator | Verificați **Folosește curse** pe tipul de operație. |
 

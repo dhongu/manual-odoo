@@ -7,7 +7,7 @@ Camionul s-a întors cu cărucioare, ambalaje și marfă refuzată. Acest artico
 ## Înainte de a începe
 
 - Toate opririle cursei sunt închise, iar cursa este **Finalizată**.
-- Aveți drept de utilizator în aplicația **Inventar**.
+- Aveți rolul **Verificare depozit**. Fără el, vedeți verificările, dar nu le puteți modifica sau valida.
 
 ## 1. Deschideți verificarea
 
@@ -77,6 +77,27 @@ Diferențele apar și în mesajele cursei, unde le vede biroul.
 
 **Atenție:** după validare, verificarea nu se mai modifică, iar livrările nu se mai pot reseta.
 
+## 7. Comparați cursele între ele
+
+Auditul arată diferențele din toate verificările validate. Îl deschid biroul de distribuție și persoanele care verifică retururile.
+
+- Deschideți **Inventar → Operații → Planificare curse → Auditul retururilor**.
+- Pentru marfa care nu s-a întors, aplicați filtrul **Lipsă**.
+- Pentru toată marfa verificată, scoateți filtrul **Cu diferențe**.
+- Pentru totaluri, grupați după șofer, client sau produs, ori deschideți tabelul pivot.
+
+![Auditul retururilor, cu diferențele unei curse, șoferul, clientul și nota](images/verif_05_audit.png)
+
+Un rând roșu este marfă lipsă. Un rând galben este marfă găsită în plus.
+
+## Ce vede clientul pe aviz
+
+Lăzile și tăvile luate de șofer apar pe aviz în coloana **Preluat, în verificare**. Ele rămân în soldul clientului până la validarea verificării.
+
+![Avizul unei livrări, cu lăzile, tăvile și cărucioarele preluate, în verificare](images/verif_06_aviz.png)
+
+După validare, avizul acestei livrări nu se schimbă: arată ce a semnat clientul. Diferențele se văd în sold și în audit.
+
 ## Produse cu număr de lot sau de serie
 
 Dacă un client a refuzat doar o parte dintr-un produs urmărit pe lot sau serie, Odoo nu știe ce numere s-au întors. Returul acestui produs se validează separat.
@@ -98,6 +119,7 @@ Dacă un client a refuzat doar o parte dintr-un produs urmărit pe lot sau serie
 | „…: un număr de serie se găsește o singură dată sau deloc.” | Scrieți 1 sau 0. |
 | „Ce a înregistrat șoferul nu se poate șterge. Scrieți 0 dacă nu s-a întors.” | Lăsați rândul, cu **Găsit** 0 și **Numărat** bifat. |
 | „Verificarea este validată, deci nu se mai poate modifica.” | Corectați printr-un transfer de stoc. |
+| Butoanele de numărare și **Validează** lipsesc | Cereți administratorului rolul **Verificare depozit**. |
 | Căruciorul lipsă este găsit mai târziu | Creați un retur din livrarea cu care a plecat căruciorul și validați-l. |
 
 **Proces:** DS008

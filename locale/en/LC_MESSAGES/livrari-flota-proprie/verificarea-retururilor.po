@@ -6,12 +6,12 @@ msgstr ""
 "POT-Creation-Date: 2026-01-01 00:00+0000\n"
 "PO-Revision-Date: 2026-01-01 00:00+0000\n"
 "Last-Translator: Terrabit Solutions\n"
-"Language: en\n"
 "Language-Team: Terrabit Solutions\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: en\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.19.0\n"
 
 msgid "Verificarea retururilor în depozit"
@@ -29,8 +29,8 @@ msgstr "Before you start"
 msgid "Toate opririle cursei sunt închise, iar cursa este **Finalizată**."
 msgstr "All the stops are closed, and the distribution is **Done**."
 
-msgid "Aveți drept de utilizator în aplicația **Inventar**."
-msgstr "You have user rights in the **Inventory** app."
+msgid "Aveți rolul **Verificare depozit**. Fără el, vedeți verificările, dar nu le puteți modifica sau valida."
+msgstr "You have the role **Warehouse Check**. Without it, you can see the checks, but you cannot change or validate them."
 
 msgid "1. Deschideți verificarea"
 msgstr "1\\. Open the check"
@@ -179,6 +179,48 @@ msgstr "Completed distribution, with the button Return Check in the status Check
 msgid "**Atenție:** după validare, verificarea nu se mai modifică, iar livrările nu se mai pot reseta."
 msgstr "**Warning:** after the validation, you cannot change the check, and you cannot reset the deliveries."
 
+msgid "7. Comparați cursele între ele"
+msgstr "7\\. Compare the distributions"
+
+msgid "Auditul arată diferențele din toate verificările validate. Îl deschid biroul de distribuție și persoanele care verifică retururile."
+msgstr "The audit shows the differences of all the validated checks. The distribution office and the persons who check the returns can open it."
+
+msgid "Deschideți **Inventar → Operații → Planificare curse → Auditul retururilor**."
+msgstr "Open **Inventory → Operations → Distribution Planning → Returns Audit**."
+
+msgid "Pentru marfa care nu s-a întors, aplicați filtrul **Lipsă**."
+msgstr "For the goods that did not come back, apply the filter **Missing**."
+
+msgid "Pentru toată marfa verificată, scoateți filtrul **Cu diferențe**."
+msgstr "For all the checked goods, remove the filter **With Differences**."
+
+msgid "Pentru totaluri, grupați după șofer, client sau produs, ori deschideți tabelul pivot."
+msgstr "For totals, group by driver, customer or product, or open the pivot table."
+
+msgid "![Auditul retururilor, cu diferențele unei curse, șoferul, clientul și nota](images/verif_05_audit.png)"
+msgstr "![Returns audit, with the differences of a distribution, the driver, the customer and the note](images/verif_05_audit.png)"
+
+msgid "Auditul retururilor, cu diferențele unei curse, șoferul, clientul și nota"
+msgstr "Returns audit, with the differences of a distribution, the driver, the customer and the note"
+
+msgid "Un rând roșu este marfă lipsă. Un rând galben este marfă găsită în plus."
+msgstr "A red row is missing goods. A yellow row is goods that you found in addition."
+
+msgid "Ce vede clientul pe aviz"
+msgstr "What the customer sees on the delivery slip"
+
+msgid "Lăzile și tăvile luate de șofer apar pe aviz în coloana **Preluat, în verificare**. Ele rămân în soldul clientului până la validarea verificării."
+msgstr "The crates and the trays that the driver took are on the delivery slip, in the column **Taken back, to be checked**. They stay in the balance of the customer until you validate the check."
+
+msgid "![Avizul unei livrări, cu lăzile, tăvile și cărucioarele preluate, în verificare](images/verif_06_aviz.png)"
+msgstr "![Delivery slip with the crates, the trays and the carts that are taken back, to be checked](images/verif_06_aviz.png)"
+
+msgid "Avizul unei livrări, cu lăzile, tăvile și cărucioarele preluate, în verificare"
+msgstr "Delivery slip with the crates, the trays and the carts that are taken back, to be checked"
+
+msgid "După validare, avizul acestei livrări nu se schimbă: arată ce a semnat clientul. Diferențele se văd în sold și în audit."
+msgstr "After the validation, the slip of this delivery does not change: it shows what the customer signed. You see the differences in the balance and in the audit."
+
 msgid "Produse cu număr de lot sau de serie"
 msgstr "Products with a lot or serial number"
 
@@ -257,6 +299,12 @@ msgstr "\"The check is validated, so it can not be changed.\""
 msgid "Corectați printr-un transfer de stoc."
 msgstr "Correct with a stock transfer."
 
+msgid "Butoanele de numărare și **Validează** lipsesc"
+msgstr "The buttons for the count and **Validate** are missing"
+
+msgid "Cereți administratorului rolul **Verificare depozit**."
+msgstr "Ask the administrator for the role **Warehouse Check**."
+
 msgid "Căruciorul lipsă este găsit mai târziu"
 msgstr "You find the missing cart later"
 
@@ -265,4 +313,3 @@ msgstr "Create a return from the delivery that sent the cart, and validate it."
 
 msgid "**Proces:** DS008"
 msgstr "**Process:** DS008"
-

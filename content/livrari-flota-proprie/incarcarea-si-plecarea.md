@@ -6,7 +6,7 @@ Acest articol descrie lucrul depozitului în ziua plecării: pregătirea ambalaj
 
 - Cursa este în starea **Pregătită** și are vehicul. Vedeți [Planificarea curselor zilei](planificarea-curselor.md).
 - Aveți [fișa de încărcare](plan-de-incarcare.md) tipărită, dacă livrați pe cărucioare sau paleți.
-- Aveți drept de utilizator în aplicația **Inventar**.
+- Aveți drept de utilizator în aplicația **Inventar**. Pentru pornirea cursei și mutarea livrărilor aveți nevoie de rolul **Planificator**.
 
 ## 1. Adăugați ambalajele pe livrare
 
@@ -44,7 +44,7 @@ Puteți apăsa **Încărcată** și pe rândul livrării, în pagina **Livrări*
 
 ![Cursa pregătită, cu butonul Pornește cursa și numărul livrărilor încărcate](images/base_13_cursa_pregatita.png)
 
-Livrările încărcate trec în starea **Pe drum**. Cursa poate fi pornită și de șofer, de pe telefon. Stabiliți în firmă cine apasă butonul.
+Livrările încărcate trec în starea **Pe drum**. Butonul apare doar pentru rolul **Planificator**. Cursa poate fi pornită și de șofer, de pe telefon. Stabiliți în firmă cine apasă butonul.
 
 **Atenție:** după plecare, livrările nu se mai pot muta în altă cursă, iar ruta și planul de încărcare nu se mai schimbă.
 
@@ -64,7 +64,7 @@ Dacă o livrare validată nu a fost încărcată, cursa poate pleca fără ea. M
 | „Treceți … în starea Pregătită înainte de plecare.” | Apăsați **Marchează pregătită**, apoi porniți cursa. |
 | „Validați aceste transferuri înainte de încărcare: …” | Validați toate livrările din lot, apoi apăsați **Încărcată**. |
 | „Camionul a plecat deja, deci aceste livrări nu mai pot fi încărcate: …” | După finalizarea cursei, mutați livrarea în altă cursă. |
-| Ați apăsat **Încărcată** din greșeală | Un administrator de inventar apasă **Resetează starea** pe livrare. |
+| Ați apăsat **Încărcată** din greșeală | O persoană cu rolul **Birou distribuție** apasă **Resetează starea** pe livrare. |
 
 Urmează [Ziua șoferului](ziua-soferului.md).
 

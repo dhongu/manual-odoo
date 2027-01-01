@@ -6,12 +6,12 @@ msgstr ""
 "POT-Creation-Date: 2026-01-01 00:00+0000\n"
 "PO-Revision-Date: 2026-01-01 00:00+0000\n"
 "Last-Translator: Terrabit Solutions\n"
-"Language: en\n"
 "Language-Team: Terrabit Solutions\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: en\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.19.0\n"
 
 msgid "Soldul de ambalaje și cărucioarele la clienți"
@@ -29,8 +29,8 @@ msgstr "Before you start"
 msgid "Evidența este pornită. Vedeți [Ambalaje returnabile](ambalaje-returnabile.md)."
 msgstr "The records are started. See [Returnable packages](ambalaje-returnabile.md)."
 
-msgid "Aveți drept de utilizator în aplicația **Inventar**. Corecțiile cer drepturi de administrator de inventar."
-msgstr "You have user rights in the **Inventory** app. For corrections, you need the rights of an inventory administrator."
+msgid "Aveți drept de utilizator în aplicația **Inventar**. Corecțiile cer rolul **Birou distribuție**."
+msgstr "You have user rights in the **Inventory** app. For corrections, you need the role **Distribution Office**."
 
 msgid "1. Consultați soldurile"
 msgstr "1\\. See the balances"
@@ -38,11 +38,11 @@ msgstr "1\\. See the balances"
 msgid "Deschideți **Inventar → Operații → Planificare curse → Solduri de ambalaje**."
 msgstr "Open **Inventory → Operations → Distribution Planning → Package Balances**."
 
-msgid "![Soldurile de ambalaje, cu Poate returna, Expiră la sfârșitul lunii și Istoric încadrate](images/amb_02_solduri.png)"
-msgstr "![Package balances, with May Return, Expires at Month End and History in frames](images/amb_02_solduri.png)"
+msgid "![Soldurile de ambalaje, cu coloanele La client acum și Poate returna și butoanele Istoric și Transferuri](images/amb_02_solduri.png)"
+msgstr "![Package balances, with the columns At the Customer Now and May Return and the buttons History and Transfers](images/amb_02_solduri.png)"
 
-msgid "Soldurile de ambalaje, cu Poate returna, Expiră la sfârșitul lunii și Istoric încadrate"
-msgstr "Package balances, with May Return, Expires at Month End and History in frames"
+msgid "Soldurile de ambalaje, cu coloanele La client acum și Poate returna și butoanele Istoric și Transferuri"
+msgstr "Package balances, with the columns At the Customer Now and May Return and the buttons History and Transfers"
 
 msgid "Coloană"
 msgstr "Column"
@@ -55,6 +55,12 @@ msgstr "**May Return**"
 
 msgid "soldul de acum al clientului, pentru toate adresele lui"
 msgstr "the current balance of the customer, for all their addresses"
+
+msgid "**La client acum**"
+msgstr "**At the Customer Now**"
+
+msgid "cât nu s-a întors, inclusiv ambalajele expirate, pe care clientul le are, dar nu le mai poate returna"
+msgstr "what did not come back, with the expired packages, which the customer has but can no longer return"
 
 msgid "**Expiră la sfârșitul lunii**"
 msgstr "**Expires at Month End**"
@@ -85,6 +91,9 @@ msgstr "![History of the packages, with deliveries, returns, an expiry and a cor
 
 msgid "Istoricul ambalajelor, cu livrări, retururi, o expirare și o corecție"
 msgstr "History of the packages, with deliveries, returns, an expiry and a correction"
+
+msgid "Pentru documentele din spatele soldului, apăsați **Transferuri**. Lista arată livrările și retururile clientului cu acel ambalaj."
+msgstr "For the documents of the balance, click **Transfers**. The list shows the deliveries and the returns of the customer with that package."
 
 msgid "Ajungeți la sold și din fișa clientului, cu butonul **Ambalaje de returnat**."
 msgstr "You can also open the balance from the form of the customer, with the button **Packages to Return**."
@@ -239,6 +248,42 @@ msgstr "Returnable packages that leave, for each area and customer"
 msgid "Tabelul include și livrările nealocate. Înainte de validare arată cantitatea planificată, iar după validare cantitatea plecată."
 msgstr "The table also includes the unassigned deliveries. Before the validation, it shows the planned quantity. After the validation, it shows the quantity that left."
 
+msgid "8. Arătați clientului situația pe aviz"
+msgstr "8\\. Show the situation to the customer on the delivery slip"
+
+msgid "Avizul de livrare are două tabele sub produse. Clientul vede și semnează aceleași cifre pe care le aveți dumneavoastră."
+msgstr "The delivery slip has two tables below the products. The customer sees and signs the same figures that you have."
+
+msgid "Deschideți livrarea validată și apăsați **Tipărește**."
+msgstr "Open the validated delivery and click **Print**."
+
+msgid "![Avizul de livrare, cu ambalajele de returnat și cărucioarele de la adresă](images/amb_10_aviz.png)"
+msgstr "![Delivery slip, with the packages to return and the carts at the address](images/amb_10_aviz.png)"
+
+msgid "Avizul de livrare, cu ambalajele de returnat și cărucioarele de la adresă"
+msgstr "Delivery slip, with the packages to return and the carts at the address"
+
+msgid "Tabel"
+msgstr "Table"
+
+msgid "**Ambalaje de returnat**"
+msgstr "**Packages to return**"
+
+msgid "cât s-a livrat acum și cât mai poate returna clientul, pentru toate adresele lui"
+msgstr "what is delivered now and what the customer can return, for all their addresses"
+
+msgid "**Cărucioare la această adresă**"
+msgstr "**Carts at this address**"
+
+msgid "numerele de serie, data livrării și cărucioarele preluate, în verificare"
+msgstr "the serial numbers, the delivery date and the carts that are taken back, to be checked"
+
+msgid "La închiderea opririi, Odoo salvează cifrele. Un aviz tipărit mai târziu arată ce a semnat clientul, nu soldul de acum. Pentru soldul de acum, folosiți pasul 1."
+msgstr "When the stop is closed, Odoo saves the figures. A slip that you print later shows what the customer signed, not the current balance. For the current balance, use step 1."
+
+msgid "Livrările care nu sunt într-o cursă arată cifrele din ziua tipăririi."
+msgstr "The deliveries that are not in a distribution show the figures of the day when you print."
+
 msgid "Cazuri speciale"
 msgstr "Special cases"
 
@@ -266,6 +311,18 @@ msgstr "\"The cart … was moved after this date, so the correction has no effec
 msgid "Alegeți o dată mai târzie decât ultima lui mișcare."
 msgstr "Select a date after its last move."
 
+msgid "Avizul tipărit din nou arată alt sold decât lista"
+msgstr "A slip that you print again shows a different balance than the list"
+
+msgid "Este corect: avizul păstrează cifrele de la închiderea opririi."
+msgstr "This is correct: the slip keeps the figures from the time when the stop was closed."
+
+msgid "**La client acum** este mai mare decât **Poate returna**"
+msgstr "**At the Customer Now** is larger than **May Return**"
+
+msgid "Diferența este formată din ambalaje expirate."
+msgstr "The difference is the expired packages."
+
 msgid "Un ambalaj livrat nu apare în sold"
 msgstr "A delivered package does not appear in the balance"
 
@@ -286,4 +343,3 @@ msgstr "The balance belongs to the company on the sales order."
 
 msgid "**Proces:** DS009"
 msgstr "**Process:** DS009"
-

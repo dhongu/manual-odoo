@@ -5,6 +5,7 @@ Planul de încărcare arată unde stă fiecare cărucior sau palet în camion. R
 ## Înainte de a începe
 
 - Cursa are vehicul și ordinea opririlor este stabilită. Vedeți [Ruta și harta cursei](ruta-si-harta-cursei.md).
+- Pentru a muta cărucioarele în plan aveți nevoie de rolul **Planificator**. Planul se poate citi și tipări fără acest rol.
 - Ați configurat vehiculul și tipul de cărucior sau palet, cu pașii 1 și 2 de mai jos. Îi faceți o singură dată.
 
 ## 1. Completați dimensiunile vehiculului
