@@ -17,7 +17,7 @@ Câmpul fazei și meniul de configurare pot apărea cu numele în engleză, **Ph
 
 ![Lista fazelor, cu evenimentul bifat pentru fiecare](images/faz_01_lista.png)
 
-Cele mai folosite bife sunt:
+Cele mai folosite bife, care leagă faza de un eveniment, sunt:
 
 - **Trimite email**, pentru oferta trimisă clientului;
 - **Confirmat**, pentru comanda confirmată;
@@ -48,11 +48,11 @@ Clientul poate accepta oferta prin telefon sau prin e-mail, înainte ca dumneavo
 
 ![Oferta acceptată de client, încă neconfirmată](images/faz_04_acceptata.png)
 
-Faza nu confirmă comanda și nu rezervă marfa. Ea arată doar colegilor că oferta este acceptată și poate fi pregătită.
+Faza nu confirmă comanda și nu rezervă marfa, ci arată colegilor că oferta este acceptată și poate fi pregătită.
 
 ## 4. Confirmați comanda
 
-- Verificați prețurile, cantitățile și termenul, apoi apăsați **Confirmă**.
+- După ce verificați prețurile, cantitățile și termenul de livrare, apăsați **Confirmă**.
 
 Faza devine **Confirmată** ①, iar Odoo creează livrarea ②.
 
@@ -72,10 +72,10 @@ Ofertele acceptate, dar neconfirmate, sunt primele care trebuie rezolvate.
 
 | Situație | Ce faceți |
 |---|---|
-| Faza nu se schimbă la un eveniment. | Verificați că evenimentul este bifat pe o singură fază. Pentru livrare, verificați tipul de operație. |
-| Comanda are altă fază decât situația reală. | Selectați manual faza corectă. Următorul eveniment o poate schimba din nou. |
-| Coloana **Phase** nu apare în listă. | Afișați-o din pictograma de la capătul antetului. |
-| Ați schimbat faza în **Confirmată**, dar livrarea nu există. | Faza nu confirmă comanda. Apăsați butonul **Confirmă**. |
+| Faza nu se schimbă la un eveniment. | Verificați că evenimentul este bifat pe o singură fază, iar pentru livrare verificați și tipul de operație. |
+| Comanda are altă fază decât situația reală. | Selectați manual faza corectă și rețineți că următorul eveniment o poate schimba din nou. |
+| Coloana **Phase** nu apare în listă. | Afișați coloana din pictograma aflată la capătul din dreapta al antetului. |
+| Ați schimbat faza în **Confirmată**, dar livrarea nu există. | Faza nu confirmă comanda, deci apăsați butonul **Confirmă** pentru a crea livrarea. |
 
 ## Articole conexe
 

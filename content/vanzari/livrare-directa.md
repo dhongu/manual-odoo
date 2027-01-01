@@ -11,11 +11,11 @@ La livrarea directă, furnizorul trimite marfa direct clientului, fără să tre
 ## 1. Pregătiți produsul
 
 - Deschideți fișa produsului, pagina **Inventar**.
-- La **Rute** ①, bifați **Livrare directă**.
+- La **Rute** ①, bifați **Livrare directă**, ca marfa să nu treacă prin depozit.
 
 ![Fișa produsului, cu ruta Livrare directă bifată](images/dir_01_ruta.png)
 
-- În pagina **Achiziții**, verificați furnizorul și prețul ①.
+- În pagina **Achiziții**, verificați furnizorul și prețul ①, deoarece Odoo le preia pe cererea de ofertă.
 
 ![Furnizorul produsului, cu prețul și termenul de livrare](images/dir_02_furnizor.png)
 
@@ -24,16 +24,16 @@ Dacă doar uneori livrați direct, lăsați produsul fără rută și selectați
 ## 2. Confirmați comanda clientului
 
 - Creați oferta și verificați **Adresă livrare**, deoarece furnizorul va trimite marfa acolo.
-- Apăsați **Confirmă**.
+- Verificați adresa de livrare a clientului, apoi apăsați **Confirmă**.
 
-Odoo creează o cerere de ofertă către furnizor. O deschideți din butonul inteligent **Achiziții** ①.
+Odoo creează o cerere de ofertă către furnizor, pe care o deschideți din butonul inteligent **Achiziții** ①.
 
 ![Comanda de vânzare confirmată, cu butonul Achiziții](images/dir_03_comanda.png)
 
 ## 3. Comandați la furnizor
 
 - Deschideți cererea și verificați că **Adresa de livrare** ① este cea a clientului.
-- Verificați cantitatea și prețul, apoi apăsați **Confirmă comanda**.
+- Verificați cantitatea și prețul stabilite cu furnizorul, apoi apăsați **Confirmă comanda**.
 
 ![Comanda către furnizor, cu adresa de livrare a clientului](images/dir_04_cerere.png)
 
@@ -54,7 +54,7 @@ Comanda de vânzare ① arată acum cantitatea livrată ②, iar comanda de achi
 
 ## 5. Înregistrați cele două facturi
 
-- Pe comanda de achiziție, înregistrați factura furnizorului.
+- Pe comanda de achiziție, înregistrați factura furnizorului după ce o primiți.
 - Pe comanda de vânzare, apăsați **Crează factura** și confirmați factura clientului.
 
 Verificați că ambele facturi au aceeași cantitate. Dacă una rămâne neînregistrată la sfârșitul lunii, anunțați contabilul.
@@ -66,8 +66,8 @@ Verificați că ambele facturi au aceeași cantitate. Dacă una rămâne neînre
 | Ruta **Livrare directă** nu apare pe produs. | Verificați opțiunea din setările aplicației **Achiziții**. |
 | Furnizorul livrează doar o parte. | Validați cantitatea primită de client și creați o comandă restantă pentru rest. |
 | Clientul schimbă adresa după confirmare. | Modificați **Adresa de livrare** pe comanda de achiziție și pe transfer, apoi anunțați furnizorul. |
-| Clientul returnează marfa. | Stabiliți întâi unde ajunge marfa: la dumneavoastră sau la furnizor. Apoi folosiți butonul **Retur** de pe transfer. |
-| Clientul sau furnizorul este din altă țară. | Locul livrării schimbă regimul de TVA. Cereți contabilului să verifice taxele înainte de facturare. |
+| Clientul returnează marfa. | Stabiliți întâi dacă marfa ajunge la dumneavoastră sau la furnizor, apoi folosiți butonul **Retur** de pe transfer. |
+| Clientul sau furnizorul este din altă țară. | Locul livrării schimbă regimul de TVA, deci cereți contabilului să verifice taxele înainte de facturare. |
 
 ## Articole conexe
 

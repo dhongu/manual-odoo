@@ -14,9 +14,9 @@ Articolul completează [Bonul de consum](bon-de-consum.md) cu legătura către p
 ## 1. Creați bonul
 
 - Deschideți **Inventar → Operații → Transferuri → Intern** și apăsați **Nou(ă)**.
-- În **Tip operație** ①, selectați **Consume**.
+- În **Tip operație** ①, selectați **Consume**, astfel încât materialele să iasă din stoc pe cheltuieli.
 - Verificați **Locația destinație** ②, care trebuie să fie locația de consum.
-- Adăugați materialul și introduceți cantitatea în **Necesar** ③.
+- Adăugați fiecare material folosit și introduceți cantitatea în **Necesar** ③.
 
 ![Bonul de consum pentru 12 profile, cu tipul de operație și locația de consum](images/cpr_01_bon.png)
 
@@ -24,7 +24,7 @@ Numele tipului de operație poate fi diferit în baza dumneavoastră, de exemplu
 
 ## 2. Alegeți proiectul
 
-- Deschideți pagina **Informații suplimentare**.
+- Deschideți pagina **Informații suplimentare**, unde se află datele despre proiect.
 - În **Proiect** ①, selectați proiectul pentru care se folosesc materialele.
 
 ![Pagina Informații suplimentare, cu proiectul selectat](images/cpr_02_proiect.png)
@@ -34,7 +34,7 @@ Numele tipului de operație poate fi diferit în baza dumneavoastră, de exemplu
 ## 3. Validați consumul
 
 - Dacă bonul este în ciornă, apăsați **Marchează de efectuat**.
-- Verificați cantitatea, apoi apăsați **Validează**.
+- Verificați materialele și cantitățile de pe bon, apoi apăsați **Validează**.
 
 Materialele ies din stoc, iar valoarea lor trece pe cheltuieli. În exemplu, 12 profile la 45 de lei înseamnă 540 de lei, în contul 6028.
 
@@ -46,18 +46,18 @@ Materialele ies din stoc, iar valoarea lor trece pe cheltuieli. În exemplu, 12 
 
 La sfârșitul lucrării, materialele rămase se întorc în stoc. Returul se face din bonul inițial, astfel încât costul proiectului scade cu aceeași valoare.
 
-- Deschideți bonul de consum și apăsați **Retur**.
-- Introduceți cantitatea rămasă ①, apoi apăsați **Retur** ②.
+- Deschideți bonul de consum cu care au ieșit materialele și apăsați **Retur**.
+- Introduceți cantitatea care se întoarce în depozit ①, apoi apăsați **Retur** ②.
 
 ![Fereastra de retur, cu 2 profile din cele 12 consumate](images/cpr_04_retur.png)
 
 - Pe transferul nou, verificați că proiectul este completat, apoi apăsați **Validează**.
 
-Odoo stornează consumul pentru cantitatea returnată. În exemplu, două profile reduc costul cu 90 de lei.
+Odoo stornează consumul pentru cantitatea returnată, iar în exemplu cele două profile reduc costul cu 90 de lei.
 
 ## 5. Verificați costurile proiectului
 
-- Deschideți aplicația **Proiect**.
+- Deschideți aplicația **Proiect** pentru a verifica valoarea materialelor consumate.
 - Apăsați meniul cu trei puncte de pe cardul proiectului, apoi **Tablou de bord**.
 
 ![Tabloul de bord al proiectului, cu 450 de lei costuri cu materialele](images/cpr_06_tablou.png)
@@ -70,8 +70,8 @@ Secțiunea **Rentabilitatea** arată materialele la valoarea rămasă după retu
 |---|---|
 | Câmpul **Proiect** nu apare pe bon. | Verificați dacă aplicația **Proiect** este instalată. |
 | Bonul este validat, dar proiectul nu are costuri. | Verificați contul analitic al proiectului și opțiunea **Costuri analitice** a tipului de operație. Pentru bonul deja validat, faceți retur și reluați consumul. |
-| Secțiunea **Rentabilitatea** nu apare. | Proiectul nu este facturabil. Activați opțiunea **Facturabil** în setările proiectului. |
-| Materialele se folosesc pe mai multe proiecte. | Creați câte un bon pentru fiecare proiect. |
+| Secțiunea **Rentabilitatea** nu apare. | Proiectul nu este facturabil, deci activați opțiunea **Facturabil** în setările lui. |
+| Materialele se folosesc pe mai multe proiecte. | Creați câte un bon pentru fiecare proiect, pentru că un bon are un singur proiect. |
 | Returul se face cu un transfer separat. | Folosiți butonul **Retur** de pe bonul inițial, astfel încât returul să păstreze proiectul și valoarea consumului. |
 
 ## Articole conexe

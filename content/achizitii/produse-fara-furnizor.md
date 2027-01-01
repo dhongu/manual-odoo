@@ -25,7 +25,7 @@ Dacă apăsați **Comandă** pe o astfel de linie, Odoo afișează același mesa
 
 ## 2. Completați furnizorul
 
-- Deschideți fișa produsului, pagina **Achiziții**.
+- Deschideți fișa produsului, pagina **Achiziții**, unde se află lista furnizorilor.
 - Apăsați **Adaugă o linie** și selectați furnizorul.
 - Completați **Preț unitar** și **Termen de livrare** ①, apoi salvați.
 
@@ -35,7 +35,7 @@ Dacă adăugați mai mulți furnizori, Odoo îl propune de regulă pe primul din
 
 ## 3. Reluați operația
 
-- Pentru o ofertă, apăsați din nou **Confirmă**. Cererea de ofertă apare la butonul inteligent **Achiziții** ①.
+- Pentru o ofertă, apăsați din nou **Confirmă**, iar cererea de ofertă apare la butonul inteligent **Achiziții** ①.
 - Pentru stoc, întoarceți-vă în lista de reaprovizionare și apăsați **Comandă**. Odoo afișează numărul cererii create.
 
 ![Comanda confirmată după completarea furnizorului, cu butonul Achiziții](images/frz_05_confirmata.png)
@@ -47,7 +47,7 @@ Dacă adăugați mai mulți furnizori, Odoo îl propune de regulă pe primul din
 | Situație | Ce faceți |
 |---|---|
 | Mesajul apare, deși produsul are furnizor. | Verificați bifa **Achiziții**, perioada de valabilitate a prețului și compania de pe linia furnizorului. |
-| Clientul așteaptă confirmarea, dar nu știți încă furnizorul. | Scoateți ruta MTO de pe linia ofertei și confirmați. Comandați apoi produsul manual. |
+| Clientul așteaptă confirmarea, dar nu știți încă furnizorul. | Scoateți ruta MTO de pe linia ofertei și confirmați, apoi comandați manual produsul. |
 | Aveți multe produse fără furnizor. | Importați furnizorii și prețurile dintr-un fișier. Vedeți [Import prețuri de furnizor](import-preturi-de-furnizor-pe-produse.md). |
 | Produsul se fabrică, nu se cumpără. | Nu are nevoie de furnizor, ci de o fișă tehnologică. |
 

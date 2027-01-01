@@ -12,7 +12,7 @@ Dacă restul se livrează mai târziu, urmați [Livrare cu restanță](comanda-d
 
 ## 1. Introduceți cantitatea livrată
 
-- Pe comanda de vânzare, apăsați butonul inteligent **Livrare**.
+- Pe comanda de vânzare, apăsați butonul inteligent **Livrare** pentru a deschide transferul.
 - Comparați **Necesar** ① cu marfa pe care o trimiteți.
 - În **Cantitate** ②, introduceți cât livrați efectiv, apoi apăsați **Validează** ③.
 
@@ -22,11 +22,11 @@ Dacă restul se livrează mai târziu, urmați [Livrare cu restanță](comanda-d
 
 Odoo observă diferența și întreabă ce faceți cu produsele rămase.
 
-- Apăsați **Fără comandă restantă** ①.
+- Apăsați **Fără comandă restantă** ①, deoarece restul cantității nu se mai livrează.
 
 ![Fereastra de comandă restantă, cu butonul Fără comandă restantă](images/nrs_02_fereastra.png)
 
-**Atenție:** după această alegere, Odoo nu mai urmărește restul cantității. Dacă vă răzgândiți, creați o comandă nouă.
+**Atenție:** după această alegere, Odoo nu mai urmărește restul cantității, deci creați o comandă nouă dacă vă răzgândiți.
 
 Livrarea trece în starea **Efectuat**, cu 70 de bucăți livrate din 100.
 
@@ -34,7 +34,7 @@ Livrarea trece în starea **Efectuat**, cu 70 de bucăți livrate din 100.
 
 ## 3. Verificați comanda
 
-Comanda păstrează cantitatea cerută inițial ① și arată separat cantitatea livrată ②. Astfel rămâne dovada diferenței.
+Comanda păstrează cantitatea cerută inițial ① și arată separat cantitatea livrată ②, astfel încât diferența rămâne vizibilă.
 
 ![Comanda de vânzare, cu 100 de bucăți comandate și 70 livrate](images/nrs_04_comanda.png)
 
@@ -51,10 +51,10 @@ După facturare, comanda nu mai are nimic de facturat.
 
 | Situație | Ce faceți |
 |---|---|
-| Ați apăsat din greșeală **Crearea comenzii restante**. | Deschideți livrarea rămasă și apăsați **Anulează**. |
-| Factura propune toată cantitatea comandată. | Produsul are politica **Cantități comandate**. Corectați cantitatea pe factura în ciornă. Reduceți apoi cantitatea din comandă la cea livrată, ca restul să nu fie facturat ulterior. |
+| Ați apăsat din greșeală **Crearea comenzii restante**. | Deschideți livrarea rămasă și apăsați **Anulează**, ca restul să nu mai apară în lucru. |
+| Factura propune toată cantitatea comandată. | Produsul are politica **Cantități comandate**, deci corectați cantitatea pe factura în ciornă. Reduceți apoi cantitatea din comandă la cea livrată, ca restul să nu fie facturat ulterior. |
 | Clientul a plătit un avans mai mare decât valoarea livrată. | Odoo poate propune o notă de credit în locul facturii. Nu o confirmați și nu restituiți banii înainte de verificarea contabilului. |
-| Clientul dorește totuși restul. | Creați o comandă nouă pentru diferență. |
+| Clientul dorește totuși restul. | Creați o comandă nouă pentru diferență, deoarece livrarea inițială este închisă. |
 
 ## Articole conexe
 

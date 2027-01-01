@@ -2,7 +2,7 @@
 
 La lucrările lungi, clientul plătește pe măsură ce etapele se termină. Odoo leagă fiecare etapă de o linie a comenzii și permite facturarea ei numai după ce o marcați ca atinsă.
 
-Articolul folosește un exemplu cu o lucrare în trei etape: proiectare, execuție și predare. În Odoo, aceste etape se numesc **Repere importante**.
+Articolul folosește un exemplu cu o lucrare în trei etape, numite în Odoo **Repere importante**: proiectare, execuție și predare.
 
 ## Înainte de a începe
 
@@ -18,12 +18,12 @@ Articolul folosește un exemplu cu o lucrare în trei etape: proiectare, execuț
 
 ![Serviciul Proiectare, cu proiect creat la comandă și facturare pe repere](images/etp_01_serviciu.png)
 
-Repetați pentru celelalte etape. Dacă lucrările au mereu aceleași etape, serviciile se pot folosi la orice comandă nouă.
+Repetați pentru celelalte etape, iar dacă lucrările au mereu aceleași etape, folosiți serviciile la orice comandă nouă.
 
 ## 2. Confirmați comanda
 
 - Creați oferta cu câte o linie pentru fiecare etapă, la valoarea din contract.
-- Apăsați **Confirmă**.
+- Verificați etapele și valorile lor, apoi apăsați **Confirmă**.
 
 Odoo creează un singur proiect, cu câte o sarcină și câte un reper pentru fiecare linie. Le deschideți din butoanele inteligente ale comenzii.
 
@@ -31,21 +31,21 @@ Odoo creează un singur proiect, cu câte o sarcină și câte un reper pentru f
 
 ## 3. Planificați etapele
 
-- Pe comandă, apăsați **Repere importante**.
+- Pe comandă, apăsați **Repere importante** pentru a vedea etapele lucrării.
 - Completați **Termen limita** pentru fiecare etapă, după graficul din contract.
 
 ![Cele trei etape, cu linia de comandă și termenul fiecăreia](images/etp_03_repere.png)
 
 Coloana **Cantitate (%)** arată cât din linia comenzii devine de facturat la atingerea etapei. Păstrați 100% dacă linia se facturează o singură dată.
 
-Puteți împărți o linie în mai multe etape. Creați atunci mai multe repere pe aceeași linie, cu procente care însumează 100%.
+Pentru a împărți o linie în mai multe etape, creați mai multe repere pe aceeași linie, cu procente care însumează 100%.
 
 ## 4. Marcați etapa atinsă
 
 Marcați etapa după ce clientul a acceptat lucrarea, de regulă prin proces-verbal de recepție.
 
 - În lista reperelor, apăsați pe linia etapei și bifați **Atins** ①.
-- Apăsați **Salvează** ②.
+- Apăsați **Salvează** ②, astfel încât etapa să devină disponibilă pentru facturare.
 
 ![Etapa Execuție, marcată ca atinsă](images/etp_04_atins.png)
 
@@ -77,8 +77,8 @@ Tabloul arată etapele atinse, termenele și sumele facturate, astfel încât ve
 | Situație | Ce faceți |
 |---|---|
 | **Bazat pe repere importante** nu apare în listă. | Activați opțiunea **Etape importante** în setările unui proiect, apoi redeschideți produsul. |
-| Butonul **Crează factura** nu găsește nimic de facturat. | Nicio etapă nefacturată nu este marcată ca atinsă. Verificați și dacă reperul are o linie de comandă. |
-| Ați marcat o etapă din greșeală. | Debifați **Atins**, dacă nu ați emis factura. După facturare, cereți contabilului să stabilească stornarea. |
+| Butonul **Crează factura** nu găsește nimic de facturat. | Nicio etapă nefacturată nu este marcată ca atinsă sau reperul nu are o linie de comandă. |
+| Ați marcat o etapă din greșeală. | Debifați **Atins** dacă nu ați emis factura, iar după facturare cereți contabilului să stabilească stornarea. |
 | Clientul plătește un avans la semnare. | Facturați avansul separat. La prima etapă, verificați cât din avans se scade și comparați cu contractul. Vedeți [Comandă cu factură de avans](comanda-de-vanzare-cu-factura-de-avans.md). |
 | Valoarea unei etape se schimbă prin act adițional. | Modificați prețul liniei înainte de facturare sau adăugați o linie nouă. |
 
