@@ -52,6 +52,15 @@ procese/vanzari
 | CR003 | Gestionare oportunități pierdute | [Gestionare oportunități pierdute](crm/gestionare-oportunitati-pierdute.md) |
 | CR004 | Creare oportunitate și trimitere oferte | [Creare oportunitate și trimitere oferte](crm/creare-oportunitate-trimitere-oferte.md) |
 
+## Calitate
+
+| Cod | Proces | Articole |
+|---|---|---|
+| QC000 | Configurare punct de control calitate | [Control de calitate](productie/control-calitate.md) |
+| QC001 | Control calitate la recepție | [Control de calitate](productie/control-calitate.md) |
+| QC002 | Control calitate la producție | [Control de calitate](productie/control-calitate.md) |
+| QC003 | Control calitate pre-ambalare și pre-livrare | [Control de calitate](productie/control-calitate.md) |
+
 ## Cheltuieli
 
 | Cod | Proces | Articole |
@@ -138,6 +147,14 @@ procese/vanzari
 | DC002 | Creare etichete | [Creare etichete](documente/creare-etichete.md) |
 | DC003 | Partajare și drepturi de acces | [Partajare și drepturi de acces](documente/partajare-si-drepturi-de-acces.md) |
 
+## Echipamente
+
+| Cod | Proces | Articole |
+|---|---|---|
+| EQ001 | Configurare categorie de echipamente | [Evidența echipamentelor](service/echipamente.md) |
+| EQ004 | Definire loc functional | [Evidența echipamentelor](service/echipamente.md) |
+| EQ005 | Definire echipament | [Evidența echipamentelor](service/echipamente.md) |
+
 ## Esențiale
 
 | Cod | Proces | Articole |
@@ -169,6 +186,13 @@ procese/vanzari
 | HP003 | Configurare politici SLA | [Configurare politici SLA](helpdesk/configurare-politici-sla.md) |
 | HP004 | Creare tichet manual | [Creare tichet manual](helpdesk/creare-tichet-manual.md) |
 | HP005 | Operare tichete recepționate | [Operare tichete recepționate](helpdesk/operare-tichete-receptionate.md) |
+
+## Întreținere
+
+| Cod | Proces | Articole |
+|---|---|---|
+| MT001 | Gestionare echipamente | [Evidența echipamentelor](service/echipamente.md) |
+| MT002 | Gestionare cereri de întreținere echipamente | [Cereri de întreținere](service/cereri-de-intretinere.md) |
 
 ## Marketing E-mail
 
@@ -220,6 +244,8 @@ procese/vanzari
 | PD003 | [Definire centre de lucru](procese/pd001.md) | [Definire centre de lucru](productie/definire-centre-de-lucru.md) |
 | PD004 | [Comenzi de producție](procese/pd004.md) | [Comenzi de producție](productie/comenzi-de-productie.md) |
 | PD005 | [Gestionare comenzi de lucru](procese/pd004.md) | [Gestionare comenzi de lucru](productie/gestionare-comenzi-de-lucru.md) |
+| PD006 | Planificarea producției necesar de materiale | [Planificarea materialelor și a capacității](productie/planificarea-materialelor-si-capacitatii.md) |
+| PD007 | Planificarea producției - afișare încărcare posturi de lucru | [Planificarea materialelor și a capacității](productie/planificarea-materialelor-si-capacitatii.md) |
 | PD008 | [Gestionare comenzi de dezmembrare](procese/pd008.md) | [Gestionare comenzi de dezmembrare](productie/gestionare-comenzi-de-dezmembrare.md) |
 | PD009 | Rapoarte de producție standard | [Rapoarte de producție standard](productie/rapoarte-de-productie-standard.md) |
 | PD015 | [Vânzare de produse de tip kit](procese/pd015.md) | [Produs de tip set](productie/produs-de-tip-set.md) |
@@ -252,6 +278,12 @@ procese/vanzari
 | PS010 | Închiderea sesiunii de casă și raportul Z | [Închiderea casei și raportul Z](punct-de-vanzare/inchidere-casa.md)<br>[Închiderea casei: raportul Z în Odoo](punct-de-vanzare/inchidere-casa-raport-z.md) |
 | PS011 | Reduceri și promoții la punctul de vânzare | [Prețuri, reduceri și promoții la casă](punct-de-vanzare/preturi-casa.md) |
 | PS012 | Rapoarte și analiza vânzărilor din punctul de vânzare | [Rapoartele punctului de vânzare](punct-de-vanzare/rapoarte-pos.md) |
+
+## Reparații
+
+| Cod | Proces | Articole |
+|---|---|---|
+| RP001 | Procesare comandă de reparație | [Reparații pentru clienți](service/reparatii.md) |
 
 ## Resurse umane
 

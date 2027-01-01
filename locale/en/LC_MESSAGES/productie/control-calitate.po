@@ -1,0 +1,277 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Control de calitate"
+msgstr "Quality control"
+
+msgid "Un punct de control cere automat o verificare atunci când primiți, produceți sau livrați un produs. Operatorul înregistrează rezultatul, iar produsele neconforme primesc o alertă de calitate."
+msgstr "A control point automatically requests a check when you receive, manufacture, or deliver a product. The operator records the result, and nonconforming products get a quality alert."
+
+msgid "Exemplul folosește un blat de stejar de 40 mm, verificat la recepție și înainte de livrare, și o masă verificată în producție."
+msgstr "The example uses a 40 mm oak tabletop, checked at receipt and before delivery, and a table checked during manufacturing."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicația **Calitate** este instalată."
+msgstr "The **Quality** app is installed."
+
+msgid "Ați stabilit ce se verifică, în ce etapă și între ce limite."
+msgstr "You have decided what to check, at which stage, and between which limits."
+
+msgid "Există o echipă de calitate care primește alertele, definită în **Calitate → Configurare → Echipe Calitate**."
+msgstr "There is a quality team that receives the alerts, defined in **Quality → Configuration → Quality Teams**."
+
+msgid "1. Creați un punct de control"
+msgstr "1\\. Create a control point"
+
+msgid "Deschideți **Calitate → Controlul calității → Puncte de Control** și apăsați **Nou(ă)**."
+msgstr "Open **Quality → Quality Control → Control Points** and click **New**."
+
+msgid "Scrieți un titlu clar, deoarece operatorul îl vede la verificare."
+msgstr "Write a clear title, because the operator sees it during the check."
+
+msgid "Selectați produsele ① sau categoriile de produse la care se aplică."
+msgstr "Select the products ① or the product categories to which it applies."
+
+msgid "În **Operații** ②, selectați operația care declanșează verificarea, de exemplu recepția."
+msgstr "In **Operations** ②, select the operation that triggers the check, for example the receipt."
+
+msgid "Alegeți **Tip** ③. Pentru o dimensiune, selectați **Măsurare**, apoi completați **Normă** ④ și **Toleranță**."
+msgstr "Choose the **Type** ③. For a dimension, select **Measure**, then fill in the **Norm** ④ and the **Tolerance**."
+
+msgid "În fila **Instrucțiuni**, explicați cum se face verificarea."
+msgstr "On the **Instructions** tab, explain how to do the check."
+
+msgid "![Punctul de control pentru grosimea blatului, cu produsul, operația, tipul și norma](images/cal_01_punct.png)"
+msgstr "![The control point for the tabletop thickness, with the product, operation, type, and norm](images/cal_01_punct.png)"
+
+msgid "Punctul de control pentru grosimea blatului, cu produsul, operația, tipul și norma"
+msgstr "The control point for the tabletop thickness, with the product, operation, type, and norm"
+
+msgid "Alegeți tipul după modul în care se constată rezultatul. Cele mai folosite sunt:"
+msgstr "Choose the type according to how the result is established. The most frequently used types are:"
+
+msgid "**Trecut - Eșuat**: operatorul decide dacă produsul este conform."
+msgstr "**Pass - Fail**: the operator decides if the product is conforming."
+
+msgid "**Măsurare**: Odoo compară valoarea introdusă cu limitele stabilite."
+msgstr "**Measure**: Odoo compares the entered value with the defined limits."
+
+msgid "**Fa o fotografie**: operatorul atașează o imagine, ca dovadă a stării produsului."
+msgstr "**Take a Picture**: the operator attaches an image, as proof of the condition of the product."
+
+msgid "**Instrucțiuni**: operatorul confirmă că a citit și a aplicat un pas."
+msgstr "**Instructions**: the operator confirms that they have read and applied a step."
+
+msgid "**Control pentru** stabilește câte verificări apar: una pe toată operația, una pentru fiecare produs sau una pentru fiecare cantitate înregistrată. Cu **Control Frecvență**, puteți verifica numai o parte din operații."
+msgstr "**Control per** defines how many checks appear: one for the whole operation, one for each product, or one for each recorded quantity. With **Control Frequency**, you can check only some of the operations."
+
+msgid "În fila **Mesaj în caz de eșec**, scrieți ce face operatorul cu produsul neconform, deoarece mesajul apare imediat după un rezultat negativ."
+msgstr "On the **Message If Failure** tab, write what the operator does with the nonconforming product, because the message appears immediately after a negative result."
+
+msgid "![Lista punctelor de control pentru recepție și pentru livrare](images/cal_02_lista.png)"
+msgstr "![The list of control points for receipt and for delivery](images/cal_02_lista.png)"
+
+msgid "Lista punctelor de control pentru recepție și pentru livrare"
+msgstr "The list of control points for receipt and for delivery"
+
+msgid "2. Verificați marfa la recepție"
+msgstr "2\\. Check the goods at receipt"
+
+msgid "Deschideți recepția și apăsați **Verificări Calitate** ① înainte de a o valida."
+msgstr "Open the receipt and click **Quality Checks** ① before you validate it."
+
+msgid "![Recepția cu butonul Verificări Calitate](images/cal_03_receptie.png)"
+msgstr "![The receipt with the Quality Checks button](images/cal_03_receptie.png)"
+
+msgid "Recepția cu butonul Verificări Calitate"
+msgstr "The receipt with the Quality Checks button"
+
+msgid "Introduceți valoarea măsurată ① și apăsați **Validează** ②."
+msgstr "Enter the measured value ① and click **Validate** ②."
+
+msgid "Repetați pentru fiecare verificare afișată, iar la tipul **Trecut - Eșuat** apăsați **Pass** sau **Eșuat**."
+msgstr "Repeat for each check that is displayed, and for the **Pass - Fail** type click **Pass** or **Fail**."
+
+msgid "![Fereastra de măsurare, cu valoarea introdusă și cu butonul Validează](images/cal_04_masurare.png)"
+msgstr "![The measurement window, with the entered value and the Validate button](images/cal_04_masurare.png)"
+
+msgid "Fereastra de măsurare, cu valoarea introdusă și cu butonul Validează"
+msgstr "The measurement window, with the entered value and the Validate button"
+
+msgid "Dacă valoarea este în afara limitelor, Odoo afișează intervalul acceptat. Apăsați **Măsurare Corectă** dacă ați greșit valoarea sau confirmați rezultatul, dacă măsurarea este bună."
+msgstr "If the value is outside the limits, Odoo displays the accepted range. Click **Correct Measure** if you entered the wrong value, or confirm the result if the measurement is right."
+
+msgid "![Mesajul de verificare eșuată, cu valoarea măsurată și cu limitele](images/cal_05_esec.png)"
+msgstr "![The failed check message, with the measured value and the limits](images/cal_05_esec.png)"
+
+msgid "Mesajul de verificare eșuată, cu valoarea măsurată și cu limitele"
+msgstr "The failed check message, with the measured value and the limits"
+
+msgid "**Atenție:** o verificare eșuată nu blochează transferul. Dacă porniți verificarea cu **Validează**, Odoo poate finaliza transferul imediat după răspunsul **Eșuat**. Începeți întotdeauna cu **Verificări Calitate** și validați numai după ce ați decis ce faceți cu marfa."
+msgstr "**Warning:** a failed check does not block the transfer. If you start the check with **Validate**, Odoo can complete the transfer immediately after the **Fail** answer. Always start with **Quality Checks**, and validate only after you have decided what to do with the goods."
+
+msgid "3. Tratați produsele neconforme"
+msgstr "3\\. Handle nonconforming products"
+
+msgid "După o verificare eșuată, pe transfer apare butonul **Alertă Calitate**."
+msgstr "After a failed check, the **Quality Alert** button appears on the transfer."
+
+msgid "Apăsați **Alertă Calitate** și completați un titlu din care se înțelege problema."
+msgstr "Click **Quality Alert** and fill in a title that makes the problem clear."
+
+msgid "Descrieți problema și cantitatea afectată, apoi alegeți responsabilul și prioritatea."
+msgstr "Describe the problem and the affected quantity, then choose the responsible person and the priority."
+
+msgid "În fila **Acțiuni corective**, scrieți ce se face cu marfa."
+msgstr "On the **Corrective Actions** tab, write what happens to the goods."
+
+msgid "Mutați alerta prin etape pe măsură ce o tratați, până la **Rezolvat**."
+msgstr "Move the alert through the stages as you handle it, up to **Solved**."
+
+msgid "![Alerta de calitate pentru blatul cu grosimea sub limită](images/cal_07_alerta.png)"
+msgstr "![The quality alert for the tabletop with a thickness below the limit](images/cal_07_alerta.png)"
+
+msgid "Alerta de calitate pentru blatul cu grosimea sub limită"
+msgstr "The quality alert for the tabletop with a thickness below the limit"
+
+msgid "Înainte de validarea recepției, alegeți ce faceți cu marfa neconformă:"
+msgstr "Before you validate the receipt, choose what to do with the nonconforming goods:"
+
+msgid "Dacă refuzați o parte din marfă, reduceți cantitatea primită. Pentru rest, creați o comandă restantă numai dacă furnizorul trimite înlocuirea."
+msgstr "If you refuse part of the goods, reduce the received quantity. For the rest, create a backorder only if the vendor sends the replacement."
+
+msgid "Dacă păstrați marfa până la o decizie, primiți-o într-o locație separată, ca să nu fie vândută sau consumată."
+msgstr "If you keep the goods until a decision is made, receive them into a separate location, so that they are not sold or consumed."
+
+msgid "Dacă marfa este deja în stoc, faceți un [retur la furnizor](../achizitii/retur-de-produse-stocabile.md)."
+msgstr "If the goods are already in stock, make a [return to the vendor](../achizitii/retur-de-produse-stocabile.md)."
+
+msgid "Dacă factura cuprinde și marfa refuzată, cereți furnizorului să o corecteze."
+msgstr "If the bill also includes the refused goods, ask the vendor to correct it."
+
+msgid "4. Verificați produsele în producție"
+msgstr "4\\. Check products in manufacturing"
+
+msgid "Pentru o verificare în timpul fabricației, legați punctul de control de tipul de operație **Producție** și de operația din lista de materiale."
+msgstr "For a check during manufacturing, link the control point to the **Manufacturing** operation type and to the operation in the bill of materials."
+
+msgid "Deschideți comanda de producție și apăsați **Atelier**, unde lucrează operatorul."
+msgstr "Open the manufacturing order and click **Shop Floor**, where the operator works."
+
+msgid "Pe cardul operației, găsiți verificarea sub numele produsului."
+msgstr "On the operation card, find the check under the product name."
+
+msgid "Apăsați bifa dacă rezultatul este bun sau semnul X dacă produsul este neconform, iar pentru instrucțiuni apăsați **i**."
+msgstr "Click the check mark if the result is good or the X sign if the product is nonconforming, and for instructions click **i**."
+
+msgid "![Cardul operației din atelier, cu verificarea Muchii și finisaj](images/cal_10_atelier.png)"
+msgstr "![The operation card on the shop floor, with the Edges and finish check](images/cal_10_atelier.png)"
+
+msgid "Cardul operației din atelier, cu verificarea Muchii și finisaj"
+msgstr "The operation card on the shop floor, with the Edges and finish check"
+
+msgid "Operația nu se poate închide fără rezultatul verificării. Dacă apăsați **Produce tot** direct pe comandă, Odoo cere mai întâi verificarea din atelier."
+msgstr "The operation cannot be closed without the result of the check. If you click **Produce All** directly on the order, Odoo first requests the check from the shop floor."
+
+msgid "5. Verificați marfa înainte de livrare"
+msgstr "5\\. Check the goods before delivery"
+
+msgid "Creați un punct de control separat pentru operația de livrare, de exemplu pentru ambalaj și etichetă. Pentru o singură verificare pe colet, alegeți **Operație** în **Control pentru**."
+msgstr "Create a separate control point for the delivery operation, for example for the packaging and the label. For a single check per package, choose **Operation** in **Control per**."
+
+msgid "Pe livrarea pregătită, apăsați **Verificări Calitate** înainte de plecarea mărfii."
+msgstr "On the prepared delivery, click **Quality Checks** before the goods leave."
+
+msgid "Controlați ambalajul, eticheta și cantitatea, apoi apăsați **Pass** sau **Eșuat**."
+msgstr "Check the packaging, the label, and the quantity, then click **Pass** or **Fail**."
+
+msgid "Validați livrarea numai dacă rezultatul este bun, altfel creați o alertă de calitate."
+msgstr "Validate the delivery only if the result is good, otherwise create a quality alert."
+
+msgid "![Verificarea ambalajului și a etichetei înainte de livrare](images/cal_11_livrare.png)"
+msgstr "![The packaging and label check before delivery](images/cal_11_livrare.png)"
+
+msgid "Verificarea ambalajului și a etichetei înainte de livrare"
+msgstr "The packaging and label check before delivery"
+
+msgid "6. Urmăriți rezultatele"
+msgstr "6\\. Track the results"
+
+msgid "Deschideți **Calitate → Controlul calității → Verificări Calitate** pentru lista completă a verificărilor."
+msgstr "Open **Quality → Quality Control → Quality Checks** for the complete list of checks."
+
+msgid "Deschideți **Calitate → Raportare → Analiză Verificare Calitate** pentru rezultatele pe produse și perioade."
+msgstr "Open **Quality → Reporting → Quality Check Analysis** for the results by product and period."
+
+msgid "Deschideți **Calitate → Raportare → Analiza alertelor de calitate** pentru problemele repetate."
+msgstr "Open **Quality → Reporting → Quality Alerts Analysis** for recurring problems."
+
+msgid "![Lista verificărilor, cu rezultatele Trecut și Eșuat](images/cal_08_verificari.png)"
+msgstr "![The list of checks, with Passed and Failed results](images/cal_08_verificari.png)"
+
+msgid "Lista verificărilor, cu rezultatele Trecut și Eșuat"
+msgstr "The list of checks, with Passed and Failed results"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Verificarea nu apare pe transfer."
+msgstr "The check does not appear on the transfer."
+
+msgid "Controlați produsul și operația din punctul de control, apoi data creării lui. Un punct creat după confirmarea transferului se aplică numai transferurilor următoare."
+msgstr "Check the product and the operation on the control point, then its creation date. A point created after the transfer was confirmed applies only to later transfers."
+
+msgid "„Trebuie să finalizați verificările de calitate folosind Shop Floor…”"
+msgstr "\"You need to complete Quality Checks using the Shop Floor before marking Work Order as Done.\""
+
+msgid "Deschideți **Atelier** și completați verificarea, apoi închideți comanda de producție."
+msgstr "Open the **Shop Floor** and complete the check, then close the manufacturing order."
+
+msgid "Ați validat din greșeală marfa neconformă."
+msgstr "You validated nonconforming goods by mistake."
+
+msgid "Creați alerta din transferul efectuat, apoi mutați marfa într-o locație separată sau returnați-o."
+msgstr "Create the alert from the completed transfer, then move the goods to a separate location or return them."
+
+msgid "Produsele neconforme nu se pot folosi."
+msgstr "The nonconforming products cannot be used."
+
+msgid "Înregistrați-le ca **Rebut** și informați contabilul, apoi păstrați constatarea și dovada distrugerii, necesare pentru impozit și TVA."
+msgstr "Record them as **Scrap** and inform the accountant, then keep the findings report and the proof of destruction, which are needed for income tax and VAT."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Gestionare comenzi de lucru](gestionare-comenzi-de-lucru.md)"
+msgstr "[Manage work orders](gestionare-comenzi-de-lucru.md)"
+
+msgid "[Gestionare operații producție](gestionare-operatii-productie.md)"
+msgstr "[Manage manufacturing operations](gestionare-operatii-productie.md)"
+
+msgid "[Retur de produse stocabile](../achizitii/retur-de-produse-stocabile.md)"
+msgstr "[Return of storable products](../achizitii/retur-de-produse-stocabile.md)"
+
+msgid "**Procese:** QC000, QC001, QC002, QC003"
+msgstr "**Processes:** QC000, QC001, QC002, QC003"
+
