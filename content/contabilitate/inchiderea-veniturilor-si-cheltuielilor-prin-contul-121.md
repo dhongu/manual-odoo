@@ -30,7 +30,7 @@ Un cont din această listă este închis cu soldul lui, pe partea corectă. Stab
 - Verificați soldurile de clienți (4111) și furnizori (401) în balanța de verificare.
 - Faceți reevaluarea valutară, dacă aveți solduri în valută.
 - Postați salariile, amortizarea și celelalte note ale lunii.
-- La sfârșit de trimestru și de an, postați și impozitul (691 sau 698) înainte de închidere.
+- La sfârșit de trimestru și de an, postați și impozitul (691, 697 sau 698) înainte de închidere.
 
 ## 2. Creați închiderea lunii
 

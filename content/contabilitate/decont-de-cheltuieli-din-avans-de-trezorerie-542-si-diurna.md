@@ -115,7 +115,7 @@ Cu funcția de plafon instalată, secțiunea **Calcul fiscal diurnă** arată **
 
 Cu legătura instalată, decontul plătește numai partea neimpozabilă, iar surplusul ajunge în fluturaș.
 
-Diurna neimpozabilă este limitată și la 3 salarii de bază, calculate pe zilele de deplasare. Se aplică plafonul mai mic. Fără legătura cu salarizarea, Odoo nu verifică acest plafon; verificați-l la salarizare.
+Diurna neimpozabilă este limitată și la 3 salarii de bază, calculate pe zilele de deplasare. Se aplică plafonul mai mic. Fără legătura cu salarizarea, Odoo nu verifică acest plafon; verificați-l la salarizare. La deplasările externe, verificați manual plafonul de 3 salarii.
 
 ## Cazuri speciale
 
