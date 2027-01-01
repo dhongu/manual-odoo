@@ -1,0 +1,250 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurarea punctului de vânzare și a metodelor de plată"
+msgstr "Configuring the point of sale and the payment methods"
+
+msgid "Un punct de vânzare corespunde unei case din magazin. Administratorul îl configurează o singură dată, înainte de prima vânzare."
+msgstr "A point of sale corresponds to one register in the store. The administrator configures it only once, before the first sale."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aplicația **Punct de vânzare** este instalată."
+msgstr "The **Point of Sale** app is installed."
+
+msgid "Magazinul are depozitul lui în **Inventar**, dacă urmăriți stocul pe magazine."
+msgstr "The store has its own warehouse in **Inventory**, if you track stock per store."
+
+msgid "Există un jurnal de tip numerar pentru fiecare casă și un jurnal de bancă pentru încasările cu cardul."
+msgstr "There is a cash journal for each register and a bank journal for card payments."
+
+msgid "Contabilul a confirmat conturile acestor jurnale."
+msgstr "The accountant has confirmed the accounts of these journals."
+
+msgid "1. Creați punctul de vânzare"
+msgstr "1\\. Create the point of sale"
+
+msgid "Deschideți **Punct de vânzare → Configurare → Punct de Vânzare** și apăsați **Nou(ă)**."
+msgstr "Open **Point of Sale → Configuration → Point of Sales** and click **New**."
+
+msgid "Completați denumirea casei ①, de exemplu numele magazinului."
+msgstr "Fill in the name of the register ①, for example the name of the store."
+
+msgid "Bifați **Autentificare cu angajați** ②, ca fiecare casier să lucreze cu numele lui."
+msgstr "Select **Log in with Employees** ②, so that each cashier works under their own name."
+
+msgid "Salvați, apoi apăsați **Configurări > Setări** ③ pentru celelalte opțiuni."
+msgstr "Save, then click **Configurations > Settings** ③ for the other options."
+
+msgid "![Formularul unui punct de vânzare nou, cu denumirea, autentificarea cu angajați și legătura spre setări](images/cfg_01_casa_noua.png)"
+msgstr "![The form of a new point of sale, with the name, the login with employees and the link to the settings](images/cfg_01_casa_noua.png)"
+
+msgid "Formularul unui punct de vânzare nou, cu denumirea, autentificarea cu angajați și legătura spre setări"
+msgstr "The form of a new point of sale, with the name, the login with employees and the link to the settings"
+
+msgid "2. Alegeți casierii"
+msgstr "2\\. Select the cashiers"
+
+msgid "În **Punct de vânzare → Configurare → Setări**, alegeți punctul de vânzare în partea de sus a paginii."
+msgstr "In **Point of Sale → Configuration → Settings**, select the point of sale at the top of the page."
+
+msgid "În secțiunea **Interfață PoS**, verificați bifa **Autentificare cu angajați** ①."
+msgstr "In the **PoS Interface** section, check that **Log in with Employees** ① is selected."
+
+msgid "Treceți responsabilii la **Drepturi avansate** ② și casierii la **Drepturi de bază** ③."
+msgstr "Add the managers to **Advanced rights** ② and the cashiers to **Basic rights** ③."
+
+msgid "Bifați **Casierii închid casa** ④ dacă și casierii cu drepturi de bază închid casa."
+msgstr "Select **Cashiers Close the Register** ④ if cashiers with basic rights also close the register."
+
+msgid "![Secțiunea Interfață PoS cu angajații pe drepturi și opțiunea Casierii închid casa](images/z_00_interfata_casierii.png)"
+msgstr "![The PoS Interface section with the employees by rights and the Cashiers Close the Register option](images/z_00_interfata_casierii.png)"
+
+msgid "Secțiunea Interfață PoS cu angajații pe drepturi și opțiunea Casierii închid casa"
+msgstr "The PoS Interface section with the employees by rights and the Cashiers Close the Register option"
+
+msgid "Codul PIN al casierului se completează pe fișa lui din aplicația **Angajați**. Casierul se autentifică la casă cu acest cod."
+msgstr "You fill in the PIN code of the cashier on their form in the **Employees** app. The cashier logs in to the register with this code."
+
+msgid "3. Creați metoda de plată numerar"
+msgstr "3\\. Create the cash payment method"
+
+msgid "Deschideți **Punct de vânzare → Configurare → Metode de plată** și apăsați **Nou(ă)**."
+msgstr "Open **Point of Sale → Configuration → Payment Methods** and click **New**."
+
+msgid "Completați denumirea ① și alegeți jurnalul casei ②."
+msgstr "Fill in the name ① and select the journal of the register ②."
+
+msgid "Completați **Cod ECR** ③ cu codul primit de la service-ul casei de marcat."
+msgstr "Fill in **Cod ECR** ③ with the code received from the service company of the fiscal cash register."
+
+msgid "Alegeți **Numerar** la **Tip de plată AMEF** ④."
+msgstr "Select **Cash** as the **AMEF Payment Type** ④."
+
+msgid "![Metoda de plată Numerar cu jurnalul casei, codul ECR și tipul de plată](images/cfg_02_numerar.png)"
+msgstr "![The Cash payment method with the journal of the register, the ECR code and the payment type](images/cfg_02_numerar.png)"
+
+msgid "Metoda de plată Numerar cu jurnalul casei, codul ECR și tipul de plată"
+msgstr "The Cash payment method with the journal of the register, the ECR code and the payment type"
+
+msgid "Pe jurnalul casei, completați **Cont Profit** și **Cont Pierderi** cu conturile indicate de contabil. Odoo le folosește la diferențele de casă."
+msgstr "On the cash journal, fill in **Profit Account** and **Loss Account** with the accounts given by the accountant. Odoo uses them for cash differences."
+
+msgid "Un jurnal de numerar se folosește la un singur punct de vânzare. Dacă aveți două case, creați două jurnale și două metode de plată."
+msgstr "A cash journal is used by only one point of sale. If you have two registers, create two journals and two payment methods."
+
+msgid "4. Creați metoda de plată cu cardul"
+msgstr "4\\. Create the card payment method"
+
+msgid "Creați o a doua metodă de plată și alegeți jurnalul băncii ①."
+msgstr "Create a second payment method and select the bank journal ①."
+
+msgid "La **Conturi neachitate** ②, alegeți contul sumelor în curs de decontare indicat de contabil."
+msgstr "In **Outstanding Account** ②, select the account for amounts in the course of settlement that the accountant indicates."
+
+msgid "Completați **Cod ECR** ③ și alegeți **Card** la **Tip de plată AMEF** ④."
+msgstr "Fill in **Cod ECR** ③ and select **Card** as the **AMEF Payment Type** ④."
+
+msgid "![Metoda de plată Card cu jurnalul băncii, contul sumelor în curs de decontare și codul ECR](images/bon_00_metoda_plata.png)"
+msgstr "![The Card payment method with the bank journal, the account for amounts in the course of settlement and the ECR code](images/bon_00_metoda_plata.png)"
+
+msgid "Metoda de plată Card cu jurnalul băncii, contul sumelor în curs de decontare și codul ECR"
+msgstr "The Card payment method with the bank journal, the account for amounts in the course of settlement and the ECR code"
+
+msgid "Câmpul **Integrare** rămâne **Nu este necesar** dacă terminalul băncii nu este legat de Odoo. Casierul introduce atunci suma pe terminal și confirmă încasarea în Odoo."
+msgstr "The **Integration** field stays **None required** if the bank terminal is not linked to Odoo. The cashier then enters the amount on the terminal and confirms the payment in Odoo."
+
+msgid "5. Legați metodele de punctul de vânzare"
+msgstr "5\\. Link the methods to the point of sale"
+
+msgid "În **Setări**, secțiunea **Plată**, adăugați metodele la **Metode de plată** ①."
+msgstr "In **Settings**, in the **Payment** section, add the methods to **Payment Methods** ①."
+
+msgid "Bifați **Setați diferența maximă** ② și completați **Diferența autorizată** ③, dacă limitați diferențele de casă."
+msgstr "Select **Set Maximum Difference** ② and fill in the **Authorized Difference** ③, if you limit cash differences."
+
+msgid "![Secțiunea Plată cu metodele Numerar și Card și diferența autorizată la închidere](images/cfg_03_plata.png)"
+msgstr "![The Payment section with the Cash and Card methods and the authorized difference at closing](images/cfg_03_plata.png)"
+
+msgid "Secțiunea Plată cu metodele Numerar și Card și diferența autorizată la închidere"
+msgstr "The Payment section with the Cash and Card methods and the authorized difference at closing"
+
+msgid "Peste diferența autorizată, numai un responsabil mai poate închide casa."
+msgstr "Above the authorized difference, only a manager can close the register."
+
+msgid "6. Verificați jurnalele"
+msgstr "6\\. Check the journals"
+
+msgid "În secțiunea **Contabilitate**, verificați jurnalul pentru **Comenzi** ① și jurnalul pentru **Facturi** ②."
+msgstr "In the **Accounting** section, check the journal for **Orders** ① and the journal for **Invoices** ②."
+
+msgid "![Secțiunea Contabilitate cu jurnalul comenzilor și jurnalul facturilor](images/cfg_04_jurnale.png)"
+msgstr "![The Accounting section with the orders journal and the invoices journal](images/cfg_04_jurnale.png)"
+
+msgid "Secțiunea Contabilitate cu jurnalul comenzilor și jurnalul facturilor"
+msgstr "The Accounting section with the orders journal and the invoices journal"
+
+msgid "În secțiunea **Inventar**, verificați tipul operațiunii de stoc. El stabilește depozitul din care iese marfa."
+msgstr "In the **Inventory** section, check the stock operation type. It sets the warehouse that the goods leave from."
+
+msgid "7. Alegeți ce apare pe documentul tipărit"
+msgstr "7\\. Select what appears on the printed document"
+
+msgid "În secțiunea **Bancnote & Bonuri**, bifați **Antet și subsol personalizat** ① și scrieți textele."
+msgstr "In the **Bills & Receipts** section, select **Custom Header & Footer** ① and write the texts."
+
+msgid "Bifați **Tipărire automată a bonului** ② dacă vreți documentul tipărit la fiecare vânzare."
+msgstr "Select **Automatic Receipt Printing** ② if you want the document printed at each sale."
+
+msgid "Bifați **Bon simplu** ③ dacă oferiți un document fără prețuri, pentru cadouri."
+msgstr "Select **Basic Receipt** ③ if you offer a document without prices, for gifts."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Secțiunea Bancnote și Bonuri cu antetul, tipărirea automată și bonul simplu](images/cfg_05_bonuri.png)"
+msgstr "![The Bills & Receipts section with the header, the automatic printing and the basic receipt](images/cfg_05_bonuri.png)"
+
+msgid "Secțiunea Bancnote și Bonuri cu antetul, tipărirea automată și bonul simplu"
+msgstr "The Bills & Receipts section with the header, the automatic printing and the basic receipt"
+
+msgid "**Atenție:** acest document nu este bon fiscal. Bonul fiscal îl tipărește casa de marcat (vedeți [Bon fiscal din punctul de vânzare: configurare](bon-pos-configurare.md))."
+msgstr "**Warning:** this document is not a fiscal receipt. The fiscal cash register prints the fiscal receipt (see [Point of sale fiscal receipt: configuration](bon-pos-configurare.md))."
+
+msgid "8. Faceți o vânzare de probă"
+msgstr "8\\. Make a test sale"
+
+msgid "Faceți proba pe baza de test, nu pe magazinul în lucru."
+msgstr "Do the test on the test database, not on the store in operation."
+
+msgid "Deschideți casa, vindeți câte un produs pe fiecare metodă de plată și închideți casa."
+msgstr "Open the register, sell one product with each payment method and close the register."
+
+msgid "În **Punct de vânzare → Comenzi → Sesiuni**, deschideți sesiunea și apăsați **Elemente jurnal**."
+msgstr "In **Point of Sale → Orders → Sessions**, open the session and click **Journal Items**."
+
+msgid "Cereți contabilului să verifice conturile din nota contabilă."
+msgstr "Ask the accountant to check the accounts of the journal entry."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "O setare nouă nu apare la casă"
+msgstr "A new setting does not appear at the register"
+
+msgid "Apăsați **☰**, apoi **Reîncarcă datele**. Dacă tot nu apare, închideți casa și redeschideți-o."
+msgstr "Click **☰**, then **Reload Data**. If it still does not appear, close the register and open it again."
+
+msgid "O setare nu se poate schimba"
+msgstr "A setting cannot be changed"
+
+msgid "Casa este deschisă. Închideți-o, schimbați setarea, apoi redeschideți-o."
+msgstr "The register is open. Close it, change the setting, then open it again."
+
+msgid "Magazinul are două case"
+msgstr "The store has two registers"
+
+msgid "Creați câte un punct de vânzare și câte un jurnal de numerar pentru fiecare."
+msgstr "Create one point of sale and one cash journal for each of them."
+
+msgid "Casierul nu apare la autentificare"
+msgstr "The cashier does not appear at login"
+
+msgid "Adăugați angajatul la drepturi, în secțiunea **Interfață PoS**."
+msgstr "Add the employee to the rights, in the **PoS Interface** section."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Bon fiscal din punctul de vânzare: configurare](bon-pos-configurare.md)"
+msgstr "[Point of sale fiscal receipt: configuration](bon-pos-configurare.md)"
+
+msgid "[Pregătirea produselor pentru casă](pregatire-produse.md)"
+msgstr "[Preparing products for the register](pregatire-produse.md)"
+
+msgid "[Deschiderea casei și mișcările de numerar](deschidere-casa.md)"
+msgstr "[Opening the register and cash movements](deschidere-casa.md)"
+
+msgid "**Procese:** PS001, PS002"
+msgstr "**Processes:** PS001, PS002"
+

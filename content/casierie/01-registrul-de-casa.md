@@ -190,3 +190,5 @@ La sfârșitul zilei, numărați numerarul și închideți ziua:
 - Apăsați **Închide ziua** și confirmați cu **Ok**.
 
 **Atenție:** după închidere, Odoo blochează orice notă contabilă pe contul casei cu data zilei închise sau cu o dată anterioară.
+
+**Proces:** CB007

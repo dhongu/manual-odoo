@@ -1,0 +1,247 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Retururi în magazin"
+msgstr "Returns in the store"
+
+msgid "Când clientul aduce marfa înapoi, casierul face returul din comanda inițială. Odoo emite factura de retur pe numele clientului, cu trimitere la bonul inițial."
+msgstr "When the customer brings the goods back, the cashier makes the return from the original order. Odoo issues the return invoice in the name of the customer, with a reference to the original receipt."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "În **Punct de vânzare → Configurare → Setări**, secțiunea **Facturarea retururilor (RO)**, bifați **Factură de retur automată** ①."
+msgstr "In **Point of Sale → Configuration → Settings**, section **RO Return Invoicing**, select **Automatic Return Invoice** ①."
+
+msgid "Lăsați bifată opțiunea **Client obligatoriu la retur** ②."
+msgstr "Keep the **Customer Required on Returns** option selected ②."
+
+msgid "Opțional, alegeți **Jurnal facturi de retur** ③."
+msgstr "Optionally, select **Return Invoice Journal** ③."
+
+msgid "Contactul clientului are țara, județul, orașul și strada."
+msgstr "The contact of the customer has the country, the county, the city and the street."
+
+msgid "![Setările Facturarea retururilor cu factura automată și clientul obligatoriu](images/ret_00_setari_retur.png)"
+msgstr "![The RO Return Invoicing settings with the automatic invoice and the required customer](images/ret_00_setari_retur.png)"
+
+msgid "Setările Facturarea retururilor cu factura automată și clientul obligatoriu"
+msgstr "The RO Return Invoicing settings with the automatic invoice and the required customer"
+
+msgid "**Atenție:** porniți-le pe amândouă. Fără factură automată, returul rămâne fără factură."
+msgstr "**Warning:** turn on both of them. Without the automatic invoice, the return has no invoice."
+
+msgid "1. Alegeți comanda și cantitatea"
+msgstr "1\\. Select the order and the quantity"
+
+msgid "La casă, apăsați **Comenzi**, alegeți filtrul **Plătit** și comanda inițială ①."
+msgstr "At the register, click **Orders**, select the **Paid** filter and the original order ①."
+
+msgid "Selectați produsul ② și introduceți cantitatea returnată."
+msgstr "Select the product ② and enter the returned quantity."
+
+msgid "Apăsați **Retur** ③."
+msgstr "Click **Refund** ③."
+
+msgid "![Comanda inițială în lista de la casă, cu o cană aleasă pentru retur](images/ret_01_alegere.png)"
+msgstr "![The original order in the list at the register, with one mug selected for return](images/ret_01_alegere.png)"
+
+msgid "Comanda inițială în lista de la casă, cu o cană aleasă pentru retur"
+msgstr "The original order in the list at the register, with one mug selected for return"
+
+msgid "2. Alegeți clientul și restituiți banii"
+msgstr "2\\. Select the customer and give the money back"
+
+msgid "Apăsați **Client** ① și alegeți persoana care returnează marfa."
+msgstr "Click **Customer** ① and select the person who returns the goods."
+
+msgid "Verificați că **Factură** este bifată ②."
+msgstr "Check that **Invoice** is selected ②."
+
+msgid "Alegeți metoda de plată ③ prin care restituiți banii."
+msgstr "Select the payment method ③ with which you give the money back."
+
+msgid "Apăsați **Validează** ④."
+msgstr "Click **Validate** ④."
+
+msgid "![Ecranul de plată cu suma negativă, clientul și factura activată](images/ret_02_plata.png)"
+msgstr "![The payment screen with the negative amount, the customer and the invoice turned on](images/ret_02_plata.png)"
+
+msgid "Ecranul de plată cu suma negativă, clientul și factura activată"
+msgstr "The payment screen with the negative amount, the customer and the invoice turned on"
+
+msgid "Odoo afișează **Rambursare inițiată**. Contactul pentru vânzări anonime nu poate primi o factură de retur."
+msgstr "Odoo shows **Refund Initiated**. The contact for anonymous sales cannot receive a return invoice."
+
+msgid "**Atenție:** verificați contactul înainte de validare. După retur, clientul comenzii nu se mai schimbă de la casă."
+msgstr "**Warning:** check the contact before you validate. After the return, you can no longer change the customer of the order at the register."
+
+msgid "3. Completați contactul, dacă lipsesc date"
+msgstr "3\\. Complete the contact, if data is missing"
+
+msgid "Odoo refuză returul și arată datele care lipsesc: țara, județul, orașul sau strada. Mesajul poate fi în engleză."
+msgstr "Odoo refuses the return and shows the missing data: the country, the county, the city or the street. The message can be in English."
+
+msgid "![Mesajul care arată că pe contact lipsesc țara, județul, orașul și strada](images/ret_03_contact_incomplet.png)"
+msgstr "![The message that shows that the country, the county, the city and the street are missing on the contact](images/ret_03_contact_incomplet.png)"
+
+msgid "Mesajul care arată că pe contact lipsesc țara, județul, orașul și strada"
+msgstr "The message that shows that the country, the county, the city and the street are missing on the contact"
+
+msgid "Apăsați **Ok**, apoi deschideți clientul și completați adresa."
+msgstr "Click **Ok**, then open the customer and complete the address."
+
+msgid "Apăsați din nou **Validează**."
+msgstr "Click **Validate** again."
+
+msgid "4. Întocmiți documentele returului"
+msgstr "4\\. Prepare the documents of the return"
+
+msgid "La fiecare retur, întocmiți nota de recepție și constatare de diferențe, pe baza bonului inițial."
+msgstr "For each return, prepare the goods received note with differences, based on the original receipt."
+
+msgid "La returul în numerar, întocmiți și dispoziția de plată. Cereți semnătura clientului pe ea."
+msgstr "For a cash return, also prepare the cash payment order. Ask the customer to sign it."
+
+msgid "Puneți la dosar nota de recepție, factura de retur și dispoziția de plată."
+msgstr "File the goods received note, the return invoice and the cash payment order."
+
+msgid "Dacă opțiunea este pornită, Odoo trimite casei de marcat suma scoasă în numerar. La returul cu cardul nu se trimite nimic."
+msgstr "If the option is turned on, Odoo sends the amount taken out in cash to the fiscal cash register. For a card return, nothing is sent."
+
+msgid "**Atenție:** restituiți în numerar cel mult 5.000 lei unei firme și 10.000 lei unei persoane fizice. Restul se restituie prin bancă."
+msgstr "**Warning:** give back in cash at most 5,000 lei to a company and 10,000 lei to a natural person. Give back the rest through the bank."
+
+msgid "5. Verificați factura și stocul"
+msgstr "5\\. Check the invoice and the stock"
+
+msgid "Deschideți **Punct de vânzare → Comenzi → Comenzi** și comanda cu **RETUR** în nume."
+msgstr "Open **Point of Sale → Orders → Orders** and the order with **REFUND** in its name."
+
+msgid "Apăsați butonul **Factură** ①."
+msgstr "Click the **Invoice** button ①."
+
+msgid "![Comanda de retur cu butonul Factură și comanda returnată](images/ret_04_comanda_retur.png)"
+msgstr "![The return order with the Invoice button and the returned order](images/ret_04_comanda_retur.png)"
+
+msgid "Comanda de retur cu butonul Factură și comanda returnată"
+msgstr "The return order with the Invoice button and the returned order"
+
+msgid "Factura de retur arată numărul bonului inițial."
+msgstr "The return invoice shows the number of the original receipt."
+
+msgid "Apăsați **Trimite** pentru a trimite factura în e-Factura, și când clientul este persoană fizică."
+msgstr "Click **Send** to send the invoice to e-Factura, also when the customer is a natural person."
+
+msgid "![Nota de credit client cu linia returnată și referința la bonul inițial](images/ret_05_factura_retur.png)"
+msgstr "![The customer credit note with the returned line and the reference to the original receipt](images/ret_05_factura_retur.png)"
+
+msgid "Nota de credit client cu linia returnată și referința la bonul inițial"
+msgstr "The customer credit note with the returned line and the reference to the original receipt"
+
+msgid "Butonul **Ridicări** de pe comandă arată intrarea mărfii în stoc. Dacă marfa este deteriorată, mutați-o apoi la rebut."
+msgstr "The **Pickings** button on the order shows the entry of the goods into stock. If the goods are damaged, then move them to scrap."
+
+msgid "6. Emiteți facturile rămase"
+msgstr "6\\. Issue the remaining invoices"
+
+msgid "Acest pas este pentru contabil, la retururile făcute fără factură."
+msgstr "This step is for the accountant, for returns made without an invoice."
+
+msgid "În lista **Comenzi**, deschideți filtrele ① și alegeți **Retururi fără factură** ②."
+msgstr "In the **Orders** list, open the filters ① and select **Returns without Invoice** ②."
+
+msgid "![Filtrul Retururi fără factură în lista de comenzi](images/ret_06_filtru.png)"
+msgstr "![The Returns without Invoice filter in the list of orders](images/ret_06_filtru.png)"
+
+msgid "Filtrul Retururi fără factură în lista de comenzi"
+msgstr "The Returns without Invoice filter in the list of orders"
+
+msgid "Verificați că fiecare comandă are client, apoi selectați comenzile ①."
+msgstr "Check that each order has a customer, then select the orders ①."
+
+msgid "Apăsați **Acțiuni** ②, apoi **Emite facturile de retur** ③."
+msgstr "Click **Actions** ②, then **Issue Return Invoices** ③."
+
+msgid "![Meniul Acțiuni cu opțiunea Emite facturile de retur](images/ret_07_actiune.png)"
+msgstr "![The Actions menu with the Issue Return Invoices option](images/ret_07_actiune.png)"
+
+msgid "Meniul Acțiuni cu opțiunea Emite facturile de retur"
+msgstr "The Actions menu with the Issue Return Invoices option"
+
+msgid "Reîncărcați lista și verificați factura pe fiecare comandă."
+msgstr "Reload the list and check the invoice on each order."
+
+msgid "**Atenție:** factura emisă ulterior primește data de azi, nu data returului. Nu schimbați data facturii. Scrieți data returului ca mențiune pe factură. Dacă returul este din altă lună, anunțați contabilul."
+msgstr "**Warning:** an invoice issued later gets the date of today, not the date of the return. Do not change the date of the invoice. Write the date of the return as a note on the invoice. If the return is from a different month, notify the accountant."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Clientul renunță înainte de plată"
+msgstr "The customer cancels before payment"
+
+msgid "Nu este retur. Apăsați **⋮**, apoi **Anulează comanda**."
+msgstr "This is not a return. Click **⋮**, then **Cancel Order**."
+
+msgid "Casierul a greșit un bon, iar clientul este prezent"
+msgstr "The cashier made a wrong receipt, and the customer is present"
+
+msgid "Casa de marcat nu anulează bonul. Faceți retur, apoi vânzarea corectă cu bon nou. Păstrați bonul greșit."
+msgstr "The fiscal cash register does not cancel the receipt. Make a return, then the correct sale with a new receipt. Keep the wrong receipt."
+
+msgid "Casierul a greșit un bon, iar clientul a plecat"
+msgstr "The cashier made a wrong receipt, and the customer has left"
+
+msgid "Nu faceți retur. Păstrați bonul greșit, dacă îl aveți, și anunțați contabilul."
+msgstr "Do not make a return. Keep the wrong receipt, if you have it, and notify the accountant."
+
+msgid "Returul și raportul Z"
+msgstr "The return and the Z report"
+
+msgid "Retururile nu se emit pe casa de marcat (vedeți [Închiderea casei: raportul Z în Odoo](inchidere-casa-raport-z.md))."
+msgstr "Returns are not issued on the fiscal cash register (see [Closing the register: the Z report in Odoo](inchidere-casa-raport-z.md))."
+
+msgid "Clientul schimbă marfa"
+msgstr "The customer exchanges the goods"
+
+msgid "Faceți returul și vânzarea nouă ca două operațiuni separate."
+msgstr "Make the return and the new sale as two separate operations."
+
+msgid "Vânzarea inițială a avut factură"
+msgstr "The original sale had an invoice"
+
+msgid "Returul se face la fel. Odoo emite nota de credit pentru factura inițială."
+msgstr "Make the return in the same way. Odoo issues the credit note for the original invoice."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Bon fiscal din punctul de vânzare](bon-pos.md)"
+msgstr "[Point of sale fiscal receipt](bon-pos.md)"
+
+msgid "[Închiderea casei și raportul Z](inchidere-casa.md)"
+msgstr "[Closing the register and the Z report](inchidere-casa.md)"
+
+msgid "**Proces:** PS008"
+msgstr "**Process:** PS008"
+

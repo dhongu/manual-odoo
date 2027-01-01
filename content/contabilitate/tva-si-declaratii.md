@@ -10,4 +10,6 @@ d390-declaratie-recapitulativa-ue
 generare-raport-intrastat
 declaratia-vamala-de-import-dvi-in-odoo
 dvi-comisionar-vamal-si-urmarire
+taxare-inversa
+sgr
 ```

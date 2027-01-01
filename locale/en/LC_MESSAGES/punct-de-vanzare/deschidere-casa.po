@@ -1,0 +1,184 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Deschiderea casei și mișcările de numerar"
+msgstr "Opening the register and cash movements"
+
+msgid "La începutul zilei, casierul numără sertarul și deschide casa. Banii puși sau scoși din sertar în timpul zilei se înregistrează tot la casă."
+msgstr "At the start of the day, the cashier counts the cash drawer and opens the register. The money put into or taken out of the cash drawer during the day is also recorded at the register."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Punctul de vânzare este configurat (vedeți [Configurarea punctului de vânzare și a metodelor de plată](configurare-pos.md))."
+msgstr "The point of sale is configured (see [Configuring the point of sale and the payment methods](configurare-pos.md))."
+
+msgid "Casa din ziua precedentă este închisă."
+msgstr "The register of the previous day is closed."
+
+msgid "Casa de marcat și programul ei sunt pornite."
+msgstr "The fiscal cash register and its program are running."
+
+msgid "1. Autentificați-vă"
+msgstr "1\\. Log in"
+
+msgid "În **Punct de vânzare → Tablou de bord**, apăsați pe butonul de deschidere a casei dumneavoastră."
+msgstr "In **Point of Sale → Dashboard**, click the button that opens your register."
+
+msgid "Introduceți codul PIN ①."
+msgstr "Enter the PIN code ①."
+
+msgid "![Ecranul de autentificare cu câmpul pentru codul PIN](images/de_01_pin.png)"
+msgstr "![The login screen with the field for the PIN code](images/de_01_pin.png)"
+
+msgid "Ecranul de autentificare cu câmpul pentru codul PIN"
+msgstr "The login screen with the field for the PIN code"
+
+msgid "Numele casierului rămâne pe fiecare comandă. La schimbul de tură, apăsați pe lacătul din partea de sus, ca următorul casier să intre cu PIN-ul lui."
+msgstr "The name of the cashier stays on each order. At the change of shift, click the lock at the top, so that the next cashier logs in with their own PIN."
+
+msgid "2. Deschideți casa"
+msgstr "2\\. Open the register"
+
+msgid "Numărați banii din sertar."
+msgstr "Count the money in the cash drawer."
+
+msgid "Completați **Numerar deschidere** ①. Butonul alăturat ② calculează suma din bancnote și monede."
+msgstr "Fill in **Opening cash** ①. The button next to it ② calculates the amount from banknotes and coins."
+
+msgid "Dacă suma diferă de cea propusă, scrieți motivul la **Note deschidere** ③."
+msgstr "If the amount differs from the proposed one, write the reason in **Opening note** ③."
+
+msgid "Apăsați **Deschide casa** ④."
+msgstr "Click **Open Register** ④."
+
+msgid "![Fereastra Control deschidere cu suma din sertar, nota și butonul Deschide casa](images/de_02_deschidere.png)"
+msgstr "![The Opening Control window with the amount in the cash drawer, the note and the Open Register button](images/de_02_deschidere.png)"
+
+msgid "Fereastra Control deschidere cu suma din sertar, nota și butonul Deschide casa"
+msgstr "The Opening Control window with the amount in the cash drawer, the note and the Open Register button"
+
+msgid "Odoo propune suma numărată la ultima închidere. Dacă mișcările de numerar se trimit la casa de marcat, browserul descarcă și un fișier pentru ea."
+msgstr "Odoo proposes the amount counted at the last closing. If the cash movements are sent to the fiscal cash register, the browser also downloads a file for it."
+
+msgid "3. Înregistrați banii puși sau scoși"
+msgstr "3\\. Record the money put in or taken out"
+
+msgid "Folosiți acest pas pentru predarea banilor, completarea sertarului sau o plată mică făcută din casă."
+msgstr "Use this step to hand over money, to add money to the cash drawer or to make a small payment from the register."
+
+msgid "Apăsați **☰**, apoi **Scoate / Pune bani** ①."
+msgstr "Click **☰**, then **Cash In/Out** ①."
+
+msgid "![Meniul casei cu opțiunea Scoate / Pune bani](images/de_04_meniu.png)"
+msgstr "![The register menu with the Cash In/Out option](images/de_04_meniu.png)"
+
+msgid "Meniul casei cu opțiunea Scoate / Pune bani"
+msgstr "The register menu with the Cash In/Out option"
+
+msgid "Alegeți **Depune** sau **Retrage** ①."
+msgstr "Select **Cash In** or **Cash Out** ①."
+
+msgid "Introduceți suma ② și scrieți motivul ③."
+msgstr "Enter the amount ② and write the reason ③."
+
+msgid "Apăsați **Confirmă** ④."
+msgstr "Click **Confirm** ④."
+
+msgid "![Fereastra de numerar cu opțiunea Retrage, suma de 50 de lei și motivul](images/de_05_scoate.png)"
+msgstr "![The cash window with the Cash Out option, the amount of 50 lei and the reason](images/de_05_scoate.png)"
+
+msgid "Fereastra de numerar cu opțiunea Retrage, suma de 50 de lei și motivul"
+msgstr "The cash window with the Cash Out option, the amount of 50 lei and the reason"
+
+msgid "Suma intră în calculul numerarului așteptat la închidere. Dacă opțiunea este pornită, Odoo o trimite și la casa de marcat."
+msgstr "The amount is included in the calculation of the cash expected at closing. If the option is turned on, Odoo also sends it to the fiscal cash register."
+
+msgid "**Atenție:** nu încasați vânzări prin această fereastră. O vânzare fără comandă nu are bon fiscal."
+msgstr "**Warning:** do not take payment for sales through this window. A sale without an order has no fiscal receipt."
+
+msgid "4. Întocmiți documentul"
+msgstr "4\\. Prepare the document"
+
+msgid "Pentru banii puși în casă, întocmiți dispoziție de încasare. Pentru banii scoși, întocmiți dispoziție de plată."
+msgstr "For money put into the register, prepare a cash receipt order. For money taken out, prepare a cash payment order."
+
+msgid "Cereți semnătura persoanei care primește sau predă banii."
+msgstr "Ask for the signature of the person who receives or hands over the money."
+
+msgid "Predați documentele la contabilitate, împreună cu raportul Z."
+msgstr "Give the documents to the accounting department, together with the Z report."
+
+msgid "Dacă restituiți sau încasați bani de la un client, folosiți butoanele **Dispoziție plată** și **Dispoziție de încasare** de pe ecranul de plată. Ele cer un client pe comandă."
+msgstr "If you refund money to a customer or collect money from a customer, use the **Payment disposal** and **Cash collection** buttons on the payment screen. They require a customer on the order."
+
+msgid "Pentru dispozițiile făcute din registrul de casă, vedeți [Registrul de casă](../casierie/01-registrul-de-casa.md)."
+msgstr "For the orders made from the cash register, see [Cash register](../casierie/01-registrul-de-casa.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați greșit suma unei mișcări"
+msgstr "You entered the wrong amount for a movement"
+
+msgid "Înregistrați mișcarea inversă, cu motivul corecturii. Anunțați contabilul."
+msgstr "Record the opposite movement, with the reason for the correction. Tell the accountant."
+
+msgid "Casa arată deschisă din ziua precedentă"
+msgstr "The register shows as open from the previous day"
+
+msgid "Închideți întâi casa veche, cu numerarul numărat (vedeți [Închiderea casei și raportul Z](inchidere-casa.md))."
+msgstr "First close the old register, with the cash counted (see [Closing the register and the Z report](inchidere-casa.md))."
+
+msgid "Ați uitat codul PIN"
+msgstr "You forgot the PIN code"
+
+msgid "Responsabilul îl verifică sau îl schimbă pe fișa angajatului."
+msgstr "The person in charge checks it or changes it on the employee form."
+
+msgid "Contabilul vede mișcarea pe un cont provizoriu"
+msgstr "The accountant sees the movement on a suspense account"
+
+msgid "Contabilul trece suma pe contul potrivit, după dispoziție."
+msgstr "The accountant moves the amount to the correct account, according to the cash order."
+
+msgid "Banii scoși merg la bancă"
+msgstr "The money taken out goes to the bank"
+
+msgid "Întocmiți dispoziția și anunțați contabilul, ca depunerea să fie legată de extrasul bancar."
+msgstr "Prepare the cash order and tell the accountant, so that the deposit is matched with the bank statement."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Bon fiscal din punctul de vânzare](bon-pos.md)"
+msgstr "[Point of sale fiscal receipt](bon-pos.md)"
+
+msgid "[Închiderea casei și raportul Z](inchidere-casa.md)"
+msgstr "[Closing the register and the Z report](inchidere-casa.md)"
+
+msgid "[Registrul de casă](../casierie/01-registrul-de-casa.md)"
+msgstr "[Cash register](../casierie/01-registrul-de-casa.md)"
+
+msgid "**Procese:** PS005, PS009"
+msgstr "**Processes:** PS005, PS009"
+

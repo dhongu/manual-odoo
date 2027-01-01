@@ -40,6 +40,7 @@ procese/vanzari
 | AC008 | [Recepție produse cu terminalul mobil (scanare)](procese/ac008.md) | [Recepție produse cu terminal mobil (scanare)](achizitii/receptie-produse-cu-terminal-mobil-scanare.md) |
 | AC010 | [Cerere de ofertă comparativă (oferte alternative)](procese/ac010.md) | [Cerere de ofertă comparativă (oferte alternative)](achizitii/cerere-de-oferta-comparativa-oferte-alternative.md) |
 | AC015 | Import prețuri de furnizor pe produse | [Import prețuri de furnizor pe produse](achizitii/import-preturi-de-furnizor-pe-produse.md) |
+| AC016 | Comenzi de achiziție în EUR, facturate în lei | [Comandă în EUR, factură în lei](achizitii/comanda-in-eur-factura-in-lei.md) |
 
 ## CRM
 
@@ -65,6 +66,7 @@ procese/vanzari
 | CB003 | [Gestionare facturi furnizori prin Mesaje SPV](procese/cb003.md) | [Facturi din SPV și comanda de achiziție](contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md)<br>[Gestionare facturi furnizori prin Mesaje SPV](contabilitate/gestionare-facturi-furnizori-prin-mesaje-spv.md)<br>[Importul facturii pe comanda de achiziție](contabilitate/importul-facturii-pe-comanda-de-achizitie.md) |
 | CB004 | [Reconcilieri extrase standard Odoo](procese/cb004.md) | [Reconcilieri extrase standard Odoo](contabilitate/reconcilieri-extrase-standard-odoo.md) |
 | CB006 | [Export date contabilitate - SAGA](procese/cb006.md) | [Export date contabile către SAGA](contabilitate/export-date-contabile-catre-saga.md)<br>[Interfața SAGA: coduri și import de date](contabilitate/interfata-saga-coduri-si-import-de-date.md) |
+| CB007 | Registru de casă | [Registrul de casă](casierie/01-registrul-de-casa.md) |
 | CB008 | [Înregistrare avans client pe pro-forma](procese/cb008.md) | [Înregistrare avans client pe pro-formă](contabilitate/inregistrare-avans-client-pe-pro-forma.md) |
 | CB009 | [Urmărire plăți facturi scadente](procese/cb009.md) | [Urmărire plăți facturi scadente](contabilitate/urmarire-plati-facturi-scadente.md) |
 | CB011 | Înregistrare plată bon fiscal cu CUI | [Înregistrare plată bon fiscal cu CUI](contabilitate/inregistrare-plata-bon-fiscal-cu-cui.md) |
@@ -208,6 +210,23 @@ procese/vanzari
 | PT006 | Tablou de bord proiect | [Tablou de bord proiect](proiecte/tablou-de-bord-proiect.md) |
 | PT007 | Creare proiect șablon | [Creare proiect șablon](proiecte/creare-proiect-sablon.md) |
 
+## Punct de vânzare
+
+| Cod | Proces | Articole |
+|---|---|---|
+| PS001 | Configurare punct de vânzare | [Configurarea punctului de vânzare și a metodelor de plată](punct-de-vanzare/configurare-pos.md) |
+| PS002 | Configurare metode de plată la punctul de vânzare | [Configurarea punctului de vânzare și a metodelor de plată](punct-de-vanzare/configurare-pos.md) |
+| PS003 | Integrarea casei de marcat fiscale (AMEF) cu punctul de vânzare | [Bon fiscal din punctul de vânzare: configurare](punct-de-vanzare/bon-pos-configurare.md) |
+| PS004 | Pregătirea produselor pentru punctul de vânzare | [Pregătirea produselor pentru casă](punct-de-vanzare/pregatire-produse.md) |
+| PS005 | Deschiderea sesiunii de casă | [Deschiderea casei și mișcările de numerar](punct-de-vanzare/deschidere-casa.md) |
+| PS006 | Vânzare la casă cu bon fiscal | [Bon fiscal din punctul de vânzare](punct-de-vanzare/bon-pos.md) |
+| PS007 | Vânzare la casă cu factură pentru client cu CUI | [Vânzarea cu factură la casă](punct-de-vanzare/factura-la-casa.md) |
+| PS008 | Retur și anulare de bon la casă | [Retururi în magazin](punct-de-vanzare/retururi-pos.md) |
+| PS009 | Încasări și plăți de numerar din punctul de vânzare | [Deschiderea casei și mișcările de numerar](punct-de-vanzare/deschidere-casa.md) |
+| PS010 | Închiderea sesiunii de casă și raportul Z | [Închiderea casei și raportul Z](punct-de-vanzare/inchidere-casa.md)<br>[Închiderea casei: raportul Z în Odoo](punct-de-vanzare/inchidere-casa-raport-z.md) |
+| PS011 | Reduceri și promoții la punctul de vânzare | [Prețuri, reduceri și promoții la casă](punct-de-vanzare/preturi-casa.md) |
+| PS012 | Rapoarte și analiza vânzărilor din punctul de vânzare | [Rapoartele punctului de vânzare](punct-de-vanzare/rapoarte-pos.md) |
+
 ## Resurse umane
 
 | Cod | Proces | Articole |
@@ -234,6 +253,7 @@ procese/vanzari
 | ST003 | [Definire reguli de comandare](procese/st003.md) | [Definire reguli de comandare](inventar/definire-reguli-de-comandare.md) |
 | ST004 | [Transferuri interne de stoc](procese/st004.md) | [Transferuri interne de stoc](inventar/transferuri-interne-de-stoc.md) |
 | ST005 | [Inventariere fizică](procese/st005.md) | [Inventariere fizică](inventar/inventariere-fizica.md) |
+| ST006 | Inventariere locație de stoc | [Inventariere pe document](inventar/inventariere-fizica-pe-document.md) |
 | ST007 | [Fișa de Magazie și Balanța Analitică a Stocurilor](procese/st007.md) | [Fișa de magazie și balanța analitică a stocurilor](inventar/fisa-de-magazie-si-balanta-analitica-a-stocurilor.md) |
 | ST011 | Configurare produs cost adițional | [Configurare produs preț adițional](inventar/configurare-produs-pret-aditional.md) |
 | ST012 | [Bon de consum](procese/st012.md) | [Bon de consum](inventar/bon-de-consum.md) |
@@ -246,6 +266,8 @@ procese/vanzari
 |---|---|---|
 | VM001 | Vânzare din magazin cu factură și bon fiscal | [Vânzarea din magazin cu factură și bon fiscal](punct-de-vanzare/vanzarea-din-magazin-cu-factura-si-bon-fiscal.md) |
 | VM002 | Vânzare din magazin către persoane fizice cu bon fiscal (Generic) | [Vânzarea din magazin către persoane fizice cu bon fiscal (Generic)](punct-de-vanzare/vanzarea-din-magazin-catre-persoane-fizice-cu-bon-fiscal-generic.md) |
+| VM003 | Garanție SGR la vânzarea din magazin | [Garanția SGR: vânzare, returnare și decontare](contabilitate/sgr.md) |
+| VM004 | Taxare inversă art. 331 pe bon fiscal | [Taxarea inversă la vânzarea din magazin](contabilitate/taxare-inversa.md) |
 
 ## Vânzări
 

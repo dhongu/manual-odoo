@@ -1,0 +1,254 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Taxarea inversă la vânzarea din magazin"
+msgstr "Reverse charge for store sales"
+
+msgid "Pentru unele bunuri, vânzarea între două firme plătitoare de TVA se facturează fără TVA (art. 331 din Codul fiscal). TVA-ul îl înregistrează cumpărătorul. Odoo alege taxa după statutul clientului."
+msgstr "For some goods, a sale between two VAT-registered companies is invoiced without VAT (art. 331 of the Romanian Fiscal Code). The buyer records the VAT. Odoo selects the tax according to the status of the customer."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Contabilul a stabilit produsele cu taxare inversă și a verificat lista din lege la data vânzării."
+msgstr "The accountant has established which products are subject to reverse charge and has checked the list in the law on the date of the sale."
+
+msgid "Firma dumneavoastră este plătitoare de TVA."
+msgstr "Your company is VAT-registered."
+
+#, python-format
+msgid "Casa de marcat are o poziție de 0% rezervată taxării inverse."
+msgstr "The fiscal cash register has a 0% position reserved for reverse charge."
+
+msgid "Client"
+msgstr "Customer"
+
+msgid "Taxa de pe linie"
+msgstr "Tax on the line"
+
+msgid "Document"
+msgstr "Document"
+
+msgid "Firmă plătitoare de TVA"
+msgstr "VAT-registered company"
+
+msgid "0%, cu taxare inversă"
+msgstr "0%, with reverse charge"
+
+msgid "Factură obligatorie"
+msgstr "Invoice required"
+
+msgid "Firmă neplătitoare de TVA"
+msgstr "Company not registered for VAT"
+
+msgid "Cota obișnuită"
+msgstr "Standard rate"
+
+msgid "Bon, factură la cerere"
+msgstr "Receipt, invoice on request"
+
+msgid "Persoană fizică"
+msgstr "Individual"
+
+msgid "1. Porniți regimul pe poziția fiscală"
+msgstr "1\\. Turn on the regime on the fiscal position"
+
+msgid "Deschideți **Contabilitate → Configurare → Poziții fiscale** și poziția clienților plătitori de TVA."
+msgstr "Open **Accounting → Configuration → Fiscal Positions** and the position of the VAT-registered customers."
+
+msgid "Bifați **Taxare inversă art. 331** ①."
+msgstr "Select **Reverse Charge Art. 331** ①."
+
+msgid "![Poziția fiscală a plătitorilor de TVA cu taxarea inversă bifată](images/ti_01_pozitie.png)"
+msgstr "![The fiscal position of VAT-registered customers with reverse charge selected](images/ti_01_pozitie.png)"
+
+msgid "Poziția fiscală a plătitorilor de TVA cu taxarea inversă bifată"
+msgstr "The fiscal position of VAT-registered customers with reverse charge selected"
+
+msgid "**Atenție:** nu bifați opțiunea pe poziția neplătitorilor. Regimul s-ar aplica invers."
+msgstr "**Warning:** do not select the option on the position of customers not registered for VAT. The regime would apply the wrong way round."
+
+msgid "2. Marcați taxa produselor"
+msgstr "2\\. Mark the tax of the products"
+
+msgid "Produsele cu taxare inversă au o taxă a lor, separată de cota obișnuită."
+msgstr "The products subject to reverse charge have their own tax, separate from the standard rate."
+
+msgid "Deschideți **Contabilitate → Configurare → Taxe** și taxa acestor produse."
+msgstr "Open **Accounting → Configuration → Taxes** and the tax of these products."
+
+msgid "Verificați cota ① și bifați **Taxare inversă art. 331** ②."
+msgstr "Check the rate ① and select **Reverse Charge Art. 331** ②."
+
+msgid "![Taxa 21% Cherestea cu taxarea inversă bifată](images/ti_02_taxa.png)"
+msgstr "![The 21% timber tax with reverse charge selected](images/ti_02_taxa.png)"
+
+msgid "Taxa 21% Cherestea cu taxarea inversă bifată"
+msgstr "The 21% timber tax with reverse charge selected"
+
+msgid "Puneți taxa pe fișa fiecărui produs, la **Taxe pe vânzări**."
+msgstr "Set the tax on the form of each product, in **Sales Taxes**."
+
+msgid "**Atenție:** la telefoane, tablete, laptopuri, console și circuite integrate, taxarea inversă se aplică numai de la 22.500 lei pe factură, fără TVA. Odoo nu verifică pragul."
+msgstr "**Warning:** for phones, tablets, laptops, game consoles and integrated circuits, reverse charge applies only from 22,500 lei per invoice, without VAT. Odoo does not check the threshold."
+
+msgid "**Atenție:** nu bifați opțiunea pe cota obișnuită. Toate produsele vândute firmelor ar ieși fără TVA."
+msgstr "**Warning:** do not select the option on the standard rate. All products sold to companies would be invoiced without VAT."
+
+msgid "3. Verificați taxa de 0%"
+msgstr "3\\. Check the 0% tax"
+
+msgid "Deschideți taxa **0% R331**."
+msgstr "Open the **0% R331** tax."
+
+msgid "Completați **Cod ECR** ① cu poziția rezervată pe casa de marcat."
+msgstr "Fill in **Cod ECR** ① with the position reserved on the fiscal cash register."
+
+msgid "Verificați că **Înlocuiește** ② conține taxa produselor, iar poziția fiscală ③ este cea a plătitorilor."
+msgstr "Check that **Replaces** ② contains the tax of the products, and that the fiscal position ③ is the one of the VAT-registered customers."
+
+msgid "![Taxa 0% R331 cu poziția fiscală, codul pentru casa de marcat și taxa înlocuită](images/ti_02b_taxa_331.png)"
+msgstr "![The 0% R331 tax with the fiscal position, the code for the fiscal cash register and the replaced tax](images/ti_02b_taxa_331.png)"
+
+msgid "Taxa 0% R331 cu poziția fiscală, codul pentru casa de marcat și taxa înlocuită"
+msgstr "The 0% R331 tax with the fiscal position, the code for the fiscal cash register and the replaced tax"
+
+msgid "4. Pregătiți casa"
+msgstr "4\\. Prepare the register"
+
+msgid "Deschideți **Punct de vânzare → Configurare → Setări**, secțiunea **Contabilitate**."
+msgstr "Open **Point of Sale → Configuration → Settings**, section **Accounting**."
+
+msgid "Bifați **Taxe flexibile** ①."
+msgstr "Select **Flexible Taxes** ①."
+
+msgid "La **Permis** ②, adăugați poziția plătitorilor de TVA. Lăsați gol câmpul **Implicit**."
+msgstr "In **Allowed** ②, add the position of the VAT-registered customers. Leave the **Default** field empty."
+
+msgid "![Setările casei cu Taxe flexibile și poziția plătitorilor permisă](images/ti_03_casa.png)"
+msgstr "![The register settings with Flexible Taxes and the position of VAT-registered customers allowed](images/ti_03_casa.png)"
+
+msgid "Setările casei cu Taxe flexibile și poziția plătitorilor permisă"
+msgstr "The register settings with Flexible Taxes and the position of VAT-registered customers allowed"
+
+msgid "Salvați, apoi închideți și redeschideți casa."
+msgstr "Save, then close the register and open it again."
+
+msgid "5. Vindeți la casă"
+msgstr "5\\. Sell at the register"
+
+msgid "Verificați pe fișa clientului că firma este plătitoare de TVA la data vânzării."
+msgstr "Check on the customer form that the company is VAT-registered on the date of the sale."
+
+msgid "La casă, alegeți clientul ①."
+msgstr "At the register, select the customer ①."
+
+msgid "Adăugați produsul și verificați prețul fără TVA ②."
+msgstr "Add the product and check the price without VAT ②."
+
+msgid "Apăsați **Plată** ③, alegeți metoda de plată și **Validează**."
+msgstr "Click **Pay** ③, select the payment method and **Validate**."
+
+msgid "![Vânzarea de cherestea către o firmă plătitoare, cu totalul fără TVA](images/ti_04_vanzare.png)"
+msgstr "![The sale of timber to a VAT-registered company, with the total without VAT](images/ti_04_vanzare.png)"
+
+msgid "Vânzarea de cherestea către o firmă plătitoare, cu totalul fără TVA"
+msgstr "The sale of timber to a VAT-registered company, with the total without VAT"
+
+msgid "În exemplu, prețul de raft este 70,00 lei cu TVA. Firma plătește 57,85 lei, adică prețul fără TVA."
+msgstr "In the example, the shelf price is 70.00 lei with VAT. The company pays 57.85 lei, which is the price without VAT."
+
+msgid "Opțiunea **Factură** este deja bifată și nu se poate debifa. Odoo arată mesajul „Comanda conține bunuri cu taxare inversă (art. 331)”."
+msgstr "The **Invoice** option is already selected and you cannot clear it. Odoo shows the message \"This order contains goods under article 331 reverse charge\"."
+
+msgid "6. Verificați factura și bonul"
+msgstr "6\\. Check the invoice and the receipt"
+
+msgid "Deschideți factura și verificați cota 0% și mențiunea legală."
+msgstr "Open the invoice and check the 0% rate and the legal mention."
+
+msgid "![Factura cu taxa de 0% și mențiunea privind taxarea inversă](images/ti_05_factura.png)"
+msgstr "![The invoice with the 0% tax and the mention about reverse charge](images/ti_05_factura.png)"
+
+msgid "Factura cu taxa de 0% și mențiunea privind taxarea inversă"
+msgstr "The invoice with the 0% tax and the mention about reverse charge"
+
+msgid "Pe bonul fiscal, verificați că produsele au ieșit pe cota rezervată taxării inverse."
+msgstr "On the fiscal receipt, check that the products were printed with the rate reserved for reverse charge."
+
+msgid "Trimiteți factura în [e-Factura](e-factura-clienti.md)."
+msgstr "Send the invoice to [e-Factura](e-factura-clienti.md)."
+
+msgid "La sfârșitul lunii, verificați rândul 13 din [decontul de TVA](decontul-de-tva-d300-generare-verificare-si-depunere.md)."
+msgstr "At the end of the month, check row 13 of the [VAT return](decontul-de-tva-d300-generare-verificare-si-depunere.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Totalul rămâne cu TVA la o firmă plătitoare"
+msgstr "The total still includes VAT for a VAT-registered company"
+
+msgid "Verificați statutul de TVA și poziția fiscală de pe fișa clientului, apoi reîncărcați datele la casă."
+msgstr "Check the VAT status and the fiscal position on the customer form, then reload the data at the register."
+
+msgid "Factura este fără TVA, dar totalul rămâne 70,00 lei"
+msgstr "The invoice has no VAT, but the total stays at 70.00 lei"
+
+msgid "Prețul nu s-a recalculat. Opriți vânzarea și anunțați consultantul."
+msgstr "The price was not recalculated. Stop the sale and tell your consultant."
+
+msgid "Odoo refuză postarea facturii"
+msgstr "Odoo refuses to post the invoice"
+
+msgid "Clientul nu este plătitor de TVA. Corectați statutul sau folosiți taxa obișnuită."
+msgstr "The customer is not VAT-registered. Correct the status or use the standard tax."
+
+msgid "Comanda a fost făcută fără client"
+msgstr "The order was made without a customer"
+
+msgid "Anunțați contabilul. Vânzarea trebuie facturată și corectată."
+msgstr "Tell the accountant. The sale must be invoiced and corrected."
+
+msgid "Clientul returnează marfa"
+msgstr "The customer returns the goods"
+
+msgid "Faceți returul din comanda inițială. Factura de retur păstrează taxarea inversă."
+msgstr "Make the return from the original order. The return invoice keeps the reverse charge."
+
+msgid "Cumpărați bunuri cu taxare inversă"
+msgstr "You buy goods subject to reverse charge"
+
+msgid "Contabilul marchează și taxa de achiziție. Odoo înregistrează TVA-ul colectat și deductibil pe aceeași factură."
+msgstr "The accountant also marks the purchase tax. Odoo records the output VAT and the deductible VAT on the same invoice."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Vânzarea cu factură la casă](../punct-de-vanzare/factura-la-casa.md)"
+msgstr "[Selling with an invoice at the register](../punct-de-vanzare/factura-la-casa.md)"
+
+msgid "[Garanția SGR: vânzare, returnare și decontare](sgr.md)"
+msgstr "[The SGR deposit: sale, return and settlement](sgr.md)"
+
+msgid "**Proces:** VM004"
+msgstr "**Process:** VM004"
+

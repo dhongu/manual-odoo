@@ -1,0 +1,193 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Vânzarea cu factură la casă"
+msgstr "Selling with an invoice at the register"
+
+msgid "Clientul firmă primește factura direct din punctul de vânzare. Odoo o emite la validarea plății, pe datele de pe fișa clientului."
+msgstr "A business customer receives the invoice directly from the point of sale. Odoo issues it when you validate the payment, with the data from the customer form."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Casa este deschisă."
+msgstr "The register is open."
+
+msgid "Jurnalul pentru facturi este ales în setările punctului de vânzare."
+msgstr "The journal for invoices is selected in the settings of the point of sale."
+
+msgid "Clientul v-a dat codul fiscal al firmei."
+msgstr "The customer has given you the tax identification number of the company."
+
+msgid "1. Adăugați produsele și clientul"
+msgstr "1\\. Add the products and the customer"
+
+msgid "Adăugați produsele pe comandă și apăsați **Client**."
+msgstr "Add the products to the order and click **Customer**."
+
+msgid "Căutați firma după codul fiscal ①."
+msgstr "Search for the company by its tax identification number ①."
+
+msgid "Alegeți firma din listă ②."
+msgstr "Select the company from the list ②."
+
+msgid "![Fereastra de alegere a clientului, cu firma găsită după codul fiscal](images/fac_01_client.png)"
+msgstr "![The customer selection window, with the company found by its tax identification number](images/fac_01_client.png)"
+
+msgid "Fereastra de alegere a clientului, cu firma găsită după codul fiscal"
+msgstr "The customer selection window, with the company found by its tax identification number"
+
+msgid "Dacă firma nu există, apăsați **Creează** și completați codul fiscal, denumirea și adresa completă."
+msgstr "If the company does not exist, click **Create** and fill in the tax identification number, the name and the full address."
+
+msgid "**Atenție:** verificați firma înainte de plată. Factura se emite pe clientul ales și nu se mai schimbă de la casă."
+msgstr "**Warning:** check the company before the payment. The invoice is issued to the selected customer and you cannot change it from the register."
+
+msgid "2. Încasați cu factură"
+msgstr "2\\. Take the payment with an invoice"
+
+msgid "Apăsați **Plată** și verificați clientul ①."
+msgstr "Click **Pay** and check the customer ①."
+
+msgid "Alegeți metoda de plată ②."
+msgstr "Select the payment method ②."
+
+msgid "Verificați că **Factură** este bifată ③. Pentru o firmă, Odoo o bifează singur."
+msgstr "Check that **Invoice** is selected ③. For a company, Odoo selects it automatically."
+
+msgid "Apăsați **Validează** ④."
+msgstr "Click **Validate** ④."
+
+msgid "![Ecranul de plată cu firma aleasă, plata cu cardul și opțiunea Factură bifată](images/fac_02_plata.png)"
+msgstr "![The payment screen with the company selected, the card payment and the Invoice option selected](images/fac_02_plata.png)"
+
+msgid "Ecranul de plată cu firma aleasă, plata cu cardul și opțiunea Factură bifată"
+msgstr "The payment screen with the company selected, the card payment and the Invoice option selected"
+
+msgid "Odoo emite factura și o descarcă în format PDF. Bonul fiscal pleacă la casa de marcat, ca la orice vânzare."
+msgstr "Odoo issues the invoice and downloads it as a PDF. The fiscal receipt goes to the fiscal cash register, as for any sale."
+
+msgid "**Atenție:** de la o firmă încasați în numerar cel mult 5.000 lei pe zi. Nu împărțiți o factură mai mare în mai multe încasări în numerar. Pentru magazinele cash and carry, limita este de 10.000 lei."
+msgstr "**Warning:** you can take at most 5,000 lei per day in cash from a company. Do not split a larger invoice into several cash payments. For cash and carry stores, the limit is 10,000 lei."
+
+msgid "3. Verificați factura"
+msgstr "3\\. Check the invoice"
+
+msgid "Deschideți **Punct de vânzare → Comenzi → Comenzi** și apoi comanda."
+msgstr "Open **Point of Sale → Orders → Orders** and then the order."
+
+msgid "Verificați starea ① și apăsați butonul **Factură** ②."
+msgstr "Check the state ① and click the **Invoice** button ②."
+
+msgid "![Comanda facturată, cu starea Postat și butonul Factură](images/fac_03_comanda.png)"
+msgstr "![The invoiced order, with the Posted state and the Invoice button](images/fac_03_comanda.png)"
+
+msgid "Comanda facturată, cu starea Postat și butonul Factură"
+msgstr "The invoiced order, with the Posted state and the Invoice button"
+
+msgid "Verificați clientul și codul fiscal ①. Starea este **Postat** ②, iar factura apare plătită."
+msgstr "Check the customer and the tax identification number ①. The state is **Posted** ② and the invoice appears as paid."
+
+msgid "Apăsați **Trimite** ③ pentru a trimite factura în e-Factura, în cel mult 5 zile lucrătoare."
+msgstr "Click **Send** ③ to send the invoice to e-Factura, within 5 working days at most."
+
+msgid "![Factura emisă din punctul de vânzare, cu clientul, starea și butonul Trimite](images/fac_04_factura.png)"
+msgstr "![The invoice issued from the point of sale, with the customer, the state and the Send button](images/fac_04_factura.png)"
+
+msgid "Factura emisă din punctul de vânzare, cu clientul, starea și butonul Trimite"
+msgstr "The invoice issued from the point of sale, with the customer, the state and the Send button"
+
+msgid "4. Facturați ulterior o comandă"
+msgstr "4\\. Invoice an order later"
+
+msgid "Folosiți acest pas când clientul cere factura după ce a primit bonul."
+msgstr "Use this step when the customer asks for an invoice after receiving the fiscal receipt."
+
+msgid "Deschideți comanda din **Punct de vânzare → Comenzi → Comenzi**."
+msgstr "Open the order from **Point of Sale → Orders → Orders**."
+
+msgid "Completați **Client**, dacă lipsește."
+msgstr "Fill in **Customer**, if it is missing."
+
+msgid "Apăsați **Factură** ①."
+msgstr "Click **Invoice** ①."
+
+msgid "![Comanda fără factură, cu butonul Factură](images/fac_05_ulterior.png)"
+msgstr "![The order without an invoice, with the Invoice button](images/fac_05_ulterior.png)"
+
+msgid "Comanda fără factură, cu butonul Factură"
+msgstr "The order without an invoice, with the Invoice button"
+
+msgid "Verificați că factura arată numărul bonului și data vânzării. Dacă lipsesc, adăugați-le ca mențiune."
+msgstr "Check that the invoice shows the number of the fiscal receipt and the date of the sale. If they are missing, add them as a mention."
+
+msgid "Păstrați bonul inițial lângă factură și nu emiteți un bon nou."
+msgstr "Keep the original fiscal receipt with the invoice and do not issue a new receipt."
+
+msgid "Cât timp casa este deschisă, factura primește data comenzii. După închidere, primește data de azi."
+msgstr "While the register is open, the invoice gets the date of the order. After the closing, it gets today's date."
+
+msgid "**Atenție:** emiteți factura cel târziu în ziua 15 a lunii următoare vânzării. După acest termen, anunțați contabilul."
+msgstr "**Warning:** issue the invoice no later than the 15th day of the month after the sale. After this deadline, tell the accountant."
+
+msgid "La casă, aceeași operațiune se face din **Comenzi**: alegeți filtrul **Plătit**, comanda și apăsați **Factură**."
+msgstr "At the register, do the same operation from **Orders**: select the **Paid** filter, then the order, and click **Invoice**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Firma a fost aleasă greșit"
+msgstr "The wrong company was selected"
+
+msgid "Anunțați contabilul. Factura se corectează cu o notă de credit, apoi se emite din nou."
+msgstr "Tell the accountant. The invoice is corrected with a credit note, then issued again."
+
+msgid "Clientul cere doar codul fiscal pe bon"
+msgstr "The customer asks only for the tax identification number on the receipt"
+
+msgid "Vedeți setarea **Tipărește codul fiscal al clientului pe bon** din [configurare](bon-pos-configurare.md). Alegeți clientul înainte de plată. Peste 100 de euro cu TVA, emiteți factură."
+msgstr "See the **Print customer VAT on receipt** setting in the [configuration](bon-pos-configurare.md). Select the customer before the payment. Above 100 euros with VAT, issue an invoice."
+
+msgid "Produsele au taxare inversă"
+msgstr "The products are subject to reverse charge"
+
+msgid "Factura este obligatorie (vedeți [Taxarea inversă la vânzarea din magazin](../contabilitate/taxare-inversa.md))."
+msgstr "The invoice is required (see [Reverse charge for store sales](../contabilitate/taxare-inversa.md))."
+
+msgid "Vindeți din comandă de vânzare, nu din punctul de vânzare"
+msgstr "You sell from a sales order, not from the point of sale"
+
+msgid "Vedeți [Vânzarea din magazin cu factură și bon fiscal](vanzarea-din-magazin-cu-factura-si-bon-fiscal.md)."
+msgstr "See [Store sale with invoice and fiscal receipt](vanzarea-din-magazin-cu-factura-si-bon-fiscal.md)."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Bon fiscal din punctul de vânzare](bon-pos.md)"
+msgstr "[Point of sale fiscal receipt](bon-pos.md)"
+
+msgid "[Retururi în magazin](retururi-pos.md)"
+msgstr "[Returns in the store](retururi-pos.md)"
+
+msgid "**Proces:** PS007"
+msgstr "**Process:** PS007"
+
