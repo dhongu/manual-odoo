@@ -1,44 +1,47 @@
 # Prețuri, reduceri și promoții la casă
 
-La casă, prețul vine de pe fișa produsului, dintr-o listă de prețuri sau dintr-o promoție. Casierul poate da și o reducere pe linie, dacă îi permiteți.
+La casă, prețul vine de pe fișa produsului, dintr-o listă de prețuri sau dintr-o promoție aplicată automat. Casierul poate da și o reducere pe linie, dar numai dacă îi permiteți în setări.
 
 ## Înainte de a începe
 
 - Produsele sunt pregătite pentru casă (vedeți [Pregătirea produselor pentru casă](pregatire-produse.md)).
-- Ați stabilit cine poate da reduceri și cât de mari.
+- Ați stabilit cine poate da reduceri și cât de mari, deoarece setările se fac pe baza acestei decizii.
 
 ## 1. Stabiliți ce se permite la casă
 
-- Deschideți **Punct de vânzare → Configurare → Setări** și alegeți punctul de vânzare.
-- În secțiunea **Prețuri**, bifați **Liste de prețuri flexibile** ①.
-- La **Disponibil** ②, adăugați listele folosite la casă. La **Implicit**, alegeți lista obișnuită.
+- Deschideți **Punct de vânzare → Configurare → Setări** și alegeți punctul de vânzare pe care îl configurați.
+- În secțiunea **Prețuri**, bifați **Liste de prețuri flexibile** ① dacă folosiți mai multe liste la aceeași casă.
+- La **Disponibil** ②, adăugați listele pe care le poate alege casierul, iar la **Implicit**, lista folosită în mod obișnuit.
 - Bifați **Reduceri de linie** ③ dacă permiteți reduceri date de casier.
-- Bifați **Control preț** ④ dacă numai responsabilii pot schimba prețul.
-- Apăsați **Salvează**.
+- Bifați **Control preț** ④ dacă vreți ca numai responsabilii să poată schimba prețul.
+- Apăsați **Salvează** pentru a păstra setările.
 
 ![Secțiunea Prețuri cu listele disponibile, reducerile de linie și controlul prețului](images/pr_01_setari.png)
 
-Cu **Control preț** activ, butonul **Preț** este blocat pentru casierii cu drepturi de bază.
+Când **Control preț** este activ, butonul **Preț** apare blocat pentru casierii cu drepturi de bază.
 
 **Atenție:** Odoo nu limitează procentul reducerii de linie. Dacă aveți o limită, comunicați-o casierilor și verificați zilnic reducerile. Casierii trecuți la **Drepturi minime** nu pot da reduceri.
 
 ## 2. Creați o listă de prețuri
 
+O listă de prețuri păstrează condițiile unui grup de clienți, de exemplu reducerea pentru clienții fideli.
+
 - Deschideți **Punct de vânzare → Produse → Liste de prețuri** și apăsați **Nou(ă)**.
-- Completați denumirea ①.
+- Completați denumirea ① așa cum vreți să o vadă casierul.
 - Adăugați o regulă ②, de exemplu 10% reducere la toate produsele.
 
 ![Lista de prețuri Clienți fideli cu o reducere de 10% la toate produsele](images/pr_05_lista.png)
 
-Regulile sunt explicate în [Configurare liste de preț](../vanzari/configurare-liste-de-pret.md).
+Tipurile de reguli sunt explicate în [Configurare liste de preț](../vanzari/configurare-liste-de-pret.md).
 
 ## 3. Creați o promoție
 
+O promoție se aplică singură atunci când comanda îndeplinește condiția, deci casierul nu trebuie să o țină minte.
+
 - Deschideți **Punct de vânzare → Produse → Reducere și loialitate** și apăsați **Nou(ă)**.
 - Completați denumirea ① și alegeți tipul programului ②.
-- Verificați că este bifat **Punct de vânzare** ③.
-- Adăugați condiția ④, de exemplu o valoare minimă de 100 de lei.
-- Adăugați recompensa ⑤, de exemplu 5% reducere la comandă.
+- Verificați că este bifat **Punct de vânzare** ③, altfel promoția nu ajunge la casă.
+- Adăugați condiția ④, de exemplu o valoare minimă de 100 de lei, și recompensa ⑤, de exemplu 5% reducere la comandă.
 
 ![Programul Reducere 5% peste 100 lei cu condiția și recompensa](images/pr_06_program.png)
 
@@ -46,27 +49,29 @@ Completați **Dată început** și **Dată sfârșit**, ca promoția să se opre
 
 ## 4. Schimbați lista de prețuri pe o comandă
 
-- La casă, apăsați **⋮**, apoi butonul cu numele listei curente.
-- Alegeți lista ①.
+- La casă, apăsați **⋮**, apoi butonul care poartă numele listei curente.
+- Alegeți lista potrivită clientului ①, iar Odoo recalculează prețurile de pe comandă.
 
 ![Fereastra Selectați lista de prețuri, cu lista Clienți fideli](images/pr_02_lista.png)
 
-Odoo recalculează prețurile de pe comandă. Dacă lista este trecută pe fișa clientului, ea se aplică la alegerea clientului.
+Dacă lista este trecută pe fișa clientului, nu mai trebuie să o alegeți: ea se aplică odată cu alegerea clientului.
 
 ## 5. Dați o reducere pe linie
 
-- Selectați produsul de pe comandă.
-- Apăsați **%** ① și introduceți procentul.
-- Verificați reducerea pe linie ② și totalul.
+- Selectați produsul de pe comandă la care dați reducerea.
+- Apăsați **%** ① și introduceți procentul de la tastatura de pe ecran.
+- Verificați reducerea afișată pe linie ② și totalul, înainte de a trece la plată.
 
 ![Comanda cu o reducere de 5% pe linia agendei](images/pr_03_reducere.png)
 
-Pentru o reducere la toată comanda, administratorul bifează **Reduceri globale** în setări.
+Pentru o reducere la toată comanda, administratorul bifează **Reduceri globale** în setările punctului de vânzare.
 
 ## 6. Verificați promoția
 
-- Adăugați produse până la valoarea cerută de promoție.
-- Verificați linia de reducere ①.
+Probați promoția la casă înainte de a o anunța clienților.
+
+- Adăugați produse până când comanda ajunge la valoarea cerută de promoție.
+- Verificați că Odoo a adăugat singur linia de reducere ①.
 
 ![Comanda peste 100 de lei, cu linia de reducere de 5% adăugată automat](images/pr_04_promotie.png)
 
@@ -76,9 +81,9 @@ Dacă promoția cere un cod, apăsați **⋮**, apoi **Introduceți codul**.
 
 | Situație | Ce faceți |
 |---|---|
-| Promoția nu apare la casă | Verificați **Punct de vânzare**, perioada și condiția, apoi apăsați **☰** și **Reîncarcă datele**. |
+| Promoția nu apare la casă | Verificați în program bifa **Punct de vânzare**, perioada și condiția, apoi apăsați **☰** și **Reîncarcă datele** la casă. |
 | Comanda are și garanție SGR | Garanția nu se reduce. Verificați totalul și nu dați reducere pe linia garanției (vedeți [Garanția SGR](../contabilitate/sgr.md)). |
-| Clientul returnează un produs cu reducere | Faceți returul din comanda inițială. Odoo restituie prețul plătit. |
+| Clientul returnează un produs cu reducere | Faceți returul din comanda inițială, pentru ca Odoo să restituie prețul plătit, nu cel de pe fișă. |
 | Reducerea trebuie anulată | Selectați linia, apăsați **%** și introduceți 0. |
 
 ## Articole conexe

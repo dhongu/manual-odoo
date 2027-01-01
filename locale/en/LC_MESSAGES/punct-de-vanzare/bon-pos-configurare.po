@@ -17,32 +17,32 @@ msgstr ""
 msgid "Bon fiscal din punctul de vânzare: configurare"
 msgstr "Point of sale fiscal receipt: configuration"
 
-msgid "Casa de marcat se leagă de punctul de vânzare o singură dată. Configurarea este treaba administratorului, împreună cu service-ul casei."
-msgstr "You link the fiscal cash register to the point of sale only once. The administrator does the configuration, together with the service company of the cash register."
+msgid "Pentru ca vânzările din Odoo să iasă pe bon fiscal, casa de marcat se leagă o singură dată de punctul de vânzare. Configurarea o face administratorul, împreună cu service-ul casei de marcat."
+msgstr "So that sales from Odoo are printed on a fiscal receipt, the fiscal cash register is linked to the point of sale only once. The administrator does the configuration, together with the service company of the fiscal cash register."
 
 msgid "Înainte de a începe"
 msgstr "Before you start"
 
-msgid "Aflați modelul casei de marcat și programul cu care primește bonurile."
-msgstr "Find out the model of the fiscal cash register and the program that it uses to receive receipts."
+msgid "Aflați modelul casei de marcat și programul prin care primește bonurile de la calculator."
+msgstr "Find out the model of the fiscal cash register and the program through which it receives the receipts from the computer."
 
-msgid "Cereți service-ului tipurile de plată și cotele de TVA programate pe aparat."
-msgstr "Ask the service company for the payment types and the VAT rates programmed on the device."
+msgid "Cereți service-ului codurile tipurilor de plată și pozițiile cotelor de TVA programate pe aparat."
+msgstr "Ask the service company for the codes of the payment types and the positions of the VAT rates programmed on the device."
 
-msgid "Aflați seria fiscală și numărul unic de identificare (NUI) al aparatului."
-msgstr "Find out the fiscal serial number and the unique identification number (NUI) of the device."
+msgid "Aflați seria fiscală și numărul unic de identificare (NUI) al aparatului, deoarece ele apar în evidența fiscală din Odoo."
+msgstr "Find out the fiscal serial number and the unique identification number (NUI) of the device, because they appear in the fiscal records in Odoo."
 
 msgid "1. Configurați casa de marcat"
 msgstr "1\\. Configure the fiscal cash register"
 
-msgid "Deschideți **Punct de vânzare → Configurare → Setări** și alegeți punctul de vânzare."
-msgstr "Open **Point of Sale → Configuration → Settings** and select the point of sale."
+msgid "Deschideți **Punct de vânzare → Configurare → Setări** și alegeți punctul de vânzare pe care îl configurați."
+msgstr "Open **Point of Sale → Configuration → Settings** and select the point of sale that you are configuring."
 
-msgid "În secțiunea **Casa de marcat**, alegeți **Driver** ① și **Transport ECR** ②."
-msgstr "In the **ECR** section, select the **Driver** ① and the **ECR transport** ②."
+msgid "În secțiunea **Casa de marcat**, alegeți la **Driver** ① programul casei, iar la **Transport ECR** ② modul în care bonul ajunge la ea."
+msgstr "In the **ECR** section, select the program of the fiscal cash register as the **Driver** ①, and select the way in which the receipt reaches it as the **ECR transport** ②."
 
-msgid "Completați **Prefix fișier** ③ și **Extensie fișier** ④, după programul casei."
-msgstr "Fill in the **File prefix** ③ and the **File extension** ④, as the program of the cash register requires."
+msgid "Completați **Prefix fișier** ③ și **Extensie fișier** ④ așa cum le cere programul casei, altfel el nu recunoaște fișierele."
+msgstr "Fill in the **File prefix** ③ and the **File extension** ④ as the program of the fiscal cash register requires them, otherwise it does not recognize the files."
 
 msgid "![Secțiunea Casa de marcat din setări, cu driverul, transportul și numele fișierului](images/bon_00_casa_de_marcat.png)"
 msgstr "![The ECR section of the settings, with the driver, the transport and the file name](images/bon_00_casa_de_marcat.png)"
@@ -50,35 +50,41 @@ msgstr "![The ECR section of the settings, with the driver, the transport and th
 msgid "Secțiunea Casa de marcat din setări, cu driverul, transportul și numele fișierului"
 msgstr "The ECR section of the settings, with the driver, the transport and the file name"
 
-msgid "La transportul **Fișier (descărcare .prn/.inp)**, browserul descarcă fișierul bonului, iar programul casei îl preia. Casa nu trimite răspuns în Odoo. Pentru alt transport, întrebați consultantul."
-msgstr "With the **File (.prn/.inp download)** transport, the browser downloads the receipt file and the program of the cash register picks it up. The cash register does not send a response to Odoo. For a different transport, ask your consultant."
+msgid "La transportul **Fișier (descărcare .prn/.inp)**, browserul descarcă fișierul bonului, iar programul casei îl preia și îl tipărește. Casa nu trimite răspuns în Odoo, deci casierul verifică singur că bonul a ieșit. Dacă aveți nevoie de alt transport, întrebați consultantul."
+msgstr "With the **File (.prn/.inp download)** transport, the browser downloads the receipt file, and the program of the fiscal cash register picks it up and prints it. The fiscal cash register does not send a response to Odoo, so the cashier checks for themselves that the receipt has come out. If you need a different transport, ask your consultant."
 
 msgid "2. Alegeți ce se trimite și ce se tipărește"
 msgstr "2\\. Select what is sent and what is printed"
 
-msgid "Bifați **Intrare/Ieșire numerar la ECR** ⑤ pentru a trimite la casă numerarul de deschidere și mișcările de numerar."
-msgstr "Select **Cash In/Out to ECR** ⑤ to send the opening cash and the cash movements to the cash register."
+msgid "Opțiunile din aceeași secțiune adaptează bonul la modul de lucru al magazinului. Porniți numai opțiunile de care aveți nevoie:"
+msgstr "The options in the same section adapt the receipt to the way the store works. Turn on only the options that you need:"
 
-msgid "Bifați **Forțează total = Preț \\* Cantitate** ⑥ dacă totalul din Odoo diferă de cel de pe casă cu câțiva bani."
-msgstr "Select **Force total = Price \\* Quantity** ⑥ if the total in Odoo differs from the total on the cash register by a few bani."
+msgid "**Intrare/Ieșire numerar la ECR** ⑤ trimite la casa de marcat numerarul de deschidere și sumele puse sau scoase din sertar."
+msgstr "**Cash In/Out to ECR** ⑤ sends the opening cash and the amounts put into or taken out of the cash drawer to the fiscal cash register."
 
-msgid "Bifați **Tipărește numărul comenzii ca cod de bare** ⑦ pentru a regăsi comanda prin scanare."
-msgstr "Select **Print order number as barcode** ⑦ to find the order again by scanning."
+msgid "**Forțează total = Preț \\* Cantitate** ⑥ corectează diferențele de câțiva bani dintre totalul din Odoo și cel de pe bon."
+msgstr "**Force total = Price \\* Quantity** ⑥ corrects differences of a few bani between the total in Odoo and the total on the receipt."
 
-msgid "Bifați **Tipărește codul intern al produsului** ⑧ dacă depozitul eliberează marfa după cod."
-msgstr "Select **Print product internal reference** ⑧ if the warehouse releases the goods by code."
+msgid "**Tipărește numărul comenzii ca cod de bare** ⑦ vă ajută să regăsiți comanda prin scanarea bonului."
+msgstr "**Print order number as barcode** ⑦ helps you find the order again by scanning the receipt."
+
+msgid "**Tipărește codul intern al produsului** ⑧ este utilă când depozitul eliberează marfa după codul de pe bon."
+msgstr "**Print product internal reference** ⑧ is useful when the warehouse releases the goods according to the code on the receipt."
 
 msgid "3. Porniți evidența fiscală"
 msgstr "3\\. Turn on the fiscal record keeping"
 
+msgid "Evidența fiscală păstrează pe fiecare comandă starea și numărul bonului. Cu ea pornită, casa nu se închide cât timp o comandă are o eroare de fiscalizare nerezolvată."
+msgstr "The fiscal records keep the status and the number of the receipt on each order. When they are turned on, the register does not close as long as an order has an unresolved fiscalization error."
+
 msgid "În secțiunea **Conformitate fiscală RO (AMEF)**, bifați **Fiscalizare AMEF obligatorie** ①."
 msgstr "In the **RO Fiscal Compliance (AMEF)** section, select **Mandatory AMEF Fiscalization** ①."
 
-msgid "Completați **Serie aparat fiscal (AMEF)** ② și **NUI aparat fiscal (AMEF)** ③."
-msgstr "Fill in **Fiscal Device Serial (AMEF)** ② and **Fiscal Device NUI (AMEF)** ③."
+msgid "Completați **Serie aparat fiscal (AMEF)** ② și **NUI aparat fiscal (AMEF)** ③ cu datele aparatului legat la această casă."
+msgstr "Fill in **Fiscal Device Serial (AMEF)** ② and **Fiscal Device NUI (AMEF)** ③ with the data of the device linked to this register."
 
-msgid "Apăsați **Salvează**."
-msgstr "Click **Save**."
+msgid "Apăsați **Salvează** pentru a păstra setările."
+msgstr "Click **Save** to keep the settings."
 
 msgid "![Secțiunea Conformitate fiscală RO cu bifa de obligativitate, seria și NUI-ul aparatului](images/z_00_setari_amef.png)"
 msgstr "![The RO Fiscal Compliance section with the mandatory option, the serial number and the NUI of the device](images/z_00_setari_amef.png)"
@@ -86,50 +92,50 @@ msgstr "![The RO Fiscal Compliance section with the mandatory option, the serial
 msgid "Secțiunea Conformitate fiscală RO cu bifa de obligativitate, seria și NUI-ul aparatului"
 msgstr "The RO Fiscal Compliance section with the mandatory option, the serial number and the NUI of the device"
 
-msgid "Cu această bifă, casa nu se închide dacă o comandă are o eroare de fiscalizare nerezolvată."
-msgstr "With this option, the register does not close if an order has an unresolved fiscalization error."
-
 msgid "4. Legați cotele de TVA de casa de marcat"
 msgstr "4\\. Link the VAT rates to the fiscal cash register"
 
-msgid "Deschideți **Contabilitate → Configurare → Taxe** și fiecare taxă de vânzare folosită la casă."
-msgstr "Open **Accounting → Configuration → Taxes**, then each sales tax used at the register."
+msgid "Casa de marcat recunoaște cotele de TVA după poziția pe care sunt programate. Aceeași poziție trebuie trecută pe taxa din Odoo."
+msgstr "The fiscal cash register recognizes the VAT rates by the position at which they are programmed. The same position must be entered on the tax in Odoo."
 
-msgid "Completați **Cod ECR** cu poziția cotei programate pe aparat, nu cu litera de pe bon."
-msgstr "Fill in **Cod ECR** with the position of the rate programmed on the device, not with the letter on the receipt."
+msgid "Deschideți **Contabilitate → Configurare → Taxe** și alegeți pe rând fiecare taxă de vânzare folosită la casă."
+msgstr "Open **Accounting → Configuration → Taxes** and select, one at a time, each sales tax used at the register."
 
-msgid "Folosiți o poziție separată pentru garanția SGR și alta pentru taxarea inversă."
-msgstr "Use a separate position for the SGR deposit and another one for the reverse charge."
+msgid "Completați **Cod ECR** cu poziția cotei programate pe aparat, nu cu litera tipărită pe bon."
+msgstr "Fill in **Cod ECR** with the position of the rate programmed on the device, not with the letter printed on the receipt."
 
-msgid "**Atenție:** aceeași poziție poate avea altă literă pe alt model de casă. Verificați raportul de programare al fiecărui aparat."
-msgstr "**Warning:** the same position can have a different letter on another cash register model. Check the programming report of each device."
+msgid "Folosiți o poziție separată pentru garanția SGR și alta pentru taxarea inversă, ca sumele să nu se amestece pe raportul Z."
+msgstr "Use a separate position for the SGR deposit and another one for the reverse charge, so that the amounts do not mix on the Z report."
+
+msgid "**Atenție:** aceeași poziție poate avea altă literă pe alt model de casă de marcat. Dacă aveți mai multe aparate, verificați raportul de programare al fiecăruia."
+msgstr "**Warning:** the same position can have a different letter on another model of fiscal cash register. If you have several devices, check the programming report of each one."
 
 msgid "5. Completați codul pe metodele de plată"
 msgstr "5\\. Fill in the code on the payment methods"
 
-msgid "Deschideți **Punct de vânzare → Configurare → Metode de plată** și fiecare metodă."
-msgstr "Open **Point of Sale → Configuration → Payment Methods**, then each method."
+msgid "Deschideți **Punct de vânzare → Configurare → Metode de plată** și alegeți pe rând fiecare metodă folosită la casă."
+msgstr "Open **Point of Sale → Configuration → Payment Methods** and select, one at a time, each method used at the register."
 
-msgid "Completați **Cod ECR** și verificați **Tip de plată AMEF**."
-msgstr "Fill in **Cod ECR** and check the **AMEF Payment Type**."
+msgid "Completați **Cod ECR** cu codul primit de la service și verificați că **Tip de plată AMEF** corespunde metodei."
+msgstr "Fill in **Cod ECR** with the code received from the service company and check that the **AMEF Payment Type** corresponds to the method."
 
-msgid "Un cod greșit strică defalcarea pe plăți din raportul Z. Pașii sunt în [Configurarea punctului de vânzare și a metodelor de plată](configurare-pos.md)."
-msgstr "A wrong code corrupts the breakdown by payment type in the Z report. The steps are in [Configuring the point of sale and the payment methods](configurare-pos.md)."
+msgid "Un cod greșit trece banii la alt tip de plată și strică defalcarea din raportul Z. Crearea metodelor este descrisă în [Configurarea punctului de vânzare și a metodelor de plată](configurare-pos.md)."
+msgstr "A wrong code sends the money to another payment type and corrupts the breakdown in the Z report. How to create the methods is described in [Configuring the point of sale and the payment methods](configurare-pos.md)."
 
 msgid "6. Verificați cu un bon"
 msgstr "6\\. Check with a receipt"
 
-msgid "Închideți și redeschideți casa, ca setările noi să ajungă la ea."
-msgstr "Close the register and open it again, so that it receives the new settings."
+msgid "Închideți și redeschideți casa, deoarece setările noi ajung la ea numai la deschidere."
+msgstr "Close the register and open it again, because it receives the new settings only when it is opened."
 
-msgid "Faceți prima vânzare reală împreună cu service-ul."
-msgstr "Make the first real sale together with the service company."
+msgid "Faceți prima vânzare reală împreună cu service-ul, ca să puteți corecta imediat programarea aparatului."
+msgstr "Make the first real sale together with the service company, so that you can correct the programming of the device immediately."
 
-msgid "Verificați pe bon denumirea, cota de TVA, totalul și tipul plății."
-msgstr "On the receipt, check the name, the VAT rate, the total and the payment type."
+msgid "Verificați pe bonul tipărit denumirea produsului, cota de TVA, totalul și tipul plății."
+msgstr "On the printed receipt, check the product name, the VAT rate, the total and the payment type."
 
-msgid "La sfârșitul zilei, comparați raportul Z cu vânzările din Odoo."
-msgstr "At the end of the day, compare the Z report with the sales in Odoo."
+msgid "La sfârșitul zilei, comparați raportul Z cu vânzările din Odoo, pe cote de TVA și pe tipuri de plată."
+msgstr "At the end of the day, compare the Z report with the sales in Odoo, by VAT rate and by payment type."
 
 msgid "Cazuri speciale"
 msgstr "Special cases"
@@ -143,26 +149,26 @@ msgstr "What to do"
 msgid "Bonul iese pe altă cotă de TVA"
 msgstr "The receipt is printed with a different VAT rate"
 
-msgid "Verificați **Cod ECR** pe taxă și programarea casei."
-msgstr "Check **Cod ECR** on the tax and the programming of the cash register."
+msgid "Comparați **Cod ECR** de pe taxă cu raportul de programare al casei de marcat și corectați codul."
+msgstr "Compare the **Cod ECR** on the tax with the programming report of the fiscal cash register and correct the code."
 
 msgid "Denumirile lungi nu încap pe bon"
 msgstr "Long names do not fit on the receipt"
 
-msgid "Bifați **Trunchiere nume lung produse** și stabiliți lungimea."
-msgstr "Select **Trim long product name** and set the length."
+msgid "Bifați **Trunchiere nume lung produse** și stabiliți lungimea acceptată de aparat."
+msgstr "Select **Trim long product name** and set the length accepted by the device."
 
 msgid "Codul fiscal al clientului trebuie să apară pe bon"
 msgstr "The tax identification number of the customer must appear on the receipt"
 
-msgid "Bifați **Tipărește codul fiscal al clientului pe bon**. Opțiunea lucrează pentru bonurile fără factură."
-msgstr "Select **Print customer VAT on receipt**. The option works for receipts without an invoice."
+msgid "Bifați **Tipărește codul fiscal al clientului pe bon**. Opțiunea se aplică numai bonurilor fără factură."
+msgstr "Select **Print customer VAT on receipt**. The option applies only to receipts without an invoice."
 
 msgid "Magazinul are două case de marcat"
 msgstr "The store has two fiscal cash registers"
 
-msgid "Configurați separat fiecare punct de vânzare, cu seria și NUI-ul aparatului lui."
-msgstr "Configure each point of sale separately, with the serial number and the NUI of its device."
+msgid "Configurați separat fiecare punct de vânzare, cu seria și NUI-ul aparatului legat la el."
+msgstr "Configure each point of sale separately, with the serial number and the NUI of the device linked to it."
 
 msgid "Articole conexe"
 msgstr "Related articles"

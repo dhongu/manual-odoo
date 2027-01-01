@@ -17,8 +17,8 @@ msgstr ""
 msgid "Garanția SGR: vânzare, returnare și decontare"
 msgstr "The SGR deposit: sale, return and settlement"
 
-msgid "Garanția de 0,50 lei pentru un ambalaj se adaugă automat la vânzare și la achiziție. Ea nu este venit și nu are TVA. Articolul este pentru magazinele care vând băuturi în ambalaje cu garanție."
-msgstr "The deposit of 0.50 lei for a package is added automatically on sales and on purchases. It is not revenue and it has no VAT. This article is for stores that sell drinks in packages with a deposit."
+msgid "Magazinele care vând băuturi în ambalaje cu garanție încasează câte 0,50 lei pentru fiecare ambalaj și îi restituie la returnare. Odoo adaugă garanția automat la vânzare și la achiziție, separat de prețul mărfii, deoarece ea nu este venit și nu are TVA."
+msgstr "Stores that sell drinks in packaging with a deposit collect 0.50 lei for each package and refund it when the package is returned. Odoo adds the deposit automatically on sales and on purchases, separately from the price of the goods, because the deposit is not revenue and has no VAT."
 
 msgid "Înainte de a începe"
 msgstr "Before you start"
@@ -26,11 +26,11 @@ msgstr "Before you start"
 msgid "Firma este înscrisă la administratorul sistemului de garanție (RetuRO)."
 msgstr "The company is registered with the administrator of the deposit return system (RetuRO)."
 
-msgid "Produsele sunt ținute la bucată, nu la bax."
-msgstr "The products are kept by the piece, not by the multipack."
+msgid "Produsele sunt ținute în Odoo la bucată, nu la bax, ca numărul de ambalaje să iasă corect."
+msgstr "The products are kept in Odoo by the piece, not by the multipack, so that the number of packages comes out correctly."
 
-msgid "Contabilul a confirmat conturile garanției."
-msgstr "The accountant has confirmed the accounts of the deposit."
+msgid "Contabilul a confirmat conturile folosite pentru garanții."
+msgstr "The accountant has confirmed the accounts used for the deposits."
 
 msgid "1. Verificați setările"
 msgstr "1\\. Check the settings"
@@ -38,14 +38,14 @@ msgstr "1\\. Check the settings"
 msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea **Sistem Garanție-Returnare (SGR)**."
 msgstr "Open **Accounting → Configuration → Settings**, section **Deposit Return Scheme (SGR)**."
 
-msgid "Verificați **Articol SGR** ①, cu prețul de 0,50 lei."
-msgstr "Check **SGR Product** ①, with the price of 0.50 lei."
+msgid "Verificați **Articol SGR** ①, adică produsul cu prețul de 0,50 lei pe care Odoo îl adaugă pe documente."
+msgstr "Check the **SGR Product** ①, that is, the product with the price of 0.50 lei that Odoo adds on documents."
 
 msgid "Verificați conturile pentru garanțiile încasate ②, plătite ③ și de recuperat ④."
 msgstr "Check the accounts for the deposits collected ②, paid ③ and to be recovered ④."
 
-msgid "Alegeți partenerul RetuRO ⑤ și verificați taxa SGR ⑥."
-msgstr "Select the RetuRO partner ⑤ and check the SGR tax ⑥."
+msgid "Alegeți partenerul RetuRO ⑤, cu care se face decontarea, și verificați taxa SGR ⑥."
+msgstr "Select the RetuRO partner ⑤, with which the settlement is made, and check the SGR tax ⑥."
 
 msgid "![Setările SGR cu articolul, conturile, partenerul RetuRO și taxa](images/sgr_01_setari.png)"
 msgstr "![The SGR settings with the product, the accounts, the RetuRO partner and the tax](images/sgr_01_setari.png)"
@@ -56,14 +56,17 @@ msgstr "The SGR settings with the product, the accounts, the RetuRO partner and 
 msgid "2. Marcați produsele cu ambalaj"
 msgstr "2\\. Mark the products that have a package"
 
+msgid "Odoo adaugă garanția numai la produsele pe care le marcați, deci treceți prin toate băuturile cu ambalaj SGR."
+msgstr "Odoo adds the deposit only to the products that you mark, so go through all the drinks with SGR packaging."
+
 msgid "Deschideți produsul, fila **Vânzări**, grupul **Linie suplimentară**."
 msgstr "Open the product, the **Sales** tab, the **Extra Line** group."
 
 msgid "La **Produs suplimentar** ①, alegeți articolul SGR."
 msgstr "In **Extra Product** ①, select the SGR product."
 
-msgid "La **Cantitate suplimentară** ②, completați numărul de ambalaje pe unitate."
-msgstr "In **Extra Qty** ②, fill in the number of packages per unit."
+msgid "La **Cantitate suplimentară** ②, completați numărul de ambalaje pe unitatea vândută."
+msgstr "In **Extra Qty** ②, fill in the number of packages per unit sold."
 
 msgid "![Apa minerală cu articolul SGR la produs suplimentar și cantitatea 1](images/sgr_02_produs.png)"
 msgstr "![The mineral water with the SGR product as the extra product and the quantity 1](images/sgr_02_produs.png)"
@@ -77,11 +80,11 @@ msgstr "The quantity is 1 for one bottle and 6 for a pack of six bottles kept as
 msgid "3. Legați taxa SGR de casa de marcat"
 msgstr "3\\. Link the SGR tax to the fiscal cash register"
 
-msgid "Deschideți **Contabilitate → Configurare → Taxe** și taxa SGR."
-msgstr "Open **Accounting → Configuration → Taxes** and then the SGR tax."
+msgid "Deschideți **Contabilitate → Configurare → Taxe** și alegeți taxa SGR."
+msgstr "Open **Accounting → Configuration → Taxes** and select the SGR tax."
 
-msgid "Verificați că valoarea este 0 ①."
-msgstr "Check that the value is 0 ①."
+msgid "Verificați că valoarea ei este 0 ①, deoarece garanția nu are TVA."
+msgstr "Check that its value is 0 ①, because the deposit has no VAT."
 
 msgid "Completați **Cod ECR** ② cu poziția rezervată garanției pe casa de marcat."
 msgstr "Fill in **Cod ECR** ② with the position reserved for the deposit on the fiscal cash register."
@@ -92,11 +95,11 @@ msgstr "![The SGR tax with the value zero and the code for the fiscal cash regis
 msgid "Taxa SGR cu valoarea zero și codul pentru casa de marcat"
 msgstr "The SGR tax with the value zero and the code for the fiscal cash register"
 
-msgid "**Atenție:** nu folosiți aceeași poziție și pentru alte vânzări fără TVA, de exemplu taxarea inversă. Pe raportul Z, sumele s-ar amesteca."
-msgstr "**Warning:** do not use the same position for other sales without VAT, for example the reverse charge. The amounts would mix on the Z report."
+msgid "**Atenție:** nu folosiți aceeași poziție și pentru alte vânzări fără TVA, de exemplu taxarea inversă, deoarece sumele s-ar amesteca pe raportul Z."
+msgstr "**Warning:** do not use the same position for other sales without VAT, for example the reverse charge, because the amounts would mix on the Z report."
 
-msgid "După schimbare, închideți și redeschideți casa."
-msgstr "After the change, close the register and open it again."
+msgid "După schimbare, închideți și redeschideți casa, ca punctul de vânzare să preia codul nou."
+msgstr "After the change, close the register and open it again, so that the point of sale receives the new code."
 
 msgid "4. Vindeți produsul"
 msgstr "4\\. Sell the product"
@@ -104,8 +107,8 @@ msgstr "4\\. Sell the product"
 msgid "Adăugați produsul ① pe comandă, la casă sau într-o comandă de vânzare."
 msgstr "Add the product ① to the order, at the register or in a sales order."
 
-msgid "Verificați linia de garanție ②."
-msgstr "Check the deposit line ②."
+msgid "Verificați linia de garanție ②, pe care Odoo o adaugă singur sub produs."
+msgstr "Check the deposit line ②, which Odoo adds by itself below the product."
 
 msgid "![Șase sticle de apă la casă, cu linia de garanție de 3 lei](images/sgr_04_vanzare.png)"
 msgstr "![Six bottles of water at the register, with the deposit line of 3 lei](images/sgr_04_vanzare.png)"
@@ -113,8 +116,8 @@ msgstr "![Six bottles of water at the register, with the deposit line of 3 lei](
 msgid "Șase sticle de apă la casă, cu linia de garanție de 3 lei"
 msgstr "Six bottles of water at the register, with the deposit line of 3 lei"
 
-msgid "La șase sticle, garanția este 6 × 0,50 = 3,00 lei. Ea intră în totalul plătit, dar nu în baza de TVA."
-msgstr "For six bottles, the deposit is 6 × 0.50 = 3.00 lei. It is included in the total paid, but not in the VAT base."
+msgid "La șase sticle, garanția este 6 × 0,50 = 3,00 lei. Ea intră în totalul plătit de client, dar nu în baza de TVA."
+msgstr "For six bottles, the deposit is 6 × 0.50 = 3.00 lei. It is included in the total paid by the customer, but not in the VAT base."
 
 msgid "![Comanda cu linia garanției SGR, cu taxa ei separată](images/sgr_05_comanda.png)"
 msgstr "![The order with the SGR deposit line, with its separate tax](images/sgr_05_comanda.png)"
@@ -122,8 +125,8 @@ msgstr "![The order with the SGR deposit line, with its separate tax](images/sgr
 msgid "Comanda cu linia garanției SGR, cu taxa ei separată"
 msgstr "The order with the SGR deposit line, with its separate tax"
 
-msgid "Pe o factură scrisă direct, fără comandă, adăugați singur linia de garanție."
-msgstr "On an invoice written directly, without an order, add the deposit line yourself."
+msgid "Pe o factură scrisă direct, fără comandă, linia de garanție nu apare automat și trebuie să o adăugați dumneavoastră."
+msgstr "On an invoice written directly, without an order, the deposit line does not appear automatically and you must add it yourself."
 
 msgid "**Atenție:** nu aplicați reduceri pe garanție. Dacă aveți promoții la casă, excludeți articolul SGR din ele."
 msgstr "**Warning:** do not apply discounts to the deposit. If you have promotions at the register, exclude the SGR product from them."
@@ -131,23 +134,26 @@ msgstr "**Warning:** do not apply discounts to the deposit. If you have promotio
 msgid "5. Cumpărați produsul"
 msgstr "5\\. Buy the product"
 
-msgid "Faceți comanda de achiziție. Odoo adaugă linia de garanție, calculată la numărul de sticle."
-msgstr "Create the purchase order. Odoo adds the deposit line, calculated from the number of bottles."
+msgid "Și furnizorul vă cere garanția pentru fiecare ambalaj, iar Odoo o urmărește separat de marfă."
+msgstr "The vendor also charges you the deposit for each package, and Odoo tracks it separately from the goods."
+
+msgid "Faceți comanda de achiziție, pe care Odoo adaugă linia de garanție, calculată la numărul de sticle."
+msgstr "Create the purchase order, on which Odoo adds the deposit line, calculated from the number of bottles."
 
 msgid "Recepționați marfa și înregistrați factura furnizorului."
 msgstr "Receive the goods and record the vendor bill."
 
-msgid "Comparați garanția de pe factură cu linia din Odoo."
-msgstr "Compare the deposit on the invoice with the line in Odoo."
+msgid "Comparați garanția de pe factura primită cu linia din Odoo."
+msgstr "Compare the deposit on the invoice received with the line in Odoo."
 
-msgid "Garanția plătită furnizorului nu intră în costul mărfii."
-msgstr "The deposit paid to the vendor is not included in the cost of the goods."
+msgid "Garanția plătită furnizorului nu intră în costul mărfii, deci nu schimbă adaosul produsului."
+msgstr "The deposit paid to the vendor is not included in the cost of the goods, so it does not change the markup of the product."
 
 msgid "6. Înregistrați ambalajele returnate"
 msgstr "6\\. Record the returned packages"
 
-msgid "Folosiți acest pas dacă magazinul primește ambalaje și restituie garanția."
-msgstr "Use this step if the store receives packages and refunds the deposit."
+msgid "Folosiți acest pas dacă magazinul primește ambalaje de la clienți și le restituie garanția."
+msgstr "Use this step if the store receives packages from customers and refunds the deposit to them."
 
 msgid "**Atenție:** nu primiți ambalaje fără marcajul SGR, deformate sau negolite."
 msgstr "**Warning:** do not accept packages that have no SGR mark, are deformed or are not empty."
@@ -155,17 +161,17 @@ msgstr "**Warning:** do not accept packages that have no SGR mark, are deformed 
 msgid "Deschideți **Contabilitate → Contabilitate → Returnare ambalaje SGR**."
 msgstr "Open **Accounting → Accounting → SGR Package Return**."
 
-msgid "Alegeți **Restituire în numerar** sau **Notă de credit către client** ①."
-msgstr "Select **Cash refund** or **Credit note to customer** ①."
+msgid "Alegeți **Restituire în numerar** sau **Notă de credit către client** ①, după modul în care dați banii înapoi."
+msgstr "Select **Cash refund** or **Credit note to customer** ①, depending on how you give the money back."
 
-msgid "Verificați articolul SGR ② și completați numărul de ambalaje ③."
-msgstr "Check the SGR product ② and fill in the number of packages ③."
+msgid "Verificați articolul SGR ② și completați numărul de ambalaje primite ③."
+msgstr "Check the SGR product ② and fill in the number of packages received ③."
 
-msgid "Alegeți jurnalul casei ④ și apăsați **Creează ciorna** ⑤."
-msgstr "Select the cash journal ④ and click **Create Draft** ⑤."
+msgid "Alegeți jurnalul casei din care restituiți banii ④ și apăsați **Creează ciorna** ⑤."
+msgstr "Select the journal of the register from which you refund the money ④ and click **Create Draft** ⑤."
 
-msgid "Verificați nota și apăsați **Postează**."
-msgstr "Check the entry and click **Post**."
+msgid "Verificați nota creată și apăsați **Postează**."
+msgstr "Check the entry created and click **Post**."
 
 msgid "![Fereastra Returnare ambalaje SGR cu patru ambalaje restituite în numerar](images/sgr_06_returnare.png)"
 msgstr "![The SGR Package Return window with four packages refunded in cash](images/sgr_06_returnare.png)"
@@ -173,26 +179,26 @@ msgstr "![The SGR Package Return window with four packages refunded in cash](ima
 msgid "Fereastra Returnare ambalaje SGR cu patru ambalaje restituite în numerar"
 msgstr "The SGR Package Return window with four packages refunded in cash"
 
-msgid "Returnarea ambalajului nu este retur de marfă și nu schimbă veniturile."
-msgstr "A package return is not a return of goods and it does not change the revenue."
+msgid "Returnarea ambalajului nu este retur de marfă, deci nu schimbă veniturile magazinului."
+msgstr "The return of the packaging is not a return of goods, so it does not change the revenue of the store."
 
 msgid "7. Înregistrați autofactura RetuRO"
 msgstr "7\\. Record the RetuRO self-billed invoice"
 
-msgid "RetuRO emite în numele magazinului o autofactură cu garanțiile restituite și cu tariful de gestionare."
-msgstr "RetuRO issues, in the name of the store, a self-billed invoice with the refunded deposits and the handling fee."
+msgid "RetuRO emite în numele magazinului o autofactură cu garanțiile restituite clienților și cu tariful de gestionare care vi se cuvine."
+msgstr "RetuRO issues, in the name of the store, a self-billed invoice with the deposits refunded to customers and the handling fee that is due to you."
 
 msgid "Deschideți **Contabilitate → Contabilitate → Autofactură RetuRO**."
 msgstr "Open **Accounting → Accounting → RetuRO Self-Invoice**."
 
-msgid "Completați numărul autofacturii ①."
-msgstr "Fill in the number of the self-billed invoice ①."
+msgid "Completați numărul autofacturii primite ①."
+msgstr "Fill in the number of the self-billed invoice received ①."
 
-msgid "Comparați garanțiile de recuperat ② cu cele de pe autofactură ③."
-msgstr "Compare the deposits to be recovered ② with those on the self-billed invoice ③."
+msgid "Comparați garanțiile de recuperat din Odoo ② cu cele de pe autofactură ③."
+msgstr "Compare the deposits to be recovered in Odoo ② with those on the self-billed invoice ③."
 
-msgid "Completați **Tarif de gestionare (fără TVA)** ④."
-msgstr "Fill in **Handling Fee (untaxed)** ④."
+msgid "Completați **Tarif de gestionare (fără TVA)** ④ cu suma de pe autofactură."
+msgstr "Fill in **Handling Fee (untaxed)** ④ with the amount on the self-billed invoice."
 
 msgid "Lăsați bifat **Regularizare garanții** ⑤ și apăsați **Creează nota în ciornă** ⑥."
 msgstr "Leave **Regularize Deposits** ⑤ selected and click **Create Draft Entry** ⑥."
@@ -206,8 +212,8 @@ msgstr "The RetuRO Self-Invoice window with the deposits, the fee and the regula
 msgid "Verificați nota împreună cu contabilul, apoi postați-o."
 msgstr "Check the entry together with the accountant, then post it."
 
-msgid "Încasarea de la RetuRO se înregistrează din extrasul de cont."
-msgstr "The money received from RetuRO is recorded from the bank statement."
+msgid "Încasarea banilor de la RetuRO se înregistrează separat, din extrasul de cont."
+msgstr "The money received from RetuRO is recorded separately, from the bank statement."
 
 msgid "8. Verificați soldurile"
 msgstr "8\\. Check the balances"
@@ -224,8 +230,8 @@ msgstr "![The SGR packaging report with the receipts, issues and returns of the 
 msgid "Situația ambalajelor SGR cu intrările, ieșirile și returnările lunii"
 msgstr "The SGR packaging report with the receipts, issues and returns of the month"
 
-msgid "Raportul **Sold SGR** arată garanțiile pe fiecare partener."
-msgstr "The **SGR Balance** report shows the deposits for each partner."
+msgid "Raportul **Sold SGR** completează situația cu garanțiile rămase pe fiecare partener."
+msgstr "The **SGR Balance** report completes the picture with the deposits that remain for each partner."
 
 msgid "Cazuri speciale"
 msgstr "Special cases"
@@ -239,20 +245,20 @@ msgstr "What to do"
 msgid "Linia de garanție nu apare"
 msgstr "The deposit line does not appear"
 
-msgid "Verificați **Produs suplimentar** pe produs și reîncărcați datele la casă."
-msgstr "Check **Extra Product** on the product and reload the data at the register."
+msgid "Verificați **Produs suplimentar** pe fișa produsului, apoi reîncărcați datele la casă."
+msgstr "Check **Extra Product** on the product form, then reload the data at the register."
 
 msgid "Garanția apare cu TVA"
 msgstr "The deposit appears with VAT"
 
-msgid "Scoateți taxele de furnizor de pe articolul SGR și verificați taxa de vânzare."
-msgstr "Remove the vendor taxes from the SGR product and check the sales tax."
+msgid "Scoateți taxele de furnizor de pe articolul SGR și verificați taxa lui de vânzare."
+msgstr "Remove the vendor taxes from the SGR product and check its sales tax."
 
 msgid "Clientul returnează mai multe ambalaje decât a cumpărat"
 msgstr "The customer returns more packages than they bought"
 
-msgid "Situația este normală. Garanția se recuperează de la RetuRO."
-msgstr "This situation is normal. You recover the deposit from RetuRO."
+msgid "Situația este normală, deoarece ambalajele pot veni din alte magazine. Garanția se recuperează de la RetuRO."
+msgstr "This situation is normal, because the packages can come from other stores. You recover the deposit from RetuRO."
 
 msgid "Autofactura diferă de soldul din Odoo"
 msgstr "The self-billed invoice differs from the balance in Odoo"
