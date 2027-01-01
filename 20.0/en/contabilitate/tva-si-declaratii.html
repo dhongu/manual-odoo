@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/contabilitate/tva-si-declaratii.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/tva-si-declaratii.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="VAT journals – sales and purchases" href="jurnale-de-tva-vanzari-si-cumparari.html"><link rel="prev" title="Balance confirmations: sending and replies" href="confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/tva-si-declaratii.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="VAT on payment (cash basis VAT)" href="tva-incasare.html"><link rel="prev" title="Balance confirmations: sending and replies" href="confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/tva-si-declaratii.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -541,12 +541,17 @@
 <li class="toctree-l3"><a class="reference internal" href="rapoarte-standard-odoo.html">Standard Odoo reports</a></li>
 <li class="toctree-l3"><a class="reference internal" href="fisa-de-cont.html">Account Ledger</a></li>
 <li class="toctree-l3"><a class="reference internal" href="fisa-partenerului-in-valuta.html">Partner ledger in foreign currency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="balanta-parteneri.html">Analytical partner trial balance</a></li>
 <li class="toctree-l3"><a class="reference internal" href="analitic.html">Analytic accounting and budgets</a></li>
 <li class="toctree-l3"><a class="reference internal" href="confirmarea-soldurilor-cu-partenerii-extras-de-cont.html">Balance confirmation with partners (Account statement)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.html">Balance confirmations: sending and replies</a></li>
 </ul>
 </li>
 <li class="toctree-l2 current has-children current-page"><a class="current reference internal" href="#">VAT and declarations</a><input aria-label="Toggle navigation of VAT and declarations" checked="" class="toctree-checkbox" id="toctree-checkbox-42" name="toctree-checkbox-42" role="switch" type="checkbox"/><label for="toctree-checkbox-42"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="tva-incasare.html">VAT on payment (cash basis VAT)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tva-incasare-achizitii.html">VAT on payment: purchases, leaving the system and checks</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deductibilitate-tva.html">Fully, partially or non-deductible VAT</a></li>
+<li class="toctree-l3"><a class="reference internal" href="regularizare-pro-rata.html">Annual VAT pro rata adjustment</a></li>
 <li class="toctree-l3"><a class="reference internal" href="jurnale-de-tva-vanzari-si-cumparari.html">VAT journals – sales and purchases</a></li>
 <li class="toctree-l3"><a class="reference internal" href="decontul-de-tva-d300-generare-verificare-si-depunere.html">The VAT return (D300) – generation, checking and submission</a></li>
 <li class="toctree-l3"><a class="reference internal" href="declaratia-394-d394-generare-verificare-si-depunere.html">Declaration 394 (D394) – generation, checking and submission</a></li>
@@ -585,6 +590,9 @@
 <li class="toctree-l3"><a class="reference internal" href="inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.html">Closing of income and expenses through account 121</a></li>
 <li class="toctree-l3"><a class="reference internal" href="impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.html">Corporate income tax: calculation, D101 and the fiscal records register</a></li>
 <li class="toctree-l3"><a class="reference internal" href="declaratia-101-si-registrul-de-evidenta-fiscala.html">Declaration 101 and the fiscal records register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="registru-inventar.html">The annual inventory register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="situatii-financiare.html">The annual financial statements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="situatii-financiare-note-si-raport.html">Financial statements: explanatory notes, administrators’ report and inactivity declaration</a></li>
 <li class="toctree-l3"><a class="reference internal" href="export-date-contabile-catre-saga.html">Export of accounting data to SAGA</a></li>
 <li class="toctree-l3"><a class="reference internal" href="interfata-saga-coduri-si-import-de-date.html">The SAGA interface: codes and data import</a></li>
 </ul>
@@ -827,6 +835,10 @@
 <span id="tva-și-declarații"></span><h1>VAT and declarations<a class="headerlink" href="#tva-si-declaratii" title="Link to this heading">¶</a></h1>
 <div class="toctree-wrapper compound">
 <ul>
+<li class="toctree-l1"><a class="reference internal" href="tva-incasare.html">VAT on payment (cash basis VAT)</a></li>
+<li class="toctree-l1"><a class="reference internal" href="tva-incasare-achizitii.html">VAT on payment: purchases, leaving the system and checks</a></li>
+<li class="toctree-l1"><a class="reference internal" href="deductibilitate-tva.html">Fully, partially or non-deductible VAT</a></li>
+<li class="toctree-l1"><a class="reference internal" href="regularizare-pro-rata.html">Annual VAT pro rata adjustment</a></li>
 <li class="toctree-l1"><a class="reference internal" href="jurnale-de-tva-vanzari-si-cumparari.html">VAT journals – sales and purchases</a></li>
 <li class="toctree-l1"><a class="reference internal" href="decontul-de-tva-d300-generare-verificare-si-depunere.html">The VAT return (D300) – generation, checking and submission</a></li>
 <li class="toctree-l1"><a class="reference internal" href="declaratia-394-d394-generare-verificare-si-depunere.html">Declaration 394 (D394) – generation, checking and submission</a></li>
@@ -851,12 +863,12 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="jurnale-de-tva-vanzari-si-cumparari.html">
+          <a class="next-page" href="tva-incasare.html">
               <div class="page-info">
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">VAT journals – sales and purchases</div>
+                <div class="title">VAT on payment (cash basis VAT)</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>

@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/contabilitate/jurnale-de-tva-vanzari-si-cumparari.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/jurnale-de-tva-vanzari-si-cumparari.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Decontul de TVA (D300) – generare, verificare și depunere" href="decontul-de-tva-d300-generare-verificare-si-depunere.html"><link rel="prev" title="TVA și declarații" href="tva-si-declaratii.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/jurnale-de-tva-vanzari-si-cumparari.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Decontul de TVA (D300) – generare, verificare și depunere" href="decontul-de-tva-d300-generare-verificare-si-depunere.html"><link rel="prev" title="Regularizarea anuală a pro-ratei TVA" href="regularizare-pro-rata.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/contabilitate/jurnale-de-tva-vanzari-si-cumparari.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -541,12 +541,17 @@
 <li class="toctree-l3"><a class="reference internal" href="rapoarte-standard-odoo.html">Rapoarte standard Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="fisa-de-cont.html">Fișa de Cont</a></li>
 <li class="toctree-l3"><a class="reference internal" href="fisa-partenerului-in-valuta.html">Fișa partenerului în valută</a></li>
+<li class="toctree-l3"><a class="reference internal" href="balanta-parteneri.html">Balanța analitică pe parteneri</a></li>
 <li class="toctree-l3"><a class="reference internal" href="analitic.html">Contabilitate analitică și bugete</a></li>
 <li class="toctree-l3"><a class="reference internal" href="confirmarea-soldurilor-cu-partenerii-extras-de-cont.html">Confirmarea soldurilor cu partenerii (Extras de cont)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.html">Confirmări de sold: trimitere și răspunsuri</a></li>
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="tva-si-declaratii.html">TVA și declarații</a><input aria-label="Afișează sau ascunde capitolul TVA și declarații" checked="" class="toctree-checkbox" id="toctree-checkbox-42" name="toctree-checkbox-42" role="switch" type="checkbox"/><label for="toctree-checkbox-42"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="tva-incasare.html">TVA la încasare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tva-incasare-achizitii.html">TVA la încasare: achiziții, ieșirea din sistem și verificare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deductibilitate-tva.html">TVA deductibil integral, parțial sau nedeductibil</a></li>
+<li class="toctree-l3"><a class="reference internal" href="regularizare-pro-rata.html">Regularizarea anuală a pro-ratei TVA</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Jurnale de TVA – vânzări și cumpărări</a></li>
 <li class="toctree-l3"><a class="reference internal" href="decontul-de-tva-d300-generare-verificare-si-depunere.html">Decontul de TVA (D300) – generare, verificare și depunere</a></li>
 <li class="toctree-l3"><a class="reference internal" href="declaratia-394-d394-generare-verificare-si-depunere.html">Declarația 394 (D394) – generare, verificare și depunere</a></li>
@@ -585,6 +590,9 @@
 <li class="toctree-l3"><a class="reference internal" href="inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.html">Închiderea veniturilor și cheltuielilor prin contul 121</a></li>
 <li class="toctree-l3"><a class="reference internal" href="impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.html">Impozitul pe profit: calcul, D101 și registrul de evidență fiscală</a></li>
 <li class="toctree-l3"><a class="reference internal" href="declaratia-101-si-registrul-de-evidenta-fiscala.html">Declarația 101 și registrul de evidență fiscală</a></li>
+<li class="toctree-l3"><a class="reference internal" href="registru-inventar.html">Registrul-inventar anual</a></li>
+<li class="toctree-l3"><a class="reference internal" href="situatii-financiare.html">Situațiile financiare anuale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="situatii-financiare-note-si-raport.html">Situațiile financiare: notele explicative, raportul administratorilor și declarația de inactivitate</a></li>
 <li class="toctree-l3"><a class="reference internal" href="export-date-contabile-catre-saga.html">Export date contabile către SAGA</a></li>
 <li class="toctree-l3"><a class="reference internal" href="interfata-saga-coduri-si-import-de-date.html">Interfața SAGA: coduri și import de date</a></li>
 </ul>
@@ -938,7 +946,7 @@
 <td><p>Deschideți <strong>Jurnal TVA Vânzări pe regimuri (RO)</strong> sau varianta de cumpărări. Coloana <strong>Alte operațiuni</strong> trebuie să fie goală.</p></td>
 </tr>
 <tr class="row-odd"><td><p>Firma deduce TVA pe bază de pro-rata.</p></td>
-<td><p>Jurnalul nu face acest calcul. Țineți-l separat, împreună cu contabilul.</p></td>
+<td><p>Dacă pro-rata este configurată în Odoo, jurnalul de cumpărări arată TVA dedusă după aplicarea procentului, iar restul în coloana <strong>TVA nededusă</strong>. Nota de regularizare anuală nu apare în jurnal. Vedeți <a class="reference internal" href="deductibilitate-tva.html"><span class="std std-doc">TVA deductibil integral, parțial sau nedeductibil</span></a>. Fără această configurare, țineți calculul separat.</p></td>
 </tr>
 <tr class="row-even"><td><p>O factură lipsește din jurnal.</p></td>
 <td><p>Liniile ei nu au nicio taxă. Dacă perioada nu este declarată și factura nu a fost transmisă în e-Factura, puneți taxa corectă. Altfel, stabiliți corecția cu contabilul. Operațiunile scutite sau neimpozabile au nevoie de taxa 0% potrivită.</p></td>
@@ -972,14 +980,14 @@
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="tva-si-declaratii.html">
+          <a class="prev-page" href="regularizare-pro-rata.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Anteriorul</span>
                 </div>
                 
-                <div class="title">TVA și declarații</div>
+                <div class="title">Regularizarea anuală a pro-ratei TVA</div>
                 
               </div>
             </a>

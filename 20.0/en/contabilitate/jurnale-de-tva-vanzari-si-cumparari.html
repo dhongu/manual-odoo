@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/contabilitate/jurnale-de-tva-vanzari-si-cumparari.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/jurnale-de-tva-vanzari-si-cumparari.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="The VAT return (D300) – generation, checking and submission" href="decontul-de-tva-d300-generare-verificare-si-depunere.html"><link rel="prev" title="VAT and declarations" href="tva-si-declaratii.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/jurnale-de-tva-vanzari-si-cumparari.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="The VAT return (D300) – generation, checking and submission" href="decontul-de-tva-d300-generare-verificare-si-depunere.html"><link rel="prev" title="Annual VAT pro rata adjustment" href="regularizare-pro-rata.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/jurnale-de-tva-vanzari-si-cumparari.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -541,12 +541,17 @@
 <li class="toctree-l3"><a class="reference internal" href="rapoarte-standard-odoo.html">Standard Odoo reports</a></li>
 <li class="toctree-l3"><a class="reference internal" href="fisa-de-cont.html">Account Ledger</a></li>
 <li class="toctree-l3"><a class="reference internal" href="fisa-partenerului-in-valuta.html">Partner ledger in foreign currency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="balanta-parteneri.html">Analytical partner trial balance</a></li>
 <li class="toctree-l3"><a class="reference internal" href="analitic.html">Analytic accounting and budgets</a></li>
 <li class="toctree-l3"><a class="reference internal" href="confirmarea-soldurilor-cu-partenerii-extras-de-cont.html">Balance confirmation with partners (Account statement)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.html">Balance confirmations: sending and replies</a></li>
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="tva-si-declaratii.html">VAT and declarations</a><input aria-label="Toggle navigation of VAT and declarations" checked="" class="toctree-checkbox" id="toctree-checkbox-42" name="toctree-checkbox-42" role="switch" type="checkbox"/><label for="toctree-checkbox-42"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="tva-incasare.html">VAT on payment (cash basis VAT)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="tva-incasare-achizitii.html">VAT on payment: purchases, leaving the system and checks</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deductibilitate-tva.html">Fully, partially or non-deductible VAT</a></li>
+<li class="toctree-l3"><a class="reference internal" href="regularizare-pro-rata.html">Annual VAT pro rata adjustment</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">VAT journals – sales and purchases</a></li>
 <li class="toctree-l3"><a class="reference internal" href="decontul-de-tva-d300-generare-verificare-si-depunere.html">The VAT return (D300) – generation, checking and submission</a></li>
 <li class="toctree-l3"><a class="reference internal" href="declaratia-394-d394-generare-verificare-si-depunere.html">Declaration 394 (D394) – generation, checking and submission</a></li>
@@ -585,6 +590,9 @@
 <li class="toctree-l3"><a class="reference internal" href="inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.html">Closing of income and expenses through account 121</a></li>
 <li class="toctree-l3"><a class="reference internal" href="impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.html">Corporate income tax: calculation, D101 and the fiscal records register</a></li>
 <li class="toctree-l3"><a class="reference internal" href="declaratia-101-si-registrul-de-evidenta-fiscala.html">Declaration 101 and the fiscal records register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="registru-inventar.html">The annual inventory register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="situatii-financiare.html">The annual financial statements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="situatii-financiare-note-si-raport.html">Financial statements: explanatory notes, administrators’ report and inactivity declaration</a></li>
 <li class="toctree-l3"><a class="reference internal" href="export-date-contabile-catre-saga.html">Export of accounting data to SAGA</a></li>
 <li class="toctree-l3"><a class="reference internal" href="interfata-saga-coduri-si-import-de-date.html">The SAGA interface: codes and data import</a></li>
 </ul>
@@ -933,7 +941,7 @@
 <td><p>Open <strong>VAT Sales Journal by Regime (RO)</strong> or the version for purchases. The <strong>Other operations</strong> column must be empty.</p></td>
 </tr>
 <tr class="row-odd"><td><p>The company deducts VAT on a pro rata basis.</p></td>
-<td><p>The journal does not make this calculation. Keep it separately, together with the accountant.</p></td>
+<td><p>If the pro rata is configured in Odoo, the purchase journal shows the deducted VAT after the percentage is applied, and the rest in the <strong>Non-deductible VAT</strong> column. The annual adjustment entry does not appear in the journal. See <a class="reference internal" href="deductibilitate-tva.html"><span class="std std-doc">Fully, partially or non-deductible VAT</span></a>. Without this configuration, keep the calculation separately.</p></td>
 </tr>
 <tr class="row-even"><td><p>An invoice is missing from the journal.</p></td>
 <td><p>Its lines have no tax. If the period is not declared and the invoice was not sent to e-Factura (the Romanian e-invoicing system), enter the correct tax. Otherwise, decide on the correction with the accountant. Exempt or non-taxable operations need the appropriate 0% tax.</p></td>
@@ -967,14 +975,14 @@
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="tva-si-declaratii.html">
+          <a class="prev-page" href="regularizare-pro-rata.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">VAT and declarations</div>
+                <div class="title">Annual VAT pro rata adjustment</div>
                 
               </div>
             </a>
