@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/contabilitate/urmarire-plati-facturi-scadente.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/urmarire-plati-facturi-scadente.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Invoices, advances and payments" href="facturi-avansuri-si-plati.html"><link rel="prev" title="Reconciliation models" href="modele-de-reconciliere.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/urmarire-plati-facturi-scadente.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Invoices, advances and payments" href="facturi-avansuri-si-plati.html"><link rel="prev" title="Topping up company cards" href="alimentarea-cardurilor.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/urmarire-plati-facturi-scadente.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -319,6 +319,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/formular-de-oferta-tiparire.html">Quotation template - printing and sending</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/configurare-liste-de-pret.html">Pricelist configuration</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-de-vanzare-cu-reducere.html">Sales order with a discount</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/cod-produs-client.html">Customer product code</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/faze-comenzi.html">Sales order phases</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/cantitate-minima-si-multiplu.html">Minimum quantity and multiple</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/scanare-cotatie.html">Scanning products into a quotation</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-in-valuta.html">Sales order in a foreign currency</a></li>
@@ -327,7 +329,9 @@
 <li class="toctree-l2 has-children"><a class="reference internal" href="../vanzari/comenzi-si-livrari.html">Orders and deliveries</a><input aria-label="Toggle navigation of Orders and deliveries" class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" role="switch" type="checkbox"/><label for="toctree-checkbox-14"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-de-vanzare-livrare-integrala.html">Sales order - full delivery</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-de-vanzare-livrare-cu-restanta.html">Sales order - delivery with a backorder</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/livrare-fara-restanta.html">Partial delivery without a backorder</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-de-vanzare-servicii.html">Sales order - services</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/facturare-pe-etape.html">Invoicing by project stages</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/vanzare-de-produse-facute-la-comanda-mto.html">Selling made-to-order products (MTO)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/livrare-directa-de-la-furnizor.html">Dropshipping from the vendor to the customer</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/linii-automate.html">Lines added automatically to a sale: deposits, packaging, pallets</a></li>
@@ -335,6 +339,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/greutate-si-volum-pe-documente.html">Weight and volume on orders and invoices</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/declaratia-de-conformitate.html">Declaration of conformity per lot, delivery and invoice</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/retur-produse-stocabile.html">Return of storable products</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/retragere.html">Customer withdrawal from the contract</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../vanzari/facturare-si-incasare.html">Invoicing and payment collection</a><input aria-label="Toggle navigation of Invoicing and payment collection" class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" role="switch" type="checkbox"/><label for="toctree-checkbox-15"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -402,6 +407,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/cerere-de-oferta-comparativa-oferte-alternative.html">Comparative request for quotation (alternative quotations)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/import-preturi-de-furnizor-pe-produse.html">Import vendor prices for products</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/aprovizionare-la-comanda-mto.html">Make to order (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/comenzi-din-deviz.html">Purchase orders from an estimate</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/produse-fara-furnizor.html">Products without a vendor</a></li>
 </ul>
 </li>
 </ul>
@@ -423,6 +430,9 @@
 <li class="toctree-l3"><a class="reference internal" href="../inventar/transfer-intre-depozite-in-doi-pasi.html">Two-step transfer between warehouses</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../inventar/transfer-intre-depozite-in-doi-pasi-flux.html">Two-step transfer between warehouses: the workflow</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../inventar/bon-de-consum.html">Consumption voucher</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../inventar/consum-pe-proiect.html">Material consumption on a project</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../inventar/custodie.html">Goods received in custody</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../inventar/trasabilitate-loturi.html">Lots, expiration dates and traceability</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../inventar/definire-reguli-de-comandare.html">Define reordering rules</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../inventar/instrumente-de-reaprovizionare.html">Replenishment tools</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../inventar/documente-gestiune.html">Goods received note, delivery notice and other inventory and transport documents</a></li>
@@ -486,6 +496,8 @@
 <li class="toctree-l2 current has-children"><a class="reference internal" href="banca-si-incasari.html">Bank and receipts</a><input aria-label="Toggle navigation of Bank and receipts" checked="" class="toctree-checkbox" id="toctree-checkbox-37" name="toctree-checkbox-37" role="switch" type="checkbox"/><label for="toctree-checkbox-37"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
 <li class="toctree-l3"><a class="reference internal" href="reconcilieri-extrase-standard-odoo.html">Bank statement reconciliation, standard Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="modele-de-reconciliere.html">Reconciliation models</a></li>
+<li class="toctree-l3"><a class="reference internal" href="import-extrase-bancare.html">Salary payments in bank statements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="alimentarea-cardurilor.html">Topping up company cards</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Follow up on payments of due invoices</a></li>
 </ul>
 </li>
@@ -503,6 +515,7 @@
 <li class="toctree-l3"><a class="reference internal" href="rapoarte-standard-odoo.html">Standard Odoo reports</a></li>
 <li class="toctree-l3"><a class="reference internal" href="fisa-de-cont.html">Account Ledger</a></li>
 <li class="toctree-l3"><a class="reference internal" href="fisa-partenerului-in-valuta.html">Partner ledger in foreign currency</a></li>
+<li class="toctree-l3"><a class="reference internal" href="analitic.html">Analytic accounting and budgets</a></li>
 <li class="toctree-l3"><a class="reference internal" href="confirmarea-soldurilor-cu-partenerii-extras-de-cont.html">Balance confirmation with partners (Account statement)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.html">Balance confirmations: sending and replies</a></li>
 </ul>
@@ -512,7 +525,9 @@
 <li class="toctree-l3"><a class="reference internal" href="decontul-de-tva-d300-generare-verificare-si-depunere.html">The VAT return (D300) – generation, checking and submission</a></li>
 <li class="toctree-l3"><a class="reference internal" href="declaratia-394-d394-generare-verificare-si-depunere.html">Declaration 394 (D394) – generation, checking and submission</a></li>
 <li class="toctree-l3"><a class="reference internal" href="d390-declaratie-recapitulativa-ue.html">D390 — EU recapitulative statement</a></li>
+<li class="toctree-l3"><a class="reference internal" href="saft.html">SAF-T return (D406)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generare-raport-intrastat.html">Generate the Intrastat report</a></li>
+<li class="toctree-l3"><a class="reference internal" href="e-transport.html">Declaring transports in RO e-Transport</a></li>
 <li class="toctree-l3"><a class="reference internal" href="declaratia-vamala-de-import-dvi-in-odoo.html">The import customs declaration (DVI) in Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="dvi-comisionar-vamal-si-urmarire.html">DVI: the customs broker fee and the follow-up of declarations</a></li>
 <li class="toctree-l3"><a class="reference internal" href="taxare-inversa.html">Reverse charge for store sales</a></li>
@@ -522,6 +537,7 @@
 <li class="toctree-l2 has-children"><a class="reference internal" href="mijloace-fixe-leasing-si-subventii.html">Fixed assets, leases and grants</a><input aria-label="Toggle navigation of Fixed assets, leases and grants" class="toctree-checkbox" id="toctree-checkbox-41" name="toctree-checkbox-41" role="switch" type="checkbox"/><label for="toctree-checkbox-41"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="mijloace-fixe.html">Fixed Assets</a></li>
 <li class="toctree-l3"><a class="reference internal" href="mijloace-fixe-operatiuni.html">Fixed Assets: operations and reports</a></li>
+<li class="toctree-l3"><a class="reference internal" href="avans-pentru-imobilizari.html">Down payments for fixed assets</a></li>
 <li class="toctree-l3"><a class="reference internal" href="leasing-financiar-si-operational.html">Financial and operational leasing</a></li>
 <li class="toctree-l3"><a class="reference internal" href="leasing-operational.html">Operational leasing</a></li>
 <li class="toctree-l3"><a class="reference internal" href="leasing-operatiuni.html">Leasing: interest, currency, closing and takeover</a></li>
@@ -532,6 +548,7 @@
 <li class="toctree-l2 has-children"><a class="reference internal" href="inchiderea-lunii-si-a-anului.html">Month-end and year-end closing</a><input aria-label="Toggle navigation of Month-end and year-end closing" class="toctree-checkbox" id="toctree-checkbox-42" name="toctree-checkbox-42" role="switch" type="checkbox"/><label for="toctree-checkbox-42"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="import-note-salarii.html">Import of payroll entries</a></li>
 <li class="toctree-l3"><a class="reference internal" href="cheltuieli-si-venituri-inregistrate-in-avans-4711-4721.html">Prepaid expenses and deferred income (4711/4721)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bunuri-de-protocol.html">Goods offered as business gifts (protocol)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="reevaluare-valutara-lunara-omfp-1802-fara-stornare.html">Monthly currency revaluation (OMFP 1802, without reversal)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchiderea-de-luna-checklist-de-inchidere-a-perioadei.html">Month-end closing – period closing checklist</a></li>
 <li class="toctree-l3"><a class="reference internal" href="situatii-lunare-validare-si-blocarea-perioadei.html">Monthly reports, validation and locking the period</a></li>
@@ -539,6 +556,7 @@
 <li class="toctree-l3"><a class="reference internal" href="impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.html">Corporate income tax: calculation, D101 and the fiscal records register</a></li>
 <li class="toctree-l3"><a class="reference internal" href="declaratia-101-si-registrul-de-evidenta-fiscala.html">Declaration 101 and the fiscal records register</a></li>
 <li class="toctree-l3"><a class="reference internal" href="export-date-contabile-catre-saga.html">Export of accounting data to SAGA</a></li>
+<li class="toctree-l3"><a class="reference internal" href="interfata-saga-coduri-si-import-de-date.html">The SAGA interface: codes and data import</a></li>
 </ul>
 </li>
 </ul>
@@ -929,14 +947,14 @@
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="modele-de-reconciliere.html">
+          <a class="prev-page" href="alimentarea-cardurilor.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Reconciliation models</div>
+                <div class="title">Topping up company cards</div>
                 
               </div>
             </a>

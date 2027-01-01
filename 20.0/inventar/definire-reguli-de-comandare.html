@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/inventar/definire-reguli-de-comandare.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/inventar/definire-reguli-de-comandare.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Instrumente de reaprovizionare" href="instrumente-de-reaprovizionare.html"><link rel="prev" title="Bon de consum" href="bon-de-consum.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/inventar/definire-reguli-de-comandare.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Instrumente de reaprovizionare" href="instrumente-de-reaprovizionare.html"><link rel="prev" title="Loturi, termene de expirare și trasabilitate" href="trasabilitate-loturi.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/inventar/definire-reguli-de-comandare.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -319,6 +319,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/formular-de-oferta-tiparire.html">Formular de ofertă - tipărire și trimitere</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/configurare-liste-de-pret.html">Configurare liste de preț</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-de-vanzare-cu-reducere.html">Comandă de vânzare cu reducere</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/cod-produs-client.html">Codul produsului la client</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/faze-comenzi.html">Faze ale comenzilor de vânzare</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/cantitate-minima-si-multiplu.html">Cantitate minimă și multiplu de vânzare</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/scanare-cotatie.html">Adăugarea produselor pe cotație prin scanare</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-in-valuta.html">Comandă de vânzare în valută</a></li>
@@ -327,7 +329,9 @@
 <li class="toctree-l2 has-children"><a class="reference internal" href="../vanzari/comenzi-si-livrari.html">Comenzi și livrări</a><input aria-label="Afișează sau ascunde capitolul Comenzi și livrări" class="toctree-checkbox" id="toctree-checkbox-14" name="toctree-checkbox-14" role="switch" type="checkbox"/><label for="toctree-checkbox-14"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-de-vanzare-livrare-integrala.html">Comandă de vânzare - livrare integrală</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-de-vanzare-livrare-cu-restanta.html">Comandă de vânzare - livrare cu restanță</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/livrare-fara-restanta.html">Livrare parțială fără comandă restantă</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/comanda-de-vanzare-servicii.html">Comandă de vânzare - servicii</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/facturare-pe-etape.html">Facturare pe etape de proiect</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/vanzare-de-produse-facute-la-comanda-mto.html">Vânzare de produse făcute la comandă (MTO)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/livrare-directa-de-la-furnizor.html">Livrare directă de la furnizor la client</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/linii-automate.html">Linii adăugate automat la vânzare: garanții, ambalaje, paleți</a></li>
@@ -335,6 +339,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/greutate-si-volum-pe-documente.html">Greutatea și volumul pe comenzi și facturi</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/declaratia-de-conformitate.html">Declarația de conformitate pe lot, livrare și factură</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../vanzari/retur-produse-stocabile.html">Retur produse stocabile</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../vanzari/retragere.html">Retragerea clientului din contract</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../vanzari/facturare-si-incasare.html">Facturare și încasare</a><input aria-label="Afișează sau ascunde capitolul Facturare și încasare" class="toctree-checkbox" id="toctree-checkbox-15" name="toctree-checkbox-15" role="switch" type="checkbox"/><label for="toctree-checkbox-15"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -402,6 +407,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/cerere-de-oferta-comparativa-oferte-alternative.html">Cerere de ofertă comparativă (oferte alternative)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/import-preturi-de-furnizor-pe-produse.html">Import prețuri de furnizor pe produse</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/aprovizionare-la-comanda-mto.html">Aprovizionare la comandă (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/comenzi-din-deviz.html">Comenzi către furnizori din deviz</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/produse-fara-furnizor.html">Produse fără furnizor</a></li>
 </ul>
 </li>
 </ul>
@@ -423,6 +430,9 @@
 <li class="toctree-l3"><a class="reference internal" href="transfer-intre-depozite-in-doi-pasi.html">Transfer între depozite în doi pași</a></li>
 <li class="toctree-l3"><a class="reference internal" href="transfer-intre-depozite-in-doi-pasi-flux.html">Transfer între depozite în doi pași: fluxul de lucru</a></li>
 <li class="toctree-l3"><a class="reference internal" href="bon-de-consum.html">Bon de consum</a></li>
+<li class="toctree-l3"><a class="reference internal" href="consum-pe-proiect.html">Consum de materiale pe proiect</a></li>
+<li class="toctree-l3"><a class="reference internal" href="custodie.html">Bunuri primite în custodie</a></li>
+<li class="toctree-l3"><a class="reference internal" href="trasabilitate-loturi.html">Loturi, termene de expirare și trasabilitate</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Definire reguli de comandare</a></li>
 <li class="toctree-l3"><a class="reference internal" href="instrumente-de-reaprovizionare.html">Instrumente de reaprovizionare</a></li>
 <li class="toctree-l3"><a class="reference internal" href="documente-gestiune.html">NIR, aviz de însoțire și alte documente de gestiune și transport</a></li>
@@ -486,6 +496,8 @@
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/banca-si-incasari.html">Bancă și încasări</a><input aria-label="Afișează sau ascunde capitolul Bancă și încasări" class="toctree-checkbox" id="toctree-checkbox-37" name="toctree-checkbox-37" role="switch" type="checkbox"/><label for="toctree-checkbox-37"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/reconcilieri-extrase-standard-odoo.html">Reconcilieri extrase standard Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/modele-de-reconciliere.html">Modele de reconciliere</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/import-extrase-bancare.html">Plata salariilor în extrasele bancare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/alimentarea-cardurilor.html">Alimentarea cardurilor de firmă</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/urmarire-plati-facturi-scadente.html">Urmărire plăți facturi scadente</a></li>
 </ul>
 </li>
@@ -503,6 +515,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/rapoarte-standard-odoo.html">Rapoarte standard Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/fisa-de-cont.html">Fișa de Cont</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/fisa-partenerului-in-valuta.html">Fișa partenerului în valută</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/analitic.html">Contabilitate analitică și bugete</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/confirmarea-soldurilor-cu-partenerii-extras-de-cont.html">Confirmarea soldurilor cu partenerii (Extras de cont)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.html">Confirmări de sold: trimitere și răspunsuri</a></li>
 </ul>
@@ -512,7 +525,9 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.html">Decontul de TVA (D300) – generare, verificare și depunere</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-394-d394-generare-verificare-si-depunere.html">Declarația 394 (D394) – generare, verificare și depunere</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/d390-declaratie-recapitulativa-ue.html">D390 — Declarație recapitulativă UE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/saft.html">Declarația SAF-T (D406)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generare raport Intrastat</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/e-transport.html">Declararea transporturilor în RO e-Transport</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">Declarația vamală de import (DVI) în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: onorariul comisionarului vamal și urmărirea declarațiilor</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/taxare-inversa.html">Taxarea inversă la vânzarea din magazin</a></li>
@@ -522,6 +537,7 @@
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/mijloace-fixe-leasing-si-subventii.html">Mijloace fixe, leasing și subvenții</a><input aria-label="Afișează sau ascunde capitolul Mijloace fixe, leasing și subvenții" class="toctree-checkbox" id="toctree-checkbox-41" name="toctree-checkbox-41" role="switch" type="checkbox"/><label for="toctree-checkbox-41"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/mijloace-fixe.html">Mijloace Fixe</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/mijloace-fixe-operatiuni.html">Mijloace Fixe: operațiuni și rapoarte</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/avans-pentru-imobilizari.html">Avans pentru imobilizări</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/leasing-financiar-si-operational.html">Leasing financiar și operațional</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/leasing-operational.html">Leasing operațional</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/leasing-operatiuni.html">Leasing: dobândă, valută, închidere și preluare</a></li>
@@ -532,6 +548,7 @@
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/inchiderea-lunii-si-a-anului.html">Închiderea lunii și a anului</a><input aria-label="Afișează sau ascunde capitolul Închiderea lunii și a anului" class="toctree-checkbox" id="toctree-checkbox-42" name="toctree-checkbox-42" role="switch" type="checkbox"/><label for="toctree-checkbox-42"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/import-note-salarii.html">Import note salarii</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/cheltuieli-si-venituri-inregistrate-in-avans-4711-4721.html">Cheltuieli și venituri înregistrate în avans (4711/4721)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/bunuri-de-protocol.html">Bunuri oferite ca protocol</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/reevaluare-valutara-lunara-omfp-1802-fara-stornare.html">Reevaluare valutară lunară (OMFP 1802, fără stornare)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.html">Închiderea de lună – checklist de închidere a perioadei</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/situatii-lunare-validare-si-blocarea-perioadei.html">Situații lunare, validare și blocarea perioadei</a></li>
@@ -539,6 +556,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.html">Impozitul pe profit: calcul, D101 și registrul de evidență fiscală</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-101-si-registrul-de-evidenta-fiscala.html">Declarația 101 și registrul de evidență fiscală</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/export-date-contabile-catre-saga.html">Export date contabile către SAGA</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/interfata-saga-coduri-si-import-de-date.html">Interfața SAGA: coduri și import de date</a></li>
 </ul>
 </li>
 </ul>
@@ -890,14 +908,14 @@
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="bon-de-consum.html">
+          <a class="prev-page" href="trasabilitate-loturi.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Anteriorul</span>
                 </div>
                 
-                <div class="title">Bon de consum</div>
+                <div class="title">Loturi, termene de expirare și trasabilitate</div>
                 
               </div>
             </a>
