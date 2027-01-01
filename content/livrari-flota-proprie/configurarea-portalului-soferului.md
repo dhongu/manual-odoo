@@ -49,7 +49,7 @@ Cazul **Descărcare noaptea** se aplică adreselor care au această bifă. Cazul
 
 Dacă lăsați câmpul gol, activitatea ajunge la responsabilul lotului sau al livrării. Dacă nici ei nu sunt completați, o primește cel care a creat cursa.
 
-**Sfat:** completați câmpul. La cursele deschise automat nu există un utilizator care a creat cursa, deci activitatea se poate pierde.
+**Sfat:** completați câmpul. La cursele deschise automat nu există un utilizator care a creat cursa, deci activitatea se poate pierde. Alegeți o persoană cu rolul **Birou distribuție**, ca să poată corecta și rezultatul unei opriri.
 
 ## 5. Verificați listele de motive
 

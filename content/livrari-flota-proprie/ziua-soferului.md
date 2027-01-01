@@ -128,6 +128,6 @@ Când toate opririle sunt închise, cursa devine **Finalizată**. Duceți la dep
 | „Serverul nu a preluat formularul…” | Apăsați **Deschide din nou pagina**. Dacă vi se cere, intrați în cont, apoi trimiteți din nou. |
 | „Oprirea a fost închisă din altă parte…” | Verificați cu biroul, apoi apăsați **Șterge-l de pe telefon**. |
 | „Telefonul nu poate păstra formularul…” | Nu închideți pagina până la trimitere. |
-| Ați greșit și oprirea este închisă | Sunați la birou. Un administrator o poate redeschide. |
+| Ați greșit și oprirea este închisă | Sunați la birou. O persoană cu rolul **Birou distribuție** o poate redeschide, dacă depozitul nu a verificat încă marfa întoarsă. |
 
 **Proces:** DS006

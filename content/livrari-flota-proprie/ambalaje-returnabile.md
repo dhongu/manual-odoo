@@ -9,7 +9,7 @@ Odoo ține evidența în două feluri:
 
 ## Înainte de a începe
 
-- Aveți drepturi de administrator în aplicația **Inventar**.
+- Aveți drepturi de administrator în aplicația **Inventar**. Pașii 5 și 6 îi poate face și o persoană cu rolul **Birou distribuție**. Pentru pasul 7 aveți nevoie și de drepturi de administrator Odoo.
 - Știți ce cărucioare și câte lăzi are fiecare client la data pornirii.
 - Pentru cărucioare, **Loturi & Numere seriale** este bifat în **Inventar → Configurare → Setări**.
 
@@ -98,6 +98,7 @@ Deschideți **Solduri de ambalaje** și **Cărucioare la clienți**, din acelaș
 
 | Situație | Ce faceți |
 |---|---|
+| Butonul **Adaugă transferurile anterioare** nu apare | Cereți unui administrator de inventar să facă pasul 4. |
 | Bifa **Ambalaj returnabil** nu apare | Setați tipul produsului pe **Bunuri**. |
 | „Nu există transferuri anterioare de adăugat.” | Toate sunt deja în istoric sau au o corecție. Nu mai aveți nimic de făcut. |
 | „Manual se pot adăuga doar corecții.” | Scoateți coloana **Tip** din fișierul de import. |
