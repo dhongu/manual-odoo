@@ -1,0 +1,175 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurarea metodelor de plată"
+msgstr "Configuring payment methods"
+
+msgid "Metodele de plată arată cum încasează și cum plătește firma: numerar, transfer bancar, card sau alt instrument. Ele se stabilesc pe fiecare jurnal de bancă sau de casă, separat pentru încasări și pentru plăți."
+msgstr "The payment methods show how the company collects and pays money: cash, bank transfer, card or another instrument. They are set on each bank or cash journal, separately for incoming and outgoing payments."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Jurnalele de bancă și de casă sunt create (vedeți [Configurarea jurnalelor](jurnale-contabile.md))."
+msgstr "The bank and cash journals are created (see [Configuring journals](jurnale-contabile.md))."
+
+msgid "Contabilul a stabilit conturile pentru sumele în curs de încasare și de plată, dacă firma le folosește."
+msgstr "The accountant set the accounts for the amounts that are pending collection and payment, if the company uses them."
+
+msgid "Aveți dreptul **Administrator** în aplicația **Contabilitate**."
+msgstr "You have the **Administrator** right in the **Accounting** app."
+
+msgid "1. Stabiliți metodele de încasare"
+msgstr "1\\. Set the methods for incoming payments"
+
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Jurnale** și alegeți jurnalul băncii sau al casei."
+msgstr "Open **Accounting → Configuration → Accounting → Journals** and select the bank or cash journal."
+
+msgid "Deschideți pagina **Plăți de Primit** ①. Lista arată metodele disponibile ② la încasarea facturilor."
+msgstr "Open the **Incoming Payments** tab ①. The list shows the methods that are available ② when you collect invoices."
+
+msgid "Apăsați **Adăugă o linie**, alegeți metoda și scrieți la **Nume** denumirea pe care o va vedea operatorul."
+msgstr "Click **Add a line**, select the method and enter in **Name** the name that the operator will see."
+
+msgid "Ștergeți metodele pe care firma nu le folosește, pentru ca operatorul să aleagă mai ușor."
+msgstr "Delete the methods that the company does not use, so that the operator can select more easily."
+
+msgid "![Pagina Plăți de Primit a jurnalului de bancă, cu metodele de încasare](images/mpl_01_primit.png)"
+msgstr "![The Incoming Payments tab of the bank journal, with the methods for incoming payments](images/mpl_01_primit.png)"
+
+msgid "Pagina Plăți de Primit a jurnalului de bancă, cu metodele de încasare"
+msgstr "The Incoming Payments tab of the bank journal, with the methods for incoming payments"
+
+msgid "2. Stabiliți metodele de plată către furnizori"
+msgstr "2\\. Set the methods for payments to vendors"
+
+msgid "Deschideți pagina **Plăți Efectuate** ① a aceluiași jurnal, unde se află metodele folosite la plata facturilor primite."
+msgstr "Open the **Outgoing Payments** tab ① of the same journal, where the methods used to pay received bills are."
+
+msgid "Adăugați metodele folosite. **Plată manuală** înseamnă că faceți plata în aplicația băncii și o notați în Odoo."
+msgstr "Add the methods that you use. **Manual Payment** means that you make the payment in the bank application and record it in Odoo."
+
+msgid "Păstrați **ISO20022** dacă generați din Odoo fișierul de plăți pentru bancă."
+msgstr "Keep **ISO20022** if you generate the payment file for the bank from Odoo."
+
+msgid "![Pagina Plăți Efectuate a jurnalului de bancă, cu metodele pentru furnizori](images/mpl_02_efectuate.png)"
+msgstr "![The Outgoing Payments tab of the bank journal, with the methods for vendors](images/mpl_02_efectuate.png)"
+
+msgid "Pagina Plăți Efectuate a jurnalului de bancă, cu metodele pentru furnizori"
+msgstr "The Outgoing Payments tab of the bank journal, with the methods for vendors"
+
+msgid "3. Alegeți conturile intermediare"
+msgstr "3\\. Select the outstanding accounts"
+
+msgid "Între momentul plății și apariția ei în extras pot trece câteva zile, iar contul intermediar ține sumele aflate pe drum."
+msgstr "A few days can pass between the moment of the payment and the moment it appears in the bank statement, and the outstanding account holds the amounts that are in transit."
+
+msgid "Dacă vreți ca plata să se înregistreze imediat, completați **Conturi de încasări restante** și **Conturi de plăți restante**."
+msgstr "If you want the payment to be recorded immediately, fill in **Outstanding Receipts accounts** and **Outstanding Payments accounts**."
+
+msgid "Dacă lăsați contul necompletat, plata nu creează notă contabilă. Factura trece în starea **În plată**, iar nota apare la reconcilierea extrasului."
+msgstr "If you leave the account empty, the payment does not create a journal entry. The invoice moves to the **In Payment** state, and the entry appears when the bank statement is reconciled."
+
+msgid "La casă, încasarea trebuie să apară în registrul de casă în aceeași zi, deci cereți contabilului contul potrivit."
+msgstr "For cash, the collection must appear in the cash register book on the same day, so ask the accountant for the right account."
+
+msgid "Alegerea o face contabilul, aceeași pentru toate metodele unui jurnal, deoarece o schimbare în timpul anului îngreunează verificarea soldurilor."
+msgstr "The accountant makes the choice, the same for all the methods of a journal, because a change during the year makes it harder to check the balances."
+
+msgid "4. Verificați metoda pe o factură"
+msgstr "4\\. Check the method on an invoice"
+
+msgid "Deschideți o factură confirmată și apăsați **Plătește**."
+msgstr "Open a confirmed invoice and click **Pay**."
+
+msgid "Alegeți jurnalul ① și verificați că la **Metoda de plată** ② apar denumirile stabilite de dumneavoastră."
+msgstr "Select the journal ① and check that the names that you set appear in **Payment Method** ②."
+
+msgid "Apăsați **Abandonează** dacă faceți doar o probă, ca să nu înregistrați o plată care nu există."
+msgstr "Click **Discard** if you only do a test, so that you do not record a payment that does not exist."
+
+msgid "![Fereastra Plătește cu jurnalul și metoda de plată](images/mpl_03_plata.png)"
+msgstr "![The Pay window with the journal and the payment method](images/mpl_03_plata.png)"
+
+msgid "Fereastra Plătește cu jurnalul și metoda de plată"
+msgstr "The Pay window with the journal and the payment method"
+
+msgid "5. Activați plățile online"
+msgstr "5\\. Activate online payments"
+
+msgid "Plățile online folosesc un furnizor de plată, de exemplu un procesator de carduri. Ele apar în magazinul online și pe facturile trimise clienților."
+msgstr "Online payments use a payment provider, for example a card processor. They appear in the online store and on the invoices sent to customers."
+
+msgid "Deschideți **Contabilitate → Configurare → Plăți online → Furnizori de plată** și alegeți furnizorul."
+msgstr "Open **Accounting → Configuration → Online Payments → Payment Providers** and select the provider."
+
+msgid "Completați datele primite de la furnizor și alegeți jurnalul în care ajung banii."
+msgstr "Fill in the data received from the provider and select the journal where the money arrives."
+
+msgid "Păstrați furnizorul în modul de test până când o plată de probă trece fără erori."
+msgstr "Keep the provider in test mode until a test payment passes without errors."
+
+msgid "Deschideți **Contabilitate → Configurare → Plăți online → Metode de plată** și activați instrumentele acceptate, de exemplu cardul."
+msgstr "Open **Accounting → Configuration → Online Payments → Payment Methods** and activate the accepted instruments, for example the card."
+
+msgid "Datele de acces ale furnizorului sunt confidențiale, deci nu le trimiteți pe e-mail și nu le scrieți în notele documentelor."
+msgstr "The access data of the provider is confidential, so do not send it by email and do not write it in the notes of documents."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Metoda nu apare în fereastra **Plătește**"
+msgstr "The method does not appear in the **Pay** window"
+
+msgid "Verificați că ați ales jurnalul potrivit și că metoda este pe pagina corectă: încasări sau plăți."
+msgstr "Check that you selected the right journal and that the method is on the correct tab: incoming or outgoing payments."
+
+msgid "Factura rămâne în starea **În plată**"
+msgstr "The invoice stays in the **In Payment** state"
+
+msgid "Extrasul nu a fost reconciliat. Vedeți [Reconcilieri extrase](reconcilieri-extrase-standard-odoo.md)."
+msgstr "The bank statement was not reconciled. See [Bank statement reconciliation](reconcilieri-extrase-standard-odoo.md)."
+
+msgid "Încasați sau plătiți în numerar"
+msgstr "You collect or pay in cash"
+
+msgid "Respectați plafoanele legale, diferite pentru firme și pentru persoane fizice. Contabilul vă spune limitele în vigoare."
+msgstr "Respect the legal limits, which are different for companies and for individuals. The accountant tells you the limits in force."
+
+msgid "Plătiți sau încasați cu cec sau bilet la ordin"
+msgstr "You pay or collect by check or promissory note"
+
+msgid "Vedeți [Instrumente de plată](instrumente-de-plata-cecuri-bilete-la-ordin-si-cambii.md)."
+msgstr "See [Payment instruments](instrumente-de-plata-cecuri-bilete-la-ordin-si-cambii.md)."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Urmărire plăți facturi scadente](urmarire-plati-facturi-scadente.md)"
+msgstr "[Follow up on payments of due invoices](urmarire-plati-facturi-scadente.md)"
+
+msgid "[Registrul de casă](../casierie/01-registrul-de-casa.md)"
+msgstr "[Cash register](../casierie/01-registrul-de-casa.md)"
+
+msgid "**Proces:** PB004"
+msgstr "**Process:** PB004"
+

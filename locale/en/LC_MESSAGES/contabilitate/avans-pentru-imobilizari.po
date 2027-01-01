@@ -1,0 +1,277 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Avans pentru imobilizări"
+msgstr "Down payments for fixed assets"
+
+msgid "Când plătiți un avans pentru un utilaj, o clădire sau un program informatic, avansul nu se înregistrează pe contul 4091, folosit pentru stocuri. Pentru imobilizări se folosesc conturile 4093 și 4094, iar furnizorul se urmărește pe 404."
+msgstr "When you pay a down payment for a piece of equipment, a building or a software program, do not record the down payment on account 4091, which is used for inventory. For fixed assets, use accounts 4093 and 4094, and track the vendor on 404."
+
+msgid "Articolul completează [Facturi de avans cu TVA](facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md), unde găsiți fluxul general al avansurilor."
+msgstr "This article supplements [Advance invoices with VAT](facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md), where you find the general flow for down payments."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți factura de avans primită de la furnizor, cu TVA înscrisă pe ea."
+msgstr "You have the down payment invoice received from the vendor, with the VAT shown on it."
+
+msgid "Știți dacă avansul este pentru o imobilizare corporală sau necorporală."
+msgstr "You know whether the down payment is for a tangible or an intangible fixed asset."
+
+msgid "Ați verificat că factura nu a fost deja importată din RO e-Factura."
+msgstr "You have checked that the invoice was not already imported from RO e-Factura."
+
+msgid "1. Creați factura de avans"
+msgstr "1\\. Create the down payment invoice"
+
+msgid "Deschideți **Contabilitate → Clienți → Factură de avans**."
+msgstr "Open **Accounting → Customers → Advance Invoice**."
+
+msgid "La **Tip avans** ①, selectați **Furnizor (4091)**."
+msgstr "In **Advance Type** ①, select **Furnizor (in_invoice / 4091)** (vendor)."
+
+msgid "Selectați furnizorul în **Partener** ②."
+msgstr "Select the vendor in **Partner** ②."
+
+msgid "Introduceți valoarea fără TVA în **Sumă avans (fără TVA)** ③ și verificați **TVA** și **Data facturii**."
+msgstr "Enter the amount without VAT in **Advance Amount (excl. VAT)** ③ and check **Tax** and **Invoice Date**."
+
+msgid "Apăsați **Creează factură avans** ④."
+msgstr "Click **Create Advance Invoice** ④."
+
+msgid "![Fereastra Factură avans cu TVA, completată pentru un furnizor](images/avi_01_factura_avans.png)"
+msgstr "![The Advance Invoice with VAT window, filled in for a vendor](images/avi_01_factura_avans.png)"
+
+msgid "Fereastra Factură avans cu TVA, completată pentru un furnizor"
+msgstr "The Advance Invoice with VAT window, filled in for a vendor"
+
+msgid "Odoo deschide factura în **Ciornă**. Completați **Referință factură** cu numărul de pe documentul furnizorului."
+msgstr "Odoo opens the invoice in **Draft** state. Fill in **Bill Reference** with the number from the vendor's document."
+
+msgid "2. Schimbați contul avansului"
+msgstr "2\\. Change the down payment account"
+
+msgid "Fereastra propune contul 4091 pentru orice furnizor, deci îl corectați cât timp factura este în **Ciornă**."
+msgstr "The window proposes account 4091 for any vendor, so you correct it while the invoice is in **Draft** state."
+
+msgid "În pagina **Linii factură**, schimbați contul liniei ①:"
+msgstr "On the **Invoice Lines** tab, change the account of line ①:"
+
+msgid "409300, pentru imobilizări corporale, de exemplu utilaje și clădiri;"
+msgstr "409300, for tangible fixed assets, for example equipment and buildings;"
+
+msgid "409400, pentru imobilizări necorporale, de exemplu licențe."
+msgstr "409400, for intangible fixed assets, for example licenses."
+
+msgid "![Linia facturii de avans, cu alegerea contului 409300](images/avi_02_cont_linie.png)"
+msgstr "![The down payment invoice line, with the selection of account 409300](images/avi_02_cont_linie.png)"
+
+msgid "Linia facturii de avans, cu alegerea contului 409300"
+msgstr "The down payment invoice line, with the selection of account 409300"
+
+msgid "3. Schimbați contul furnizorului"
+msgstr "3\\. Change the vendor account"
+
+msgid "În pagina **Elemente jurnal**, pe linia cu totalul facturii, schimbați contul furnizorului din 401 în 404100."
+msgstr "On the **Journal Items** tab, on the line with the invoice total, change the vendor account from 401 to 404100."
+
+msgid "Verificați că nota folosește 4093 și 404, apoi apăsați **Confirmă**."
+msgstr "Check that the entry uses 4093 and 404, then click **Confirm**."
+
+msgid "![Elementele de jurnal ale avansului, cu 409300 pe debit și 404100 pe credit](images/avi_03_elemente.png)"
+msgstr "![The journal items of the down payment, with 409300 on debit and 404100 on credit](images/avi_03_elemente.png)"
+
+msgid "Elementele de jurnal ale avansului, cu 409300 pe debit și 404100 pe credit"
+msgstr "The journal items of the down payment, with 409300 on debit and 404100 on credit"
+
+msgid "În exemplu, avansul de 9.000 de lei este pe 4093 ①, iar TVA de 1.890 de lei este pe 4426. Totalul de 10.890 de lei este pe 404 ②."
+msgstr "In the example, the down payment of 9,000 lei is on 4093 ①, and the VAT of 1,890 lei is on 4426. The total of 10,890 lei is on 404 ②."
+
+msgid "4. Plătiți avansul"
+msgstr "4\\. Pay the down payment"
+
+msgid "Apăsați **Plătește** sau reconciliați plata din extrasul de cont cu factura."
+msgstr "Click **Pay** or reconcile the payment from the bank statement with the invoice."
+
+msgid "Plata închide contul 404. Avansul rămâne pe 4093 până când primiți factura finală."
+msgstr "The payment closes account 404. The down payment remains on 4093 until you receive the final invoice."
+
+msgid "5. Scădeți avansul din factura finală"
+msgstr "5\\. Deduct the down payment from the final invoice"
+
+msgid "Creați factura finală a aceluiași furnizor, cu imobilizarea pe contul ei, de exemplu 213100."
+msgstr "Create the final invoice from the same vendor, with the fixed asset on its account, for example 213100."
+
+msgid "Schimbați contul furnizorului în 404100, la fel ca pe factura de avans."
+msgstr "Change the vendor account to 404100, the same as on the down payment invoice."
+
+msgid "În pagina **Avansuri**, selectați factura de avans ① și apăsați **Aplică avansuri selectate** ②."
+msgstr "On the **Advances** tab, select the down payment invoice ① and click **Apply Selected Advances** ②."
+
+msgid "![Pagina Avansuri a facturii finale, cu avansul selectat](images/avi_04_avansuri.png)"
+msgstr "![The Advances tab of the final invoice, with the down payment selected](images/avi_04_avansuri.png)"
+
+msgid "Pagina Avansuri a facturii finale, cu avansul selectat"
+msgstr "The Advances tab of the final invoice, with the down payment selected"
+
+msgid "Odoo adaugă linia **Regularizare avans** ①, cu minus, pe același cont 409300 și cu taxa de pe avans."
+msgstr "Odoo adds the **Advance settlement** line ①, with a minus sign, on the same account 409300 and with the tax of the down payment."
+
+msgid "![Factura finală, cu linia de regularizare pe contul 409300](images/avi_05_regularizare.png)"
+msgstr "![The final invoice, with the settlement line on account 409300](images/avi_05_regularizare.png)"
+
+msgid "Factura finală, cu linia de regularizare pe contul 409300"
+msgstr "The final invoice, with the settlement line on account 409300"
+
+msgid "Verificați totalul, apoi apăsați **Confirmă** ②."
+msgstr "Check the total, then click **Confirm** ②."
+
+msgid "6. Verificați notele contabile"
+msgstr "6\\. Check the journal entries"
+
+msgid "![Elementele de jurnal ale facturii finale, cu avansul scăzut](images/avi_06_elemente.png)"
+msgstr "![The journal items of the final invoice, with the down payment deducted](images/avi_06_elemente.png)"
+
+msgid "Elementele de jurnal ale facturii finale, cu avansul scăzut"
+msgstr "The journal items of the final invoice, with the down payment deducted"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Sumă"
+msgstr "Amount"
+
+msgid "Avans"
+msgstr "Down payment"
+
+msgid "4093"
+msgstr "4093"
+
+msgid "404"
+msgstr "404"
+
+msgid "9.000 lei"
+msgstr "9,000 lei"
+
+msgid "Avans, TVA"
+msgstr "Down payment, VAT"
+
+msgid "4426"
+msgstr "4426"
+
+msgid "1.890 lei"
+msgstr "1,890 lei"
+
+msgid "Plata avansului"
+msgstr "Payment of the down payment"
+
+msgid "5121"
+msgstr "5121"
+
+msgid "10.890 lei"
+msgstr "10,890 lei"
+
+msgid "Factura finală, utilaj"
+msgstr "Final invoice, equipment"
+
+msgid "2131"
+msgstr "2131"
+
+msgid "30.000 lei"
+msgstr "30,000 lei"
+
+msgid "Factura finală, avans scăzut"
+msgstr "Final invoice, down payment deducted"
+
+msgid "-9.000 lei"
+msgstr "-9,000 lei"
+
+msgid "Factura finală, TVA"
+msgstr "Final invoice, VAT"
+
+msgid "4.410 lei"
+msgstr "4,410 lei"
+
+msgid "După confirmare, soldul contului 4093 pentru acest avans este zero, iar restul de plată este 25.410 lei."
+msgstr "After confirmation, the balance of account 4093 for this down payment is zero, and the amount left to pay is 25,410 lei."
+
+msgid "Avansurile care nu au încă o factură finală apar în **Contabilitate → Clienți → Avansuri neregularizate**."
+msgstr "Down payments that do not yet have a final invoice appear in **Accounting → Customers → Unreconciled Advances**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați confirmat avansul pe contul 4091."
+msgstr "You confirmed the down payment on account 4091."
+
+msgid "Apăsați **Resetare la Ciornă**, dacă perioada nu este blocată, și corectați conturile. Altfel, cereți contabilului o notă de corecție."
+msgstr "Click **Reset to Draft**, if the period is not locked, and correct the accounts. Otherwise, ask the accountant for a correction entry."
+
+msgid "Ați plătit avansul fără factură."
+msgstr "You paid the down payment without an invoice."
+
+msgid "Cereți factura de avans furnizorului. Nu deduceți TVA fără factură."
+msgstr "Ask the vendor for the down payment invoice. Do not deduct VAT without an invoice."
+
+msgid "Imobilizarea se construiește în mai multe etape."
+msgstr "The fixed asset is built in several stages."
+
+msgid "Facturile de lucrări se înregistrează pe contul 231 până la recepția finală, iar avansul rămâne pe 4093 până la regularizare. Verificați cu contabilul."
+msgstr "Record the works invoices on account 231 until the final acceptance, and the down payment remains on 4093 until settlement. Check with the accountant."
+
+msgid "Cumpărați o clădire sau un teren."
+msgstr "You buy a building or land."
+
+msgid "Între firme înregistrate în scopuri de TVA se aplică de regulă taxarea inversă, deci nota din exemplu nu se potrivește. Întrebați contabilul."
+msgstr "Between companies registered for VAT, the reverse charge usually applies, so the entry in the example does not fit. Ask the accountant."
+
+msgid "Furnizorul sau firma dumneavoastră aplică TVA la încasare."
+msgstr "The vendor or your company applies VAT on payment."
+
+msgid "TVA se deduce la plată și trece întâi prin 4428. Verificați taxa cu contabilul."
+msgstr "The VAT is deducted at payment and goes through 4428 first. Check the tax with the accountant."
+
+msgid "Furnizorul este din străinătate."
+msgstr "The vendor is from abroad."
+
+msgid "Taxarea inversă și cursul valutar au reguli separate. Verificați factura cu contabilul."
+msgstr "The reverse charge and the exchange rate have separate rules. Check the invoice with the accountant."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Facturi de avans cu TVA (clienți 419 și furnizori 4091)](facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md)"
+msgstr "[Advance invoices with VAT – Customers (419) and Vendors (4091)](facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md)"
+
+msgid "[Mijloace fixe](mijloace-fixe.md)"
+msgstr "[Fixed assets](mijloace-fixe.md)"
+
+msgid "**Proces:** CB034"
+msgstr "**Process:** CB034"
+

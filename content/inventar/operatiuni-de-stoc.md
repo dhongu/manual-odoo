@@ -10,6 +10,7 @@ bon-de-consum
 consum-pe-proiect
 custodie
 trasabilitate-loturi
+documente-gestiune
 definire-reguli-de-comandare
 instrumente-de-reaprovizionare
 ```

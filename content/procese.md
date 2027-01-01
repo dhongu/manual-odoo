@@ -43,6 +43,7 @@ procese/vanzari
 | AC011 | Consolidare comandă de achiziție pe mai multe linii, cu declanșare amânată | [Comenzi către furnizori din deviz](achizitii/comenzi-din-deviz.md) |
 | AC012 | Rutare furnizor pe sub-componentă (excepție la furnizorul implicit) | [Comenzi către furnizori din deviz](achizitii/comenzi-din-deviz.md) |
 | AC013 | Avertisment lipsă furnizor implicit la generarea automată a comenzii de achiziție | [Produse fără furnizor](achizitii/produse-fara-furnizor.md) |
+| AC014 | Generare cod UIT pe recepție | [Declararea transporturilor în RO e-Transport](contabilitate/e-transport.md) |
 | AC015 | Import prețuri de furnizor pe produse | [Import prețuri de furnizor pe produse](achizitii/import-preturi-de-furnizor-pe-produse.md) |
 | AC016 | Comenzi de achiziție în EUR, facturate în lei | [Comandă în EUR, factură în lei](achizitii/comanda-in-eur-factura-in-lei.md) |
 
@@ -55,11 +56,37 @@ procese/vanzari
 | CR003 | Gestionare oportunități pierdute | [Gestionare oportunități pierdute](crm/gestionare-oportunitati-pierdute.md) |
 | CR004 | Creare oportunitate și trimitere oferte | [Creare oportunitate și trimitere oferte](crm/creare-oportunitate-trimitere-oferte.md) |
 
+## Calitate
+
+| Cod | Proces | Articole |
+|---|---|---|
+| QC000 | Configurare punct de control calitate | [Control de calitate](productie/control-calitate.md) |
+| QC001 | Control calitate la recepție | [Control de calitate](productie/control-calitate.md) |
+| QC002 | Control calitate la producție | [Control de calitate](productie/control-calitate.md) |
+| QC003 | Control calitate pre-ambalare și pre-livrare | [Control de calitate](productie/control-calitate.md) |
+
 ## Cheltuieli
 
 | Cod | Proces | Articole |
 |---|---|---|
 | CH001 | [Înregistrare cheltuială nouă](procese/ch001.md) | [Aprobarea și rambursarea cheltuielilor](cheltuieli/aprobare-si-rambursare-cheltuieli.md)<br>[Înregistrare cheltuială nouă](cheltuieli/inregistrare-cheltuiala-noua.md) |
+
+## Configurare de bază
+
+| Cod | Proces | Articole |
+|---|---|---|
+| PB000 | Configurare inițială bază de date | [Configurarea inițială a companiei](administrare/configurare-initiala.md) |
+| PB001 | Gestionare Utilizatori | [Utilizatori și drepturi de acces](administrare/utilizatori.md) |
+| PB002 | Gestionare Jurnale | [Configurarea jurnalelor](contabilitate/jurnale-contabile.md) |
+| PB003 | Gestionare Monede | [Monede și cursuri de schimb](contabilitate/monede-si-cursuri.md) |
+| PB004 | Gestionare Metode de plată | [Configurarea metodelor de plată](contabilitate/metode-de-plata.md) |
+| PB005 | Gestionare Categorii de produse | [Categorii de produse](inventar/categorii-de-produse.md) |
+| PB006 | Definire Produs de Tip Serviciu | [Produse de tip serviciu](inventar/produs-serviciu.md) |
+| PB007 | Termene de plată | [Termene de plată în rate și în zile lucrătoare](contabilitate/termene-plata.md) |
+| PB009 | Gestionare Metode de Expediere | [Calculul costului de transport](vanzari/cost-transport.md) |
+| PB014 | Configurare Categorie de Produs Servicii Transport | [Calculul costului de transport](vanzari/cost-transport.md) |
+| PB015 | Aviz, Receptie, Transferuri, Facturi | [NIR, aviz de însoțire și alte documente de gestiune și transport](inventar/documente-gestiune.md) |
+| PB016 | Configurare multi-company | [Lucrul cu mai multe companii](administrare/mai-multe-companii.md) |
 
 ## Contabilitate
 
@@ -73,13 +100,17 @@ procese/vanzari
 | CB007 | Registru de casă | [Registrul de casă](casierie/01-registrul-de-casa.md) |
 | CB008 | [Înregistrare avans client pe pro-forma](procese/cb008.md) | [Înregistrare avans client pe pro-formă](contabilitate/inregistrare-avans-client-pe-pro-forma.md) |
 | CB009 | [Urmărire plăți facturi scadente](procese/cb009.md) | [Urmărire plăți facturi scadente](contabilitate/urmarire-plati-facturi-scadente.md) |
+| CB010 | Inițializare conturi contabile | [Administrarea planului de conturi](contabilitate/plan-de-conturi.md)<br>[Preluarea soldurilor inițiale](contabilitate/solduri-initiale.md) |
 | CB011 | Înregistrare plată bon fiscal cu CUI | [Înregistrare plată bon fiscal cu CUI](contabilitate/inregistrare-plata-bon-fiscal-cu-cui.md) |
 | CB012 | Rapoarte standard Odoo | [Rapoarte standard Odoo](contabilitate/rapoarte-standard-odoo.md) |
 | CB013 | [Închidere de lună](procese/cb047.md) | [Închiderea de lună – checklist de închidere a perioadei](contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)<br>[Închiderea veniturilor și cheltuielilor prin contul 121](contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md)<br>[Situații lunare, validare și blocarea perioadei](contabilitate/situatii-lunare-validare-si-blocarea-perioadei.md) |
 | CB014 | [Generare declarația 300](procese/cb044.md) | [Decontul de TVA (D300) – generare, verificare și depunere](contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.md) |
 | CB015 | [Generare declarația 394](procese/cb046.md) | [Declarația 394 (D394) – generare, verificare și depunere](contabilitate/declaratia-394-d394-generare-verificare-si-depunere.md) |
+| CB016 | Generare declarația SAF-T | [Declarația SAF-T (D406)](contabilitate/saft.md) |
+| CB017 | Acordare bunuri de protocol | [Bunuri oferite ca protocol](contabilitate/bunuri-de-protocol.md) |
 | CB019 | [Generare raport Intrastat](procese/cb019.md) | [Generare raport Intrastat](contabilitate/generare-raport-intrastat.md) |
 | CB020 | [Modele de reconciliere](procese/cb004.md) | [Modele de reconciliere](contabilitate/modele-de-reconciliere.md) |
+| CB021 | Centre de cost și bugete pe proiecte | [Contabilitate analitică și bugete](contabilitate/analitic.md) |
 | CB022 | [Decont de cheltuieli din avans de trezorerie (542) și diurnă](procese/cb022.md) | [Decont cu card de firmă și sold 542](contabilitate/decont-de-cheltuieli-card-de-firma-si-sold-542.md)<br>[Decont de cheltuieli din avans de trezorerie (542) și diurnă](contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md) |
 | CB023 | Cheltuieli și venituri înregistrate în avans (4711/4721) | [Cheltuieli și venituri înregistrate în avans (4711/4721)](contabilitate/cheltuieli-si-venituri-inregistrate-in-avans-4711-4721.md) |
 | CB024 | Reevaluare valutară lunară (OMFP 1802, fără stornare) | [Reevaluare valutară lunară (OMFP 1802, fără stornare)](contabilitate/reevaluare-valutara-lunara-omfp-1802-fara-stornare.md) |
@@ -91,7 +122,11 @@ procese/vanzari
 | CB030 | [Confirmarea soldurilor cu partenerii (Extras de cont)](procese/cb030.md) | [Confirmarea soldurilor cu partenerii (Extras de cont)](contabilitate/confirmarea-soldurilor-cu-partenerii-extras-de-cont.md)<br>[Confirmări de sold: trimitere și răspunsuri](contabilitate/confirmarea-soldurilor-cu-partenerii-trimitere-si-raspunsuri.md) |
 | CB031 | [D390 — Declarație recapitulativă UE](procese/cb031.md) | [D390 — Declarație recapitulativă UE](contabilitate/d390-declaratie-recapitulativa-ue.md) |
 | CB033 | [Import note salarii](procese/cb033.md) | [Import note salarii](contabilitate/import-note-salarii.md) |
+| CB034 | Factură de avans pentru imobilizări | [Avans pentru imobilizări](contabilitate/avans-pentru-imobilizari.md) |
+| CB035 | Plăți salarii confidențiale în extrasele bancare | [Plata salariilor în extrasele bancare](contabilitate/import-extrase-bancare.md) |
 | CB036 | [Subvenții și fonduri nerambursabile](procese/cb036.md) | [Subvenții: cererea de rambursare și finalizarea](contabilitate/subventii-cereri-de-rambursare.md)<br>[Subvenții și fonduri nerambursabile](contabilitate/subventii-si-fonduri-nerambursabile.md) |
+| CB037 | Alimentare carduri de firmă ale angajaților | [Alimentarea cardurilor de firmă](contabilitate/alimentarea-cardurilor.md) |
+| CB038 | Copiere cont și distribuție analitică pe liniile facturii de furnizor | [Contabilitate analitică și bugete](contabilitate/analitic.md) |
 | CB041 | [Închiderea veniturilor și cheltuielilor prin contul 121](procese/cb047.md) | [Închiderea veniturilor și cheltuielilor prin contul 121](contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md) |
 | CB042 | [Impozitul pe profit: calcul, D101 și registrul de evidență fiscală](procese/cb042.md) | [Declarația 101 și registrul de evidență fiscală](contabilitate/declaratia-101-si-registrul-de-evidenta-fiscala.md)<br>[Impozitul pe profit: calcul, D101 și registrul de evidență fiscală](contabilitate/impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md) |
 | CB043 | Jurnale de TVA – vânzări și cumpărări | [Jurnale de TVA – vânzări și cumpărări](contabilitate/jurnale-de-tva-vanzari-si-cumparari.md) |
@@ -115,6 +150,14 @@ procese/vanzari
 | DC001 | Gestionare documente | [Gestionare documente](documente/gestionare-documente.md) |
 | DC002 | Creare etichete | [Creare etichete](documente/creare-etichete.md) |
 | DC003 | Partajare și drepturi de acces | [Partajare și drepturi de acces](documente/partajare-si-drepturi-de-acces.md) |
+
+## Echipamente
+
+| Cod | Proces | Articole |
+|---|---|---|
+| EQ001 | Configurare categorie de echipamente | [Evidența echipamentelor](service/echipamente.md) |
+| EQ004 | Definire loc functional | [Evidența echipamentelor](service/echipamente.md) |
+| EQ005 | Definire echipament | [Evidența echipamentelor](service/echipamente.md) |
 
 ## Esențiale
 
@@ -147,6 +190,13 @@ procese/vanzari
 | HP003 | Configurare politici SLA | [Configurare politici SLA](helpdesk/configurare-politici-sla.md) |
 | HP004 | Creare tichet manual | [Creare tichet manual](helpdesk/creare-tichet-manual.md) |
 | HP005 | Operare tichete recepționate | [Operare tichete recepționate](helpdesk/operare-tichete-receptionate.md) |
+
+## Întreținere
+
+| Cod | Proces | Articole |
+|---|---|---|
+| MT001 | Gestionare echipamente | [Evidența echipamentelor](service/echipamente.md) |
+| MT002 | Gestionare cereri de întreținere echipamente | [Cereri de întreținere](service/cereri-de-intretinere.md) |
 
 ## Marketing E-mail
 
@@ -198,6 +248,8 @@ procese/vanzari
 | PD003 | [Definire centre de lucru](procese/pd001.md) | [Definire centre de lucru](productie/definire-centre-de-lucru.md) |
 | PD004 | [Comenzi de producție](procese/pd004.md) | [Comenzi de producție](productie/comenzi-de-productie.md) |
 | PD005 | [Gestionare comenzi de lucru](procese/pd004.md) | [Gestionare comenzi de lucru](productie/gestionare-comenzi-de-lucru.md) |
+| PD006 | Planificarea producției necesar de materiale | [Planificarea materialelor și a capacității](productie/planificarea-materialelor-si-capacitatii.md) |
+| PD007 | Planificarea producției - afișare încărcare posturi de lucru | [Planificarea materialelor și a capacității](productie/planificarea-materialelor-si-capacitatii.md) |
 | PD008 | [Gestionare comenzi de dezmembrare](procese/pd008.md) | [Gestionare comenzi de dezmembrare](productie/gestionare-comenzi-de-dezmembrare.md) |
 | PD009 | Rapoarte de producție standard | [Rapoarte de producție standard](productie/rapoarte-de-productie-standard.md) |
 | PD015 | [Vânzare de produse de tip kit](procese/pd015.md) | [Produs de tip set](productie/produs-de-tip-set.md) |
@@ -230,6 +282,12 @@ procese/vanzari
 | PS010 | Închiderea sesiunii de casă și raportul Z | [Închiderea casei și raportul Z](punct-de-vanzare/inchidere-casa.md)<br>[Închiderea casei: raportul Z în Odoo](punct-de-vanzare/inchidere-casa-raport-z.md) |
 | PS011 | Reduceri și promoții la punctul de vânzare | [Prețuri, reduceri și promoții la casă](punct-de-vanzare/preturi-casa.md) |
 | PS012 | Rapoarte și analiza vânzărilor din punctul de vânzare | [Rapoartele punctului de vânzare](punct-de-vanzare/rapoarte-pos.md) |
+
+## Reparații
+
+| Cod | Proces | Articole |
+|---|---|---|
+| RP001 | Procesare comandă de reparație | [Reparații pentru clienți](service/reparatii.md) |
 
 ## Resurse umane
 

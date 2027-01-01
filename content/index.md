@@ -9,6 +9,7 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „decont” 
 
 procese
 procese-esentiale
+administrare
 contacte
 crm
 vanzari
@@ -26,6 +27,7 @@ proiecte
 planificare
 helpdesk
 munca-de-teren
+service
 marketing-e-mail
 marketing-social
 sondaje
