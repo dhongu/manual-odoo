@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/bon-pos.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/bon-pos.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Bon fiscal din punctul de vânzare: configurare" href="bon-pos-configurare.html"><link rel="prev" title="Punctul de vânzare" href="punctul-de-vanzare.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/bon-pos.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Vânzarea cu factură la casă" href="factura-la-casa.html"><link rel="prev" title="Deschiderea casei și mișcările de numerar" href="deschidere-casa.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/bon-pos.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -496,6 +496,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generare raport Intrastat</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">Declarația vamală de import (DVI) în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: onorariul comisionarului vamal și urmărirea declarațiilor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/taxare-inversa.html">Taxarea inversă la vânzarea din magazin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/sgr.html">Garanția SGR: vânzare, returnare și decontare</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/mijloace-fixe-leasing-si-subventii.html">Mijloace fixe, leasing și subvenții</a><input aria-label="Afișează sau ascunde capitolul Mijloace fixe, leasing și subvenții" class="toctree-checkbox" id="toctree-checkbox-39" name="toctree-checkbox-39" role="switch" type="checkbox"/><label for="toctree-checkbox-39"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -603,12 +605,18 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="punctul-de-vanzare.html">Punctul de vânzare</a><input aria-label="Afișează sau ascunde capitolul Punctul de vânzare" checked="" class="toctree-checkbox" id="toctree-checkbox-57" name="toctree-checkbox-57" role="switch" type="checkbox"/><label for="toctree-checkbox-57"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="configurare-pos.html">Configurarea punctului de vânzare și a metodelor de plată</a></li>
 <li class="toctree-l3"><a class="reference internal" href="bon-pos-configurare.html">Bon fiscal din punctul de vânzare: configurare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pregatire-produse.html">Pregătirea produselor pentru casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deschidere-casa.html">Deschiderea casei și mișcările de numerar</a></li>
+<li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="factura-la-casa.html">Vânzarea cu factură la casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preturi-casa.html">Prețuri, reduceri și promoții la casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">Retururi în magazin</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa.html">Închiderea casei și raportul Z</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-raport-z.html">Închiderea casei: raportul Z în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-vanzari-magazin.html">Închiderea casei: vânzările din magazin</a></li>
-<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">Retururi în magazin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rapoarte-pos.html">Rapoartele punctului de vânzare</a></li>
 </ul>
 </li>
 </ul>
@@ -743,71 +751,71 @@
         <article role="main" id="furo-main-content">
           <section id="bon-fiscal-din-punctul-de-vanzare">
 <span id="bon-fiscal-din-punctul-de-vânzare"></span><h1>Bon fiscal din punctul de vânzare<a class="headerlink" href="#bon-fiscal-din-punctul-de-vanzare" title="Link to this heading">¶</a></h1>
-<p>La vânzarea în magazin, Odoo pregătește bonul fiscal pentru casa de marcat odată cu validarea plății. Casierul vinde, încasează și verifică bonul fără să tasteze din nou produsele pe casă.</p>
+<p>La vânzarea în magazin, Odoo pregătește bonul fiscal odată cu validarea plății și îl trimite la casa de marcat. Casierul lucrează astfel într-un singur loc și nu mai introduce produsele a doua oară, pe casa de marcat.</p>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Casa de marcat este configurată în Odoo (vedeți <a class="reference internal" href="bon-pos-configurare.html"><span class="std std-doc">Bon fiscal din punctul de vânzare: configurare</span></a>).</p></li>
-<li><p>Sesiunea este deschisă (vedeți <a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Închiderea casei și raportul Z</span></a>).</p></li>
-<li><p>Programul casei de marcat de pe calculator este pornit, pentru transportul prin fișier.</p></li>
+<li><p>Casa de marcat este legată de punctul de vânzare (vedeți <a class="reference internal" href="bon-pos-configurare.html"><span class="std std-doc">Bon fiscal din punctul de vânzare: configurare</span></a>).</p></li>
+<li><p>Casa este deschisă, cu numerarul din sertar numărat (vedeți <a class="reference internal" href="deschidere-casa.html"><span class="std std-doc">Deschiderea casei și mișcările de numerar</span></a>).</p></li>
+<li><p>Programul casei de marcat este pornit pe calculator, deoarece el preia bonurile trimise de Odoo.</p></li>
 </ul>
 </section>
 <section id="adaugati-produsele">
 <span id="1-adăugați-produsele"></span><h2>1. Adăugați produsele<a class="headerlink" href="#adaugati-produsele" title="Link to this heading">¶</a></h2>
+<p>Ecranul de vânzare are comanda în stânga și produsele în dreapta, grupate pe categorii. Pentru a pregăti comanda:</p>
 <ul class="simple">
-<li><p>Deschideți punctul de vânzare și apăsați pe produsele cumpărate.</p></li>
+<li><p>Scanați codul de bare al produsului sau apăsați pe produs în listă ①. La fiecare apăsare, cantitatea crește cu o unitate.</p></li>
+<li><p>Dacă clientul cumpără mai multe bucăți, selectați linia, apăsați <strong>Cant</strong> și introduceți cantitatea. Tastatura de pe ecran apare după ce selectați o linie.</p></li>
+<li><p>Dacă ați adăugat un produs greșit, selectați linia lui și apăsați <strong>⌫</strong> până când linia dispare.</p></li>
+<li><p>Comparați <strong>Total</strong> cu produsele de pe tejghea, apoi apăsați <strong>Plată</strong> ② pentru a trece la încasare.</p></li>
 </ul>
-<p>Odoo adună produsele pe bon și calculează <strong>Total</strong>.</p>
 <p><img alt="Ecranul de vânzare cu două căni și o agendă pe bon, totalul și butonul Plată" src="../_images/bon_01_vanzare.png" /></p>
-<ul class="simple">
-<li><p>Apăsați <strong>Plată</strong>.</p></li>
-</ul>
 </section>
 <section id="incasati-si-validati">
 <span id="2-încasați-și-validați"></span><h2>2. Încasați și validați<a class="headerlink" href="#incasati-si-validati" title="Link to this heading">¶</a></h2>
+<p>Ecranul de plată arată suma de încasat și metodele de plată configurate pentru casa dumneavoastră.</p>
 <ul class="simple">
-<li><p>Alegeți metoda de plată, de exemplu <strong>Numerar</strong> sau <strong>Card</strong>, și verificați suma.</p></li>
-<li><p>Apăsați <strong>Validează</strong>.</p></li>
+<li><p>Alegeți metoda cu care plătește clientul ①, de exemplu <strong>Numerar</strong> sau <strong>Card</strong>. Odoo propune întreaga sumă rămasă de plată ②.</p></li>
+<li><p>La plata în numerar, introduceți suma primită de la client, iar Odoo calculează restul pe care trebuie să îl dați înapoi.</p></li>
+<li><p>Apăsați <strong>Validează</strong> ③ pentru a încheia vânzarea și a trimite bonul fiscal la casa de marcat.</p></li>
 </ul>
-<p>Odoo afișează ecranul <strong>Valoare plătită</strong>.</p>
-<p><img alt="Ecranul de plată cu metoda Numerar aleasă și butoanele Client, Factură și Validează" src="../_images/bon_02_plata.png" /></p>
-<p>Cu transportul prin fișier, browserul descarcă fișierul bonului, iar programul casei îl preia. Cu agentul local, comanda ajunge direct la casă.</p>
-<p><strong>Atenție:</strong> documentul tipărit cu butonul <strong>Tipăriți</strong> nu este bon fiscal. Nu îl dați clientului în locul bonului.</p>
-<ul class="simple">
-<li><p>Verificați că bonul a ieșit din casă, apoi apăsați <strong>Continuați</strong>.</p></li>
-</ul>
+<p><img alt="Ecranul de plată cu metoda Numerar, suma și butonul Validează" src="../_images/bon_02_plata.png" /></p>
+<p>Clientul poate plăti și o parte în numerar, iar restul cu cardul. În acest caz, introduceți suma plătită prin prima metodă, apoi alegeți a doua metodă pentru diferență.</p>
+<p>După validare, Odoo afișează ecranul <strong>Valoare plătită</strong>. Dacă legătura cu casa de marcat se face prin fișier, browserul descarcă fișierul bonului, iar programul casei îl preia și tipărește bonul.</p>
+<p>Verificați că bonul fiscal a ieșit din casa de marcat și dați-l clientului, apoi apăsați <strong>Continuați</strong> pentru următoarea vânzare.</p>
+<p><strong>Atenție:</strong> documentul tipărit cu <strong>Tipăriți</strong> este doar un rezumat al comenzii, nu un bon fiscal. Nu îl dați clientului în locul bonului.</p>
 </section>
 <section id="verificati-bonul-in-odoo">
 <span id="3-verificați-bonul-în-odoo"></span><h2>3. Verificați bonul în Odoo<a class="headerlink" href="#verificati-bonul-in-odoo" title="Link to this heading">¶</a></h2>
+<p>Odoo păstrează pe fiecare comandă starea bonului fiscal, astfel încât puteți verifica ulterior dacă bonul a fost emis.</p>
 <ul class="simple">
-<li><p>Deschideți <strong>Punct de vânzare → Comenzi → Comenzi</strong> și apoi comanda.</p></li>
-<li><p>Deschideți fila <strong>Fiscalizare AMEF</strong>.</p></li>
+<li><p>Deschideți <strong>Punct de vânzare → Comenzi → Comenzi</strong>, alegeți comanda și deschideți fila <strong>Fiscalizare AMEF</strong> ①.</p></li>
+<li><p>Verificați că <strong>Stare fiscalizare</strong> ② este <strong>Bon emis</strong> și că <strong>Serie bon fiscal</strong> ③ este seria casei dumneavoastră.</p></li>
 </ul>
-<p>Cu agentul sau driverul local, casa răspunde, iar <strong>Stare fiscalizare</strong> arată <strong>Bon emis</strong>. Odoo păstrează <strong>Serie bon fiscal</strong> și <strong>Număr bon fiscal</strong>. Fila <strong>Date ECR</strong> păstrează conținutul fișierului trimis casei.</p>
 <p><img alt="Comanda cu fila Fiscalizare AMEF, starea Bon emis, seria și numărul bonului" src="../_images/bon_03_bon_emis.png" /></p>
-<p>Cu transportul prin fișier, Odoo nu primește răspuns de la casă, iar <strong>Stare fiscalizare</strong> rămâne goală. Verificați bonul tipărit și, pentru evidență, înregistrați numărul lui (pasul 5).</p>
+<p>Când legătura se face prin fișier, casa de marcat nu trimite răspuns în Odoo, deci <strong>Stare fiscalizare</strong> rămâne goală chiar dacă bonul a ieșit. În această situație, bonul tipărit este singura dovadă. Pentru evidență, puteți înregistra numărul lui, ca la pasul 5.</p>
 </section>
 <section id="rezolvati-eroarea-casei-de-marcat">
 <span id="4-rezolvați-eroarea-casei-de-marcat"></span><h2>4. Rezolvați eroarea casei de marcat<a class="headerlink" href="#rezolvati-eroarea-casei-de-marcat" title="Link to this heading">¶</a></h2>
-<p>Dialogul <strong>Eroare casă de marcat</strong> apare când casa sau agentul răspunde cu o eroare, de exemplu „Lipsă hârtie”.</p>
-<p><img alt="Dialogul Eroare casă de marcat cu mesajul Lipsă hârtie și butoanele de reluare" src="../_images/bon_04_eroare.png" /></p>
+<p>Dacă aparatul este legat direct de Odoo și nu poate tipări bonul, apare fereastra <strong>Eroare casă de marcat</strong>, cu motivul primit de la aparat.</p>
 <ul class="simple">
-<li><p>Remediați cauza, de exemplu puneți hârtie în casă.</p></li>
-<li><p>Verificați dacă bonul a ieșit deja din casă.</p></li>
-<li><p>Apăsați <strong>Reîncearcă</strong> doar dacă bonul nu a ieșit.</p></li>
+<li><p>Remediați cauza arătată în mesaj, de exemplu puneți hârtie în casa de marcat.</p></li>
+<li><p>Verificați la aparat dacă bonul a ieșit totuși, deoarece eroarea poate apărea și după tipărire.</p></li>
+<li><p>Dacă bonul nu a ieșit, apăsați <strong>Reîncearcă</strong> ① pentru a-l trimite din nou.</p></li>
+<li><p>Dacă reluarea nu reușește, apăsați <strong>Descarcă și procesează manual</strong> ② și preluați fișierul descărcat cu programul casei.</p></li>
 </ul>
-<p><strong>Atenție:</strong> reluarea unui bon deja tipărit dublează vânzarea pe casă.</p>
-<p>Dacă bonul nu a ieșit, butonul <strong>Descarcă și procesează manual</strong> descarcă fișierul bonului, pentru a-l prelua cu programul casei.</p>
+<p><img alt="Fereastra Eroare casă de marcat cu mesajul Lipsă hârtie și butoanele de reluare" src="../_images/bon_04_eroare.png" /></p>
+<p><strong>Atenție:</strong> nu reluați un bon care a fost deja tipărit, deoarece vânzarea s-ar înregistra de două ori în casa de marcat.</p>
 </section>
 <section id="inregistrati-numarul-unui-bon-emis-de-casa">
 <span id="5-înregistrați-numărul-unui-bon-emis-de-casă"></span><h2>5. Înregistrați numărul unui bon emis de casă<a class="headerlink" href="#inregistrati-numarul-unui-bon-emis-de-casa" title="Link to this heading">¶</a></h2>
-<p>Folosiți acest pas când bonul a ieșit din casă, dar Odoo nu are numărul lui. Așa este mereu la transportul prin fișier.</p>
+<p>Folosiți acest pas când bonul a ieșit din casa de marcat, dar Odoo nu are numărul lui. Situația apare după o eroare sau când legătura cu aparatul se face prin fișier.</p>
 <ul class="simple">
-<li><p>Deschideți comanda, fila <strong>Fiscalizare AMEF</strong>.</p></li>
-<li><p>Completați <strong>Serie bon fiscal</strong> cu seria fiscală a casei și <strong>Număr bon fiscal</strong> cu numărul de pe bon.</p></li>
-<li><p>Apăsați <strong>Înregistrează bon fiscal</strong>.</p></li>
+<li><p>Deschideți comanda și fila <strong>Fiscalizare AMEF</strong> ①.</p></li>
+<li><p>Completați <strong>Serie bon fiscal</strong> ② cu seria casei de marcat și <strong>Număr bon fiscal</strong> ③ cu numărul tipărit pe bon.</p></li>
+<li><p>Apăsați <strong>Înregistrează bon fiscal</strong> ④, iar <strong>Stare fiscalizare</strong> devine <strong>Bon emis</strong>.</p></li>
 </ul>
-<p><strong>Stare fiscalizare</strong> devine <strong>Bon emis</strong>.</p>
+<p><img alt="Comanda cu eroare de fiscalizare, seria și numărul completate și butonul de înregistrare" src="../_images/bon_05_inregistrare.png" /></p>
 </section>
 <section id="cazuri-speciale">
 <h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
@@ -819,32 +827,29 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Fișierul bonului nu ajunge la casă</p></td>
+<tr class="row-even"><td><p>Fișierul bonului nu a ajuns la casa de marcat</p></td>
 <td><p>Verificați că bonul nu a ieșit, apoi deschideți comanda și apăsați <strong>Descarcă bonul</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Bonul nu a ieșit din casă</p></td>
-<td><p>Verificați pe casă, apoi apăsați <strong>Retipărește bonul fiscal</strong> pe comandă.</p></td>
+<tr class="row-odd"><td><p>Bonul nu a ieșit din casa de marcat</p></td>
+<td><p>Verificați întâi la aparat că bonul lipsește, apoi deschideți comanda și apăsați <strong>Retipărește bonul fiscal</strong>.</p></td>
 </tr>
 <tr class="row-even"><td><p>Clientul vrea încă un exemplar al bonului</p></td>
-<td><p>Casa nu emite copii ale bonului. Nu folosiți <strong>Retipărește bonul fiscal</strong>: butonul emite un bon nou și dublează vânzarea. La cerere, emiteți factură.</p></td>
+<td><p>Nu folosiți <strong>Retipărește bonul fiscal</strong>, deoarece butonul emite un bon nou și dublează vânzarea. La cerere, emiteți factură.</p></td>
 </tr>
 <tr class="row-odd"><td><p>Casa de marcat este defectă</p></td>
-<td><p>Anunțați imediat service-ul. Până la reparare, treceți vânzările în registrul special și dați clientului chitanță, iar la cerere factură.</p></td>
+<td><p>Anunțați imediat service-ul și păstrați dovada anunțului. Până la reparare, treceți vânzările în registrul special și dați clientului chitanță, iar la cerere factură.</p></td>
 </tr>
-<tr class="row-even"><td><p>Clientul firmă cere codul fiscal pe bon</p></td>
-<td><p>Unele case îl tipăresc. Vedeți setarea <strong>Tipărește codul fiscal al clientului pe bon</strong>. Peste 100 euro cu TVA, emiteți factură.</p></td>
+<tr class="row-even"><td><p>Clientul renunță înainte de plată</p></td>
+<td><p>Apăsați <strong>⋮</strong>, apoi <strong>Anulează comanda</strong>. Operațiunea nu are efect fiscal, fiindcă bonul nu a fost emis.</p></td>
 </tr>
 <tr class="row-odd"><td><p>Clientul cere factură</p></td>
-<td><p>Alegeți clientul și activați <strong>Factură</strong> pe ecranul de plată.</p></td>
+<td><p>Alegeți clientul înainte de plată și urmați pașii din <a class="reference internal" href="factura-la-casa.html"><span class="std std-doc">Vânzarea cu factură la casă</span></a>.</p></td>
 </tr>
 <tr class="row-even"><td><p>Clientul returnează marfa</p></td>
-<td><p>Vedeți <a class="reference internal" href="retururi-pos.html"><span class="std std-doc">Retururi în magazin</span></a>.</p></td>
+<td><p>Faceți returul din comanda inițială, ca în <a class="reference internal" href="retururi-pos.html"><span class="std std-doc">Retururi în magazin</span></a>.</p></td>
 </tr>
 <tr class="row-odd"><td><p>Clientul schimbă marfa</p></td>
-<td><p>Faceți returul și vânzarea nouă ca două operațiuni separate.</p></td>
-</tr>
-<tr class="row-even"><td><p>Plată cu cardul sau online</p></td>
-<td><p>Vedeți <strong>Plata cu cardul și plata online la vânzare</strong>.</p></td>
+<td><p>Faceți returul și vânzarea nouă ca două operațiuni separate, ca fiecare să aibă documentele ei.</p></td>
 </tr>
 </tbody>
 </table>
@@ -853,10 +858,11 @@
 <section id="articole-conexe">
 <h2>Articole conexe<a class="headerlink" href="#articole-conexe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p><a class="reference internal" href="bon-pos-configurare.html"><span class="std std-doc">Bon fiscal din punctul de vânzare: configurare</span></a></p></li>
-<li><p><a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Închiderea casei și raportul Z</span></a></p></li>
+<li><p><a class="reference internal" href="preturi-casa.html"><span class="std std-doc">Prețuri, reduceri și promoții la casă</span></a></p></li>
 <li><p><a class="reference internal" href="retururi-pos.html"><span class="std std-doc">Retururi în magazin</span></a></p></li>
+<li><p><a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Închiderea casei și raportul Z</span></a></p></li>
 </ul>
+<p><strong>Proces:</strong> PS006</p>
 </section>
 </section>
 
@@ -865,23 +871,23 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="bon-pos-configurare.html">
+          <a class="next-page" href="factura-la-casa.html">
               <div class="page-info">
                 <div class="context">
                   <span>Următorul</span>
                 </div>
-                <div class="title">Bon fiscal din punctul de vânzare: configurare</div>
+                <div class="title">Vânzarea cu factură la casă</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="punctul-de-vanzare.html">
+          <a class="prev-page" href="deschidere-casa.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Anteriorul</span>
                 </div>
                 
-                <div class="title">Punctul de vânzare</div>
+                <div class="title">Deschiderea casei și mișcările de numerar</div>
                 
               </div>
             </a>

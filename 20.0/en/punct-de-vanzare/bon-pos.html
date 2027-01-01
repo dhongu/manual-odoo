@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/bon-pos.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/bon-pos.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Fiscal receipt from the point of sale: configuration" href="bon-pos-configurare.html"><link rel="prev" title="Point of sale" href="punctul-de-vanzare.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/bon-pos.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Selling with an invoice at the register" href="factura-la-casa.html"><link rel="prev" title="Opening the register and cash movements" href="deschidere-casa.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/bon-pos.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -496,6 +496,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generate the Intrastat report</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">The import customs declaration (DVI) in Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: the customs broker fee and the follow-up of declarations</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/taxare-inversa.html">Reverse charge for store sales</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/sgr.html">The SGR deposit: sale, return and settlement</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/mijloace-fixe-leasing-si-subventii.html">Fixed assets, leases and grants</a><input aria-label="Toggle navigation of Fixed assets, leases and grants" class="toctree-checkbox" id="toctree-checkbox-39" name="toctree-checkbox-39" role="switch" type="checkbox"/><label for="toctree-checkbox-39"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -603,12 +605,18 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="punctul-de-vanzare.html">Point of sale</a><input aria-label="Toggle navigation of Point of sale" checked="" class="toctree-checkbox" id="toctree-checkbox-57" name="toctree-checkbox-57" role="switch" type="checkbox"/><label for="toctree-checkbox-57"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Fiscal receipt from the point of sale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="configurare-pos.html">Configuring the point of sale and the payment methods</a></li>
 <li class="toctree-l3"><a class="reference internal" href="bon-pos-configurare.html">Fiscal receipt from the point of sale: configuration</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pregatire-produse.html">Preparing products for the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deschidere-casa.html">Opening the register and cash movements</a></li>
+<li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Fiscal receipt from the point of sale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="factura-la-casa.html">Selling with an invoice at the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preturi-casa.html">Prices, discounts and promotions at the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">In-store returns</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa.html">Cash register closing and the Z report</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-raport-z.html">Cash register closing: the Z report in Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-vanzari-magazin.html">Cash register closing: in-store sales</a></li>
-<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">In-store returns</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rapoarte-pos.html">Point of sale reports</a></li>
 </ul>
 </li>
 </ul>
@@ -738,71 +746,71 @@
         <article role="main" id="furo-main-content">
           <section id="bon-fiscal-din-punctul-de-vanzare">
 <span id="bon-fiscal-din-punctul-de-vânzare"></span><h1>Fiscal receipt from the point of sale<a class="headerlink" href="#bon-fiscal-din-punctul-de-vanzare" title="Link to this heading">¶</a></h1>
-<p>For in-store sales, Odoo prepares the fiscal receipt for the cash register when you validate the payment. The cashier sells, takes the payment and checks the receipt without typing the products again on the cash register.</p>
+<p>For a sale in the store, Odoo prepares the fiscal receipt when the payment is validated and sends it to the fiscal cash register. This way, the cashier works in a single place and no longer enters the products a second time, on the fiscal cash register.</p>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>The cash register is configured in Odoo (see <a class="reference internal" href="bon-pos-configurare.html"><span class="std std-doc">Fiscal receipt from the point of sale: configuration</span></a>).</p></li>
-<li><p>The session is open (see <a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Cash register closing and the Z report</span></a>).</p></li>
-<li><p>The program of the cash register on the computer is running, for the file transport.</p></li>
+<li><p>The fiscal cash register is linked to the point of sale (see <a class="reference internal" href="bon-pos-configurare.html"><span class="std std-doc">Point of sale fiscal receipt: configuration</span></a>).</p></li>
+<li><p>The register is open, with the cash in the cash drawer counted (see <a class="reference internal" href="deschidere-casa.html"><span class="std std-doc">Opening the register and cash movements</span></a>).</p></li>
+<li><p>The program of the fiscal cash register is running on the computer, because it picks up the receipts sent by Odoo.</p></li>
 </ul>
 </section>
 <section id="adaugati-produsele">
 <span id="1-adăugați-produsele"></span><h2>1. Add the products<a class="headerlink" href="#adaugati-produsele" title="Link to this heading">¶</a></h2>
+<p>The sales screen has the order on the left and the products on the right, grouped by category. To prepare the order:</p>
 <ul class="simple">
-<li><p>Open the point of sale and click the purchased products.</p></li>
+<li><p>Scan the barcode of the product or click the product in the list ①. With each click, the quantity increases by one unit.</p></li>
+<li><p>If the customer buys several pieces, select the line, click <strong>Qty</strong> and enter the quantity. The on-screen keypad appears after you select a line.</p></li>
+<li><p>If you have added a wrong product, select its line and click <strong>⌫</strong> until the line disappears.</p></li>
+<li><p>Compare the <strong>Total</strong> with the products on the counter, then click <strong>Pay</strong> ② to move on to collecting the payment.</p></li>
 </ul>
-<p>Odoo adds the products to the receipt and calculates the <strong>Total</strong>.</p>
 <p><img alt="Sales screen with two mugs and a notebook on the receipt, the total and the Payment button" src="../_images/bon_01_vanzare.png" /></p>
-<ul class="simple">
-<li><p>Click <strong>Payment</strong>.</p></li>
-</ul>
 </section>
 <section id="incasati-si-validati">
 <span id="2-încasați-și-validați"></span><h2>2. Take the payment and validate<a class="headerlink" href="#incasati-si-validati" title="Link to this heading">¶</a></h2>
+<p>The payment screen shows the amount to collect and the payment methods configured for your register.</p>
 <ul class="simple">
-<li><p>Select the payment method, for example <strong>Cash</strong> or <strong>Card</strong>, and check the amount.</p></li>
-<li><p>Click <strong>Validate</strong>.</p></li>
+<li><p>Select the method with which the customer pays ①, for example <strong>Cash</strong> or <strong>Card</strong>. Odoo proposes the whole amount that remains to be paid ②.</p></li>
+<li><p>For a cash payment, enter the amount received from the customer, and Odoo calculates the change that you must give back.</p></li>
+<li><p>Click <strong>Validate</strong> ③ to complete the sale and send the fiscal receipt to the fiscal cash register.</p></li>
 </ul>
-<p>Odoo shows the <strong>Amount Paid</strong> screen.</p>
-<p><img alt="Payment screen with the Cash method selected and the Customer, Invoice and Validate buttons" src="../_images/bon_02_plata.png" /></p>
-<p>With the file transport, the browser downloads the receipt file and the program of the cash register takes it. With the local agent, the order goes directly to the cash register.</p>
-<p><strong>Warning:</strong> the document printed with the <strong>Print</strong> button is not a fiscal receipt. Do not give it to the customer instead of the receipt.</p>
-<ul class="simple">
-<li><p>Make sure that the receipt came out of the cash register, then click <strong>Continue</strong>.</p></li>
-</ul>
+<p><img alt="The payment screen with the Cash method, the amount and the Validate button" src="../_images/bon_02_plata.png" /></p>
+<p>The customer can also pay one part in cash and the rest by card. In this case, enter the amount paid with the first method, then select the second method for the difference.</p>
+<p>After validation, Odoo shows the <strong>Amount Paid</strong> screen. If the connection with the fiscal cash register is made through a file, the browser downloads the receipt file, and the cash register program picks it up and prints the receipt.</p>
+<p>Check that the fiscal receipt has come out of the cash register and give it to the customer, then click <strong>Continue</strong> for the next sale.</p>
+<p><strong>Warning:</strong> the document printed with <strong>Print</strong> is only a summary of the order, not a fiscal receipt. Do not give it to the customer instead of the receipt.</p>
 </section>
 <section id="verificati-bonul-in-odoo">
 <span id="3-verificați-bonul-în-odoo"></span><h2>3. Check the receipt in Odoo<a class="headerlink" href="#verificati-bonul-in-odoo" title="Link to this heading">¶</a></h2>
+<p>Odoo keeps the status of the fiscal receipt on each order, so you can check later whether the receipt was issued.</p>
 <ul class="simple">
-<li><p>Open <strong>Point of Sale → Orders → Orders</strong> and then the order.</p></li>
-<li><p>Open the <strong>AMEF Fiscalization</strong> tab.</p></li>
+<li><p>Open <strong>Point of Sale → Orders → Orders</strong>, select the order and open the <strong>AMEF Fiscalization</strong> tab ①.</p></li>
+<li><p>Check that the <strong>Fiscal State</strong> ② is <strong>Receipt Issued</strong> and that the <strong>Fiscal Receipt Series</strong> ③ is the series of your fiscal cash register.</p></li>
 </ul>
-<p>With the local agent or driver, the cash register replies and <strong>Fiscal State</strong> shows <strong>Receipt Issued</strong>. Odoo keeps the <strong>Fiscal Receipt Series</strong> and the <strong>Fiscal Receipt Number</strong>. The <strong>ECR data</strong> tab keeps the content of the file sent to the cash register.</p>
 <p><img alt="Order with the AMEF Fiscalization tab, the Receipt Issued state, the series and the number of the receipt" src="../_images/bon_03_bon_emis.png" /></p>
-<p>With the file transport, Odoo gets no reply from the cash register and <strong>Fiscal State</strong> stays empty. Check the printed receipt and, for your records, register its number (step 5).</p>
+<p>When the connection is made through a file, the fiscal cash register does not send a response to Odoo, so the <strong>Fiscal State</strong> stays empty even if the receipt has come out. In this situation, the printed receipt is the only proof. For record keeping, you can register its number, as in step 5.</p>
 </section>
 <section id="rezolvati-eroarea-casei-de-marcat">
 <span id="4-rezolvați-eroarea-casei-de-marcat"></span><h2>4. Solve the cash register error<a class="headerlink" href="#rezolvati-eroarea-casei-de-marcat" title="Link to this heading">¶</a></h2>
-<p>The <strong>Cash register error</strong> dialog appears when the cash register or the agent replies with an error, for example “Out of paper”.</p>
-<p><img alt="Cash register error dialog with the Out of paper message and the retry buttons" src="../_images/bon_04_eroare.png" /></p>
+<p>If the device is connected directly to Odoo and cannot print the receipt, the <strong>Cash register error</strong> window appears, with the reason received from the device.</p>
 <ul class="simple">
-<li><p>Remove the cause, for example put paper in the cash register.</p></li>
-<li><p>Check whether the receipt has already come out of the cash register.</p></li>
-<li><p>Click <strong>Retry</strong> only if the receipt did not come out.</p></li>
+<li><p>Fix the cause shown in the message, for example put paper in the fiscal cash register.</p></li>
+<li><p>Check on the device whether the receipt has come out after all, because the error can also occur after printing.</p></li>
+<li><p>If the receipt has not come out, click <strong>Retry</strong> ① to send it again.</p></li>
+<li><p>If the retry does not succeed, click <strong>Download &amp; handle manually</strong> ② and pick up the downloaded file with the program of the fiscal cash register.</p></li>
 </ul>
-<p><strong>Warning:</strong> if you retry a receipt that was already printed, you double the sale on the cash register.</p>
-<p>If the receipt did not come out, the <strong>Download &amp; handle manually</strong> button downloads the receipt file, so that you can load it with the program of the cash register.</p>
+<p><img alt="The Cash register error window with the out of paper message and the retry buttons" src="../_images/bon_04_eroare.png" /></p>
+<p><strong>Warning:</strong> do not retry a receipt that has already been printed, because the sale would be recorded twice in the fiscal cash register.</p>
 </section>
 <section id="inregistrati-numarul-unui-bon-emis-de-casa">
 <span id="5-înregistrați-numărul-unui-bon-emis-de-casă"></span><h2>5. Register the number of a receipt issued by the cash register<a class="headerlink" href="#inregistrati-numarul-unui-bon-emis-de-casa" title="Link to this heading">¶</a></h2>
-<p>Use this step when the receipt came out of the cash register but Odoo does not have its number. This always happens with the file transport.</p>
+<p>Use this step when the receipt has come out of the fiscal cash register, but Odoo does not have its number. This situation occurs after an error or when the connection with the device is made through a file.</p>
 <ul class="simple">
-<li><p>Open the order, the <strong>AMEF Fiscalization</strong> tab.</p></li>
-<li><p>Fill in <strong>Fiscal Receipt Series</strong> with the fiscal series of the cash register and <strong>Fiscal Receipt Number</strong> with the number on the receipt.</p></li>
-<li><p>Click <strong>Register Fiscal Receipt</strong>.</p></li>
+<li><p>Open the order and the <strong>AMEF Fiscalization</strong> tab ①.</p></li>
+<li><p>Fill in <strong>Fiscal Receipt Series</strong> ② with the series of the fiscal cash register and <strong>Fiscal Receipt Number</strong> ③ with the number printed on the receipt.</p></li>
+<li><p>Click <strong>Register Fiscal Receipt</strong> ④, and the <strong>Fiscal State</strong> changes to <strong>Receipt Issued</strong>.</p></li>
 </ul>
-<p><strong>Fiscal State</strong> becomes <strong>Receipt Issued</strong>.</p>
+<p><img alt="The order with a fiscalization error, the series and the number filled in and the registration button" src="../_images/bon_05_inregistrare.png" /></p>
 </section>
 <section id="cazuri-speciale">
 <h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
@@ -814,32 +822,29 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>The receipt file does not reach the cash register</p></td>
+<tr class="row-even"><td><p>The receipt file did not reach the fiscal cash register</p></td>
 <td><p>Make sure that the receipt did not come out, then open the order and click <strong>Download Receipt</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>The receipt did not come out of the cash register</p></td>
-<td><p>Check on the cash register, then click <strong>Reprint Fiscal Receipt</strong> on the order.</p></td>
+<tr class="row-odd"><td><p>The receipt has not come out of the fiscal cash register</p></td>
+<td><p>First check on the device that the receipt is missing, then open the order and click <strong>Reprint Fiscal Receipt</strong>.</p></td>
 </tr>
 <tr class="row-even"><td><p>The customer wants one more copy of the receipt</p></td>
-<td><p>The cash register does not issue copies of the receipt. Do not use <strong>Reprint Fiscal Receipt</strong>: the button issues a new receipt and doubles the sale. On request, issue an invoice.</p></td>
+<td><p>Do not use <strong>Reprint Fiscal Receipt</strong>, because the button issues a new receipt and doubles the sale. On request, issue an invoice.</p></td>
 </tr>
 <tr class="row-odd"><td><p>The cash register is broken</p></td>
-<td><p>Tell the service company immediately. Until the repair, write the sales in the special register and give the customer a hand-written cash receipt, and an invoice on request.</p></td>
+<td><p>Notify the service company immediately and keep the proof of the notification. Until the repair, record the sales in the special register and give the customer a payment receipt, and an invoice on request.</p></td>
 </tr>
-<tr class="row-even"><td><p>The business customer asks for the tax ID on the receipt</p></td>
-<td><p>Some cash registers print it. See the <strong>Print customer VAT on receipt</strong> setting. Over 100 euros including VAT, issue an invoice.</p></td>
+<tr class="row-even"><td><p>The customer cancels before payment</p></td>
+<td><p>Click <strong>⋮</strong>, then <strong>Cancel Order</strong>. The operation has no fiscal effect, because the receipt has not been issued.</p></td>
 </tr>
 <tr class="row-odd"><td><p>The customer asks for an invoice</p></td>
-<td><p>Select the customer and enable <strong>Invoice</strong> on the payment screen.</p></td>
+<td><p>Select the customer before payment and follow the steps in <a class="reference internal" href="factura-la-casa.html"><span class="std std-doc">Selling with an invoice at the register</span></a>.</p></td>
 </tr>
 <tr class="row-even"><td><p>The customer returns the goods</p></td>
-<td><p>See <a class="reference internal" href="retururi-pos.html"><span class="std std-doc">In-store returns</span></a>.</p></td>
+<td><p>Make the return from the initial order, as in <a class="reference internal" href="retururi-pos.html"><span class="std std-doc">Returns in the store</span></a>.</p></td>
 </tr>
 <tr class="row-odd"><td><p>The customer exchanges the goods</p></td>
-<td><p>Do the return and the new sale as two separate operations.</p></td>
-</tr>
-<tr class="row-even"><td><p>Card or online payment</p></td>
-<td><p>See <strong>Card and online payment on sale</strong>.</p></td>
+<td><p>Make the return and the new sale as two separate operations, so that each of them has its own documents.</p></td>
 </tr>
 </tbody>
 </table>
@@ -848,10 +853,11 @@
 <section id="articole-conexe">
 <h2>Related articles<a class="headerlink" href="#articole-conexe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p><a class="reference internal" href="bon-pos-configurare.html"><span class="std std-doc">Fiscal receipt from the point of sale: configuration</span></a></p></li>
-<li><p><a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Cash register closing and the Z report</span></a></p></li>
+<li><p><a class="reference internal" href="preturi-casa.html"><span class="std std-doc">Prices, discounts and promotions at the register</span></a></p></li>
 <li><p><a class="reference internal" href="retururi-pos.html"><span class="std std-doc">In-store returns</span></a></p></li>
+<li><p><a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Cash register closing and the Z report</span></a></p></li>
 </ul>
+<p><strong>Process:</strong> PS006</p>
 </section>
 </section>
 
@@ -860,23 +866,23 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="bon-pos-configurare.html">
+          <a class="next-page" href="factura-la-casa.html">
               <div class="page-info">
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Fiscal receipt from the point of sale: configuration</div>
+                <div class="title">Selling with an invoice at the register</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="punctul-de-vanzare.html">
+          <a class="prev-page" href="deschidere-casa.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Point of sale</div>
+                <div class="title">Opening the register and cash movements</div>
                 
               </div>
             </a>

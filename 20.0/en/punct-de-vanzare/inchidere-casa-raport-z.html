@@ -496,6 +496,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generate the Intrastat report</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">The import customs declaration (DVI) in Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: the customs broker fee and the follow-up of declarations</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/taxare-inversa.html">Reverse charge for store sales</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/sgr.html">The SGR deposit: sale, return and settlement</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/mijloace-fixe-leasing-si-subventii.html">Fixed assets, leases and grants</a><input aria-label="Toggle navigation of Fixed assets, leases and grants" class="toctree-checkbox" id="toctree-checkbox-39" name="toctree-checkbox-39" role="switch" type="checkbox"/><label for="toctree-checkbox-39"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -603,12 +605,18 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="punctul-de-vanzare.html">Point of sale</a><input aria-label="Toggle navigation of Point of sale" checked="" class="toctree-checkbox" id="toctree-checkbox-57" name="toctree-checkbox-57" role="switch" type="checkbox"/><label for="toctree-checkbox-57"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Fiscal receipt from the point of sale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="configurare-pos.html">Configuring the point of sale and the payment methods</a></li>
 <li class="toctree-l3"><a class="reference internal" href="bon-pos-configurare.html">Fiscal receipt from the point of sale: configuration</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pregatire-produse.html">Preparing products for the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deschidere-casa.html">Opening the register and cash movements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Fiscal receipt from the point of sale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="factura-la-casa.html">Selling with an invoice at the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preturi-casa.html">Prices, discounts and promotions at the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">In-store returns</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa.html">Cash register closing and the Z report</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Cash register closing: the Z report in Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-vanzari-magazin.html">Cash register closing: in-store sales</a></li>
-<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">In-store returns</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rapoarte-pos.html">Point of sale reports</a></li>
 </ul>
 </li>
 </ul>
@@ -738,55 +746,56 @@
         <article role="main" id="furo-main-content">
           <section id="inchiderea-casei-raportul-z-in-odoo">
 <span id="închiderea-casei-raportul-z-în-odoo"></span><h1>Cash register closing: the Z report in Odoo<a class="headerlink" href="#inchiderea-casei-raportul-z-in-odoo" title="Link to this heading">¶</a></h1>
-<p>The Z report in Odoo compares the totals on the cash register with the orders in the session. The electronic journal exported from the cash register then compares receipt by receipt.</p>
-<p><strong>Warning:</strong> the Z report in Odoo is only a comparison. The sales are already recorded when the session is closed. Do not record them a second time from the Z report.</p>
-<p>Returns do not appear on the Z report of the cash register.</p>
+<p>The Z report in Odoo compares the totals printed by the fiscal cash register with the sales in the point of sale. With it, you quickly find missing receipts, receipts issued twice and payments recorded on a different method.</p>
+<p><strong>Warning:</strong> the report is only a comparison. Sales are recorded in accounting when the register is closed or through the daily entry, so do not record them again after the Z report. The accounting document is still the printed Z report.</p>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>The session is closed.</p></li>
-<li><p>You have the Z report printed by the cash register.</p></li>
+<li><p>The register is closed in Odoo (see <a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Closing the register and the Z report</span></a>).</p></li>
+<li><p>You have at hand the Z report printed by the fiscal cash register.</p></li>
 </ul>
 </section>
-<section id="creati-raportul-z">
-<span id="1-creați-raportul-z"></span><h2>1. Create the Z report<a class="headerlink" href="#creati-raportul-z" title="Link to this heading">¶</a></h2>
+<section id="creati-raportul">
+<span id="1-creați-raportul"></span><h2>1. Create the report<a class="headerlink" href="#creati-raportul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Open <strong>Point of Sale → AMEF Fiscalization → Z Reports</strong> and click <strong>New</strong>.</p></li>
-<li><p>Select the <strong>Point of Sale</strong> and the <strong>POS Session</strong>, then fill in <strong>Z Report Number (AMEF)</strong>.</p></li>
-<li><p>Click <strong>Compute from Session</strong>.</p></li>
+<li><p>Select <strong>Point of Sale</strong> ① and <strong>POS Session</strong> ②, that is, the working day that you are checking.</p></li>
+<li><p>Fill in <strong>Z Report Number (AMEF)</strong> ③ with the number on the printed report.</p></li>
+<li><p>Click <strong>Compute from Session</strong> ④ to bring in the sales from Odoo.</p></li>
 </ul>
-<p>Odoo fills in <strong>Receipts</strong>, <strong>Computed Total (POS)</strong> and the breakdown by VAT rates and by payment types.</p>
+<p><img alt="The Z report with the session, the number, the declared total and the amounts by payment type" src="../_images/z_05_raport_z.png" /></p>
+<p>Odoo fills in <strong>Computed Total (POS)</strong> and breaks it down by VAT rate and by payment type. Returns are not issued on the fiscal cash register, which is why they appear separately, in <strong>Refunds (outside the device)</strong>.</p>
 </section>
-<section id="treceti-cifrele-casei">
-<span id="2-treceți-cifrele-casei"></span><h2>2. Enter the figures of the cash register<a class="headerlink" href="#treceti-cifrele-casei" title="Link to this heading">¶</a></h2>
+<section id="treceti-cifrele-casei-de-marcat">
+<span id="2-treceți-cifrele-casei-de-marcat"></span><h2>2. Enter the figures of the fiscal cash register<a class="headerlink" href="#treceti-cifrele-casei-de-marcat" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Fill in <strong>Declared Total (Z Report)</strong> with the total on the report of the cash register.</p></li>
-<li><p>On the <strong>Payment Type Breakdown</strong> tab, fill in the declared amount for each type.</p></li>
+<li><p>Fill in <strong>Declared Total (Z Report)</strong> ⑤ with the total on the printed report.</p></li>
+<li><p>On the <strong>Payment Type Breakdown</strong> tab, fill in the declared amount for each type ⑥.</p></li>
+<li><p>On the <strong>VAT Rate Breakdown</strong> tab, compare the computed totals with those on the printed report.</p></li>
 </ul>
-<p><img alt="Z report with the computed total, the declared total and the cash and card amounts" src="../_images/z_05_raport_z.png" /></p>
 </section>
-<section id="reconciliati-si-inchideti-raportul">
-<span id="3-reconciliați-și-închideți-raportul"></span><h2>3. Reconcile and close the report<a class="headerlink" href="#reconciliati-si-inchideti-raportul" title="Link to this heading">¶</a></h2>
+<section id="reconciliati">
+<span id="3-reconciliați"></span><h2>3. Reconcile<a class="headerlink" href="#reconciliati" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Click <strong>Reconcile</strong>.</p></li>
+<li><p>Click <strong>Reconcile</strong> ⑦ to compare the two sets of figures.</p></li>
 </ul>
-<p>The state becomes <strong>Matched</strong> when the amounts match and <strong>Discrepancy</strong> otherwise.</p>
+<p>The state changes to <strong>Reconciled</strong> when the amounts match and to <strong>Discrepancy</strong> otherwise. A discrepancy does not change the sales, but it must be explained.</p>
 <ul class="simple">
-<li><p>Clear the differences, then click <strong>Close</strong>.</p></li>
+<li><p>Look for the cause of the discrepancies, with the help of the table at the end of the article, then click <strong>Close</strong>.</p></li>
 </ul>
 </section>
 <section id="importati-jurnalul-electronic-al-casei">
 <span id="4-importați-jurnalul-electronic-al-casei"></span><h2>4. Import the electronic journal of the cash register<a class="headerlink" href="#importati-jurnalul-electronic-al-casei" title="Link to this heading">¶</a></h2>
-<p>Use this step if you have the export of the cash register, as a <code class="docutils literal notranslate"><span class="pre">.zip</span></code> archive or a <code class="docutils literal notranslate"><span class="pre">.p7b</span></code> file.</p>
+<p>The electronic journal compares receipt by receipt, not only the totals of the day. Use this step if you have the export of the fiscal cash register, as a <code class="docutils literal notranslate"><span class="pre">.zip</span></code> archive or a <code class="docutils literal notranslate"><span class="pre">.p7b</span></code> file.</p>
 <ul class="simple">
-<li><p>Open <strong>Point of Sale → AMEF Fiscalization → AMEF Electronic Journals</strong> and click <strong>New</strong>.</p></li>
-<li><p>Select the <strong>Point of Sale</strong> and fill in <strong>Period From</strong> and <strong>Period To</strong>.</p></li>
-<li><p>Upload the file in <strong>Archive (.zip or .p7b)</strong> and click <strong>Import Archive</strong>.</p></li>
+<li><p>Open <strong>Point of Sale → AMEF Fiscalization → AMEF Electronic Journals</strong> and click <strong>New</strong> ①.</p></li>
+<li><p>Choose <strong>Point of Sale</strong> ②, then fill in <strong>Period From</strong> and <strong>Period To</strong> ③ with the export interval.</p></li>
+<li><p>Upload the file to <strong>Archive (.zip or .p7b)</strong> ④ and click <strong>Import Archive</strong> ⑤.</p></li>
 </ul>
-<p>Odoo reads the receipts, matches them with the orders and updates the Z report of the day with the figures of the cash register.</p>
+<p>Odoo matches the receipts with the orders and puts the cash register figures on the Z report of the day.</p>
 <p><img alt="Imported electronic journal, with two matched receipts and one missing receipt" src="../_images/z_06_jurnal_casa.png" /></p>
 <ul class="simple">
-<li><p>Open the <strong>Discrepancies</strong> button and clear each row.</p></li>
+<li><p>Click <strong>Discrepancies</strong> ⑥ and clarify each row, based on its status.</p></li>
 </ul>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
@@ -797,16 +806,16 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p><strong>Matched</strong></p></td>
-<td><p>The receipt is in the cash register and in Odoo, with the same amounts.</p></td>
+<td><p>The receipt is in the fiscal cash register and in Odoo, with the same amounts.</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Amount Mismatch</strong> or <strong>VAT Mismatch</strong></p></td>
 <td><p>The receipt exists in both, but the figures differ.</p></td>
 </tr>
 <tr class="row-even"><td><p><strong>Missing in Odoo</strong></p></td>
-<td><p>The receipt is in the cash register but has no order in Odoo. Tell the accountant: the sale is missing from accounting.</p></td>
+<td><p>The receipt is in the fiscal cash register, but it has no order in Odoo. Tell the accountant.</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Missing in Fiscal Archive</strong></p></td>
-<td><p>The order is in Odoo but the receipt is not in the export of the cash register. Tell the accountant: the sale may have no fiscal receipt.</p></td>
+<td><p>The order is in Odoo, but the receipt is not in the export of the fiscal cash register. Tell the accountant.</p></td>
 </tr>
 </tbody>
 </table>
@@ -823,18 +832,35 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>The files are from another cash register</p></td>
-<td><p>Select the point of sale with the NUI of that cash register.</p></td>
+<tr class="row-even"><td><p>The total differs by the amount of a single sale</p></td>
+<td><p>Look for the order that has no receipt or for the receipt that was issued twice.</p></td>
 </tr>
-<tr class="row-odd"><td><p>The archive has files from several cash registers</p></td>
-<td><p>Import each cash register separately.</p></td>
+<tr class="row-odd"><td><p>The total matches, but the payments do not</p></td>
+<td><p>Check the payment method of the orders and <strong>Cod ECR</strong> on each method.</p></td>
 </tr>
-<tr class="row-even"><td><p>VAT totals by cash register</p></td>
-<td><p>Open <strong>AMEF Fiscalization → VAT Sales by Fiscal Device</strong>.</p></td>
+<tr class="row-even"><td><p>The fiscal cash register was defective for a part of the day</p></td>
+<td><p>The sales in the special register do not appear on the Z report. Note them as an explained difference.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Only one VAT rate differs</p></td>
+<td><p>Check <strong>Cod ECR</strong> on the tax and the programming of the fiscal cash register.</p></td>
+</tr>
+<tr class="row-even"><td><p>The archive has files from several cash registers</p></td>
+<td><p>Import the files of each fiscal cash register separately.</p></td>
+</tr>
+<tr class="row-odd"><td><p>The files are from a different fiscal cash register</p></td>
+<td><p>Select the point of sale that has the NUI of that device.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
+</section>
+<section id="articole-conexe">
+<h2>Related articles<a class="headerlink" href="#articole-conexe" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Closing the register and the Z report</span></a></p></li>
+<li><p><a class="reference internal" href="rapoarte-pos.html"><span class="std std-doc">Point of sale reports</span></a></p></li>
+</ul>
+<p><strong>Process:</strong> PS010</p>
 </section>
 </section>
 
@@ -894,11 +920,12 @@
             <ul>
 <li><a class="reference internal" href="#">Cash register closing: the Z report in Odoo</a><ul>
 <li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a></li>
-<li><a class="reference internal" href="#creati-raportul-z">1. Create the Z report</a></li>
-<li><a class="reference internal" href="#treceti-cifrele-casei">2. Enter the figures of the cash register</a></li>
-<li><a class="reference internal" href="#reconciliati-si-inchideti-raportul">3. Reconcile and close the report</a></li>
+<li><a class="reference internal" href="#creati-raportul">1. Create the report</a></li>
+<li><a class="reference internal" href="#treceti-cifrele-casei-de-marcat">2. Enter the figures of the fiscal cash register</a></li>
+<li><a class="reference internal" href="#reconciliati">3. Reconcile</a></li>
 <li><a class="reference internal" href="#importati-jurnalul-electronic-al-casei">4. Import the electronic journal of the cash register</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
+<li><a class="reference internal" href="#articole-conexe">Related articles</a></li>
 </ul>
 </li>
 </ul>

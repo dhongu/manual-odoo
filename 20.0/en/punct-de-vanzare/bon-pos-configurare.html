@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/bon-pos-configurare.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/bon-pos-configurare.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Cash register closing and the Z report" href="inchidere-casa.html"><link rel="prev" title="Fiscal receipt from the point of sale" href="bon-pos.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/bon-pos-configurare.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Preparing products for the register" href="pregatire-produse.html"><link rel="prev" title="Configuring the point of sale and the payment methods" href="configurare-pos.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/bon-pos-configurare.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -496,6 +496,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generate the Intrastat report</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">The import customs declaration (DVI) in Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: the customs broker fee and the follow-up of declarations</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/taxare-inversa.html">Reverse charge for store sales</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/sgr.html">The SGR deposit: sale, return and settlement</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/mijloace-fixe-leasing-si-subventii.html">Fixed assets, leases and grants</a><input aria-label="Toggle navigation of Fixed assets, leases and grants" class="toctree-checkbox" id="toctree-checkbox-39" name="toctree-checkbox-39" role="switch" type="checkbox"/><label for="toctree-checkbox-39"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -603,12 +605,18 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="punctul-de-vanzare.html">Point of sale</a><input aria-label="Toggle navigation of Point of sale" checked="" class="toctree-checkbox" id="toctree-checkbox-57" name="toctree-checkbox-57" role="switch" type="checkbox"/><label for="toctree-checkbox-57"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Fiscal receipt from the point of sale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="configurare-pos.html">Configuring the point of sale and the payment methods</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Fiscal receipt from the point of sale: configuration</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pregatire-produse.html">Preparing products for the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deschidere-casa.html">Opening the register and cash movements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Fiscal receipt from the point of sale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="factura-la-casa.html">Selling with an invoice at the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preturi-casa.html">Prices, discounts and promotions at the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">In-store returns</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa.html">Cash register closing and the Z report</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-raport-z.html">Cash register closing: the Z report in Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-vanzari-magazin.html">Cash register closing: in-store sales</a></li>
-<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">In-store returns</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rapoarte-pos.html">Point of sale reports</a></li>
 </ul>
 </li>
 </ul>
@@ -738,68 +746,90 @@
         <article role="main" id="furo-main-content">
           <section id="bon-fiscal-din-punctul-de-vanzare-configurare">
 <span id="bon-fiscal-din-punctul-de-vânzare-configurare"></span><h1>Fiscal receipt from the point of sale: configuration<a class="headerlink" href="#bon-fiscal-din-punctul-de-vanzare-configurare" title="Link to this heading">¶</a></h1>
-<p>You configure each point of sale only once. This is the job of the administrator, not of the cashier.</p>
+<p>So that sales from Odoo are printed on a fiscal receipt, the fiscal cash register is linked to the point of sale only once. The administrator does the configuration, together with the service company of the fiscal cash register.</p>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Find out the model of the cash register and the program that receives the receipts.</p></li>
-<li><p>Ask the service company for the payment types and the VAT rates programmed on the device.</p></li>
+<li><p>Find out the model of the fiscal cash register and the program through which it receives the receipts from the computer.</p></li>
+<li><p>Ask the service company for the codes of the payment types and the positions of the VAT rates programmed on the device.</p></li>
+<li><p>Find out the fiscal serial number and the unique identification number (NUI) of the device, because they appear in the fiscal records in Odoo.</p></li>
 </ul>
 </section>
 <section id="configurati-casa-de-marcat">
 <span id="1-configurați-casa-de-marcat"></span><h2>1. Configure the cash register<a class="headerlink" href="#configurati-casa-de-marcat" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Open <strong>Point of Sale → Configuration → Settings</strong> and select the point of sale.</p></li>
-<li><p>In the <strong>ECR</strong> section, select <strong>Driver</strong> and <strong>ECR transport</strong>.</p></li>
-<li><p>Fill in <strong>File prefix</strong> and <strong>File extension</strong>, according to the program of the cash register.</p></li>
+<li><p>Open <strong>Point of Sale → Configuration → Settings</strong> and select the point of sale that you are configuring.</p></li>
+<li><p>In the <strong>ECR</strong> section, select the program of the fiscal cash register as the <strong>Driver</strong> ①, and select the way in which the receipt reaches it as the <strong>ECR transport</strong> ②.</p></li>
+<li><p>Fill in the <strong>File prefix</strong> ③ and the <strong>File extension</strong> ④ as the program of the fiscal cash register requires them, otherwise it does not recognize the files.</p></li>
 </ul>
-<p><img alt="ECR section in the settings, with the driver, extension and transport" src="../_images/bon_00_casa_de_marcat.png" /></p>
+<p><img alt="The ECR section of the settings, with the driver, the transport and the file name" src="../_images/bon_00_casa_de_marcat.png" /></p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>ECR transport</p></th>
-<th class="head"><p>How the receipt gets to the cash register</p></th>
+<th class="head"><p>How the receipt reaches the fiscal cash register</p></th>
 </tr>
 </thead>
 <tbody>
 <tr class="row-even"><td><p><strong>File (.prn/.inp download)</strong></p></td>
-<td><p>The browser downloads the file and the program of the cash register takes it.</p></td>
+<td><p>The browser downloads the receipt file, and the cash register program picks it up and prints it.</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Terrabit Connect (local agent)</strong></p></td>
-<td><p>An agent on the computer prints the receipt. The agent is in pilot phase and only Terrabit installs it.</p></td>
+<td><p>A program installed by Terrabit on the computer sends the receipt directly to the device. It is in a pilot phase.</p></td>
 </tr>
 <tr class="row-even"><td><p><strong>DxPrint (local driver)</strong></p></td>
-<td><p>The DxPrint driver, for Datecs and Daisy cash registers, receives the receipt.</p></td>
+<td><p>The DxPrint driver receives the receipt, for Datecs and Daisy cash registers.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
+<p>With the file transport, the cash register sends no answer to Odoo, so the cashier checks that the receipt has come out.</p>
 </section>
 <section id="alegeti-ce-se-trimite-si-ce-se-tipareste">
 <span id="2-alegeți-ce-se-trimite-și-ce-se-tipărește"></span><h2>2. Select what is sent and what is printed<a class="headerlink" href="#alegeti-ce-se-trimite-si-ce-se-tipareste" title="Link to this heading">¶</a></h2>
+<p>The options in the same section adapt the receipt to the way the store works. Turn on only the options that you need:</p>
 <ul class="simple">
-<li><p>Select <strong>Cash In/Out to ECR</strong> to send the opening cash and the cash movements to the cash register.</p></li>
-<li><p>Select <strong>Force total = Price * Quantity</strong> if the total in Odoo differs from the total on the cash register by a few bani.</p></li>
-<li><p>Select <strong>Print order number as barcode</strong> to find the order again by scanning.</p></li>
-<li><p>Select <strong>Print product internal reference</strong> if the warehouse releases the goods by code.</p></li>
-<li><p>Click <strong>Save</strong>.</p></li>
+<li><p><strong>Cash In/Out to ECR</strong> ⑤ sends the opening cash and the amounts put into or taken out of the cash drawer to the fiscal cash register.</p></li>
+<li><p><strong>Force total = Price * Quantity</strong> corrects small differences between the total in Odoo and the one on the receipt.</p></li>
+<li><p><strong>Print the order number as barcode</strong> helps you find the order by scanning the receipt.</p></li>
+<li><p><strong>Print the product internal code</strong> is useful when the warehouse releases the goods based on the code on the receipt.</p></li>
 </ul>
+</section>
+<section id="porniti-evidenta-fiscala">
+<span id="3-porniți-evidența-fiscală"></span><h2>3. Turn on the fiscal record keeping<a class="headerlink" href="#porniti-evidenta-fiscala" title="Link to this heading">¶</a></h2>
+<p>The fiscal records keep the status and the number of the receipt on each order. When they are turned on, the register does not close as long as an order has an unresolved fiscalization error.</p>
+<ul class="simple">
+<li><p>In the <strong>RO Fiscal Compliance (AMEF)</strong> section, select <strong>Mandatory AMEF Fiscalization</strong> ①.</p></li>
+<li><p>Fill in <strong>Fiscal Device Serial (AMEF)</strong> ② and <strong>Fiscal Device NUI (AMEF)</strong> ③ with the data of the device linked to this register.</p></li>
+<li><p>Click <strong>Save</strong> to keep the settings.</p></li>
+</ul>
+<p><img alt="The RO Fiscal Compliance section with the mandatory option, the serial number and the NUI of the device" src="../_images/z_00_setari_amef.png" /></p>
+</section>
+<section id="legati-cotele-de-tva-de-casa-de-marcat">
+<span id="4-legați-cotele-de-tva-de-casa-de-marcat"></span><h2>4. Link the VAT rates to the fiscal cash register<a class="headerlink" href="#legati-cotele-de-tva-de-casa-de-marcat" title="Link to this heading">¶</a></h2>
+<p>The fiscal cash register recognizes the VAT rates by the position at which they are programmed. The same position must be entered on the tax in Odoo.</p>
+<ul class="simple">
+<li><p>Open <strong>Accounting → Configuration → Taxes</strong> and select, one at a time, each sales tax used at the register.</p></li>
+<li><p>Fill in <strong>Cod ECR</strong> with the position of the rate programmed on the device, not with the letter printed on the receipt.</p></li>
+<li><p>Use a separate position for the SGR deposit and another one for the reverse charge, so that the amounts do not mix on the Z report.</p></li>
+</ul>
+<p><strong>Warning:</strong> the same position can have a different letter on another model of fiscal cash register. If you have several devices, check the programming report of each one.</p>
 </section>
 <section id="completati-codul-pe-metodele-de-plata">
-<span id="3-completați-codul-pe-metodele-de-plată"></span><h2>3. Fill in the code on the payment methods<a class="headerlink" href="#completati-codul-pe-metodele-de-plata" title="Link to this heading">¶</a></h2>
+<span id="5-completați-codul-pe-metodele-de-plată"></span><h2>5. Fill in the code on the payment methods<a class="headerlink" href="#completati-codul-pe-metodele-de-plata" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Open <strong>Point of Sale → Configuration → Payment Methods</strong> and each method.</p></li>
-<li><p>Fill in <strong>Cod ECR</strong> with the codes received from the service company. The codes differ from one cash register to another.</p></li>
-<li><p>Check <strong>AMEF Payment Type</strong>, used in the Z report.</p></li>
+<li><p>Open <strong>Point of Sale → Configuration → Payment Methods</strong> and select, one at a time, each method used at the register.</p></li>
+<li><p>Fill in <strong>Cod ECR</strong> with the code received from the service company and check that the <strong>AMEF Payment Type</strong> corresponds to the method.</p></li>
 </ul>
-<p>A wrong code breaks the payment breakdown in the Z report.</p>
-<p><img alt="Card payment method with the journal, the ECR code and the AMEF payment type Card" src="../_images/bon_00_metoda_plata.png" /></p>
+<p>A wrong code sends the money to another payment type and corrupts the breakdown in the Z report. How to create the methods is described in <a class="reference internal" href="configurare-pos.html"><span class="std std-doc">Configuring the point of sale and the payment methods</span></a>.</p>
 </section>
 <section id="verificati-cu-un-bon">
-<span id="4-verificați-cu-un-bon"></span><h2>4. Check with one receipt<a class="headerlink" href="#verificati-cu-un-bon" title="Link to this heading">¶</a></h2>
+<span id="6-verificați-cu-un-bon"></span><h2>6. Check with a receipt<a class="headerlink" href="#verificati-cu-un-bon" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Reopen the session, so that the new settings reach the point of sale.</p></li>
-<li><p>Sell a product and check the name, the VAT rate and the payment type on the receipt.</p></li>
+<li><p>Close the register and open it again, because it receives the new settings only when it is opened.</p></li>
+<li><p>Make the first real sale together with the service company, so that you can correct the programming of the device immediately.</p></li>
+<li><p>On the printed receipt, check the product name, the VAT rate, the total and the payment type.</p></li>
+<li><p>At the end of the day, compare the Z report with the sales in Odoo, by VAT rate and by payment type.</p></li>
 </ul>
 </section>
 <section id="cazuri-speciale">
@@ -813,18 +843,32 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>The receipt comes out with another VAT rate</p></td>
-<td><p>Check <strong>Cod ECR</strong> on the tax and the programming of the cash register.</p></td>
+<td><p>Compare the <strong>Cod ECR</strong> on the tax with the programming report of the fiscal cash register and correct the code.</p></td>
 </tr>
 <tr class="row-odd"><td><p>Long names do not fit on the receipt</p></td>
-<td><p>Select <strong>Trim long product name</strong> and set the length.</p></td>
+<td><p>Select <strong>Trim long product name</strong> and set the length accepted by the device.</p></td>
 </tr>
-<tr class="row-even"><td><p>Training without a device</p></td>
-<td><p>Ask the administrator for a separate point of sale, in simulation.</p></td>
+<tr class="row-even"><td><p>The tax identification number of the customer must appear on the receipt</p></td>
+<td><p>Select <strong>Print customer VAT on receipt</strong>. The option applies only to receipts without an invoice.</p></td>
+</tr>
+<tr class="row-odd"><td><p>You train cashiers without a device</p></td>
+<td><p>Ask the administrator for a separate point of sale, in simulation mode. What is printed in simulation is not a fiscal receipt, so do not use simulation on the store registers.</p></td>
+</tr>
+<tr class="row-even"><td><p>The store has two fiscal cash registers</p></td>
+<td><p>Configure each point of sale separately, with the serial number and the NUI of the device linked to it.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p><strong>Warning:</strong> nothing printed in simulation is a fiscal receipt. Do not leave the points of sale of the store in simulation.</p>
+</section>
+<section id="articole-conexe">
+<h2>Related articles<a class="headerlink" href="#articole-conexe" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="configurare-pos.html"><span class="std std-doc">Configuring the point of sale and the payment methods</span></a></p></li>
+<li><p><a class="reference internal" href="bon-pos.html"><span class="std std-doc">Point of sale fiscal receipt</span></a></p></li>
+<li><p><a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Closing the register and the Z report</span></a></p></li>
+</ul>
+<p><strong>Process:</strong> PS003</p>
 </section>
 </section>
 
@@ -833,23 +877,23 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="inchidere-casa.html">
+          <a class="next-page" href="pregatire-produse.html">
               <div class="page-info">
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Cash register closing and the Z report</div>
+                <div class="title">Preparing products for the register</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="bon-pos.html">
+          <a class="prev-page" href="configurare-pos.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Fiscal receipt from the point of sale</div>
+                <div class="title">Configuring the point of sale and the payment methods</div>
                 
               </div>
             </a>
@@ -886,9 +930,12 @@
 <li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a></li>
 <li><a class="reference internal" href="#configurati-casa-de-marcat">1. Configure the cash register</a></li>
 <li><a class="reference internal" href="#alegeti-ce-se-trimite-si-ce-se-tipareste">2. Select what is sent and what is printed</a></li>
-<li><a class="reference internal" href="#completati-codul-pe-metodele-de-plata">3. Fill in the code on the payment methods</a></li>
-<li><a class="reference internal" href="#verificati-cu-un-bon">4. Check with one receipt</a></li>
+<li><a class="reference internal" href="#porniti-evidenta-fiscala">3. Turn on the fiscal record keeping</a></li>
+<li><a class="reference internal" href="#legati-cotele-de-tva-de-casa-de-marcat">4. Link the VAT rates to the fiscal cash register</a></li>
+<li><a class="reference internal" href="#completati-codul-pe-metodele-de-plata">5. Fill in the code on the payment methods</a></li>
+<li><a class="reference internal" href="#verificati-cu-un-bon">6. Check with a receipt</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
+<li><a class="reference internal" href="#articole-conexe">Related articles</a></li>
 </ul>
 </li>
 </ul>

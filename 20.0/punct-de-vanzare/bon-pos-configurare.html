@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/bon-pos-configurare.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/bon-pos-configurare.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Închiderea casei și raportul Z" href="inchidere-casa.html"><link rel="prev" title="Bon fiscal din punctul de vânzare" href="bon-pos.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/bon-pos-configurare.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Pregătirea produselor pentru casă" href="pregatire-produse.html"><link rel="prev" title="Configurarea punctului de vânzare și a metodelor de plată" href="configurare-pos.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/bon-pos-configurare.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -496,6 +496,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generare raport Intrastat</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">Declarația vamală de import (DVI) în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: onorariul comisionarului vamal și urmărirea declarațiilor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/taxare-inversa.html">Taxarea inversă la vânzarea din magazin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/sgr.html">Garanția SGR: vânzare, returnare și decontare</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/mijloace-fixe-leasing-si-subventii.html">Mijloace fixe, leasing și subvenții</a><input aria-label="Afișează sau ascunde capitolul Mijloace fixe, leasing și subvenții" class="toctree-checkbox" id="toctree-checkbox-39" name="toctree-checkbox-39" role="switch" type="checkbox"/><label for="toctree-checkbox-39"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -603,12 +605,18 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="punctul-de-vanzare.html">Punctul de vânzare</a><input aria-label="Afișează sau ascunde capitolul Punctul de vânzare" checked="" class="toctree-checkbox" id="toctree-checkbox-57" name="toctree-checkbox-57" role="switch" type="checkbox"/><label for="toctree-checkbox-57"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="configurare-pos.html">Configurarea punctului de vânzare și a metodelor de plată</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Bon fiscal din punctul de vânzare: configurare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pregatire-produse.html">Pregătirea produselor pentru casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deschidere-casa.html">Deschiderea casei și mișcările de numerar</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="factura-la-casa.html">Vânzarea cu factură la casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preturi-casa.html">Prețuri, reduceri și promoții la casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">Retururi în magazin</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa.html">Închiderea casei și raportul Z</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-raport-z.html">Închiderea casei: raportul Z în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-vanzari-magazin.html">Închiderea casei: vânzările din magazin</a></li>
-<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">Retururi în magazin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rapoarte-pos.html">Rapoartele punctului de vânzare</a></li>
 </ul>
 </li>
 </ul>
@@ -743,68 +751,90 @@
         <article role="main" id="furo-main-content">
           <section id="bon-fiscal-din-punctul-de-vanzare-configurare">
 <span id="bon-fiscal-din-punctul-de-vânzare-configurare"></span><h1>Bon fiscal din punctul de vânzare: configurare<a class="headerlink" href="#bon-fiscal-din-punctul-de-vanzare-configurare" title="Link to this heading">¶</a></h1>
-<p>Configurarea se face o singură dată pentru fiecare punct de vânzare. Este treaba administratorului, nu a casierului.</p>
+<p>Pentru ca vânzările din Odoo să iasă pe bon fiscal, casa de marcat se leagă o singură dată de punctul de vânzare. Configurarea o face administratorul, împreună cu service-ul casei de marcat.</p>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Aflați modelul casei de marcat și programul cu care primește bonurile.</p></li>
-<li><p>Cereți service-ului tipurile de plată și cotele de TVA programate pe aparat.</p></li>
+<li><p>Aflați modelul casei de marcat și programul prin care primește bonurile de la calculator.</p></li>
+<li><p>Cereți service-ului codurile tipurilor de plată și pozițiile cotelor de TVA programate pe aparat.</p></li>
+<li><p>Aflați seria fiscală și numărul unic de identificare (NUI) al aparatului, deoarece ele apar în evidența fiscală din Odoo.</p></li>
 </ul>
 </section>
 <section id="configurati-casa-de-marcat">
 <span id="1-configurați-casa-de-marcat"></span><h2>1. Configurați casa de marcat<a class="headerlink" href="#configurati-casa-de-marcat" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Punct de vânzare → Configurare → Setări</strong> și alegeți punctul de vânzare.</p></li>
-<li><p>În secțiunea <strong>Casa de marcat</strong>, alegeți <strong>Driver</strong> și <strong>Transport ECR</strong>.</p></li>
-<li><p>Completați <strong>Prefix fișier</strong> și <strong>Extensie fișier</strong>, după programul casei.</p></li>
+<li><p>Deschideți <strong>Punct de vânzare → Configurare → Setări</strong> și alegeți punctul de vânzare pe care îl configurați.</p></li>
+<li><p>În secțiunea <strong>Casa de marcat</strong>, alegeți la <strong>Driver</strong> ① programul casei, iar la <strong>Transport ECR</strong> ② modul în care bonul ajunge la ea.</p></li>
+<li><p>Completați <strong>Prefix fișier</strong> ③ și <strong>Extensie fișier</strong> ④ așa cum le cere programul casei, altfel el nu recunoaște fișierele.</p></li>
 </ul>
-<p><img alt="Secțiunea Casa de marcat din setări, cu driverul, extensia și transportul" src="../_images/bon_00_casa_de_marcat.png" /></p>
+<p><img alt="Secțiunea Casa de marcat din setări, cu driverul, transportul și numele fișierului" src="../_images/bon_00_casa_de_marcat.png" /></p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
 <tr class="row-odd"><th class="head"><p>Transport ECR</p></th>
-<th class="head"><p>Cum ajunge bonul la casă</p></th>
+<th class="head"><p>Cum ajunge bonul la casa de marcat</p></th>
 </tr>
 </thead>
 <tbody>
 <tr class="row-even"><td><p><strong>Fișier (descărcare .prn/.inp)</strong></p></td>
-<td><p>Browserul descarcă fișierul, iar programul casei îl preia.</p></td>
+<td><p>Browserul descarcă fișierul bonului, iar programul casei îl preia și îl tipărește.</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Terrabit Connect (agent local)</strong></p></td>
-<td><p>Un agent de pe calculator tipărește bonul. Agentul este în fază pilot și îl instalează doar Terrabit.</p></td>
+<td><p>Un program instalat de Terrabit pe calculator trimite bonul direct la aparat. Este în fază pilot.</p></td>
 </tr>
 <tr class="row-even"><td><p><strong>DxPrint (driver local)</strong></p></td>
-<td><p>Driverul DxPrint, pentru casele Datecs și Daisy, primește bonul.</p></td>
+<td><p>Driverul DxPrint primește bonul, la casele Datecs și Daisy.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
+<p>La transportul prin fișier, casa nu trimite răspuns în Odoo, deci casierul verifică singur că bonul a ieșit.</p>
 </section>
 <section id="alegeti-ce-se-trimite-si-ce-se-tipareste">
 <span id="2-alegeți-ce-se-trimite-și-ce-se-tipărește"></span><h2>2. Alegeți ce se trimite și ce se tipărește<a class="headerlink" href="#alegeti-ce-se-trimite-si-ce-se-tipareste" title="Link to this heading">¶</a></h2>
+<p>Opțiunile din aceeași secțiune adaptează bonul la modul de lucru al magazinului. Porniți numai opțiunile de care aveți nevoie:</p>
 <ul class="simple">
-<li><p>Bifați <strong>Intrare/Ieșire numerar la ECR</strong> pentru a trimite la casă numerarul de deschidere și mișcările de numerar.</p></li>
-<li><p>Bifați <strong>Forțează total = Preț * Cantitate</strong> dacă totalul din Odoo diferă de cel de pe casă cu câțiva bani.</p></li>
-<li><p>Bifați <strong>Tipărește numărul comenzii ca cod de bare</strong> pentru a regăsi comanda prin scanare.</p></li>
-<li><p>Bifați <strong>Tipărește codul intern al produsului</strong> dacă depozitul eliberează marfa după cod.</p></li>
-<li><p>Apăsați <strong>Salvează</strong>.</p></li>
+<li><p><strong>Intrare/Ieșire numerar la ECR</strong> ⑤ trimite la casa de marcat numerarul de deschidere și sumele puse sau scoase din sertar.</p></li>
+<li><p><strong>Forțează total = Preț * Cantitate</strong> corectează diferențele de câțiva bani dintre totalul din Odoo și cel de pe bon.</p></li>
+<li><p><strong>Tipărește numărul comenzii ca cod de bare</strong> vă ajută să regăsiți comanda prin scanarea bonului.</p></li>
+<li><p><strong>Tipărește codul intern al produsului</strong> este utilă când depozitul eliberează marfa după codul de pe bon.</p></li>
 </ul>
+</section>
+<section id="porniti-evidenta-fiscala">
+<span id="3-porniți-evidența-fiscală"></span><h2>3. Porniți evidența fiscală<a class="headerlink" href="#porniti-evidenta-fiscala" title="Link to this heading">¶</a></h2>
+<p>Evidența fiscală păstrează pe fiecare comandă starea și numărul bonului. Cu ea pornită, casa nu se închide cât timp o comandă are o eroare de fiscalizare nerezolvată.</p>
+<ul class="simple">
+<li><p>În secțiunea <strong>Conformitate fiscală RO (AMEF)</strong>, bifați <strong>Fiscalizare AMEF obligatorie</strong> ①.</p></li>
+<li><p>Completați <strong>Serie aparat fiscal (AMEF)</strong> ② și <strong>NUI aparat fiscal (AMEF)</strong> ③ cu datele aparatului legat la această casă.</p></li>
+<li><p>Apăsați <strong>Salvează</strong> pentru a păstra setările.</p></li>
+</ul>
+<p><img alt="Secțiunea Conformitate fiscală RO cu bifa de obligativitate, seria și NUI-ul aparatului" src="../_images/z_00_setari_amef.png" /></p>
+</section>
+<section id="legati-cotele-de-tva-de-casa-de-marcat">
+<span id="4-legați-cotele-de-tva-de-casa-de-marcat"></span><h2>4. Legați cotele de TVA de casa de marcat<a class="headerlink" href="#legati-cotele-de-tva-de-casa-de-marcat" title="Link to this heading">¶</a></h2>
+<p>Casa de marcat recunoaște cotele de TVA după poziția pe care sunt programate. Aceeași poziție trebuie trecută pe taxa din Odoo.</p>
+<ul class="simple">
+<li><p>Deschideți <strong>Contabilitate → Configurare → Taxe</strong> și alegeți pe rând fiecare taxă de vânzare folosită la casă.</p></li>
+<li><p>Completați <strong>Cod ECR</strong> cu poziția cotei programate pe aparat, nu cu litera tipărită pe bon.</p></li>
+<li><p>Folosiți o poziție separată pentru garanția SGR și alta pentru taxarea inversă, ca sumele să nu se amestece pe raportul Z.</p></li>
+</ul>
+<p><strong>Atenție:</strong> aceeași poziție poate avea altă literă pe alt model de casă de marcat. Dacă aveți mai multe aparate, verificați raportul de programare al fiecăruia.</p>
 </section>
 <section id="completati-codul-pe-metodele-de-plata">
-<span id="3-completați-codul-pe-metodele-de-plată"></span><h2>3. Completați codul pe metodele de plată<a class="headerlink" href="#completati-codul-pe-metodele-de-plata" title="Link to this heading">¶</a></h2>
+<span id="5-completați-codul-pe-metodele-de-plată"></span><h2>5. Completați codul pe metodele de plată<a class="headerlink" href="#completati-codul-pe-metodele-de-plata" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Punct de vânzare → Configurare → Metode de plată</strong> și fiecare metodă.</p></li>
-<li><p>Completați <strong>Cod ECR</strong> cu codurile primite de la service. Codurile diferă de la o casă la alta.</p></li>
-<li><p>Verificați <strong>Tip de plată AMEF</strong>, folosit la raportul Z.</p></li>
+<li><p>Deschideți <strong>Punct de vânzare → Configurare → Metode de plată</strong> și alegeți pe rând fiecare metodă folosită la casă.</p></li>
+<li><p>Completați <strong>Cod ECR</strong> cu codul primit de la service și verificați că <strong>Tip de plată AMEF</strong> corespunde metodei.</p></li>
 </ul>
-<p>Un cod greșit strică defalcarea pe plăți din raportul Z.</p>
-<p><img alt="Metoda de plată Card cu jurnalul, codul ECR și tipul de plată AMEF Card" src="../_images/bon_00_metoda_plata.png" /></p>
+<p>Un cod greșit trece banii la alt tip de plată și strică defalcarea din raportul Z. Crearea metodelor este descrisă în <a class="reference internal" href="configurare-pos.html"><span class="std std-doc">Configurarea punctului de vânzare și a metodelor de plată</span></a>.</p>
 </section>
 <section id="verificati-cu-un-bon">
-<span id="4-verificați-cu-un-bon"></span><h2>4. Verificați cu un bon<a class="headerlink" href="#verificati-cu-un-bon" title="Link to this heading">¶</a></h2>
+<span id="6-verificați-cu-un-bon"></span><h2>6. Verificați cu un bon<a class="headerlink" href="#verificati-cu-un-bon" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Redeschideți sesiunea, ca setările noi să ajungă în punctul de vânzare.</p></li>
-<li><p>Vindeți un produs și verificați pe bon denumirea, cota de TVA și tipul plății.</p></li>
+<li><p>Închideți și redeschideți casa, deoarece setările noi ajung la ea numai la deschidere.</p></li>
+<li><p>Faceți prima vânzare reală împreună cu service-ul, ca să puteți corecta imediat programarea aparatului.</p></li>
+<li><p>Verificați pe bonul tipărit denumirea produsului, cota de TVA, totalul și tipul plății.</p></li>
+<li><p>La sfârșitul zilei, comparați raportul Z cu vânzările din Odoo, pe cote de TVA și pe tipuri de plată.</p></li>
 </ul>
 </section>
 <section id="cazuri-speciale">
@@ -818,18 +848,32 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>Bonul iese pe altă cotă de TVA</p></td>
-<td><p>Verificați <strong>Cod ECR</strong> pe taxă și programarea casei.</p></td>
+<td><p>Comparați <strong>Cod ECR</strong> de pe taxă cu raportul de programare al casei de marcat și corectați codul.</p></td>
 </tr>
 <tr class="row-odd"><td><p>Denumirile lungi nu încap pe bon</p></td>
-<td><p>Bifați <strong>Trunchiere nume lung produse</strong> și stabiliți lungimea.</p></td>
+<td><p>Bifați <strong>Trunchiere nume lung produse</strong> și stabiliți lungimea acceptată de aparat.</p></td>
 </tr>
-<tr class="row-even"><td><p>Instruire fără aparat</p></td>
-<td><p>Cereți administratorului un punct de vânzare separat, în simulare.</p></td>
+<tr class="row-even"><td><p>Codul fiscal al clientului trebuie să apară pe bon</p></td>
+<td><p>Bifați <strong>Tipărește codul fiscal al clientului pe bon</strong>. Opțiunea se aplică numai bonurilor fără factură.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Instruiți casieri fără aparat</p></td>
+<td><p>Cereți administratorului un punct de vânzare separat, în simulare. Ce se tipărește în simulare nu este bon fiscal, deci nu folosiți simularea la casele magazinului.</p></td>
+</tr>
+<tr class="row-even"><td><p>Magazinul are două case de marcat</p></td>
+<td><p>Configurați separat fiecare punct de vânzare, cu seria și NUI-ul aparatului legat la el.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p><strong>Atenție:</strong> nimic tipărit în simulare nu este bon fiscal. Nu lăsați în simulare punctele de vânzare ale magazinului.</p>
+</section>
+<section id="articole-conexe">
+<h2>Articole conexe<a class="headerlink" href="#articole-conexe" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="configurare-pos.html"><span class="std std-doc">Configurarea punctului de vânzare și a metodelor de plată</span></a></p></li>
+<li><p><a class="reference internal" href="bon-pos.html"><span class="std std-doc">Bon fiscal din punctul de vânzare</span></a></p></li>
+<li><p><a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Închiderea casei și raportul Z</span></a></p></li>
+</ul>
+<p><strong>Proces:</strong> PS003</p>
 </section>
 </section>
 
@@ -838,23 +882,23 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="inchidere-casa.html">
+          <a class="next-page" href="pregatire-produse.html">
               <div class="page-info">
                 <div class="context">
                   <span>Următorul</span>
                 </div>
-                <div class="title">Închiderea casei și raportul Z</div>
+                <div class="title">Pregătirea produselor pentru casă</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="bon-pos.html">
+          <a class="prev-page" href="configurare-pos.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Anteriorul</span>
                 </div>
                 
-                <div class="title">Bon fiscal din punctul de vânzare</div>
+                <div class="title">Configurarea punctului de vânzare și a metodelor de plată</div>
                 
               </div>
             </a>
@@ -891,9 +935,12 @@
 <li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
 <li><a class="reference internal" href="#configurati-casa-de-marcat">1. Configurați casa de marcat</a></li>
 <li><a class="reference internal" href="#alegeti-ce-se-trimite-si-ce-se-tipareste">2. Alegeți ce se trimite și ce se tipărește</a></li>
-<li><a class="reference internal" href="#completati-codul-pe-metodele-de-plata">3. Completați codul pe metodele de plată</a></li>
-<li><a class="reference internal" href="#verificati-cu-un-bon">4. Verificați cu un bon</a></li>
+<li><a class="reference internal" href="#porniti-evidenta-fiscala">3. Porniți evidența fiscală</a></li>
+<li><a class="reference internal" href="#legati-cotele-de-tva-de-casa-de-marcat">4. Legați cotele de TVA de casa de marcat</a></li>
+<li><a class="reference internal" href="#completati-codul-pe-metodele-de-plata">5. Completați codul pe metodele de plată</a></li>
+<li><a class="reference internal" href="#verificati-cu-un-bon">6. Verificați cu un bon</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+<li><a class="reference internal" href="#articole-conexe">Articole conexe</a></li>
 </ul>
 </li>
 </ul>

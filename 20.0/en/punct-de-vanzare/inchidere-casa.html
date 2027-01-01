@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/inchidere-casa.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/inchidere-casa.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Cash register closing: the Z report in Odoo" href="inchidere-casa-raport-z.html"><link rel="prev" title="Fiscal receipt from the point of sale: configuration" href="bon-pos-configurare.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/inchidere-casa.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Cash register closing: the Z report in Odoo" href="inchidere-casa-raport-z.html"><link rel="prev" title="In-store returns" href="retururi-pos.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/inchidere-casa.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -496,6 +496,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generate the Intrastat report</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">The import customs declaration (DVI) in Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: the customs broker fee and the follow-up of declarations</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/taxare-inversa.html">Reverse charge for store sales</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/sgr.html">The SGR deposit: sale, return and settlement</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/mijloace-fixe-leasing-si-subventii.html">Fixed assets, leases and grants</a><input aria-label="Toggle navigation of Fixed assets, leases and grants" class="toctree-checkbox" id="toctree-checkbox-39" name="toctree-checkbox-39" role="switch" type="checkbox"/><label for="toctree-checkbox-39"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -603,12 +605,18 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="punctul-de-vanzare.html">Point of sale</a><input aria-label="Toggle navigation of Point of sale" checked="" class="toctree-checkbox" id="toctree-checkbox-57" name="toctree-checkbox-57" role="switch" type="checkbox"/><label for="toctree-checkbox-57"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Fiscal receipt from the point of sale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="configurare-pos.html">Configuring the point of sale and the payment methods</a></li>
 <li class="toctree-l3"><a class="reference internal" href="bon-pos-configurare.html">Fiscal receipt from the point of sale: configuration</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pregatire-produse.html">Preparing products for the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deschidere-casa.html">Opening the register and cash movements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Fiscal receipt from the point of sale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="factura-la-casa.html">Selling with an invoice at the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preturi-casa.html">Prices, discounts and promotions at the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">In-store returns</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Cash register closing and the Z report</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-raport-z.html">Cash register closing: the Z report in Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-vanzari-magazin.html">Cash register closing: in-store sales</a></li>
-<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">In-store returns</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rapoarte-pos.html">Point of sale reports</a></li>
 </ul>
 </li>
 </ul>
@@ -738,62 +746,79 @@
         <article role="main" id="furo-main-content">
           <section id="inchiderea-casei-si-raportul-z">
 <span id="închiderea-casei-și-raportul-z"></span><h1>Cash register closing and the Z report<a class="headerlink" href="#inchiderea-casei-si-raportul-z" title="Link to this heading">¶</a></h1>
-<p>The cashier opens the session with the cash in the drawer and closes it with the counted cash. Then the Z report from the cash register is compared with the sales in Odoo.</p>
+<p>At the end of the day, the cashier counts the cash drawer, issues the Z report on the fiscal cash register and closes the register in Odoo. The closing compares the money in the drawer with the sales of the day and records in accounting the sales that are not there yet.</p>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>The point of sale has the fiscal receipt configured (see <a class="reference internal" href="bon-pos.html"><span class="std std-doc">Fiscal receipt from the point of sale</span></a>).</p></li>
-<li><p>The administrator selected <strong>Log in with Employees</strong> in the settings and added the cashiers to the <strong>Cashier</strong> list.</p></li>
-<li><p>The <strong>Cashiers Close the Register</strong> option is selected for the cashiers who close on their own.</p></li>
-<li><p><strong>Mandatory AMEF Fiscalization</strong> is selected, and the series and the NUI of the cash register are filled in.</p></li>
+<li><p>All the orders of the day are paid or canceled.</p></li>
+<li><p>For each sale, the fiscal receipt has come out of the fiscal cash register.</p></li>
+<li><p>The cashier has the right to close the register (see <a class="reference internal" href="configurare-pos.html"><span class="std std-doc">Configuring the point of sale and the payment methods</span></a>).</p></li>
 </ul>
-<p><img alt="Login settings with the employee lists and the Cashiers Close the Register option" src="../_images/z_00_interfata_casierii.png" /></p>
-<p><img alt="RO fiscal compliance section with the series and the NUI of the fiscal device" src="../_images/z_00_setari_amef.png" /></p>
 </section>
-<section id="deschideti-sesiunea">
-<span id="1-deschideți-sesiunea"></span><h2>1. Open the session<a class="headerlink" href="#deschideti-sesiunea" title="Link to this heading">¶</a></h2>
+<section id="numarati-sertarul">
+<span id="1-numărați-sertarul"></span><h2>1. Count the cash drawer<a class="headerlink" href="#numarati-sertarul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Open the point of sale and log in with your cashier name.</p></li>
-<li><p>In the <strong>Opening Control</strong> window, count the drawer and fill in <strong>Opening cash</strong>.</p></li>
-<li><p>Click <strong>Open Register</strong>.</p></li>
+<li><p>Click <strong>☰</strong> at the top of the screen, then <strong>Close Register</strong> ①.</p></li>
 </ul>
-<p><img alt="Opening Control window with the opening cash and the Open Register button" src="../_images/z_01_deschidere.png" /></p>
-<p>With the file transport, the browser downloads a file with the opening cash for the cash register.</p>
-</section>
-<section id="inchideti-sesiunea">
-<span id="2-închideți-sesiunea"></span><h2>2. Close the session<a class="headerlink" href="#inchideti-sesiunea" title="Link to this heading">¶</a></h2>
+<p><img alt="The cashier menu with the Close Register option" src="../_images/z_02_meniu_casier.png" /></p>
+<p>The closing window shows the amounts expected for each payment method, calculated from the sales and from the cash movements.</p>
 <ul class="simple">
-<li><p>Open the menu of the point of sale and click <strong>Close Register</strong>.</p></li>
+<li><p>Count the money in the drawer and fill in the amount in <strong>Cash Count</strong> ①.</p></li>
+<li><p>Compare the total of the card payments with the report printed by the bank terminal. If it differs, first look for the order collected with another method. If you do not find the cause, enter the amount from the report in the count field of the <strong>Card</strong> method and tell the accountant.</p></li>
+<li><p>Check <strong>Difference</strong> ②. If it is not zero, count again before you continue.</p></li>
 </ul>
-<p><img alt="Menu of the point of sale of the cashier, with the Close Register option" src="../_images/z_02_meniu_casier.png" /></p>
-<ul class="simple">
-<li><p>Count the drawer and fill in the amount in <strong>Cash Count</strong>.</p></li>
-<li><p>Check the <strong>Difference</strong>, write the explanation in <strong>Closing note</strong> and tell the accountant about any difference.</p></li>
-<li><p>For the cash put into or taken out of the cash register, issue a cash receipt order or a cash payment order.</p></li>
-<li><p>Click <strong>Close Register</strong>.</p></li>
-</ul>
-<p><img alt="Closing Register window with the expected cash, the counted cash and the difference" src="../_images/z_03_inchidere.png" /></p>
-<p><strong>Tip:</strong> for the cash limit in the cash desk, see <strong>Cash limits</strong>.</p>
-</section>
-<section id="rezolvati-blocarea-inchiderii">
-<span id="3-rezolvați-blocarea-închiderii"></span><h2>3. Solve a blocked closing<a class="headerlink" href="#rezolvati-blocarea-inchiderii" title="Link to this heading">¶</a></h2>
-<p>Odoo refuses to close if an order is in the <strong>Fiscalization Error</strong> state and the error is not justified. The message names the orders.</p>
-<p><img alt="Message that refuses to close the session because of an order without a fiscal receipt" src="../_images/z_04_blocare.png" /></p>
-<ul class="simple">
-<li><p>Open the order, the <strong>AMEF Fiscalization</strong> tab.</p></li>
-<li><p>If the receipt came out of the cash register, fill in the series and the number and click <strong>Register Fiscal Receipt</strong>.</p></li>
-<li><p>If the receipt did not come out, issue it.</p></li>
-<li><p>If the device is broken, write the sale in the special register and give a hand-written cash receipt. Only then, the manager selects <strong>Justified Error</strong> and writes the reason.</p></li>
-<li><p>Close the session again.</p></li>
-</ul>
-<p><strong>Warning:</strong> an order with an empty <strong>Fiscal State</strong> does not block the closing. With the file transport, the orders sold from the point of sale stay like this, even if the receipt did not come out. Compare the orders of the day with the journal roll of the cash register before closing.</p>
+<p><img alt="The Close Register window with the counted amount, the difference and the closing note" src="../_images/z_03_inchidere.png" /></p>
+<p>Compare the money with the total on the <strong>Cash</strong> row. The <strong>Opening</strong> row shows the recorded balance of the register, which already includes the movements and returns of the day, so it can differ from the morning amount.</p>
 </section>
 <section id="emiteti-raportul-z">
-<span id="4-emiteți-raportul-z"></span><h2>4. Issue the Z report<a class="headerlink" href="#emiteti-raportul-z" title="Link to this heading">¶</a></h2>
+<span id="2-emiteți-raportul-z"></span><h2>2. Issue the Z report<a class="headerlink" href="#emiteti-raportul-z" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Issue the Z report on the cash register at the end of each working day, according to the procedure of the device.</p></li>
-<li><p>Also close the session every day, so that it matches the Z report.</p></li>
-<li><p>Keep the printed Z report for at least 5 years, then enter the data in Odoo (see <a class="reference internal" href="inchidere-casa-raport-z.html"><span class="std std-doc">Cash register closing: the Z report in Odoo</span></a>).</p></li>
+<li><p>Issue the Z report on the fiscal cash register on each working day, after the last sale.</p></li>
+<li><p>If the device receives commands from Odoo, you can click <strong>Print Z</strong> directly in the closing window.</p></li>
+</ul>
+<p><strong>Print X</strong> produces an interim report, which is useful for checks during the day, and does not close the fiscal day. <strong>Print Z</strong> closes the fiscal day and cannot be canceled.</p>
+<p>When the connection with the fiscal cash register is made through a file, the browser downloads the command file, and the program of the cash register picks it up and prints the report.</p>
+</section>
+<section id="inchideti-casa">
+<span id="3-închideți-casa"></span><h2>3. Close the register<a class="headerlink" href="#inchideti-casa" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>If a difference remains, write the explanation in <strong>Closing note</strong> ③, so that the manager and the accountant can understand it.</p></li>
+<li><p>Click <strong>Close Register</strong> ④ to end the day.</p></li>
+<li><p>If there is a difference, Odoo asks for confirmation. Click <strong>Proceed Anyway</strong> ① only after you have counted the money again.</p></li>
+</ul>
+<p><img alt="The Payments Difference message with the Proceed Anyway button" src="../_images/z_03b_diferenta.png" /></p>
+<p>Odoo records the cash difference in accounting. The card difference is recorded only if the accounts for differences are filled in on the bank journal. Tell the accountant on the same day about any shortage or surplus.</p>
+<p><strong>Warning:</strong> do not cover a shortage with your own money and do not take the surplus out of the drawer, because the real difference would no longer be visible.</p>
+<p>Close the register on the same day as the Z report, before midnight. The accounting entry gets the date when you close the register.</p>
+</section>
+<section id="rezolvati-blocarea-inchiderii">
+<span id="4-rezolvați-blocarea-închiderii"></span><h2>4. Solve a blocked closing<a class="headerlink" href="#rezolvati-blocarea-inchiderii" title="Link to this heading">¶</a></h2>
+<p>Odoo refuses the closing if an order has the <strong>Fiscalization Error</strong> status, which means that it has no confirmed fiscal receipt. The message appears at the register and names the orders with problems.</p>
+<p><img alt="Message that refuses to close the session because of an order without a fiscal receipt" src="../_images/z_04_blocare.png" /></p>
+<ul class="simple">
+<li><p>Write down the orders in the message and click <strong>Ok</strong>.</p></li>
+<li><p>In <strong>Point of Sale → Orders → Orders</strong>, open each order you wrote down, on the <strong>AMEF Fiscalization</strong> tab, and check on the device whether the receipt has come out.</p></li>
+<li><p>If the receipt has come out, register its series and number (see <a class="reference internal" href="bon-pos.html#inregistrati-numarul-unui-bon-emis-de-casa"><span class="std std-ref">Point of sale fiscal receipt</span></a>).</p></li>
+<li><p>If the receipt has not come out, issue it from the order.</p></li>
+<li><p>If the device is defective, record the sale in the special register and give the customer a payment receipt. Then the manager selects <strong>Justified Error</strong> on the order.</p></li>
+<li><p>After you have solved all the orders, go back to the register and close it again.</p></li>
+</ul>
+<p><strong>Warning:</strong> an order with an empty <strong>Fiscal State</strong> does not block the closing. When the connection is made through a file, all orders stay like this, even if the receipt has not come out. For this reason, compare the orders with the fiscal cash register every day.</p>
+</section>
+<section id="verificati-sesiunea">
+<span id="5-verificați-sesiunea"></span><h2>5. Check the session<a class="headerlink" href="#verificati-sesiunea" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Open <strong>Point of Sale → Orders → Sessions</strong> and choose the session of the day.</p></li>
+<li><p>Check that the status is <strong>Closed &amp; Posted</strong> ③ and that <strong>Closing Date</strong> ④ is correct.</p></li>
+<li><p>Compare <strong>Closing Balance</strong> with the amount counted in the drawer.</p></li>
+<li><p>Click <strong>Payments</strong> ① for the collections by method and <strong>Invoices</strong> ② for the invoices and accounting entries of the day.</p></li>
+</ul>
+<p><img alt="The closed session, with the Payments and Invoices buttons, the status and the closing date" src="../_images/rap_01_sesiuni.png" /></p>
+<p>Sales without an invoice and returns without an invoice each have a separate entry in the list opened from <strong>Invoices</strong>. The accountant checks them.</p>
+<p>If the entries are made daily, some of the sales may already be in accounting when you close the register. At closing, Odoo adds only the remaining sales (see <a class="reference internal" href="configurare-pos.html#alegeti-cand-se-fac-notele-contabile"><span class="std std-ref">the configuration</span></a>).</p>
+<ul class="simple">
+<li><p>Hand over the printed Z report to accounting. It is kept for 5 years, counted from 1 July of the following year. Keep the special register for 10 years.</p></li>
+<li><p>Enter the figures of the Z report in Odoo, so that you can compare them with the sales (see <a class="reference internal" href="inchidere-casa-raport-z.html"><span class="std std-doc">Closing the register: the Z report in Odoo</span></a>).</p></li>
 </ul>
 </section>
 <section id="cazuri-speciale">
@@ -807,13 +832,22 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>You do not see <strong>Close Register</strong></p></td>
-<td><p>Check the cashier role and the option in the settings, then reload the page.</p></td>
+<td><p>Check the rights of the cashier in the settings, then click <strong>Reload Data</strong> at the register.</p></td>
 </tr>
 <tr class="row-odd"><td><p>The difference is over the allowed limit</p></td>
-<td><p>Count again; if the difference remains, a manager does the closing.</p></td>
+<td><p>Count the money again and check the terminal report. If the difference remains, a manager closes the register.</p></td>
 </tr>
-<tr class="row-even"><td><p>In-store sale without a point of sale</p></td>
-<td><p>See <a class="reference internal" href="inchidere-casa-vanzari-magazin.html"><span class="std std-doc">Cash register closing: in-store sales</span></a>.</p></td>
+<tr class="row-even"><td><p>You forgot to record a payment from the register</p></td>
+<td><p>Click <strong>Cash In/Out</strong> in the closing window, record the payment, then count again.</p></td>
+</tr>
+<tr class="row-odd"><td><p>The store also sells after midnight</p></td>
+<td><p>On the last day of the month, issue the Z report and close the register before midnight. Then open the register again for the sales of the new month.</p></td>
+</tr>
+<tr class="row-even"><td><p>The store also sells without a point of sale</p></td>
+<td><p>Check those documents separately (see <a class="reference internal" href="inchidere-casa-vanzari-magazin.html"><span class="std std-doc">Closing the register: store sales</span></a>).</p></td>
+</tr>
+<tr class="row-odd"><td><p>The fiscal cash register has receipts that are not in Odoo</p></td>
+<td><p>Do not change the existing orders. Tell the accountant and the manager.</p></td>
 </tr>
 </tbody>
 </table>
@@ -823,10 +857,11 @@
 <h2>Related articles<a class="headerlink" href="#articole-conexe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p><a class="reference internal" href="inchidere-casa-raport-z.html"><span class="std std-doc">Cash register closing: the Z report in Odoo</span></a></p></li>
-<li><p><a class="reference internal" href="inchidere-casa-vanzari-magazin.html"><span class="std std-doc">Cash register closing: in-store sales</span></a></p></li>
-<li><p><a class="reference internal" href="retururi-pos.html"><span class="std std-doc">In-store returns</span></a></p></li>
+<li><p><a class="reference internal" href="deschidere-casa.html"><span class="std std-doc">Opening the register and cash movements</span></a></p></li>
 <li><p><a class="reference internal" href="../casierie/05-monetarul-si-inchiderea-zilei.html"><span class="std std-doc">Cash count and day closing</span></a></p></li>
+<li><p><a class="reference internal" href="../casierie/01-registrul-de-casa.html"><span class="std std-doc">Cash register</span></a></p></li>
 </ul>
+<p><strong>Process:</strong> PS010</p>
 </section>
 </section>
 
@@ -844,14 +879,14 @@
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="bon-pos-configurare.html">
+          <a class="prev-page" href="retururi-pos.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Fiscal receipt from the point of sale: configuration</div>
+                <div class="title">In-store returns</div>
                 
               </div>
             </a>
@@ -886,10 +921,11 @@
             <ul>
 <li><a class="reference internal" href="#">Cash register closing and the Z report</a><ul>
 <li><a class="reference internal" href="#inainte-de-a-incepe">Before you start</a></li>
-<li><a class="reference internal" href="#deschideti-sesiunea">1. Open the session</a></li>
-<li><a class="reference internal" href="#inchideti-sesiunea">2. Close the session</a></li>
-<li><a class="reference internal" href="#rezolvati-blocarea-inchiderii">3. Solve a blocked closing</a></li>
-<li><a class="reference internal" href="#emiteti-raportul-z">4. Issue the Z report</a></li>
+<li><a class="reference internal" href="#numarati-sertarul">1. Count the cash drawer</a></li>
+<li><a class="reference internal" href="#emiteti-raportul-z">2. Issue the Z report</a></li>
+<li><a class="reference internal" href="#inchideti-casa">3. Close the register</a></li>
+<li><a class="reference internal" href="#rezolvati-blocarea-inchiderii">4. Solve a blocked closing</a></li>
+<li><a class="reference internal" href="#verificati-sesiunea">5. Check the session</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 <li><a class="reference internal" href="#articole-conexe">Related articles</a></li>
 </ul>

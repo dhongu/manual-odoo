@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/retururi-pos.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/retururi-pos.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Website and online store" href="../website.html"><link rel="prev" title="Cash register closing: in-store sales" href="inchidere-casa-vanzari-magazin.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/retururi-pos.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Cash register closing and the Z report" href="inchidere-casa.html"><link rel="prev" title="Prices, discounts and promotions at the register" href="preturi-casa.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/retururi-pos.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -496,6 +496,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generate the Intrastat report</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">The import customs declaration (DVI) in Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: the customs broker fee and the follow-up of declarations</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/taxare-inversa.html">Reverse charge for store sales</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/sgr.html">The SGR deposit: sale, return and settlement</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/mijloace-fixe-leasing-si-subventii.html">Fixed assets, leases and grants</a><input aria-label="Toggle navigation of Fixed assets, leases and grants" class="toctree-checkbox" id="toctree-checkbox-39" name="toctree-checkbox-39" role="switch" type="checkbox"/><label for="toctree-checkbox-39"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -603,12 +605,18 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="punctul-de-vanzare.html">Point of sale</a><input aria-label="Toggle navigation of Point of sale" checked="" class="toctree-checkbox" id="toctree-checkbox-57" name="toctree-checkbox-57" role="switch" type="checkbox"/><label for="toctree-checkbox-57"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Fiscal receipt from the point of sale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="configurare-pos.html">Configuring the point of sale and the payment methods</a></li>
 <li class="toctree-l3"><a class="reference internal" href="bon-pos-configurare.html">Fiscal receipt from the point of sale: configuration</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pregatire-produse.html">Preparing products for the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deschidere-casa.html">Opening the register and cash movements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Fiscal receipt from the point of sale</a></li>
+<li class="toctree-l3"><a class="reference internal" href="factura-la-casa.html">Selling with an invoice at the register</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preturi-casa.html">Prices, discounts and promotions at the register</a></li>
+<li class="toctree-l3 current current-page"><a class="current reference internal" href="#">In-store returns</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa.html">Cash register closing and the Z report</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-raport-z.html">Cash register closing: the Z report in Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-vanzari-magazin.html">Cash register closing: in-store sales</a></li>
-<li class="toctree-l3 current current-page"><a class="current reference internal" href="#">In-store returns</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rapoarte-pos.html">Point of sale reports</a></li>
 </ul>
 </li>
 </ul>
@@ -738,89 +746,91 @@
         <article role="main" id="furo-main-content">
           <section id="retururi-in-magazin">
 <span id="retururi-în-magazin"></span><h1>In-store returns<a class="headerlink" href="#retururi-in-magazin" title="Link to this heading">¶</a></h1>
-<p>When the customer brings the goods back, the cashier makes the return from the initial order. Odoo issues the return invoice in the name of the customer, with a reference to the initial receipt.</p>
+<p>When the customer brings the goods back, the cashier makes the return starting from the original order. Odoo issues the return invoice in the name of the customer, with a reference to the original receipt, and the goods go back into stock.</p>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>In <strong>Point of Sale → Configuration → Settings</strong>, the <strong>RO Return Invoicing</strong> section, select <strong>Automatic Return Invoice</strong>.</p></li>
-<li><p>Keep the <strong>Customer Required on Returns</strong> option selected.</p></li>
-<li><p>Optionally, select the <strong>Return Invoice Journal</strong>.</p></li>
-<li><p>The contact of the customer has the country, county, city and street.</p></li>
+<li><p>In <strong>Point of Sale → Configuration → Settings</strong>, section <strong>RO Return Invoicing</strong>, select <strong>Automatic Return Invoice</strong> ①.</p></li>
+<li><p>Keep the <strong>Customer Required on Returns</strong> option selected ②, because the return invoice is issued in the name of a person.</p></li>
+<li><p>If you want these invoices to have a separate numbering, select <strong>Return Invoice Journal</strong> ③.</p></li>
+<li><p>Check that the country, the county, the city and the street are filled in on the contact of the customer.</p></li>
 </ul>
 <p><img alt="Return invoicing settings with the automatic invoice and the required customer" src="../_images/ret_00_setari_retur.png" /></p>
-<p><strong>Warning:</strong> enable both of them. Without the automatic invoice, the return has no invoice.</p>
+<p><strong>Warning:</strong> turn on both options. Without the automatic invoice, the return is recorded, but it has no invoice.</p>
 </section>
 <section id="alegeti-comanda-si-cantitatea">
 <span id="1-alegeți-comanda-și-cantitatea"></span><h2>1. Select the order and the quantity<a class="headerlink" href="#alegeti-comanda-si-cantitatea" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>In the point of sale, click <strong>Orders</strong>, select the <strong>Paid</strong> filter and the initial order.</p></li>
-<li><p>Select the product and enter the returned quantity.</p></li>
-<li><p>Click <strong>Refund</strong>.</p></li>
+<li><p>At the register, click <strong>Orders</strong>, select the <strong>Paid</strong> filter and select the original order ①.</p></li>
+<li><p>Select the returned product ② and enter the quantity that the customer brings.</p></li>
+<li><p>Click <strong>Refund</strong> ③ to go to giving the money back.</p></li>
 </ul>
-<p><img alt="Initial order in the list in the point of sale, with one mug selected for return" src="../_images/ret_01_alegere.png" /></p>
+<p><img alt="The original order in the list at the register, with one mug selected for return" src="../_images/ret_01_alegere.png" /></p>
 </section>
 <section id="alegeti-clientul-si-restituiti-banii">
 <span id="2-alegeți-clientul-și-restituiți-banii"></span><h2>2. Select the customer and give the money back<a class="headerlink" href="#alegeti-clientul-si-restituiti-banii" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Click <strong>Customer</strong> and select the person who returns the goods.</p></li>
-<li><p>Select the payment method that you use to give the money back.</p></li>
-<li><p>Click <strong>Validate</strong>.</p></li>
+<li><p>Click <strong>Customer</strong> ① and select the person who returns the goods.</p></li>
+<li><p>Check that <strong>Invoice</strong> is selected ②, so that Odoo also issues the return invoice.</p></li>
+<li><p>Choose the payment method ③, but give the money only after Odoo accepts the return.</p></li>
+<li><p>Click <strong>Validate</strong> ④ to complete the return.</p></li>
 </ul>
-<p><img alt="Payment screen with the negative amount, the required customer and the invoice enabled" src="../_images/ret_02_plata.png" /></p>
-<p>The contact for anonymous sales cannot receive a return invoice.</p>
-<p><strong>Warning:</strong> check the contact before the return. After the return, the <strong>Customer</strong> button does not let you change the customer on that order.</p>
+<p><img alt="The payment screen with the negative amount, the customer and the invoice turned on" src="../_images/ret_02_plata.png" /></p>
+<p>Odoo shows the refunded amount, with a minus sign, and <strong>Continue</strong> takes you to the next order. The contact used for anonymous sales cannot receive a return invoice, so choose or create the real person.</p>
+<p><strong>Warning:</strong> check the contact before you validate, because after the return the customer of the order can no longer be changed from the register.</p>
 </section>
 <section id="completati-contactul-daca-lipsesc-date">
 <span id="3-completați-contactul-dacă-lipsesc-date"></span><h2>3. Complete the contact, if data is missing<a class="headerlink" href="#completati-contactul-daca-lipsesc-date" title="Link to this heading">¶</a></h2>
-<p>Odoo refuses the invoice and shows the missing data. The message can appear after the <strong>Amount Paid</strong> screen.</p>
-<p><img alt="Message that shows that the county is missing on the contact" src="../_images/ret_03_contact_incomplet.png" /></p>
+<p>When the customer address is incomplete, Odoo refuses the return and shows what is missing: the country, the county, the city or the street. The message appears after validation, over the <strong>Amount Paid</strong> screen.</p>
+<p><img alt="The message that shows that the country, the county, the city and the street are missing on the contact" src="../_images/ret_03_contact_incomplet.png" /></p>
 <ul class="simple">
-<li><p>Complete the contact in the <strong>Contacts</strong> app.</p></li>
-<li><p>Open the return from the <strong>Orders</strong> list of the point of sale.</p></li>
-<li><p>Click <strong>Validate</strong> again.</p></li>
+<li><p>Click <strong>Ok</strong>, then complete the address on the customer form.</p></li>
+<li><p>At the register, click <strong>Orders</strong> and choose the <strong>Active</strong> filter, where the return has remained unfinished.</p></li>
+<li><p>Select the return, click <strong>Load Order</strong>, then click <strong>Validate</strong> again.</p></li>
 </ul>
+<p><strong>Warning:</strong> do not make a new return for the same goods. Until the old one is validated, the return invoice is not issued, even if you have already given the money to the customer.</p>
 </section>
-<section id="scoateti-numerarul-din-casa-de-marcat">
-<span id="4-scoateți-numerarul-din-casa-de-marcat"></span><h2>4. Take the cash out of the cash register<a class="headerlink" href="#scoateti-numerarul-din-casa-de-marcat" title="Link to this heading">¶</a></h2>
-<p>Apply this step only for a cash return, with the automatic invoice.</p>
-<p>Odoo sends the cash register a file to take out the amount, with the lines <strong>Am primit</strong> and <strong>Semnatura:</strong> in two copies. For a card return, Odoo sends nothing to the cash register.</p>
+<section id="intocmiti-documentele-returului">
+<span id="4-întocmiți-documentele-returului"></span><h2>4. Prepare the documents of the return<a class="headerlink" href="#intocmiti-documentele-returului" title="Link to this heading">¶</a></h2>
+<p>In addition to the return invoice, the file contains the documents that show that the goods and the money have been handed over.</p>
 <ul class="simple">
-<li><p>The document printed by the cash register does not replace the cash payment order. Prepare the payment order from Odoo or on the form and ask the customer to sign it.</p></li>
-<li><p>Keep to the cash limits in <strong>Cash limits</strong>. Give the rest back without cash.</p></li>
+<li><p>For each return, prepare the goods received note with differences, based on the original receipt.</p></li>
+<li><p>If you give the money back in cash, also prepare the cash payment order, which the customer signs.</p></li>
+<li><p>File the goods received note, the return invoice and the cash payment order.</p></li>
 </ul>
-<p>With the cash order register installed, the return also has the <strong>Cash Order</strong> button.</p>
+<p>If the option is on in the settings, Odoo sends the amount taken out in cash to the fiscal cash register. For a card return, nothing is sent. The document printed by the device does not replace the cash payment order.</p>
+<p><strong>Warning:</strong> give back in cash at most 5,000 lei to a company and 10,000 lei to a natural person. Anything above these amounts is given back through the bank.</p>
 </section>
-<section id="verificati-factura-de-retur">
-<span id="5-verificați-factura-de-retur"></span><h2>5. Check the return invoice<a class="headerlink" href="#verificati-factura-de-retur" title="Link to this heading">¶</a></h2>
+<section id="verificati-factura-si-stocul">
+<span id="5-verificați-factura-și-stocul"></span><h2>5. Check the invoice and the stock<a class="headerlink" href="#verificati-factura-si-stocul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Open <strong>Point of Sale → Orders → Orders</strong> and the order with <strong>REFUND</strong> in its name.</p></li>
-<li><p>Click the <strong>Invoice</strong> button.</p></li>
+<li><p>Open <strong>Point of Sale → Orders → Orders</strong> and select the order that has <strong>REFUND</strong> in its name.</p></li>
+<li><p>Click the <strong>Invoice</strong> button ① to open the return invoice.</p></li>
 </ul>
 <p><img alt="Return order with the Invoice button and the returned order" src="../_images/ret_04_comanda_retur.png" /></p>
-<p>The return invoice shows the initial receipt and its fiscal number, if Odoo has it.</p>
+<ul class="simple">
+<li><p>Check that the invoice shows the number of the original receipt, which links the return to the sale.</p></li>
+<li><p>Click <strong>Send</strong> to send the invoice to e-Factura, including when the customer is a natural person.</p></li>
+</ul>
 <p><img alt="Customer credit note with the returned line and the reference to the initial receipt" src="../_images/ret_05_factura_retur.png" /></p>
+<p>The <strong>Pickings</strong> button on the order shows the entry of the goods into stock. If the goods are damaged, then move them to scrap, so that they are not sold again.</p>
 </section>
 <section id="emiteti-facturile-ramase">
 <span id="6-emiteți-facturile-rămase"></span><h2>6. Issue the remaining invoices<a class="headerlink" href="#emiteti-facturile-ramase" title="Link to this heading">¶</a></h2>
-<p>This step is for the accountant, for returns made without an invoice.</p>
+<p>This step is for the accountant and concerns the returns made without an invoice.</p>
 <ul class="simple">
-<li><p>In the <strong>Orders</strong> list, select the <strong>Returns without Invoice</strong> filter.</p></li>
+<li><p>In the <strong>Orders</strong> list, open the filters ① and select <strong>Returns without Invoice</strong> ②.</p></li>
 </ul>
-<p><img alt="Returns without Invoice filter applied on the list of orders" src="../_images/ret_06_filtru.png" /></p>
+<p><img alt="The Returns without Invoice filter in the list of orders" src="../_images/ret_06_filtru.png" /></p>
 <ul class="simple">
-<li><p>Make sure that each order has a customer.</p></li>
-<li><p>Select the orders in the <strong>Posted</strong> or <strong>Paid</strong> state, not the canceled ones.</p></li>
-<li><p>Click <strong>Actions → Issue Return Invoices</strong>.</p></li>
+<li><p>Check that each order in the list has a customer, then select the orders ①, without the cancelled ones.</p></li>
+<li><p>Click <strong>Actions</strong> ②, then <strong>Issue Return Invoices</strong> ③.</p></li>
 </ul>
 <p><img alt="Actions menu with the Issue Return Invoices option" src="../_images/ret_07_actiune.png" /></p>
 <ul class="simple">
-<li><p>Reload the list and check the invoice on each order.</p></li>
+<li><p>Reload the list and check that each order now has an invoice.</p></li>
 </ul>
-<p><strong>Warning:</strong> an invoice issued later gets today’s date, not the date of the return. Issue it as soon as possible and write the date of the return on it.</p>
-</section>
-<section id="pastrati-documentele-returului">
-<span id="7-păstrați-documentele-returului"></span><h2>7. Keep the documents of the return<a class="headerlink" href="#pastrati-documentele-returului" title="Link to this heading">¶</a></h2>
-<p>For each return, keep the goods received note with the recorded differences, the cash payment order and the return invoice.</p>
+<p><strong>Warning:</strong> an invoice issued later gets today’s date, not the date of the return. Do not change the date of the invoice, but write the date of the return as a note. If the return is from a different month, tell the accountant.</p>
 </section>
 <section id="cazuri-speciale">
 <h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
@@ -832,14 +842,26 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>The change given to the customer at a sale</p></td>
-<td><p>It is not a return and does not need a return invoice.</p></td>
+<tr class="row-even"><td><p>The customer cancels before payment</p></td>
+<td><p>It is not a return, because the receipt has not been issued. Click <strong>⋮</strong>, then <strong>Cancel Order</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>The return and the comparison with the Z report</p></td>
-<td><p>Returns are not issued on the cash register. See <a class="reference internal" href="inchidere-casa-raport-z.html"><span class="std std-doc">Cash register closing: the Z report in Odoo</span></a>.</p></td>
+<tr class="row-odd"><td><p>The cashier made a wrong receipt, and the customer is present</p></td>
+<td><p>The fiscal cash register does not cancel an issued receipt. Make a return, then the correct sale with a new receipt, and keep the wrong receipt.</p></td>
 </tr>
-<tr class="row-even"><td><p>You give up a refused return</p></td>
-<td><p>Delete the order from the <strong>Orders</strong> list and make the return again.</p></td>
+<tr class="row-even"><td><p>The cashier made a wrong receipt, and the customer has left</p></td>
+<td><p>Do not make a return. Keep the wrong receipt, if you have it, and notify the accountant.</p></td>
+</tr>
+<tr class="row-odd"><td><p>You give up an unfinished return</p></td>
+<td><p>If you have not given the money, delete the return from the <strong>Orders</strong> list, <strong>Active</strong> filter. If you have already given it, do not delete the return: complete the address and validate it.</p></td>
+</tr>
+<tr class="row-even"><td><p>The return does not appear on the Z report</p></td>
+<td><p>This is normal, because returns are not issued on the fiscal cash register (see <a class="reference internal" href="inchidere-casa-raport-z.html"><span class="std std-doc">Closing the register: the Z report in Odoo</span></a>).</p></td>
+</tr>
+<tr class="row-odd"><td><p>The customer exchanges the goods</p></td>
+<td><p>Make the return and the new sale as two separate operations, each with its own documents.</p></td>
+</tr>
+<tr class="row-even"><td><p>The original sale had an invoice</p></td>
+<td><p>The return is made in the same way, and Odoo issues the credit note for the original invoice.</p></td>
 </tr>
 </tbody>
 </table>
@@ -851,6 +873,7 @@
 <li><p><a class="reference internal" href="bon-pos.html"><span class="std std-doc">Fiscal receipt from the point of sale</span></a></p></li>
 <li><p><a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Cash register closing and the Z report</span></a></p></li>
 </ul>
+<p><strong>Process:</strong> PS008</p>
 </section>
 </section>
 
@@ -859,23 +882,23 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="../website.html">
+          <a class="next-page" href="inchidere-casa.html">
               <div class="page-info">
                 <div class="context">
                   <span>Next</span>
                 </div>
-                <div class="title">Website and online store</div>
+                <div class="title">Cash register closing and the Z report</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="inchidere-casa-vanzari-magazin.html">
+          <a class="prev-page" href="preturi-casa.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Previous</span>
                 </div>
                 
-                <div class="title">Cash register closing: in-store sales</div>
+                <div class="title">Prices, discounts and promotions at the register</div>
                 
               </div>
             </a>
@@ -913,10 +936,9 @@
 <li><a class="reference internal" href="#alegeti-comanda-si-cantitatea">1. Select the order and the quantity</a></li>
 <li><a class="reference internal" href="#alegeti-clientul-si-restituiti-banii">2. Select the customer and give the money back</a></li>
 <li><a class="reference internal" href="#completati-contactul-daca-lipsesc-date">3. Complete the contact, if data is missing</a></li>
-<li><a class="reference internal" href="#scoateti-numerarul-din-casa-de-marcat">4. Take the cash out of the cash register</a></li>
-<li><a class="reference internal" href="#verificati-factura-de-retur">5. Check the return invoice</a></li>
+<li><a class="reference internal" href="#intocmiti-documentele-returului">4. Prepare the documents of the return</a></li>
+<li><a class="reference internal" href="#verificati-factura-si-stocul">5. Check the invoice and the stock</a></li>
 <li><a class="reference internal" href="#emiteti-facturile-ramase">6. Issue the remaining invoices</a></li>
-<li><a class="reference internal" href="#pastrati-documentele-returului">7. Keep the documents of the return</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 <li><a class="reference internal" href="#articole-conexe">Related articles</a></li>
 </ul>

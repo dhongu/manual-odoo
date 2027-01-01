@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/retururi-pos.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/retururi-pos.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Website și magazin online" href="../website.html"><link rel="prev" title="Închiderea casei: vânzările din magazin" href="inchidere-casa-vanzari-magazin.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/retururi-pos.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Închiderea casei și raportul Z" href="inchidere-casa.html"><link rel="prev" title="Prețuri, reduceri și promoții la casă" href="preturi-casa.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/retururi-pos.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -496,6 +496,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generare raport Intrastat</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">Declarația vamală de import (DVI) în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: onorariul comisionarului vamal și urmărirea declarațiilor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/taxare-inversa.html">Taxarea inversă la vânzarea din magazin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/sgr.html">Garanția SGR: vânzare, returnare și decontare</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/mijloace-fixe-leasing-si-subventii.html">Mijloace fixe, leasing și subvenții</a><input aria-label="Afișează sau ascunde capitolul Mijloace fixe, leasing și subvenții" class="toctree-checkbox" id="toctree-checkbox-39" name="toctree-checkbox-39" role="switch" type="checkbox"/><label for="toctree-checkbox-39"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -603,12 +605,18 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="punctul-de-vanzare.html">Punctul de vânzare</a><input aria-label="Afișează sau ascunde capitolul Punctul de vânzare" checked="" class="toctree-checkbox" id="toctree-checkbox-57" name="toctree-checkbox-57" role="switch" type="checkbox"/><label for="toctree-checkbox-57"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="configurare-pos.html">Configurarea punctului de vânzare și a metodelor de plată</a></li>
 <li class="toctree-l3"><a class="reference internal" href="bon-pos-configurare.html">Bon fiscal din punctul de vânzare: configurare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pregatire-produse.html">Pregătirea produselor pentru casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deschidere-casa.html">Deschiderea casei și mișcările de numerar</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="factura-la-casa.html">Vânzarea cu factură la casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preturi-casa.html">Prețuri, reduceri și promoții la casă</a></li>
+<li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Retururi în magazin</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa.html">Închiderea casei și raportul Z</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-raport-z.html">Închiderea casei: raportul Z în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-vanzari-magazin.html">Închiderea casei: vânzările din magazin</a></li>
-<li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Retururi în magazin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rapoarte-pos.html">Rapoartele punctului de vânzare</a></li>
 </ul>
 </li>
 </ul>
@@ -743,89 +751,91 @@
         <article role="main" id="furo-main-content">
           <section id="retururi-in-magazin">
 <span id="retururi-în-magazin"></span><h1>Retururi în magazin<a class="headerlink" href="#retururi-in-magazin" title="Link to this heading">¶</a></h1>
-<p>Când clientul aduce marfa înapoi, casierul face returul din comanda inițială. Odoo emite factura de retur pe numele clientului, cu trimitere la bonul inițial.</p>
+<p>Când clientul aduce marfa înapoi, casierul face returul pornind de la comanda inițială. Odoo emite factura de retur pe numele clientului, cu trimitere la bonul inițial, iar marfa se întoarce în stoc.</p>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>În <strong>Punct de vânzare → Configurare → Setări</strong>, secțiunea <strong>Facturarea retururilor (RO)</strong>, bifați <strong>Factură de retur automată</strong>.</p></li>
-<li><p>Lăsați bifată opțiunea <strong>Client obligatoriu la retur</strong>.</p></li>
-<li><p>Opțional, alegeți <strong>Jurnal facturi de retur</strong>.</p></li>
-<li><p>Contactul clientului are țara, județul, orașul și strada.</p></li>
+<li><p>În <strong>Punct de vânzare → Configurare → Setări</strong>, secțiunea <strong>Facturarea retururilor (RO)</strong>, bifați <strong>Factură de retur automată</strong> ①.</p></li>
+<li><p>Lăsați bifată opțiunea <strong>Client obligatoriu la retur</strong> ②, deoarece factura de retur se emite pe numele unei persoane.</p></li>
+<li><p>Dacă vreți ca aceste facturi să aibă o numerotare separată, alegeți <strong>Jurnal facturi de retur</strong> ③.</p></li>
+<li><p>Verificați că pe contactul clientului sunt completate țara, județul, orașul și strada.</p></li>
 </ul>
 <p><img alt="Setările Facturarea retururilor cu factura automată și clientul obligatoriu" src="../_images/ret_00_setari_retur.png" /></p>
-<p><strong>Atenție:</strong> porniți-le pe amândouă. Fără factură automată, returul rămâne fără factură.</p>
+<p><strong>Atenție:</strong> porniți ambele opțiuni. Fără factura automată, returul se înregistrează, dar rămâne fără factură.</p>
 </section>
 <section id="alegeti-comanda-si-cantitatea">
 <span id="1-alegeți-comanda-și-cantitatea"></span><h2>1. Alegeți comanda și cantitatea<a class="headerlink" href="#alegeti-comanda-si-cantitatea" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>În punctul de vânzare, apăsați <strong>Comenzi</strong>, alegeți filtrul <strong>Plătit</strong> și comanda inițială.</p></li>
-<li><p>Selectați produsul și introduceți cantitatea returnată.</p></li>
-<li><p>Apăsați <strong>Retur</strong>.</p></li>
+<li><p>La casă, apăsați <strong>Comenzi</strong>, alegeți filtrul <strong>Plătit</strong> și selectați comanda inițială ①.</p></li>
+<li><p>Selectați produsul returnat ② și introduceți cantitatea pe care o aduce clientul.</p></li>
+<li><p>Apăsați <strong>Retur</strong> ③ pentru a trece la restituirea banilor.</p></li>
 </ul>
-<p><img alt="Comanda inițială în lista din punctul de vânzare, cu o cană aleasă pentru retur" src="../_images/ret_01_alegere.png" /></p>
+<p><img alt="Comanda inițială în lista de la casă, cu o cană aleasă pentru retur" src="../_images/ret_01_alegere.png" /></p>
 </section>
 <section id="alegeti-clientul-si-restituiti-banii">
 <span id="2-alegeți-clientul-și-restituiți-banii"></span><h2>2. Alegeți clientul și restituiți banii<a class="headerlink" href="#alegeti-clientul-si-restituiti-banii" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Apăsați <strong>Client</strong> și alegeți persoana care returnează marfa.</p></li>
-<li><p>Alegeți metoda de plată prin care restituiți banii.</p></li>
-<li><p>Apăsați <strong>Validează</strong>.</p></li>
+<li><p>Apăsați <strong>Client</strong> ① și alegeți persoana care returnează marfa.</p></li>
+<li><p>Verificați că <strong>Factură</strong> este bifată ②, ca Odoo să emită și factura de retur.</p></li>
+<li><p>Alegeți metoda de plată ③, dar dați banii numai după ce Odoo acceptă returul.</p></li>
+<li><p>Apăsați <strong>Validează</strong> ④ pentru a încheia returul.</p></li>
 </ul>
-<p><img alt="Ecranul de plată cu suma negativă, clientul cerut și factura activată" src="../_images/ret_02_plata.png" /></p>
-<p>Contactul pentru vânzări anonime nu poate primi o factură de retur.</p>
-<p><strong>Atenție:</strong> verificați contactul înainte de retur. După retur, butonul <strong>Client</strong> nu permite schimbarea clientului pe acea comandă.</p>
+<p><img alt="Ecranul de plată cu suma negativă, clientul și factura activată" src="../_images/ret_02_plata.png" /></p>
+<p>Odoo afișează suma restituită, cu semnul minus, iar <strong>Continuați</strong> vă duce la comanda următoare. Contactul folosit pentru vânzări anonime nu poate primi o factură de retur, deci alegeți sau creați persoana reală.</p>
+<p><strong>Atenție:</strong> verificați contactul înainte de validare, deoarece după retur clientul comenzii nu se mai poate schimba de la casă.</p>
 </section>
 <section id="completati-contactul-daca-lipsesc-date">
 <span id="3-completați-contactul-dacă-lipsesc-date"></span><h2>3. Completați contactul, dacă lipsesc date<a class="headerlink" href="#completati-contactul-daca-lipsesc-date" title="Link to this heading">¶</a></h2>
-<p>Odoo refuză factura și arată datele care lipsesc. Mesajul poate apărea după ecranul <strong>Valoare plătită</strong>.</p>
-<p><img alt="Mesajul care arată că pe contact lipsește județul" src="../_images/ret_03_contact_incomplet.png" /></p>
+<p>Când adresa clientului este incompletă, Odoo refuză returul și arată ce lipsește: țara, județul, orașul sau strada. Mesajul apare după validare, peste ecranul <strong>Valoare plătită</strong>.</p>
+<p><img alt="Mesajul care arată că pe contact lipsesc țara, județul, orașul și strada" src="../_images/ret_03_contact_incomplet.png" /></p>
 <ul class="simple">
-<li><p>Completați contactul în aplicația <strong>Contacte</strong>.</p></li>
-<li><p>Deschideți returul din lista <strong>Comenzi</strong> a punctului de vânzare.</p></li>
-<li><p>Apăsați din nou <strong>Validează</strong>.</p></li>
+<li><p>Apăsați <strong>Ok</strong>, apoi completați adresa pe fișa clientului.</p></li>
+<li><p>La casă, apăsați <strong>Comenzi</strong> și alegeți filtrul <strong>Activ</strong>, unde returul a rămas neterminat.</p></li>
+<li><p>Selectați returul, apăsați <strong>Încarcă comanda</strong>, apoi apăsați din nou <strong>Validează</strong>.</p></li>
 </ul>
+<p><strong>Atenție:</strong> nu faceți un retur nou pentru aceeași marfă. Până la validarea celui vechi, factura de retur nu este emisă, chiar dacă ați dat deja banii clientului.</p>
 </section>
-<section id="scoateti-numerarul-din-casa-de-marcat">
-<span id="4-scoateți-numerarul-din-casa-de-marcat"></span><h2>4. Scoateți numerarul din casa de marcat<a class="headerlink" href="#scoateti-numerarul-din-casa-de-marcat" title="Link to this heading">¶</a></h2>
-<p>Aplicați pasul doar la returul în numerar, cu factura automată.</p>
-<p>Odoo trimite casei un fișier de scoatere a sumei, cu rândurile <strong>Am primit</strong> și <strong>Semnatura:</strong> în două exemplare. La returul cu cardul, Odoo nu trimite nimic la casă.</p>
+<section id="intocmiti-documentele-returului">
+<span id="4-întocmiți-documentele-returului"></span><h2>4. Întocmiți documentele returului<a class="headerlink" href="#intocmiti-documentele-returului" title="Link to this heading">¶</a></h2>
+<p>Pe lângă factura de retur, dosarul cuprinde documentele care arată că marfa și banii au fost predați.</p>
 <ul class="simple">
-<li><p>Documentul scos de casă nu înlocuiește dispoziția de plată. Întocmiți dispoziția de plată din Odoo sau pe formular și cereți semnătura clientului pe ea.</p></li>
-<li><p>Respectați limitele de numerar din <strong>Plafoane de numerar</strong>. Restul se restituie fără numerar.</p></li>
+<li><p>La fiecare retur, întocmiți nota de recepție și constatare de diferențe, pe baza bonului inițial.</p></li>
+<li><p>Dacă restituiți banii în numerar, întocmiți și dispoziția de plată, pe care o semnează clientul.</p></li>
+<li><p>Puneți la dosar nota de recepție, factura de retur și dispoziția de plată.</p></li>
 </ul>
-<p>Cu registrul dispozițiilor de casă instalat, returul are și butonul <strong>Dispoziție de casă</strong>.</p>
+<p>Dacă opțiunea este pornită în setări, Odoo trimite casei de marcat suma scoasă în numerar. La returul cu cardul nu se trimite nimic. Documentul scos de aparat nu înlocuiește dispoziția de plată.</p>
+<p><strong>Atenție:</strong> restituiți în numerar cel mult 5.000 lei unei firme și 10.000 lei unei persoane fizice. Ce depășește aceste sume se restituie prin bancă.</p>
 </section>
-<section id="verificati-factura-de-retur">
-<span id="5-verificați-factura-de-retur"></span><h2>5. Verificați factura de retur<a class="headerlink" href="#verificati-factura-de-retur" title="Link to this heading">¶</a></h2>
+<section id="verificati-factura-si-stocul">
+<span id="5-verificați-factura-și-stocul"></span><h2>5. Verificați factura și stocul<a class="headerlink" href="#verificati-factura-si-stocul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți <strong>Punct de vânzare → Comenzi → Comenzi</strong> și comanda cu <strong>RETUR</strong> în nume.</p></li>
-<li><p>Apăsați butonul <strong>Factură</strong>.</p></li>
+<li><p>Deschideți <strong>Punct de vânzare → Comenzi → Comenzi</strong> și alegeți comanda care are <strong>RETUR</strong> în nume.</p></li>
+<li><p>Apăsați butonul <strong>Factură</strong> ① pentru a deschide factura de retur.</p></li>
 </ul>
 <p><img alt="Comanda de retur cu butonul Factură și comanda returnată" src="../_images/ret_04_comanda_retur.png" /></p>
-<p>Factura de retur arată bonul inițial și numărul lui fiscal, dacă Odoo îl are.</p>
+<ul class="simple">
+<li><p>Verificați că factura arată numărul bonului inițial, prin care returul se leagă de vânzare.</p></li>
+<li><p>Apăsați <strong>Trimite</strong> pentru a trimite factura în e-Factura, inclusiv când clientul este persoană fizică.</p></li>
+</ul>
 <p><img alt="Nota de credit client cu linia returnată și referința la bonul inițial" src="../_images/ret_05_factura_retur.png" /></p>
+<p>Butonul <strong>Ridicări</strong> de pe comandă arată intrarea mărfii în stoc. Dacă marfa este deteriorată, mutați-o apoi la rebut, ca să nu fie vândută din nou.</p>
 </section>
 <section id="emiteti-facturile-ramase">
 <span id="6-emiteți-facturile-rămase"></span><h2>6. Emiteți facturile rămase<a class="headerlink" href="#emiteti-facturile-ramase" title="Link to this heading">¶</a></h2>
-<p>Acest pas este pentru contabil, la retururile făcute fără factură.</p>
+<p>Acest pas este pentru contabil și privește retururile făcute fără factură.</p>
 <ul class="simple">
-<li><p>În lista <strong>Comenzi</strong>, alegeți filtrul <strong>Retururi fără factură</strong>.</p></li>
+<li><p>În lista <strong>Comenzi</strong>, deschideți filtrele ① și alegeți <strong>Retururi fără factură</strong> ②.</p></li>
 </ul>
-<p><img alt="Filtrul Retururi fără factură aplicat pe lista de comenzi" src="../_images/ret_06_filtru.png" /></p>
+<p><img alt="Filtrul Retururi fără factură în lista de comenzi" src="../_images/ret_06_filtru.png" /></p>
 <ul class="simple">
-<li><p>Verificați că fiecare comandă are client.</p></li>
-<li><p>Selectați comenzile cu starea <strong>Postat</strong> sau <strong>Plătit</strong>, nu cele anulate.</p></li>
-<li><p>Apăsați <strong>Acțiuni → Emite facturile de retur</strong>.</p></li>
+<li><p>Verificați că fiecare comandă din listă are client, apoi selectați comenzile ①, fără cele anulate.</p></li>
+<li><p>Apăsați <strong>Acțiuni</strong> ②, apoi <strong>Emite facturile de retur</strong> ③.</p></li>
 </ul>
 <p><img alt="Meniul Acțiuni cu opțiunea Emite facturile de retur" src="../_images/ret_07_actiune.png" /></p>
 <ul class="simple">
-<li><p>Reîncărcați lista și verificați factura pe fiecare comandă.</p></li>
+<li><p>Reîncărcați lista și verificați că fiecare comandă are acum factură.</p></li>
 </ul>
-<p><strong>Atenție:</strong> factura emisă ulterior primește data de azi, nu data returului. Emiteți-o cât mai repede și treceți pe ea data returului.</p>
-</section>
-<section id="pastrati-documentele-returului">
-<span id="7-păstrați-documentele-returului"></span><h2>7. Păstrați documentele returului<a class="headerlink" href="#pastrati-documentele-returului" title="Link to this heading">¶</a></h2>
-<p>La fiecare retur păstrați nota de recepție și constatare de diferențe, dispoziția de plată și factura de retur.</p>
+<p><strong>Atenție:</strong> factura emisă ulterior primește data de azi, nu data returului. Nu schimbați data facturii, ci scrieți data returului ca mențiune. Dacă returul este din altă lună, anunțați contabilul.</p>
 </section>
 <section id="cazuri-speciale">
 <h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
@@ -837,14 +847,26 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Restul dat clientului la o vânzare</p></td>
-<td><p>Nu este retur și nu cere factură de retur.</p></td>
+<tr class="row-even"><td><p>Clientul renunță înainte de plată</p></td>
+<td><p>Nu este retur, deoarece bonul nu a fost emis. Apăsați <strong>⋮</strong>, apoi <strong>Anulează comanda</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Returul și comparația cu raportul Z</p></td>
-<td><p>Retururile nu se emit pe casă. Vedeți <a class="reference internal" href="inchidere-casa-raport-z.html"><span class="std std-doc">Închiderea casei: raportul Z în Odoo</span></a>.</p></td>
+<tr class="row-odd"><td><p>Casierul a greșit un bon, iar clientul este prezent</p></td>
+<td><p>Casa de marcat nu anulează un bon emis. Faceți retur, apoi vânzarea corectă cu bon nou, și păstrați bonul greșit.</p></td>
 </tr>
-<tr class="row-even"><td><p>Renunțați la un retur refuzat</p></td>
-<td><p>Ștergeți comanda din lista <strong>Comenzi</strong> și refaceți returul.</p></td>
+<tr class="row-even"><td><p>Casierul a greșit un bon, iar clientul a plecat</p></td>
+<td><p>Nu faceți retur. Păstrați bonul greșit, dacă îl aveți, și anunțați contabilul.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Renunțați la un retur neterminat</p></td>
+<td><p>Dacă nu ați dat banii, ștergeți returul din lista <strong>Comenzi</strong>, filtrul <strong>Activ</strong>. Dacă i-ați dat deja, nu îl ștergeți: completați adresa și validați-l.</p></td>
+</tr>
+<tr class="row-even"><td><p>Returul nu apare pe raportul Z</p></td>
+<td><p>Este normal, deoarece retururile nu se emit pe casa de marcat (vedeți <a class="reference internal" href="inchidere-casa-raport-z.html"><span class="std std-doc">Închiderea casei: raportul Z în Odoo</span></a>).</p></td>
+</tr>
+<tr class="row-odd"><td><p>Clientul schimbă marfa</p></td>
+<td><p>Faceți returul și vânzarea nouă ca două operațiuni separate, fiecare cu documentele ei.</p></td>
+</tr>
+<tr class="row-even"><td><p>Vânzarea inițială a avut factură</p></td>
+<td><p>Returul se face la fel, iar Odoo emite nota de credit pentru factura inițială.</p></td>
 </tr>
 </tbody>
 </table>
@@ -856,6 +878,7 @@
 <li><p><a class="reference internal" href="bon-pos.html"><span class="std std-doc">Bon fiscal din punctul de vânzare</span></a></p></li>
 <li><p><a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Închiderea casei și raportul Z</span></a></p></li>
 </ul>
+<p><strong>Proces:</strong> PS008</p>
 </section>
 </section>
 
@@ -864,23 +887,23 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="../website.html">
+          <a class="next-page" href="inchidere-casa.html">
               <div class="page-info">
                 <div class="context">
                   <span>Următorul</span>
                 </div>
-                <div class="title">Website și magazin online</div>
+                <div class="title">Închiderea casei și raportul Z</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="inchidere-casa-vanzari-magazin.html">
+          <a class="prev-page" href="preturi-casa.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Anteriorul</span>
                 </div>
                 
-                <div class="title">Închiderea casei: vânzările din magazin</div>
+                <div class="title">Prețuri, reduceri și promoții la casă</div>
                 
               </div>
             </a>
@@ -918,10 +941,9 @@
 <li><a class="reference internal" href="#alegeti-comanda-si-cantitatea">1. Alegeți comanda și cantitatea</a></li>
 <li><a class="reference internal" href="#alegeti-clientul-si-restituiti-banii">2. Alegeți clientul și restituiți banii</a></li>
 <li><a class="reference internal" href="#completati-contactul-daca-lipsesc-date">3. Completați contactul, dacă lipsesc date</a></li>
-<li><a class="reference internal" href="#scoateti-numerarul-din-casa-de-marcat">4. Scoateți numerarul din casa de marcat</a></li>
-<li><a class="reference internal" href="#verificati-factura-de-retur">5. Verificați factura de retur</a></li>
+<li><a class="reference internal" href="#intocmiti-documentele-returului">4. Întocmiți documentele returului</a></li>
+<li><a class="reference internal" href="#verificati-factura-si-stocul">5. Verificați factura și stocul</a></li>
 <li><a class="reference internal" href="#emiteti-facturile-ramase">6. Emiteți facturile rămase</a></li>
-<li><a class="reference internal" href="#pastrati-documentele-returului">7. Păstrați documentele returului</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
 <li><a class="reference internal" href="#articole-conexe">Articole conexe</a></li>
 </ul>

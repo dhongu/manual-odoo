@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/inchidere-casa.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/inchidere-casa.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Închiderea casei: raportul Z în Odoo" href="inchidere-casa-raport-z.html"><link rel="prev" title="Bon fiscal din punctul de vânzare: configurare" href="bon-pos-configurare.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/inchidere-casa.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Închiderea casei: raportul Z în Odoo" href="inchidere-casa-raport-z.html"><link rel="prev" title="Retururi în magazin" href="retururi-pos.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/inchidere-casa.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -496,6 +496,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generare raport Intrastat</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">Declarația vamală de import (DVI) în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: onorariul comisionarului vamal și urmărirea declarațiilor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/taxare-inversa.html">Taxarea inversă la vânzarea din magazin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/sgr.html">Garanția SGR: vânzare, returnare și decontare</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/mijloace-fixe-leasing-si-subventii.html">Mijloace fixe, leasing și subvenții</a><input aria-label="Afișează sau ascunde capitolul Mijloace fixe, leasing și subvenții" class="toctree-checkbox" id="toctree-checkbox-39" name="toctree-checkbox-39" role="switch" type="checkbox"/><label for="toctree-checkbox-39"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -603,12 +605,18 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="punctul-de-vanzare.html">Punctul de vânzare</a><input aria-label="Afișează sau ascunde capitolul Punctul de vânzare" checked="" class="toctree-checkbox" id="toctree-checkbox-57" name="toctree-checkbox-57" role="switch" type="checkbox"/><label for="toctree-checkbox-57"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="configurare-pos.html">Configurarea punctului de vânzare și a metodelor de plată</a></li>
 <li class="toctree-l3"><a class="reference internal" href="bon-pos-configurare.html">Bon fiscal din punctul de vânzare: configurare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pregatire-produse.html">Pregătirea produselor pentru casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deschidere-casa.html">Deschiderea casei și mișcările de numerar</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="factura-la-casa.html">Vânzarea cu factură la casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preturi-casa.html">Prețuri, reduceri și promoții la casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">Retururi în magazin</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Închiderea casei și raportul Z</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-raport-z.html">Închiderea casei: raportul Z în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-vanzari-magazin.html">Închiderea casei: vânzările din magazin</a></li>
-<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">Retururi în magazin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rapoarte-pos.html">Rapoartele punctului de vânzare</a></li>
 </ul>
 </li>
 </ul>
@@ -743,62 +751,79 @@
         <article role="main" id="furo-main-content">
           <section id="inchiderea-casei-si-raportul-z">
 <span id="închiderea-casei-și-raportul-z"></span><h1>Închiderea casei și raportul Z<a class="headerlink" href="#inchiderea-casei-si-raportul-z" title="Link to this heading">¶</a></h1>
-<p>Casierul deschide sesiunea cu numerarul din sertar și o închide cu numerarul numărat. Apoi raportul Z de pe casa de marcat se compară cu vânzările din Odoo.</p>
+<p>La sfârșitul zilei, casierul numără sertarul, emite raportul Z pe casa de marcat și închide casa în Odoo. Închiderea compară banii din sertar cu vânzările zilei și trece în contabilitate vânzările care nu au ajuns încă acolo.</p>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Punctul de vânzare are bonul fiscal configurat (vedeți <a class="reference internal" href="bon-pos.html"><span class="std std-doc">Bon fiscal din punctul de vânzare</span></a>).</p></li>
-<li><p>Administratorul a bifat în setări <strong>Autentificare cu angajați</strong> și a trecut casierii în lista <strong>Casier</strong>.</p></li>
-<li><p>Opțiunea <strong>Casierii închid casa</strong> este bifată pentru casierii care închid singuri.</p></li>
-<li><p><strong>Fiscalizare AMEF obligatorie</strong> este bifată, iar seria și NUI-ul casei sunt completate.</p></li>
+<li><p>Toate comenzile zilei sunt plătite sau anulate.</p></li>
+<li><p>Fiecare vânzare are bonul fiscal ieșit din casa de marcat.</p></li>
+<li><p>Casierul are dreptul să închidă casa (vedeți <a class="reference internal" href="configurare-pos.html"><span class="std std-doc">Configurarea punctului de vânzare și a metodelor de plată</span></a>).</p></li>
 </ul>
-<p><img alt="Setările de autentificare cu listele de angajați și opțiunea Casierii închid casa" src="../_images/z_00_interfata_casierii.png" /></p>
-<p><img alt="Secțiunea Conformitate fiscală RO cu seria și NUI-ul aparatului fiscal" src="../_images/z_00_setari_amef.png" /></p>
 </section>
-<section id="deschideti-sesiunea">
-<span id="1-deschideți-sesiunea"></span><h2>1. Deschideți sesiunea<a class="headerlink" href="#deschideti-sesiunea" title="Link to this heading">¶</a></h2>
+<section id="numarati-sertarul">
+<span id="1-numărați-sertarul"></span><h2>1. Numărați sertarul<a class="headerlink" href="#numarati-sertarul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Deschideți punctul de vânzare și autentificați-vă cu numele de casier.</p></li>
-<li><p>În fereastra <strong>Control deschidere</strong>, numărați sertarul și completați <strong>Numerar deschidere</strong>.</p></li>
-<li><p>Apăsați <strong>Deschide casa</strong>.</p></li>
+<li><p>Apăsați <strong>☰</strong> în partea de sus a ecranului, apoi <strong>Închide casa</strong> ①.</p></li>
 </ul>
-<p><img alt="Fereastra Control deschidere cu numerarul de deschidere și butonul Deschide casa" src="../_images/z_01_deschidere.png" /></p>
-<p>Cu transportul prin fișier, browserul descarcă un fișier cu numerarul de deschidere pentru casă.</p>
-</section>
-<section id="inchideti-sesiunea">
-<span id="2-închideți-sesiunea"></span><h2>2. Închideți sesiunea<a class="headerlink" href="#inchideti-sesiunea" title="Link to this heading">¶</a></h2>
+<p><img alt="Meniul casierului cu opțiunea Închide casa" src="../_images/z_02_meniu_casier.png" /></p>
+<p>Fereastra de închidere arată sumele așteptate pe fiecare metodă de plată, calculate din vânzări și din mișcările de numerar.</p>
 <ul class="simple">
-<li><p>Deschideți meniul punctului de vânzare și apăsați <strong>Închide casa</strong>.</p></li>
+<li><p>Numărați banii din sertar și completați suma la <strong>Numărare numerar</strong> ①.</p></li>
+<li><p>Comparați totalul plăților cu cardul cu raportul tipărit de terminalul băncii. Dacă diferă, căutați întâi comanda încasată pe altă metodă. Dacă nu găsiți cauza, treceți suma de pe raport la <strong>Card Număr</strong> și anunțați contabilul.</p></li>
+<li><p>Verificați <strong>Diferență</strong> ②. Dacă nu este zero, renumărați înainte de a merge mai departe.</p></li>
 </ul>
-<p><img alt="Meniul punctului de vânzare al casierului, cu opțiunea Închide casa" src="../_images/z_02_meniu_casier.png" /></p>
-<ul class="simple">
-<li><p>Numărați sertarul și completați suma la <strong>Numărare numerar</strong>.</p></li>
-<li><p>Verificați <strong>Diferență</strong>, scrieți explicația în <strong>Notă închidere</strong> și anunțați contabilul pentru orice diferență.</p></li>
-<li><p>Pentru numerarul introdus sau scos din casă, întocmiți dispoziție de încasare sau de plată.</p></li>
-<li><p>Apăsați <strong>Închide casa</strong>.</p></li>
-</ul>
-<p><img alt="Fereastra Închidere casă cu numerarul așteptat, cel numărat și diferența" src="../_images/z_03_inchidere.png" /></p>
-<p><strong>Sfat:</strong> pentru plafonul de numerar din casierie, vedeți <strong>Plafoane de numerar</strong>.</p>
-</section>
-<section id="rezolvati-blocarea-inchiderii">
-<span id="3-rezolvați-blocarea-închiderii"></span><h2>3. Rezolvați blocarea închiderii<a class="headerlink" href="#rezolvati-blocarea-inchiderii" title="Link to this heading">¶</a></h2>
-<p>Odoo refuză închiderea dacă o comandă are starea <strong>Eroare fiscalizare</strong>, iar eroarea nu este justificată. Mesajul numește comenzile.</p>
-<p><img alt="Mesajul care refuză închiderea sesiunii din cauza unei comenzi fără bon fiscal" src="../_images/z_04_blocare.png" /></p>
-<ul class="simple">
-<li><p>Deschideți comanda, fila <strong>Fiscalizare AMEF</strong>.</p></li>
-<li><p>Dacă bonul a ieșit din casă, completați seria și numărul și apăsați <strong>Înregistrează bon fiscal</strong>.</p></li>
-<li><p>Dacă bonul nu a ieșit, emiteți-l.</p></li>
-<li><p>Dacă aparatul este defect, treceți vânzarea în registrul special și dați chitanță. Abia apoi responsabilul bifează <strong>Eroare justificată</strong> și scrie motivul.</p></li>
-<li><p>Închideți din nou sesiunea.</p></li>
-</ul>
-<p><strong>Atenție:</strong> o comandă cu <strong>Stare fiscalizare</strong> goală nu blochează închiderea. Cu transportul prin fișier, comenzile vândute din punctul de vânzare rămân așa, chiar dacă bonul nu a ieșit. Comparați comenzile zilei cu banda casei înainte de închidere.</p>
+<p><img alt="Fereastra Închidere casă cu suma numărată, diferența și nota de închidere" src="../_images/z_03_inchidere.png" /></p>
+<p>Comparați banii cu totalul de pe rândul <strong>Numerar</strong>. Rândul <strong>Deschidere</strong> arată soldul înregistrat al casei, care include deja mișcările și retururile zilei, deci poate fi diferit de suma de dimineață.</p>
 </section>
 <section id="emiteti-raportul-z">
-<span id="4-emiteți-raportul-z"></span><h2>4. Emiteți raportul Z<a class="headerlink" href="#emiteti-raportul-z" title="Link to this heading">¶</a></h2>
+<span id="2-emiteți-raportul-z"></span><h2>2. Emiteți raportul Z<a class="headerlink" href="#emiteti-raportul-z" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Emiteți raportul Z pe casa de marcat la sfârșitul fiecărei zile de lucru, după procedura aparatului.</p></li>
-<li><p>Închideți și sesiunea zilnic, ca să se potrivească cu raportul Z.</p></li>
-<li><p>Păstrați raportul Z tipărit cel puțin 5 ani, apoi treceți datele în Odoo (vedeți <a class="reference internal" href="inchidere-casa-raport-z.html"><span class="std std-doc">Închiderea casei: raportul Z în Odoo</span></a>).</p></li>
+<li><p>Emiteți raportul Z pe casa de marcat în fiecare zi de lucru, după ultima vânzare.</p></li>
+<li><p>Dacă aparatul primește comenzi din Odoo, puteți apăsa <strong>Tipărire Z</strong> direct în fereastra de închidere.</p></li>
+</ul>
+<p><strong>Tipărire X</strong> scoate un raport intermediar, util pentru verificări în timpul zilei, și nu închide ziua fiscală. <strong>Tipărire Z</strong> închide ziua fiscală și nu se poate anula.</p>
+<p>Când legătura cu casa de marcat se face prin fișier, browserul descarcă fișierul comenzii, iar programul casei îl preia și tipărește raportul.</p>
+</section>
+<section id="inchideti-casa">
+<span id="3-închideți-casa"></span><h2>3. Închideți casa<a class="headerlink" href="#inchideti-casa" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Dacă a rămas o diferență, scrieți explicația la <strong>Notă închidere</strong> ③, ca responsabilul și contabilul să o înțeleagă.</p></li>
+<li><p>Apăsați <strong>Închide casa</strong> ④ pentru a încheia ziua.</p></li>
+<li><p>La o diferență, Odoo cere confirmarea. Apăsați <strong>Continuă oricum</strong> ① numai după ce ați renumărat banii.</p></li>
+</ul>
+<p><img alt="Mesajul Diferență plăți cu butonul Continuă oricum" src="../_images/z_03b_diferenta.png" /></p>
+<p>Odoo înregistrează diferența de numerar în contabilitate. Diferența la card se înregistrează numai dacă jurnalul băncii are completate conturile pentru diferențe. Anunțați contabilul în aceeași zi pentru orice lipsă sau plus.</p>
+<p><strong>Atenție:</strong> nu completați lipsa din banii dumneavoastră și nu scoateți plusul din sertar, deoarece diferența reală nu s-ar mai vedea.</p>
+<p>Închideți casa în aceeași zi cu raportul Z, înainte de miezul nopții. Nota contabilă primește data la care închideți casa.</p>
+</section>
+<section id="rezolvati-blocarea-inchiderii">
+<span id="4-rezolvați-blocarea-închiderii"></span><h2>4. Rezolvați blocarea închiderii<a class="headerlink" href="#rezolvati-blocarea-inchiderii" title="Link to this heading">¶</a></h2>
+<p>Odoo refuză închiderea dacă o comandă are starea <strong>Eroare fiscalizare</strong>, adică nu are bon fiscal confirmat. Mesajul apare la casă și numește comenzile cu probleme.</p>
+<p><img alt="Mesajul care refuză închiderea sesiunii din cauza unei comenzi fără bon fiscal" src="../_images/z_04_blocare.png" /></p>
+<ul class="simple">
+<li><p>Notați comenzile din mesaj și apăsați <strong>Ok</strong>.</p></li>
+<li><p>În <strong>Punct de vânzare → Comenzi → Comenzi</strong>, deschideți fiecare comandă notată, la fila <strong>Fiscalizare AMEF</strong>, și verificați la aparat dacă bonul a ieșit.</p></li>
+<li><p>Dacă bonul a ieșit, înregistrați seria și numărul lui (vedeți <a class="reference internal" href="bon-pos.html#inregistrati-numarul-unui-bon-emis-de-casa"><span class="std std-ref">Bon fiscal din punctul de vânzare</span></a>).</p></li>
+<li><p>Dacă bonul nu a ieșit, emiteți-l din comandă.</p></li>
+<li><p>Dacă aparatul este defect, treceți vânzarea în registrul special și dați clientului chitanță. Apoi responsabilul bifează <strong>Eroare justificată</strong> pe comandă.</p></li>
+<li><p>După ce ați rezolvat toate comenzile, reveniți la casă și închideți-o din nou.</p></li>
+</ul>
+<p><strong>Atenție:</strong> o comandă cu <strong>Stare fiscalizare</strong> goală nu blochează închiderea. Când legătura se face prin fișier, toate comenzile rămân așa, chiar dacă bonul nu a ieșit. De aceea, comparați zilnic comenzile cu casa de marcat.</p>
+</section>
+<section id="verificati-sesiunea">
+<span id="5-verificați-sesiunea"></span><h2>5. Verificați sesiunea<a class="headerlink" href="#verificati-sesiunea" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Deschideți <strong>Punct de vânzare → Comenzi → Sesiuni</strong> și alegeți sesiunea zilei.</p></li>
+<li><p>Verificați că starea este <strong>Închis &amp; Postat</strong> ③ și că <strong>Data închiderii</strong> ④ este cea corectă.</p></li>
+<li><p>Comparați <strong>Sold la închidere</strong> cu suma numărată în sertar.</p></li>
+<li><p>Apăsați <strong>Plăți</strong> ① pentru încasările pe metode și <strong>Facturi</strong> ② pentru facturile și notele contabile ale zilei.</p></li>
+</ul>
+<p><img alt="Sesiunea închisă, cu butoanele Plăți și Facturi, starea și data închiderii" src="../_images/rap_01_sesiuni.png" /></p>
+<p>Vânzările fără factură și retururile fără factură au câte o notă separată în lista deschisă de <strong>Facturi</strong>. Contabilul le verifică.</p>
+<p>Dacă notele se fac zilnic, o parte din vânzări pot fi deja în contabilitate când închideți casa. La închidere, Odoo adaugă numai vânzările rămase (vedeți <a class="reference internal" href="configurare-pos.html#alegeti-cand-se-fac-notele-contabile"><span class="std std-ref">configurarea</span></a>).</p>
+<ul class="simple">
+<li><p>Predați raportul Z tipărit la contabilitate. El se păstrează 5 ani, calculați de la 1 iulie a anului următor. Registrul special păstrați-l 10 ani.</p></li>
+<li><p>Treceți cifrele raportului Z în Odoo, pentru a le compara cu vânzările (vedeți <a class="reference internal" href="inchidere-casa-raport-z.html"><span class="std std-doc">Închiderea casei: raportul Z în Odoo</span></a>).</p></li>
 </ul>
 </section>
 <section id="cazuri-speciale">
@@ -812,13 +837,22 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p>Nu vedeți <strong>Închide casa</strong></p></td>
-<td><p>Verificați rolul de casier și opțiunea din setări, apoi reîncărcați pagina.</p></td>
+<td><p>Verificați drepturile casierului în setări, apoi apăsați <strong>Reîncarcă datele</strong> la casă.</p></td>
 </tr>
 <tr class="row-odd"><td><p>Diferența depășește limita permisă</p></td>
-<td><p>Renumărați; dacă rămâne, închiderea o face un responsabil.</p></td>
+<td><p>Renumărați banii și verificați raportul terminalului. Dacă diferența rămâne, închiderea o face un responsabil.</p></td>
 </tr>
-<tr class="row-even"><td><p>Vânzare din magazin fără punct de vânzare</p></td>
-<td><p>Vedeți <a class="reference internal" href="inchidere-casa-vanzari-magazin.html"><span class="std std-doc">Închiderea casei: vânzările din magazin</span></a>.</p></td>
+<tr class="row-even"><td><p>Ați uitat să înregistrați o plată din casă</p></td>
+<td><p>Apăsați <strong>Scoate / Pune bani</strong> în fereastra de închidere, înregistrați plata, apoi renumărați.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Magazinul vinde și după miezul nopții</p></td>
+<td><p>În ultima zi a lunii, emiteți raportul Z și închideți casa înainte de ora 24. Apoi redeschideți casa pentru vânzările din luna nouă.</p></td>
+</tr>
+<tr class="row-even"><td><p>Magazinul vinde și fără punct de vânzare</p></td>
+<td><p>Verificați separat acele documente (vedeți <a class="reference internal" href="inchidere-casa-vanzari-magazin.html"><span class="std std-doc">Închiderea casei: vânzările din magazin</span></a>).</p></td>
+</tr>
+<tr class="row-odd"><td><p>Casa de marcat are bonuri care nu sunt în Odoo</p></td>
+<td><p>Nu modificați comenzile existente. Anunțați contabilul și responsabilul.</p></td>
 </tr>
 </tbody>
 </table>
@@ -828,10 +862,11 @@
 <h2>Articole conexe<a class="headerlink" href="#articole-conexe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p><a class="reference internal" href="inchidere-casa-raport-z.html"><span class="std std-doc">Închiderea casei: raportul Z în Odoo</span></a></p></li>
-<li><p><a class="reference internal" href="inchidere-casa-vanzari-magazin.html"><span class="std std-doc">Închiderea casei: vânzările din magazin</span></a></p></li>
-<li><p><a class="reference internal" href="retururi-pos.html"><span class="std std-doc">Retururi în magazin</span></a></p></li>
+<li><p><a class="reference internal" href="deschidere-casa.html"><span class="std std-doc">Deschiderea casei și mișcările de numerar</span></a></p></li>
 <li><p><a class="reference internal" href="../casierie/05-monetarul-si-inchiderea-zilei.html"><span class="std std-doc">Monetarul și închiderea zilei</span></a></p></li>
+<li><p><a class="reference internal" href="../casierie/01-registrul-de-casa.html"><span class="std std-doc">Registrul de casă</span></a></p></li>
 </ul>
+<p><strong>Proces:</strong> PS010</p>
 </section>
 </section>
 
@@ -849,14 +884,14 @@
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
-          <a class="prev-page" href="bon-pos-configurare.html">
+          <a class="prev-page" href="retururi-pos.html">
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
               <div class="page-info">
                 <div class="context">
                   <span>Anteriorul</span>
                 </div>
                 
-                <div class="title">Bon fiscal din punctul de vânzare: configurare</div>
+                <div class="title">Retururi în magazin</div>
                 
               </div>
             </a>
@@ -891,10 +926,11 @@
             <ul>
 <li><a class="reference internal" href="#">Închiderea casei și raportul Z</a><ul>
 <li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
-<li><a class="reference internal" href="#deschideti-sesiunea">1. Deschideți sesiunea</a></li>
-<li><a class="reference internal" href="#inchideti-sesiunea">2. Închideți sesiunea</a></li>
-<li><a class="reference internal" href="#rezolvati-blocarea-inchiderii">3. Rezolvați blocarea închiderii</a></li>
-<li><a class="reference internal" href="#emiteti-raportul-z">4. Emiteți raportul Z</a></li>
+<li><a class="reference internal" href="#numarati-sertarul">1. Numărați sertarul</a></li>
+<li><a class="reference internal" href="#emiteti-raportul-z">2. Emiteți raportul Z</a></li>
+<li><a class="reference internal" href="#inchideti-casa">3. Închideți casa</a></li>
+<li><a class="reference internal" href="#rezolvati-blocarea-inchiderii">4. Rezolvați blocarea închiderii</a></li>
+<li><a class="reference internal" href="#verificati-sesiunea">5. Verificați sesiunea</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
 <li><a class="reference internal" href="#articole-conexe">Articole conexe</a></li>
 </ul>

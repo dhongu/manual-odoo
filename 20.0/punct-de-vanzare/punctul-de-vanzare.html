@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/punctul-de-vanzare.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/punctul-de-vanzare.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Bon fiscal din punctul de vânzare" href="bon-pos.html"><link rel="prev" title="Vânzarea din magazin către persoane fizice cu bon fiscal (Generic)" href="vanzarea-din-magazin-catre-persoane-fizice-cu-bon-fiscal-generic.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/punct-de-vanzare/punctul-de-vanzare.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Configurarea punctului de vânzare și a metodelor de plată" href="configurare-pos.html"><link rel="prev" title="Vânzarea din magazin către persoane fizice cu bon fiscal (Generic)" href="vanzarea-din-magazin-catre-persoane-fizice-cu-bon-fiscal-generic.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/punct-de-vanzare/punctul-de-vanzare.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -496,6 +496,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generare raport Intrastat</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">Declarația vamală de import (DVI) în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: onorariul comisionarului vamal și urmărirea declarațiilor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/taxare-inversa.html">Taxarea inversă la vânzarea din magazin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/sgr.html">Garanția SGR: vânzare, returnare și decontare</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/mijloace-fixe-leasing-si-subventii.html">Mijloace fixe, leasing și subvenții</a><input aria-label="Afișează sau ascunde capitolul Mijloace fixe, leasing și subvenții" class="toctree-checkbox" id="toctree-checkbox-39" name="toctree-checkbox-39" role="switch" type="checkbox"/><label for="toctree-checkbox-39"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -603,12 +605,18 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children current-page"><a class="current reference internal" href="#">Punctul de vânzare</a><input aria-label="Afișează sau ascunde capitolul Punctul de vânzare" checked="" class="toctree-checkbox" id="toctree-checkbox-57" name="toctree-checkbox-57" role="switch" type="checkbox"/><label for="toctree-checkbox-57"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
-<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="configurare-pos.html">Configurarea punctului de vânzare și a metodelor de plată</a></li>
 <li class="toctree-l3"><a class="reference internal" href="bon-pos-configurare.html">Bon fiscal din punctul de vânzare: configurare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pregatire-produse.html">Pregătirea produselor pentru casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deschidere-casa.html">Deschiderea casei și mișcările de numerar</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="factura-la-casa.html">Vânzarea cu factură la casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preturi-casa.html">Prețuri, reduceri și promoții la casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">Retururi în magazin</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa.html">Închiderea casei și raportul Z</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-raport-z.html">Închiderea casei: raportul Z în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-vanzari-magazin.html">Închiderea casei: vânzările din magazin</a></li>
-<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">Retururi în magazin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rapoarte-pos.html">Rapoartele punctului de vânzare</a></li>
 </ul>
 </li>
 </ul>
@@ -745,12 +753,18 @@
 <span id="punctul-de-vânzare"></span><h1>Punctul de vânzare<a class="headerlink" href="#punctul-de-vanzare" title="Link to this heading">¶</a></h1>
 <div class="toctree-wrapper compound">
 <ul>
-<li class="toctree-l1"><a class="reference internal" href="bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l1"><a class="reference internal" href="configurare-pos.html">Configurarea punctului de vânzare și a metodelor de plată</a></li>
 <li class="toctree-l1"><a class="reference internal" href="bon-pos-configurare.html">Bon fiscal din punctul de vânzare: configurare</a></li>
+<li class="toctree-l1"><a class="reference internal" href="pregatire-produse.html">Pregătirea produselor pentru casă</a></li>
+<li class="toctree-l1"><a class="reference internal" href="deschidere-casa.html">Deschiderea casei și mișcările de numerar</a></li>
+<li class="toctree-l1"><a class="reference internal" href="bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l1"><a class="reference internal" href="factura-la-casa.html">Vânzarea cu factură la casă</a></li>
+<li class="toctree-l1"><a class="reference internal" href="preturi-casa.html">Prețuri, reduceri și promoții la casă</a></li>
+<li class="toctree-l1"><a class="reference internal" href="retururi-pos.html">Retururi în magazin</a></li>
 <li class="toctree-l1"><a class="reference internal" href="inchidere-casa.html">Închiderea casei și raportul Z</a></li>
 <li class="toctree-l1"><a class="reference internal" href="inchidere-casa-raport-z.html">Închiderea casei: raportul Z în Odoo</a></li>
 <li class="toctree-l1"><a class="reference internal" href="inchidere-casa-vanzari-magazin.html">Închiderea casei: vânzările din magazin</a></li>
-<li class="toctree-l1"><a class="reference internal" href="retururi-pos.html">Retururi în magazin</a></li>
+<li class="toctree-l1"><a class="reference internal" href="rapoarte-pos.html">Rapoartele punctului de vânzare</a></li>
 </ul>
 </div>
 </section>
@@ -760,12 +774,12 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="bon-pos.html">
+          <a class="next-page" href="configurare-pos.html">
               <div class="page-info">
                 <div class="context">
                   <span>Următorul</span>
                 </div>
-                <div class="title">Bon fiscal din punctul de vânzare</div>
+                <div class="title">Configurarea punctului de vânzare și a metodelor de plată</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>

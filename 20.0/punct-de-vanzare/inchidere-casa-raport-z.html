@@ -496,6 +496,8 @@
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/generare-raport-intrastat.html">Generare raport Intrastat</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/declaratia-vamala-de-import-dvi-in-odoo.html">Declarația vamală de import (DVI) în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../contabilitate/dvi-comisionar-vamal-si-urmarire.html">DVI: onorariul comisionarului vamal și urmărirea declarațiilor</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/taxare-inversa.html">Taxarea inversă la vânzarea din magazin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../contabilitate/sgr.html">Garanția SGR: vânzare, returnare și decontare</a></li>
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="../contabilitate/mijloace-fixe-leasing-si-subventii.html">Mijloace fixe, leasing și subvenții</a><input aria-label="Afișează sau ascunde capitolul Mijloace fixe, leasing și subvenții" class="toctree-checkbox" id="toctree-checkbox-39" name="toctree-checkbox-39" role="switch" type="checkbox"/><label for="toctree-checkbox-39"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
@@ -603,12 +605,18 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="punctul-de-vanzare.html">Punctul de vânzare</a><input aria-label="Afișează sau ascunde capitolul Punctul de vânzare" checked="" class="toctree-checkbox" id="toctree-checkbox-57" name="toctree-checkbox-57" role="switch" type="checkbox"/><label for="toctree-checkbox-57"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
-<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="configurare-pos.html">Configurarea punctului de vânzare și a metodelor de plată</a></li>
 <li class="toctree-l3"><a class="reference internal" href="bon-pos-configurare.html">Bon fiscal din punctul de vânzare: configurare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="pregatire-produse.html">Pregătirea produselor pentru casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="deschidere-casa.html">Deschiderea casei și mișcările de numerar</a></li>
+<li class="toctree-l3"><a class="reference internal" href="bon-pos.html">Bon fiscal din punctul de vânzare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="factura-la-casa.html">Vânzarea cu factură la casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="preturi-casa.html">Prețuri, reduceri și promoții la casă</a></li>
+<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">Retururi în magazin</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa.html">Închiderea casei și raportul Z</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Închiderea casei: raportul Z în Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inchidere-casa-vanzari-magazin.html">Închiderea casei: vânzările din magazin</a></li>
-<li class="toctree-l3"><a class="reference internal" href="retururi-pos.html">Retururi în magazin</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rapoarte-pos.html">Rapoartele punctului de vânzare</a></li>
 </ul>
 </li>
 </ul>
@@ -743,55 +751,56 @@
         <article role="main" id="furo-main-content">
           <section id="inchiderea-casei-raportul-z-in-odoo">
 <span id="închiderea-casei-raportul-z-în-odoo"></span><h1>Închiderea casei: raportul Z în Odoo<a class="headerlink" href="#inchiderea-casei-raportul-z-in-odoo" title="Link to this heading">¶</a></h1>
-<p>Raportul Z din Odoo compară totalurile de pe casa de marcat cu comenzile din sesiune. Jurnalul electronic exportat din casă compară apoi bon cu bon.</p>
-<p><strong>Atenție:</strong> raportul Z din Odoo este doar o comparație. Vânzările sunt deja înregistrate la închiderea sesiunii. Nu le mai înregistrați o dată după raportul Z.</p>
-<p>Retururile nu apar pe raportul Z al casei.</p>
+<p>Raportul Z din Odoo compară totalurile tipărite de casa de marcat cu vânzările din punctul de vânzare. Cu el găsiți repede bonurile lipsă, bonurile emise de două ori și plățile trecute pe altă metodă.</p>
+<p><strong>Atenție:</strong> raportul este doar o comparație. Vânzările sunt înregistrate în contabilitate la închiderea casei sau prin nota zilnică, deci nu le mai înregistrați după raportul Z. Documentul contabil rămâne raportul Z tipărit.</p>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Sesiunea este închisă.</p></li>
-<li><p>Aveți raportul Z tipărit de casă.</p></li>
+<li><p>Casa este închisă în Odoo (vedeți <a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Închiderea casei și raportul Z</span></a>).</p></li>
+<li><p>Aveți la îndemână raportul Z tipărit de casa de marcat.</p></li>
 </ul>
 </section>
-<section id="creati-raportul-z">
-<span id="1-creați-raportul-z"></span><h2>1. Creați raportul Z<a class="headerlink" href="#creati-raportul-z" title="Link to this heading">¶</a></h2>
+<section id="creati-raportul">
+<span id="1-creați-raportul"></span><h2>1. Creați raportul<a class="headerlink" href="#creati-raportul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Deschideți <strong>Punct de vânzare → Fiscalizare AMEF → Rapoarte Z</strong> și apăsați <strong>Nou(ă)</strong>.</p></li>
-<li><p>Alegeți <strong>Punct de lucru</strong> și <strong>Sesiune POS</strong>, apoi completați <strong>Număr raport Z (AMEF)</strong>.</p></li>
-<li><p>Apăsați <strong>Calculează din sesiune</strong>.</p></li>
+<li><p>Alegeți <strong>Punct de lucru</strong> ① și <strong>Sesiune POS</strong> ②, adică ziua de lucru pe care o verificați.</p></li>
+<li><p>Completați <strong>Număr raport Z (AMEF)</strong> ③ cu numărul de pe raportul tipărit.</p></li>
+<li><p>Apăsați <strong>Calculează din sesiune</strong> ④ pentru a aduce vânzările din Odoo.</p></li>
 </ul>
-<p>Odoo completează <strong>Bonuri</strong>, <strong>Total calculat (POS)</strong> și defalcarea pe cote de TVA și pe tipuri de plată.</p>
+<p><img alt="Raportul Z cu sesiunea, numărul, totalul declarat și sumele pe tipuri de plată" src="../_images/z_05_raport_z.png" /></p>
+<p>Odoo completează <strong>Total calculat (POS)</strong> și îl defalcă pe cote de TVA și pe tipuri de plată. Retururile nu se emit pe casa de marcat, de aceea apar separat, la <strong>Retururi (în afara aparatului)</strong>.</p>
 </section>
-<section id="treceti-cifrele-casei">
-<span id="2-treceți-cifrele-casei"></span><h2>2. Treceți cifrele casei<a class="headerlink" href="#treceti-cifrele-casei" title="Link to this heading">¶</a></h2>
+<section id="treceti-cifrele-casei-de-marcat">
+<span id="2-treceți-cifrele-casei-de-marcat"></span><h2>2. Treceți cifrele casei de marcat<a class="headerlink" href="#treceti-cifrele-casei-de-marcat" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Completați <strong>Total declarat (raport Z)</strong> cu totalul de pe raportul casei.</p></li>
-<li><p>În fila <strong>Defalcare pe tipuri de plată</strong>, completați suma declarată pentru fiecare tip.</p></li>
+<li><p>Completați <strong>Total declarat (raport Z)</strong> ⑤ cu totalul de pe raportul tipărit.</p></li>
+<li><p>În fila <strong>Defalcare pe tipuri de plată</strong>, completați suma declarată pentru fiecare tip ⑥.</p></li>
+<li><p>În fila <strong>Defalcare pe cote TVA</strong>, comparați totalurile calculate cu cele de pe raportul tipărit.</p></li>
 </ul>
-<p><img alt="Raportul Z cu totalul calculat, totalul declarat și sumele pe numerar și card" src="../_images/z_05_raport_z.png" /></p>
 </section>
-<section id="reconciliati-si-inchideti-raportul">
-<span id="3-reconciliați-și-închideți-raportul"></span><h2>3. Reconciliați și închideți raportul<a class="headerlink" href="#reconciliati-si-inchideti-raportul" title="Link to this heading">¶</a></h2>
+<section id="reconciliati">
+<span id="3-reconciliați"></span><h2>3. Reconciliați<a class="headerlink" href="#reconciliati" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Apăsați <strong>Reconciliază</strong>.</p></li>
+<li><p>Apăsați <strong>Reconciliază</strong> ⑦ pentru a compara cele două seturi de cifre.</p></li>
 </ul>
-<p>Starea devine <strong>Reconciliat</strong> când sumele se potrivesc și <strong>Diferențe</strong> în caz contrar.</p>
+<p>Starea devine <strong>Reconciliat</strong> când sumele se potrivesc și <strong>Diferențe</strong> în caz contrar. O diferență nu schimbă vânzările, dar trebuie explicată.</p>
 <ul class="simple">
-<li><p>Lămuriți diferențele, apoi apăsați <strong>Închide</strong>.</p></li>
+<li><p>Căutați cauza diferențelor, cu ajutorul tabelului de la sfârșitul articolului, apoi apăsați <strong>Închide</strong>.</p></li>
 </ul>
 </section>
 <section id="importati-jurnalul-electronic-al-casei">
 <span id="4-importați-jurnalul-electronic-al-casei"></span><h2>4. Importați jurnalul electronic al casei<a class="headerlink" href="#importati-jurnalul-electronic-al-casei" title="Link to this heading">¶</a></h2>
-<p>Folosiți acest pas dacă aveți exportul casei de marcat, ca arhivă <code class="docutils literal notranslate"><span class="pre">.zip</span></code> sau fișier <code class="docutils literal notranslate"><span class="pre">.p7b</span></code>.</p>
+<p>Jurnalul electronic compară bon cu bon, nu doar totalurile zilei. Folosiți acest pas dacă aveți exportul casei de marcat, ca arhivă <code class="docutils literal notranslate"><span class="pre">.zip</span></code> sau fișier <code class="docutils literal notranslate"><span class="pre">.p7b</span></code>.</p>
 <ul class="simple">
-<li><p>Deschideți <strong>Punct de vânzare → Fiscalizare AMEF → Jurnale electronice AMEF</strong> și apăsați <strong>Nou(ă)</strong>.</p></li>
-<li><p>Alegeți <strong>Punct de lucru</strong> și completați <strong>Perioadă de la</strong> și <strong>Perioadă până la</strong>.</p></li>
-<li><p>Încărcați fișierul la <strong>Arhivă (.zip sau .p7b)</strong> și apăsați <strong>Importă arhiva</strong>.</p></li>
+<li><p>Deschideți <strong>Punct de vânzare → Fiscalizare AMEF → Jurnale electronice AMEF</strong> și apăsați <strong>Nou(ă)</strong> ①.</p></li>
+<li><p>Alegeți <strong>Punct de lucru</strong> ②, apoi completați <strong>Perioadă de la</strong> și <strong>Perioadă până la</strong> ③ cu intervalul exportului.</p></li>
+<li><p>Încărcați fișierul la <strong>Arhivă (.zip sau .p7b)</strong> ④ și apăsați <strong>Importă arhiva</strong> ⑤.</p></li>
 </ul>
-<p>Odoo citește bonurile, le potrivește cu comenzile și actualizează raportul Z al zilei cu cifrele casei.</p>
+<p>Odoo potrivește bonurile cu comenzile și trece cifrele casei de marcat pe raportul Z al zilei.</p>
 <p><img alt="Jurnalul electronic importat, cu două bonuri reconciliate și unul lipsă" src="../_images/z_06_jurnal_casa.png" /></p>
 <ul class="simple">
-<li><p>Deschideți butonul <strong>Discrepanțe</strong> și lămuriți fiecare rând.</p></li>
+<li><p>Apăsați <strong>Discrepanțe</strong> ⑥ și lămuriți fiecare rând, după starea lui.</p></li>
 </ul>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
@@ -802,16 +811,16 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p><strong>Reconciliat</strong></p></td>
-<td><p>Bonul este în casă și în Odoo, cu aceleași sume.</p></td>
+<td><p>Bonul este în casa de marcat și în Odoo, cu aceleași sume.</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Sumă diferită</strong> sau <strong>TVA diferit</strong></p></td>
 <td><p>Bonul există în ambele, dar cifrele diferă.</p></td>
 </tr>
 <tr class="row-even"><td><p><strong>Lipsă în Odoo</strong></p></td>
-<td><p>Bonul este în casă, dar nu are comandă în Odoo. Anunțați contabilul: vânzarea lipsește din contabilitate.</p></td>
+<td><p>Bonul este în casa de marcat, dar nu are comandă în Odoo. Anunțați contabilul.</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Lipsă în arhiva fiscală</strong></p></td>
-<td><p>Comanda este în Odoo, dar bonul nu este în exportul casei. Anunțați contabilul: vânzarea poate să nu aibă bon fiscal.</p></td>
+<td><p>Comanda este în Odoo, dar bonul nu este în exportul casei de marcat. Anunțați contabilul.</p></td>
 </tr>
 </tbody>
 </table>
@@ -828,18 +837,35 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Fișierele sunt de la altă casă</p></td>
-<td><p>Alegeți punctul de vânzare cu NUI-ul casei respective.</p></td>
+<tr class="row-even"><td><p>Totalul diferă cu suma unei singure vânzări</p></td>
+<td><p>Căutați comanda care nu are bon sau bonul care a fost emis de două ori.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Arhiva are fișiere de la mai multe case</p></td>
-<td><p>Importați fiecare casă separat.</p></td>
+<tr class="row-odd"><td><p>Totalul se potrivește, dar plățile nu</p></td>
+<td><p>Verificați metoda de plată a comenzilor și <strong>Cod ECR</strong> de pe fiecare metodă.</p></td>
 </tr>
-<tr class="row-even"><td><p>Totaluri de TVA pe casă de marcat</p></td>
-<td><p>Deschideți <strong>Fiscalizare AMEF → Vânzări TVA pe casă de marcat</strong>.</p></td>
+<tr class="row-even"><td><p>Casa de marcat a fost defectă o parte din zi</p></td>
+<td><p>Vânzările din registrul special nu apar pe raportul Z. Notați-le ca diferență explicată.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Numai o cotă de TVA diferă</p></td>
+<td><p>Verificați <strong>Cod ECR</strong> de pe taxă și programarea casei de marcat.</p></td>
+</tr>
+<tr class="row-even"><td><p>Arhiva are fișiere de la mai multe case</p></td>
+<td><p>Importați separat fișierele fiecărei case de marcat.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Fișierele sunt de la altă casă de marcat</p></td>
+<td><p>Alegeți punctul de vânzare care are NUI-ul acelui aparat.</p></td>
 </tr>
 </tbody>
 </table>
 </div>
+</section>
+<section id="articole-conexe">
+<h2>Articole conexe<a class="headerlink" href="#articole-conexe" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p><a class="reference internal" href="inchidere-casa.html"><span class="std std-doc">Închiderea casei și raportul Z</span></a></p></li>
+<li><p><a class="reference internal" href="rapoarte-pos.html"><span class="std std-doc">Rapoartele punctului de vânzare</span></a></p></li>
+</ul>
+<p><strong>Proces:</strong> PS010</p>
 </section>
 </section>
 
@@ -899,11 +925,12 @@
             <ul>
 <li><a class="reference internal" href="#">Închiderea casei: raportul Z în Odoo</a><ul>
 <li><a class="reference internal" href="#inainte-de-a-incepe">Înainte de a începe</a></li>
-<li><a class="reference internal" href="#creati-raportul-z">1. Creați raportul Z</a></li>
-<li><a class="reference internal" href="#treceti-cifrele-casei">2. Treceți cifrele casei</a></li>
-<li><a class="reference internal" href="#reconciliati-si-inchideti-raportul">3. Reconciliați și închideți raportul</a></li>
+<li><a class="reference internal" href="#creati-raportul">1. Creați raportul</a></li>
+<li><a class="reference internal" href="#treceti-cifrele-casei-de-marcat">2. Treceți cifrele casei de marcat</a></li>
+<li><a class="reference internal" href="#reconciliati">3. Reconciliați</a></li>
 <li><a class="reference internal" href="#importati-jurnalul-electronic-al-casei">4. Importați jurnalul electronic al casei</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
+<li><a class="reference internal" href="#articole-conexe">Articole conexe</a></li>
 </ul>
 </li>
 </ul>
