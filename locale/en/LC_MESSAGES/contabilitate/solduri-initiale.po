@@ -1,0 +1,193 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Preluarea soldurilor inițiale"
+msgstr "Importing opening balances"
+
+msgid "Când firma începe lucrul în Odoo, soldurile din balanța vechiului program se aduc printr-o sincronizare a planului de conturi. Odoo compară soldurile lui cu cele introduse de dumneavoastră și înregistrează numai diferențele."
+msgstr "When the company starts to work in Odoo, the balances from the trial balance of the old program are brought in through a synchronization of the chart of accounts. Odoo compares its balances with the ones that you entered and records only the differences."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Conturile din balanță există și în Odoo (vedeți [Administrarea planului de conturi](plan-de-conturi.md))."
+msgstr "The accounts in the trial balance also exist in Odoo (see [Managing the chart of accounts](plan-de-conturi.md))."
+
+msgid "Aveți balanța de verificare finală din vechiul program, la data trecerii, de exemplu 31.12.2025."
+msgstr "You have the final trial balance from the old program, as of the changeover date, for example 12/31/2025."
+
+msgid "Aveți soldurile clienților și furnizorilor pe parteneri, iar partenerii există în Odoo cu același nume."
+msgstr "You have the balances of customers and vendors by partner, and the partners exist in Odoo with the same name."
+
+msgid "Data trecerii nu se află într-o perioadă blocată."
+msgstr "The changeover date is not in a locked period."
+
+msgid "1. Creați sincronizarea"
+msgstr "1\\. Create the synchronization"
+
+msgid "Dacă aduceți clienții și furnizorii pe parteneri, faceți întâi sincronizările de la pasul 5. Sincronizarea generală se face ultima, deoarece ea închide și contul tehnic folosit acolo."
+msgstr "If you bring in customers and vendors by partner, first do the synchronizations in step 5. The general synchronization is done last, because it also closes the technical account that is used there."
+
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Sincronizare plan de conturi** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Configuration → Accounting → Synchronization Chart of Accounts** and click **New**."
+
+msgid "Completați un nume ① și data ② la care este întocmită balanța. Nota contabilă va avea aceeași dată."
+msgstr "Fill in a name ① and the date ② of the trial balance. The journal entry will have the same date."
+
+msgid "Lăsați câmpul **Cont** necompletat, pentru a aduce toate conturile."
+msgstr "Leave the **Account** field empty, to bring in all the accounts."
+
+msgid "La **Mod de postare**, păstrați **Doar solduri de deschidere**."
+msgstr "In **Posting Mode**, keep **Opening balances only**."
+
+msgid "Verificați cu contabilul **Cont de echilibrare** și **Jurnal**. Un jurnal separat vă ajută să recunoașteți mai târziu notele cu solduri inițiale."
+msgstr "Check the **Equity Unaffected Account** and the **Journal** with the accountant. A separate journal helps you recognize the entries with opening balances later."
+
+msgid "![Sincronizarea nouă cu numele, data și butoanele Generează liniile și Afișează](images/sold_01_antet.png)"
+msgstr "![The new synchronization with the name, date and the Generate lines and Show buttons](images/sold_01_antet.png)"
+
+msgid "Sincronizarea nouă cu numele, data și butoanele Generează liniile și Afișează"
+msgstr "The new synchronization with the name, date and the Generate lines and Show buttons"
+
+msgid "2. Generați și completați liniile"
+msgstr "2\\. Generate and fill in the lines"
+
+msgid "Apăsați **Generează liniile** ③, pentru ca Odoo să creeze câte o linie pentru fiecare cont."
+msgstr "Click **Generate lines** ③, so that Odoo creates one line for each account."
+
+msgid "Apăsați **Afișează** ④ ca să deschideți lista liniilor."
+msgstr "Click **Show** ④ to open the list of lines."
+
+msgid "Pentru a o lua de la capăt cu sumele, folosiți **Șterge sumele externe**. Butonul **Șterge liniile** le elimină cu totul."
+msgstr "To start over with the amounts, use **Clear external amounts**. The **Delete lines** button removes the lines completely."
+
+msgid "Apăsați pe o clasă din stânga, de exemplu **4**, pentru a ajunge mai repede la conturile ei."
+msgstr "Click a class on the left, for example **4**, to get to its accounts faster."
+
+msgid "Completați soldul debitor în **Debit Extern** ① și soldul creditor în **Credit Extern** ②. Un cont are sold pe o singură parte."
+msgstr "Enter the debit balance in **Debit External** ① and the credit balance in **Credit External** ②. An account has a balance on one side only."
+
+msgid "![Liniile sincronizării cu soldurile externe ale conturilor din clasa 4](images/sold_02_linii.png)"
+msgstr "![The synchronization lines with the external balances of the class 4 accounts](images/sold_02_linii.png)"
+
+msgid "Liniile sincronizării cu soldurile externe ale conturilor din clasa 4"
+msgstr "The synchronization lines with the external balances of the class 4 accounts"
+
+msgid "Dacă Odoo are deja înregistrări la acea dată, coloanele externe pornesc de la valorile lor. Un cont fără sold în balanța veche primește **0** în ambele coloane."
+msgstr "If Odoo already has entries at that date, the external columns start from their values. An account without a balance in the old trial balance gets **0** in both columns."
+
+msgid "3. Verificați și postați diferențele"
+msgstr "3\\. Check and post the differences"
+
+msgid "Înainte de postare, totalul debitelor trebuie să fie egal cu totalul creditelor, la fel ca în balanța veche."
+msgstr "Before posting, the total of the debits must be equal to the total of the credits, as in the old trial balance."
+
+msgid "Reveniți la sincronizare și verificați că **Echilibrat** este bifat."
+msgstr "Go back to the synchronization and check that **Balanced** is selected."
+
+msgid "Apăsați **Postează diferența**. Odoo creează nota contabilă cu diferențele dintre soldurile lui și cele externe."
+msgstr "Click **Post difference**. Odoo creates the journal entry with the differences between its balances and the external ones."
+
+msgid "Verificați nota pe pagina **Note contabile** ①."
+msgstr "Check the entry on the **Journal Entries** tab ①."
+
+msgid "![Sincronizarea postată, cu nota contabilă a soldurilor inițiale](images/sold_03_postat.png)"
+msgstr "![The posted synchronization, with the journal entry of the opening balances](images/sold_03_postat.png)"
+
+msgid "Sincronizarea postată, cu nota contabilă a soldurilor inițiale"
+msgstr "The posted synchronization, with the journal entry of the opening balances"
+
+msgid "**Atenție:** dacă liniile nu sunt echilibrate, diferența ajunge în contul de echilibrare. Pe contul 121, ea este corectă numai dacă este egală cu profitul sau pierderea din balanța veche. Orice altă diferență este o greșeală."
+msgstr "**Warning:** if the lines are not balanced, the difference goes to the equity unaffected account. On account 121, it is correct only if it is equal to the profit or loss in the old trial balance. Any other difference is an error."
+
+msgid "4. Comparați cu balanța veche"
+msgstr "4\\. Compare with the old trial balance"
+
+msgid "Deschideți **Contabilitate → Raportare → Registre → Balanța de verificare** și alegeți aceeași dată."
+msgstr "Open **Accounting → Reporting → Ledgers → Trial Balance** and select the same date."
+
+msgid "Comparați soldul fiecărui cont cu balanța din vechiul program, astfel încât orice diferență să fie lămurită înainte de primul document."
+msgstr "Compare the balance of each account with the trial balance from the old program, so that any difference is explained before the first document."
+
+msgid "Dacă găsiți o greșeală, apăsați **Resetare la ciornă** pe sincronizare, corectați linia și postați din nou."
+msgstr "If you find an error, click **Reset to draft** on the synchronization, correct the line and post again."
+
+msgid "5. Detaliați soldurile pe parteneri"
+msgstr "5\\. Detail the balances by partner"
+
+msgid "Soldurile clienților și furnizorilor se aduc pe fiecare partener, altfel nu puteți urmări cine are de plătit."
+msgstr "The balances of customers and vendors are brought in for each partner, otherwise you cannot follow who has to pay."
+
+msgid "Creați câte o sincronizare pentru fiecare cont de terți, cu **Cont** completat și **Detaliu pe partener** bifat."
+msgstr "Create one synchronization for each third-party account, with **Account** filled in and **Partner Detail** selected."
+
+msgid "La **Cont de echilibrare**, alegeți contul tehnic indicat de contabil, de exemplu **473**. Diferența merge acolo, deci **Echilibrat** rămâne nebifat."
+msgstr "In **Equity Unaffected Account**, select the technical account indicated by the accountant, for example **473**. The difference goes there, so **Balanced** stays cleared."
+
+msgid "Adăugați câte o linie cu partenerul și soldul lui sau, la multe linii, importați-le dintr-un fișier Excel."
+msgstr "Add one line with the partner and its balance for each partner or, if there are many lines, import them from an Excel file."
+
+msgid "După postare, verificați că suma partenerilor este egală cu soldul contului din balanță."
+msgstr "After posting, check that the sum of the partners is equal to the balance of the account in the trial balance."
+
+msgid "După sincronizarea generală, verificați că soldul contului tehnic este zero."
+msgstr "After the general synchronization, check that the balance of the technical account is zero."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Firma are solduri în valută"
+msgstr "The company has balances in foreign currency"
+
+msgid "Folosiți câte o linie pentru fiecare cont și monedă, iar la clienți și furnizori, și pentru fiecare partener. Completați **Monedă** și **Sumă în valută externă**: cu plus la sold debitor, cu minus la sold creditor. Soldul în lei rămâne în **Debit Extern** sau **Credit Extern**."
+msgstr "Use one line for each account and currency and, for customers and vendors, also for each partner. Fill in **Currency** and **Amount in Currency External**: positive for a debit balance, negative for a credit balance. The balance in lei stays in **Debit External** or **Credit External**."
+
+msgid "Facturile neplătite trebuie urmărite pe scadențe"
+msgstr "The unpaid invoices must be followed by due date"
+
+msgid "Stabiliți cu echipa de implementare dacă aduceți facturile una câte una, în locul unui sold pe partener."
+msgstr "Agree with the implementation team whether you bring in the invoices one by one, instead of one balance per partner."
+
+msgid "Butonul **Postează diferența** dă un mesaj despre o perioadă blocată"
+msgstr "The **Post difference** button gives a message about a locked period"
+
+msgid "Data trecerii este într-o perioadă blocată. Contabilul decide dacă o deblochează."
+msgstr "The changeover date is in a locked period. The accountant decides whether to unlock it."
+
+msgid "Meniul lipsește"
+msgstr "The menu is missing"
+
+msgid "Funcția nu este instalată. Discutați cu echipa de implementare."
+msgstr "The function is not installed. Talk to the implementation team."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Administrarea planului de conturi](plan-de-conturi.md)"
+msgstr "[Managing the chart of accounts](plan-de-conturi.md)"
+
+msgid "[Situații lunare, validare și blocarea perioadei](situatii-lunare-validare-si-blocarea-perioadei.md)"
+msgstr "[Monthly reports, validation and locking the period](situatii-lunare-validare-si-blocarea-perioadei.md)"
+
+msgid "**Proces:** CB010"
+msgstr "**Process:** CB010"
+

@@ -1,0 +1,178 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Administrarea planului de conturi"
+msgstr "Managing the chart of accounts"
+
+msgid "Planul de conturi românesc se încarcă odată cu localizarea fiscală a companiei. Contabilul îl completează cu analiticele firmei și stabilește regulile care împiedică înregistrările pe conturi greșite."
+msgstr "The Romanian chart of accounts is loaded together with the fiscal localization of the company. The accountant completes it with the analytic accounts of the company and sets the rules that prevent entries on the wrong accounts."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Localizarea fiscală a companiei este **România** (vedeți [Configurarea inițială a companiei](../administrare/configurare-initiala.md))."
+msgstr "The fiscal localization of the company is **Romania** (see [Initial company configuration](../administrare/configurare-initiala.md))."
+
+msgid "Aveți dreptul **Administrator** în aplicația **Contabilitate**."
+msgstr "You have the **Administrator** right in the **Accounting** app."
+
+msgid "Aveți lista conturilor analitice folosite de firmă."
+msgstr "You have the list of analytic accounts that the company uses."
+
+msgid "1. Deschideți planul de conturi"
+msgstr "1\\. Open the chart of accounts"
+
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Plan de Conturi**, unde se află toate conturile companiei."
+msgstr "Open **Accounting → Configuration → Accounting → Chart of Accounts**, where all the accounts of the company are."
+
+msgid "Apăsați pe o clasă din stânga, de exemplu **4**, pentru a vedea numai conturile ei."
+msgstr "Click a class on the left, for example **4**, to see only its accounts."
+
+msgid "Căutați codul sau denumirea contului înainte de a crea unul nou, ca să nu îl dublați."
+msgstr "Search for the code or the name of the account before you create a new one, so that you do not duplicate it."
+
+msgid "![Planul de conturi cu clasele în stânga și lista conturilor](images/plan_01_lista.png)"
+msgstr "![The chart of accounts with the classes on the left and the list of accounts](images/plan_01_lista.png)"
+
+msgid "Planul de conturi cu clasele în stânga și lista conturilor"
+msgstr "The chart of accounts with the classes on the left and the list of accounts"
+
+msgid "2. Creați un cont analitic"
+msgstr "2\\. Create an analytic account"
+
+msgid "Un analitic separă sumele unui cont, de exemplu pe bănci sau pe feluri de cheltuieli."
+msgstr "An analytic account separates the amounts of an account, for example by bank or by type of expense."
+
+msgid "Apăsați **Nou(ă)** și deschideți contul pentru a-i vedea toate câmpurile."
+msgstr "Click **New** and open the account to see all its fields."
+
+msgid "Completați denumirea și codul ①, pornind de la codul contului sintetic."
+msgstr "Fill in the name and the code ①, starting from the code of the synthetic account."
+
+msgid "La **Tip** ②, alegeți același tip ca la conturile din aceeași grupă. Tipul decide unde apare contul în rapoarte."
+msgstr "In **Type** ②, select the same type as for the accounts in the same group. The type determines where the account appears in the reports."
+
+msgid "Bifați **Reconciliere plată** ③ la conturile pe care urmăriți ce s-a închis și ce a rămas deschis."
+msgstr "Tick **Payment Reconciliation** ③ for the accounts on which you track what has been settled and what is still open."
+
+msgid "Salvați contul, apoi verificați că apare în lista clasei lui."
+msgstr "Save the account, then check that it appears in the list of its class."
+
+msgid "![Fișa unui cont cu codul, tipul, reconcilierea și bifa Cont sintetic](images/plan_02_cont.png)"
+msgstr "![The form of an account with the code, type, reconciliation and the Synthetic Account option](images/plan_02_cont.png)"
+
+msgid "Fișa unui cont cu codul, tipul, reconcilierea și bifa Cont sintetic"
+msgstr "The form of an account with the code, type, reconciliation and the Synthetic Account option"
+
+msgid "**Atenție:** nu schimbați codul sau tipul unui cont folosit. Modificarea se vede și în rapoartele lunilor închise."
+msgstr "**Warning:** do not change the code or the type of an account that is in use. The change also shows in the reports of closed months."
+
+msgid "3. Marcați conturile sintetice"
+msgstr "3\\. Mark the synthetic accounts"
+
+msgid "Dacă un cont are analitice, înregistrările se fac pe analitice. Marcajul spune aplicației care conturi nu primesc înregistrări directe."
+msgstr "If an account has analytic accounts, the entries are made on the analytic accounts. The mark tells the application which accounts do not receive direct entries."
+
+msgid "Deschideți contul și bifați **Cont sintetic** ④."
+msgstr "Open the account and select **Synthetic Account** ④."
+
+msgid "Bifați **Analitic obligatoriu** la conturile pentru care cereți distribuția analitică, de exemplu pe proiect sau pe departament."
+msgstr "Select **Analytic Required** on the accounts for which you require the analytic distribution, for example by project or by department."
+
+msgid "Marcajele nu au efect până când nu activați regulile de la pasul următor."
+msgstr "The marks have no effect until you activate the rules in the next step."
+
+msgid "4. Activați regulile de verificare"
+msgstr "4\\. Activate the check rules"
+
+msgid "Deschideți **Contabilitate → Configurare → Setări** și găsiți secțiunea **Plan de conturi România**."
+msgstr "Open **Accounting → Configuration → Settings** and find the **Romanian Chart of Accounts** section."
+
+msgid "Bifați **Blochează postare pe conturi sintetice** dacă vreți ca înregistrările să fie refuzate pe conturile marcate."
+msgstr "Select **Block Posting on Synthetic Accounts** if you want entries to be refused on the marked accounts."
+
+msgid "Bifați **Analitic obligatoriu pe conturi marcate** dacă distribuția analitică trebuie completată înainte de confirmare."
+msgstr "Select **Analytic Required on Marked Accounts** if the analytic distribution must be filled in before confirmation."
+
+msgid "Apăsați **Salvează**, pentru ca regulile să se aplice la documentele confirmate de acum înainte."
+msgstr "Click **Save**, so that the rules apply to the documents that are confirmed from now on."
+
+msgid "![Secțiunea Plan de conturi România cu cele două reguli](images/plan_03_setari.png)"
+msgstr "![The Romanian Chart of Accounts section with the two rules](images/plan_03_setari.png)"
+
+msgid "Secțiunea Plan de conturi România cu cele două reguli"
+msgstr "The Romanian Chart of Accounts section with the two rules"
+
+msgid "Regula pentru conturile sintetice nu se aplică la conturile de clienți și de furnizori care permit reconcilierea. Astfel, facturile se confirmă ca înainte."
+msgstr "The rule for synthetic accounts does not apply to the customer and vendor accounts that allow reconciliation. Thus, invoices are confirmed as before."
+
+msgid "5. Dezactivați conturile nefolosite"
+msgstr "5\\. Deactivate the unused accounts"
+
+msgid "Deschideți contul și opriți comutatorul **Activ**, pentru ca acesta să nu mai apară la alegerea conturilor."
+msgstr "Open the account and turn off the **Active** toggle, so that it no longer appears when you select accounts."
+
+msgid "Un cont care are înregistrări nu se poate dezactiva, deoarece istoricul lui trebuie să rămână vizibil."
+msgstr "An account that has entries cannot be deactivated, because its history must remain visible."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare mesajul „Contul … este sintetic. Postarea directă este blocată. Folosiți un cont analitic derivat.”"
+msgstr "The message “Account … is synthetic. Direct posting is blocked. Use an analytical sub-account instead.” appears"
+
+msgid "Alegeți un analitic al contului pe linia respectivă, apoi confirmați din nou."
+msgstr "Select an analytic account of that account on the line, then confirm again."
+
+msgid "Apare mesajul „Contul … are înregistrări contabile și nu poate fi inactivat.”"
+msgstr "The message “Account … has accounting entries and cannot be deactivated.” appears"
+
+msgid "Păstrați contul activ. Îi puteți schimba denumirea, de exemplu cu textul „nu se folosește”."
+msgstr "Keep the account active. You can change its name, for example with the text “not used”."
+
+msgid "Secțiunea **Plan de conturi România** lipsește din setări"
+msgstr "The **Romanian Chart of Accounts** section is missing from the settings"
+
+msgid "Funcția nu este instalată. Discutați cu echipa de implementare."
+msgstr "The function is not installed. Talk to the implementation team."
+
+msgid "Firma are mai multe companii"
+msgstr "The business has several companies"
+
+msgid "Verificați conturile în fiecare companie, după ce o alegeți în bara de sus."
+msgstr "Check the accounts in each company, after you select it in the top bar."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Preluarea soldurilor inițiale](solduri-initiale.md)"
+msgstr "[Importing opening balances](solduri-initiale.md)"
+
+msgid "[Configurarea jurnalelor](jurnale-contabile.md)"
+msgstr "[Configuring journals](jurnale-contabile.md)"
+
+msgid "[Fișa de cont](fisa-de-cont.md)"
+msgstr "[Account Ledger](fisa-de-cont.md)"
+
+msgid "**Proces:** CB010"
+msgstr "**Process:** CB010"
+

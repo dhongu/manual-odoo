@@ -1,0 +1,295 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "NIR, aviz de însoțire și alte documente de gestiune și transport"
+msgstr "Goods received note, delivery notice and other inventory and transport documents"
+
+msgid "Fiecare mișcare de stoc din Odoo are un document care se poate tipări: nota de intrare-recepție (NIR), avizul, bonul de consum sau nota de transfer. Datele se iau din recepție sau din livrare, deci documentul este corect numai dacă operațiunea este completată corect."
+msgstr "Each stock move in Odoo has a document that can be printed: the goods received note (NIR), the delivery notice, the consumption voucher or the internal transfer note. The data is taken from the receipt or from the delivery, so the document is correct only if the operation is filled in correctly."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Datele companiei sunt complete, deoarece apar în antet (vedeți [Configurarea inițială a companiei](../administrare/configurare-initiala.md))."
+msgstr "The company data is complete, because it appears in the header (see [Initial company configuration](../administrare/configurare-initiala.md))."
+
+msgid "Aveți dreptul de operator în aplicația **Inventar**."
+msgstr "You have the operator access right in the **Inventory** app."
+
+msgid "Pentru livrările cu aviz, contabilul și echipa de implementare au completat contul de facturi de întocmit (418) pe companie."
+msgstr "For deliveries with a delivery note, the accountant and the implementation team have set account 418 for invoices to be issued on the company."
+
+msgid "Documentele românești de stoc sunt instalate. Dacă lipsesc din meniul de tipărire, discutați cu echipa de implementare."
+msgstr "The Romanian stock documents are installed. If they are missing from the print menu, talk to the implementation team."
+
+msgid "1. Alegeți documentul potrivit"
+msgstr "1\\. Select the right document"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Documentul"
+msgstr "Document"
+
+msgid "De unde îl tipăriți"
+msgstr "Where you print it from"
+
+msgid "Trimiteți o ofertă sau o proformă"
+msgstr "Send a quotation or a pro-forma"
+
+msgid "Ofertă, factură proformă"
+msgstr "Quotation, pro-forma invoice"
+
+msgid "din oferta de vânzare"
+msgstr "from the sales quotation"
+
+msgid "Primiți marfă de la furnizor"
+msgstr "Receive goods from the vendor"
+
+msgid "NIR"
+msgstr "NIR"
+
+msgid "din recepție"
+msgstr "from the receipt"
+
+msgid "Livrați marfă înainte de factură"
+msgstr "Deliver goods before the invoice"
+
+msgid "Aviz de însoțire a mărfii"
+msgstr "Delivery notice"
+
+msgid "din livrare"
+msgstr "from the delivery"
+
+msgid "Dați materiale în consum"
+msgstr "Issue materials for consumption"
+
+msgid "Bon de consum"
+msgstr "Consumption voucher"
+
+msgid "din transferul de consum"
+msgstr "from the consumption transfer"
+
+msgid "Mutați marfă între gestiuni din aceeași incintă"
+msgstr "Move goods between stock locations on the same premises"
+
+msgid "Notă de transfer"
+msgstr "Internal transfer note"
+
+msgid "din transferul intern"
+msgstr "from the internal transfer"
+
+msgid "Mutați marfă între adrese diferite"
+msgstr "Move goods between different addresses"
+
+msgid "Aviz, pe care scrieți mențiunea „Fără factură”"
+msgstr "Delivery notice, on which you write \"Fără factură\" (Without invoice)"
+
+msgid "din transfer"
+msgstr "from the transfer"
+
+msgid "Facturați și încasați"
+msgstr "Invoice and collect payment"
+
+msgid "Factură, chitanță"
+msgstr "Invoice, cash receipt"
+
+msgid "din factură, respectiv din plată"
+msgstr "from the invoice and from the payment, respectively"
+
+msgid "2. Alegeți opțiunile de tipărire"
+msgstr "2\\. Select the printing options"
+
+msgid "Deschideți **Inventar → Configurare → Setări** și găsiți secțiunea **Documente de stoc (România)**."
+msgstr "Open **Inventory → Configuration → Settings** and find the **Romanian Stock Documents** section."
+
+msgid "Bifați **Afișare TVA în NIR** dacă vreți și coloanele de taxe pe NIR."
+msgstr "Select **Show taxes on reception report** if you also want the tax columns on the NIR."
+
+msgid "Bifați **Afișare bănci în rapoartele de stoc** dacă vreți conturile bancare pe documente."
+msgstr "Select **Show banks on picking report** if you want the bank accounts on the documents."
+
+msgid "Apăsați **Salvează**, pentru ca documentele tipărite de acum înainte să folosească opțiunile alese."
+msgstr "Click **Save**, so that the documents printed from now on use the selected options."
+
+msgid "![Secțiunea Documente de stoc cu afișarea TVA și a băncilor](images/doc_06_setari.png)"
+msgstr "![The Romanian Stock Documents section with the display of VAT and banks](images/doc_06_setari.png)"
+
+msgid "Secțiunea Documente de stoc cu afișarea TVA și a băncilor"
+msgstr "The Romanian Stock Documents section with the display of VAT and banks"
+
+msgid "3. Tipăriți NIR-ul"
+msgstr "3\\. Print the NIR"
+
+msgid "NIR-ul preia din comanda de achiziție numărul facturii sau al avizului primit, de aceea completați-l înainte de recepție."
+msgstr "The NIR takes the number of the received invoice or delivery notice from the purchase order, so fill it in before the receipt."
+
+msgid "Pe comanda de achiziție, completați referința furnizorului cu numărul și data documentului primit."
+msgstr "On the purchase order, fill in the vendor reference with the number and date of the received document."
+
+msgid "Deschideți recepția și introduceți cantitățile primite efectiv, apoi validați-o."
+msgstr "Open the receipt and enter the quantities actually received, and then validate it."
+
+msgid "Pe pagina **Informații suplimentare**, completați **Delegat** ② și **Mijloc transport** ③, dacă le cunoașteți."
+msgstr "On the **Additional Info** tab, fill in **Delegate** ② and **Mean transport** ③, if you know them."
+
+msgid "Apăsați **Tipăriți** ①, butonul care alege singur NIR-ul la o recepție și avizul la o livrare."
+msgstr "Click **Print** ①, the button that automatically selects the NIR for a receipt and the delivery notice for a delivery."
+
+msgid "![Recepția validată cu butonul Tipăriți, delegatul și mijlocul de transport](images/doc_01_receptie.png)"
+msgstr "![The validated receipt with the Print button, the delegate and the means of transport](images/doc_01_receptie.png)"
+
+msgid "Recepția validată cu butonul Tipăriți, delegatul și mijlocul de transport"
+msgstr "The validated receipt with the Print button, the delegate and the means of transport"
+
+msgid "Verificați furnizorul, numărul documentului primit, cantitățile și prețurile, apoi dați documentul la semnat."
+msgstr "Check the vendor, the number of the received document, the quantities and the prices, and then give the document to be signed."
+
+msgid "![NIR-ul tipărit, cu documentul furnizorului, produsele și totalurile](images/doc_02_nir.png)"
+msgstr "![The printed NIR, with the vendor document, the products and the totals](images/doc_02_nir.png)"
+
+msgid "NIR-ul tipărit, cu documentul furnizorului, produsele și totalurile"
+msgstr "The printed NIR, with the vendor document, the products and the totals"
+
+msgid "4. Tipăriți avizul de însoțire"
+msgstr "4\\. Print the delivery notice"
+
+msgid "Avizul însoțește marfa pe drum atunci când factura se emite mai târziu. Factura se emite cel târziu în a 15-a zi a lunii următoare livrării."
+msgstr "The delivery notice accompanies the goods on the road when the invoice is issued later. The invoice is issued no later than the 15th day of the month following the delivery."
+
+msgid "TVA se datorează, de regulă, pentru luna livrării, chiar dacă factura se emite luna următoare. La sfârșitul lunii, dați contabilului lista avizelor nefacturate."
+msgstr "VAT is usually due for the month of the delivery, even if the invoice is issued the following month. At the end of the month, give the accountant the list of delivery notes that have not been invoiced."
+
+msgid "Deschideți livrarea și bifați **Aviz** înainte de validare. Bifa schimbă titlul documentului și modul în care se înregistrează livrarea."
+msgstr "Open the delivery and select **L10N Ro Notice** before validation. The checkbox changes the title of the document and the way the delivery is recorded."
+
+msgid "Completați delegatul și mijlocul de transport pe pagina **Informații suplimentare**, deoarece avizul le preia de acolo."
+msgstr "Fill in the delegate and the means of transport on the **Additional Info** tab, because the delivery notice takes them from there."
+
+msgid "Validați livrarea, apoi apăsați ⋮ ① și deschideți meniul **Tipăriți**."
+msgstr "Validate the delivery, then click ⋮ ① and open the **Print** menu."
+
+msgid "Alegeți **Aviz** ② sau **Aviz cu preț**, după cum trebuie să apară valorile."
+msgstr "Select **Delivery** ② or **Delivery with price**, depending on whether the values must appear."
+
+msgid "![Meniul de tipărire al unei livrări, cu documentele disponibile](images/doc_03_meniu.png)"
+msgstr "![The print menu of a delivery, with the available documents](images/doc_03_meniu.png)"
+
+msgid "Meniul de tipărire al unei livrări, cu documentele disponibile"
+msgstr "The print menu of a delivery, with the available documents"
+
+msgid "![Avizul cu preț, cu delegatul și mijlocul de transport](images/doc_04_aviz.png)"
+msgstr "![The delivery notice with price, with the delegate and the means of transport](images/doc_04_aviz.png)"
+
+msgid "Avizul cu preț, cu delegatul și mijlocul de transport"
+msgstr "The delivery notice with price, with the delegate and the means of transport"
+
+msgid "Dacă firma livrează mereu pe bază de aviz, bifați **România - Este aviz** pe tipul operațiunii de livrare. Livrările noi vor avea atunci bifa pusă."
+msgstr "If the company always delivers on delivery notice, select **Romania - Is a notice** on the delivery operation type. New deliveries then have the checkbox selected."
+
+msgid "**Atenție:** avizul nu înlocuiește codul UIT din e-Transport, acolo unde legea îl cere. Contabilul vă spune pentru ce transporturi este obligatoriu."
+msgstr "**Warning:** the delivery notice does not replace the UIT code from e-Transport, where the law requires it. The accountant tells you for which transports it is mandatory."
+
+msgid "5. Tipăriți bonul de consum și nota de transfer"
+msgstr "5\\. Print the consumption voucher and the internal transfer note"
+
+msgid "Deschideți transferul validat, apăsați ⋮ și alegeți **Tipăriți**."
+msgstr "Open the validated transfer, click ⋮ and select **Print**."
+
+msgid "Alegeți **Bon de Consum** pentru materialele date în consum."
+msgstr "Select **Consume Voucher** for materials issued for consumption."
+
+msgid "Alegeți **Notă de Transfer** pentru marfa mutată între gestiuni. Același document iese și din butonul **Tipăriți** al transferului."
+msgstr "Select **Internal transfer** for goods moved between stock locations. The same document is also produced by the **Print** button of the transfer."
+
+msgid "Verificați prețul și valoarea pe primul bon tipărit, deoarece pot apărea cu minus sau cu 0,00. Dacă le vedeți așa, discutați cu echipa de implementare înainte de a folosi bonul ca document contabil."
+msgstr "Check the price and the value on the first printed note, because they may appear as negative or as 0.00. If they do, talk to the implementation team before you use the note as an accounting document."
+
+msgid "6. Tipăriți proforma, factura și chitanța"
+msgstr "6\\. Print the pro-forma, the invoice and the cash receipt"
+
+msgid "Pe ofertă, apăsați **Trimite factura PRO FORMA**. Butonul apare numai dacă opțiunea pentru proforme este activată în setările aplicației **Vânzări**."
+msgstr "On the quotation, click **Send PRO FORMA Invoice**. The button appears only if the pro forma option is enabled in the **Sales** settings."
+
+msgid "Pe factura confirmată, apăsați **Tipăriți** pentru a obține documentul în format PDF."
+msgstr "On the confirmed invoice, click **Print** to get the document in PDF format."
+
+msgid "Pentru chitanță, deschideți plata în numerar, apăsați ⋮ și alegeți **Tipăriți**, apoi **Chitanță**."
+msgstr "For the cash receipt, open the cash payment, click ⋮, select **Print**, then **Voucher / Payment**."
+
+msgid "Factura proformă nu este document fiscal și nu se înregistrează în contabilitate. Pentru clienții firme din România, factura valabilă este cea transmisă în RO e-Factura, iar PDF-ul este doar o copie."
+msgstr "The pro-forma invoice is not a fiscal document and is not recorded in accounting. For business customers in Romania, the valid invoice is the one sent to RO e-Factura, and the PDF is only a copy."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Pe NIR lipsește numărul documentului primit"
+msgstr "The number of the received document is missing from the NIR"
+
+msgid "Referința furnizorului nu era completată pe comandă. Completați-o și cereți ajutor dacă recepția este deja validată."
+msgstr "The vendor reference was not filled in on the order. Fill it in and ask for help if the receipt is already validated."
+
+msgid "Cantitatea primită diferă de cea de pe factură"
+msgstr "The received quantity differs from the one on the invoice"
+
+msgid "Introduceți în recepție cantitatea reală. Diferența o lămuriți cu furnizorul."
+msgstr "Enter the real quantity on the receipt. Clarify the difference with the vendor."
+
+msgid "Gestiunea este ținută la preț de vânzare"
+msgstr "The stock location is kept at sales price"
+
+msgid "Alegeți **Recepție cu preț de vânzare** din meniul de tipărire."
+msgstr "Select **Reception with sale price** from the print menu."
+
+msgid "Documentul trebuie numerotat doar la cerere"
+msgstr "The document must be numbered only on request"
+
+msgid "Pe tipul operațiunii se completează **Secvență la cerere**. Pe document apare apoi butonul **Alocă număr**."
+msgstr "Fill in **Sequence on Request** on the operation type. The **Allocate number** button then appears on the document."
+
+msgid "La validarea livrării apare mesajul „Lipsește contul de debit la generarea mutării contabile …”"
+msgstr "When you validate the delivery, the message “Missing debit account when generating account move for stock move line …” appears"
+
+msgid "Lipsește contul 418 de pe companie sau un cont de pe categoria produsului. Anunțați contabilul."
+msgstr "Account 418 is missing on the company, or an account is missing on the product category. Tell the accountant."
+
+msgid "Documentul iese cu titlul „Livrare”"
+msgstr "The document is printed with the title \"Delivery\""
+
+msgid "Bifa **Aviz** nu era pusă pe livrare."
+msgstr "The **L10N Ro Notice** checkbox was not selected on the delivery."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Achiziție produse stocabile cu recepție pe bază de aviz](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md)"
+msgstr "[Purchase of storable products with receipt on delivery notice](../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.md)"
+
+msgid "[Bon de consum](bon-de-consum.md)"
+msgstr "[Consumption voucher](bon-de-consum.md)"
+
+msgid "[Transferuri interne de stoc](transferuri-interne-de-stoc.md)"
+msgstr "[Internal stock transfers](transferuri-interne-de-stoc.md)"
+
+msgid "[Formular de ofertă: tipărire](../vanzari/formular-de-oferta-tiparire.md)"
+msgstr "[Quotation template - printing and sending](../vanzari/formular-de-oferta-tiparire.md)"
+
+msgid "**Proces:** PB015"
+msgstr "**Process:** PB015"
+

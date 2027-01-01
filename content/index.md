@@ -9,6 +9,7 @@ Alegeți un capitol din meniu sau căutați un cuvânt, de exemplu „încasare�
 
 procese
 procese-esentiale
+administrare
 contacte
 crm
 vanzari

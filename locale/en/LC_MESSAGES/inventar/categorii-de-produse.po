@@ -1,0 +1,253 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Categorii de produse"
+msgstr "Product categories"
+
+msgid "Categoria grupează produsele și stabilește cum se calculează costul lor și în ce conturi se înregistrează. De aceea, categoriile se pregătesc împreună cu contabilul, înainte de a crea produsele."
+msgstr "The category groups the products and sets how their cost is calculated and in which accounts they are recorded. Therefore, prepare the categories together with the accountant, before you create the products."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Planul de conturi este verificat (vedeți [Administrarea planului de conturi](../contabilitate/plan-de-conturi.md))."
+msgstr "The chart of accounts is checked (see [Managing the chart of accounts](../contabilitate/plan-de-conturi.md))."
+
+msgid "Aveți dreptul **Administrator** în aplicația **Inventar**."
+msgstr "You have the **Administrator** access right in the **Inventory** app."
+
+msgid "Contabilul a stabilit metoda de cost și conturile pentru fiecare fel de stoc: mărfuri, materii prime, materiale, produse finite."
+msgstr "The accountant has set the costing method and the accounts for each type of stock: goods, raw materials, materials, finished products."
+
+msgid "1. Deschideți lista categoriilor"
+msgstr "1\\. Open the category list"
+
+msgid "Deschideți **Inventar → Configurare → Produse → Categorii**."
+msgstr "Open **Inventory → Configuration → Products → Categories**."
+
+msgid "Verificați ce categorii există, ca să nu creați încă una cu același rol și cu alte conturi."
+msgstr "Check which categories exist, so that you do not create another one with the same role and with different accounts."
+
+msgid "![Lista categoriilor de produse](images/cat_02_lista.png)"
+msgstr "![List of product categories](images/cat_02_lista.png)"
+
+msgid "Lista categoriilor de produse"
+msgstr "List of product categories"
+
+msgid "Câteva categorii vin cu Odoo și au denumiri în engleză, dar le puteți redenumi sau înlocui cu ale dumneavoastră."
+msgstr "Some categories come with Odoo and have English names, but you can rename them or replace them with your own."
+
+msgid "2. Creați categoria"
+msgstr "2\\. Create the category"
+
+msgid "Apăsați **Nou(ă)** și scrieți denumirea ①, de exemplu **Mărfuri**."
+msgstr "Click **New** and enter the name ①, for example **Goods**."
+
+msgid "La **Părinte**, alegeți categoria din care face parte, dacă vreți o structură pe mai multe niveluri."
+msgstr "In **Parent**, select the category it belongs to, if you want a structure with several levels."
+
+msgid "Împărțiți categoriile după conturi și după modul de lucru cu stocul, iar pentru marcă, culoare sau mărime folosiți atribute."
+msgstr "Divide the categories according to accounts and the way you work with stock, and use attributes for brand, color or size."
+
+msgid "3. Alegeți metoda de cost"
+msgstr "3\\. Select the costing method"
+
+msgid "Metoda de cost hotărăște la ce valoare iese produsul din stoc."
+msgstr "The costing method decides at what value the product leaves the stock."
+
+msgid "La **Metodă de cost** ②, alegeți una dintre opțiuni:"
+msgstr "In **Costing Method** ②, select one of the options:"
+
+msgid "**Preț standard**: costul este cel scris pe produs și îl schimbați dumneavoastră;"
+msgstr "**Standard Price**: the cost is the one entered on the product and you change it yourself;"
+
+msgid "**Primul intrat primul ieșit (FIFO)**: produsele ies la costul celor mai vechi intrări;"
+msgstr "**First In First Out (FIFO)**: the products leave at the cost of the oldest receipts;"
+
+msgid "**Cost mediu ponderat (CMP)**: costul se recalculează la fiecare intrare."
+msgstr "**Average Cost (AVCO)**: the cost is recalculated at each receipt."
+
+msgid "Metoda trebuie să fie cea din politica contabilă a firmei și se păstrează de la un an la altul."
+msgstr "The method must be the one in the company accounting policy and stays the same from one year to the next."
+
+msgid "4. Alegeți evaluarea stocului"
+msgstr "4\\. Select the inventory valuation"
+
+msgid "La **Evaluare stocuri** ③, alegeți când se înregistrează stocul în contabilitate:"
+msgstr "In **Inventory Valuation** ③, select when stock is recorded in accounting:"
+
+msgid "**Perpetuă (la facturare)**: notele contabile se fac în timpul lunii, la facturare sau la mișcarea stocului, după funcțiile instalate;"
+msgstr "**Perpetual (at invoicing)**: the journal entries are made during the month, at invoicing or at the stock move, depending on the installed features;"
+
+msgid "**Periodic (la închidere)**: valoarea stocului se înregistrează la închiderea perioadei."
+msgstr "**Periodic (at closing)**: the stock value is recorded at the closing of the period."
+
+msgid "**Atenție:** nu schimbați metoda de cost sau evaluarea la o categorie care are deja stoc. Ea înseamnă schimbarea politicii contabile, deci trebuie justificată și aprobată, apoi aplicată împreună cu echipa de implementare."
+msgstr "**Warning:** do not change the costing method or the valuation of a category that already has stock. This means a change of the accounting policy, so it must be justified and approved, and then applied together with the implementation team."
+
+msgid "5. Completați conturile"
+msgstr "5\\. Fill in the accounts"
+
+msgid "Conturile de pe categorie se folosesc la toate produsele ei care nu au conturi proprii."
+msgstr "The accounts on the category are used for all its products that do not have their own accounts."
+
+msgid "Completați **Cont de venituri** ④, **Cont de cheltuieli** ⑤ și **Cont stoc** ⑥."
+msgstr "Fill in **Income Account** ④, **Expense Account** ⑤ and **Stock Account** ⑥."
+
+msgid "Verificați cu contabilul conturile pentru facturi de primit și de întocmit, mai ales la alte stocuri decât mărfurile."
+msgstr "Check the accounts for bills to receive and invoices to issue with the accountant, especially for stock other than merchandise."
+
+msgid "Cereți contabilului contul potrivit la **Variație stoc**, de regulă 607 la mărfuri și 601 la materii prime. Câmpul ține de contul de stoc, deci modificarea se aplică tuturor categoriilor cu același cont."
+msgstr "Ask the accountant for the right account in **Stock Variation**, usually 607 for merchandise and 601 for raw materials. The field belongs to the stock account, so the change applies to all categories that use the same account."
+
+msgid "Salvați categoria, pentru ca produsele noi din ea să preia conturile."
+msgstr "Save the category, so that new products in it take over the accounts."
+
+msgid "![Categoria Mărfuri cu metoda de cost, evaluarea și conturile](images/cat_01_formular.png)"
+msgstr "![The Goods category with the costing method, the valuation and the accounts](images/cat_01_formular.png)"
+
+msgid "Categoria Mărfuri cu metoda de cost, evaluarea și conturile"
+msgstr "The Goods category with the costing method, the valuation and the accounts"
+
+msgid "**Atenție:** o categorie nouă pornește cu contul de stoc 301, chiar dacă veniturile și cheltuielile sunt 707 și 607. La mărfuri, înlocuiți 301 cu 371 și verificați din nou **Variație stoc**."
+msgstr "**Warning:** a new category starts with stock account 301, even though its income and expense accounts are 707 and 607. For merchandise, replace 301 with 371 and check **Stock Variation** again."
+
+msgid "Conturile uzuale pentru câteva feluri de produse sunt cele de mai jos, iar contabilul le confirmă pe cele folosite de firmă."
+msgstr "The usual accounts for some types of products are listed below, and the accountant confirms the ones that the company uses."
+
+msgid "Categorie"
+msgstr "Category"
+
+msgid "Cont stoc"
+msgstr "Stock Account"
+
+msgid "Cont de cheltuieli"
+msgstr "Expense Account"
+
+msgid "Cont de venituri"
+msgstr "Income Account"
+
+msgid "Mărfuri"
+msgstr "Goods"
+
+msgid "371"
+msgstr "371"
+
+msgid "607"
+msgstr "607"
+
+msgid "707"
+msgstr "707"
+
+msgid "Materii prime"
+msgstr "Raw materials"
+
+msgid "301"
+msgstr "301"
+
+msgid "601"
+msgstr "601"
+
+msgid "–"
+msgstr "–"
+
+msgid "Produse finite"
+msgstr "Finished products"
+
+msgid "345"
+msgstr "345"
+
+msgid "711"
+msgstr "711"
+
+msgid "7015"
+msgstr "7015"
+
+msgid "Servicii"
+msgstr "Services"
+
+msgid "628"
+msgstr "628"
+
+msgid "704"
+msgstr "704"
+
+msgid "Materiile prime pe care le revindeți se trec întâi la mărfuri, cu conturile 371, 607 și 707. Contul 628 se folosește la serviciile cumpărate, iar 704 la cele prestate clienților."
+msgstr "Raw materials that you resell are first moved to goods, with accounts 371, 607 and 707. Account 628 is used for purchased services, and 704 for services provided to customers."
+
+msgid "6. Verificați categoria"
+msgstr "6\\. Check the category"
+
+msgid "Alegeți categoria pe un produs de probă și faceți cu el o recepție și o livrare, într-o bază de test."
+msgstr "Select the category on a test product and use it to make a receipt and a delivery, in a test database."
+
+msgid "Verificați notele contabile împreună cu contabilul, înainte ca operatorii să înceapă lucrul."
+msgstr "Check the journal entries together with the accountant, before the operators start work."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "La validarea unei livrări apare mesajul „Lipsește contul de debit la generarea mutării contabile …”"
+msgstr "When you validate a delivery, the message “Missing debit account when generating account move for stock move line …” appears"
+
+msgid "Produsul nu are categorie sau categoria nu are toate conturile. La livrările cu aviz, poate lipsi și contul de facturi de întocmit (418) din setările companiei."
+msgstr "The product has no category, or the category does not have all its accounts. For deliveries with a delivery note, account 418 for invoices to be issued may also be missing from the company settings."
+
+msgid "Un singur produs are nevoie de alt cont"
+msgstr "A single product needs a different account"
+
+msgid "Completați contul pe pagina **Contabilitate** a produsului. El are prioritate față de categorie."
+msgstr "Fill in the account on the **Accounting** tab of the product. It takes priority over the category."
+
+msgid "Metoda de cost nu apare pe categorie"
+msgstr "The costing method does not appear on the category"
+
+msgid "Aplicația de evaluare a stocului sau dreptul dumneavoastră lipsește. Întrebați administratorul."
+msgstr "The inventory valuation app or your access right is missing. Ask the administrator."
+
+msgid "Firma are mai multe companii"
+msgstr "The company has several companies"
+
+msgid "Metoda de cost și conturile se completează separat, în fiecare companie."
+msgstr "The costing method and the accounts are filled in separately, in each company."
+
+msgid "Vreți să ștergeți o categorie folosită"
+msgstr "You want to delete a category that is in use"
+
+msgid "Mutați întâi produsele ei în altă categorie."
+msgstr "First move its products to another category."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Gestionare produse](gestionare-produse.md)"
+msgstr "[Product management](gestionare-produse.md)"
+
+msgid "[Produse de tip serviciu](produs-serviciu.md)"
+msgstr "[Service products](produs-serviciu.md)"
+
+msgid "[Bon de consum](bon-de-consum.md)"
+msgstr "[Consumption voucher](bon-de-consum.md)"
+
+msgid "**Proces:** PB005"
+msgstr "**Process:** PB005"
+
