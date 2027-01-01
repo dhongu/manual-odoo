@@ -915,6 +915,37 @@
 <p><img alt="Setting Move Validated Deliveries, with The day before the departure and 18:00" src="../_images/base_18_ultima_ora_mutare.en.png" /></p>
 <p>After this time, only an inventory administrator can take a validated delivery out of a distribution. You can still move the deliveries that are not validated. If you select no day, you can move the deliveries until the departure.</p>
 </section>
+<section id="alegeti-rolurile">
+<span id="9-alegeți-rolurile"></span><h2>9. Choose the roles<a class="headerlink" href="#alegeti-rolurile" title="Link to this heading">¶</a></h2>
+<p>An inventory user without a role sees the distributions, validates the deliveries and clicks <strong>Loaded</strong>. For the other steps, the user needs a role.</p>
+<ul class="simple">
+<li><p>Open <strong>Settings → Users &amp; Companies → Users</strong>, then the user.</p></li>
+<li><p>In <strong>Access Rights</strong>, in <strong>Supply Chain</strong>, select the roles from the table.</p></li>
+</ul>
+<p><img alt="Rights of a user, with the roles Distribution Planning and Distribution Office" src="../_images/base_23_roluri.en.png" /></p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Field and value</p></th>
+<th class="head"><p>What the user can do</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Distribution Planning</strong>: <strong>Planner</strong></p></td>
+<td><p>opens distributions, moves deliveries, selects the truck and the driver, calculates the route, arranges the carts on the truck, starts the distribution and records results</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Distribution Office</strong>: <strong>Office</strong></p></td>
+<td><p>records or resets the result of a stop, corrects the package balances</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Distribution Return Check</strong>: <strong>Warehouse Check</strong></p></td>
+<td><p>counts what came back with the truck and validates the returns</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>One person can have more than one role. The inventory administrator has all of them.</p>
+<p>If you upgraded the modules from an older version, the existing inventory users received the roles <strong>Planner</strong> and <strong>Warehouse Check</strong>. Remove them from the persons who do not do these steps.</p>
+</section>
 <section id="cum-se-deschid-cursele-automat">
 <h2>How Odoo opens the distributions<a class="headerlink" href="#cum-se-deschid-cursele-automat" title="Link to this heading">¶</a></h2>
 <p>Each hour, Odoo examines the deliveries of the next working day. For each area and warehouse, it opens a distribution and adds the deliveries to it.</p>
@@ -936,10 +967,13 @@
 <tr class="row-odd"><td><p>“The last hour to move validated deliveries must be between 00:00 and 23:59.”</p></td>
 <td><p>Correct the <strong>Hour</strong>.</p></td>
 </tr>
-<tr class="row-even"><td><p>The area gets no distribution</p></td>
+<tr class="row-even"><td><p>A user does not see <strong>Planning Board</strong> in the menu</p></td>
+<td><p>Give them the role <strong>Planner</strong>, then ask them to load the page again.</p></td>
+</tr>
+<tr class="row-odd"><td><p>The area gets no distribution</p></td>
 <td><p>Examine <strong>Minimum Deliveries</strong>. Below this number, the deliveries stay unassigned.</p></td>
 </tr>
-<tr class="row-odd"><td><p>The deliveries are not on the planning board</p></td>
+<tr class="row-even"><td><p>The deliveries are not on the planning board</p></td>
 <td><p>Make sure that <strong>Use Distributions</strong> is selected on the operation type.</p></td>
 </tr>
 </tbody>
@@ -1014,6 +1048,7 @@
 <li><a class="reference internal" href="#completati-vehiculele">6. Complete the vehicles</a></li>
 <li><a class="reference internal" href="#completati-setarile-rutei">7. Complete the settings of the route</a></li>
 <li><a class="reference internal" href="#stabiliti-pana-cand-se-muta-o-livrare-validata">8. Set the limit to move a validated delivery</a></li>
+<li><a class="reference internal" href="#alegeti-rolurile">9. Choose the roles</a></li>
 <li><a class="reference internal" href="#cum-se-deschid-cursele-automat">How Odoo opens the distributions</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>

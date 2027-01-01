@@ -826,7 +826,7 @@
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>The records are started. See <a class="reference internal" href="ambalaje-returnabile.html"><span class="std std-doc">Returnable packages</span></a>.</p></li>
-<li><p>You have user rights in the <strong>Inventory</strong> app. For corrections, you need the rights of an inventory administrator.</p></li>
+<li><p>You have user rights in the <strong>Inventory</strong> app. For corrections, you need the role <strong>Distribution Office</strong>.</p></li>
 </ul>
 </section>
 <section id="consultati-soldurile">
@@ -834,7 +834,7 @@
 <ul class="simple">
 <li><p>Open <strong>Inventory → Operations → Distribution Planning → Package Balances</strong>.</p></li>
 </ul>
-<p><img alt="Package balances, with May Return, Expires at Month End and History in frames" src="../_images/amb_02_solduri.en.png" /></p>
+<p><img alt="Package balances, with the columns At the Customer Now and May Return and the buttons History and Transfers" src="../_images/amb_02_solduri.en.png" /></p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
@@ -846,10 +846,13 @@
 <tr class="row-even"><td><p><strong>May Return</strong></p></td>
 <td><p>the current balance of the customer, for all their addresses</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Expires at Month End</strong></p></td>
+<tr class="row-odd"><td><p><strong>At the Customer Now</strong></p></td>
+<td><p>what did not come back, with the expired packages, which the customer has but can no longer return</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Expires at Month End</strong></p></td>
 <td><p>the quantity that leaves the balance if nothing comes back until then</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Delivered</strong>, <strong>Returned</strong>, <strong>Expired</strong>, <strong>Corrected</strong></p></td>
+<tr class="row-odd"><td><p><strong>Delivered</strong>, <strong>Returned</strong>, <strong>Expired</strong>, <strong>Corrected</strong></p></td>
 <td><p>the parts of the balance</p></td>
 </tr>
 </tbody>
@@ -864,6 +867,7 @@
 </ul>
 <p>For a return that is larger than the balance, <strong>Moved</strong> shows how many packages came back. <strong>Quantity</strong> shows how many Odoo subtracted.</p>
 <p><img alt="History of the packages, with deliveries, returns, an expiry and a correction" src="../_images/amb_03_istoric.en.png" /></p>
+<p>For the documents of the balance, click <strong>Transfers</strong>. The list shows the deliveries and the returns of the customer with that package.</p>
 <p>You can also open the balance from the form of the customer, with the button <strong>Packages to Return</strong>.</p>
 </section>
 <section id="intelegeti-expirarea">
@@ -946,6 +950,33 @@
 <p><img alt="Returnable packages that leave, for each area and customer" src="../_images/base_20_ambalaje_pe_client.en.png" /></p>
 <p>The table also includes the unassigned deliveries. Before the validation, it shows the planned quantity. After the validation, it shows the quantity that left.</p>
 </section>
+<section id="aratati-clientului-situatia-pe-aviz">
+<span id="8-arătați-clientului-situația-pe-aviz"></span><h2>8. Show the situation to the customer on the delivery slip<a class="headerlink" href="#aratati-clientului-situatia-pe-aviz" title="Link to this heading">¶</a></h2>
+<p>The delivery slip has two tables below the products. The customer sees and signs the same figures that you have.</p>
+<ul class="simple">
+<li><p>Open the validated delivery and click <strong>Print</strong>.</p></li>
+</ul>
+<p><img alt="Delivery slip, with the packages to return and the carts at the address" src="../_images/amb_10_aviz.en.png" /></p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Table</p></th>
+<th class="head"><p>What it shows</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Packages to return</strong></p></td>
+<td><p>what is delivered now and what the customer can return, for all their addresses</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Carts at this address</strong></p></td>
+<td><p>the serial numbers, the delivery date and the carts that are taken back, to be checked</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>When the stop is closed, Odoo saves the figures. A slip that you print later shows what the customer signed, not the current balance. For the current balance, use step 1.</p>
+<p>The deliveries that are not in a distribution show the figures of the day when you print.</p>
+</section>
 <section id="cazuri-speciale">
 <h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
@@ -964,6 +995,12 @@
 </tr>
 <tr class="row-even"><td><p>“The cart … was moved after this date, so the correction has no effect.”</p></td>
 <td><p>Select a date after its last move.</p></td>
+</tr>
+<tr class="row-odd"><td><p>A slip that you print again shows a different balance than the list</p></td>
+<td><p>This is correct: the slip keeps the figures from the time when the stop was closed.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>At the Customer Now</strong> is larger than <strong>May Return</strong></p></td>
+<td><p>The difference is the expired packages.</p></td>
 </tr>
 <tr class="row-odd"><td><p>A delivered package does not appear in the balance</p></td>
 <td><p>Make sure that it was on the delivery, and that the product has the option <strong>Returnable Package</strong>.</p></td>
@@ -1044,6 +1081,7 @@
 <li><a class="reference internal" href="#corectati-un-sold">5. Correct a balance</a></li>
 <li><a class="reference internal" href="#corectati-locul-unui-carucior">6. Correct the place of a cart</a></li>
 <li><a class="reference internal" href="#verificati-ambalajele-care-pleaca-intr-o-zi">7. See the packages that leave on a day</a></li>
+<li><a class="reference internal" href="#aratati-clientului-situatia-pe-aviz">8. Show the situation to the customer on the delivery slip</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>

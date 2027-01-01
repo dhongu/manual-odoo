@@ -831,7 +831,7 @@
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Toate opririle cursei sunt închise, iar cursa este <strong>Finalizată</strong>.</p></li>
-<li><p>Aveți drept de utilizator în aplicația <strong>Inventar</strong>.</p></li>
+<li><p>Aveți rolul <strong>Verificare depozit</strong>. Fără el, vedeți verificările, dar nu le puteți modifica sau valida.</p></li>
 </ul>
 </section>
 <section id="deschideti-verificarea">
@@ -918,6 +918,24 @@
 <p><img alt="Cursa finalizată, cu butonul Verificare retururi în starea Verificat" src="../_images/verif_04_cursa.png" /></p>
 <p><strong>Atenție:</strong> după validare, verificarea nu se mai modifică, iar livrările nu se mai pot reseta.</p>
 </section>
+<section id="comparati-cursele-intre-ele">
+<span id="7-comparați-cursele-între-ele"></span><h2>7. Comparați cursele între ele<a class="headerlink" href="#comparati-cursele-intre-ele" title="Link to this heading">¶</a></h2>
+<p>Auditul arată diferențele din toate verificările validate. Îl deschid biroul de distribuție și persoanele care verifică retururile.</p>
+<ul class="simple">
+<li><p>Deschideți <strong>Inventar → Operații → Planificare curse → Auditul retururilor</strong>.</p></li>
+<li><p>Pentru marfa care nu s-a întors, aplicați filtrul <strong>Lipsă</strong>.</p></li>
+<li><p>Pentru toată marfa verificată, scoateți filtrul <strong>Cu diferențe</strong>.</p></li>
+<li><p>Pentru totaluri, grupați după șofer, client sau produs, ori deschideți tabelul pivot.</p></li>
+</ul>
+<p><img alt="Auditul retururilor, cu diferențele unei curse, șoferul, clientul și nota" src="../_images/verif_05_audit.png" /></p>
+<p>Un rând roșu este marfă lipsă. Un rând galben este marfă găsită în plus.</p>
+</section>
+<section id="ce-vede-clientul-pe-aviz">
+<h2>Ce vede clientul pe aviz<a class="headerlink" href="#ce-vede-clientul-pe-aviz" title="Link to this heading">¶</a></h2>
+<p>Lăzile și tăvile luate de șofer apar pe aviz în coloana <strong>Preluat, în verificare</strong>. Ele rămân în soldul clientului până la validarea verificării.</p>
+<p><img alt="Avizul unei livrări, cu lăzile, tăvile și cărucioarele preluate, în verificare" src="../_images/verif_06_aviz.png" /></p>
+<p>După validare, avizul acestei livrări nu se schimbă: arată ce a semnat clientul. Diferențele se văd în sold și în audit.</p>
+</section>
 <section id="produse-cu-numar-de-lot-sau-de-serie">
 <span id="produse-cu-număr-de-lot-sau-de-serie"></span><h2>Produse cu număr de lot sau de serie<a class="headerlink" href="#produse-cu-numar-de-lot-sau-de-serie" title="Link to this heading">¶</a></h2>
 <p>Dacă un client a refuzat doar o parte dintr-un produs urmărit pe lot sau serie, Odoo nu știe ce numere s-au întors. Returul acestui produs se validează separat.</p>
@@ -964,7 +982,10 @@
 <tr class="row-even"><td><p>„Verificarea este validată, deci nu se mai poate modifica.”</p></td>
 <td><p>Corectați printr-un transfer de stoc.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Căruciorul lipsă este găsit mai târziu</p></td>
+<tr class="row-odd"><td><p>Butoanele de numărare și <strong>Validează</strong> lipsesc</p></td>
+<td><p>Cereți administratorului rolul <strong>Verificare depozit</strong>.</p></td>
+</tr>
+<tr class="row-even"><td><p>Căruciorul lipsă este găsit mai târziu</p></td>
 <td><p>Creați un retur din livrarea cu care a plecat căruciorul și validați-l.</p></td>
 </tr>
 </tbody>
@@ -1036,6 +1057,8 @@
 <li><a class="reference internal" href="#adaugati-marfa-nelistata">4. Adăugați marfa nelistată</a></li>
 <li><a class="reference internal" href="#explicati-diferentele">5. Explicați diferențele</a></li>
 <li><a class="reference internal" href="#validati">6. Validați</a></li>
+<li><a class="reference internal" href="#comparati-cursele-intre-ele">7. Comparați cursele între ele</a></li>
+<li><a class="reference internal" href="#ce-vede-clientul-pe-aviz">Ce vede clientul pe aviz</a></li>
 <li><a class="reference internal" href="#produse-cu-numar-de-lot-sau-de-serie">Produse cu număr de lot sau de serie</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
 </ul>

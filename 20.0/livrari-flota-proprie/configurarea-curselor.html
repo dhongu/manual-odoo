@@ -920,6 +920,37 @@
 <p><img alt="Setarea Mutarea livrărilor validate, cu Ziua dinaintea plecării și ora 18:00" src="../_images/base_18_ultima_ora_mutare.png" /></p>
 <p>După acest moment, doar un administrator de inventar mai poate scoate din cursă o livrare validată. Livrările nevalidate se mută în continuare. Fără o zi aleasă, mutarea este permisă până la plecare.</p>
 </section>
+<section id="alegeti-rolurile">
+<span id="9-alegeți-rolurile"></span><h2>9. Alegeți rolurile<a class="headerlink" href="#alegeti-rolurile" title="Link to this heading">¶</a></h2>
+<p>Un utilizator de inventar fără rol vede cursele, validează livrările și apasă <strong>Încărcată</strong>. Pentru restul are nevoie de un rol.</p>
+<ul class="simple">
+<li><p>Deschideți <strong>Setări → Utilizatori &amp; Companii → Utilizatori</strong>, apoi utilizatorul.</p></li>
+<li><p>În <strong>Drepturi de acces</strong>, la <strong>Lanț aprovizionare</strong>, selectați rolurile din tabel.</p></li>
+</ul>
+<p><img alt="Drepturile unui utilizator, cu rolurile Planificare curse și Birou distribuție" src="../_images/base_23_roluri.png" /></p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Câmp și valoare</p></th>
+<th class="head"><p>Ce poate face</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Planificare curse</strong>: <strong>Planificator</strong></p></td>
+<td><p>deschide curse, mută livrări, alege camionul și șoferul, calculează ruta, aranjează cărucioarele în camion, pornește cursa și înregistrează rezultate</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Birou distribuție</strong>: <strong>Birou</strong></p></td>
+<td><p>înregistrează sau resetează rezultatul unei opriri, corectează soldurile de ambalaje</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Verificarea retururilor</strong>: <strong>Verificare depozit</strong></p></td>
+<td><p>numără ce s-a întors cu camionul și validează retururile</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>O persoană poate avea mai multe roluri. Administratorul de inventar le are pe toate.</p>
+<p>Dacă ați actualizat modulele de la o versiune mai veche, utilizatorii de inventar existenți au primit rolurile <strong>Planificator</strong> și <strong>Verificare depozit</strong>. Scoateți-le persoanelor care nu fac acești pași.</p>
+</section>
 <section id="cum-se-deschid-cursele-automat">
 <h2>Cum se deschid cursele automat<a class="headerlink" href="#cum-se-deschid-cursele-automat" title="Link to this heading">¶</a></h2>
 <p>Odoo verifică din oră în oră livrările din următoarea zi lucrătoare. Pentru fiecare zonă și depozit, deschide o cursă și adaugă livrările în ea.</p>
@@ -941,10 +972,13 @@
 <tr class="row-odd"><td><p>„Ultima oră pentru mutarea livrărilor validate trebuie să fie între 00:00 și 23:59.”</p></td>
 <td><p>Corectați <strong>Oră</strong>.</p></td>
 </tr>
-<tr class="row-even"><td><p>Zona nu primește cursă</p></td>
+<tr class="row-even"><td><p>Un utilizator nu vede <strong>Planificator</strong> în meniu</p></td>
+<td><p>Alegeți-i rolul <strong>Planificator</strong>, apoi cereți-i să reîncarce pagina.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Zona nu primește cursă</p></td>
 <td><p>Verificați <strong>Minim livrări</strong>. Sub acest număr, livrările rămân nealocate.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Livrările nu apar în planificator</p></td>
+<tr class="row-even"><td><p>Livrările nu apar în planificator</p></td>
 <td><p>Verificați <strong>Folosește curse</strong> pe tipul de operație.</p></td>
 </tr>
 </tbody>
@@ -1019,6 +1053,7 @@
 <li><a class="reference internal" href="#completati-vehiculele">6. Completați vehiculele</a></li>
 <li><a class="reference internal" href="#completati-setarile-rutei">7. Completați setările rutei</a></li>
 <li><a class="reference internal" href="#stabiliti-pana-cand-se-muta-o-livrare-validata">8. Stabiliți până când se mută o livrare validată</a></li>
+<li><a class="reference internal" href="#alegeti-rolurile">9. Alegeți rolurile</a></li>
 <li><a class="reference internal" href="#cum-se-deschid-cursele-automat">Cum se deschid cursele automat</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
 </ul>

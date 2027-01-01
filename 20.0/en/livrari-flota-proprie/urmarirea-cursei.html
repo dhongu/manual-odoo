@@ -825,7 +825,7 @@
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>The distribution has the status <strong>On the Way</strong> or <strong>Done</strong>.</p></li>
-<li><p>You have user rights in the <strong>Inventory</strong> app. To correct a status, you need the rights of an inventory administrator.</p></li>
+<li><p>You have the role <strong>Distribution Office</strong>. Without it, you can see the distribution, but you cannot correct a status.</p></li>
 </ul>
 </section>
 <section id="urmariti-opririle">
@@ -859,7 +859,7 @@
 </section>
 <section id="inregistrati-rezultatele-din-birou">
 <span id="4-înregistrați-rezultatele-din-birou"></span><h2>4. Record the results from the office<a class="headerlink" href="#inregistrati-rezultatele-din-birou" title="Link to this heading">¶</a></h2>
-<p>Use this step if the driver does not have the phone or a signal.</p>
+<p>Use this step if the driver does not have the phone or a signal. The buttons appear for the roles <strong>Distribution Office</strong> and <strong>Planner</strong>.</p>
 <ul class="simple">
 <li><p>In the tab <strong>Stops</strong>, click <strong>Unloaded</strong> on the row of the stop.</p></li>
 <li><p>Click <strong>Approve</strong> if the customer received the goods, or <strong>Refuse</strong> if the customer refused them.</p></li>
@@ -870,7 +870,7 @@
 </section>
 <section id="corectati-un-rezultat">
 <span id="5-corectați-un-rezultat"></span><h2>5. Correct a result<a class="headerlink" href="#corectati-un-rezultat" title="Link to this heading">¶</a></h2>
-<p>Only an inventory administrator can do this step.</p>
+<p>Only the role <strong>Distribution Office</strong> can do this step.</p>
 <ul class="simple">
 <li><p>Open the delivery and click <strong>Reset Status</strong>.</p></li>
 <li><p>Confirm.</p></li>
@@ -906,22 +906,25 @@
 <tr class="row-odd"><td><p>“…: no delivery can be set to … from its current status.”</p></td>
 <td><p>The result changed on another screen. Refresh the page.</p></td>
 </tr>
-<tr class="row-even"><td><p>“The refused goods are already back in the stock with …, so the status can not be reset.”</p></td>
+<tr class="row-even"><td><p>“Only the distribution office can reset the status of a delivery.”</p></td>
+<td><p>Ask for the role <strong>Distribution Office</strong>, or ask a colleague from the office.</p></td>
+</tr>
+<tr class="row-odd"><td><p>“The refused goods are already back in the stock with …, so the status can not be reset.”</p></td>
 <td><p>Correct with a new transfer.</p></td>
 </tr>
-<tr class="row-odd"><td><p>“The collected goods are already back in the stock with …, so the status can not be reset.”</p></td>
+<tr class="row-even"><td><p>“The collected goods are already back in the stock with …, so the status can not be reset.”</p></td>
 <td><p>Correct with a new transfer.</p></td>
 </tr>
-<tr class="row-even"><td><p>“The warehouse has checked the returns of …, so the status can not be reset.”</p></td>
+<tr class="row-odd"><td><p>“The warehouse has checked the returns of …, so the status can not be reset.”</p></td>
 <td><p>Correct with a new transfer.</p></td>
 </tr>
-<tr class="row-odd"><td><p>“… can not be moved: it already left with ….”</p></td>
+<tr class="row-even"><td><p>“… can not be moved: it already left with ….”</p></td>
 <td><p>The truck carried the delivery. For the refused goods, use the return.</p></td>
 </tr>
-<tr class="row-even"><td><p>The customer refused only one of several deliveries</p></td>
+<tr class="row-odd"><td><p>The customer refused only one of several deliveries</p></td>
 <td><p>The driver writes all its quantities at <strong>Refuse a part of the goods</strong>. The delivery becomes <strong>Refused</strong>, and the stop <strong>Partly Refused</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>The signed document does not appear</p></td>
+<tr class="row-even"><td><p>The signed document does not appear</p></td>
 <td><p>Read the messages of the delivery. Odoo saved the signature, and you can print the document from the delivery.</p></td>
 </tr>
 </tbody>

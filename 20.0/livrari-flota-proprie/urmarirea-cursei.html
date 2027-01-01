@@ -830,7 +830,7 @@
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Cursa este în starea <strong>Pe drum</strong> sau <strong>Finalizată</strong>.</p></li>
-<li><p>Aveți drept de utilizator în aplicația <strong>Inventar</strong>. Pentru corectarea unei stări aveți nevoie de drepturi de administrator de inventar.</p></li>
+<li><p>Aveți rolul <strong>Birou distribuție</strong>. Fără el, vedeți cursa, dar nu puteți corecta o stare.</p></li>
 </ul>
 </section>
 <section id="urmariti-opririle">
@@ -864,7 +864,7 @@
 </section>
 <section id="inregistrati-rezultatele-din-birou">
 <span id="4-înregistrați-rezultatele-din-birou"></span><h2>4. Înregistrați rezultatele din birou<a class="headerlink" href="#inregistrati-rezultatele-din-birou" title="Link to this heading">¶</a></h2>
-<p>Folosiți acest pas dacă șoferul nu are telefonul sau semnal.</p>
+<p>Folosiți acest pas dacă șoferul nu are telefonul sau semnal. Butoanele apar pentru rolurile <strong>Birou distribuție</strong> și <strong>Planificator</strong>.</p>
 <ul class="simple">
 <li><p>În pagina <strong>Opriri</strong>, apăsați <strong>Descărcată</strong> pe rândul opririi.</p></li>
 <li><p>Apăsați <strong>Aprobă</strong>, dacă clientul a primit marfa, sau <strong>Refuză</strong>, dacă a refuzat-o.</p></li>
@@ -875,7 +875,7 @@
 </section>
 <section id="corectati-un-rezultat">
 <span id="5-corectați-un-rezultat"></span><h2>5. Corectați un rezultat<a class="headerlink" href="#corectati-un-rezultat" title="Link to this heading">¶</a></h2>
-<p>Doar un administrator de inventar poate face acest pas.</p>
+<p>Doar rolul <strong>Birou distribuție</strong> poate face acest pas.</p>
 <ul class="simple">
 <li><p>Deschideți livrarea și apăsați <strong>Resetează starea</strong>.</p></li>
 <li><p>Confirmați.</p></li>
@@ -911,22 +911,25 @@
 <tr class="row-odd"><td><p>„…: nicio livrare nu poate trece în starea … din starea ei actuală.”</p></td>
 <td><p>Rezultatul s-a schimbat din alt ecran. Reîncărcați pagina.</p></td>
 </tr>
-<tr class="row-even"><td><p>„Marfa refuzată este deja înapoi în stoc cu …, deci starea nu se mai poate reseta.”</p></td>
+<tr class="row-even"><td><p>„Doar biroul de distribuție poate reseta starea unei livrări.”</p></td>
+<td><p>Cereți rolul <strong>Birou distribuție</strong> sau rugați un coleg din birou.</p></td>
+</tr>
+<tr class="row-odd"><td><p>„Marfa refuzată este deja înapoi în stoc cu …, deci starea nu se mai poate reseta.”</p></td>
 <td><p>Corectați printr-un transfer nou.</p></td>
 </tr>
-<tr class="row-odd"><td><p>„Marfa colectată este deja înapoi în stoc cu …, deci starea nu se mai poate reseta.”</p></td>
+<tr class="row-even"><td><p>„Marfa colectată este deja înapoi în stoc cu …, deci starea nu se mai poate reseta.”</p></td>
 <td><p>Corectați printr-un transfer nou.</p></td>
 </tr>
-<tr class="row-even"><td><p>„Depozitul a verificat retururile din …, deci starea nu se mai poate reseta.”</p></td>
+<tr class="row-odd"><td><p>„Depozitul a verificat retururile din …, deci starea nu se mai poate reseta.”</p></td>
 <td><p>Corectați printr-un transfer nou.</p></td>
 </tr>
-<tr class="row-odd"><td><p>„… nu poate fi mutată: a plecat deja cu ….”</p></td>
+<tr class="row-even"><td><p>„… nu poate fi mutată: a plecat deja cu ….”</p></td>
 <td><p>Livrarea a fost transportată. Pentru marfa refuzată folosiți returul.</p></td>
 </tr>
-<tr class="row-even"><td><p>Clientul a refuzat o singură livrare din mai multe</p></td>
+<tr class="row-odd"><td><p>Clientul a refuzat o singură livrare din mai multe</p></td>
 <td><p>Șoferul scrie toate cantitățile ei la <strong>Refuză o parte din marfă</strong>. Livrarea devine <strong>Refuzată</strong>, iar oprirea <strong>Refuzată parțial</strong>.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Documentul semnat nu apare</p></td>
+<tr class="row-even"><td><p>Documentul semnat nu apare</p></td>
 <td><p>Citiți discuția livrării. Semnătura este salvată, iar documentul se poate tipări de pe livrare.</p></td>
 </tr>
 </tbody>

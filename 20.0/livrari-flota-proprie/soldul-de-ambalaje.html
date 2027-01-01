@@ -831,7 +831,7 @@
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Evidența este pornită. Vedeți <a class="reference internal" href="ambalaje-returnabile.html"><span class="std std-doc">Ambalaje returnabile</span></a>.</p></li>
-<li><p>Aveți drept de utilizator în aplicația <strong>Inventar</strong>. Corecțiile cer drepturi de administrator de inventar.</p></li>
+<li><p>Aveți drept de utilizator în aplicația <strong>Inventar</strong>. Corecțiile cer rolul <strong>Birou distribuție</strong>.</p></li>
 </ul>
 </section>
 <section id="consultati-soldurile">
@@ -839,7 +839,7 @@
 <ul class="simple">
 <li><p>Deschideți <strong>Inventar → Operații → Planificare curse → Solduri de ambalaje</strong>.</p></li>
 </ul>
-<p><img alt="Soldurile de ambalaje, cu Poate returna, Expiră la sfârșitul lunii și Istoric încadrate" src="../_images/amb_02_solduri.png" /></p>
+<p><img alt="Soldurile de ambalaje, cu coloanele La client acum și Poate returna și butoanele Istoric și Transferuri" src="../_images/amb_02_solduri.png" /></p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
@@ -851,10 +851,13 @@
 <tr class="row-even"><td><p><strong>Poate returna</strong></p></td>
 <td><p>soldul de acum al clientului, pentru toate adresele lui</p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Expiră la sfârșitul lunii</strong></p></td>
+<tr class="row-odd"><td><p><strong>La client acum</strong></p></td>
+<td><p>cât nu s-a întors, inclusiv ambalajele expirate, pe care clientul le are, dar nu le mai poate returna</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Expiră la sfârșitul lunii</strong></p></td>
 <td><p>cât iese din sold dacă nu se întoarce nimic până atunci</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Livrat</strong>, <strong>Returnat</strong>, <strong>Expirat</strong>, <strong>Corectat</strong></p></td>
+<tr class="row-odd"><td><p><strong>Livrat</strong>, <strong>Returnat</strong>, <strong>Expirat</strong>, <strong>Corectat</strong></p></td>
 <td><p>din ce se compune soldul</p></td>
 </tr>
 </tbody>
@@ -869,6 +872,7 @@
 </ul>
 <p>La un retur mai mare decât soldul, <strong>Cantitate transferată</strong> arată câte ambalaje s-au întors, iar <strong>Cantitate</strong> arată câte s-au scăzut.</p>
 <p><img alt="Istoricul ambalajelor, cu livrări, retururi, o expirare și o corecție" src="../_images/amb_03_istoric.png" /></p>
+<p>Pentru documentele din spatele soldului, apăsați <strong>Transferuri</strong>. Lista arată livrările și retururile clientului cu acel ambalaj.</p>
 <p>Ajungeți la sold și din fișa clientului, cu butonul <strong>Ambalaje de returnat</strong>.</p>
 </section>
 <section id="intelegeti-expirarea">
@@ -951,6 +955,33 @@
 <p><img alt="Ambalajele returnabile care pleacă, pe zonă și client" src="../_images/base_20_ambalaje_pe_client.png" /></p>
 <p>Tabelul include și livrările nealocate. Înainte de validare arată cantitatea planificată, iar după validare cantitatea plecată.</p>
 </section>
+<section id="aratati-clientului-situatia-pe-aviz">
+<span id="8-arătați-clientului-situația-pe-aviz"></span><h2>8. Arătați clientului situația pe aviz<a class="headerlink" href="#aratati-clientului-situatia-pe-aviz" title="Link to this heading">¶</a></h2>
+<p>Avizul de livrare are două tabele sub produse. Clientul vede și semnează aceleași cifre pe care le aveți dumneavoastră.</p>
+<ul class="simple">
+<li><p>Deschideți livrarea validată și apăsați <strong>Tipărește</strong>.</p></li>
+</ul>
+<p><img alt="Avizul de livrare, cu ambalajele de returnat și cărucioarele de la adresă" src="../_images/amb_10_aviz.png" /></p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Tabel</p></th>
+<th class="head"><p>Ce arată</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Ambalaje de returnat</strong></p></td>
+<td><p>cât s-a livrat acum și cât mai poate returna clientul, pentru toate adresele lui</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Cărucioare la această adresă</strong></p></td>
+<td><p>numerele de serie, data livrării și cărucioarele preluate, în verificare</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>La închiderea opririi, Odoo salvează cifrele. Un aviz tipărit mai târziu arată ce a semnat clientul, nu soldul de acum. Pentru soldul de acum, folosiți pasul 1.</p>
+<p>Livrările care nu sunt într-o cursă arată cifrele din ziua tipăririi.</p>
+</section>
 <section id="cazuri-speciale">
 <h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
 <div class="table-wrapper colwidths-auto docutils container">
@@ -969,6 +1000,12 @@
 </tr>
 <tr class="row-even"><td><p>„Căruciorul … a fost mișcat după această dată, deci corecția nu are efect.”</p></td>
 <td><p>Alegeți o dată mai târzie decât ultima lui mișcare.</p></td>
+</tr>
+<tr class="row-odd"><td><p>Avizul tipărit din nou arată alt sold decât lista</p></td>
+<td><p>Este corect: avizul păstrează cifrele de la închiderea opririi.</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>La client acum</strong> este mai mare decât <strong>Poate returna</strong></p></td>
+<td><p>Diferența este formată din ambalaje expirate.</p></td>
 </tr>
 <tr class="row-odd"><td><p>Un ambalaj livrat nu apare în sold</p></td>
 <td><p>Verificați dacă era pe livrare și dacă produsul are bifa <strong>Ambalaj returnabil</strong>.</p></td>
@@ -1049,6 +1086,7 @@
 <li><a class="reference internal" href="#corectati-un-sold">5. Corectați un sold</a></li>
 <li><a class="reference internal" href="#corectati-locul-unui-carucior">6. Corectați locul unui cărucior</a></li>
 <li><a class="reference internal" href="#verificati-ambalajele-care-pleaca-intr-o-zi">7. Verificați ambalajele care pleacă într-o zi</a></li>
+<li><a class="reference internal" href="#aratati-clientului-situatia-pe-aviz">8. Arătați clientului situația pe aviz</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
 </ul>
 </li>
