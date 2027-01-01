@@ -1,0 +1,225 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Configurarea inițială a companiei"
+msgstr "Initial company configuration"
+
+msgid "Datele companiei, limba și localizarea fiscală se stabilesc înainte de primul document, deoarece apar pe facturi și intră în toate înregistrările contabile. Administratorul parcurge pașii o singură dată, împreună cu contabilul firmei."
+msgstr "Set the company data, the language and the fiscal localization before the first document, because they appear on invoices and are part of all accounting records. The administrator does these steps only once, together with the company accountant."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți rolul **Administrator** în Odoo."
+msgstr "You have the **Administrator** role in Odoo."
+
+msgid "Aveți la îndemână certificatul de înregistrare al firmei și logoul ei."
+msgstr "You have the company registration certificate and the company logo at hand."
+
+msgid "Aplicația **Contabilitate** și localizarea pentru România sunt instalate de echipa de implementare."
+msgstr "The implementation team has installed the **Accounting** app and the localization for Romania."
+
+msgid "Contabilul a stabilit dacă firma este plătitoare de TVA și dacă aplică TVA la încasare."
+msgstr "The accountant has established whether the company is a VAT payer and whether it applies VAT on payment."
+
+msgid "1. Completați datele companiei"
+msgstr "1\\. Fill in the company data"
+
+msgid "Odoo preia de aici antetul facturilor, al avizelor și al celorlalte documente tipărite."
+msgstr "Odoo takes from here the header of invoices, delivery notices and other printed documents."
+
+msgid "Deschideți **Setări → Utilizatori & Companii → Companii** și alegeți compania."
+msgstr "Open **Settings → Users & Companies → Companies** and select the company."
+
+msgid "Scrieți denumirea firmei ① și adresa completă ②, cu județul și codul poștal."
+msgstr "Enter the company name ① and the full address ②, with the county and the postal code."
+
+msgid "Completați codul fiscal la **TVA** ③. Dacă firma este plătitoare de TVA, scrieți codul cu prefixul **RO**."
+msgstr "Fill in the fiscal code in **VAT** ③. If the company is a VAT payer, enter the code with the **RO** prefix."
+
+msgid "La **ID Companie** ④, verificați că apare codul fiscal fără prefixul **RO**. Odoo îl completează de obicei singur din câmpul **TVA**."
+msgstr "In **Company ID** ④, check that the fiscal code appears without the **RO** prefix. Odoo usually fills it in automatically from the **VAT** field."
+
+msgid "Scrieți numărul de la registrul comerțului la **NRC**, pe fișa de contact a companiei, nu la **ID Companie**."
+msgstr "Enter the trade register number in **NRC**, on the contact form of the company, not in **Company ID**."
+
+msgid "Verificați că **Moneda** ⑤ este **RON** și că **Fus orar** ⑥ este **Europa/București**."
+msgstr "Check that **Currency** ⑤ is **RON** and that **Timezone** ⑥ is **Europe/Bucharest**."
+
+msgid "Apăsați pe imaginea din stânga denumirii pentru a încărca logoul, apoi salvați."
+msgstr "Click the image to the left of the name to upload the logo, then save."
+
+msgid "![Fișa companiei cu denumirea, adresa, codul fiscal, moneda și fusul orar](images/cfg_01_companie.png)"
+msgstr "![Company form with the name, address, fiscal code, currency and time zone](images/cfg_01_companie.png)"
+
+msgid "Fișa companiei cu denumirea, adresa, codul fiscal, moneda și fusul orar"
+msgstr "Company form with the name, address, fiscal code, currency and time zone"
+
+msgid "**Atenție:** moneda companiei nu se mai poate schimba după ce există înregistrări contabile. Verificați-o înainte de prima factură."
+msgstr "**Warning:** the company currency can no longer be changed after accounting records exist. Check it before the first invoice."
+
+msgid "2. Alegeți limba utilizatorilor"
+msgstr "2\\. Select the language of the users"
+
+msgid "Fiecare utilizator lucrează în limba aleasă pe fișa lui. Clienții primesc documentele în limba de pe fișa contactului."
+msgstr "Each user works in the language selected on their user form. Customers receive documents in the language on the contact form."
+
+msgid "Deschideți **Setări → Configurări generale** și găsiți secțiunea **Limbi**."
+msgstr "Open **Settings → General Settings** and find the **Languages** section."
+
+msgid "Dacă româna lipsește din listă, apăsați **Adaugă limbă**, alegeți **Romanian / română** și apăsați **Adaugă**."
+msgstr "If Romanian is not in the list, click **Add Languages**, select **Romanian / română** and click **Add**."
+
+msgid "Deschideți fișa utilizatorului, pagina **Preferințe**, și alegeți limba ① în care va lucra."
+msgstr "Open the user form, the **Preferences** tab, and select the language ① that the user will work in."
+
+msgid "![Pagina Preferințe a utilizatorului, cu limba aleasă](images/cfg_03_preferinte.png)"
+msgstr "![The Preferences tab of the user, with the selected language](images/cfg_03_preferinte.png)"
+
+msgid "Pagina Preferințe a utilizatorului, cu limba aleasă"
+msgstr "The Preferences tab of the user, with the selected language"
+
+msgid "3. Verificați localizarea fiscală"
+msgstr "3\\. Check the fiscal localization"
+
+msgid "Localizarea aduce planul de conturi românesc, taxele, pozițiile fiscale și rapoartele legale. Ea trebuie aleasă înainte de prima înregistrare contabilă."
+msgstr "The localization brings the Romanian chart of accounts, the taxes, the fiscal positions and the legal reports. You must select it before the first accounting record."
+
+msgid "Deschideți **Contabilitate → Configurare → Setări** și găsiți secțiunea **Localizare Fiscală**."
+msgstr "Open **Accounting → Configuration → Settings** and find the **Fiscal Localization** section."
+
+msgid "Verificați că la **Pachet** ① apare **România**. Dacă apare altă țară, opriți-vă și cereți ajutorul echipei de implementare."
+msgstr "Check that **Package** ① shows **Romania**. If another country appears, stop and ask the implementation team for help."
+
+msgid "![Secțiunea Localizare Fiscală cu pachetul România](images/cfg_04_localizare.png)"
+msgstr "![Fiscal Localization section with the Romania package](images/cfg_04_localizare.png)"
+
+msgid "Secțiunea Localizare Fiscală cu pachetul România"
+msgstr "Fiscal Localization section with the Romania package"
+
+msgid "**Atenție:** nu apăsați **Reîncarcă** după ce ați început lucrul. Butonul reia conturile și taxele din pachet și poate schimba configurarea făcută de contabil."
+msgstr "**Warning:** do not click **Reload** after you have started working. The button loads the accounts and taxes from the package again and can change the configuration made by the accountant."
+
+msgid "4. Stabiliți taxele implicite"
+msgstr "4\\. Set the default taxes"
+
+msgid "Taxele implicite se completează singure pe produsele noi, astfel încât operatorul să nu le aleagă de fiecare dată. Litera **G** marchează taxele pentru bunuri, iar litera **S** pe cele pentru servicii."
+msgstr "The default taxes are filled in automatically on new products, so that the operator does not have to select them every time. The letter **G** marks the taxes for goods, and the letter **S** marks the taxes for services."
+
+msgid "În aceleași setări, găsiți secțiunea **Taxe**."
+msgstr "In the same settings, find the **Taxes** section."
+
+#, python-format
+msgid "La **Taxă Vânzări** ① și **Taxă de achiziție** ②, alegeți cota folosită cel mai des la bunuri, de exemplu **21% G**."
+msgstr "In **Sales Tax** ① and **Purchase Tax** ②, select the rate used most often for goods, for example **21% G**."
+
+msgid "La **Taxe implicite pentru servicii**, alegeți cotele pentru servicii, de exemplu **21% S**."
+msgstr "In **Default Service Taxes**, select the rates for services, for example **21% S**."
+
+msgid "Apăsați **Salvează**, pentru ca produsele noi să primească aceste taxe."
+msgstr "Click **Save**, so that new products receive these taxes."
+
+msgid "![Secțiunea Taxe cu cotele implicite pentru bunuri și pentru servicii](images/cfg_05_taxe.png)"
+msgstr "![Taxes section with the default rates for goods and for services](images/cfg_05_taxe.png)"
+
+msgid "Secțiunea Taxe cu cotele implicite pentru bunuri și pentru servicii"
+msgstr "Taxes section with the default rates for goods and for services"
+
+#, python-format
+msgid "Cota redusă de 11% se alege pe produsele cărora li se aplică. Încadrarea fiecărui produs o stabilește contabilul."
+msgstr "Select the reduced rate of 11% on the products that it applies to. The accountant determines the classification of each product."
+
+msgid "5. Verificați pozițiile fiscale"
+msgstr "5\\. Check the fiscal positions"
+
+msgid "Poziția fiscală înlocuiește taxa obișnuită cu cea potrivită partenerului, de exemplu la o livrare către o firmă din Uniunea Europeană."
+msgstr "The fiscal position replaces the usual tax with the one that suits the partner, for example on a delivery to a company in the European Union."
+
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Poziții fiscale**."
+msgstr "Open **Accounting → Configuration → Accounting → Fiscal Positions**."
+
+msgid "Verificați împreună cu contabilul pozițiile pe care le folosiți și dezactivați-le pe cele de care firma nu are nevoie."
+msgstr "Check with the accountant the positions that you use and deactivate the ones that the company does not need."
+
+msgid "![Lista pozițiilor fiscale aduse de localizarea românească](images/cfg_06_pozitii.png)"
+msgstr "![List of the fiscal positions brought by the Romanian localization](images/cfg_06_pozitii.png)"
+
+msgid "Lista pozițiilor fiscale aduse de localizarea românească"
+msgstr "List of the fiscal positions brought by the Romanian localization"
+
+msgid "6. Faceți o factură de probă"
+msgstr "6\\. Create a test invoice"
+
+msgid "O factură de probă arată dintr-o privire dacă datele de mai sus sunt corecte."
+msgstr "A test invoice shows at a glance whether the data above is correct."
+
+msgid "Creați o factură de client în ciornă, cu un produs cu cota de 21%."
+msgstr "Create a draft customer invoice with a product at the 21% rate."
+
+msgid "Apăsați **Previzualizare** și verificați antetul, codul fiscal, moneda și cota de TVA."
+msgstr "Click **Preview** and check the header, the fiscal code, the currency and the VAT rate."
+
+msgid "Ștergeți ciorna după verificare, fără să o confirmați, ca să nu consumați un număr de factură."
+msgstr "Delete the draft after the check, without confirming it, so that you do not use up an invoice number."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apare mesajul „Nu puteți schimba moneda companiei deoarece există deja articole de jurnale”"
+msgstr "The message \"You cannot change the currency of the company since some journal items already exist\" appears"
+
+msgid "Moneda este blocată de înregistrările existente. Discutați cu echipa de implementare."
+msgstr "The existing records lock the currency. Talk to the implementation team."
+
+msgid "Firma aplică TVA la încasare"
+msgstr "The company applies VAT on payment"
+
+msgid "Contabilul bifează **Compania aplică TVA la încasare** în secțiunea **Taxe**, numai dacă firma este înscrisă în registrul ANAF."
+msgstr "The accountant selects **Company Applies VAT on Payment** in the **Taxes** section, only if the company is listed in the ANAF register."
+
+msgid "Firma devine plătitoare de TVA după ce a început lucrul"
+msgstr "The company becomes a VAT payer after it has started working"
+
+msgid "Contabilul schimbă codul fiscal și taxele implicite de la data înregistrării în scopuri de TVA. Documentele vechi rămân neschimbate."
+msgstr "The accountant changes the fiscal code and the default taxes as of the VAT registration date. Old documents remain unchanged."
+
+msgid "Firma are puncte de lucru"
+msgstr "The company has secondary business locations"
+
+msgid "Punctele de lucru fără contabilitate separată nu sunt companii noi. Vedeți [Lucrul cu mai multe companii](mai-multe-companii.md)."
+msgstr "Secondary business locations without separate accounting are not new companies. See [Working with multiple companies](mai-multe-companii.md)."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Utilizatori și drepturi de acces](utilizatori.md)"
+msgstr "[Users and access rights](utilizatori.md)"
+
+msgid "[Administrarea planului de conturi](../contabilitate/plan-de-conturi.md)"
+msgstr "[Managing the chart of accounts](../contabilitate/plan-de-conturi.md)"
+
+msgid "[Configurarea jurnalelor](../contabilitate/jurnale-contabile.md)"
+msgstr "[Configuring journals](../contabilitate/jurnale-contabile.md)"
+
+msgid "**Proces:** PB000"
+msgstr "**Process:** PB000"
+
