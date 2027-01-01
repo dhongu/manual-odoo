@@ -1,0 +1,236 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Produse fără furnizor"
+msgstr "Products without a vendor"
+
+msgid ""
+"Odoo creează cererea de ofertă pentru furnizorul de pe fișa produsului. "
+"Dacă produsul nu are furnizor, aprovizionarea se oprește, iar mesajul "
+"apare în locuri diferite, după modul în care cumpărați."
+msgstr ""
+"Odoo creates the request for quotation for the vendor on the product "
+"form. If the product has no vendor, the procurement stops, and the "
+"message appears in different places, depending on how you buy."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsul are bifa **Achiziții** și este urmărit în stoc."
+msgstr ""
+"The product has the **Purchase** checkbox selected and is tracked in "
+"stock."
+
+msgid ""
+"Aveți dreptul să modificați fișele de produs. Dacă nu, cereți completarea"
+" furnizorului de la responsabilul de achiziții."
+msgstr ""
+"You have the right to edit product forms. If you do not, ask the "
+"purchasing manager to add the vendor."
+
+msgid "1. Recunoașteți mesajul"
+msgstr "1\\. Recognize the message"
+
+msgid ""
+"**La confirmarea ofertei**, pentru produsele cu ruta **Reaprovizionare la"
+" comandă (MTO)**, Odoo afișează mesajul „Nu a fost găsită nicio regulă "
+"care să se reumple”. Oferta rămâne neconfirmată, iar mesajul numește "
+"produsul."
+msgstr ""
+"**When the quotation is confirmed**, for products with the **Replenish on"
+" Order (MTO)** route, Odoo displays the message “No rule has been found "
+"to replenish”. The quotation remains unconfirmed, and the message names "
+"the product."
+
+msgid ""
+"![Mesajul de la confirmarea ofertei, cu numele produsului fără "
+"furnizor](images/frz_01_mesaj.png)"
+msgstr ""
+"![The message at quotation confirmation, with the name of the product "
+"without a vendor](images/frz_01_mesaj.png)"
+
+msgid "Mesajul de la confirmarea ofertei, cu numele produsului fără furnizor"
+msgstr ""
+"The message at quotation confirmation, with the name of the product "
+"without a vendor"
+
+msgid ""
+"**În lista de reaprovizionare**, produsele cumpărate pentru stoc au un "
+"triunghi de avertizare pe linie. În acest caz, comanda de vânzare se "
+"confirmă fără mesaj, deci verificați lista în fiecare zi."
+msgstr ""
+"**In the replenishment list**, products bought for stock have a warning "
+"triangle on the line. In this case, the sales order is confirmed without "
+"a message, so check the list every day."
+
+msgid "Deschideți **Inventar → Operații → Aprovizionare → Reaprovizionare**."
+msgstr "Open **Inventory → Operations → Procurement → Replenishment**."
+
+msgid ""
+"![Lista de reaprovizionare, cu avertizare la produsul fără "
+"furnizor](images/frz_02_reaprov.png)"
+msgstr ""
+"![The replenishment list, with a warning on the product without a "
+"vendor](images/frz_02_reaprov.png)"
+
+msgid "Lista de reaprovizionare, cu avertizare la produsul fără furnizor"
+msgstr "The replenishment list, with a warning on the product without a vendor"
+
+msgid ""
+"Dacă apăsați **Comandă** pe o astfel de linie, Odoo afișează același "
+"mesaj și butonul **Modifică produsul**."
+msgstr ""
+"If you click **Order** on such a line, Odoo displays the same message and"
+" the **Edit Product** button."
+
+msgid ""
+"![Avertismentul din reaprovizionare, cu butonul Modifică "
+"produsul](images/frz_03_avertisment.png)"
+msgstr ""
+"![The warning from replenishment, with the Edit Product "
+"button](images/frz_03_avertisment.png)"
+
+msgid "Avertismentul din reaprovizionare, cu butonul Modifică produsul"
+msgstr "The warning from replenishment, with the Edit Product button"
+
+msgid "2. Completați furnizorul"
+msgstr "2\\. Add the vendor"
+
+msgid ""
+"Deschideți fișa produsului, pagina **Achiziții**, unde se află lista "
+"furnizorilor."
+msgstr ""
+"Open the product form, **Purchase** tab, which contains the list of "
+"vendors."
+
+msgid "Apăsați **Adaugă o linie** și selectați furnizorul."
+msgstr "Click **Add a line** and select the vendor."
+
+msgid "Completați **Preț unitar** și **Termen de livrare** ①, apoi salvați."
+msgstr "Fill in **Unit Price** and **Lead Time** ①, then save."
+
+msgid ""
+"![Fișa produsului, cu furnizorul, prețul și termenul de "
+"livrare](images/frz_04_furnizor.png)"
+msgstr ""
+"![The product form, with the vendor, price and lead "
+"time](images/frz_04_furnizor.png)"
+
+msgid "Fișa produsului, cu furnizorul, prețul și termenul de livrare"
+msgstr "The product form, with the vendor, price and lead time"
+
+msgid ""
+"Dacă adăugați mai mulți furnizori, Odoo îl propune de regulă pe primul "
+"din listă care se potrivește cu produsul, cantitatea și perioada."
+msgstr ""
+"If you add several vendors, Odoo usually proposes the first one in the "
+"list that matches the product, quantity and period."
+
+msgid "3. Reluați operația"
+msgstr "3\\. Repeat the operation"
+
+msgid ""
+"Pentru o ofertă, apăsați din nou **Confirmă**, iar cererea de ofertă "
+"apare la butonul inteligent **Achiziții** ①."
+msgstr ""
+"For a quotation, click **Confirm** again, and the request for quotation "
+"appears at the **Purchase** smart button ①."
+
+msgid ""
+"Pentru stoc, întoarceți-vă în lista de reaprovizionare și apăsați "
+"**Comandă**. Odoo afișează numărul cererii create."
+msgstr ""
+"For stock, go back to the replenishment list and click **Order**. Odoo "
+"displays the number of the request that was created."
+
+msgid ""
+"![Comanda confirmată după completarea furnizorului, cu butonul "
+"Achiziții](images/frz_05_confirmata.png)"
+msgstr ""
+"![The order confirmed after the vendor was added, with the Purchase "
+"button](images/frz_05_confirmata.png)"
+
+msgid "Comanda confirmată după completarea furnizorului, cu butonul Achiziții"
+msgstr "The order confirmed after the vendor was added, with the Purchase button"
+
+msgid ""
+"Verificați cererea înainte de a o trimite, mai ales prețul, deoarece ați "
+"introdus furnizorul recent."
+msgstr ""
+"Check the request before you send it, especially the price, because you "
+"entered the vendor recently."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Mesajul apare, deși produsul are furnizor."
+msgstr "The message appears, although the product has a vendor."
+
+msgid ""
+"Verificați bifa **Achiziții**, perioada de valabilitate a prețului și "
+"compania de pe linia furnizorului."
+msgstr ""
+"Check the **Purchase** checkbox, the validity period of the price and the"
+" company on the vendor line."
+
+msgid "Clientul așteaptă confirmarea, dar nu știți încă furnizorul."
+msgstr ""
+"The customer is waiting for the confirmation, but you do not know the "
+"vendor yet."
+
+msgid ""
+"Scoateți ruta MTO de pe linia ofertei și confirmați, apoi comandați "
+"manual produsul."
+msgstr ""
+"Remove the MTO route from the quotation line and confirm, then order the "
+"product manually."
+
+msgid "Aveți multe produse fără furnizor."
+msgstr "You have many products without a vendor."
+
+msgid ""
+"Importați furnizorii și prețurile dintr-un fișier. Vedeți [Import prețuri"
+" de furnizor](import-preturi-de-furnizor-pe-produse.md)."
+msgstr ""
+"Import the vendors and prices from a file. See [Import vendor prices for "
+"products](import-preturi-de-furnizor-pe-produse.md)."
+
+msgid "Produsul se fabrică, nu se cumpără."
+msgstr "The product is manufactured, not bought."
+
+msgid "Nu are nevoie de furnizor, ci de o fișă tehnologică."
+msgstr "It does not need a vendor. It needs a bill of materials."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Aprovizionare la comandă (MTO)](aprovizionare-la-comanda-mto.md)"
+msgstr "[Make to order (MTO)](aprovizionare-la-comanda-mto.md)"
+
+msgid ""
+"[Instrumente de reaprovizionare](../inventar/instrumente-de-"
+"reaprovizionare.md)"
+msgstr "[Replenishment tools](../inventar/instrumente-de-reaprovizionare.md)"
+
+msgid "**Proces:** AC013"
+msgstr "**Process:** AC013"
+

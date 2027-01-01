@@ -1,0 +1,136 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Codul produsului la client"
+msgstr "Customer product code"
+
+msgid "Mulți clienți au propriul cod și propria denumire pentru produsele dumneavoastră. Dacă le salvați în Odoo, ele apar automat pe oferte și pe facturi, astfel încât clientul recunoaște mai ușor produsele."
+msgstr "Many customers have their own code and their own name for your products. If you save them in Odoo, they appear automatically on quotations and invoices, so that the customer recognizes the products more easily."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Funcția pentru referințe de client este instalată în baza dumneavoastră."
+msgstr "The feature for customer references is installed in your database."
+
+msgid "Aveți de la client lista cu codurile și denumirile lui."
+msgstr "You have the list of codes and names from the customer."
+
+msgid "1. Adăugați codul pe produs"
+msgstr "1\\. Add the code on the product"
+
+msgid "Deschideți fișa produsului, pagina **Vânzări**."
+msgstr "Open the product form, **Sales** tab."
+
+msgid "În secțiunea **Referințe client**, apăsați **Adaugă o linie** și selectați clientul."
+msgstr "In the **Customer References** section, click **Add a line** and select the customer."
+
+msgid "Completați **Cod produs la client** ① și **Denumire produs la client** ②."
+msgstr "Fill in **Customer Product Code** ① and **Customer Product Name** ②."
+
+msgid "![Secțiunea Referințe client, cu codurile a doi clienți pentru același scaun](images/cod_01_produs.png)"
+msgstr "![The Customer References section, with the codes of two customers for the same chair](images/cod_01_produs.png)"
+
+msgid "Secțiunea Referințe client, cu codurile a doi clienți pentru același scaun"
+msgstr "The Customer References section, with the codes of two customers for the same chair"
+
+msgid "Același produs poate avea câte un cod pentru fiecare client. Dacă un cod este valabil numai o perioadă, completați **Dată început** și **Dată sfârșit**."
+msgstr "The same product can have one code for each customer. If a code is valid only for a period, fill in **Start Date** and **End Date**."
+
+msgid "2. Verificați toate codurile"
+msgstr "2\\. Check all codes"
+
+msgid "Deschideți **Vânzări → Produse → Referințe client**."
+msgstr "Open **Sales → Products → Customer References**."
+
+msgid "![Lista codurilor de client, pentru toate produsele](images/cod_03_lista.png)"
+msgstr "![The list of customer codes, for all products](images/cod_03_lista.png)"
+
+msgid "Lista codurilor de client, pentru toate produsele"
+msgstr "The list of customer codes, for all products"
+
+msgid "Lista este utilă când clientul vă trimite coduri noi pentru mai multe produse. Puteți adăuga direct de aici, cu **Nou(ă)**, sau puteți importa un fișier."
+msgstr "The list is useful when the customer sends you new codes for several products. You can add them directly from here, with **New**, or you can import a file."
+
+msgid "3. Creați oferta"
+msgstr "3\\. Create the quotation"
+
+msgid "Creați oferta pentru client și adăugați produsul, ca de obicei."
+msgstr "Create the quotation for the customer and add the product, as usual."
+
+msgid "Odoo pune codul și denumirea clientului în descrierea liniei. Denumirea dumneavoastră rămâne vizibilă în coloana **Produs**."
+msgstr "Odoo puts the customer's code and name in the line description. Your name remains visible in the **Product** column."
+
+msgid "![Oferta pentru depozitul clientului, cu codul și denumirea lui pe linie](images/cod_02_oferta.png)"
+msgstr "![The quotation for the customer's warehouse, with their code and name on the line](images/cod_02_oferta.png)"
+
+msgid "Oferta pentru depozitul clientului, cu codul și denumirea lui pe linie"
+msgstr "The quotation for the customer's warehouse, with their code and name on the line"
+
+msgid "În exemplu, oferta este făcută pentru un depozit al clientului, dar Odoo folosește codul salvat pe firma lui. Nu trebuie să introduceți codul pentru fiecare adresă."
+msgstr "In the example, the quotation is made for a warehouse of the customer, but Odoo uses the code saved on their company. You do not have to enter the code for each address."
+
+msgid "4. Verificați factura"
+msgstr "4\\. Check the invoice"
+
+msgid "Factura creată din comandă păstrează descrierea de pe linie, deci clientul vede aceleași coduri și la plată."
+msgstr "The invoice created from the order keeps the description from the line, so the customer sees the same codes at payment time too."
+
+msgid "![Factura clientului, cu codul și denumirea lui pe linie ①](images/cod_04_factura.png)"
+msgstr "![The customer invoice, with their code and name on the line ①](images/cod_04_factura.png)"
+
+msgid "Factura clientului, cu codul și denumirea lui pe linie ①"
+msgstr "The customer invoice, with their code and name on the line ①"
+
+msgid "Transferul de livrare folosește denumirea dumneavoastră, deoarece este documentul după care lucrează depozitul. Dacă clientul cere codul lui și pe aviz, vorbiți cu echipa de implementare."
+msgstr "The delivery transfer uses your name, because it is the document that the warehouse works with. If the customer also asks for their code on the delivery notice, talk to the implementation team."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Codul nu apare pe ofertă."
+msgstr "The code does not appear on the quotation."
+
+msgid "Verificați clientul și perioada de valabilitate a codului."
+msgstr "Check the customer and the validity period of the code."
+
+msgid "Ați adăugat codul după ce ați creat oferta."
+msgstr "You added the code after you created the quotation."
+
+msgid "Ștergeți linia și adăugați produsul din nou, pentru ca Odoo să refacă descrierea."
+msgstr "Delete the line and add the product again, so that Odoo rebuilds the description."
+
+msgid "Clientul schimbă codul."
+msgstr "The customer changes the code."
+
+msgid "Completați **Dată sfârșit** pe linia veche și adăugați una nouă."
+msgstr "Fill in the **End Date** on the old line and add a new one."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Formular de ofertă](formular-de-oferta.md)"
+msgstr "[Quotation template](formular-de-oferta.md)"
+
+msgid "**Proces:** VZ018"
+msgstr "**Process:** VZ018"
+

@@ -1,0 +1,208 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Bunuri primite în custodie"
+msgstr "Goods received in custody"
+
+msgid "Bunurile primite în custodie stau în depozitul dumneavoastră, dar aparțin altei firme. Odoo le ține separat de stocul propriu, pe numele proprietarului, și nu le include în valoarea stocului."
+msgstr "Goods received in custody are in your warehouse, but they belong to another company. Odoo keeps them separate from your own stock, in the name of the owner, and does not include them in the stock value."
+
+msgid "Articolul folosește un exemplu cu 50 mp de parchet, primiți de la un furnizor pe baza unui proces-verbal."
+msgstr "This article uses an example with 50 sq m of parquet flooring, received from a vendor on the basis of a handover report."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "În **Inventar → Configurare → Setări** este activată opțiunea **Consignație**."
+msgstr "In **Inventory → Configuration → Settings**, the **Consignment** option is enabled."
+
+msgid "Produsul este de tip **Bunuri** și are opțiunea **Urmărește stocul**."
+msgstr "The product is of the type **Goods** and has the **Track Inventory** option."
+
+msgid "Aveți documentul de predare-primire, cu lista bunurilor și cu valoarea lor."
+msgstr "You have the handover document, with the list of goods and their value."
+
+msgid "Nota contabilă automată apare numai dacă funcția de custodie este instalată în baza dumneavoastră."
+msgstr "The automatic journal entry appears only if the custody feature is installed in your database."
+
+msgid "Conturile se aleg în **Contabilitate → Configurare → Setări**, secțiunea **România - Custodie stocuri**. Dacă lăsați câmpurile goale, Odoo folosește contul 8033 și contrapartida 803999."
+msgstr "The accounts are selected in **Accounting → Configuration → Settings**, section **Romania - Stock Custody**. If you leave the fields empty, Odoo uses account 8033 and the counterpart 803999."
+
+msgid "![Secțiunea România - Custodie stocuri din setările aplicației Contabilitate](images/cst_01_setari.png)"
+msgstr "![The Romania - Stock Custody section in the settings of the Accounting app](images/cst_01_setari.png)"
+
+msgid "Secțiunea România - Custodie stocuri din setările aplicației Contabilitate"
+msgstr "The Romania - Stock Custody section in the settings of the Accounting app"
+
+msgid "1. Înregistrați recepția"
+msgstr "1\\. Record the receipt"
+
+msgid "Deschideți **Inventar → Operații → Transferuri → Recepții** și apăsați **Nou(ă)**."
+msgstr "Open **Inventory → Operations → Transfers → Receipts** and click **New**."
+
+msgid "În **Primit de la** ①, selectați firma care vă predă bunurile."
+msgstr "In **Receive From** ①, select the company that hands over the goods to you."
+
+msgid "În **Custodie** ②, selectați **Primite în custodie**."
+msgstr "In **Custody** ②, select **Received in custody**."
+
+msgid "În **Document sursă**, introduceți numărul și data procesului-verbal."
+msgstr "In **Source Document**, enter the number and date of the handover report."
+
+msgid "Adăugați produsele și cantitățile, apoi completați **Preț unitar custodie** ③ cu prețul din procesul-verbal."
+msgstr "Add the products and quantities, then fill in **Custody Unit Price** ③ with the price from the handover report."
+
+msgid "![Recepția cu opțiunea Primite în custodie și cu prețul din procesul-verbal](images/cst_02_receptie.png)"
+msgstr "![The receipt with the Received in custody option and with the price from the handover report](images/cst_02_receptie.png)"
+
+msgid "Recepția cu opțiunea Primite în custodie și cu prețul din procesul-verbal"
+msgstr "The receipt with the Received in custody option and with the price from the handover report"
+
+msgid "Completați prețul din document, deoarece costul produsului poate fi diferit. Dacă lăsați câmpul gol, Odoo folosește costul pentru nota contabilă."
+msgstr "Fill in the price from the document, because the cost of the product can be different. If you leave the field empty, Odoo uses the cost for the journal entry."
+
+msgid "2. Validați recepția"
+msgstr "2\\. Validate the receipt"
+
+msgid "Verificați cantitățile primite, apoi apăsați **Validează**."
+msgstr "Check the received quantities, then click **Validate**."
+
+msgid "Odoo completează câmpul **Alocare proprietar** ② cu partenerul de pe recepție, astfel încât bunurile rămân pe numele lui. În **Notă custodie în afara bilanțului** ① găsiți nota contabilă creată."
+msgstr "Odoo fills in the **Assign Owner** ② field with the partner from the receipt, so that the goods remain in the partner's name. In **Custody Off-Balance Entry** ① you find the journal entry that was created."
+
+msgid "![Recepția validată, cu nota de custodie și cu proprietarul bunurilor](images/cst_03_validat.png)"
+msgstr "![The validated receipt, with the custody entry and with the owner of the goods](images/cst_03_validat.png)"
+
+msgid "Recepția validată, cu nota de custodie și cu proprietarul bunurilor"
+msgstr "The validated receipt, with the custody entry and with the owner of the goods"
+
+msgid "Nota înregistrează valoarea bunurilor în contul 8033, în afara bilanțului. În exemplu, 50 mp la 78 de lei înseamnă 3.900 de lei."
+msgstr "The entry records the value of the goods in account 8033, off the balance sheet. In the example, 50 sq m at 78 lei means 3,900 lei."
+
+msgid "![Nota contabilă de custodie, cu 3.900 de lei în contul 8033](images/cst_04_nota.png)"
+msgstr "![The custody journal entry, with 3,900 lei in account 8033](images/cst_04_nota.png)"
+
+msgid "Nota contabilă de custodie, cu 3.900 de lei în contul 8033"
+msgstr "The custody journal entry, with 3,900 lei in account 8033"
+
+msgid "3. Urmăriți bunurile din custodie"
+msgstr "3\\. Track the goods in custody"
+
+msgid "Deschideți **Inventar → Raportare → Bunuri în custodie** pentru a vedea ce bunuri aveți și cui aparțin."
+msgstr "Open **Inventory → Reporting → Goods in Custody** to see what goods you have and who owns them."
+
+msgid "![Raportul Bunuri în custodie, cu proprietarul, produsul, locația și cantitatea](images/cst_05_raport.png)"
+msgstr "![The Goods in Custody report, with the owner, product, location and quantity](images/cst_05_raport.png)"
+
+msgid "Raportul Bunuri în custodie, cu proprietarul, produsul, locația și cantitatea"
+msgstr "The Goods in Custody report, with the owner, product, location and quantity"
+
+msgid "Comparați periodic raportul cu evidența proprietarului, mai ales înainte de inventariere. La inventar, bunurile din custodie se numără separat de cele proprii. Treceți-le într-o listă de inventariere separată și trimiteți lista proprietarului."
+msgstr "Compare the report with the owner's records from time to time, especially before a physical inventory. During the inventory, the goods in custody are counted separately from your own goods. Put them on a separate inventory list and send the list to the owner."
+
+msgid "4. Returnați bunurile proprietarului"
+msgstr "4\\. Return the goods to the owner"
+
+msgid "Returul se face din recepția inițială, deoarece Odoo scade valoarea la prețul cu care ați primit bunurile."
+msgstr "The return is made from the initial receipt, because Odoo decreases the value at the price at which you received the goods."
+
+msgid "Deschideți recepția și apăsați **Retur**."
+msgstr "Open the receipt and click **Return**."
+
+msgid "Introduceți cantitatea returnată ①, apoi apăsați **Retur** ② în fereastră."
+msgstr "Enter the returned quantity ①, then click **Return** ② in the window."
+
+msgid "![Fereastra de retur, cu 10 mp din cei 50 primiți](images/cst_06_retur.png)"
+msgstr "![The return window, with 10 sq m of the 50 received](images/cst_06_retur.png)"
+
+msgid "Fereastra de retur, cu 10 mp din cei 50 primiți"
+msgstr "The return window, with 10 sq m of the 50 received"
+
+msgid "Pe transferul nou, apăsați **Validează**."
+msgstr "On the new transfer, click **Validate**."
+
+msgid "Câmpul **Notă de stornare custodie** ① arată nota care scade contul 8033. În exemplu, 10 mp la 78 de lei înseamnă 780 de lei."
+msgstr "The **Custody Reversal Entry** ① field shows the entry that decreases account 8033. In the example, 10 sq m at 78 lei means 780 lei."
+
+msgid "![Returul validat, cu nota de stornare a custodiei](images/cst_07_stornat.png)"
+msgstr "![The validated return, with the custody reversal entry](images/cst_07_stornat.png)"
+
+msgid "Returul validat, cu nota de stornare a custodiei"
+msgstr "The validated return, with the custody reversal entry"
+
+msgid "5. Cumpărați bunuri din custodie"
+msgstr "5\\. Buy goods from custody"
+
+msgid "Uneori păstrați o parte din bunuri și le cumpărați de la proprietar. Bunurile trec atunci din custodie în stocul propriu, prin două operații:"
+msgstr "Sometimes you keep part of the goods and buy them from the owner. The goods then move from custody to your own stock, through two operations:"
+
+msgid "Returnați din custodie cantitatea pe care o cumpărați, ca la pasul 4, pentru ca ea să iasă din contul 8033."
+msgstr "Return from custody the quantity that you buy, as in step 4, so that it leaves account 8033."
+
+msgid "Creați o comandă de achiziție pentru aceeași cantitate, la prețul convenit, apoi validați recepția și înregistrați factura."
+msgstr "Create a purchase order for the same quantity, at the agreed price, then validate the receipt and record the bill."
+
+msgid "Cele două transferuri înregistrează schimbarea proprietarului, chiar dacă marfa rămâne pe raft. Faceți-le în aceeași zi, ca stocul să rămână corect. Achiziția este descrisă în [Achiziție integrală produse stocabile](../achizitii/achizitie-integrala-produse-stocabile.md)."
+msgstr "The two transfers record the change of owner, even if the goods stay on the shelf. Make them on the same day, so that the stock stays correct. The purchase is described in [Full purchase of storable products](../achizitii/achizitie-integrala-produse-stocabile.md)."
+
+msgid "**Atenție:** nu vindeți și nu consumați bunurile înainte de a le cumpăra, decât dacă înțelegerea cu proprietarul permite. Stabiliți cu contabilul documentele necesare."
+msgstr "**Warning:** do not sell or consume the goods before you buy them, unless the agreement with the owner allows it. Agree on the necessary documents with the accountant."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Câmpul **Custodie** nu apare pe recepție."
+msgstr "The **Custody** field does not appear on the receipt."
+
+msgid "Funcția nu este instalată. Puteți completa doar **Alocare proprietar**, iar valoarea se înregistrează separat de contabil."
+msgstr "The feature is not installed. You can fill in only **Assign Owner**, and the accountant records the value separately."
+
+msgid "Produsul nu apare în nota contabilă."
+msgstr "The product does not appear in the journal entry."
+
+msgid "Nu are nici preț de custodie, nici cost. Trimiteți contabilului procesul-verbal, ca să înregistreze nota la prețul din document."
+msgstr "It has neither a custody price nor a cost. Send the handover report to the accountant, so that they record the entry at the price from the document."
+
+msgid "Bunurile au plecat fără transfer de retur."
+msgstr "The goods left without a return transfer."
+
+msgid "Faceți retur din recepție pentru cantitatea plecată. Folosiți **Stornează nota de custodie** numai dacă au plecat toate bunurile, apoi corectați stocul."
+msgstr "Make a return from the receipt for the quantity that left. Use **Reverse Custody Entry** only if all the goods left, then correct the stock."
+
+msgid "Recepția în custodie a fost validată fără opțiunea **Primite în custodie**."
+msgstr "The receipt in custody was validated without the **Received in custody** option."
+
+msgid "Returnați recepția și înregistrați una nouă, cu opțiunea selectată."
+msgstr "Return the receipt and record a new one, with the option selected."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Bon de consum](bon-de-consum.md)"
+msgstr "[Consumption voucher](bon-de-consum.md)"
+
+msgid "[Inventariere](inventariere.md)"
+msgstr "[Physical inventory](inventariere.md)"
+
+msgid "**Procese:** AC009, ST009"
+msgstr "**Processes:** AC009, ST009"
+

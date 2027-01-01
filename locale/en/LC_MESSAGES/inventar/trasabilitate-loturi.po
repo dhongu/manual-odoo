@@ -1,0 +1,223 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 19.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Loturi, termene de expirare și trasabilitate"
+msgstr "Lots, expiration dates and traceability"
+
+msgid "Lotul grupează bunurile care au aceeași proveniență și același termen de expirare. Dacă urmăriți produsele pe loturi, Odoo arată de la cine a venit marfa și la ce clienți a ajuns."
+msgstr "A lot groups goods that have the same origin and the same expiration date. If you track products by lots, Odoo shows who the goods came from and which customers they reached."
+
+msgid "Articolul folosește un exemplu cu vopsea, primită în două loturi cu termene diferite."
+msgstr "This article uses an example with paint, received in two lots with different expiration dates."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "În **Inventar → Configurare → Setări**, secțiunea **Trasabilitate**, sunt activate opțiunile **Loturi și numere de serie** ① și **Data expirării** ②."
+msgstr "In **Inventory → Configuration → Settings**, section **Traceability**, the options **Lots & Serial Numbers** ① and **Expiration Dates** ② are enabled."
+
+msgid "Ați stabilit ce produse se urmăresc pe loturi. Schimbarea este mai grea după ce produsul are mișcări de stoc."
+msgstr "You have decided which products are tracked by lots. The change is more difficult after the product has stock moves."
+
+msgid "![Opțiunile de trasabilitate din setările aplicației Inventar](images/lot_01_setari.png)"
+msgstr "![The traceability options in the settings of the Inventory app](images/lot_01_setari.png)"
+
+msgid "Opțiunile de trasabilitate din setările aplicației Inventar"
+msgstr "The traceability options in the settings of the Inventory app"
+
+msgid "1. Activați urmărirea pe produs"
+msgstr "1\\. Enable tracking on the product"
+
+msgid "Deschideți fișa produsului, pagina **Informații generale**."
+msgstr "Open the product form, **General Information** tab."
+
+msgid "La **Urmărește stocul** ①, selectați **Prin loturi**."
+msgstr "At **Track Inventory** ①, select **By Lots**."
+
+msgid "![Produsul urmărit prin loturi](images/lot_02_produs.png)"
+msgstr "![The product tracked by lots](images/lot_02_produs.png)"
+
+msgid "Produsul urmărit prin loturi"
+msgstr "The product tracked by lots"
+
+msgid "Pentru bunurile care se urmăresc bucată cu bucată, cum sunt echipamentele, selectați urmărirea prin numere de serie unice."
+msgstr "For goods that are tracked item by item, such as equipment, select tracking by unique serial numbers."
+
+msgid "În pagina **Inventar**, bifați **Data expirării**."
+msgstr "On the **Inventory** tab, select the **Expiration Date** checkbox."
+
+msgid "Completați la **Date** numărul de zile pentru expirare, eliminare și alertă."
+msgstr "Under **Dates**, fill in the number of days for expiration, removal and alert."
+
+msgid "![Pagina Inventar a produsului, cu termenele de expirare, eliminare și alertă](images/lot_02b_termene.png)"
+msgstr "![The Inventory tab of the product, with the expiration, removal and alert periods](images/lot_02b_termene.png)"
+
+msgid "Pagina Inventar a produsului, cu termenele de expirare, eliminare și alertă"
+msgstr "The Inventory tab of the product, with the expiration, removal and alert periods"
+
+msgid "Data expirării se calculează de la primire. Celelalte date se calculează înapoi de la expirare: în exemplu, lotul se scoate de la vânzare cu 30 de zile înainte."
+msgstr "The expiration date is calculated from the receipt. The other dates are calculated backward from the expiration: in the example, the lot is withdrawn from sale 30 days before."
+
+msgid "2. Alegeți ordinea de ieșire din stoc"
+msgstr "2\\. Choose the order in which stock leaves"
+
+msgid "Pentru marfa cu termen, lotul care expiră primul trebuie să plece primul. Regula se stabilește pe categoria produsului, deci se aplică tuturor produselor din ea."
+msgstr "For goods with an expiration date, the lot that expires first must leave first. The rule is set on the product category, so it applies to all the products in it."
+
+msgid "Deschideți **Inventar → Configurare → Categorii** și selectați categoria."
+msgstr "Open **Inventory → Configuration → Categories** and select the category."
+
+msgid "La **Strategie îndepărtare forță** ①, selectați **Primul expirat, primul ieșit (FEFO)**."
+msgstr "At **Force Removal Strategy** ①, select **First Expiry First Out (FEFO)**."
+
+msgid "![Categoria de produse cu strategia Primul expirat, primul ieșit](images/lot_03_categorie.png)"
+msgstr "![The product category with the First Expiry First Out strategy](images/lot_03_categorie.png)"
+
+msgid "Categoria de produse cu strategia Primul expirat, primul ieșit"
+msgstr "The product category with the First Expiry First Out strategy"
+
+msgid "Odoo folosește **Data eliminării** pentru a alege lotul. Ordinea de ieșire nu schimbă metoda de calcul al costului, care are un câmp separat."
+msgstr "Odoo uses the **Removal Date** to choose the lot. The removal order does not change the costing method, which has a separate field."
+
+msgid "3. Înregistrați loturile la recepție"
+msgstr "3\\. Record the lots at receipt"
+
+msgid "Deschideți recepția și apăsați **Detalii** pe linia produsului."
+msgstr "Open the receipt and click **Details** on the product line."
+
+msgid "Adăugați câte o linie pentru fiecare lot, cu numărul, data expirării și cantitatea lui."
+msgstr "Add one line for each lot, with its number, expiration date and quantity."
+
+msgid "Salvați fereastra, apoi apăsați **Validează**."
+msgstr "Save the window, then click **Validate**."
+
+msgid "![Recepția a 40 de bucăți, împărțite în două loturi cu termene diferite](images/lot_04_receptie.png)"
+msgstr "![The receipt of 40 units, split into two lots with different expiration dates](images/lot_04_receptie.png)"
+
+msgid "Recepția a 40 de bucăți, împărțite în două loturi cu termene diferite"
+msgstr "The receipt of 40 units, split into two lots with different expiration dates"
+
+msgid "Copiați numărul lotului și data de pe ambalaj, deoarece după ele veți căuta marfa în cazul unei probleme."
+msgstr "Copy the lot number and the date from the packaging, because you will use them to search for the goods if there is a problem."
+
+msgid "4. Livrați din loturi"
+msgstr "4\\. Deliver from lots"
+
+msgid "La confirmarea comenzii, Odoo rezervă loturile după strategia categoriei. În exemplu, clientul cere 18 bucăți, iar Odoo propune întâi lotul care expiră mai devreme."
+msgstr "When the order is confirmed, Odoo reserves the lots according to the strategy of the category. In the example, the customer orders 18 units, and Odoo proposes first the lot that expires earlier."
+
+msgid "Deschideți livrarea și apăsați **Detalii** pe linia produsului."
+msgstr "Open the delivery and click **Details** on the product line."
+
+msgid "Comparați loturile ① și ② cu marfa pregătită."
+msgstr "Compare lots ① and ② with the prepared goods."
+
+msgid "Dacă ați luat marfă din alt lot, corectați lotul și cantitatea, apoi apăsați **Salvează**."
+msgstr "If you took goods from another lot, correct the lot and the quantity, then click **Save**."
+
+msgid "![Livrarea a 18 bucăți din două loturi, corectată la 10 și 8 bucăți](images/lot_05_livrare.png)"
+msgstr "![The delivery of 18 units from two lots, corrected to 10 and 8 units](images/lot_05_livrare.png)"
+
+msgid "Livrarea a 18 bucăți din două loturi, corectată la 10 și 8 bucăți"
+msgstr "The delivery of 18 units from two lots, corrected to 10 and 8 units"
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "**Atenție:** lotul din Odoo trebuie să fie cel livrat. Altfel, raportul de trasabilitate arată alt client decât cel care a primit marfa."
+msgstr "**Warning:** the lot in Odoo must be the lot that was delivered. Otherwise, the traceability report shows a different customer from the one that received the goods."
+
+msgid "5. Urmăriți traseul unui lot"
+msgstr "5\\. Trace the path of a lot"
+
+msgid "Dacă furnizorul anunță un lot cu probleme, aflați din fișa lotului unde se află marfa."
+msgstr "If the vendor reports a lot with problems, find out from the lot form where the goods are."
+
+msgid "Deschideți **Inventar → Produse → Loturi și numere de serie** și selectați lotul."
+msgstr "Open **Inventory → Products → Lots / Serial Numbers** and select the lot."
+
+msgid "![Fișa lotului, cu datele lui și cu butoanele spre vânzări, achiziții și transferuri](images/lot_06_fisa.png)"
+msgstr "![The lot form, with its data and with the buttons to sales, purchases and transfers](images/lot_06_fisa.png)"
+
+msgid "Fișa lotului, cu datele lui și cu butoanele spre vânzări, achiziții și transferuri"
+msgstr "The lot form, with its data and with the buttons to sales, purchases and transfers"
+
+msgid "Butoanele **Vânzări**, **Achiziții** și **Transferuri** deschid documentele în care apare lotul. Câmpul **Cantitate în stoc** arată ce a rămas în depozit."
+msgstr "The **Sales**, **Purchases** and **Transfers** buttons open the documents in which the lot appears. The **On Hand Quantity** field shows what is left in the warehouse."
+
+msgid "Apăsați **Trasabilitate** pentru raportul complet, cu data, sursa și destinația fiecărei mișcări."
+msgstr "Click **Traceability** for the full report, with the date, source and destination of each move."
+
+msgid "Apăsați **Tipăriți** dacă aveți nevoie de raport pe hârtie."
+msgstr "Click **Print** if you need the report on paper."
+
+msgid "![Raportul de trasabilitate, cu recepția de la furnizor și livrarea către client](images/lot_07_trasab.png)"
+msgstr "![The traceability report, with the receipt from the vendor and the delivery to the customer](images/lot_07_trasab.png)"
+
+msgid "Raportul de trasabilitate, cu recepția de la furnizor și livrarea către client"
+msgstr "The traceability report, with the receipt from the vendor and the delivery to the customer"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Transferul nu se validează, deoarece lipsește numărul de lot."
+msgstr "The transfer cannot be validated because the lot number is missing."
+
+msgid "Apăsați **Detalii** pe linie și completați lotul pentru toată cantitatea."
+msgstr "Click **Details** on the line and fill in the lot for the whole quantity."
+
+msgid "Ați activat loturile pe un produs care are deja stoc."
+msgstr "You enabled lots on a product that already has stock."
+
+msgid "Stocul vechi nu are lot. Atribuiți un lot printr-o ajustare de inventar."
+msgstr "The old stock has no lot. Assign a lot through an inventory adjustment."
+
+msgid "Lotul a trecut de data eliminării."
+msgstr "The lot is past the removal date."
+
+msgid "Separați fizic marfa și înregistrați scoaterea ei din stoc. Odoo nu o scoate singur."
+msgstr "Separate the goods physically and record their removal from stock. Odoo does not remove them by itself."
+
+msgid "Doriți lotul pe avizul tipărit."
+msgstr "You want the lot on the printed delivery notice."
+
+msgid "În secțiunea **Trasabilitate** din setări, activați **Afișați loturile și numerele de serie pe borderourile de livrare**."
+msgstr "In the **Traceability** section of the settings, enable **Display Lots & Serial Numbers on Delivery Slips**."
+
+msgid "Data de expirare a fost introdusă greșit."
+msgstr "The expiration date was entered incorrectly."
+
+msgid "Corectați data în fișa lotului. Verificați și data eliminării."
+msgstr "Correct the date on the lot form. Check the removal date too."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Inventariere fizică](inventariere-fizica.md)"
+msgstr "[Physical inventory](inventariere-fizica.md)"
+
+msgid "[Comandă de vânzare – livrare integrală](../vanzari/comanda-de-vanzare-livrare-integrala.md)"
+msgstr "[Sales order - full delivery](../vanzari/comanda-de-vanzare-livrare-integrala.md)"
+
+msgid "**Procese:** ST008, ST010"
+msgstr "**Processes:** ST008, ST010"
+

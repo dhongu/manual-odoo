@@ -52,7 +52,11 @@ procese/vanzari
 | AC006 | [Adăugare cost adițional](procese/ac006.md) | [Adăugare cost adițional](achizitii/adaugare-cost-aditional.md) |
 | AC007 | [Reaprovizionare la comandă (MTO)](procese/vz020.md) | [Aprovizionare la comandă (MTO)](achizitii/aprovizionare-la-comanda-mto.md) |
 | AC008 | [Recepție produse cu terminalul mobil (scanare)](procese/ac008.md) | [Recepție produse cu terminal mobil (scanare)](achizitii/receptie-produse-cu-terminal-mobil-scanare.md) |
+| AC009 | Achiziție în custodie (decontare după sortare) | [Bunuri primite în custodie](inventar/custodie.md) |
 | AC010 | [Cerere de ofertă comparativă (oferte alternative)](procese/ac010.md) | [Cerere de ofertă comparativă (oferte alternative)](achizitii/cerere-de-oferta-comparativa-oferte-alternative.md) |
+| AC011 | Consolidare comandă de achiziție pe mai multe linii, cu declanșare amânată | [Comenzi către furnizori din deviz](achizitii/comenzi-din-deviz.md) |
+| AC012 | Rutare furnizor pe sub-componentă (excepție la furnizorul implicit) | [Comenzi către furnizori din deviz](achizitii/comenzi-din-deviz.md) |
+| AC013 | Avertisment lipsă furnizor implicit la generarea automată a comenzii de achiziție | [Produse fără furnizor](achizitii/produse-fara-furnizor.md) |
 | AC014 | Generare cod UIT pe recepție | [Declararea transporturilor în RO e-Transport](contabilitate/e-transport.md) |
 | AC015 | Import prețuri de furnizor pe produse | [Import prețuri de furnizor pe produse](achizitii/import-preturi-de-furnizor-pe-produse.md) |
 | AC016 | Comenzi de achiziție în EUR, facturate în lei | [Comandă în EUR, factură în lei](achizitii/comanda-in-eur-factura-in-lei.md) |
@@ -327,10 +331,15 @@ procese/vanzari
 | ST005 | [Inventariere fizică](procese/st005.md) | [Inventariere fizică](inventar/inventariere-fizica.md) |
 | ST006 | Inventariere locație de stoc | [Inventariere pe document](inventar/inventariere-fizica-pe-document.md) |
 | ST007 | [Fișa de Magazie și Balanța Analitică a Stocurilor](procese/st007.md) | [Fișa de magazie și balanța analitică a stocurilor](inventar/fisa-de-magazie-si-balanta-analitica-a-stocurilor.md) |
+| ST008 | Raport LOT — Istoric complet lot | [Loturi, termene de expirare și trasabilitate](inventar/trasabilitate-loturi.md) |
+| ST009 | Gestiune stoc în custodie (proprietar furnizor) | [Bunuri primite în custodie](inventar/custodie.md) |
+| ST010 | Configurare tracking loturi (FEFO + override manual) | [Loturi, termene de expirare și trasabilitate](inventar/trasabilitate-loturi.md) |
 | ST011 | Configurare produs cost adițional | [Configurare produs preț adițional](inventar/configurare-produs-pret-aditional.md) |
 | ST012 | [Bon de consum](procese/st012.md) | [Bon de consum](inventar/bon-de-consum.md) |
 | ST013 | [Obiecte de Inventar (303/603/8035)](procese/st013.md) | [Obiecte de Inventar (303/603/8035)](inventar/obiecte-de-inventar-303-603-8035.md)<br>[Obiecte de inventar: scoatere din gestiune și reconciliere](inventar/obiecte-de-inventar-scoatere-si-reconciliere.md) |
 | ST014 | [Configurare produs de tip set](procese/pd015.md) | [Configurare produs de tip set](inventar/configurare-produs-de-tip-set.md) |
+| ST015 | Bonul de consum pe proiect | [Consum de materiale pe proiect](inventar/consum-pe-proiect.md) |
+| ST016 | Returul din consum pe proiect | [Consum de materiale pe proiect](inventar/consum-pe-proiect.md) |
 
 ## Vânzare din magazin
 
@@ -354,8 +363,13 @@ procese/vanzari
 | VZ007 | [Vânzare cu factură de avans](procese/vz007.md) | [Comandă de vânzare cu factură de avans](vanzari/comanda-de-vanzare-cu-factura-de-avans.md) |
 | VZ008 | [Generare AWB curieri](procese/vz008.md) | [Generare AWB curieri](vanzari/generare-awb-curieri.md)<br>[Generare AWB curieri: configurare](vanzari/generare-awb-curieri-configurare.md) |
 | VZ009 | Formular de ofertă | [Formular de ofertă](vanzari/formular-de-oferta.md)<br>[Formular de ofertă - tipărire și trimitere](vanzari/formular-de-oferta-tiparire.md) |
+| VZ017 | Livrare directă (dropshipping) | [Livrare directă de la furnizor la client](vanzari/livrare-directa.md) |
+| VZ018 | Descriere articol per client pe documente | [Codul produsului la client](vanzari/cod-produs-client.md) |
 | VZ020 | [Vânzare de produse făcute la comandă (MTO)](procese/vz020.md) | [Vânzare de produse făcute la comandă (MTO)](vanzari/vanzare-de-produse-facute-la-comanda-mto.md) |
-| VZ021 | [Comandă de vânzare - livrare parțială fără restanță](procese/vz002.md) | [Comandă de vânzare - livrare cu restanță](vanzari/comanda-de-vanzare-livrare-cu-restanta.md) |
+| VZ021 | [Comandă de vânzare - livrare parțială fără restanță](procese/vz002.md) | [Livrare parțială fără comandă restantă](vanzari/livrare-fara-restanta.md) |
+| VZ022 | Facturare pe etape (milestones) per proiect | [Facturare pe etape de proiect](vanzari/facturare-pe-etape.md) |
+| VZ023 | Confirmare comercială („accept client”) fără impact imediat pe stoc | [Faze ale comenzilor de vânzare](vanzari/faze-comenzi.md) |
+| VZ024 | Retragere produse din comandă (drept de retragere) | [Retragerea clientului din contract](vanzari/retragere.md) |
 
 ## Website
 
