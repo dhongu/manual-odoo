@@ -80,7 +80,7 @@ PDF-ul are recapitulația D300 ca tabel separat și locurile **Întocmit** și *
 | Factură primită cu întârziere. | Apăsați **Documente → Documente datate înaintea perioadei**. Pentru rândul din decont, vedeți [Decontul de TVA (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md). |
 | TVA la încasare. | Factura apare în jurnalul lunii ei și în lunile următoare, cât mai are TVA neexigibil. Verificați coloana **TVA neexigibilă (TVA la încasare)** și comparați-o cu soldul contului 4428, separat la vânzări și la cumpărări. |
 | Vreți coloane fixe pe regimuri. | Deschideți **Jurnal TVA Vânzări pe regimuri (RO)** sau varianta de cumpărări. Coloana **Alte operațiuni** trebuie să fie goală. |
-| Firma deduce TVA pe bază de pro-rata. | Jurnalul nu face acest calcul. Țineți-l separat, împreună cu contabilul. |
+| Firma deduce TVA pe bază de pro-rata. | Dacă pro-rata este configurată în Odoo, jurnalul de cumpărări arată TVA dedusă după aplicarea procentului, iar restul în coloana **TVA nededusă**. Nota de regularizare anuală nu apare în jurnal. Vedeți [TVA deductibil integral, parțial sau nedeductibil](deductibilitate-tva.md). Fără această configurare, țineți calculul separat. |
 | O factură lipsește din jurnal. | Liniile ei nu au nicio taxă. Dacă perioada nu este declarată și factura nu a fost transmisă în e-Factura, puneți taxa corectă. Altfel, stabiliți corecția cu contabilul. Operațiunile scutite sau neimpozabile au nevoie de taxa 0% potrivită. |
 | Coloanele pe taxe dispar. | Dezactivați butonul **Comparație**. |
 | Vreți TVA colectată din taxarea inversă și în jurnalul de vânzări. | Cereți administratorului bifa **Jurnale TVA - TVA colectată prin taxare inversă în jurnalul de vânzări**. |

@@ -1,0 +1,205 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Situațiile financiare: notele explicative, raportul administratorilor și declarația de inactivitate"
+msgstr "Financial statements: explanatory notes, administrators' report and inactivity declaration"
+
+msgid "Dosarul anual nu se oprește la [bilanț și contul de profit și pierdere](situatii-financiare.md). El cuprinde și notele explicative, și raportul administratorilor. Microentitățile nu întocmesc setul complet de note, ci numai informațiile cerute lor de reglementările contabile. O firmă care nu a avut nicio activitate de la înființare depune în schimb declarația de inactivitate."
+msgstr "The annual file does not stop at the [balance sheet and profit and loss account](situatii-financiare.md). It also includes the explanatory notes and the administrators' report. Micro-entities do not prepare the full set of notes, only the information that the accounting regulations require from them. A company that has had no activity since it was founded submits the inactivity declaration instead."
+
+msgid "Odoo completează cifrele care reies din contabilitate, iar textele și aprecierile rămân ale dumneavoastră. Niciunul dintre aceste documente nu creează note contabile. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "Odoo fills in the figures that come from the accounting records, and the texts and judgements remain yours. None of these documents creates journal entries. The screens appear only if the functions are installed in your database."
+
+msgid "Exemplul continuă cu Compania Demo SRL, anul 2026."
+msgstr "The example continues with Compania Demo SRL, year 2026."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Anul este verificat, iar [datele de depunere](situatii-financiare.md) sunt completate."
+msgstr "The year is checked, and the [submission data](situatii-financiare.md) are filled in."
+
+msgid "Pentru note aveți drepturi de contabil șef."
+msgstr "For the notes, you need chief accountant access rights."
+
+msgid "1. Calculați notele explicative"
+msgstr "1\\. Compute the explanatory notes"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Note Explicative** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Accounting → Financial Notes** and click **New**."
+
+msgid "Completați **De la** ① și **Până la** ②, apoi apăsați **Calculează automat** ③."
+msgstr "Fill in **From** ① and **To** ②, then click **Compute Automatically** ③."
+
+msgid "În **Nota 1 — Active imobilizate**, verificați costul, amortizarea și valoarea rămasă ④."
+msgstr "In **Note 1 — Fixed Assets**, check the cost, the depreciation and the remaining value ④."
+
+msgid "![Notele explicative, cu perioada, butonul de calcul și autoutilitara în Nota 1](images/sf2_1.png)"
+msgstr "![The explanatory notes, with the period, the compute button and the van in Note 1](images/sf2_1.png)"
+
+msgid "Notele explicative, cu perioada, butonul de calcul și autoutilitara în Nota 1"
+msgstr "The explanatory notes, with the period, the compute button and the van in Note 1"
+
+msgid "Categoriile din tabel și explicația de deasupra lui apar în limba engleză. Rândul autoutilitarei este **Tangible Assets** (imobilizări corporale)."
+msgstr "The categories in the table and the explanation above it are in English, even when the interface is in Romanian. The row of the van is **Tangible Assets**."
+
+msgid "Numerotarea de la 1 la 10 este cea din Odoo. Reglementările contabile cer conținutul notelor, nu aceste numere."
+msgstr "The numbering from 1 to 10 is the one in Odoo. The accounting regulations require the content of the notes, not these numbers."
+
+msgid "Odoo calculează Nota 1, Nota 2 (provizioane), Nota 4 și Nota 5. Completați manual Notele 3, 7 și 8. Nota 6 are un text de pornire, iar Notele 9 și 10 sunt libere. Adaptați textul la politicile firmei."
+msgstr "Odoo computes Note 1, Note 2 (provisions), Note 4 and Note 5. Fill in Notes 3, 7 and 8 manually. Note 6 has a starting text, and Notes 9 and 10 are free. Adapt the text to the company's policies."
+
+msgid "**Atenție la Nota 4:** dacă veniturile și cheltuielile anului sunt deja închise prin contul 121, Nota 4 apare cu zero peste tot, pe ecran și în PDF. Câmpurile nu pot fi editate. Calculați notele înainte de orice notă de închidere a anului. Dacă închideți lunar, nu folosiți Nota 4 din Odoo și preluați cifrele din **Cod 20**."
+msgstr "**Warning about Note 4:** if the income and expenses of the year are already closed through account 121, Note 4 shows zero everywhere, on screen and in the PDF. The fields cannot be edited. Compute the notes before any year-end closing entry. If you close monthly, do not use Note 4 from Odoo and take the figures from **Code 20**."
+
+msgid "2. Verificați creanțele și datoriile și tipăriți"
+msgstr "2\\. Check receivables and payables and print"
+
+msgid "În **Nota 5 — Creanțe și datorii** ①, verificați coloana **Total** ② și împărțirea pe termene."
+msgstr "In **Note 5 — Receivables and Payables** ①, check the **Total** column ② and the split by due date."
+
+msgid "Apăsați **Tipărește PDF** ③ și citiți documentul. După verificare, apăsați **Confirmă** ④."
+msgstr "Click **Print PDF** ③ and read the document. After you check it, click **Confirm** ④."
+
+msgid "![Nota 5, cu totalurile pe categorii și butoanele de tipărire și confirmare](images/sf2_2.png)"
+msgstr "![Note 5, with the totals by category and the print and confirm buttons](images/sf2_2.png)"
+
+msgid "Nota 5, cu totalurile pe categorii și butoanele de tipărire și confirmare"
+msgstr "Note 5, with the totals by category and the print and confirm buttons"
+
+msgid "Datoriile apar cu minus (-31.000 lei și -15.387 lei), iar categoriile sunt în engleză. Minusul este doar de afișare: în dosar, prezentați datoriile cu plus. Termenele sunt calculate față de data **Până la**, iar sumele restante intră la „Sub 1 an”."
+msgstr "The payables appear with a minus sign (-31,000 lei and -15,387 lei), and the categories are in English, even when the interface is in Romanian. The minus sign is only for display: in the annual file, present the payables as positive amounts. The due dates are calculated from the **To** date, and the overdue amounts are included in \"Under 1 year\"."
+
+msgid "3. Calculați indicatorii raportului administratorilor"
+msgstr "3\\. Compute the indicators of the administrators' report"
+
+msgid "Deschideți **Contabilitate → Raportare → Rapoarte de extras → Raportul administratorilor** și creați raportul pe 2026."
+msgstr "Open **Accounting → Reporting → Statement Reports → Administrators' Report** and create the report for 2026."
+
+msgid "Apăsați **Calculează indicatorii** ①."
+msgstr "Click **Compute Indicators** ①."
+
+msgid "Verificați **Exercițiul curent** ② față de filele bilanțului. Coloana **Rânduri pe raport** ③ vă spune unde să căutați."
+msgstr "Check **Current Year** ② against the balance sheet tabs. The **Report Rows** column ③ tells you where to look."
+
+msgid "![Indicatorii raportului, cu valorile anului și rândurile de unde provin](images/sf2_3.png)"
+msgstr "![The report indicators, with the values of the year and the rows they come from](images/sf2_3.png)"
+
+msgid "Indicatorii raportului, cu valorile anului și rândurile de unde provin"
+msgstr "The report indicators, with the values of the year and the rows they come from"
+
+msgid "Indicatorii moștenesc rândurile din bilanț. De aceea, totalul activelor arată 266.400 lei, în loc de 268.500 lei, din cauza TVA de recuperat explicate în [articolul despre bilanț](situatii-financiare.md)."
+msgstr "The indicators take over the balance sheet rows. Therefore, total assets show 266,400 lei instead of 268,500 lei, because of the VAT to be recovered explained in the [balance sheet article](situatii-financiare.md)."
+
+msgid "4. Scrieți textele și confirmați"
+msgstr "4\\. Write the texts and confirm"
+
+msgid "Completați paginile **Dezvoltare și riscuri** (① și ②), **Indicatori de performanță** și **Alte informații**. Când un subiect nu se aplică, scrieți expres, de exemplu „Entitatea nu are sucursale”."
+msgstr "Fill in the **Development and Risks** tab (① and ②), **Performance Indicators** and **Other Information**. When a subject does not apply, state it explicitly, for example \"The entity has no branches\"."
+
+msgid "Apăsați **Confirmă**. Odoo refuză dacă lipsește o secțiune obligatorie."
+msgstr "Click **Confirm**. Odoo refuses if a mandatory section is missing."
+
+msgid "Apăsați **Tipărește PDF** ③ pentru exemplarul de semnat. Starea confirmată este ④."
+msgstr "Click **Print PDF** ③ for the copy to sign. The confirmed state is ④."
+
+msgid "![Raportul confirmat, cu textele despre dezvoltare și riscuri](images/sf2_4.png)"
+msgstr "![The confirmed report, with the texts about development and risks](images/sf2_4.png)"
+
+msgid "Raportul confirmat, cu textele despre dezvoltare și riscuri"
+msgstr "The confirmed report, with the texts about development and risks"
+
+msgid "Prima secțiune primește automat cifrele principale. Adăugați analiza dumneavoastră, fiindcă cifrele singure nu sunt suficiente."
+msgstr "The first section receives the main figures automatically. Add your own analysis, because the figures alone are not enough."
+
+msgid "Unele baze au și butonul **Draft cu Plutus**, care propune un text prin inteligență artificială pentru secțiunile goale. Textul este doar o propunere: administratorul verifică fiecare afirmație și cifră, corectează, apasă **Texte revizuite** și abia apoi confirmă."
+msgstr "Some databases also have the **Draft with Plutus** button, which proposes a text with artificial intelligence for the empty sections. The text is only a proposal: the administrator checks each statement and figure, corrects it, clicks **Texts Reviewed** and only then confirms."
+
+msgid "5. Declarația de inactivitate"
+msgstr "5\\. The inactivity declaration"
+
+msgid "Folosiți declarația numai dacă firma nu a avut activitate de la înființare până la sfârșitul anului. Un an fără vânzări, după ani cu activitate, nu este suficient. Administratorul o depune pe propria răspundere, în 60 de zile de la încheierea exercițiului, adică până la 1 martie 2027 pentru anul 2026."
+msgstr "Use the declaration only if the company has had no activity from its foundation until the end of the year. A year without sales, after years with activity, is not enough. The administrator submits it on their own responsibility, within 60 days from the end of the financial year, that is by 1 March 2027 for 2026."
+
+msgid "Deschideți **Contabilitate → Raportare → Rapoarte de extras → Declarație de inactivitate** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Reporting → Statement Reports → Inactivity Declaration** and click **New**."
+
+msgid "Completați **Sfârșitul exercițiului financiar** ① și verificați **Capital social** ② cu actul constitutiv."
+msgstr "Fill in **Financial Year End** ① and check **Share Capital** ② against the articles of incorporation."
+
+msgid "Citiți avertismentul ③. Apăsați **Linii de activitate** ④ ca să vedeți înregistrările care arată activitate."
+msgstr "Read the warning ③. Click **Activity Entries** ④ to see the records that show activity."
+
+msgid "Dacă firma este într-adevăr inactivă, apăsați **Export XML ANAF (S1046)** ⑤, apoi **Confirmă** și **Tipărește PDF**."
+msgstr "If the company is really inactive, click **Export XML ANAF (S1046)** ⑤, then **Confirm** and **Print PDF**."
+
+msgid "![Declarația de inactivitate, cu avertismentul că există activitate](images/sf2_5.png)"
+msgstr "![The inactivity declaration, with the warning that there is activity](images/sf2_5.png)"
+
+msgid "Declarația de inactivitate, cu avertismentul că există activitate"
+msgstr "The inactivity declaration, with the warning that there is activity"
+
+msgid "Compania din exemplu are facturi și salarii, deci **nu** are voie să depună declarația. Avertismentul nu blochează exportul și nici confirmarea, iar PDF-ul conține declarația pe propria răspundere. Decizia aparține administratorului."
+msgstr "The company in the example has invoices and salaries, so it is **not** allowed to submit the declaration. The warning does not block the export or the confirmation, and the PDF contains the statement on own responsibility. The decision belongs to the administrator."
+
+msgid "Validați fișierul cu DUKIntegrator și cu validatorul S1046, descărcat de pe site-ul ANAF."
+msgstr "Validate the file with DUKIntegrator and with the S1046 validator, downloaded from the ANAF website."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What you do"
+
+msgid "Nota 4 este cu zero."
+msgstr "Note 4 shows zero."
+
+msgid "Vedeți atenționarea de la pasul 1."
+msgstr "See the warning at step 1."
+
+msgid "Ați modificat o notă contabilă după calcul."
+msgstr "You changed a journal entry after the computation."
+
+msgid "Apăsați din nou **Calculează automat**, respectiv **Calculează indicatorii**."
+msgstr "Click **Compute Automatically** or **Compute Indicators** again."
+
+msgid "Raportul refuză confirmarea."
+msgstr "The report refuses confirmation."
+
+msgid "Completați secțiunile enumerate în mesaj."
+msgstr "Fill in the sections listed in the message."
+
+msgid "Aveți un singur an de activitate."
+msgstr "You have a single year of activity."
+
+msgid "Exercițiul precedent apare cu zero."
+msgstr "The previous year appears as zero."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Situațiile financiare anuale](situatii-financiare.md)"
+msgstr "[The annual financial statements](situatii-financiare.md)"
+
+msgid "[Registrul-inventar anual](registru-inventar.md)"
+msgstr "[The annual inventory register](registru-inventar.md)"
+
+msgid "[Mijloace fixe](mijloace-fixe.md)"
+msgstr "[Fixed assets](mijloace-fixe.md)"
+

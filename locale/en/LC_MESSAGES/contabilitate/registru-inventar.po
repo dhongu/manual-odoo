@@ -1,0 +1,199 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Registrul-inventar anual"
+msgstr "The annual inventory register"
+
+msgid "Registrul-inventar (formularul 14-1-2) este registrul contabil în care adunați, la sfârșitul exercițiului, elementele de activ, datorii și capitaluri, cu valoarea din contabilitate și cu valoarea stabilită la inventariere. El nu înlocuiește listele de inventariere. Listele arată ce a numărat comisia, iar registrul recapitulează rezultatul pe categorii. Registrul se întocmește și la începutul, și la încetarea activității."
+msgstr "The inventory register (form 14-1-2) is the accounting register in which you collect, at the end of the financial year, the asset, liability and equity items, with their value from the accounting records and the value set at stocktaking. It does not replace the stocktaking lists. The lists show what the committee counted, and the register summarises the result by category. The register is also prepared when the activity starts and when it ends."
+
+msgid "Odoo construiește recapitulația din soldurile contabile confirmate la data raportului. Comisia completează apoi valorile de inventar și cauzele diferențelor. Registrul nu creează nicio notă contabilă. Ecranele apar numai dacă funcția este instalată în baza dumneavoastră."
+msgstr "Odoo builds the summary from the posted accounting balances at the report date. The committee then fills in the inventory values and the reasons for the differences. The register does not create any journal entry. The screens appear only if the function is installed in your database."
+
+msgid "În exemplu, Compania Demo SRL închide anul 2026 cu o autoutilitară, marfă, clienți, bani în bancă, capital de 200.000 lei și un profit net de 22.113 lei."
+msgstr "In the example, Compania Demo SRL closes the year 2026 with a van, goods, customers, money in the bank, a capital of 200,000 lei and a net profit of 22,113 lei."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Toate documentele anului sunt confirmate. Ciornele nu intră în calcul."
+msgstr "All the documents of the year are confirmed. Drafts are not included in the calculation."
+
+msgid "Ați înregistrat amortizarea, ajustările și diferențele constatate la inventariere. În exemplu, ajustarea de 1.000 lei pentru marfa deteriorată este deja înregistrată."
+msgstr "You recorded the depreciation, the adjustments and the differences found at stocktaking. In the example, the adjustment of 1,000 lei for the damaged goods is already recorded."
+
+msgid "Ați [închis veniturile și cheltuielile prin contul 121](inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md). Altfel, rezultatul anului lipsește din capitaluri."
+msgstr "You [closed the income and expense accounts through account 121](inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md). Otherwise, the result of the year is missing from equity."
+
+msgid "Pentru crearea și confirmarea registrului aveți drepturi de contabil șef."
+msgstr "To create and confirm the register, you need chief accountant access rights."
+
+msgid "1. Creați registrul"
+msgstr "1\\. Create the register"
+
+msgid "Deschideți **Contabilitate → Raportare → Registrul Inventar** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Reporting → Inventory Register** and click **New**."
+
+msgid "Verificați **An fiscal** ① și **Data raportului** ②. În ianuarie, Odoo propune anul nou, deci treceți 2026 și 31 decembrie 2026."
+msgstr "Check **Fiscal Year** ① and **Report Date** ②. In January, Odoo proposes the new year, so enter 2026 and 31 December 2026."
+
+msgid "Completați semnatarii din grupul **Semnături** și salvați."
+msgstr "Fill in the signatories in the **Signatures** group and save."
+
+msgid "Apăsați **Generează linii** ③."
+msgstr "Click **Generate Lines** ③."
+
+msgid "![Registrul nou, cu anul, data raportului și butonul Generează linii](images/rin_1.png)"
+msgstr "![The new register, with the year, the report date and the Generate Lines button](images/rin_1.png)"
+
+msgid "Registrul nou, cu anul, data raportului și butonul Generează linii"
+msgstr "The new register, with the year, the report date and the Generate Lines button"
+
+msgid "Pentru o companie și un an există un singur registru în Odoo. Dacă vă trebuie încă unul în același an, de exemplu la încetarea activității, întocmiți-l separat."
+msgstr "For one company and one year there is only one register in Odoo. If you need another one in the same year, for example when the activity ends, prepare it separately."
+
+msgid "2. Verificați valorile și completați diferențele"
+msgstr "2\\. Check the values and fill in the differences"
+
+msgid "Registrul are 12 categorii, de la imobilizări la alte pasive. Imobilizările apar la valoarea rămasă, după scăderea amortizării, iar stocurile după scăderea ajustărilor. Comparați **Valoare contabilă** ① cu balanța de verificare."
+msgstr "The register has 12 categories, from fixed assets to other liabilities. Fixed assets appear at net book value, after depreciation, and inventories after write-downs. Compare **Book Value** ① with the trial balance."
+
+msgid "Dacă comisia a stabilit altă valoare, modificați **Valoare de inventar** ② și scrieți explicația în **Cauze diferențe** ③. Odoo calculează diferența în plus sau în minus."
+msgstr "If the committee set another value, change **Inventory Value** ② and write the explanation in **Reasons for Differences** ③. Odoo calculates the difference, plus or minus."
+
+msgid "Dacă diferența este deja în contabilitate, cele două valori coincid și nu o mai treceți. Dacă nu este, înregistrați nota contabilă, apoi generați din nou liniile. Când valoarea de inventar a unui bun este mai mare decât cea contabilă, păstrați valoarea contabilă."
+msgstr "If the difference is already in the accounting records, the two values match and you do not enter it again. If it is not, record the journal entry, then generate the lines again. When the inventory value of an item is higher than its book value, keep the book value."
+
+msgid "![Liniile registrului, cu valoarea contabilă, valoarea de inventar și cauzele diferențelor](images/rin_2.png)"
+msgstr "![The register lines, with the book value, the inventory value and the reasons for differences](images/rin_2.png)"
+
+msgid "Liniile registrului, cu valoarea contabilă, valoarea de inventar și cauzele diferențelor"
+msgstr "The register lines, with the book value, the inventory value and the reasons for differences"
+
+msgid "În exemplu, activele însumează 268.500 lei (imobilizări 50.000, stocuri 29.000, creanțe 33.600, bani 155.900). Capitalurile de 222.113 lei și datoriile de 46.387 lei dau tot 268.500 lei. Rândul de total din Odoo (537.000 lei) adună activele cu pasivele, deci nu îl folosiți ca total al bilanțului."
+msgstr "In the example, the assets total 268,500 lei (fixed assets 50,000, inventories 29,000, receivables 33,600, money 155,900). Equity of 222,113 lei and liabilities of 46,387 lei also give 268,500 lei. The total row in Odoo (537,000 lei) adds the assets to the liabilities and equity, so do not use it as the balance sheet total."
+
+msgid "**Atenție:** dacă aveți pierdere, profit repartizat (129), împrumuturi (16x) sau ajustări pentru creanțe (49x), comparați liniile cu balanța și corectați-le manual. Odoo nu tratează corect aceste conturi în registru."
+msgstr "**Warning:** if you have a loss, distributed profit (129), loans (16x) or adjustments for receivables (49x), compare the lines with the trial balance and correct them manually. Odoo does not handle these accounts correctly in the register."
+
+msgid "Valorile din coloana **Recapitulație** apar în limba engleză, pe ecran, în PDF și în fișierul Excel. În pagina **Linii registru**, coloana **Categorie** are denumirile în română. În paginile de detaliere, și categoriile sunt în engleză."
+msgstr "The values in the **Summary** column are in English on screen, in the PDF and in the Excel file, even when the interface is in Romanian. On the **Register Lines** tab, the **Category** column shows the names in the interface language. On the detail tabs, the categories are also in English, even when the interface is in Romanian."
+
+msgid "3. Detaliați mijloacele fixe"
+msgstr "3\\. Detail the fixed assets"
+
+msgid "Apăsați **Detaliază mijloace fixe** ①."
+msgstr "Click **Detail Fixed Assets** ①."
+
+msgid "În pagina **Mijloace fixe (detaliere)**, verificați pentru fiecare bun valoarea de intrare, amortizarea cumulată la data raportului și valoarea rămasă ②."
+msgstr "On the **Fixed Assets (Detail)** tab, check for each item the original value, the accumulated depreciation at the report date and the remaining value ②."
+
+msgid "![Detalierea autoutilitarei, cu valoarea de intrare, amortizarea și valoarea contabilă](images/rin_3.png)"
+msgstr "![The detail of the van, with the original value, the depreciation and the book value](images/rin_3.png)"
+
+msgid "Detalierea autoutilitarei, cu valoarea de intrare, amortizarea și valoarea contabilă"
+msgstr "The detail of the van, with the original value, the depreciation and the book value"
+
+msgid "Lista vine din [mijloacele fixe](mijloace-fixe.md). O diferență față de soldul conturilor arată de obicei un bun care lipsește din evidența activelor."
+msgstr "The list comes from the [fixed assets](mijloace-fixe.md). A difference from the account balances usually shows an item that is missing from the asset records."
+
+msgid "4. Generați anexele analitice"
+msgstr "4\\. Generate the analytical annexes"
+
+msgid "Apăsați **Generează anexe analitice** ①. Creanțele și datoriile sunt detaliate și pe **Partener** ②, ceea ce ajută la [confirmarea soldurilor](confirmarea-soldurilor-cu-partenerii-extras-de-cont.md)."
+msgstr "Click **Generate Analytical Annexes** ①. Receivables and payables are also detailed by **Partner** ②, which helps with the [balance confirmation](confirmarea-soldurilor-cu-partenerii-extras-de-cont.md)."
+
+msgid "![Anexele analitice, pe cont și pe partener](images/rin_4.png)"
+msgstr "![The analytical annexes, by account and by partner](images/rin_4.png)"
+
+msgid "Anexele analitice, pe cont și pe partener"
+msgstr "The analytical annexes, by account and by partner"
+
+msgid "**Atenție:** anexele arată soldurile brute. Conturile de amortizare și de ajustări (de exemplu 2813 și 397) nu apar, deci autoutilitara figurează cu 60.000 lei, iar marfa cu 30.000 lei. Totalul anexelor nu coincide cu registrul."
+msgstr "**Warning:** the annexes show the gross balances. The depreciation and adjustment accounts (for example 2813 and 397) do not appear, so the van shows 60,000 lei and the goods 30,000 lei. The total of the annexes does not match the register."
+
+msgid "5. Confirmați și tipăriți"
+msgstr "5\\. Confirm and print"
+
+msgid "Apăsați **Confirmă**. Starea devine **Confirmat** ① și registrul nu mai poate fi modificat."
+msgstr "Click **Confirm**. The state becomes **Confirmed** ① and the register can no longer be changed."
+
+msgid "Apăsați **Tipărește PDF** ② pentru formularul de semnat sau **Export XLSX** ③ pentru Excel. Fișierul Excel are și o foaie cu mijloacele fixe."
+msgstr "Click **Print PDF** ② for the form to sign, or **Export XLSX** ③ for Excel. The Excel file also has a sheet with the fixed assets."
+
+msgid "Pentru o corectură, un contabil șef apasă **Resetează la ciornă** ④."
+msgstr "For a correction, a chief accountant clicks **Reset to Draft** ④."
+
+msgid "![Registrul confirmat, cu butoanele de tipărire, export și resetare](images/rin_5.png)"
+msgstr "![The confirmed register, with the print, export and reset buttons](images/rin_5.png)"
+
+msgid "Registrul confirmat, cu butoanele de tipărire, export și resetare"
+msgstr "The confirmed register, with the print, export and reset buttons"
+
+msgid "Păstrați registrul semnat împreună cu listele de inventariere și cu procesul-verbal al comisiei, timp de 5 ani de la 1 iulie a anului următor."
+msgstr "Keep the signed register together with the stocktaking lists and the committee's report, for 5 years from 1 July of the following year."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What you do"
+
+msgid "Ați mai confirmat documente după generare."
+msgstr "You confirmed more documents after the generation."
+
+msgid "**Recalculează valori** actualizează doar valoarea contabilă. Valoarea de inventar rămâne cea veche, deci apar diferențe false. Verificați fiecare linie sau apăsați **Generează linii**."
+msgstr "**Recompute Values** updates only the book value. The inventory value stays the old one, so false differences appear. Check each line or click **Generate Lines**."
+
+msgid "Apăsați din nou **Generează linii**."
+msgstr "You click **Generate Lines** again."
+
+msgid "Liniile automate se refac, iar valorile de inventar și cauzele completate pe ele se pierd. Liniile adăugate manual rămân."
+msgstr "The automatic lines are rebuilt, and the inventory values and reasons entered on them are lost. The lines added manually remain."
+
+msgid "Aveți obiecte de inventar în folosință."
+msgstr "You have small inventory items in use."
+
+msgid "Dacă funcția este instalată, folosiți **Anexa în afara bilanțului (8035)**. Anexa nu intră în totaluri."
+msgstr "If the function is installed, use **Off-Balance Annex (8035)**. The annex is not included in the totals."
+
+msgid "Aveți liste de inventariere în Odoo."
+msgstr "You have stocktaking lists in Odoo."
+
+msgid "Butonul **Preia din liste inventariere** completează valoarea de inventar a stocurilor din listele validate."
+msgstr "The **Fetch from Inventory Lists** button fills in the inventory value of the inventories from the validated lists."
+
+msgid "Odoo spune că anul există deja."
+msgstr "Odoo says that the year already exists."
+
+msgid "Deschideți registrul existent."
+msgstr "Open the existing register."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Situațiile financiare anuale](situatii-financiare.md)"
+msgstr "[The annual financial statements](situatii-financiare.md)"
+
+msgid "[Închiderea de lună: lista de verificare](inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)"
+msgstr "[Month-end closing: the checklist](inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)"
+
+msgid "[Rapoarte și solduri](rapoarte-si-solduri.md)"
+msgstr "[Reports and balances](rapoarte-si-solduri.md)"
+

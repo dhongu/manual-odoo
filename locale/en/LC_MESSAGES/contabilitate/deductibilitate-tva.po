@@ -1,0 +1,313 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "TVA deductibil integral, parțial sau nedeductibil"
+msgstr "Fully, partially or non-deductible VAT"
+
+msgid "Nu tot TVA-ul de pe o factură de furnizor se poate deduce. O cheltuială folosită pentru activitatea taxabilă se deduce integral. Cheltuielile cu unele vehicule se deduc 50%, iar altele nu dau drept de deducere. O firmă cu activitate mixtă, taxabilă și scutită fără drept de deducere, deduce achizițiile comune în proporția dată de **pro-rata**."
+msgstr "Not all the VAT on a vendor bill can be deducted. An expense used for the taxable activity is deducted in full. Expenses with some vehicles are deducted 50%, and others give no right of deduction. A company with a mixed activity, taxable and exempt without the right of deduction, deducts the shared purchases in the proportion given by the **pro rata**."
+
+msgid "Odoo aplică procentul pe factura de furnizor și împarte TVA-ul între contul 4426 și un cont de cheltuială. Baza facturii rămâne întreagă pe contul ei. În decont, rd. 30 arată TVA integral, iar rd. 31 numai partea dedusă. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "Odoo applies the percentage on the vendor bill and splits the VAT between account 4426 and an expense account. The bill base stays in full on its account. In the VAT return, row 30 shows the full VAT, and row 31 only the deducted part. The screens appear only if the features are installed in your database."
+
+msgid "Alegeți tratamentul corect"
+msgstr "Choose the correct treatment"
+
+msgid "Achiziția"
+msgstr "Purchase"
+
+msgid "Ce folosiți"
+msgstr "What to use"
+
+msgid "În exemplu, la TVA 21%"
+msgstr "In the example, at 21% VAT"
+
+msgid "Numai pentru activitatea taxabilă"
+msgstr "Only for the taxable activity"
+
+msgid "Taxa obișnuită de achiziție"
+msgstr "The standard purchase tax"
+
+msgid "Marfă 1.000: TVA 210 în 4426"
+msgstr "Goods 1,000: VAT 210 in 4426"
+
+msgid "Vehicul cu deducere limitată"
+msgstr "Vehicle with limited deduction"
+
+msgid "Taxa **21% ND 50%**"
+msgstr "The **21% ND 50%** tax"
+
+msgid "Motorină 500: 52,50 în 4426, 52,50 în 6352"
+msgstr "Diesel 500: 52.50 in 4426, 52.50 in 6352"
+
+msgid "Fără drept de deducere"
+msgstr "No right of deduction"
+
+msgid "Taxa **21% ND 100%**"
+msgstr "The **21% ND 100%** tax"
+
+msgid "Serviciu 300: 63 în 6352"
+msgstr "Service 300: 63 in 6352"
+
+msgid "Comună, la activitate mixtă"
+msgstr "Shared, with mixed activity"
+
+msgid "Taxă cu regim de pro-rata"
+msgstr "A tax with the pro rata regime"
+
+msgid "Curățenie 500, pro-rata 80%: 84 în 4426, 21 în 635"
+msgstr "Cleaning 500, pro rata 80%: 84 in 4426, 21 in 635"
+
+#, python-format
+msgid "Limita de 50% se aplică vehiculelor de cel mult 3.500 kg și cel mult 9 scaune, inclusiv scaunul șoferului. Nu se aplică vehiculelor folosite exclusiv în scop economic, dovedit cu foaia de parcurs, și nici celor exceptate de lege: curierat, pază, taxi, agenți de vânzări, închiriere, școli de șoferi sau vehicule cumpărate ca marfă."
+msgstr "The 50% limit applies to vehicles of at most 3,500 kg and at most 9 seats, including the driver's seat. It does not apply to vehicles used exclusively for business purposes, proven with the trip log, nor to those excepted by law: courier, security, taxi, sales agents, rental, driving schools or vehicles bought as goods for resale."
+
+msgid "La stocuri și mijloace fixe, TVA-ul nededus intră în costul bunului, nu pe 6352. Corectați contul pe factură."
+msgstr "For stock and fixed assets, the non-deducted VAT goes into the cost of the item, not to 6352. Correct the account on the bill."
+
+msgid "![Nota unei facturi cu taxa 21% ND 50%: 52,50 lei în 442600 și 52,50 lei în 635200](images/ded_07_taxa50.png)"
+msgstr "![The entry of a bill with the 21% ND 50% tax: 52.50 lei in 442600 and 52.50 lei in 635200](images/ded_07_taxa50.png)"
+
+msgid "Nota unei facturi cu taxa 21% ND 50%: 52,50 lei în 442600 și 52,50 lei în 635200"
+msgstr "The entry of a bill with the 21% ND 50% tax: 52.50 lei in 442600 and 52.50 lei in 635200"
+
+msgid "![Nota unei facturi cu taxa 21% ND 100%: tot TVA-ul, 63 lei, în 635200](images/ded_08_nededuc.png)"
+msgstr "![The entry of a bill with the 21% ND 100% tax: all the VAT, 63 lei, in 635200](images/ded_08_nededuc.png)"
+
+msgid "Nota unei facturi cu taxa 21% ND 100%: tot TVA-ul, 63 lei, în 635200"
+msgstr "The entry of a bill with the 21% ND 100% tax: all the VAT, 63 lei, in 635200"
+
+#, python-format
+msgid "Contul 6352 vine din planul de conturi din Odoo, nu din reglementările contabile. La vehicule, limita de 50% de la impozitul pe profit se aplică și TVA-ului nededus, deci nu tratați tot soldul 6352 ca nedeductibil."
+msgstr "Account 6352 comes from the Odoo chart of accounts, not from the accounting regulations. For vehicles, the 50% limit for profit tax also applies to the non-deducted VAT, so do not treat the whole 6352 balance as non-deductible."
+
+msgid "Pentru taxele 50% și 100% nedeductibile nu aveți altceva de configurat. Restul articolului descrie pro-rata."
+msgstr "For the 50% and 100% non-deductible taxes, you have nothing else to configure. The rest of the article describes the pro rata."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Stabiliți cu contabilul ce taxe de achiziție intră în pro-rata și procentul provizoriu al anului."
+msgstr "Decide with your accountant which purchase taxes are included in the pro rata and the provisional percentage for the year."
+
+msgid "Pe jurnalul de achiziții (**Contabilitate → Configurare → Contabilitate → Jurnale**), completați **Cont acțiuni private** cu contul 635 pentru TVA-ul nededus prin pro-rata. În exemplu, contul este 635100. Din 2024, contul 6351 este destinat impozitului suplimentar pentru anumite sectoare; dacă îl folosiți așa, creați alt analitic al contului 635 pentru pro-rata. Fără un cont completat, TVA-ul nededus rămâne pe contul cheltuielii."
+msgstr "On the purchase journal (**Accounting → Configuration → Accounting → Journals**), fill in **Private Share Account** with account 635 for the VAT not deducted through the pro rata. In the example, the account is 635100. Since 2024, account 6351 is intended for the additional tax on certain sectors; if you use it that way, create another analytic account of 635 for the pro rata. Without an account filled in, the non-deducted VAT stays on the expense account."
+
+msgid "Aveți drepturi de administrator pe contabilitate, pentru meniul de configurare."
+msgstr "You have accounting administrator rights, for the configuration menu."
+
+msgid "Numele **Cont acțiuni private** este o traducere nepotrivită. Aici el ține TVA-ul nededus."
+msgstr "The name **Private Share Account** does not describe this use well. Here it holds the non-deducted VAT."
+
+msgid "1. Setați regimul taxei"
+msgstr "1\\. Set the tax regime"
+
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Taxe** și alegeți taxa de achiziție pentru cheltuieli comune."
+msgstr "Open **Accounting → Configuration → Accounting → Taxes** and select the purchase tax for shared expenses."
+
+msgid "Treceți la **Opțiuni Avansate**."
+msgstr "Go to **Advanced Options**."
+
+msgid "La **Deductibilitate TVA România** ① alegeți **TVA deductibil parțial / pro-rata**."
+msgstr "In **Romania VAT deductibility** ① select **Partially Deductible VAT / Pro-rata**."
+
+msgid "Verificați **Procent TVA deductibil implicit %** ②. Odoo îl folosește numai când nu există o pro-rata confirmată."
+msgstr "Check **Default deductible VAT %** ②. Odoo uses it only when there is no confirmed pro rata."
+
+msgid "![Fila Opțiuni Avansate a taxei 21% S, cu regimul pro-rata și procentul implicit](images/ded_01_taxa.png)"
+msgstr "![The Advanced Options tab of the 21% S tax, with the pro rata regime and the default percentage](images/ded_01_taxa.png)"
+
+msgid "Fila Opțiuni Avansate a taxei 21% S, cu regimul pro-rata și procentul implicit"
+msgstr "The Advanced Options tab of the 21% S tax, with the pro rata regime and the default percentage"
+
+#, python-format
+msgid "Regimul se aplică tuturor facturilor de furnizor cu această taxă. Celelalte valori sunt **Standard** (Odoo nu schimbă nimic), **TVA deductibil integral** și **TVA nedeductibil**. La ultima, și la afectarea directă 0% de la pasul 3, TVA-ul intră pe contul cheltuielii sau al bunului, nu în 635."
+msgstr "The regime applies to all vendor bills with this tax. The other values are **Standard** (Odoo changes nothing), **Fully Deductible VAT** and **Non-Deductible VAT**. With the last one, and with the 0% direct allocation from step 3, the VAT goes to the expense or asset account, not to 635."
+
+msgid "2. Introduceți pro-rata anului"
+msgstr "2\\. Enter the pro rata for the year"
+
+msgid "Deschideți **Contabilitate → Configurare → Configurare TVA deductibil → TVA pro-rata**."
+msgstr "Open **Accounting → Configuration → VAT Deductibility Configuration → VAT Pro-rata**."
+
+msgid "![Meniul Configurare, cu secțiunea Configurare TVA deductibil](images/ded_00_meniu.png)"
+msgstr "![The Configuration menu, with the VAT Deductibility Configuration section](images/ded_00_meniu.png)"
+
+msgid "Meniul Configurare, cu secțiunea Configurare TVA deductibil"
+msgstr "The Configuration menu, with the VAT Deductibility Configuration section"
+
+msgid "Apăsați **Nou(ă)** și completați **Data de început** și **Data de sfârșit**."
+msgstr "Click **New** and fill in **Date From** and **Date To**."
+
+msgid "La **Tip pro-rata** ① alegeți **Provizorie**."
+msgstr "In **Pro-rata type** ① select **Provisional**."
+
+msgid "Completați **Procent TVA deductibil %** ②. În exemplu, 80. În pagina **Note** păstrați calculul."
+msgstr "Fill in **Deductible VAT %** ②. In the example, 80. Keep the calculation on the **Notes** tab."
+
+msgid "Apăsați **Confirmă** ③. Numai o pro-rata confirmată se aplică."
+msgstr "Click **Confirm** ③. Only a confirmed pro rata is applied."
+
+msgid "Comunicați la ANAF pro-rata provizorie până la 25 ianuarie inclusiv."
+msgstr "Report the provisional pro rata to ANAF by 25 January inclusive."
+
+msgid "![Pro-rata provizorie de 80% pentru anul 2026, înainte de confirmare](images/ded_02_prorata.png)"
+msgstr "![The provisional pro rata of 80% for 2026, before confirmation](images/ded_02_prorata.png)"
+
+msgid "Pro-rata provizorie de 80% pentru anul 2026, înainte de confirmare"
+msgstr "The provisional pro rata of 80% for 2026, before confirmation"
+
+msgid "3. Înregistrați factura de furnizor"
+msgstr "3\\. Record the vendor bill"
+
+msgid "Pe fiecare linie alegeți taxa, apoi verificați **Afectare deductibilitate TVA** ①:"
+msgstr "On each line, select the tax, then check **VAT deductibility allocation** ①:"
+
+msgid "**Pro-rata (achiziție cu destinație mixtă)**: valoarea implicită, pentru cheltuieli comune;"
+msgstr "**Pro-rata (mixed-use acquisition)**: the default value, for shared expenses;"
+
+msgid "**Afectare directă - activitate taxabilă (100%)**: deducere integrală, indiferent de pro-rata;"
+msgstr "**Direct allocation - taxable activity (100%)**: full deduction, regardless of the pro rata;"
+
+msgid "**Afectare directă - activitate scutită (0%)**: fără deducere."
+msgstr "**Direct allocation - exempt activity (0%)**: no deduction."
+
+msgid "Folosiți afectarea directă ori de câte ori știți sigur pentru ce activitate este achiziția. Coloana **Profesional** ② arată procentul deductibil al liniei."
+msgstr "Use direct allocation whenever you know for certain which activity the purchase is for. The **Professional** column ② shows the deductible percentage of the line."
+
+msgid "![Factura de chirie, cu o linie pe pro-rata la 80% și una afectată direct la 100%](images/ded_05_factura.png)"
+msgstr "![The rent bill, with one line on the 80% pro rata and one allocated directly at 100%](images/ded_05_factura.png)"
+
+msgid "Factura de chirie, cu o linie pe pro-rata la 80% și una afectată direct la 100%"
+msgstr "The rent bill, with one line on the 80% pro rata and one allocated directly at 100%"
+
+msgid "După **Confirmă**, verificați pagina **Elemente jurnal**. Din TVA de 630 lei, 588 merg în 4426 (168 din linia comună și 420 din linia afectată direct), iar 42 în 635100."
+msgstr "After **Confirm**, check the **Journal Items** tab. Of the 630 lei VAT, 588 go to 4426 (168 from the shared line and 420 from the directly allocated line), and 42 to 635100."
+
+msgid "![Nota facturii de chirie: 588 lei în 4426 și 42 lei în 635100](images/ded_06_nota.png)"
+msgstr "![The rent bill entry: 588 lei in 4426 and 42 lei in 635100](images/ded_06_nota.png)"
+
+msgid "Nota facturii de chirie: 588 lei în 4426 și 42 lei în 635100"
+msgstr "The rent bill entry: 588 lei in 4426 and 42 lei in 635100"
+
+msgid "Odoo stabilește procentul definitiv al liniilor la confirmare. O ciornă creată prin import poate arăta 100% până atunci."
+msgstr "Odoo sets the final percentage of the lines on confirmation. A draft created by import can show 100% until then."
+
+msgid "4. Recalculați ciornele"
+msgstr "4\\. Recompute the drafts"
+
+msgid "O ciornă creată înainte de confirmarea pro-ratei păstrează procentul vechi. Deschideți pro-rata confirmată și apăsați **Recalcul facturi draft**. Puteți folosi și meniul cu același nume."
+msgstr "A draft created before the pro rata was confirmed keeps the old percentage. Open the confirmed pro rata and click **Recompute Draft Invoices**. You can also use the menu with the same name."
+
+msgid "Verificați **De la** ① și **Până la** ②. Perioada se referă la data contabilă."
+msgstr "Check **From Date** ① and **To Date** ②. The period refers to the accounting date."
+
+msgid "Apăsați **Recalculează** ③."
+msgstr "Click **Recompute** ③."
+
+msgid "![Fereastra de recalcul al ciornelor pentru anul 2026](images/ded_03_recalcul.png)"
+msgstr "![The window for recomputing the drafts for 2026](images/ded_03_recalcul.png)"
+
+msgid "Fereastra de recalcul al ciornelor pentru anul 2026"
+msgstr "The window for recomputing the drafts for 2026"
+
+msgid "Un mesaj arată câte ciorne au fost recalculate. Facturile postate și liniile cu afectare directă nu se schimbă."
+msgstr "A message shows how many drafts were recomputed. Posted bills and lines with direct allocation do not change."
+
+msgid "5. Verificați înainte de D300 și D394"
+msgstr "5\\. Check before D300 and D394"
+
+msgid "Deschideți **Contabilitate → Configurare → Configurare TVA deductibil → Pre-verificare deductibilitate TVA**."
+msgstr "Open **Accounting → Configuration → VAT Deductibility Configuration → VAT Deductibility Pre-check**."
+
+msgid "Completați **De la** ① și **Până la** ② și apăsați **Verifică** ④."
+msgstr "Fill in **From Date** ① and **To Date** ② and click **Check** ④."
+
+msgid "Citiți lista ③: procentul așteptat și cel aplicat."
+msgstr "Read the list ③: the expected percentage and the applied one."
+
+msgid "![Pre-verificarea pe decembrie, cu factura de chirie semnalată: așteptat 80, aplicat 100](images/ded_04_preverificare.png)"
+msgstr "![The pre-check for December, with the rent bill flagged: expected 80, applied 100](images/ded_04_preverificare.png)"
+
+msgid "Pre-verificarea pe decembrie, cu factura de chirie semnalată: așteptat 80, aplicat 100"
+msgstr "The pre-check for December, with the rent bill flagged: expected 80, applied 100"
+
+msgid "În exemplu, factura de chirie fusese confirmată înainte de pro-rata. Corectați-o așa: **Resetare la Ciornă**, apoi **Confirmă**. Dacă perioada este depusă sau blocată, nu modificați factura, ci corectați prin regularizare."
+msgstr "In the example, the rent bill had been confirmed before the pro rata. Correct it like this: **Reset to Draft**, then **Confirm**. If the period is filed or locked, do not change the bill; correct it through an adjustment."
+
+msgid "**Deductibilitate incoerentă** (roșu): procentul de pe linie diferă de cel cerut."
+msgstr "**Inconsistent Deductibility** (red): the percentage on the line differs from the required one."
+
+msgid "**Fără pro-rata confirmată (fallback)** (galben): s-a folosit procentul implicit al taxei."
+msgstr "**No Confirmed Pro-rata (Fallback)** (yellow): the default percentage of the tax was used."
+
+msgid "Apoi generați [decontul D300](decontul-de-tva-d300-generare-verificare-si-depunere.md). La rd. 30 apare TVA-ul întreg, iar la rd. 31 numai partea dedusă. Verificați și [D394](declaratia-394-d394-generare-verificare-si-depunere.md). La sfârșitul anului, faceți [regularizarea pro-ratei](regularizare-pro-rata.md)."
+msgstr "Then generate the [D300 VAT return](decontul-de-tva-d300-generare-verificare-si-depunere.md). Row 30 shows the full VAT, and row 31 only the deducted part. Also check [D394](declaratia-394-d394-generare-verificare-si-depunere.md). At the end of the year, do the [pro rata adjustment](regularizare-pro-rata.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "TVA-ul nededus prin pro-rata a ajuns pe contul cheltuielii."
+msgstr "The VAT not deducted through the pro rata went to the expense account."
+
+msgid "Completați contul pe jurnalul de achiziții. Ciornele se corectează la următoarea modificare."
+msgstr "Fill in the account on the purchase journal. The drafts are corrected at the next change."
+
+msgid "O factură are și pro-rata, și afectare directă 0%."
+msgstr "A bill has both pro rata and 0% direct allocation."
+
+msgid "Verificați nota. Odoo face o singură linie de TVA nededus, pe contul părții mai mari. Cereți facturi separate sau corectați linia."
+msgstr "Check the entry. Odoo makes a single non-deducted VAT line, on the account of the larger part. Ask for separate bills or correct the line."
+
+msgid "Factura din decembrie se înregistrează în ianuarie."
+msgstr "The December bill is recorded in January."
+
+msgid "Odoo aplică pro-rata noului an, după data contabilă. Verificați dacă este tratamentul potrivit."
+msgstr "Odoo applies the pro rata of the new year, by the accounting date. Check whether this is the right treatment."
+
+msgid "Apare eroare la a doua pro-rata a anului."
+msgstr "An error appears at the second pro rata of the year."
+
+msgid "Pentru același interval se admite o singură provizorie și o singură definitivă confirmată."
+msgstr "For the same interval, only one confirmed provisional and one confirmed final pro rata are allowed."
+
+msgid "Firma folosea vechiul grup „TVA 21% (50% Nedeductibil)”."
+msgstr "The company used the old group “TVA 21% (50% Nedeductibil)”."
+
+msgid "Folosiți taxa **21% ND 50%**. Verificați produsele și pozițiile fiscale."
+msgstr "Use the **21% ND 50%** tax. Check the products and the fiscal positions."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Regularizarea anuală a pro-ratei](regularizare-pro-rata.md)"
+msgstr "[Annual pro rata adjustment](regularizare-pro-rata.md)"
+
+msgid "[Decontul de TVA (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+msgstr "[The VAT return (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+
+msgid "[Jurnale de TVA: vânzări și cumpărări](jurnale-de-tva-vanzari-si-cumparari.md)"
+msgstr "[VAT journals: sales and purchases](jurnale-de-tva-vanzari-si-cumparari.md)"
+
+msgid "[Impozitul pe profit](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md)"
+msgstr "[Profit tax](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md)"
+

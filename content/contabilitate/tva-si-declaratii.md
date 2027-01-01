@@ -3,6 +3,10 @@
 ```{toctree}
 :maxdepth: 1
 
+tva-incasare
+tva-incasare-achizitii
+deductibilitate-tva
+regularizare-pro-rata
 jurnale-de-tva-vanzari-si-cumparari
 decontul-de-tva-d300-generare-verificare-si-depunere
 declaratia-394-d394-generare-verificare-si-depunere
