@@ -279,14 +279,14 @@ msgstr "If the minimum tax is higher:"
 msgid "Verificați că aveți conturile 697 și 4417. Dacă lipsesc, creați 697 cu tipul **Cheltuieli** și 4417 cu tipul **Datorii Curente**."
 msgstr "Check that you have accounts 697 and 4417. If they are missing, create 697 with the type **Expenses** and 4417 with the type **Current Liabilities**."
 
-msgid "Nu postați calculul. Lăsați-l în **Ciornă**."
-msgstr "Do not post the calculation. Leave it in **Draft**."
+msgid "Nu postați calculul. Lăsați-l în **Ciornă**. Dacă l-ați postat deja, apăsați **Anulează**, apoi **Resetează la ciornă**."
+msgstr "Do not post the calculation. Leave it in **Draft**. If you already posted it, click **Cancel**, then **Reset to Draft**."
 
 msgid "Înregistrați și postați manual nota 697 = 4417, cu data ultimei zile a perioadei. Suma este impozitul minim cumulat, minus impozitul datorat pentru trimestrele anterioare."
 msgstr "Record and post the entry 697 = 4417 manually, with the date of the last day of the period. The amount is the cumulative minimum tax, minus the tax due for the previous quarters."
 
-msgid "Pe calcul, apăsați din nou **Calculează din contabilitate**. Completați din nou deducerile adăugate manual. Baza impozabilă trebuie să rămână aceeași."
-msgstr "On the calculation, click **Compute from Accounting** again. Fill in again the deductions that you added manually. The taxable base must stay the same."
+msgid "Pe calcul, apăsați din nou **Calculează din contabilitate**. Completați din nou ajustările introduse manual. Baza impozabilă trebuie să rămână aceeași."
+msgstr "On the calculation, click **Compute from Accounting** again. Fill in again the adjustments that you entered manually. The taxable base must stay the same."
 
 msgid "Generați registrul din acest calcul. Odoo trece impozitul minim în rezultatul contabil și la cheltuielile nedeductibile. Nu modificați sumele."
 msgstr "Generate the register from this calculation. Odoo includes the minimum tax in the accounting result and in the non-deductible expenses. Do not change the amounts."
@@ -300,11 +300,14 @@ msgstr "Fill in the declaration manually: D100 for quarters I–III, D101 at the
 msgid "**Atenție:** nu apăsați **Postează nota Dr 691 = Cr 441**. Odoo ar înregistra și impozitul pe profit."
 msgstr "**Warning:** do not click **Post Accounting Note (Dr 691 = Cr 441)**. Odoo would also record the corporate income tax."
 
-msgid "**Atenție:** rapoartele D100 și D101 din Odoo nu conțin impozitul minim. Nu depuneți fișierele generate fără să completați suma."
-msgstr "**Warning:** the D100 and D101 reports in Odoo do not contain the minimum tax. Do not submit the generated files without filling in the amount."
+msgid "**Atenție:** Odoo nu trece impozitul minim în D100 și nu generează D101 dintr-un calcul în ciornă. Dacă generați D100 pentru alte obligații, adăugați impozitul minim înainte de depunere."
+msgstr "**Warning:** Odoo does not include the minimum tax in D100 and does not generate D101 from a draft calculation. If you generate D100 for other obligations, add the minimum tax before submission."
 
-msgid "Registrul arată la final impozitul de 16%. Notați separat impozitul minim datorat. Dacă ați dedus o pierdere, scădeți-o din evidența proprie, deoarece Odoo o scade din listă numai la postare."
-msgstr "At the end, the register shows the 16% tax. Write down the minimum tax due separately. If you deducted a loss, subtract it in your own records, because Odoo subtracts it from the list only at posting."
+msgid "Rândurile finale ale registrului pornesc de la impozitul de 16%, nu de la impozitul minim. Nu folosiți suma de plată sau de recuperat din registru. Notați separat impozitul minim datorat."
+msgstr "The final rows of the register start from the 16% tax, not from the minimum tax. Do not use the amount to pay or to recover from the register. Write down the minimum tax due separately."
+
+msgid "Dacă ați dedus o pierdere, scădeți-o din evidența proprie. Odoo o scade din listă numai la postare, deci anul următor propune din nou aceeași sumă. Corectați suma manual."
+msgstr "If you deducted a loss, subtract it in your own records. Odoo subtracts it from the list only at posting, so the next year it proposes the same amount again. Correct the amount manually."
 
 msgid "La perioada următoare, treceți în **Impozit datorat pentru trimestrele anterioare (cumulat)** tot impozitul datorat, inclusiv impozitul minim."
 msgstr "For the next period, enter in **Tax Due for Prior Quarters (YTD)** all the tax due, including the minimum tax."
@@ -360,8 +363,8 @@ msgstr "See [Minimum turnover tax](#impozitul-minim-pe-cifra-de-afaceri)."
 msgid "Închideți exercițiul din checklist."
 msgstr "You close the fiscal year from the checklist."
 
-msgid "Postați nota de impozit, apoi închideți 691 pe 121, apoi validați luna decembrie."
-msgstr "Post the tax entry, then close 691 to 121, then validate December."
+msgid "Postați nota de impozit, apoi închideți 691 sau 697 pe 121, apoi validați luna decembrie."
+msgstr "Post the tax entry, then close 691 or 697 on 121, then validate the month of December."
 
 msgid "**Proces:** CB042"
 msgstr "**Process:** CB042"
