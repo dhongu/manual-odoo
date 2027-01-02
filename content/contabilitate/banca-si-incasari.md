@@ -3,6 +3,8 @@
 ```{toctree}
 :maxdepth: 1
 
+importul-extraselor-bancare
+importul-extraselor-excel-csv
 reconcilieri-extrase-standard-odoo
 modele-de-reconciliere
 import-extrase-bancare

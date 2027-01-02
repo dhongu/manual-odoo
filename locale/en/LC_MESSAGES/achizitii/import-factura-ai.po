@@ -1,0 +1,130 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Importul facturii de furnizor cu AI: PDF și potrivirea produselor"
+msgstr "Import a vendor invoice with AI: PDF and product matching"
+
+msgid "Unii furnizori, mai ales cei din străinătate, trimit factura numai în PDF. Odoo poate trimite documentul la un serviciu de inteligență artificială, care citește liniile și completează comanda de achiziție. Același serviciu poate propune și produsul potrivit pentru liniile pe care Odoo nu le recunoaște singur, atât la PDF, cât și la XML."
+msgstr "Some vendors, especially foreign ones, send the invoice only as a PDF. Odoo can send the document to an artificial intelligence (AI) service, which reads the lines and fills in the purchase order. The same service can also suggest the correct product for the lines that Odoo does not recognize on its own, for both PDF and XML files."
+
+msgid "Rezultatul este o propunere, nu o certitudine: un serviciu de inteligență artificială poate citi greșit o cantitate sau poate alege un produs asemănător. La un furnizor din România, PDF-ul nu ține loc de e-Factura. Dacă furnizorul trimite XML, folosiți [importul din XML](import-factura.md), care citește datele exact. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The result is a suggestion, not a certainty: an AI service can read a quantity incorrectly or select a similar product. For a vendor in Romania, the PDF does not replace e-Factura. If the vendor sends an XML, use the [XML import](import-factura.md), which reads the data exactly. The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Cunoașteți [importul facturii din XML](import-factura.md). Previzualizarea, confirmarea comenzii, recepția și factura sunt aceleași."
+msgstr "You know the [invoice import from XML](import-factura.md). The preview, the order confirmation, the receipt and the bill are the same."
+
+msgid "Furnizorul există în Odoo, iar comanda este în moneda facturii."
+msgstr "The vendor exists in Odoo, and the order uses the currency of the invoice."
+
+msgid "Firma a aprobat trimiterea documentelor la serviciul de inteligență artificială."
+msgstr "Your company has approved sending documents to the AI service."
+
+msgid "1. Activați funcțiile"
+msgstr "1\\. Enable the features"
+
+msgid "Activați importul în **Achiziții → Configurare → Setări**, secțiunea **Facturare**, cu bifa **Import facturi PDF cu AI** ①. Aici stabiliți și limita zilnică de documente. Pentru potrivirea produselor, bifați **Potrivire produse cu AI** ②. Bifele se activează pe fiecare companie. Apăsați apoi **Salvează**."
+msgstr "Enable the import in **Purchase → Configuration → Settings**, **Invoicing** section, with the **PDF Invoice Import with AI** checkbox ①. Here you also set the daily document limit. For product matching, select **AI Product Matching** ②. Enable these options for each company. Then click **Save**."
+
+msgid "![Cele două bife pentru inteligența artificială](images/ifx_09.png)"
+msgstr "![The two checkboxes for artificial intelligence](images/ifx_09.png)"
+
+msgid "Cele două bife pentru inteligența artificială"
+msgstr "The two checkboxes for artificial intelligence"
+
+msgid "**Atenție:** PDF-ul este trimis, împreună cu numele și CUI-ul firmei dumneavoastră, la un serviciu de inteligență artificială din afara bazei (Odoo AI sau furnizorul configurat de firmă). Verificați că aveți voie să trimiteți documentul."
+msgstr "**Warning:** Odoo sends the PDF, together with the name and the tax identification number (CUI) of your company, to an AI service outside the database (Odoo AI or the provider configured by your company). Make sure that you are allowed to send the document."
+
+msgid "2. Importați factura din PDF"
+msgstr "2\\. Import the invoice from PDF"
+
+msgid "Pașii sunt aceiași ca la [importul din XML](import-factura.md), dar alegeți PDF-ul în **Fișier factură**. Un PDF nu se importă niciodată direct: se deschide întotdeauna previzualizarea. La un PDF cu mai multe pagini, așteptați citirea tuturor paginilor; pentru cele eșuate apăsați **Citește părțile rămase**."
+msgstr "The steps are the same as for the [XML import](import-factura.md), but select the PDF in **Invoice File**. Odoo never imports a PDF directly: the preview always opens. For a PDF with several pages, wait until all pages are read. For the failed pages, click **Read the remaining parts**."
+
+msgid "Țineți PDF-ul alături și verificați, chiar dacă toate rândurile sunt verzi:"
+msgstr "Keep the PDF next to you and check the following, even if all rows are green:"
+
+msgid "numărul de rânduri, cantitățile și prețurile fără TVA;"
+msgstr "the number of rows, the quantities and the prices without VAT;"
+
+msgid "numărul, data, scadența și totalurile facturii;"
+msgstr "the number, the date, the due date and the totals of the invoice;"
+
+msgid "fiecare avertisment din banda galbenă. Un rând citit greșit, dar cu calculul corect, poate rămâne nesemnalat."
+msgstr "each warning in the yellow banner. A row that was read incorrectly, but with a correct calculation, can remain without a warning."
+
+msgid "Dacă numai unele pagini sunt greșite, folosiți **Recitește paginile cu avertismente** sau alegeți **Pagini de recitit** și apăsați **Recitește**. O factură storno nu se importă; înregistrați-o manual."
+msgstr "If only some pages are wrong, use **Read Again Pages with Warnings**, or select **Pages to Read Again** and click **Read Again**. You cannot import a reversal invoice. Record it manually."
+
+msgid "3. Verificați potrivirea propusă de AI"
+msgstr "3\\. Check the match suggested by AI"
+
+msgid "Cu bifa **Potrivire produse cu AI**, Odoo cere inteligenței artificiale un produs numai pentru rândurile pe care nu le-a găsit singur. La serviciu pleacă numele și CUI-ul furnizorului, codul, descrierea, cantitatea și prețul rândului și o listă de produse candidate cu prețurile sau costurile lor."
+msgstr "With **AI Product Matching** selected, Odoo asks the AI for a product only for the rows that it did not find on its own. Odoo sends the service the name and the CUI of the vendor, the code, description, quantity and price of the row, and a list of candidate products with their prices or costs."
+
+msgid "În previzualizare, propunerea apare pe un rând albastru, **Sugerat de AI**, cu **Încredere AI** și **Motivarea AI**. Verificați dimensiunea, modelul și ambalajul; schimbați produsul dacă nu corespunde."
+msgstr "In the preview, the suggestion is shown on a blue row, **Suggested by AI**, with **AI Confidence** and **AI Rationale**. Check the size, the model and the packaging. Change the product if it does not match."
+
+msgid "La importul automat din SPV, propunerile nu se aplică. Le găsiți în butonul **Sugestii AI** de pe comandă, unde apăsați **Validează** sau **Renunță**."
+msgstr "In the automatic import from SPV, Odoo does not apply the suggestions. You find them in the **AI Suggestions** button on the order, where you click **Validate** or **Discard**."
+
+msgid "Un rând albastru importat sau o propunere validată se memorează, cu codul și descrierea furnizorului. Dacă nu apare nicio propunere, alegeți produsul manual."
+msgstr "Odoo remembers an imported blue row or a validated suggestion, with the vendor code and description. If no suggestion is shown, select the product manually."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Apăsați **Încărcare** în lista de cereri de ofertă, cu un singur PDF."
+msgstr "You click **Upload** in the list of requests for quotation, with a single PDF."
+
+msgid "Se deschide previzualizarea pentru o comandă nouă."
+msgstr "The preview for a new order opens."
+
+msgid "PDF-ul este o factură storno."
+msgstr "The PDF is a reversal invoice."
+
+msgid "Nu se importă. Înregistrați-o manual."
+msgstr "You cannot import it. Record it manually."
+
+msgid "Ați atins limita zilnică de documente."
+msgstr "You reached the daily document limit."
+
+msgid "Continuați a doua zi sau cereți administratorului să mărească limita."
+msgstr "Continue the next day, or ask the administrator to increase the limit."
+
+msgid "O factură este deja creată din e-Factura."
+msgstr "A bill was already created from e-Factura."
+
+msgid "Nu importați și PDF-ul aceleiași facturi."
+msgstr "Do not also import the PDF of the same invoice."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Importul facturii de furnizor din XML](import-factura.md)"
+msgstr "[Import a vendor invoice from XML](import-factura.md)"
+
+msgid "[Importul facturii pe comanda de achiziție](../contabilitate/importul-facturii-pe-comanda-de-achizitie.md)"
+msgstr "[Import of the bill on the purchase order](../contabilitate/importul-facturii-pe-comanda-de-achizitie.md)"
+

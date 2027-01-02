@@ -5,6 +5,8 @@
 
 achizitie-integrala-produse-stocabile
 achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz
+import-factura
+import-factura-ai
 achizitie-de-servicii
 achizitie-produse-in-alta-moneda
 comanda-in-eur-factura-in-lei

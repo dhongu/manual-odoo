@@ -1,0 +1,307 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Importul extraselor bancare"
+msgstr "Importing bank statements"
+
+msgid "Importul aduce în Odoo tranzacțiile din fișierul descărcat de la bancă, cu data, suma, descrierea și soldurile. Nu mai copiați extrasul linie cu linie, iar reconcilierea pornește de la liniile deja introduse."
+msgstr "The import brings into Odoo the transactions from the file that you download from the bank, with the date, amount, description and balances. You no longer copy the statement line by line, and reconciliation starts from lines that are already entered."
+
+msgid "Faceți importul ori de câte ori aveți un extras nou, de preferat zilnic, și obligatoriu înainte de închiderea lunii. Fiecare linie importată intră în contabilitate pe contul de suspensie al jurnalului (512500) până o reconciliați. La închiderea lunii, nu lăsați acolo tranzacții din extras; sumele neclare se trec în contul 473."
+msgstr "Import each time you have a new statement, preferably every day, and always before month-end closing. Each imported line is posted to the suspense account of the journal (512500) until you reconcile it. At month-end closing, do not leave statement transactions there; move the unclear amounts to account 473."
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră. În unele baze, ca în imagini, aplicația **Contabilitate** se numește **Facturare**."
+msgstr "The screens appear only if the features are installed in your database. In some databases, as in the images, the **Accounting** app is named **Invoicing**."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți câte un [jurnal de bancă](jurnale-contabile.md) pentru fiecare cont, cu IBAN-ul firmei."
+msgstr "You have one [bank journal](jurnale-contabile.md) for each account, with the company IBAN."
+
+msgid "Partenerii au completat codul fiscal, pentru ca Odoo să îi poată recunoaște."
+msgstr "The partners have their tax ID filled in, so that Odoo can recognise them."
+
+msgid "Pentru butonul **Import (OCA)** aveți dreptul de contabil: **Afișați toate funcțiile din contabilitate**."
+msgstr "For the **Import (OCA)** button, you have the accountant access right: **Show Full Accounting Features**."
+
+msgid "1. Alegeți fișierul și calea de import"
+msgstr "1\\. Choose the file and the import method"
+
+msgid "Banca sau fișierul"
+msgstr "Bank or file"
+
+msgid "Ce descărcați din internet banking"
+msgstr "What to download from internet banking"
+
+msgid "Cum importați"
+msgstr "How to import"
+
+msgid "Ce verificați pe jurnal"
+msgstr "What to check on the journal"
+
+msgid "Banca Transilvania"
+msgstr "Banca Transilvania"
+
+msgid "Extras MT940"
+msgstr "MT940 statement"
+
+msgid "**Import (OCA)**"
+msgstr "**Import (OCA)**"
+
+msgid "**BIC/SWIFT** exact `BTRLRO22`"
+msgstr "**BIC/SWIFT** exactly `BTRLRO22`"
+
+msgid "CEC Bank"
+msgstr "CEC Bank"
+
+msgid "**BIC/SWIFT** exact `CECEROBU`"
+msgstr "**BIC/SWIFT** exactly `CECEROBU`"
+
+msgid "Revolut Business"
+msgstr "Revolut Business"
+
+msgid "Export MT940, cu toate monedele într-un fișier"
+msgstr "MT940 export, with all currencies in one file"
+
+msgid "**BIC/SWIFT** care începe cu `REVO`; câte un jurnal pentru fiecare monedă, cu același IBAN"
+msgstr "**BIC/SWIFT** that starts with `REVO`; one journal for each currency, with the same IBAN"
+
+msgid "ING Business"
+msgstr "ING Business"
+
+msgid "CSV „Istoric conturi”, nemodificat"
+msgstr "“Istoric conturi” (account history) CSV, unchanged"
+
+msgid "**Încărcare**"
+msgstr "**Upload**"
+
+msgid "IBAN-ul din fișier"
+msgstr "The IBAN in the file"
+
+msgid "Altă bancă, în Excel sau CSV"
+msgstr "Another bank, in Excel or CSV"
+
+msgid "XLSX sau CSV"
+msgstr "XLSX or CSV"
+
+msgid "**Încărcare**, cu potrivirea coloanelor"
+msgstr "**Upload**, with column matching"
+
+msgid "**Feed-uri bancare** pe **Manual**"
+msgstr "**Bank Feeds** set to **Manual**"
+
+msgid "Fișier CAMT.053 sau OFX"
+msgstr "CAMT.053 or OFX file"
+
+msgid "Formatul respectiv"
+msgstr "The respective format"
+
+msgid "Fișierele Excel, CSV și cele în valută sunt explicate în [Importul extraselor din Excel și CSV](importul-extraselor-excel-csv.md)."
+msgstr "Excel, CSV and foreign currency files are explained in [Importing statements from Excel and CSV](importul-extraselor-excel-csv.md)."
+
+msgid "2. Configurați jurnalul"
+msgstr "2\\. Configure the journal"
+
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Jurnale** și alegeți jurnalul băncii."
+msgstr "Open **Accounting → Configuration → Accounting → Journals** and select the bank journal."
+
+msgid "Pe pagina **Note contabile**, completați **Numar de cont bancar** ① cu IBAN-ul firmei."
+msgstr "On the **Journal Entries** tab, enter the company IBAN in **Bank Account Number** ①."
+
+msgid "Completați **BIC/SWIFT** ② cu codul din tabel. Fără codul exact, fișierul MT940 nu este citit."
+msgstr "Enter the code from the table in **BIC/SWIFT** ②. Without the exact code, the MT940 file is not read."
+
+msgid "La **Feed-uri bancare** ③, pentru MT940, alegeți **Import (OCA)**. Lista din paranteză arată formatele instalate."
+msgstr "In **Bank Feeds** ③, for MT940, select **Import (OCA)**. The list in brackets shows the installed formats."
+
+msgid "![Jurnalul Banca Transilvania, cu IBAN-ul, codul BIC și opțiunea Import (OCA)](images/iex_01.png)"
+msgstr "![The Banca Transilvania journal, with the IBAN, the BIC code and the Import (OCA) option](images/iex_01.png)"
+
+msgid "Jurnalul Banca Transilvania, cu IBAN-ul, codul BIC și opțiunea Import (OCA)"
+msgstr "The Banca Transilvania journal, with the IBAN, the BIC code and the Import (OCA) option"
+
+msgid "3. Importați fișierul MT940"
+msgstr "3\\. Import the MT940 file"
+
+msgid "Deschideți **Contabilitate → Tablou de bord**."
+msgstr "Open **Accounting → Dashboard**."
+
+msgid "Pe cardul băncii, apăsați **Import (OCA)** ①."
+msgstr "On the bank card, click **Import (OCA)** ①."
+
+msgid "![Cardul Banca Transilvania, cu butonul Import (OCA)](images/iex_02.png)"
+msgstr "![The Banca Transilvania card, with the Import (OCA) button](images/iex_02.png)"
+
+msgid "Cardul Banca Transilvania, cu butonul Import (OCA)"
+msgstr "The Banca Transilvania card, with the Import (OCA) button"
+
+msgid "Porniți întotdeauna de pe cardul jurnalului. Astfel Odoo știe banca și poate citi varianta ei de MT940. Butonul **Încărcare** și opțiunea **Importă fișier** nu recunosc fișierele MT940."
+msgstr "Always start from the journal card. This way Odoo knows the bank and can read its MT940 variant. The **Upload** button and the **Import File** option do not recognise MT940 files."
+
+msgid "În fereastra **Import Bank Statement File**, alegeți fișierul ①."
+msgstr "In the **Import Bank Statement File** window, select the file ①."
+
+msgid "Apăsați **Import and View** ②."
+msgstr "Click **Import and View** ②."
+
+msgid "![Fereastra de import, cu fișierul ales și butonul Import and View](images/iex_03.png)"
+msgstr "![The import window, with the selected file and the Import and View button](images/iex_03.png)"
+
+msgid "Fereastra de import, cu fișierul ales și butonul Import and View"
+msgstr "The import window, with the selected file and the Import and View button"
+
+msgid "Odoo creează un extras și afișează lista **Extrase bancă**. Fișierul rămâne atașat la extras."
+msgstr "Odoo creates a statement and shows the **Bank Statements** list. The file stays attached to the statement."
+
+msgid "4. Verificați soldurile"
+msgstr "4\\. Check the balances"
+
+msgid "Deschideți lista din cardul băncii: **⋮ → Extrase**. Comparați **Sold inițial** și **Sold final** cu extrasul emis de bancă. În exemplu, extrasul din 15 decembrie pornește de la 50.000,00 lei. Are o încasare de 12.100,00 lei, o plată de 3.630,00 lei și un comision de 15,00 lei. Se încheie la 58.455,00 lei."
+msgstr "Open the list from the bank card: **⋮ → Statements**. Compare **Starting Balance** and **Ending Balance** with the statement issued by the bank. In the example, the 15 December statement starts at 50,000.00 lei. It has a receipt of 12,100.00 lei, a payment of 3,630.00 lei and a fee of 15.00 lei. It ends at 58,455.00 lei."
+
+msgid "Un extras scris cu **roșu** nu se leagă. Fie soldul inițial plus tranzacțiile nu dau soldul final, fie soldul inițial diferă de soldul final al extrasului anterior. În exemplu, extrasul din 16 decembrie ① declară 59.500,00 lei."
+msgstr "A statement written in **red** does not tie out. Either the starting balance plus the transactions does not give the ending balance, or the starting balance differs from the ending balance of the previous statement. In the example, the 16 December statement ① declares 59,500.00 lei."
+
+msgid "![Lista Extrase bancă, cu extrasul din 16 decembrie scris cu roșu](images/iex_04.png)"
+msgstr "![The Bank Statements list, with the 16 December statement in red](images/iex_04.png)"
+
+msgid "Lista Extrase bancă, cu extrasul din 16 decembrie scris cu roșu"
+msgstr "The Bank Statements list, with the 16 December statement in red"
+
+msgid "Deschideți extrasul. Mesajul ① spune ce sold se aștepta Odoo, aici 59.060,00 lei."
+msgstr "Open the statement. The message ① shows which balance Odoo expected, here 59,060.00 lei."
+
+msgid "Comparați cu extrasul băncii. Dacă banca arată 59.060,00 lei, corectați **Sold final** ②. Dacă arată 59.500,00 lei, lipsește o tranzacție de 440,00 lei: adăugați-o sau reimportați perioada completă."
+msgstr "Compare with the bank statement. If the bank shows 59,060.00 lei, correct **Ending Balance** ②. If it shows 59,500.00 lei, a transaction of 440.00 lei is missing: add it or import the complete period again."
+
+msgid "![Extrasul cu mesajul Sold final incorect și soldul final 59.500,00 lei](images/iex_05.png)"
+msgstr "![The statement with the Incorrect ending balance message and the ending balance of 59,500.00 lei](images/iex_05.png)"
+
+msgid "Extrasul cu mesajul Sold final incorect și soldul final 59.500,00 lei"
+msgstr "The statement with the Incorrect ending balance message and the ending balance of 59,500.00 lei"
+
+msgid "Nu modificați soldul doar ca să dispară culoarea roșie."
+msgstr "Do not change the balance only to remove the red colour."
+
+msgid "5. Tranzacțiile importate deja"
+msgstr "5\\. Transactions that are already imported"
+
+msgid "La fișierele MT940 și ING, fiecare tranzacție are o referință de la bancă. Dacă importați din nou același fișier, Odoo îl refuză ① și nu creează nimic."
+msgstr "In MT940 and ING files, each transaction has a reference from the bank. If you import the same file again, Odoo rejects it ① and creates nothing."
+
+msgid "![Mesajul care arată că fișierul a fost deja importat](images/iex_06.png)"
+msgstr "![The message that shows that the file was already imported](images/iex_06.png)"
+
+msgid "Mesajul care arată că fișierul a fost deja importat"
+msgstr "The message that shows that the file was already imported"
+
+msgid "Dacă noul fișier acoperă și zile importate, Odoo sare peste tranzacțiile cunoscute, le aduce numai pe cele noi și ajustează soldul inițial. Mesajul ① arată câte au fost ignorate."
+msgstr "If the new file also covers days that are already imported, Odoo skips the known transactions, brings in only the new ones and adjusts the starting balance. The message ① shows how many were ignored."
+
+msgid "![Mesajul că o tranzacție a fost ignorată, cu extrasul din 17 decembrie](images/iex_08.png)"
+msgstr "![The message that one transaction was ignored, with the 17 December statement](images/iex_08.png)"
+
+msgid "Mesajul că o tranzacție a fost ignorată, cu extrasul din 17 decembrie"
+msgstr "The message that one transaction was ignored, with the 17 December statement"
+
+msgid "**Atenție:** la fișierele Excel și CSV obișnuite, Odoo **nu** recunoaște dublurile. Vedeți [Importul extraselor din Excel și CSV](importul-extraselor-excel-csv.md)."
+msgstr "**Warning:** for ordinary Excel and CSV files, Odoo does **not** recognise duplicates. See [Importing statements from Excel and CSV](importul-extraselor-excel-csv.md)."
+
+msgid "6. Verificați partenerul"
+msgstr "6\\. Check the partner"
+
+msgid "Pe cardul băncii, apăsați **Tranzacții**. Se deschide **Potrivire bancă**."
+msgstr "On the bank card, click **Transactions**. **Bank Matching** opens."
+
+msgid "La Banca Transilvania, Odoo leagă partenerul după codul fiscal scris în descriere (`C.I.F.:`). La CEC, îl leagă după codul fiscal din detaliile plății, dacă este scris la fel ca pe fișa partenerului, cu sau fără `RO`. La ING, folosește codul fiscal al contrapartidei din fișier."
+msgstr "For Banca Transilvania, Odoo links the partner by the tax ID written in the description (`C.I.F.:`). For CEC, it links the partner by the tax ID in the payment details, if it is written the same way as on the partner form, with or without `RO`. For ING, it uses the counterparty tax ID from the file."
+
+msgid "Verificați partenerul completat ①."
+msgstr "Check the partner that is filled in ①."
+
+msgid "La liniile fără partener, de exemplu comisioane și depuneri, apăsați **Setează partenerul** ② sau **Setează contul**."
+msgstr "On lines without a partner, for example fees and cash deposits, click **Set Partner** ② or **Set Account**."
+
+msgid "![Ecranul Potrivire bancă, cu partenerul găsit după codul fiscal](images/iex_07.png)"
+msgstr "![The Bank Matching screen, with the partner found by tax ID](images/iex_07.png)"
+
+msgid "Ecranul Potrivire bancă, cu partenerul găsit după codul fiscal"
+msgstr "The Bank Matching screen, with the partner found by tax ID"
+
+msgid "Continuați cu [reconcilierea](reconcilieri-extrase-standard-odoo.md)."
+msgstr "Continue with [reconciliation](reconcilieri-extrase-standard-odoo.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Lipsește butonul **Import (OCA)**."
+msgstr "The **Import (OCA)** button is missing."
+
+msgid "Verificați **Feed-uri bancare** pe jurnal și dreptul de contabil al utilizatorului."
+msgstr "Check **Bank Feeds** on the journal and the accountant access right of the user."
+
+msgid "Odoo nu recunoaște fișierul MT940."
+msgstr "Odoo does not recognise the MT940 file."
+
+msgid "Porniți de pe cardul jurnalului și verificați **BIC/SWIFT**."
+msgstr "Start from the journal card and check **BIC/SWIFT**."
+
+msgid "Fișierul este al altui cont sau al altei monede."
+msgstr "The file belongs to another account or another currency."
+
+msgid "Importați în jurnalul cu IBAN-ul și moneda din fișier."
+msgstr "Import into the journal that has the IBAN and currency from the file."
+
+msgid "Un portofel Revolut lipsește."
+msgstr "A Revolut wallet is missing."
+
+msgid "Nu există jurnal cu acel IBAN și acea monedă. Creați-l și importați din nou."
+msgstr "There is no journal with that IBAN and that currency. Create it and import again."
+
+msgid "Banca nu apare în tabel."
+msgstr "The bank is not in the table."
+
+msgid "Descărcați extrasul în Excel, CSV, CAMT.053 sau OFX și folosiți **Încărcare**."
+msgstr "Download the statement in Excel, CSV, CAMT.053 or OFX and use **Upload**."
+
+msgid "Extrasul conține salarii."
+msgstr "The statement contains salaries."
+
+msgid "Vedeți [Plata salariilor în extrasele bancare](import-extrase-bancare.md)."
+msgstr "See [Salary payments in bank statements](import-extrase-bancare.md)."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Importul extraselor din Excel și CSV](importul-extraselor-excel-csv.md)"
+msgstr "[Importing statements from Excel and CSV](importul-extraselor-excel-csv.md)"
+
+msgid "[Reconcilieri extrase standard Odoo](reconcilieri-extrase-standard-odoo.md)"
+msgstr "[Bank statement reconciliation, standard Odoo](reconcilieri-extrase-standard-odoo.md)"
+
+msgid "[Modele de reconciliere](modele-de-reconciliere.md)"
+msgstr "[Reconciliation models](modele-de-reconciliere.md)"
+
+msgid "[Închiderea de lună](inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)"
+msgstr "[Month-end closing – period closing checklist](inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)"
+

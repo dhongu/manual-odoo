@@ -1,0 +1,355 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Importul facturii de furnizor din XML"
+msgstr "Import a vendor invoice from XML"
+
+msgid "Când primiți factura ca fișier, nu mai tastați liniile pe comanda de achiziție. Odoo le citește din fișier, găsește produsele, completează comanda și creează factura furnizor. Pe parcurs actualizează și prețurile furnizorului."
+msgstr "When you receive the invoice as a file, do not type the lines on the purchase order. Odoo reads them from the file, finds the products, fills in the order and creates the vendor bill. It also updates the vendor prices."
+
+msgid "XML-ul e-Factura conține datele facturii în format structurat, deci se citește exact. Pentru un furnizor din România, folosiți întotdeauna XML-ul. Pentru furnizorii care trimit numai PDF, vedeți [Importul facturii de furnizor cu AI](import-factura-ai.md)."
+msgstr "The e-Factura XML contains the invoice data in a structured format, so Odoo reads it exactly. For a vendor in Romania, always use the XML. For vendors that send only a PDF, see [Import a vendor invoice with AI](import-factura-ai.md)."
+
+msgid "Acest articol pornește de la un fișier aflat pe calculatorul dumneavoastră. Verificați că factura există și în SPV: o factură de la o firmă din România, netransmisă prin RO e-Factura, nu se înregistrează, iar amenda este egală cu TVA din factură. Păstrați XML-ul cu sigiliul electronic, nu doar datele importate."
+msgstr "This article starts from a file on your computer. Make sure that the invoice is also in SPV: in Romania, an invoice from a Romanian company that was not sent through RO e-Factura is not recorded, and the fine is equal to the VAT on the invoice. Keep the XML with the electronic seal, not only the imported data."
+
+msgid "Dacă factura a venit prin SPV, vedeți [Facturi din SPV și comanda de achiziție](../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md) și [Importul facturii pe comanda de achiziție](../contabilitate/importul-facturii-pe-comanda-de-achizitie.md). Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "If the invoice came through SPV, see [Bills from SPV and the purchase order](../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md) and [Import of the bill on the purchase order](../contabilitate/importul-facturii-pe-comanda-de-achizitie.md). The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Furnizorul există în Odoo, cu CUI-ul completat."
+msgstr "The vendor exists in Odoo, with the tax identification number (CUI) filled in."
+
+msgid "Pentru o potrivire sigură, prețurile de furnizor ale produselor au **Cod produs furnizor** completat."
+msgstr "For a reliable match, the vendor prices of the products have **Vendor Product Code** filled in."
+
+msgid "Dacă furnizorii facturează în altă unitate decât cea din stoc (de exemplu la duzină), activați **Unități de măsură și ambalaje** în **Achiziții → Configurare → Setări**. Altfel comanda nu arată unitatea liniei."
+msgstr "If vendors invoice in a unit other than the stock unit (for example by the dozen), enable **Units of Measure & Packagings** in **Purchase → Configuration → Settings**. Otherwise, the order does not show the unit of the line."
+
+msgid "Factura și comanda sunt în aceeași monedă. Prețurile nu se convertesc."
+msgstr "The invoice and the order use the same currency. Odoo does not convert the prices."
+
+msgid "În exemplu, Mobila Nord Demo SRL trimite factura MN-2026-1542 din 15 decembrie 2026:"
+msgstr "In the example, Mobila Nord Demo SRL sends invoice MN-2026-1542 dated December 15, 2026:"
+
+msgid "Articol pe factură"
+msgstr "Item on the invoice"
+
+msgid "Cantitate"
+msgstr "Quantity"
+
+msgid "Preț"
+msgstr "Price"
+
+msgid "Valoare"
+msgstr "Amount"
+
+msgid "Cum îl cunoaște Odoo"
+msgstr "How Odoo knows it"
+
+msgid "Raft metalic cu 5 polițe"
+msgstr "Metal Shelf with 5 Tiers"
+
+msgid "10 bucăți"
+msgstr "10 units"
+
+msgid "120 lei"
+msgstr "120 lei"
+
+msgid "1.200 lei"
+msgstr "1,200 lei"
+
+msgid "are codul furnizorului"
+msgstr "it has the vendor code"
+
+msgid "Lampă de birou"
+msgstr "Desk Lamp"
+
+msgid "2 duzini"
+msgstr "2 dozens"
+
+msgid "360 lei"
+msgstr "360 lei"
+
+msgid "720 lei"
+msgstr "720 lei"
+
+msgid "doar după nume"
+msgstr "only by name"
+
+msgid "Suport monitor reglabil"
+msgstr "Adjustable Monitor Stand"
+
+msgid "5 bucăți"
+msgstr "5 units"
+
+msgid "90 lei"
+msgstr "90 lei"
+
+msgid "450 lei"
+msgstr "450 lei"
+
+msgid "produs nou"
+msgstr "new product"
+
+msgid "Totalul este 2.370 lei fără TVA, 497,70 lei TVA și 2.867,70 lei cu TVA."
+msgstr "The total is 2,370 lei without VAT, 497.70 lei VAT and 2,867.70 lei with VAT."
+
+msgid "1. Creați comanda și alegeți fișierul"
+msgstr "1\\. Create the order and select the file"
+
+msgid "Dacă aveți deja o comandă pentru această factură, deschideți-o. Dacă nu, mergeți la **Achiziții → Comenzi → Cereri de ofertă**, apăsați **Nou(ă)**, alegeți **Furnizor** și salvați."
+msgstr "If you already have an order for this invoice, open it. If not, go to **Purchase → Orders → Requests for Quotation**, click **New**, select the **Vendor** and save."
+
+msgid "Apăsați **Import factură** ①. Nu folosiți **Încarcă factură**, care nu completează comanda."
+msgstr "Click **Import Invoice** ①. Do not use **Upload Bill**, which does not fill in the order."
+
+msgid "![Cererea de ofertă goală, cu butonul Import factură](images/ifx_01.png)"
+msgstr "![The empty request for quotation, with the Import Invoice button](images/ifx_01.png)"
+
+msgid "Cererea de ofertă goală, cu butonul Import factură"
+msgstr "The empty request for quotation, with the Import Invoice button"
+
+msgid "Încărcați XML-ul în câmpul **Fișier factură** ① (dacă nu aveți importul din PDF, câmpul se numește **Fișier XML**). Un XML deja atașat comenzii este preluat singur."
+msgstr "Upload the XML in the **Invoice File** field ① (if you do not have the PDF import, the field is named **XML File**). Odoo takes an XML that is already attached to the order automatically."
+
+msgid "Apăsați **Previzualizare** ②."
+msgstr "Click **Preview** ②."
+
+msgid "Lăsați bifate **Actualizează prețurile furnizorului** și **Creează factură furnizor**. Bifați **Validează recepția din XML** numai dacă marfa a sosit întreagă. Pe o comandă goală, avertismentul galben despre diferența de total este normal."
+msgstr "Keep **Update vendor prices** and **Create vendor bill** selected. Select **Validate receipt from XML** only if all the goods have arrived. On an empty order, the yellow warning about the difference in the total is normal."
+
+msgid "![Fereastra Import factură cu fișierul ales](images/ifx_02.png)"
+msgstr "![The Import Invoice window with the selected file](images/ifx_02.png)"
+
+msgid "Fereastra Import factură cu fișierul ales"
+msgstr "The Import Invoice window with the selected file"
+
+msgid "2. Verificați potrivirea produselor"
+msgstr "2\\. Check the product matching"
+
+msgid "Fiecare linie a facturii are un rând. Culoarea și coloana **Tip potrivire** ② spun cât vă puteți baza pe produsul găsit."
+msgstr "Each invoice line has one row. The color and the **Match Type** column ② show how much you can rely on the product that was found."
+
+msgid "Culoare"
+msgstr "Color"
+
+msgid "Tip potrivire"
+msgstr "Match Type"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Verde"
+msgstr "Green"
+
+msgid "**După cod furnizor**, **După cod de bare**"
+msgstr "**By supplier code**, **By barcode**"
+
+msgid "Verificați cantitatea și prețul."
+msgstr "Check the quantity and the price."
+
+msgid "Galben"
+msgstr "Yellow"
+
+msgid "**După nume**"
+msgstr "**By name**"
+
+msgid "Verificați că este același articol."
+msgstr "Make sure that it is the same item."
+
+msgid "Roșu"
+msgstr "Red"
+
+msgid "**Negăsit**"
+msgstr "**Not found**"
+
+msgid "Alegeți un produs sau o acțiune."
+msgstr "Select a product or an action."
+
+msgid "Fără culoare"
+msgstr "No color"
+
+msgid "**Ales manual**"
+msgstr "**Chosen manually**"
+
+msgid "Ați ales dumneavoastră produsul."
+msgstr "You selected the product."
+
+msgid "Pe un rând roșu, alegeți în **Produs** un produs existent. Dacă articolul chiar este nou, alegeți în **Acțiune** ① varianta **Creează produs nou**. Varianta **Ignoră** lasă linia în afara comenzii."
+msgstr "On a red row, select an existing product in **Product**. If the item is really new, select **Create new product** in **Action** ①. The **Ignore** option leaves the line out of the order."
+
+msgid "Apăsați **Importă** ③."
+msgstr "Click **Import** ③."
+
+msgid "![Previzualizarea cu un rând verde, unul galben și unul roșu](images/ifx_03.png)"
+msgstr "![The preview with one green, one yellow and one red row](images/ifx_03.png)"
+
+msgid "Previzualizarea cu un rând verde, unul galben și unul roșu"
+msgstr "The preview with one green, one yellow and one red row"
+
+msgid "Banda de explicații de deasupra tabelului este în engleză; culorile sunt cele din tabelul de mai sus. Dacă o comandă are deja linii, Odoo caută produsele numai între acestea. Un articol în plus apare roșu chiar dacă există în catalog, deci alegeți-l în **Produs**."
+msgstr "The explanation banner above the table is in English in all interface languages. The colors are those in the table above. If an order already has lines, Odoo searches for the products only among them. An additional item is shown in red even if it is in the catalog, so select it in **Product**."
+
+msgid "3. Citiți rezultatul și confirmați comanda"
+msgstr "3\\. Read the result and confirm the order"
+
+msgid "Secțiunea **Rezultat** ① arată ce s-a făcut: produsele create, liniile adăugate și compararea totalurilor. Factura furnizor nu se creează cât timp comanda nu este confirmată."
+msgstr "The **Result** section ① shows what was done: the created products, the added lines and the comparison of the totals. Odoo does not create the vendor bill while the order is not confirmed."
+
+msgid "![Rezultatul primului import](images/ifx_04.png)"
+msgstr "![The result of the first import](images/ifx_04.png)"
+
+msgid "Rezultatul primului import"
+msgstr "The result of the first import"
+
+msgid "Apăsați **Deschide comanda de achiziție**, butonul ② din imaginea de mai sus."
+msgstr "Click **Open Purchase Order**, button ② in the image above."
+
+msgid "Pe comandă, verificați liniile, unitățile ② și totalul."
+msgstr "On the order, check the lines, the units ② and the total."
+
+msgid "Apăsați **Confirmă comanda** ①."
+msgstr "Click **Confirm Order** ①."
+
+msgid "![Comanda completată din fișier](images/ifx_05.png)"
+msgstr "![The order filled in from the file](images/ifx_05.png)"
+
+msgid "Comanda completată din fișier"
+msgstr "The order filled in from the file"
+
+msgid "O linie nouă păstrează unitatea de pe factură, aici 2 duzini. O linie care era deja pe comandă își păstrează unitatea ei, iar Odoo convertește cantitatea și prețul: 2 duzini la 360 lei devin 24 de bucăți la 30 de lei."
+msgstr "A new line keeps the unit from the invoice, here 2 dozens. A line that was already on the order keeps its own unit, and Odoo converts the quantity and the price: 2 dozens at 360 lei become 24 units at 30 lei."
+
+msgid "Produsul nou este stocabil, dar nu are categorie, cod intern sau cost. Completați-le înainte de recepție și de confirmarea facturii, pentru că de categorie depind conturile."
+msgstr "The new product is storable, but it has no category, internal reference or cost. Fill them in before the receipt and before you confirm the bill, because the accounts depend on the category."
+
+msgid "4. Recepționați marfa"
+msgstr "4\\. Receive the goods"
+
+msgid "Pe comandă, apăsați **Primire**."
+msgstr "On the order, click **Receive**."
+
+msgid "Numărați marfa, corectați coloana **Cantitate** ② dacă este cazul și apăsați **Validează** ①."
+msgstr "Count the goods, correct the **Quantity** column ② if necessary and click **Validate** ①."
+
+msgid "Recepția lucrează în unitatea de stoc, deci cele 2 duzini apar ca 24 de bucăți."
+msgstr "The receipt uses the stock unit, so the 2 dozens are shown as 24 units."
+
+msgid "![Recepția, cu lămpile în bucăți](images/ifx_06.png)"
+msgstr "![The receipt, with the lamps in units](images/ifx_06.png)"
+
+msgid "Recepția, cu lămpile în bucăți"
+msgstr "The receipt, with the lamps in units"
+
+msgid "5. Creați factura furnizor"
+msgstr "5\\. Create the vendor bill"
+
+msgid "Reveniți pe comandă și repetați importul aceluiași fișier: **Import factură**, **Previzualizare**, **Importă**. Toate rândurile sunt acum verzi, iar factura preia din fișier numărul, data și scadența."
+msgstr "Go back to the order and import the same file again: **Import Invoice**, **Preview**, **Import**. All rows are now green, and the bill takes the number, the date and the due date from the file."
+
+msgid "Verificați rezultatul ① și apăsați **Vezi factura furnizor** ②."
+msgstr "Check the result ① and click **View Vendor Bill** ②."
+
+msgid "![Rezultatul cu factura creată](images/ifx_07.png)"
+msgstr "![The result with the created bill](images/ifx_07.png)"
+
+msgid "Rezultatul cu factura creată"
+msgstr "The result with the created bill"
+
+msgid "Comparați **Referință factură** ①, **Data facturii** ②, liniile ③ și totalul cu documentul furnizorului."
+msgstr "Compare the **Bill Reference** ①, the **Bill Date** ②, the lines ③ and the total with the vendor document."
+
+msgid "Verificați **Dată contabilă**: ea stabilește luna în care intră factura. Pentru o factură din luna trecută, Odoo propune ultima zi a acelei luni. TVA se deduce cel mai devreme în luna în care aveți factura, deci schimbați data dacă ați primit-o mai târziu. În exemplu, factura și marfa au sosit pe 2 ianuarie, așa că data contabilă este 2 ianuarie 2027. La un furnizor cu [TVA la încasare](../contabilitate/tva-incasare-achizitii.md), TVA se deduce la plată."
+msgstr "Check the **Accounting Date**: it sets the month in which the bill is recorded. For a bill from last month, Odoo proposes the last day of that month. In Romania, you can deduct the VAT at the earliest in the month in which you have the invoice, so change the date if you received it later. In the example, the invoice and the goods arrived on January 2, so the accounting date is January 2, 2027. For a vendor with [VAT on payment](../contabilitate/tva-incasare-achizitii.md), you deduct the VAT when you pay."
+
+msgid "Verificați conturile și taxele. Dacă țineți stocul permanent, pe liniile de marfă recepționată trebuie să fie 408, nu 607. Contul 607 direct pe factură, ca în exemplu, este corect numai la inventarul intermitent. Apoi apăsați **Confirmă** ④."
+msgstr "Check the accounts and the taxes. If you use perpetual inventory, the lines for received goods must have account 408, not 607. Account 607 (Expenses with goods for resale) directly on the bill, as in the example, is correct only for periodic inventory. Then click **Confirm** ④."
+
+msgid "![Factura furnizor în ciornă](images/ifx_08.png)"
+msgstr "![The draft vendor bill](images/ifx_08.png)"
+
+msgid "Factura furnizor în ciornă"
+msgstr "The draft vendor bill"
+
+msgid "6. Ce se memorează pentru data viitoare"
+msgstr "6\\. What Odoo remembers for the next time"
+
+msgid "Cu **Actualizează prețurile furnizorului** bifat, Odoo scrie pe produs, în lista de prețuri a furnizorului, **Cod produs furnizor**, prețul, moneda și unitatea. De aceea lampa, găsită prima dată după nume, este găsită a doua oară după cod."
+msgstr "With **Update vendor prices** selected, Odoo writes the **Vendor Product Code**, the price, the currency and the unit on the product, in the vendor pricelist. For this reason, the lamp, found by name the first time, is found by code the second time."
+
+msgid "Și o alegere greșită se memorează. Dacă ați importat un rând pe alt produs, corectați codul și prețul în produs, în fila **Achiziție**. Reducerile și prețurile pe trepte de cantitate nu se actualizează, deci verificați-le separat."
+msgstr "Odoo also remembers a wrong selection. If you imported a row on a different product, correct the code and the price on the product, on the **Purchase** tab. Odoo does not update discounts and quantity-tier prices, so check them separately."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Trimiteți XML-ul printr-un mesaj, o notă sau un e-mail pe comandă."
+msgstr "You send the XML in a message, a note or an email on the order."
+
+msgid "**Atenție:** importul pornește singur, fără previzualizare. Produsele necunoscute se creează, iar pe o comandă confirmată se validează recepția completă și se creează factura, chiar dacă marfa nu a sosit. Dacă s-a întâmplat, faceți returul recepției, altfel stocul și nota 371 = 408 rămân fără marfă. Pentru a verifica întâi, alegeți fișierul direct în fereastra **Import factură**."
+msgstr "**Warning:** the import starts automatically, without a preview. Odoo creates the unknown products. On a confirmed order, it validates the full receipt and creates the bill, even if the goods have not arrived. If this happens, return the receipt. Otherwise, the stock and the journal entry 371 = 408 remain without goods. To check first, select the file directly in the **Import Invoice** window."
+
+msgid "Apăsați **Încărcare** în lista de cereri de ofertă, cu un XML."
+msgstr "You click **Upload** in the list of requests for quotation, with an XML."
+
+msgid "Odoo creează comanda direct, fără previzualizare, și produse noi pentru liniile necunoscute. Verificați nota de import din istoric. Mesajul despre o eroare la import poate apărea chiar când liniile s-au completat."
+msgstr "Odoo creates the order directly, without a preview, and new products for the unknown lines. Check the import note in the chatter. The import error message can appear even when the lines were filled in."
+
+msgid "Comanda are activitatea **Import SPV necesită verificare**."
+msgstr "The order has the **SPV import needs review** activity."
+
+msgid "Citiți nota din istoric, rezolvați liniile sau totalul, apoi marcați activitatea ca efectuată."
+msgstr "Read the note in the chatter, fix the lines or the total, then mark the activity as done."
+
+msgid "Apare că unitatea nu este cunoscută sau compatibilă."
+msgstr "A message says that the unit is not known or not compatible."
+
+msgid "Cantitatea și prețul au rămas neconvertite. Corectați linia pe comandă."
+msgstr "The quantity and the price were not converted. Correct the line on the order."
+
+msgid "Apare că diferă cota de TVA."
+msgstr "A message says that the VAT rate is different."
+
+msgid "Verificați poziția fiscală a furnizorului și taxele comenzii înainte de a confirma factura."
+msgstr "Check the fiscal position of the vendor and the taxes of the order before you confirm the bill."
+
+msgid "Factura are altă cantitate decât recepția."
+msgstr "The bill quantity is different from the receipt quantity."
+
+msgid "Verificați recepția. Dacă marfa primită diferă de cea facturată, anunțați furnizorul."
+msgstr "Check the receipt. If the received goods differ from the invoiced goods, inform the vendor."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Importul facturii de furnizor cu AI: PDF și potrivirea produselor](import-factura-ai.md)"
+msgstr "[Import a vendor invoice with AI: PDF and product matching](import-factura-ai.md)"
+
+msgid "[Importul facturii pe comanda de achiziție](../contabilitate/importul-facturii-pe-comanda-de-achizitie.md)"
+msgstr "[Import of the bill on the purchase order](../contabilitate/importul-facturii-pe-comanda-de-achizitie.md)"
+
+msgid "[Facturi din SPV și comanda de achiziție](../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md)"
+msgstr "[Bills from SPV and the purchase order](../contabilitate/facturi-furnizori-spv-comanda-de-achizitie.md)"
+
+msgid "[Achiziție integrală de produse stocabile](achizitie-integrala-produse-stocabile.md)"
+msgstr "[Full purchase of storable products](achizitie-integrala-produse-stocabile.md)"
+

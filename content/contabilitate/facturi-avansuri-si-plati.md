@@ -3,6 +3,7 @@
 ```{toctree}
 :maxdepth: 1
 
+factura-romaneasca
 inregistrare-avans-client-pe-pro-forma
 facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091
 inregistrare-plata-bon-fiscal-cu-cui
