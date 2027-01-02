@@ -14,7 +14,7 @@ Clientul are trei căi:
 
 ![Pagina unei comenzi din portal, cu butonul Cere retur sau garanție pentru un produs](../images/rma_02_portal_buton_comanda.png)
 
-Meniul contului mai are opțiunea **Retururile mele**, cu lista cererilor. Butonul de pe comandă duce direct la produse.
+Meniul contului mai are opțiunea **Retururile mele**, cu lista cererilor. Butonul de pe comandă păstrează comanda, dar clientul alege întâi ce s-a întâmplat. Dacă comanda este în afara termenului pentru tipul ales, apare lista comenzilor.
 
 ## 2. Clientul alege ce s-a întâmplat
 
@@ -66,3 +66,5 @@ Clientul poate scrie mesaje pe pagina cererii. Vede doar cererile lui și ale fi
 | Comanda vine dintr-un marketplace, cu modulul de legătură instalat | clientul cere returul în contul de marketplace |
 
 Următorul articol: [Aprobarea cererii și trimiterea coletului](03-aprobarea-si-trimiterea-coletului.md).
+
+**Proces:** VZ025

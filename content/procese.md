@@ -263,6 +263,7 @@ procese/vanzari
 | VZ017 | [Livrare directă (dropshipping)](procese/vz017.md) | [Livrare directă de la furnizor la client](vanzari/livrare-directa-de-la-furnizor.md) |
 | VZ020 | [Vânzare de produse făcute la comandă (MTO)](procese/vz020.md) | [Vânzare de produse făcute la comandă (MTO)](vanzari/vanzare-de-produse-facute-la-comanda-mto.md) |
 | VZ021 | [Comandă de vânzare - livrare parțială fără restanță](procese/vz002.md) | [Comandă de vânzare - livrare cu restanță](vanzari/comanda-de-vanzare-livrare-cu-restanta.md) |
+| VZ025 | [Retururi și garanții cu cerere de retur (RMA)](procese/vz025.md) | [Retururi și garanții (RMA)](vanzari/retururi-si-garantii/01-retururi-si-garantii-rma.md)<br>[Cererea de retur din contul clientului](vanzari/retururi-si-garantii/02-cererea-de-retur-din-portal.md)<br>[Aprobarea cererii și trimiterea coletului](vanzari/retururi-si-garantii/03-aprobarea-si-trimiterea-coletului.md)<br>[Recepția coletului și verificarea produselor](vanzari/retururi-si-garantii/04-receptia-si-verificarea.md)<br>[Rezolvarea și închiderea cererii](vanzari/retururi-si-garantii/05-rezolvarea-si-inchiderea.md) |
 
 ## Website
 
