@@ -58,7 +58,9 @@ Postarea trece în starea **Programat**. Odoo o publică la data aleasă.
 - Verificați conturile, textul și imaginile.
 - Apăsați **Postează**.
 
-**Atenție:** postarea se publică imediat, fără o fereastră de confirmare. Verificați totul înainte.
+:::{warning}
+Postarea se publică imediat, fără o fereastră de confirmare. Verificați totul înainte.
+:::
 
 ## Cazuri speciale
 

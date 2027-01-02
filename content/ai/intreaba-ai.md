@@ -54,7 +54,9 @@ Primele două acțiuni deschid fereastra de redactare, astfel încât puteți co
 
 ![Nota internă pregătită din răspunsul asistentului, înainte de salvare](images/ask_05_nota.png)
 
-**Atenție:** asistentul poate greși sume, date și nume. Comparați răspunsul cu înregistrarea înainte de a-l trimite unui client sau de a lua o decizie pe baza lui.
+:::{important}
+Asistentul poate greși sume, date și nume. Comparați răspunsul cu înregistrarea înainte de a-l trimite unui client sau de a lua o decizie pe baza lui.
+:::
 
 ## Cazuri speciale
 

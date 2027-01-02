@@ -64,7 +64,9 @@ Fără termen de plată, proforma arată 100% din comandă.
 
 Numărul documentului are sufixul **/2**. Fără urmărirea plăților pe comenzi, suma este totalul minus prima linie a termenului de plată. Cu această urmărire, se scade încasarea.
 
-**Atenție:** fără urmărirea plăților, documentul presupune că avansul a fost încasat. Verificați încasarea înainte de trimitere.
+:::{important}
+Fără urmărirea plăților, documentul presupune că avansul a fost încasat. Verificați încasarea înainte de trimitere.
+:::
 
 Proforma nu este factură și nu se înregistrează în contabilitate. După ce clientul plătește, emiteți factura de avans cel târziu în 15 ale lunii următoare. Vedeți [Comandă de vânzare cu factură de avans](comanda-de-vanzare-cu-factura-de-avans.md).
 

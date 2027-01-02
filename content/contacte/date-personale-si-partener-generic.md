@@ -25,7 +25,9 @@ Câmpul **Mijloc de transport**, de exemplu numărul mașinii delegatului, este 
 
 Dacă CNP-ul este greșit, Odoo nu salvează contactul și afișează **CNP invalid**.
 
-**Atenție:** treceți CNP-ul în câmpul de CNP, nu în **TVA**.
+:::{warning}
+Treceți CNP-ul în câmpul de CNP, nu în **TVA**.
+:::
 
 ### CNP-ul și e-Factura
 

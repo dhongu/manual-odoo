@@ -66,7 +66,9 @@ Pentru invitații prin e-mail:
 - Completați **Destinatari** sau **E-mailuri suplimentare**.
 - Verificați subiectul și textul, apoi apăsați **Trimite**.
 
-**Atenție:** **Trimite** expediază invitațiile la toate adresele. Citiți întâi textul: șablonul implicit vorbește despre o certificare și conține o dată de exemplu.
+:::{important}
+**Trimite** expediază invitațiile la toate adresele. Citiți întâi textul: șablonul implicit vorbește despre o certificare și conține o dată de exemplu.
+:::
 
 ![Câmpurile pentru destinatarii invitației prin e-mail](images/son8_email.png)
 

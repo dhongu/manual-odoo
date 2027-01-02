@@ -37,7 +37,9 @@ Câmpul **Subiecte** îi dă agentului instrucțiuni și acțiuni suplimentare, 
 
 - Așteptați până când **Status** trece din **Se Procesează** în **Indexat**, deoarece agentul nu folosește sursa mai devreme.
 
-**Atenție:** oricine discută cu agentul poate afla informații din surse. Nu adăugați documente confidențiale la un agent folosit pe site.
+:::{warning}
+Oricine discută cu agentul poate afla informații din surse. Nu adăugați documente confidențiale la un agent folosit pe site.
+:::
 
 ## 3. Testați agentul
 

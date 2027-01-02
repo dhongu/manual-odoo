@@ -10,7 +10,9 @@ Acest articol descrie instrumentele primite de la clienți. Ecranul apare numai 
 - Facturile plătite cu instrumentul sunt confirmate.
 - **Data operației** este data notei contabile. Completați-o înainte de fiecare buton, cu data documentului.
 
-**Atenție:** butoanele de operație postează direct nota. După fiecare operație, **Data operației** revine la ziua curentă.
+:::{warning}
+Butoanele de operație postează direct nota. După fiecare operație, **Data operației** revine la ziua curentă.
+:::
 
 ## 1. Înregistrați instrumentul primit
 
@@ -56,7 +58,9 @@ Contul propus de Odoo poate fi altul decât cel al băncii dumneavoastră, deci 
 
 Când importați extrasele și nu alegeți 512102, încasarea apare de două ori în bancă. După import, potriviți linia din extras cu această notă.
 
-**Atenție:** **Onorat** este o stare finală. Instrumentul nu mai poate fi refuzat sau modificat.
+:::{warning}
+**Onorat** este o stare finală. Instrumentul nu mai poate fi refuzat sau modificat.
+:::
 
 ## 4. Înregistrați o decontare parțială
 
@@ -71,7 +75,9 @@ Faceți pasul dacă banca plătește numai o parte din sumă. Odoo face împreun
 
 În exemplu, din 4.840 lei banca plătește 3.000 lei. Restul de 1.840 lei revine în contul 4111, iar factura se redeschide cu această sumă.
 
-**Atenție:** **Onorat parțial** este o stare finală. Nu puteți face a doua decontare pe același instrument. Restul îl încasați ca plată pe factură. Puteți folosi și **Protest**.
+:::{warning}
+**Onorat parțial** este o stare finală. Nu puteți face a doua decontare pe același instrument. Restul îl încasați ca plată pe factură. Puteți folosi și **Protest**.
+:::
 
 ## 5. Marcați refuzul
 
@@ -104,7 +110,9 @@ Puteți da unui furnizor un BO sau o cambie aflată **În portofoliu**. Cecurile
 
 ## 8. Stingeți factura furnizorului
 
-**Atenție:** andosarea nu stinge singură factura furnizorului.
+:::{important}
+Andosarea nu stinge singură factura furnizorului.
+:::
 
 - Deschideți factura furnizorului.
 - Sub totaluri, la **Debit nealocat**, apăsați **Adaugă** pe linia andosării.

@@ -45,7 +45,9 @@ La **În stoc**, catalogul arată cantitatea din depozit.
 
 ![Produs cu cantitatea 2 și butonul Înapoi la sarcină încadrate](images/tpr_05_cantitate.png)
 
-**Atenție:** produsele le adaugă tehnicianul, din contul lui. Altfel Odoo poate lua stocul din alt depozit.
+:::{warning}
+Produsele le adaugă tehnicianul, din contul lui. Altfel Odoo poate lua stocul din alt depozit.
+:::
 
 ## 4. Verificați scăderea stocului
 

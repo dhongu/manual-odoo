@@ -91,8 +91,8 @@ msgstr "At the end of each month, the debt in foreign currency is revalued at th
 msgid "Contractul de leasing nu face această notă. O face o funcție separată: **Contabilitate → Contabilitate → Reevaluare valutară RO**. Meniul apare numai dacă funcția este instalată."
 msgstr "The leasing contract does not create this entry. A separate function creates it: **Accounting → Accounting → RO Currency Revaluation**. The menu appears only if the function is installed."
 
-msgid "**Atenție:** reevaluarea din Odoo nu scade principalul facturat în lei. Nu postați nota ei pentru 1671 și 1672 fără verificare."
-msgstr "**Warning:** the revaluation in Odoo does not subtract the principal invoiced in lei. Do not post its entry for 1671 and 1672 without a check."
+msgid "Reevaluarea din Odoo nu scade principalul facturat în lei. Nu postați nota ei pentru 1671 și 1672 fără verificare."
+msgstr "The revaluation in Odoo does not subtract the principal invoiced in lei. Do not post its entry for 1671 and 1672 without a check."
 
 msgid "Dacă ratele sunt facturate în lei, verificați datoria lunar:"
 msgstr "If the instalments are invoiced in lei, check the debt each month:"
@@ -175,8 +175,8 @@ msgstr "The leasing company issues a closing bill with the remaining principal, 
 msgid "Pașii se aplică dacă firma cumpără bunul. Dacă îl restituie, stabiliți notele prin politica contabilă. Pentru comisionul de închidere, stabiliți la fel contul și TVA."
 msgstr "The steps apply if the company buys the asset. If it returns the asset, set the entries according to the accounting policy. For the closing commission, set the account and the VAT in the same way."
 
-msgid "**Atenție:** cumpărarea în primele 12 luni se tratează la TVA ca livrare de la data predării. Verificați TVA înainte de închidere."
-msgstr "**Warning:** for VAT, a purchase in the first 12 months is treated as a supply from the handover date. Check the VAT before the closing."
+msgid "Cumpărarea în primele 12 luni se tratează la TVA ca livrare de la data predării. Verificați TVA înainte de închidere."
+msgstr "For VAT, a purchase in the first 12 months is treated as a supply from the handover date. Check the VAT before the closing."
 
 msgid "Introduceți factura în **Contabilitate → Furnizori → Facturi**, cu principalul pe 167100."
 msgstr "Enter the bill in **Accounting → Vendors → Bills**, with the principal on 167100."
@@ -202,8 +202,8 @@ msgstr "![The early closing window, with the bill and the remaining principal](i
 msgid "Fereastra de închidere anticipată, cu factura și principalul rămas"
 msgstr "The early closing window, with the bill and the remaining principal"
 
-msgid "**Atenție:** ratele rămase se anulează. Contractul devine **Finalizat**, cu **Rest de plată** zero."
-msgstr "**Warning:** the remaining instalments are cancelled. The contract becomes **Closed**, with a **Remaining Amount** of zero."
+msgid "Ratele rămase se anulează. Contractul devine **Finalizat**, cu **Rest de plată** zero."
+msgstr "The remaining instalments are cancelled. The contract becomes **Closed**, with a **Remaining Amount** of zero."
 
 msgid "Exemplu: contractul din secțiunea 5, început la 01.01.2025, este închis la 31.12.2026, după 24 de luni. Factura are principal 53.804,14 lei și TVA 11.298,87 lei. Odoo trece 29.091,70 lei de pe 167200 pe 167100."
 msgstr "Example: the contract in section 5, which started on 01/01/2025, is closed on 12/31/2026, after 24 months. The bill has principal 53,804.14 lei and VAT 11,298.87 lei. Odoo moves 29,091.70 lei from 167200 to 167100."

@@ -34,7 +34,9 @@ Unele bunuri nu se pot returna prin retragere, de exemplu cele făcute după spe
 
 Dacă excepția este valabilă pentru o categorie întreagă, selectați-o pe categoria de produse.
 
-**Atenție:** marcați numai produsele care se încadrează într-o excepție din lege. Clientul vede excepția în pagina de retragere.
+:::{warning}
+Marcați numai produsele care se încadrează într-o excepție din lege. Clientul vede excepția în pagina de retragere.
+:::
 
 ## 3. Verificați termenul pe comandă
 

@@ -20,7 +20,10 @@ Dezmembrarea desface un produs finit în componentele din lista de materiale. Pr
 - Dacă produsul provine dintr-o comandă de producție, selectați **Comanda de Producție**. Odoo completează **Produs** și **Listă de materiale**.
 - Altfel, selectați **Produs** și **Listă de materiale**.
 - Verificați **Cantitate**. Cu o comandă sursă, Odoo propune toată cantitatea produsă, deci modificați-o dacă desfaceți mai puțin.
-- **Atenție:** **Dezmembrare** mișcă stocul și înregistrează notele contabile. Comanda efectuată nu se poate șterge.
+
+  :::{warning}
+  **Dezmembrare** mișcă stocul și înregistrează notele contabile. Comanda efectuată nu se poate șterge.
+  :::
 - Apăsați **Dezmembrare**.
 
 ![Comanda de dezmembrare în ciornă, cu comanda sursă, produsul, cantitatea 1 și butonul Dezmembrare încadrate](images/dez_02_comanda.png)
@@ -52,7 +55,9 @@ Componentele revin în stoc, iar produsul finit iese din stoc.
 
 Dacă produsul a fost fabricat într-un an anterior, cereți acordul contabilului înainte de dezmembrare.
 
-**Atenție:** Odoo readuce toate componentele ca fiind bune. Dacă unele sunt deteriorate sau lipsesc, anunțați contabilul și folosiți procesul-verbal de dezmembrare, dacă îl aveți instalat.
+:::{warning}
+Odoo readuce toate componentele ca fiind bune. Dacă unele sunt deteriorate sau lipsesc, anunțați contabilul și folosiți procesul-verbal de dezmembrare, dacă îl aveți instalat.
+:::
 
 ## Când folosiți procesul-verbal de dezmembrare
 

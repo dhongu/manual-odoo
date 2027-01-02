@@ -8,7 +8,9 @@ Funcțiile AI din Odoo folosesc un cont ChatGPT sau Google Gemini, pe care îl c
 - Creați un cont pentru acces prin API la OpenAI, la Google sau la ambii furnizori, apoi generați câte o cheie.
 - Stabiliți în companie ce date pot fi trimise unui furnizor extern, mai ales dacă lucrați cu date personale.
 
-**Atenție:** furnizorul facturează separat cererile făcute cu cheia dumneavoastră. Verificați tarifele și limitele de consum în contul de la furnizor, înainte de a da acces întregii echipe.
+:::{important}
+Furnizorul facturează separat cererile făcute cu cheia dumneavoastră. Verificați tarifele și limitele de consum în contul de la furnizor, înainte de a da acces întregii echipe.
+:::
 
 ## 1. Alegeți furnizorul potrivit
 
@@ -33,7 +35,9 @@ Dacă vreți toate funcțiile din acest capitol, conectați ambele conturi.
 
 ![Setările aplicației AI, cu ① contul ChatGPT, ② contul Google Gemini și ③ butonul Salvează](images/che_01_setari.png)
 
-**Atenție:** nu trimiteți cheia prin e-mail sau prin chat. Oricine o are poate face cereri care se plătesc din contul companiei.
+:::{important}
+Nu trimiteți cheia prin e-mail sau prin chat. Oricine o are poate face cereri care se plătesc din contul companiei.
+:::
 
 ## 3. Verificați conexiunea
 

@@ -23,7 +23,9 @@ Faceți acest pas o singură dată.
 
 Un cont din această listă este închis cu soldul lui, pe partea corectă. Stabiliți lista prin politica contabilă.
 
-**Atenție:** verificați în **Plan de Conturi** tipul conturilor 475 și 478. Planul standard le creează ca **Alte venituri**. Tipul corect este **Datorii Curente** sau **Pasivele Imobilizate**, după termen.
+:::{important}
+Verificați în **Plan de Conturi** tipul conturilor 475 și 478. Planul standard le creează ca **Alte venituri**. Tipul corect este **Datorii Curente** sau **Pasivele Imobilizate**, după termen.
+:::
 
 Nu validați închiderea înainte de această verificare. Altfel, subvențiile și veniturile în avans din aceste conturi ajung pe 121.
 
@@ -44,7 +46,9 @@ Nu validați închiderea înainte de această verificare. Altfel, subvențiile �
 - Completați **Date**, de la prima la ultima zi a lunii.
 - Apăsați **Generează declarație**.
 
-**Atenție:** fereastra propune alt tip și luna precedentă. Verificați tipul și datele.
+:::{important}
+Fereastra propune alt tip și luna precedentă. Verificați tipul și datele.
+:::
 
 ![Fereastra Începe un audit, cu tipul de închidere P&L, perioada și butonul Generează declarație](images/i121_02_inchidere_noua.png)
 
@@ -63,7 +67,9 @@ Nu validați închiderea înainte de această verificare. Altfel, subvențiile �
 
 ## 4. Validați închiderea
 
-**Atenție:** **Validează** generează și postează direct nota de închidere.
+:::{warning}
+**Validează** generează și postează direct nota de închidere.
+:::
 
 Butonul apare numai după ce toate verificările sunt **Revizuit**.
 
@@ -118,7 +124,9 @@ Odoo nu face automat această notă. Înregistrați-o manual în anul nou:
 | Profit rămas | 121 | 1171 |
 | Pierdere | 1171 | 121 |
 
-**Atenție:** în anul nou, **Balanța de verificare** arată soldul inițial al contului 121 pe rândul **Rezultat reportat**. După notă, 121 și acest rând au sume egale, cu semn opus.
+:::{important}
+În anul nou, **Balanța de verificare** arată soldul inițial al contului 121 pe rândul **Rezultat reportat**. După notă, 121 și acest rând au sume egale, cu semn opus.
+:::
 
 ## Cazuri speciale
 

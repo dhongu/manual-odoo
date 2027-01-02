@@ -2,7 +2,9 @@
 
 Îmbinarea unește contactele duplicate într-o singură fișă. Documentele fișelor absorbite trec pe fișa păstrată.
 
-**Atenție:** îmbinarea este definitivă. Odoo șterge fișele absorbite. Verificați că este aceeași persoană sau aceeași firmă.
+:::{warning}
+Îmbinarea este definitivă. Odoo șterge fișele absorbite. Verificați că este aceeași persoană sau aceeași firmă.
+:::
 
 Îmbinarea mută și facturile din lunile închise. Declarațiile și e-Facturile deja trimise nu se modifică. O declarație refăcută ulterior folosește datele fișei păstrate.
 

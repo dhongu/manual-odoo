@@ -59,7 +59,9 @@ Fereastra are și aceste câmpuri:
 | **Zile până la învechire** | Numărul de zile după care sarcina rămasă în etapă este considerată învechită |
 | **Trimite o solicitare de evaluare a clientului** | Cere clientului o evaluare în această etapă |
 
-**Atenție:** un șablon de e-mail sau de SMS trimite mesaje clientului. Verificați șablonul înainte de a-l alege.
+:::{warning}
+Un șablon de e-mail sau de SMS trimite mesaje clientului. Verificați șablonul înainte de a-l alege.
+:::
 
 ## 5. Pliați o etapă
 

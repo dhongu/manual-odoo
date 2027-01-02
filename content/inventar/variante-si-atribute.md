@@ -33,7 +33,9 @@ La **Creare variantă**, selectați:
 - **Dinamic**: Odoo creează varianta doar când o adăugați într-o comandă de vânzare;
 - **Niciodată**: atributul nu creează variante. Valoarea se alege pe comandă și nu are stoc separat.
 
-**Atenție:** după ce atributul este folosit pe un produs, nu mai puteți schimba **Creare variantă**.
+:::{important}
+După ce atributul este folosit pe un produs, nu mai puteți schimba **Creare variantă**.
+:::
 
 ## 4. Adăugați valorile
 
@@ -52,7 +54,9 @@ La **Creare variantă**, selectați:
 
 Puteți alege doar unele valori ale atributului. Odoo afișează numărul de variante pe butonul **Variante**.
 
-**Atenție:** dacă adăugați un atribut pe un produs deja folosit, Odoo creează variante noi. Variantele vechi se arhivează, cu stocul lor, sau se șterg dacă nu au fost folosite. Mutați sau inventariați stocul înainte.
+:::{warning}
+Dacă adăugați un atribut pe un produs deja folosit, Odoo creează variante noi. Variantele vechi se arhivează, cu stocul lor, sau se șterg dacă nu au fost folosite. Mutați sau inventariați stocul înainte.
+:::
 
 ![Produs cu două atribute și șase variante](images/var_02_produs_atribute.png)
 
@@ -80,7 +84,9 @@ Lista arată atributele, prețul, costul și stocul fiecărei variante. Prețul 
 
 ![Fișa unei variante, cu valorile atributelor sub nume](images/var_05_varianta.png)
 
-**Atenție:** un preț introdus manual pe variantă se pierde când modificați prețul produsului sau prețul suplimentar. Pentru diferențe stabile, folosiți prețul suplimentar.
+:::{warning}
+Un preț introdus manual pe variantă se pierde când modificați prețul produsului sau prețul suplimentar. Pentru diferențe stabile, folosiți prețul suplimentar.
+:::
 
 Pentru o variantă care nu se mai vinde, arhivați-o, nu o ștergeți. Astfel păstrați istoricul.
 

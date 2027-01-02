@@ -67,7 +67,9 @@ La intervale scurte, Odoo propune minimum 15 minute. Cu mai mulți tehnicieni, f
 
 ## 7. Trimiteți raportul (opțional)
 
-**Atenție:** **Trimite** expediază e-mailul către client și nu se poate retrage. Verificați adresa.
+:::{warning}
+**Trimite** expediază e-mailul către client și nu se poate retrage. Verificați adresa.
+:::
 
 - Apăsați **Trimite raport**.
 
@@ -79,7 +81,9 @@ La intervale scurte, Odoo propune minimum 15 minute. Cu mai mulți tehnicieni, f
 
 ## 8. Finalizați sarcina
 
-**Atenție:** **Marchează ca efectuat** validează livrarea produselor și generează nota contabilă. Verificați cantitățile înainte.
+:::{warning}
+**Marchează ca efectuat** validează livrarea produselor și generează nota contabilă. Verificați cantitățile înainte.
+:::
 
 - Apăsați **Marchează ca efectuat**.
 

@@ -82,9 +82,13 @@ Comanda este în starea **Ofertă trimisă**, pentru că plata prin transfer nu 
 
 ![Comanda confirmată, cu butonul Livrare](images/cmd10_comanda.png)
 
-**Atenție:** la validare, Odoo poate cere confirmarea unui SMS către client. Trimiteți-l numai dacă vreți acest lucru.
+:::{important}
+La validare, Odoo poate cere confirmarea unui SMS către client. Trimiteți-l numai dacă vreți acest lucru.
+:::
 
-**Atenție:** banii încasați înainte de livrare sunt un avans. Emiteți factura cel târziu în ziua de 15 a lunii următoare încasării, chiar dacă marfa nu a fost livrată. Recomandat: emiteți-o imediat după încasare.
+:::{warning}
+Banii încasați înainte de livrare sunt un avans. Emiteți factura cel târziu în ziua de 15 a lunii următoare încasării, chiar dacă marfa nu a fost livrată. Recomandat: emiteți-o imediat după încasare.
+:::
 
 TVA se datorează pentru perioada încasării, dacă firma nu aplică regimul special de scutire. Întrebați contabilul.
 

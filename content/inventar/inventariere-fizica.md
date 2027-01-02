@@ -56,7 +56,9 @@ Dacă găsiți un produs care nu apare în listă, adăugați-l.
 - Verificați câmpul **Locație** și selectați locația numărată.
 - Apăsați **Confirmă**.
 
-**Atenție:** dacă nu schimbați locația, produsul poate ajunge pe altă locație decât cea numărată.
+:::{important}
+Dacă nu schimbați locația, produsul poate ajunge pe altă locație decât cea numărată.
+:::
 
 ![Adăugarea unui produs găsit pe raft, cu locația Raft C](images/inv_05_adaugare_produs.png)
 
@@ -109,7 +111,9 @@ Aplicarea diferențelor schimbă cantitatea și valoarea stocului. Un minus scad
 
 La lipsuri, TVA-ul dedus se ajustează de regulă, dacă nu dovediți distrugerea, pierderea sau furtul. Contabilul stabilește ajustarea.
 
-**Atenție:** dacă **Dată contabilă** este goală, nota are data zilei în care aplicați, nu **Data inventarierii**. Pentru un inventar de sfârșit de lună, completați **Dată contabilă**. Înainte de aplicare, trimiteți contabilului lista diferențelor.
+:::{important}
+Dacă **Dată contabilă** este goală, nota are data zilei în care aplicați, nu **Data inventarierii**. Pentru un inventar de sfârșit de lună, completați **Dată contabilă**. Înainte de aplicare, trimiteți contabilului lista diferențelor.
+:::
 
 Dacă firma folosește închiderea de inventar pentru România, nu apăsați **Generare note contabile** pe documentul creat din această listă. Diferența poate fi deja înregistrată, iar butonul o poate înregistra a doua oară. Anunțați contabilul.
 

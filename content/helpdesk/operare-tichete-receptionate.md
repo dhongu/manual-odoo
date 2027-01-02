@@ -34,7 +34,9 @@ Implicit, filtrul **Afișare** ascunde tichetele din etapele pliate, de exemplu 
 
 ![Bara de etape și butoanele de mesaj și notă](images/opt_03_etapa_mesaj.png)
 
-**Atenție:** unele etape trimit un e-mail automat la mutare.
+:::{note}
+Unele etape trimit un e-mail automat la mutare.
+:::
 
 ## 4. Planificați o intervenție
 

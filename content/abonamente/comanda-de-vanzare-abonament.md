@@ -17,7 +17,9 @@ Când perioada facturată trece în altă lună, Odoo împarte venitul pe luni. 
 
 ![Setarea Înregistrări de venituri amânate, cu contul 472 încadrat](images/su_15_cont_amanare.png)
 
-**Atenție:** în Odoo standard, contul propus la instalare poate fi greșit, de exemplu un cont din grupa 16. Verificați contul înainte de prima factură. Setarea cere drepturi de contabilitate.
+:::{important}
+În Odoo standard, contul propus la instalare poate fi greșit, de exemplu un cont din grupa 16. Verificați contul înainte de prima factură. Setarea cere drepturi de contabilitate.
+:::
 
 ## 1. Creați oferta
 
@@ -52,7 +54,9 @@ Comanda primește starea **În desfășurare**. Odoo completează **Următoarea 
 
 Odoo facturează singur abonamentele scadente, printr-o acțiune programată zilnică.
 
-**Atenție:** acțiunea programată confirmă factura și o trimite clientului prin e-mail, fără să vă întrebe. Verificați datele înainte de scadență.
+:::{warning}
+Acțiunea programată confirmă factura și o trimite clientului prin e-mail, fără să vă întrebe. Verificați datele înainte de scadență.
+:::
 
 E-mailul nu înlocuiește e-Factura. Transmiteți factura în SPV în cel mult 5 zile lucrătoare de la emitere, și pentru firme, și pentru persoane fizice. Verificați **Stare E-Factura** pe fiecare factură.
 
@@ -69,7 +73,9 @@ Puteți factura și manual:
 
 ![Fereastra de trimitere a facturii, cu bifa Trimite E-Factura către SPV](images/su_13_trimite.png)
 
-**Atenție:** confirmarea înregistrează factura în contabilitate. Cât timp factura este ciornă, acțiunea programată sare peste abonament.
+:::{important}
+Confirmarea înregistrează factura în contabilitate. Cât timp factura este ciornă, acțiunea programată sare peste abonament.
+:::
 
 ![Ciorna facturii cu perioada abonamentului](images/su_12_ciorna.png)
 
@@ -97,7 +103,9 @@ După facturare, **Următoarea factură client** trece la perioada următoare. B
 - **Reînnoire**: Odoo creează o ofertă nouă, care începe la data următoarei facturi.
 - **Închide**: alegeți data și **Motiv**, apoi apăsați **Trimite** din fereastră.
 
-**Atenție:** la închidere, Odoo nu returnează singur suma pentru zilele nefolosite. Dacă ați convenit returnarea, faceți o notă de credit din factura inițială, numai pentru perioada neprestată. Păstrați taxa din factura inițială. Transmiteți nota și în e-Factura, apoi verificați soldul contului 472 și **Următoarea factură client**.
+:::{important}
+La închidere, Odoo nu returnează singur suma pentru zilele nefolosite. Dacă ați convenit returnarea, faceți o notă de credit din factura inițială, numai pentru perioada neprestată. Păstrați taxa din factura inițială. Transmiteți nota și în e-Factura, apoi verificați soldul contului 472 și **Următoarea factură client**.
+:::
 
 ## Cazuri speciale
 

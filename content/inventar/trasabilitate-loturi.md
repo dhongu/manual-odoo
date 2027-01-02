@@ -60,7 +60,9 @@ La confirmarea comenzii, Odoo rezervă loturile după strategia categoriei. În 
 
 - Apăsați **Validează**.
 
-**Atenție:** lotul din Odoo trebuie să fie cel livrat. Altfel, raportul de trasabilitate arată alt client decât cel care a primit marfa.
+:::{important}
+Lotul din Odoo trebuie să fie cel livrat. Altfel, raportul de trasabilitate arată alt client decât cel care a primit marfa.
+:::
 
 ## 5. Urmăriți traseul unui lot
 

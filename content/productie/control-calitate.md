@@ -49,7 +49,9 @@ Dacă valoarea este în afara limitelor, Odoo afișează intervalul acceptat. Ap
 
 ![Mesajul de verificare eșuată, cu valoarea măsurată și cu limitele](images/cal_05_esec.png)
 
-**Atenție:** o verificare eșuată nu blochează transferul. Dacă porniți verificarea cu **Validează**, Odoo poate finaliza transferul imediat după răspunsul **Eșuat**. Începeți întotdeauna cu **Verificări Calitate** și validați numai după ce ați decis ce faceți cu marfa.
+:::{important}
+O verificare eșuată nu blochează transferul. Dacă porniți verificarea cu **Validează**, Odoo poate finaliza transferul imediat după răspunsul **Eșuat**. Începeți întotdeauna cu **Verificări Calitate** și validați numai după ce ați decis ce faceți cu marfa.
+:::
 
 ## 3. Tratați produsele neconforme
 

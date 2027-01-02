@@ -37,7 +37,11 @@ Nota din exemplu, pentru un utilaj de 9.600 lei, amortizat cu 500 lei și casat 
 
 Mijlocul fix trece în starea **Închis**, iar amortizările viitoare nepostate dispar. Implicit, luna casării nu se amortizează. Dacă nota acelei luni era deja postată, Odoo o elimină.
 
-Dacă bunul a fost reevaluat, Odoo trece rezerva rămasă din 105 pe 117500. **Atenție:** această notă se postează direct, chiar la **Casează**.
+Dacă bunul a fost reevaluat, Odoo trece rezerva rămasă din 105 pe 117500.
+
+:::{warning}
+Această notă se postează direct, chiar la **Casează**.
+:::
 
 După casare, deschideți pagina **Informații RO**. În grupul **Casare**, completați numărul deciziei, motivul și comisia.
 
@@ -70,7 +74,9 @@ Exemplu: un transpalet de 24.000 lei, amortizat cu 1.250 lei, vândut cu 20.000 
 
 Creanța clientului merge automat pe contul 461.
 
-**Atenție:** dacă firma folosește **Contabilitate Storno**, nota diferă de tabel. Odoo pune 213 la **Debit** și 281 la **Credit**, ambele cu minus. Soldurile sunt corecte, dar rulajele nu.
+:::{warning}
+Dacă firma folosește **Contabilitate Storno**, nota diferă de tabel. Odoo pune 213 la **Debit** și 281 la **Credit**, ambele cu minus. Soldurile sunt corecte, dar rulajele nu.
+:::
 
 Dacă modificați numai sumele, Odoo pune semnul minus la loc după salvare. Refaceți liniile înainte de **Postează**:
 
@@ -80,7 +86,9 @@ Dacă modificați numai sumele, Odoo pune semnul minus la loc după salvare. Ref
 - Adăugați a treia linie: 658300, cu 22.750 la **Debit**.
 - Salvați și verificați sumele, apoi apăsați **Postează**.
 
-**Atenție:** păstrați ordinea liniilor. În altă ordine, registrul arată o valoare rămasă pentru bunul vândut.
+:::{warning}
+Păstrați ordinea liniilor. În altă ordine, registrul arată o valoare rămasă pentru bunul vândut.
+:::
 
 La vânzarea cu câștig, câmpul **Cont Pierderi** nu apare. Odoo folosește atunci contul salvat la o casare sau o vânzare anterioară. Dacă firma nu are încă acest cont, Odoo oprește operațiunea cu un mesaj. Cereți consultantului să îl completeze.
 
@@ -88,7 +96,9 @@ La vânzarea cu câștig, câmpul **Cont Pierderi** nu apare. Odoo folosește at
 
 Reevaluarea se face la sfârșitul exercițiului financiar, pentru toată categoria din care face parte bunul. Cereți raportul evaluatorului.
 
-**Atenție:** postați mai întâi amortizarea lunii.
+:::{important}
+Postați mai întâi amortizarea lunii.
+:::
 
 - Deschideți mijlocul fix și pagina **Informații RO**.
 - Apăsați **Reevaluează mijlocul fix**.
@@ -100,7 +110,9 @@ Reevaluarea se face la sfârșitul exercițiului financiar, pentru toată catego
 
 ![Fereastra de reevaluare cu data, metoda, valoarea justă și contul de rezervă](images/mfo_04_reevaluare.png)
 
-**Atenție:** notele de reevaluare se postează direct.
+:::{warning}
+Notele de reevaluare se postează direct.
+:::
 
 Exemplu, metoda **Netă**: un mobilier de 7.500 lei, amortizat cu 416,67 lei, este reevaluat la 8.000 lei. Odoo postează două note, la sfârșitul lunii:
 
@@ -130,7 +142,9 @@ La metoda **Brută**, introduceți **Cost de înlocuire brut** și deprecierea d
 
 Alegeți contul 231 dacă factura lucrării este deja înregistrată pe 231. Cu 404, datoria ar apărea de două ori. Costul se amortizează pe durata rămasă a bunului.
 
-**Atenție:** nota are data zilei următoare. Dacă alegeți 31 decembrie, nota intră pe 1 ianuarie. Pentru anul curent, completați 30 decembrie.
+:::{important}
+Nota are data zilei următoare. Dacă alegeți 31 decembrie, nota intră pe 1 ianuarie. Pentru anul curent, completați 30 decembrie.
+:::
 
 ## 4. Puneți în funcțiune din 231
 
@@ -144,7 +158,9 @@ Folosiți acest pas când ați strâns costurile unei investiții în contul 231
 
 ![Fereastra de punere în funcțiune cu două facturi din contul 231](images/mfo_05_punere_functiune.png)
 
-**Atenție:** nota contabilă se postează direct. În exemplu: 213100 debit 35.000 lei, 231000 credit 35.000 lei.
+:::{warning}
+Nota contabilă se postează direct. În exemplu: 213100 debit 35.000 lei, 231000 credit 35.000 lei.
+:::
 
 Mijlocul fix apare în ciornă, cu modelul de pe cont. Verificați modelul, durata și jurnalul. Generați numărul de inventar, apoi confirmați-l.
 
@@ -188,7 +204,9 @@ Valoarea și amortizarea nu se schimbă.
 
 În exemplu, un compresor de 8.000 lei este încă în ciornă. De aceea, registrul diferă de balanță cu 8.000 lei. După confirmarea bunului, diferența este zero.
 
-**Atenție:** avertizările nu opresc închiderea, iar amortizarea se postează direct. Verificați luna înainte. O lună neterminată nu se poate închide. Managerul contabil poate apoi apăsa **Blochează perioada**.
+:::{important}
+Avertizările nu opresc închiderea, iar amortizarea se postează direct. Verificați luna înainte. O lună neterminată nu se poate închide. Managerul contabil poate apoi apăsa **Blochează perioada**.
+:::
 
 ## 7. Verificați registrul imobilizărilor
 

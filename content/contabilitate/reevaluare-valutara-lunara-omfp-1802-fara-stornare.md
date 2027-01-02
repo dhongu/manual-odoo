@@ -13,7 +13,9 @@ Diferențele rămân definitive: Odoo nu le stornează în luna următoare. Ecra
 - Cursul BNR din ultima zi bancară a lunii este în **Contabilitate → Configurare → Valute**. BNR îl publică în jurul orei 13. Cursul preluat automat are în listă data zilei următoare publicării.
 - Facturile, plățile și extrasele lunii sunt înregistrate.
 
-**Atenție:** dacă lipsește cursul din ultima zi bancară, Odoo folosește un curs mai vechi și nu vă avertizează.
+:::{warning}
+Dacă lipsește cursul din ultima zi bancară, Odoo folosește un curs mai vechi și nu vă avertizează.
+:::
 
 În exemplu, reevaluarea este la 30.11.2026. Ziua este sărbătoare legală, deci se folosește cursul din 27.11.2026: 5,10 lei pentru 1 EUR și 4,50 lei pentru 1 USD. Soldurile sunt:
 
@@ -38,7 +40,9 @@ Lista pornește cu filtrul **Postată**. Ștergeți filtrul dacă vreți să ved
 
 Numele se generează din lună și an, de exemplu „Reevaluare valutară 11/2026”.
 
-**Atenție:** pentru o companie există o singură reevaluare pe aceeași dată, chiar dacă este anulată. Mesajul este „Există deja o reevaluare pentru această dată și companie.”
+:::{important}
+Pentru o companie există o singură reevaluare pe aceeași dată, chiar dacă este anulată. Mesajul este „Există deja o reevaluare pentru această dată și companie.”
+:::
 
 ![Reevaluarea nouă, cu data, jurnalul și butonul Calculează](images/rvl_02_reevaluare_noua.png)
 
@@ -57,7 +61,9 @@ Odoo afișează o linie pentru fiecare cont, partener și valută. Băncile și 
 
 ## 4. Postați nota contabilă
 
-**Atenție:** **Postează nota** înregistrează direct nota contabilă. Pentru corecție folosiți **Anulează**, nu modificați nota.
+:::{warning}
+**Postează nota** înregistrează direct nota contabilă. Pentru corecție folosiți **Anulează**, nu modificați nota.
+:::
 
 - Apăsați **Postează nota**.
 

@@ -30,7 +30,9 @@ Starea **Neindexat** apare când ANAF nu a răspuns cu un index. Odoo caută fac
 
 După mai mult de 3 zile, Odoo marchează factura **Respins** și cere să o duplicați.
 
-**Atenție:** nu duplicați factura imediat, deoarece rămân două facturi confirmate pentru aceeași vânzare.
+:::{warning}
+Nu duplicați factura imediat, deoarece rămân două facturi confirmate pentru aceeași vânzare.
+:::
 
 - Căutați factura în SPV.
 - Dacă factura există în SPV, nu o retrimiteți și anunțați contabilul.
@@ -44,9 +46,13 @@ Dacă firma folosește resetarea trimiterii:
 
 Odoo caută factura numai în mesajele SPV din ultima zi. Dacă o găsește, nu resetează nimic. Dacă nu o găsește, o trece în **Respins**, iar dumneavoastră o trimiteți din nou.
 
-**Atenție:** la o factură trimisă de mai mult de o zi, căutarea din Odoo nu este suficientă. Dacă nu ați verificat direct în SPV, puteți trimite factura de două ori.
+:::{important}
+La o factură trimisă de mai mult de o zi, căutarea din Odoo nu este suficientă. Dacă nu ați verificat direct în SPV, puteți trimite factura de două ori.
+:::
 
-**Atenție:** nu apăsați butonul imediat după trimitere, deoarece ANAF poate încă prelucra factura. Butonul nu verifică cât timp a trecut.
+:::{warning}
+Nu apăsați butonul imediat după trimitere, deoarece ANAF poate încă prelucra factura. Butonul nu verifică cât timp a trecut.
+:::
 
 ## 3. Trimitere automată
 
@@ -58,7 +64,9 @@ Dacă firma folosește trimiterea automată, Odoo trimite zilnic în SPV facturi
 
 Pentru un client din altă țară, întrebați contabilul dacă factura se trimite în SPV. Odoo nu o trimite automat.
 
-**Atenție:** trimiterea automată este activă de la instalare. Corectați o factură înainte de ziua următoare.
+:::{important}
+Trimiterea automată este activă de la instalare. Corectați o factură înainte de ziua următoare.
+:::
 
 Termenul de trimitere este de 5 zile lucrătoare de la emitere, dar nu mai târziu de 5 zile lucrătoare de la data-limită de emitere. Data-limită este ziua 15 a lunii următoare livrării, prestării sau încasării avansului. Respingerea nu prelungește termenul. Verificați zilnic facturile fără stare, deoarece trimiterea automată poate trimite o factură și după termen.
 

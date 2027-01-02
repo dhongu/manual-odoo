@@ -50,7 +50,9 @@ La **Aprobare**, în secțiunea **Cereri Concediu**, selectați cine aprobă cer
 | **Solicită un document justificativ** | Angajatul vede că are de atașat un document. |
 | **Permite limita negativă** | Soldul poate coborî sub zero, până la limita pe care o completați. |
 
-**Atenție:** pentru concediul de odihnă, nu bifați **Ignoră sărbătorile legale**.
+:::{important}
+Pentru concediul de odihnă, nu bifați **Ignoră sărbătorile legale**.
+:::
 
 Salvați cu pictograma de nor de lângă titlu.
 

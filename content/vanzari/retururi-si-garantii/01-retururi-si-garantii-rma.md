@@ -57,9 +57,13 @@ Taxa de pe o linie se poate modifica doar în intervalul motivului.
 
 ![Lista Motive de retur, cu cele trei categorii desfășurate](../images/rm_20_motive.png)
 
-**Atenție:** la garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite, inclusiv transportul. Lăsați taxa 0 pe motivele de garanție și bifați **Transportul de retur îl plătim noi**.
+:::{important}
+La garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite, inclusiv transportul. Lăsați taxa 0 pe motivele de garanție și bifați **Transportul de retur îl plătim noi**.
+:::
 
-**Atenție:** motivul **M-am răzgândit** vine cu taxă minimă de 10%. Dacă un consumator cere returul în termenul legal, tratați cererea ca retragere, fără taxă.
+:::{important}
+Motivul **M-am răzgândit** vine cu taxă minimă de 10%. Dacă un consumator cere returul în termenul legal, tratați cererea ca retragere, fără taxă.
+:::
 
 Opțional, completați **Retururi → Configurare → Etichete** și **Motive de închidere**, pentru raportare.
 

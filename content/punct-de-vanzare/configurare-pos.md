@@ -86,7 +86,9 @@ Odoo poate tipări un rezumat al comenzii, separat de bonul fiscal. Aspectul lui
 
 ![Secțiunea Bancnote și Bonuri cu antetul, tipărirea automată și bonul simplu](images/cfg_05_bonuri.png)
 
-**Atenție:** acest document nu este bon fiscal și nu îl înlocuiește. Bonul fiscal îl tipărește casa de marcat (vedeți [Bon fiscal din punctul de vânzare: configurare](bon-pos-configurare.md)).
+:::{warning}
+Acest document nu este bon fiscal și nu îl înlocuiește. Bonul fiscal îl tipărește casa de marcat (vedeți [Bon fiscal din punctul de vânzare: configurare](bon-pos-configurare.md)).
+:::
 
 ## 8. Faceți o vânzare de probă
 

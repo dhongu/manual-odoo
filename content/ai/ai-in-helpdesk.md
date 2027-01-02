@@ -20,7 +20,9 @@
 
 Pentru informații destinate numai colegilor, folosiți **Înregistrează ca Notă**, pe care clientul nu o vede.
 
-**Atenție:** asistentul cunoaște tichetul, nu și procedurile companiei. Pentru răspunsuri bazate pe documentația proprie, creați un [agent AI](agenti-ai.md) cu sursele potrivite și puneți-i întrebarea lui.
+:::{important}
+Asistentul cunoaște tichetul, nu și procedurile companiei. Pentru răspunsuri bazate pe documentația proprie, creați un [agent AI](agenti-ai.md) cu sursele potrivite și puneți-i întrebarea lui.
+:::
 
 ## 2. Completați automat prioritatea
 
@@ -47,7 +49,9 @@ Cu o regulă de automatizare, asistentul poate citi descrierea fiecărui tichet 
 
 - Comparați câteva tichete reale cu prioritatea pe care ați fi ales-o manual și completați criteriile, dacă diferă.
 
-**Atenție:** o regulă cu **La creare** se aplică tuturor tichetelor noi. Pentru o singură echipă, apăsați **Adaugă condiție** pe regulă și filtrați după echipă.
+:::{note}
+O regulă cu **La creare** se aplică tuturor tichetelor noi. Pentru o singură echipă, apăsați **Adaugă condiție** pe regulă și filtrați după echipă.
+:::
 
 ## 4. Răspundeți înainte de apariția tichetului
 

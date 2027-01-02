@@ -35,7 +35,9 @@ Sus, Odoo afișează totalurile **De Depus**, **Asteapta aprobare** și **În a�
 - La **Plătit de**, selectați **Angajat (pentru a rambursa)** sau **Companie**.
 - Salvați cu pictograma de nor.
 
-**Atenție:** dacă ați primit avans spre decontare, nu folosiți **Angajat (pentru a rambursa)**. Justificați avansul prin decont, împreună cu contabilul.
+:::{important}
+Dacă ați primit avans spre decontare, nu folosiți **Angajat (pentru a rambursa)**. Justificați avansul prin decont, împreună cu contabilul.
+:::
 
 **Angajat (pentru a rambursa)** înseamnă că ați plătit din banii proprii și firma vă rambursează suma.
 
@@ -57,7 +59,9 @@ Odoo afișează documentul lângă formular. După aprobare, nu mai puteți adă
 
 ![Cheltuiala cu bonul atașat, afișat în dreapta formularului](images/ch_03_chitanta.png)
 
-**Sfat:** din listă, butonul **Încărcare** creează câte o cheltuială în ciornă pentru fiecare fișier. Apoi completați **Descriere**, **Categorie** și **Total**.
+:::{tip}
+Din listă, butonul **Încărcare** creează câte o cheltuială în ciornă pentru fiecare fișier. Apoi completați **Descriere**, **Categorie** și **Total**.
+:::
 
 ## 4. Trimiteți cheltuiala spre aprobare
 

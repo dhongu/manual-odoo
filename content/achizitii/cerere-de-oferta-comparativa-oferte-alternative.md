@@ -68,7 +68,9 @@ Odoo întreabă **Cum rămâne cu cererile alternative de cotații?**
 - **Păstrează alternative**: Odoo confirmă comanda și lasă celelalte cereri deschise.
 - **Renunță**: nu se confirmă nimic.
 
-**Atenție:** dacă ați ales produse de la mai mulți furnizori, apăsați **Păstrează alternative**. Altfel, Odoo anulează și cererea celuilalt furnizor ales.
+:::{warning}
+Dacă ați ales produse de la mai mulți furnizori, apăsați **Păstrează alternative**. Altfel, Odoo anulează și cererea celuilalt furnizor ales.
+:::
 
 - Deschideți a doua cerere câștigătoare și apăsați **Confirmă comanda**.
 - Apăsați **Anulează** pe cererile rămase fără produse alese.

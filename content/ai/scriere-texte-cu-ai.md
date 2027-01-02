@@ -41,7 +41,9 @@ Odoo inserează textul la începutul mesajului, deasupra conținutului din șabl
 
 - Ștergeți formulele de salut care se repetă și verificați datele, apoi trimiteți mesajul.
 
-**Atenție:** sunteți responsabil pentru conținutul trimis. Verificați prețurile, termenele și promisiunile din text, deoarece asistentul poate adăuga informații care nu sunt în ofertă.
+:::{warning}
+Sunteți responsabil pentru conținutul trimis. Verificați prețurile, termenele și promisiunile din text, deoarece asistentul poate adăuga informații care nu sunt în ofertă.
+:::
 
 ## Cazuri speciale
 

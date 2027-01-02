@@ -20,7 +20,9 @@ La casă, prețul vine de pe fișa produsului, dintr-o listă de prețuri sau di
 
 Când **Control preț** este activ, butonul **Preț** apare blocat pentru casierii cu drepturi de bază.
 
-**Atenție:** Odoo nu limitează procentul reducerii de linie. Dacă aveți o limită, comunicați-o casierilor și verificați zilnic reducerile. Casierii trecuți la **Drepturi minime** nu pot da reduceri.
+:::{important}
+Odoo nu limitează procentul reducerii de linie. Dacă aveți o limită, comunicați-o casierilor și verificați zilnic reducerile. Casierii trecuți la **Drepturi minime** nu pot da reduceri.
+:::
 
 ## 2. Creați o listă de prețuri
 

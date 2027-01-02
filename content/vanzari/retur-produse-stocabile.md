@@ -86,7 +86,9 @@ Odoo calculează diferența dintre cantitatea livrată și cea facturată. Rezul
 
 Nota de credit corectează factura și păstrează cota de TVA de pe factura inițială.
 
-**Atenție:** emiteți nota în luna returului. Recomandăm cel târziu 15 ale lunii următoare, deoarece apoi clientul plătitor de TVA emite autofactură.
+:::{warning}
+Emiteți nota în luna returului. Recomandăm cel târziu 15 ale lunii următoare, deoarece apoi clientul plătitor de TVA emite autofactură.
+:::
 
 Transmiteți nota în e-Factura în cel mult 5 zile lucrătoare de la emitere.
 

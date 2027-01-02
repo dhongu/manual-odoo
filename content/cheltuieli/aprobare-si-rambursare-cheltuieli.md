@@ -19,11 +19,13 @@ Lista afișează cheltuielile în starea **Trimis**.
 
 - Deschideți cheltuiala și verificați documentul, suma și **Taxe incluse**.
 
-**Atenție:** Odoo completează taxa implicită a produsului. Deduceți TVA de pe un bon fiscal numai dacă:
+:::{important}
+Odoo completează taxa implicită a produsului. Deduceți TVA de pe un bon fiscal numai dacă:
 
 - codul de TVA al firmei este tipărit pe bon de casa de marcat, nu scris de mână;
 - bonul are cel mult 100 euro, cu TVA;
 - cheltuiala este pentru activitatea taxabilă a firmei.
+:::
 
 Altfel, ștergeți taxa înainte de aprobare. Peste 100 euro, cereți factură. La cheltuielile cu mașini folosite și în interes personal, TVA se deduce de regulă 50%.
 
@@ -56,10 +58,12 @@ Dacă luna cheltuielii este închisă, întrebați contabilul.
 
 Odoo creează o chitanță de cumpărare confirmată, cu angajatul la **Furnizor**. Pentru suma de rambursat, Odoo folosește contul de datorii din fișa de contact a angajatului.
 
-**Atenție:** contul implicit este 401, pentru furnizori. Datoria față de angajat se ține pe 4281. Înainte de prima cheltuială, contabilul face această setare, o dată pentru fiecare angajat:
+:::{important}
+Contul implicit este 401, pentru furnizori. Datoria față de angajat se ține pe 4281. Înainte de prima cheltuială, contabilul face această setare, o dată pentru fiecare angajat:
 
 - creează un analitic 4281 de tip **De plătit**, cu reconciliere;
 - îl pune pe contactul angajatului, la contul de datorii.
+:::
 
 - Apăsați **Plătește**.
 

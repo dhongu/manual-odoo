@@ -63,7 +63,9 @@ La vehicule de cel mult 3.500 kg și 9 scaune, folosite și personal, TVA se ded
 
 În exemplu, rata 1 are principal 2.614,99, dobândă 800,00, comision 50,00 și TVA 727,65: total 4.192,64 lei.
 
-**Atenție:** după activare, parametrii financiari și ratele nu se mai pot modifica. Verificați graficul înainte.
+:::{warning}
+După activare, parametrii financiari și ratele nu se mai pot modifica. Verificați graficul înainte.
+:::
 
 - Apăsați **Activează contractul**.
 
@@ -79,7 +81,9 @@ Activarea nu creează mijlocul fix pentru amortizare.
 - Creați bunul din lista **Active**, cu valoarea din nota de activare (140.000 lei).
 - Completați-l și confirmați-l după articolul [Mijloace fixe](mijloace-fixe.md), de la pasul 5.
 
-**Atenție:** nu faceți altă factură sau notă pe 213300. Valoarea este deja înregistrată la activare.
+:::{important}
+Nu faceți altă factură sau notă pe 213300. Valoarea este deja înregistrată la activare.
+:::
 
 ## 4. Înregistrați facturile ratelor
 
@@ -123,7 +127,9 @@ Odoo compară principalul, dobânda și comisionul de pe factură cu rata aleas�
 
 Corectați factura. Dacă diferența este reală, bifați **Acceptă diferențele față de grafic** și completați motivul.
 
-**Atenție:** o diferență acceptată la principal rămâne pe contul de datorie. Stabiliți nota de corecție prin politica contabilă, altfel contractul nu se poate finaliza.
+:::{warning}
+O diferență acceptată la principal rămâne pe contul de datorie. Stabiliți nota de corecție prin politica contabilă, altfel contractul nu se poate finaliza.
+:::
 
 ## 5. Rulați notele de sfârșit de lună
 
@@ -134,7 +140,9 @@ O parte din datoria pe termen lung trece lunar pe termen scurt.
 
 ![Notele de reclasificare sub un an, cu nota de la 31 octombrie](images/lef_05_note_luna.png)
 
-**Atenție:** notele se postează direct. În exemplu, la 31 octombrie: 167200 debit 2.832,03 lei, 167100 credit 2.832,03 lei.
+:::{warning}
+Notele se postează direct. În exemplu, la 31 octombrie: 167200 debit 2.832,03 lei, 167100 credit 2.832,03 lei.
+:::
 
 Odoo face notele numai pentru lunile încheiate. Dobânda dintre ultima scadență și sfârșitul perioadei nu se calculează automat. Înregistrați-o manual (666000 = 168710) și stornați nota la începutul lunii următoare.
 

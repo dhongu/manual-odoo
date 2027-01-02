@@ -48,7 +48,9 @@ Cererea devine **Comandă de achiziție**. Odoo creează recepția și afișeaz�
 
 Recepția trece în starea **Efectuat** și marfa intră în stoc. La recepția obișnuită, Odoo nu generează notă contabilă. Nota apare la factură.
 
-**Atenție:** dacă factura nu sosește până la sfârșitul lunii, marfa trebuie înregistrată pe contul **408**. Dacă știți dinainte că factura întârzie, folosiți recepția pe aviz.
+:::{important}
+Dacă factura nu sosește până la sfârșitul lunii, marfa trebuie înregistrată pe contul **408**. Dacă știți dinainte că factura întârzie, folosiți recepția pe aviz.
+:::
 
 ![Recepția validată, în starea Efectuat](images/ac001_06_receptie_efectuata.png)
 

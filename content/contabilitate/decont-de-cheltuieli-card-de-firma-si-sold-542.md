@@ -22,13 +22,17 @@ La cardul de firmă nu apare câmpul **Avans** cu suma.
 
 - Introduceți cheltuielile și apăsați **Validează**.
 
-**Atenție:** **Validează** postează direct notele.
+:::{warning}
+**Validează** postează direct notele.
+:::
 
 ![Elementele de jurnal ale unui decont cu card de firmă](images/dct_11_card_firma_note.png)
 
 În exemplu, chitanța este 625 și 4426 = 401. Plata cu cardul este 401 = 5125, fără 542. Angajatului i se datorează doar diurna de 42,50 lei, plătită din jurnalul de plată.
 
-**Atenție:** nota fără 542 se potrivește plăților făcute direct din contul firmei către furnizor. Sumele date angajatului pe card ca avans se înregistrează pe 542, într-un analitic distinct. Stabiliți varianta prin politica contabilă.
+:::{note}
+Nota fără 542 se potrivește plăților făcute direct din contul firmei către furnizor. Sumele date angajatului pe card ca avans se înregistrează pe 542, într-un analitic distinct. Stabiliți varianta prin politica contabilă.
+:::
 
 O retragere de numerar cu cardul firmei se decontează separat, prin virament.
 
@@ -36,7 +40,9 @@ O retragere de numerar cu cardul firmei se decontează separat, prin virament.
 
 Folosiți această variantă când banii se înregistrează din casă sau din extras, iar soldul pe 542 se urmărește pe angajat.
 
-**Atenție:** în această variantă, Odoo nu calculează termenul de justificare. Urmăriți-l separat: 3 zile lucrătoare de la întoarcere sau 4 de la primirea avansului, în localitate.
+:::{important}
+În această variantă, Odoo nu calculează termenul de justificare. Urmăriți-l separat: 3 zile lucrătoare de la întoarcere sau 4 de la primirea avansului, în localitate.
+:::
 
 - Deschideți jurnalul de casă, de bancă sau al cardului.
 - În pagina **Note contabile** ①, bifați ② **Avansul și lichidarea prin extras de bancă / registru de casă**.

@@ -2,7 +2,9 @@
 
 Un mijloc fix este un bun pe care firma îl folosește mai mult de un an și care are cel puțin valoarea prevăzută de lege. Pentru bunurile intrate din anul fiscal 2026, pragul fiscal este de 5.000 lei. Factura de furnizor creează mijlocul fix, iar Odoo calculează apoi amortizarea.
 
-**Atenție:** Odoo nu verifică pragul de valoare. Stabiliți prin politica contabilă încadrarea bunului și durata de amortizare.
+:::{warning}
+Odoo nu verifică pragul de valoare. Stabiliți prin politica contabilă încadrarea bunului și durata de amortizare.
+:::
 
 ## Înainte de a începe
 
@@ -20,7 +22,9 @@ Un mijloc fix este un bun pe care firma îl folosește mai mult de un an și car
 
 ![Modelul de amortizare cu cele două conturi și jurnalul](images/mfa_01_model.png)
 
-**Atenție:** modelele încărcate pot primi un jurnal nepotrivit, de exemplu cel al declarațiilor fiscale. Verificați jurnalul pe fiecare model folosit.
+:::{important}
+Modelele încărcate pot primi un jurnal nepotrivit, de exemplu cel al declarațiilor fiscale. Verificați jurnalul pe fiecare model folosit.
+:::
 
 ## 2. Verificați contul de imobilizări
 
@@ -73,7 +77,9 @@ Lista mijloacelor fixe este în **Contabilitate → Contabilitate → Active și
 - Verificați **Model activ**, **Metodă**, **Durată**, **Cont de Devalorizare**, **Cont de cheltuieli** și **Jurnal**.
 - Apăsați **Generează nr. inventar** sau completați **Nr. inventar** manual.
 
-**Atenție:** verificați modelul la fiecare bun. Contul 213300 poate propune modelul pentru autoturisme, iar 213200 pe cel pentru aparate de măsură. Pentru o utilitară sau un calculator, schimbați modelul.
+:::{important}
+Verificați modelul la fiecare bun. Contul 213300 poate propune modelul pentru autoturisme, iar 213200 pe cel pentru aparate de măsură. Pentru o utilitară sau un calculator, schimbați modelul.
+:::
 
 În pagina **Informații RO** ①:
 
@@ -99,7 +105,9 @@ Alegeți **Conform planului fiscal (RO)** numai dacă firma are aceeași politic
 
 ## 6. Confirmați mijlocul fix
 
-**Atenție:** notele pentru lunile deja trecute se postează imediat. Verificați datele și conturile înainte de confirmare.
+:::{important}
+Notele pentru lunile deja trecute se postează imediat. Verificați datele și conturile înainte de confirmare.
+:::
 
 - Apăsați **Confirmă** ⑤.
 
@@ -121,7 +129,9 @@ Notele lunilor următoare rămân în ciornă și se postează la data lor.
 
 ### Amortizarea cumulată în anul următor
 
-**Atenție:** la 1 ianuarie, **Balanța de verificare** nu reportează soldul conturilor 28x. Suma apare în **Rezultat reportat**, deși nu este rezultat.
+:::{warning}
+La 1 ianuarie, **Balanța de verificare** nu reportează soldul conturilor 28x. Suma apare în **Rezultat reportat**, deși nu este rezultat.
+:::
 
 În exemplu, contul 281300 are sold creditor 1.114,58 lei la 31.12.2026. În balanța pe ianuarie 2027, contul nu mai apare.
 

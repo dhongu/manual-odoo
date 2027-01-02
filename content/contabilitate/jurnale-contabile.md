@@ -43,7 +43,9 @@ Odoo propune un număr de forma prefix, an și număr de ordine. Dacă firma con
 - Înlocuiți numărul propus cu cel dorit, de exemplu **FCTD-00150**, apoi confirmați factura.
 - Creați a doua factură și verificați că numărul continuă corect, în exemplul nostru cu **FCTD-00151**.
 
-**Atenție:** verificați cu grijă prima factură, deoarece toate numerele următoare îi preiau forma.
+:::{important}
+Verificați cu grijă prima factură, deoarece toate numerele următoare îi preiau forma.
+:::
 
 ## 4. Completați setările avansate
 

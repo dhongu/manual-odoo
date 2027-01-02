@@ -22,7 +22,9 @@ Această variantă apare numai dacă funcția este instalată la dumneavoastră.
 
 În exemplu, 20 EUR la cursul 5,10 înseamnă 102 lei. Pentru 50 de bucăți, nota facturii este: **371** debit 5.100 lei, **4426** debit 1.071 lei și **401** credit 6.171 lei.
 
-**Atenție:** dacă schimbați **Data facturii**, Odoo readuce cursul din sistem. Scrieți cursul furnizorului după ce ați completat data.
+:::{important}
+Dacă schimbați **Data facturii**, Odoo readuce cursul din sistem. Scrieți cursul furnizorului după ce ați completat data.
+:::
 
 Totalul și TVA-ul din Odoo trebuie să fie identice cu factura primită. Dacă prin contract plătiți la cursul din ziua plății, anunțați contabilul (668 sau 768).
 

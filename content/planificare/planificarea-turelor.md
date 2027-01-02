@@ -28,7 +28,9 @@ Planificați turele angajaților în calendar. Apoi publicați turele, ca angaja
 
 ## 3. Publicați tura
 
-**Atenție:** la **Publicare & Trimitere**, Odoo trimite angajatului programul prin e-mail. E-mailul nu se poate retrage.
+:::{important}
+La **Publicare & Trimitere**, Odoo trimite angajatului programul prin e-mail. E-mailul nu se poate retrage.
+:::
 
 - Pentru o singură tură, apăsați pe tură, apoi **Editați** și **Publicare & Trimitere**.
 

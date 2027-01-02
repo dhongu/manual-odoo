@@ -48,7 +48,9 @@ Antetele și subsolurile sunt fișiere PDF pe care Odoo le adaugă înaintea și
 
 ![Oferta nouă, cu câmpul Formular ofertă încadrat](images/vz009_04_alegere.png)
 
-**Atenție:** selectarea șablonului înlocuiește liniile deja introduse. Alegeți șablonul înainte de a adăuga linii.
+:::{important}
+Selectarea șablonului înlocuiește liniile deja introduse. Alegeți șablonul înainte de a adăuga linii.
+:::
 
 Odoo completează liniile, termenii și data de expirare.
 

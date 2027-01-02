@@ -67,7 +67,9 @@ Salvați trimiterea cu pictograma de salvare.
 - În **Destinatari**, scrieți adresa dumneavoastră.
 - Apăsați **Trimite test**.
 
-**Atenție:** testul trimite un e-mail real la adresele din câmp.
+:::{warning}
+Testul trimite un e-mail real la adresele din câmp.
+:::
 
 ![Fereastra Test mail, cu adresa completată și butonul Trimite test](images/mem6_test.png)
 
@@ -87,7 +89,9 @@ Pentru trimiterea imediată:
 - Citiți fereastra de confirmare.
 - Apăsați **Trimite la toți** sau **Anulează**.
 
-**Atenție:** un e-mail trimis nu mai poate fi retras. Verificați lista, subiectul și textul.
+:::{warning}
+Un e-mail trimis nu mai poate fi retras. Verificați lista, subiectul și textul.
+:::
 
 ![Fereastra de confirmare, cu butoanele Trimite la toți și Anulează](images/mem8_confirmare.png)
 

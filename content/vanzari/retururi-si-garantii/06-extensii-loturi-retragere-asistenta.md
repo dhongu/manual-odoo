@@ -42,17 +42,23 @@ Clientul primește pe e-mail fișa de retur, cu un mesaj care nu vorbește despr
 
 Clientul fără cont deschide pagina returului din linkul **Retururile mele** al mesajului. Acolo poate scrie mesaje, de exemplu numărul de expediere. Butoanele din pagină cer autentificare.
 
-**Atenție:** oricine are linkul poate vedea returul și poate scrie pe pagina lui.
+:::{important}
+Oricine are linkul poate vedea returul și poate scrie pe pagina lui.
+:::
 
 Continuați cu recepția, verificarea și **Notă credit**, ca la orice retur.
 
 Pentru **Rezolvat** cu **Returnăm banii**, cererea cere **IBAN pentru returnarea banilor**, chiar dacă banii se întorc pe card.
 
-**Atenție:** returnați banii în cel mult 14 zile de la data la care ați primit declarația de retragere. Folosiți aceeași metodă de plată, dacă nu ați convenit alta cu clientul. Puteți aștepta până primiți produsele sau dovada că au fost trimise, dacă nu v-ați oferit să le ridicați dumneavoastră.
+:::{important}
+Returnați banii în cel mult 14 zile de la data la care ați primit declarația de retragere. Folosiți aceeași metodă de plată, dacă nu ați convenit alta cu clientul. Puteți aștepta până primiți produsele sau dovada că au fost trimise, dacă nu v-ați oferit să le ridicați dumneavoastră.
+:::
 
 Apoi, pe retragere, apăsați **Marchează ca rambursat**.
 
-**Atenție:** faceți o singură notă de credit pe retragere. Nota creată din cerere cuprinde doar produsele. La retragerea din toată comanda, adăugați în ciornă și costul livrării standard plătit de client.
+:::{warning}
+Faceți o singură notă de credit pe retragere. Nota creată din cerere cuprinde doar produsele. La retragerea din toată comanda, adăugați în ciornă și costul livrării standard plătit de client.
+:::
 
 Motivul rezervat retragerii nu apare în formularul din portal.
 

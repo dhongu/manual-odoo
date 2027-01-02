@@ -49,7 +49,9 @@ Dacă niciun operator nu este conectat, vizitatorul primește un mesaj și poate
 
 Agentul implicit **Livechat AI Agent** poate crea și piste din conversații. Le deschideți cu butonul **Piste** de pe formularul agentului.
 
-**Atenție:** vizitatorii pot scrie date personale în chat, iar textul ajunge la furnizorul AI. Menționați acest lucru în politica de confidențialitate a site-ului.
+:::{important}
+Vizitatorii pot scrie date personale în chat, iar textul ajunge la furnizorul AI. Menționați acest lucru în politica de confidențialitate a site-ului.
+:::
 
 ## Cazuri speciale
 
