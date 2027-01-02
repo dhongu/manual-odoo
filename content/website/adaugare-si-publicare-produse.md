@@ -41,7 +41,9 @@ Verificați pe site cum apare prețul. Setarea **Afișează prețurile produselo
 - **Fără taxe**: un preț de 180 lei apare ca 180,00 lei;
 - **Taxe incluse**: același preț apare cu TVA.
 
-**Atenție:** pentru vânzările către persoane fizice, afișați prețurile cu toate taxele incluse. Afișați și costul livrării înainte de trimiterea comenzii.
+:::{important}
+Pentru vânzările către persoane fizice, afișați prețurile cu toate taxele incluse. Afișați și costul livrării înainte de trimiterea comenzii.
+:::
 
 ## 4. Adăugați imagini
 

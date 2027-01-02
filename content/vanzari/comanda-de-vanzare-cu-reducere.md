@@ -48,13 +48,17 @@ Odoo recalculează suma, taxele și totalul. Valoarea fără taxe scade la 1.800
 
 Valoarea fără taxe devine 1.710 lei, iar totalul devine 2.069,10 lei. Dacă liniile au taxe diferite, Odoo face câte o linie de reducere pentru fiecare taxă.
 
-**Atenție:** linia de reducere nu se recalculează. Dacă modificați comanda, ștergeți linia de reducere și aplicați reducerea din nou.
+:::{warning}
+Linia de reducere nu se recalculează. Dacă modificați comanda, ștergeți linia de reducere și aplicați reducerea din nou.
+:::
 
 ## 4. Confirmați comanda și facturați
 
 - Verificați totalul și apăsați **Confirmă**.
 
-**Atenție:** cu o linie de reducere și facturare pe **Cantități livrate**, nu facturați înainte de livrare. Odoo creează atunci o notă de credit doar pentru reducere. Dacă ați creat-o, ștergeți ciorna.
+:::{warning}
+Cu o linie de reducere și facturare pe **Cantități livrate**, nu facturați înainte de livrare. Odoo creează atunci o notă de credit doar pentru reducere. Dacă ați creat-o, ștergeți ciorna.
+:::
 
 - Validați întâi livrarea.
 - Apoi apăsați **Crează factura**, selectați **Factură normală** și apăsați **Creează ciornă**.

@@ -59,7 +59,9 @@ Avizul însoțește marfa pe drum atunci când factura se emite mai târziu. Fac
 
 Dacă firma livrează mereu pe bază de aviz, bifați **România - Este aviz** pe tipul operațiunii de livrare. Livrările noi vor avea atunci bifa pusă.
 
-**Atenție:** avizul nu înlocuiește codul UIT din e-Transport, acolo unde legea îl cere. Contabilul vă spune pentru ce transporturi este obligatoriu.
+:::{important}
+Avizul nu înlocuiește codul UIT din e-Transport, acolo unde legea îl cere. Contabilul vă spune pentru ce transporturi este obligatoriu.
+:::
 
 ## 5. Tipăriți bonul de consum și nota de transfer
 

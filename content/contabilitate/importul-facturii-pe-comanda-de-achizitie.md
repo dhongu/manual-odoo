@@ -15,7 +15,9 @@ Dacă identifică toate liniile după cod sau cod de bare și totalul corespunde
 
 Pe o comandă care are deja linii, Odoo caută produsele numai între liniile comenzii. Un produs din factură care lipsește din comandă apare **Negăsit**, chiar dacă există în Odoo.
 
-**Atenție:** importul schimbă cantitatea și prețul din comandă după factură, chiar și pe o comandă confirmată. Totalul corespunde după schimbare, deci importul direct nu vă întreabă. Comparați comanda cu factura și citiți istoricul comenzii.
+:::{warning}
+Importul schimbă cantitatea și prețul din comandă după factură, chiar și pe o comandă confirmată. Totalul corespunde după schimbare, deci importul direct nu vă întreabă. Comparați comanda cu factura și citiți istoricul comenzii.
+:::
 
 ## 2. Verificați previzualizarea
 
@@ -35,7 +37,9 @@ Pe o comandă care are deja linii, Odoo caută produsele numai între liniile co
 
 Produsele care lipseau din comandă se adaugă ca linii noi, chiar dacă avertismentul din fereastră spune altceva. Linia cu **Ignoră** nu ajunge pe comandă. Fereastra arată rezultatul: diferențele de total, produsele create și liniile neasociate.
 
-**Atenție:** linia ignorată lipsește și din factura furnizor creată prin import. Adăugați-o pe factura ciornă, cu contul și taxa potrivite.
+:::{important}
+Linia ignorată lipsește și din factura furnizor creată prin import. Adăugați-o pe factura ciornă, cu contul și taxa potrivite.
+:::
 
 Un produs nou nu are categorie și nici cod intern. Completați-le și verificați politica de facturare.
 

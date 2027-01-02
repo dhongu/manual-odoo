@@ -76,7 +76,9 @@ Butonul **Rezumă cu AI** trimite cifrele unui serviciu de AI, deci folosiți-l 
 
 ## 6. Generați nota de regularizare, numai după verificare
 
-**Atenție:** Odoo postează nota imediat, pentru toate conturile de stoc. Verificați întâi cauza cu **Explică diferența** și stabiliți data cu contabilul.
+:::{warning}
+Odoo postează nota imediat, pentru toate conturile de stoc. Verificați întâi cauza cu **Explică diferența** și stabiliți data cu contabilul.
+:::
 
 Cu localizarea contabilă instalată, notele se fac la fiecare mișcare. Închiderea nu este un pas lunar obligatoriu.
 

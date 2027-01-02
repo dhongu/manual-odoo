@@ -16,7 +16,9 @@ Atribuiți lista unui client, iar Odoo calculează prețul pe ofertele lui. Pre�
 
 ![Setările de vânzări, cu opțiunea Liste de prețuri încadrată](images/vz006_01_setari.png)
 
-**Atenție:** dacă debifați opțiunea, Odoo arhivează listele de prețuri active.
+:::{important}
+Dacă debifați opțiunea, Odoo arhivează listele de prețuri active.
+:::
 
 ## 2. Creați lista
 
@@ -47,7 +49,9 @@ Atribuiți lista unui client, iar Odoo calculează prețul pe ofertele lui. Pre�
 
 **Rotunjește la** aduce prețul la un multiplu al valorii. **Taxă suplimentară** este o sumă adăugată după rotunjire.
 
-**Sfat:** pentru prețuri terminate în 9,99, rotunjiți la 10 și puneți suplimentul -0,01.
+:::{tip}
+Pentru prețuri terminate în 9,99, rotunjiți la 10 și puneți suplimentul -0,01.
+:::
 
 Pentru o regulă de la o anumită cantitate, completați **Cantitate minimă**. Pentru o perioadă, completați **Perioadă de valabilitate**, inclusiv ora de sfârșit.
 
@@ -92,7 +96,9 @@ Din lista de produse puteți porni aceeași fereastră: bifați produsele și se
 
 ![Fereastra Aplică formula, cu butonul Aplică încadrat](images/vz006_09_formula_masa.png)
 
-**Atenție:** un calcul nou îl înlocuiește pe cel vechi. Câmpurile nebifate rămân neschimbate.
+:::{warning}
+Un calcul nou îl înlocuiește pe cel vechi. Câmpurile nebifate rămân neschimbate.
+:::
 
 ## Căutați regulile într-o listă separată
 
@@ -115,7 +121,9 @@ Funcția există dacă firma are instalată opțiunea de monedă a prețurilor. 
 
 **Preț vânzare** se citește apoi în această monedă, iar **Cost** rămâne în moneda companiei. Odoo convertește la cursul zilei.
 
-**Atenție:** schimbarea monedei nu convertește prețurile existente. De exemplu, 600 de lei devin 600 de euro. Actualizați prețurile după schimbare.
+:::{important}
+Schimbarea monedei nu convertește prețurile existente. De exemplu, 600 de lei devin 600 de euro. Actualizați prețurile după schimbare.
+:::
 
 ## Cazuri speciale
 

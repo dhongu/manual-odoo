@@ -48,7 +48,9 @@ Dacă marfa sosește înaintea facturii, bifați **Recepție pe aviz**: marfa se
 - Verificați **Moneda** și cursul afișat sub monedă.
 - Apăsați **Confirmă**.
 
-**Atenție:** Odoo folosește cursul de la **Data facturii**. Pentru marfă, regula contabilă cere cursul BNR de la data recepției.
+:::{warning}
+Odoo folosește cursul de la **Data facturii**. Pentru marfă, regula contabilă cere cursul BNR de la data recepției.
+:::
 
 Dacă cele două cursuri diferă, anunțați contabilul înainte de confirmare. Nu modificați singur cursul: se schimbă și TVA-ul.
 

@@ -13,7 +13,9 @@ Fluxul folosește aplicațiile **Vânzări**, **Inventar** și **Contabilitate**
 - Câmpul **Cont plată în avans** din setările de contabilitate conține contul avansurilor de la clienți, de exemplu 419.
 - Alegeți contul împreună cu contabilul. Fără cont setat, avansul poate ajunge greșit în venituri.
 
-**Atenție:** dacă avansul ține de o comandă de vânzare, emiteți factura din comandă. Nu emiteți avansul și din meniul de contabilitate, ca să nu îl dublați.
+:::{warning}
+Dacă avansul ține de o comandă de vânzare, emiteți factura din comandă. Nu emiteți avansul și din meniul de contabilitate, ca să nu îl dublați.
+:::
 
 ## 1. Creați și confirmați comanda
 
@@ -63,11 +65,15 @@ Comanda are acum secțiunea **Avansuri**, cu linia avansului și numărul factur
 
 - Apăsați **Livrare**, verificați cantitățile și apăsați **Validează**.
 
-**Sfat:** dacă firma livrează numai după încasare, verificați plata avansului înainte de livrare.
+:::{tip}
+Dacă firma livrează numai după încasare, verificați plata avansului înainte de livrare.
+:::
 
 ## 5. Creați factura finală
 
-**Atenție:** creați factura finală după livrare. Înainte de livrare, **Factură normală** generează aici o notă de credit pentru avans. Nu confirmați acel document.
+:::{important}
+Creați factura finală după livrare. Înainte de livrare, **Factură normală** generează aici o notă de credit pentru avans. Nu confirmați acel document.
+:::
 
 - În comandă, apăsați **Crează factura** și selectați **Factură normală**.
 - Verificați câmpul **Deja facturat**, care arată avansurile confirmate.

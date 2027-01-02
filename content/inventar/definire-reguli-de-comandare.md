@@ -76,7 +76,9 @@ Odoo afișează numărul comenzii generate. Dacă există deja o cerere de ofert
 
 ![Cererea de ofertă creată din regulile de reaprovizionare](images/rc_06_cerere_de_oferta.png)
 
-**Atenție:** și regula **Auto** creează doar o cerere de ofertă. Cineva o verifică și o confirmă.
+:::{important}
+Și regula **Auto** creează doar o cerere de ofertă. Cineva o verifică și o confirmă.
+:::
 
 ## Cazuri speciale
 

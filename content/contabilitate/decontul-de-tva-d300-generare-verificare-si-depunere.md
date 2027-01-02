@@ -58,7 +58,9 @@ Comparați cu jurnalele de TVA. Dacă un rând diferă, verificați documentul �
 
 ![Lista declarațiilor fiscale, cu declarația D300 pe noiembrie 2026](images/d300_05_declaratii.png)
 
-**Atenție:** Odoo afișează termenul 25 decembrie. Pentru noiembrie respectați 21 decembrie.
+:::{important}
+Odoo afișează termenul 25 decembrie. Pentru noiembrie respectați 21 decembrie.
+:::
 
 Dacă lista este goală, cereți administratorului să completeze data soldurilor inițiale ale firmei.
 
@@ -77,7 +79,9 @@ O parte din textele verificărilor sunt în engleză. Cardul **Opțiuni decont D
 
 Butonul **Validează** apare numai după ce nicio verificare nu mai este **De revizuit** sau **Anomalie**. Declarațiile D300 anterioare trebuie să fie deja validate.
 
-**Atenție:** **Validează** postează direct nota de închidere a TVA și blochează perioada pentru taxe. Apăsați numai după ce ați verificat rândurile.
+:::{warning}
+**Validează** postează direct nota de închidere a TVA și blochează perioada pentru taxe. Apăsați numai după ce ați verificat rândurile.
+:::
 
 - Apăsați **Validează** ①.
 

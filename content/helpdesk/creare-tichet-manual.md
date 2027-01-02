@@ -32,7 +32,9 @@ Tichetele vin de obicei din formularul web sau prin e-mail. Puteți crea un tich
 
 ![Descrierea problemei și butonul de salvare](images/tic_04_descriere.png)
 
-**Atenție:** la salvare, Odoo trimite clientului e-mailul „Tichet primit”, dacă etapa **Nou(ă)** are șablon și clientul are e-mail.
+:::{note}
+La salvare, Odoo trimite clientului e-mailul „Tichet primit”, dacă etapa **Nou(ă)** are șablon și clientul are e-mail.
+:::
 
 După salvare, tichetul primește un număr. Dacă există o politică SLA potrivită, apar politica și termenul.
 

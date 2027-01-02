@@ -41,7 +41,9 @@ Metoda trebuie să fie cea din politica contabilă a firmei și se păstrează d
   - **Perpetuă (la facturare)**: notele contabile se fac în timpul lunii, la facturare sau la mișcarea stocului, după funcțiile instalate;
   - **Periodic (la închidere)**: valoarea stocului se înregistrează la închiderea perioadei.
 
-**Atenție:** nu schimbați metoda de cost sau evaluarea la o categorie care are deja stoc. Ea înseamnă schimbarea politicii contabile, deci trebuie justificată și aprobată, apoi aplicată împreună cu echipa de implementare.
+:::{important}
+Nu schimbați metoda de cost sau evaluarea la o categorie care are deja stoc. Ea înseamnă schimbarea politicii contabile, deci trebuie justificată și aprobată, apoi aplicată împreună cu echipa de implementare.
+:::
 
 ## 5. Completați conturile
 

@@ -63,7 +63,9 @@ Pentru PDF fără trimitere, apăsați **PDF**.
 
 Suma din mesaj este tot restul scadent al clientului.
 
-**Atenție:** șablonul standard cere plata în 8 zile. Dacă ați convenit alt termen, corectați textul înainte de trimitere.
+:::{important}
+Șablonul standard cere plata în 8 zile. Dacă ați convenit alt termen, corectați textul înainte de trimitere.
+:::
 
 ## 5. Configurați nivelurile
 
@@ -81,7 +83,9 @@ Suma din mesaj este tot restul scadent al clientului.
 
 Nivelurile la 15 și 30 de zile există deja și nu sunt automate.
 
-**Atenție:** pentru un nivel **Automat**, Odoo trimite zilnic mementourile, fără să vă mai întrebe. Verificați întâi șabloanele și restanțele.
+:::{important}
+Pentru un nivel **Automat**, Odoo trimite zilnic mementourile, fără să vă mai întrebe. Verificați întâi șabloanele și restanțele.
+:::
 
 Odoo începe cu cel mai mic nivel, și pentru facturile deja restante.
 
@@ -96,7 +100,9 @@ Opțiunea apare doar dacă funcția este instalată la firma dumneavoastră.
 
 Odoo creează un nivel cu -1 zile, cu e-mail și SMS. Nivelul este deja **Automat**.
 
-**Atenție:** un client cu restanțe vechi poate primi întâi textul „înainte de scadență”. Trimiteți manual mementourile vechi înainte să activați opțiunea.
+:::{warning}
+Un client cu restanțe vechi poate primi întâi textul „înainte de scadență”. Trimiteți manual mementourile vechi înainte să activați opțiunea.
+:::
 
 ## 7. Procesați mai mulți clienți odată
 
@@ -106,7 +112,9 @@ Odoo creează un nivel cu -1 zile, cu e-mail și SMS. Nivelul este deja **Automa
 
 ![Lista clienților, cu acțiunea Procesează urmăririle](images/urm_06_lista_clienti.png)
 
-**Atenție:** trimiterea pornește imediat, fără previzualizare. Se aplică și nivelurilor care nu sunt automate și clienților setați pe **Manual**.
+:::{warning}
+Trimiterea pornește imediat, fără previzualizare. Se aplică și nivelurilor care nu sunt automate și clienților setați pe **Manual**.
+:::
 
 Pe client, în secțiunea **Urmăriri facturi**:
 

@@ -42,7 +42,9 @@ La o subvenție pentru cheltuieli sau dobânzi, Odoo oprește finalizarea cât t
 
 Suma necuvenită se restituie. Înregistrați-o manual: 472100 = 462, iar la active 475120 = 462.
 
-**Atenție:** Odoo nu scade nota manuală din **Venituri amânate rămase**. La cheltuieli sau dobânzi, contractul rămâne **În derulare**.
+:::{important}
+Odoo nu scade nota manuală din **Venituri amânate rămase**. La cheltuieli sau dobânzi, contractul rămâne **În derulare**.
+:::
 
 La o subvenție pentru active, finalizarea este permisă și cu venituri amânate. Continuați recunoașterea pe măsura amortizării.
 

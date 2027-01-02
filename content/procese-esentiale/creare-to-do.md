@@ -24,7 +24,9 @@ Documentația standard Odoo: <https://www.odoo.com/documentation/19.0/ro/applica
 
 ![Formularul unei activități de făcut](images/todo3_formular.png)
 
-**Sfat:** apăsați **Ctrl+K** (pe Mac, **⌘+K**) din orice ecran și alegeți comanda de adăugare a unui lucru de făcut.
+:::{tip}
+Apăsați **Ctrl+K** (pe Mac, **⌘+K**) din orice ecran și alegeți comanda de adăugare a unui lucru de făcut.
+:::
 
 ## 2. Transformați activitatea în sarcină de proiect
 
@@ -56,7 +58,9 @@ Aveți nevoie de aplicația **Proiect**.
 
 ![Fereastra Planifică activitate, cu tipurile și data](images/todo7_activitate.png)
 
-**Atenție:** tipul de activitate **De făcut** nu creează o sarcină în aplicația **De făcut**. El este un memento pe înregistrarea respectivă.
+:::{note}
+Tipul de activitate **De făcut** nu creează o sarcină în aplicația **De făcut**. El este un memento pe înregistrarea respectivă.
+:::
 
 ## 5. Vedeți activitățile în Proiect
 

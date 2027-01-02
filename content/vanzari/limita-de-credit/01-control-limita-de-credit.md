@@ -24,9 +24,13 @@ Continuați cu [Setările verificării](02-setarile-verificarii.md) și [Confirm
 | **Modifică limite de credit** | de regulă contabilului | modifică limita, zilele de grație și excepția, blochează clientul la credit |
 | **Poate aproba comenzi de vânzare peste limita de credit** | de regulă managerului de vânzări | confirmă comenzile blocate |
 
-**Atenție:** primul drept nu permite confirmarea unei comenzi blocate. Dacă aceeași persoană aprobă comenzi, acordați ambele drepturi.
+:::{warning}
+Primul drept nu permite confirmarea unei comenzi blocate. Dacă aceeași persoană aprobă comenzi, acordați ambele drepturi.
+:::
 
-**Atenție:** pentru un aprobator, Odoo nu verifică limita și restanțele. Verifică numai blocarea la credit. Acordați dreptul doar persoanelor care decid asupra creditului.
+:::{important}
+Pentru un aprobator, Odoo nu verifică limita și restanțele. Verifică numai blocarea la credit. Acordați dreptul doar persoanelor care decid asupra creditului.
+:::
 
 ## 2. Configurați echipa de vânzări
 

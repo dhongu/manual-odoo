@@ -12,7 +12,9 @@ Ecranele apar numai dacă funcția este instalată la firma dumneavoastră.
 - În setări sunt alese taxele implicite de vânzare și de cumpărare, cu 21%.
 - Aveți un drept de facturare.
 
-**Atenție:** dacă avansul ține de o comandă de vânzare, emiteți factura din comandă. Vedeți [Înregistrare avans client pe pro-formă](inregistrare-avans-client-pe-pro-forma.md). Acele facturi nu apar în ecranele de mai jos. Nu emiteți avansul de două ori.
+:::{important}
+Dacă avansul ține de o comandă de vânzare, emiteți factura din comandă. Vedeți [Înregistrare avans client pe pro-formă](inregistrare-avans-client-pe-pro-forma.md). Acele facturi nu apar în ecranele de mai jos. Nu emiteți avansul de două ori.
+:::
 
 ## 1. Deschideți asistentul
 
@@ -32,7 +34,9 @@ Dacă știți numai suma încasată, scoateți TVA din ea. De exemplu, 1.210 lei
 
 Dacă ați încasat avansul înainte de data facturii, treceți pe factură și data încasării.
 
-**Atenție:** Odoo înregistrează TVA la data facturii. Dacă factura este din luna următoare încasării, anunțați contabilul înainte de confirmare.
+:::{warning}
+Odoo înregistrează TVA la data facturii. Dacă factura este din luna următoare încasării, anunțați contabilul înainte de confirmare.
+:::
 
 Dacă schimbați tipul avansului, verificați din nou **Jurnal** și **TVA**.
 
@@ -50,7 +54,9 @@ Factura se deschide în starea **Ciornă**. Are un mesaj galben, opțiunea **Fac
 
 - Apăsați **Confirmă**.
 
-**Atenție:** confirmarea postează nota contabilă.
+:::{warning}
+Confirmarea postează nota contabilă.
+:::
 
 Transmiteți factura emisă clientului în RO e-Factura în cel mult 5 zile lucrătoare.
 

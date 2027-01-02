@@ -12,7 +12,9 @@ Depozitul primește coletul, dă un verdict pe fiecare produs și repune în sto
 
 Spațiile, cratimele și literele mari sau mici din cod nu contează.
 
-**Atenție:** nu scanați din nou o cerere **Verificată**. Scanarea o readuce la **Primit** și rescrie data primirii. Scanați numai cereri pe care le-ați aprobat.
+:::{important}
+Nu scanați din nou o cerere **Verificată**. Scanarea o readuce la **Primit** și rescrie data primirii. Scanați numai cereri pe care le-ați aprobat.
+:::
 
 | Situație | Ce se întâmplă |
 |---|---|
@@ -45,7 +47,9 @@ Alegeți **Rezolvare** înainte de **Repune în stoc** dacă există produse def
 
 ![Transferul de retur pregătit, cu butonul Validează și documentul sursă](../images/rm_16_transfer.png)
 
-**Atenție:** marfa intră în stoc abia după validarea transferului.
+:::{important}
+Marfa intră în stoc abia după validarea transferului.
+:::
 
 Butonul **Repune în stoc** rămâne vizibil cât timp există cantitate primită care nu este pe un transfer. Acest lucru se întâmplă după un transfer anulat sau o cantitate corectată în sus. O nouă apăsare preia doar diferența.
 

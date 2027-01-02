@@ -110,8 +110,11 @@ msgstr "9,600.00"
 msgid "Mijlocul fix trece în starea **Închis**, iar amortizările viitoare nepostate dispar. Implicit, luna casării nu se amortizează. Dacă nota acelei luni era deja postată, Odoo o elimină."
 msgstr "The fixed asset moves to the **Closed** state, and the future depreciation entries that are not posted disappear. By default, the month of the disposal is not depreciated. If the entry of that month was already posted, Odoo removes it."
 
-msgid "Dacă bunul a fost reevaluat, Odoo trece rezerva rămasă din 105 pe 117500. **Atenție:** această notă se postează direct, chiar la **Casează**."
-msgstr "If the asset was revalued, Odoo moves the remaining reserve from 105 to 117500. **Warning:** this entry is posted directly, as soon as you click **Dispose**."
+msgid "Dacă bunul a fost reevaluat, Odoo trece rezerva rămasă din 105 pe 117500."
+msgstr "If the asset was revalued, Odoo moves the remaining reserve from 105 to 117500."
+
+msgid "Această notă se postează direct, chiar la **Casează**."
+msgstr "This entry is posted directly, as soon as you click **Dispose**."
 
 msgid "După casare, deschideți pagina **Informații RO**. În grupul **Casare**, completați numărul deciziei, motivul și comisia."
 msgstr "After the disposal, open the **RO Information** tab. In the **Disposal** group, fill in the number of the decision, the reason and the committee."
@@ -194,8 +197,8 @@ msgstr "24,000.00"
 msgid "Creanța clientului merge automat pe contul 461."
 msgstr "The customer receivable goes automatically to account 461."
 
-msgid "**Atenție:** dacă firma folosește **Contabilitate Storno**, nota diferă de tabel. Odoo pune 213 la **Debit** și 281 la **Credit**, ambele cu minus. Soldurile sunt corecte, dar rulajele nu."
-msgstr "**Warning:** if the company uses **Storno Accounting**, the entry is different from the table. Odoo puts 213 on **Debit** and 281 on **Credit**, both with a minus sign. The balances are correct, but the turnovers are not."
+msgid "Dacă firma folosește **Contabilitate Storno**, nota diferă de tabel. Odoo pune 213 la **Debit** și 281 la **Credit**, ambele cu minus. Soldurile sunt corecte, dar rulajele nu."
+msgstr "If the company uses **Storno Accounting**, the entry is different from the table. Odoo puts 213 on **Debit** and 281 on **Credit**, both with a minus sign. The balances are correct, but the turnovers are not."
 
 msgid "Dacă modificați numai sumele, Odoo pune semnul minus la loc după salvare. Refaceți liniile înainte de **Postează**:"
 msgstr "If you change only the amounts, Odoo puts the minus sign back after you save. Create the lines again before you click **Post**:"
@@ -215,8 +218,8 @@ msgstr "Add the third line: 658300, with 22,750 on **Debit**."
 msgid "Salvați și verificați sumele, apoi apăsați **Postează**."
 msgstr "Save and check the amounts, then click **Post**."
 
-msgid "**Atenție:** păstrați ordinea liniilor. În altă ordine, registrul arată o valoare rămasă pentru bunul vândut."
-msgstr "**Warning:** keep the order of the lines. In a different order, the register shows a remaining value for the sold asset."
+msgid "Păstrați ordinea liniilor. În altă ordine, registrul arată o valoare rămasă pentru bunul vândut."
+msgstr "Keep the order of the lines. In a different order, the register shows a remaining value for the sold asset."
 
 msgid "La vânzarea cu câștig, câmpul **Cont Pierderi** nu apare. Odoo folosește atunci contul salvat la o casare sau o vânzare anterioară. Dacă firma nu are încă acest cont, Odoo oprește operațiunea cu un mesaj. Cereți consultantului să îl completeze."
 msgstr "For a sale with a gain, the **Loss Account** field does not appear. Odoo then uses the account saved at a previous disposal or sale. If the company does not have this account yet, Odoo stops the operation with a message. Ask the consultant to fill it in."
@@ -227,8 +230,8 @@ msgstr "3\\. Revalue a fixed asset"
 msgid "Reevaluarea se face la sfârșitul exercițiului financiar, pentru toată categoria din care face parte bunul. Cereți raportul evaluatorului."
 msgstr "The revaluation is done at the end of the fiscal year, for the whole category to which the asset belongs. Ask for the report of the valuer."
 
-msgid "**Atenție:** postați mai întâi amortizarea lunii."
-msgstr "**Warning:** first post the depreciation of the month."
+msgid "Postați mai întâi amortizarea lunii."
+msgstr "First post the depreciation of the month."
 
 msgid "Deschideți mijlocul fix și pagina **Informații RO**."
 msgstr "Open the fixed asset and the **RO Information** tab."
@@ -257,8 +260,8 @@ msgstr "![The revaluation window with the date, the method, the fair value and t
 msgid "Fereastra de reevaluare cu data, metoda, valoarea justă și contul de rezervă"
 msgstr "The revaluation window with the date, the method, the fair value and the reserve account"
 
-msgid "**Atenție:** notele de reevaluare se postează direct."
-msgstr "**Warning:** the revaluation entries are posted directly."
+msgid "Notele de reevaluare se postează direct."
+msgstr "The revaluation entries are posted directly."
 
 msgid "Exemplu, metoda **Netă**: un mobilier de 7.500 lei, amortizat cu 416,67 lei, este reevaluat la 8.000 lei. Odoo postează două note, la sfârșitul lunii:"
 msgstr "Example, the **Net** method: a piece of furniture of 7,500 lei, with a depreciation of 416.67 lei, is revalued to 8,000 lei. Odoo posts two entries, at the end of the month:"
@@ -323,8 +326,8 @@ msgstr "Fill in **Gross Increase Account** (the account of the asset) and **Asse
 msgid "Alegeți contul 231 dacă factura lucrării este deja înregistrată pe 231. Cu 404, datoria ar apărea de două ori. Costul se amortizează pe durata rămasă a bunului."
 msgstr "Select account 231 if the bill for the work is already recorded on 231. With 404, the debt would appear twice. The cost is depreciated over the remaining duration of the asset."
 
-msgid "**Atenție:** nota are data zilei următoare. Dacă alegeți 31 decembrie, nota intră pe 1 ianuarie. Pentru anul curent, completați 30 decembrie."
-msgstr "**Warning:** the entry has the date of the following day. If you select December 31, the entry is dated January 1. For the current year, enter December 30."
+msgid "Nota are data zilei următoare. Dacă alegeți 31 decembrie, nota intră pe 1 ianuarie. Pentru anul curent, completați 30 decembrie."
+msgstr "The entry has the date of the following day. If you select December 31, the entry is dated January 1. For the current year, enter December 30."
 
 msgid "4. Puneți în funcțiune din 231"
 msgstr "4\\. Commission an asset from 231"
@@ -353,8 +356,8 @@ msgstr "![The commissioning window with two bills from account 231](images/mfo_0
 msgid "Fereastra de punere în funcțiune cu două facturi din contul 231"
 msgstr "The commissioning window with two bills from account 231"
 
-msgid "**Atenție:** nota contabilă se postează direct. În exemplu: 213100 debit 35.000 lei, 231000 credit 35.000 lei."
-msgstr "**Warning:** the journal entry is posted directly. In the example: 213100 debit 35,000 lei, 231000 credit 35,000 lei."
+msgid "Nota contabilă se postează direct. În exemplu: 213100 debit 35.000 lei, 231000 credit 35.000 lei."
+msgstr "The journal entry is posted directly. In the example: 213100 debit 35,000 lei, 231000 credit 35,000 lei."
 
 msgid "Mijlocul fix apare în ciornă, cu modelul de pe cont. Verificați modelul, durata și jurnalul. Generați numărul de inventar, apoi confirmați-l."
 msgstr "The fixed asset appears in draft, with the model from the account. Check the model, the duration and the journal. Generate the inventory number, then confirm the asset."
@@ -446,8 +449,8 @@ msgstr "The month closing with an unconfirmed asset and a reconciliation differe
 msgid "În exemplu, un compresor de 8.000 lei este încă în ciornă. De aceea, registrul diferă de balanță cu 8.000 lei. După confirmarea bunului, diferența este zero."
 msgstr "In the example, a compressor of 8,000 lei is still in draft. For this reason, the register differs from the trial balance by 8,000 lei. After you confirm the asset, the difference is zero."
 
-msgid "**Atenție:** avertizările nu opresc închiderea, iar amortizarea se postează direct. Verificați luna înainte. O lună neterminată nu se poate închide. Managerul contabil poate apoi apăsa **Blochează perioada**."
-msgstr "**Warning:** the warnings do not stop the closing, and the depreciation is posted directly. Check the month first. An unfinished month cannot be closed. The accounting manager can then click **Lock Period**."
+msgid "Avertizările nu opresc închiderea, iar amortizarea se postează direct. Verificați luna înainte. O lună neterminată nu se poate închide. Managerul contabil poate apoi apăsa **Blochează perioada**."
+msgstr "The warnings do not stop the closing, and the depreciation is posted directly. Check the month first. An unfinished month cannot be closed. The accounting manager can then click **Lock Period**."
 
 msgid "7. Verificați registrul imobilizărilor"
 msgstr "7\\. Check the fixed assets register"

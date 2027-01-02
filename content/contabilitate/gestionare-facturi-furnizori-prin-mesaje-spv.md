@@ -87,7 +87,9 @@ Odoo creează o factură furnizor ciornă cu liniile din XML și atașează fiș
 
 ![Factura creată din mesaj, cu contul și taxa propuse de Odoo](images/fsp_07_factura_creata.png)
 
-**Atenție:** Odoo poate propune pentru un serviciu contul de cheltuieli cu mărfurile, **607000**, și o taxă pentru bunuri. În exemplu, un serviciu de curățenie, schimbați contul în **628000** și taxa în **21% S**. Alte servicii au alt cont, de exemplu chiria, transportul sau reparațiile.
+:::{important}
+Odoo poate propune pentru un serviciu contul de cheltuieli cu mărfurile, **607000**, și o taxă pentru bunuri. În exemplu, un serviciu de curățenie, schimbați contul în **628000** și taxa în **21% S**. Alte servicii au alt cont, de exemplu chiria, transportul sau reparațiile.
+:::
 
 La sfârșitul lunii, cheltuiala aparține lunii în care s-a prestat serviciul. TVA-ul se deduce cel mai devreme în perioada în care aveți factura. Dacă cele două luni diferă, anunțați contabilul.
 

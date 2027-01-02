@@ -93,11 +93,17 @@ Odoo generează numărul documentului și trece plata direct în starea **Plăti
 
 Folosiți butonul **Operație** pentru mișcările fără factură: transferul cu banca, un avans de trezorerie sau restituirea unui avans.
 
-**Atenție:** Odoo nu verifică plafoanele de numerar la mișcările făcute cu **Operație**.
+:::{important}
+Odoo nu verifică plafoanele de numerar la mișcările făcute cu **Operație**.
+:::
 
-**Atenție:** nu folosiți **Operație** pentru o factură, deoarece factura rămâne neîncasată în Odoo.
+:::{important}
+Nu folosiți **Operație** pentru o factură, deoarece factura rămâne neîncasată în Odoo.
+:::
 
-**Atenție:** sensul operației se referă la casă, nu la bancă. Dacă selectați sensul greșit, soldul casei este greșit.
+:::{warning}
+Sensul operației se referă la casă, nu la bancă. Dacă selectați sensul greșit, soldul casei este greșit.
+:::
 
 - **Depunere**: banii intră în casă, ridicați de la bancă, de exemplu pentru mărunt sau pentru plăți curente.
 - **Retragere**: banii ies din casă și se depun la bancă.
@@ -111,7 +117,9 @@ Pentru a înregistra transferul:
 - Pentru un avans de trezorerie sau restituirea lui, înlocuiți contul cu 542. Completați **Partener** cu titularul avansului.
 - Apăsați **Confirmare**.
 
-**Atenție:** **Operație** nu emite dispoziția de plată sau de încasare. Întocmiți-o separat și treceți numărul ei în **Descriere**.
+:::{important}
+**Operație** nu emite dispoziția de plată sau de încasare. Întocmiți-o separat și treceți numărul ei în **Descriere**.
+:::
 
 ![Fereastra Operațiune registrul de casă, cu câmpurile Operație, Suma, Descriere, Partener și Cont](images/zi_04_wizard_operatiune.png)
 
@@ -179,7 +187,9 @@ Odoo afișează rândul **Report (sold ziua precedentă)**, mișcările zilei ș
 
 Odoo generează fișierul pentru intervalul selectat.
 
-**Atenție:** soldul casei nu poate fi negativ. Un sold negativ arată că lipsește o operațiune sau că o operațiune are data greșită.
+:::{important}
+Soldul casei nu poate fi negativ. Un sold negativ arată că lipsește o operațiune sau că o operațiune are data greșită.
+:::
 
 ## Pasul următor
 
@@ -189,6 +199,8 @@ La sfârșitul zilei, numărați numerarul și închideți ziua:
 - Dacă apare o diferență, stabiliți cu contabilul contul potrivit și apăsați **Înregistrează diferența**.
 - Apăsați **Închide ziua** și confirmați cu **Ok**.
 
-**Atenție:** după închidere, Odoo blochează orice notă contabilă pe contul casei cu data zilei închise sau cu o dată anterioară.
+:::{warning}
+După închidere, Odoo blochează orice notă contabilă pe contul casei cu data zilei închise sau cu o dată anterioară.
+:::
 
 **Proces:** CB007

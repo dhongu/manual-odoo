@@ -18,7 +18,9 @@ RO e-Transport este sistemul ANAF în care se declară anumite transporturi de b
 
 Regula se aplică vehiculelor cu masa maximă autorizată de cel puțin 2,5 tone. Partida de bunuri trebuie să depășească 500 kg sau 10.000 de lei fără TVA. Există și excepții, pe care le confirmați cu contabilul.
 
-**Atenție:** Odoo nu verifică aceste condiții. Blochează recepția numai pentru produsele pe care le-ați marcat cu risc fiscal ridicat, deci celelalte transporturi trebuie urmărite de dumneavoastră.
+:::{important}
+Odoo nu verifică aceste condiții. Blochează recepția numai pentru produsele pe care le-ați marcat cu risc fiscal ridicat, deci celelalte transporturi trebuie urmărite de dumneavoastră.
+:::
 
 ## 1. Completați datele produsului
 

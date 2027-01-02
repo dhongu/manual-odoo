@@ -62,7 +62,9 @@ Lista este grupată pe produse, iar fiecare rând este o propunere de achiziție
 
 Cererile pentru același furnizor, cu date apropiate, se adună într-un singur document. Verificați cantitățile și prețurile înainte de a trimite cererea furnizorului.
 
-**Atenție:** planificatorul propune, dar nu cumpără și nu produce singur. O comandă planificată pe care nu o lansați la timp întârzie livrarea.
+:::{important}
+Planificatorul propune, dar nu cumpără și nu produce singur. O comandă planificată pe care nu o lansați la timp întârzie livrarea.
+:::
 
 ## 5. Planificați toate comenzile
 
@@ -78,7 +80,9 @@ Când se schimbă mai multe termene sau stocuri, refaceți planificarea pentru t
 
 Odoo procesează comenzile după data promisă, astfel încât cele mai urgente primesc primele stocul disponibil.
 
-**Atenție:** nu bifați **Regenerează comenzile planificate nefixate** dacă ați lansat deja documente. Opțiunea șterge și comenzile planificate fixate sau transformate deja în documente, deci se pierde legătura cu ele.
+:::{important}
+Nu bifați **Regenerează comenzile planificate nefixate** dacă ați lansat deja documente. Opțiunea șterge și comenzile planificate fixate sau transformate deja în documente, deci se pierde legătura cu ele.
+:::
 
 ## 6. Verificați materialele
 

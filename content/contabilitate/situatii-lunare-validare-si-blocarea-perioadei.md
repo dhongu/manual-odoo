@@ -24,7 +24,9 @@ Puteți alege rapoartele implicite în **Setări**, secțiunea **Situații lunar
 
 ## 2. Validați checklist-ul
 
-**Atenție:** pentru decembrie, butonul **Validează** blochează exercițiul. **Resetare** redeschide checklist-ul, dar nu retrage data de blocare.
+:::{important}
+Pentru decembrie, butonul **Validează** blochează exercițiul. **Resetare** redeschide checklist-ul, dar nu retrage data de blocare.
+:::
 
 Înainte de pas, postați toate notele din 31.12, în această ordine:
 
@@ -44,7 +46,9 @@ Validați decembrie numai când exercițiul este complet. O notă rămasă **Cio
 
 Checklist-ul devine **Finalizat**. Nu se trimite nimic la ANAF, chiar dacă etapa a doua se numește **Trimite**.
 
-**Atenție:** nu folosiți **Marchează ca finalizat** sau starea **Finalizat** de pe card. Ele nu creează procesul-verbal și nu blochează exercițiul.
+:::{warning}
+Nu folosiți **Marchează ca finalizat** sau starea **Finalizat** de pe card. Ele nu creează procesul-verbal și nu blochează exercițiul.
+:::
 
 ![Checklist finalizat, cu etapele verzi, procesul-verbal atașat și mesajul de blocare](images/inl_09_validata.png)
 
@@ -66,9 +70,13 @@ Odoo atașează procesul-verbal cu toate verificările. Tipăriți-l și semnaț
 | **Blochează tot** | Toate înregistrările. Se pot permite excepții. |
 | **Blocare dură** | Toate înregistrările, pentru toți utilizatorii. |
 
-**Atenție:** **Blocare dură** este ireversibilă. Nu o folosiți la închiderea lunară.
+:::{warning}
+**Blocare dură** este ireversibilă. Nu o folosiți la închiderea lunară.
+:::
 
-**Atenție:** o notă nouă cu dată din perioada blocată este mutată la prima zi deschisă, fără avertisment. Verificați **Dată contabilă** după postare.
+:::{warning}
+O notă nouă cu dată din perioada blocată este mutată la prima zi deschisă, fără avertisment. Verificați **Dată contabilă** după postare.
+:::
 
 ## Cazuri speciale
 

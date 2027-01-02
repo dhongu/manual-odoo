@@ -23,7 +23,9 @@ Angajatul își cere concediul din aplicația **Concediu** și urmărește acolo
 - Dacă aveți un document justificativ, apăsați **Atașează fișiere**.
 - Verificați numărul de zile și apăsați **Trimite cererea**.
 
-**Sfat:** puteți trage cu mouse-ul peste zilele din calendar. Odoo deschide cererea cu perioada selectată.
+:::{tip}
+Puteți trage cu mouse-ul peste zilele din calendar. Odoo deschide cererea cu perioada selectată.
+:::
 
 ![Fereastra Concediu Nou, cu perioada 18–20 ianuarie 2027 și 3 zile](images/cer_02_formular.png)
 
@@ -64,7 +66,9 @@ Pentru o cerere în așteptare:
 - Deschideți cererea.
 - Apăsați pictograma roată dințată de lângă titlu și apoi **Șterge**.
 
-**Atenție:** ștergerea este definitivă.
+:::{warning}
+Ștergerea este definitivă.
+:::
 
 ## Cazuri speciale
 

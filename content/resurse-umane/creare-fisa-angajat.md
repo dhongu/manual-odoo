@@ -62,7 +62,9 @@ Un angajat nu trebuie să fie utilizator. Pentru efectul asupra abonamentului, v
 
 Odoo creează un utilizator și îl leagă de fișă.
 
-**Atenție:** la salvare, Odoo poate trimite angajatului un e-mail de invitație. Verificați adresa înainte. Butonul este vizibil numai cu dreptul de administrare **Drepturi de acces**.
+:::{important}
+La salvare, Odoo poate trimite angajatului un e-mail de invitație. Verificați adresa înainte. Butonul este vizibil numai cu dreptul de administrare **Drepturi de acces**.
+:::
 
 ## Cazuri speciale
 

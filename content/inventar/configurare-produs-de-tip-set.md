@@ -41,7 +41,9 @@ Alegeți **Politică de facturare** după regula firmei. Cu **Cantități livrat
 
 ![Lista de materiale de tip Set, cu trei componente și cantitățile lor](images/set_03_lista_materiale.png)
 
-**Atenție:** un produs cu regulă de reaprovizionare nu poate primi o listă de materiale de tip set. Reaprovizionați componentele, nu setul. Dacă firma creează reguli automat, ștergeți întâi regula setului.
+:::{warning}
+Un produs cu regulă de reaprovizionare nu poate primi o listă de materiale de tip set. Reaprovizionați componentele, nu setul. Dacă firma creează reguli automat, ștergeți întâi regula setului.
+:::
 
 ## 3. Vindeți setul
 

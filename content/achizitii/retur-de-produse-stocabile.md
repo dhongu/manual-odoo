@@ -32,7 +32,9 @@ Se deschide fereastra **Retur**, cu produsele recepției.
 
 Pentru a returna toată marfa, apăsați **Retur toate**. Dacă furnizorul trimite alte bucăți în loc, apăsați **Retur pentru schimb**.
 
-**Atenție:** ștergerea unei linii poate readuce cantitatea inițială pe celelalte linii. Verificați cantitățile înainte de a apăsa **Retur**.
+:::{important}
+Ștergerea unei linii poate readuce cantitatea inițială pe celelalte linii. Verificați cantitățile înainte de a apăsa **Retur**.
+:::
 
 ![Fereastra Retur, cu cantitatea 3 și butonul Retur](images/ac002_02_cantitate_returnata.png)
 
@@ -51,7 +53,9 @@ Returul trece în starea **Efectuat**. Odoo scade marfa din stoc și din coloana
 
 De regulă, marfa primită pe aviz iese la prețul recepției. În unele cazuri, Odoo folosește costul curent: la cost standard, la evaluare pe lot sau dacă marfa recepției a fost deja consumată.
 
-**Atenție:** la recepția fără notă pe **408**, returul nu generează notă contabilă. Până la nota de credit, contul de stoc include și marfa returnată. Dacă nota nu sosește până la sfârșitul lunii, anunțați contabilul.
+:::{important}
+La recepția fără notă pe **408**, returul nu generează notă contabilă. Până la nota de credit, contul de stoc include și marfa returnată. Dacă nota nu sosește până la sfârșitul lunii, anunțați contabilul.
+:::
 
 ![Returul validat, în starea Efectuat](images/ac002_04_retur_validat.png)
 

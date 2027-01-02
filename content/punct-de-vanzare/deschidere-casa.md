@@ -44,7 +44,9 @@ Folosiți acest pas când predați bani, completați sertarul sau faceți o plat
 
 Suma intră în calculul numerarului așteptat la închidere. Dacă opțiunea este pornită în setări, Odoo o trimite și la casa de marcat.
 
-**Atenție:** nu încasați vânzări prin această fereastră, deoarece o vânzare fără comandă nu are bon fiscal.
+:::{important}
+Nu încasați vânzări prin această fereastră, deoarece o vânzare fără comandă nu are bon fiscal.
+:::
 
 ## 4. Întocmiți documentul
 

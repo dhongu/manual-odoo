@@ -54,7 +54,9 @@ Dacă utilajul nu mai poate fi reparat, apăsați etapa **Casat**. Etapa nu scoa
 
 Când treceți revizia la **Reparat**, Odoo creează automat cererea următoare. În exemplu, revizia din 11 ianuarie a generat-o pe cea din 11 februarie.
 
-**Atenție:** cererea următoare apare numai după închiderea celei curente. O revizie uitată în **Cerere nouă** oprește toată seria, deci verificați periodic cererile depășite.
+:::{warning}
+Cererea următoare apare numai după închiderea celei curente. O revizie uitată în **Cerere nouă** oprește toată seria, deci verificați periodic cererile depășite.
+:::
 
 ## 5. Verificați fiabilitatea utilajului
 

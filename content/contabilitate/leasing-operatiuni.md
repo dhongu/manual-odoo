@@ -40,7 +40,9 @@ La sfârșitul fiecărei luni, datoria în valută se reevaluează la cursul BNR
 
 Contractul de leasing nu face această notă. O face o funcție separată: **Contabilitate → Contabilitate → Reevaluare valutară RO**. Meniul apare numai dacă funcția este instalată.
 
-**Atenție:** reevaluarea din Odoo nu scade principalul facturat în lei. Nu postați nota ei pentru 1671 și 1672 fără verificare.
+:::{important}
+Reevaluarea din Odoo nu scade principalul facturat în lei. Nu postați nota ei pentru 1671 și 1672 fără verificare.
+:::
 
 Dacă ratele sunt facturate în lei, verificați datoria lunar:
 
@@ -76,7 +78,9 @@ Societatea de leasing emite o factură de închidere cu principalul rămas, even
 
 Pașii se aplică dacă firma cumpără bunul. Dacă îl restituie, stabiliți notele prin politica contabilă. Pentru comisionul de închidere, stabiliți la fel contul și TVA.
 
-**Atenție:** cumpărarea în primele 12 luni se tratează la TVA ca livrare de la data predării. Verificați TVA înainte de închidere.
+:::{warning}
+Cumpărarea în primele 12 luni se tratează la TVA ca livrare de la data predării. Verificați TVA înainte de închidere.
+:::
 
 - Introduceți factura în **Contabilitate → Furnizori → Facturi**, cu principalul pe 167100.
 - În pagina **Elemente jurnal**, schimbați contul furnizorului pe 404100 și confirmați factura.
@@ -87,7 +91,9 @@ Pașii se aplică dacă firma cumpără bunul. Dacă îl restituie, stabiliți n
 
 ![Fereastra de închidere anticipată, cu factura și principalul rămas](images/leg_02_inchidere.png)
 
-**Atenție:** ratele rămase se anulează. Contractul devine **Finalizat**, cu **Rest de plată** zero.
+:::{important}
+Ratele rămase se anulează. Contractul devine **Finalizat**, cu **Rest de plată** zero.
+:::
 
 Exemplu: contractul din secțiunea 5, început la 01.01.2025, este închis la 31.12.2026, după 24 de luni. Factura are principal 53.804,14 lei și TVA 11.298,87 lei. Odoo trece 29.091,70 lei de pe 167200 pe 167100.
 

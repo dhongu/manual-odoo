@@ -46,7 +46,9 @@ Cererea pentru geamuri rămâne în starea **CdO** până când echipa măsoară
 
 ![Cererea pentru geamuri, păstrată în ciornă cu cantitățile din deviz](images/dvz_04_sticla.png)
 
-**Atenție:** dacă furnizorul are deja o cerere în ciornă, Odoo poate adăuga în ea și componentele altei comenzi de vânzare. Verificați butonul **Vânzare** de pe cerere înainte de a o confirma.
+:::{important}
+Dacă furnizorul are deja o cerere în ciornă, Odoo poate adăuga în ea și componentele altei comenzi de vânzare. Verificați butonul **Vânzare** de pe cerere înainte de a o confirma.
+:::
 
 ## 5. Corectați cererea după măsurători
 

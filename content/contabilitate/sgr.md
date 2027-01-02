@@ -37,7 +37,9 @@ Cantitatea este 1 la o sticlă și 6 la un pachet de șase sticle ținut ca un s
 
 ![Taxa SGR cu valoarea zero și codul pentru casa de marcat](images/sgr_03_taxa.png)
 
-**Atenție:** nu folosiți aceeași poziție și pentru alte vânzări fără TVA, de exemplu taxarea inversă, deoarece sumele s-ar amesteca pe raportul Z.
+:::{important}
+Nu folosiți aceeași poziție și pentru alte vânzări fără TVA, de exemplu taxarea inversă, deoarece sumele s-ar amesteca pe raportul Z.
+:::
 
 După schimbare, închideți și redeschideți casa, ca punctul de vânzare să preia codul nou.
 
@@ -54,7 +56,9 @@ La șase sticle, garanția este 6 × 0,50 = 3,00 lei. Ea intră în totalul plă
 
 Pe o factură scrisă direct, fără comandă, linia de garanție nu apare automat și trebuie să o adăugați dumneavoastră.
 
-**Atenție:** nu aplicați reduceri pe garanție. Dacă aveți promoții la casă, excludeți articolul SGR din ele.
+:::{important}
+Nu aplicați reduceri pe garanție. Dacă aveți promoții la casă, excludeți articolul SGR din ele.
+:::
 
 ## 5. Cumpărați produsul
 
@@ -70,7 +74,9 @@ Garanția plătită furnizorului nu intră în costul mărfii, deci nu schimbă 
 
 Folosiți acest pas dacă magazinul primește ambalaje de la clienți și le restituie garanția.
 
-**Atenție:** nu primiți ambalaje fără marcajul SGR, deformate sau negolite.
+:::{important}
+Nu primiți ambalaje fără marcajul SGR, deformate sau negolite.
+:::
 
 - Deschideți **Contabilitate → Contabilitate → Returnare ambalaje SGR**.
 - Alegeți **Restituire în numerar** sau **Notă de credit către client** ①, după modul în care dați banii înapoi.

@@ -60,7 +60,9 @@ Pe comandă, linia etapei ① are acum cantitatea livrată, deci se poate factur
 
 ![Factura pentru etapa de proiectare](images/etp_06_factura.png)
 
-**Atenție:** emiteți factura cel târziu în ziua de 15 a lunii următoare acceptării etapei. TVA se datorează de regulă pentru luna acceptării, chiar dacă facturați mai târziu. Dacă factura sau avansul sunt anterioare ori firma aplică TVA la încasare, cereți contabilului regula.
+:::{warning}
+Emiteți factura cel târziu în ziua de 15 a lunii următoare acceptării etapei. TVA se datorează de regulă pentru luna acceptării, chiar dacă facturați mai târziu. Dacă factura sau avansul sunt anterioare ori firma aplică TVA la încasare, cereți contabilului regula.
+:::
 
 Repetați pașii 4 și 5 la fiecare etapă, până când toată comanda este facturată.
 

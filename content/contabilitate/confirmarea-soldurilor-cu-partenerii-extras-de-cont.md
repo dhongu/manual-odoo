@@ -20,7 +20,9 @@ Ecranele apar numai dacă funcția este instalată la firma dumneavoastră.
 
 ![Lista de clienți cu un partener bifat și meniul Tipăriți deschis](images/csp_01_tiparire_lista.png)
 
-**Sfat:** pentru un singur partener, deschideți fișa lui și alegeți **Confirmare sold** din meniul cu rotiță de lângă nume.
+:::{tip}
+Pentru un singur partener, deschideți fișa lui și alegeți **Confirmare sold** din meniul cu rotiță de lângă nume.
+:::
 
 ## 2. Completați parametrii
 
@@ -74,7 +76,9 @@ E-mailul conține PDF-ul generat, fără semnătură. Dacă procedura firmei cer
 
 ![Campania generată, cu butoanele de generare și trimitere și cu cele trei linii](images/csp_05_linii.png)
 
-**Atenție:** **Trimite email-urile** și **Generează și trimite** trimit imediat e-mailurile către parteneri. Trimiterea nu poate fi anulată.
+:::{warning}
+**Trimite email-urile** și **Generează și trimite** trimit imediat e-mailurile către parteneri. Trimiterea nu poate fi anulată.
+:::
 
 ## Cazuri speciale
 

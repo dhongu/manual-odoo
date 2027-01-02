@@ -49,4 +49,6 @@ Cu **Calculează creditul din facturi**, încasările nealocate și soldurile in
 
 Nu treceți la conturi suplimentare conturile 411, 4111, 461 sau 419. Primele sunt deja în sold, iar 419 este o datorie a firmei.
 
-**Atenție:** alegeți fie contul 418, fie comenzile nefacturate. Împreună, livrările nefacturate se numără de două ori.
+:::{important}
+Alegeți fie contul 418, fie comenzile nefacturate. Împreună, livrările nefacturate se numără de două ori.
+:::

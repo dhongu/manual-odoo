@@ -18,7 +18,9 @@ O finanțare nerambursabilă (de exemplu PNRR sau fonduri structurale) se urmăr
 
 - Pe contul 445100, bifați **Permite reconciliere**. Fără această bifă, tranșa nu se contabilizează.
 
-**Atenție:** cu tipul **Alte venituri**, subvenția amânată apare în rezultat. Corectați tipul înainte de prima tranșă.
+:::{important}
+Cu tipul **Alte venituri**, subvenția amânată apare în rezultat. Corectați tipul înainte de prima tranșă.
+:::
 
 ## 1. Creați contractul de finanțare
 
@@ -67,7 +69,9 @@ O categorie fără conturi eligibile nu apare în cererile de rambursare.
 
 Tranșa se înregistrează când aveți dreptul la bani, nu când banii intră în bancă. Înregistrați-o numai când condițiile de acordare sunt îndeplinite cu suficientă siguranță.
 
-**Atenție:** semnarea contractului nu ajunge întotdeauna. Verificați condițiile din contract, de exemplu aprobarea cererii.
+:::{warning}
+Semnarea contractului nu ajunge întotdeauna. Verificați condițiile din contract, de exemplu aprobarea cererii.
+:::
 
 - În pagina **Tranșe primite**, apăsați **Adăugă o linie**.
 - Completați **Data înregistrării** ①, **Denumire tranșă** ② și **Sumă** ③.
@@ -103,7 +107,9 @@ La **Încasare** ① apare **Încasată**, iar **Rest de încasat** devine zero.
 
 ![Tranșa 1 contabilizată și încasată](images/sbv_05_incasata.png)
 
-**Atenție:** nu ștergeți cu coșul de gunoi o tranșă contabilizată. Nota rămâne postată, dar dispare din contract. Pentru corecție, folosiți **Resetează**.
+:::{important}
+Nu ștergeți cu coșul de gunoi o tranșă contabilizată. Nota rămâne postată, dar dispare din contract. Pentru corecție, folosiți **Resetează**.
+:::
 
 ## 5. Înregistrați cheltuielile și actualizați eligibilitatea
 

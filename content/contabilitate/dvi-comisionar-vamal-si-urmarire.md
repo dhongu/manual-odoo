@@ -32,13 +32,17 @@ Verificați și contul liniei ①. Trebuie să fie cel ales pe produs.
 
 Nota este 371 = 473. În exemplu, 350 lei închid contul 473, iar costul unitar ajunge la 108,50 lei.
 
-**Atenție:** Odoo trece în stoc numai partea mărfii rămase. Dacă o parte din marfă a ieșit, restul onorariului rămâne pe 473. Verificați soldul contului 473 și stabiliți prin politica contabilă nota pentru diferență.
+:::{warning}
+Odoo trece în stoc numai partea mărfii rămase. Dacă o parte din marfă a ieșit, restul onorariului rămâne pe 473. Verificați soldul contului 473 și stabiliți prin politica contabilă nota pentru diferență.
+:::
 
 De exemplu, din 100 de bucăți recepționate s-au livrat 40, iar onorariul este de 350 lei. Nota 371 = 473 este de numai 210 lei, iar 140 lei rămân pe 473. Dacă toată marfa a ieșit, Odoo nu face nicio notă și tot onorariul rămâne pe 473.
 
 Pe factura comisionarului apare și butonul **DVI**. Nu îl folosiți aici.
 
-**Atenție:** dacă comisionarul a plătit taxa vamală și TVA în numele firmei, suma stinge 446200. Nu o înregistrați încă o dată la cost sau la TVA.
+:::{important}
+Dacă comisionarul a plătit taxa vamală și TVA în numele firmei, suma stinge 446200. Nu o înregistrați încă o dată la cost sau la TVA.
+:::
 
 ## 8. Urmăriți declarațiile
 

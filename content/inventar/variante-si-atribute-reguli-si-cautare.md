@@ -44,7 +44,9 @@ Administratorul alege în **Vânzări → Configurare → Setări**, la **Atribu
 
 ![Produs cu avertizarea „Categoria cere atributele”](images/var_09_atribute_lipsa.png)
 
-**Sfat:** începeți cu **Avertizare**. Treceți pe **Blocare** după ce completați catalogul, altfel importurile de produse sunt refuzate.
+:::{tip}
+Începeți cu **Avertizare**. Treceți pe **Blocare** după ce completați catalogul, altfel importurile de produse sunt refuzate.
+:::
 
 Pentru produsele incomplete, deschideți categoria și apăsați **Atribute lipsă**.
 
@@ -75,4 +77,6 @@ Variantele noi primesc rădăcina urmată de coduri, de exemplu `TL100-RO-M`.
 
 Referințele existente nu se schimbă singure. Apăsați **Recalculează referințele variantelor**, verificați lista și apoi **Aplică la cele bifate**.
 
-**Atenție:** înainte de recalculare verificați importurile și conectorii care caută produsul după referința veche.
+:::{important}
+Înainte de recalculare verificați importurile și conectorii care caută produsul după referința veche.
+:::

@@ -12,7 +12,9 @@ La importul din afara Uniunii Europene, vama stabilește prin DVI taxa vamală �
   - **Evaluarea stocurilor** ②: **Perpetuă (la facturare)**;
   - **Cont stoc** ③: contul mărfii, de exemplu 371000.
 
-**Atenție:** cu **Periodic (la închidere)**, DVI-ul se salvează, dar nu apare nicio notă contabilă. Costul nu crește și Odoo nu afișează niciun mesaj.
+:::{warning}
+Cu **Periodic (la închidere)**, DVI-ul se salvează, dar nu apare nicio notă contabilă. Costul nu crește și Odoo nu afișează niciun mesaj.
+:::
 
 ![Categoria de produse cu cost mediu ponderat și evaluare perpetuă](images/dvi_01_categorie.png)
 
@@ -61,7 +63,9 @@ Butonul **DVI** apare ② numai pe facturile furnizor în starea **Postat** ①.
 
 - Apăsați **Aplică** ⑧.
 
-**Atenție:** baza propusă este netul facturii, nu baza din declarație. Valoarea TVA nu se recalculează când schimbați baza sau cota. Corectați ambele sume.
+:::{warning}
+Baza propusă este netul facturii, nu baza din declarație. Valoarea TVA nu se recalculează când schimbați baza sau cota. Corectați ambele sume.
+:::
 
 Dacă **Taxă vamală** rămâne 0, costul mărfii nu crește.
 
@@ -123,7 +127,9 @@ Costul celor 60 de bucăți rămase crește la 105 lei.
 
 Contul 607 din exemplu este contul de cheltuieli al produsului. La materii prime, de exemplu, este 601.
 
-**Atenție:** nota are data DVI-ului. Dacă marfa s-a vândut în altă lună, stabiliți prin politica contabilă luna cheltuielii.
+:::{note}
+Nota are data DVI-ului. Dacă marfa s-a vândut în altă lună, stabiliți prin politica contabilă luna cheltuielii.
+:::
 
 Pentru deducere, păstrați DVI-ul pe numele firmei. Dacă TVA s-a plătit în vamă, păstrați și dovada plății.
 

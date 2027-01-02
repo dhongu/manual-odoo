@@ -45,7 +45,9 @@ Pentru bunuri, stabiliți cum urmăriți stocul. Bifați **Urmărește stocul**,
 
 Fără bifa **Urmărește stocul**, Odoo nu ține stoc pentru produs.
 
-**Sfat:** întrebați contabilul înainte să lăsați stocul neurmărit la rechizite sau materiale de ambalare.
+:::{tip}
+Întrebați contabilul înainte să lăsați stocul neurmărit la rechizite sau materiale de ambalare.
+:::
 
 ![Produs nou, cu pagina Informații generale completată](images/prod_02_nou.png)
 
@@ -102,7 +104,9 @@ Listele de prețuri sunt descrise în capitolul **Vânzări**.
 
 Dacă firma folosește dimensiunile produsului, completați **Dimensiune** (lungime, lățime, înălțime, în cm). Odoo calculează **Volum** în metri cubi.
 
-**Atenție:** un produs nou pornește cu dimensiunile 1 × 1 × 1 cm. Dacă o dimensiune este 0, Odoo nu recalculează volumul.
+:::{important}
+Un produs nou pornește cu dimensiunile 1 × 1 × 1 cm. Dacă o dimensiune este 0, Odoo nu recalculează volumul.
+:::
 
 ![Pagina Inventar, cu masa, dimensiunile și volumul calculat](images/prod_05_inventar.png)
 

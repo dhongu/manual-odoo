@@ -36,7 +36,9 @@ Aplicația AI revine la lista de conectori, iar Odoo apare conectat. Denumirile 
 
 Butonul **Doar citire** apare numai dacă aplicația cere și modificarea datelor, iar administratorul a permis-o. Altfel, **Permitere** acordă numai citirea.
 
-**Atenție:** dacă nu ați cerut dumneavoastră conectarea, apăsați **Respingere**.
+:::{warning}
+Dacă nu ați cerut dumneavoastră conectarea, apăsați **Respingere**.
+:::
 
 ## 3. Conectați o aplicație cu cheie API
 
@@ -86,7 +88,9 @@ Păstrați cheia ca pe o parolă. Nu o trimiteți pe e-mail și nu o scrieți î
 
 Răspunsurile sunt mai bune dacă precizați perioada și cereți întâi totalurile, apoi detaliile. Când o cifră pare greșită, cereți câteva numere de documente și verificați-le în Odoo.
 
-**Atenție:** asistentul poate interpreta greșit o întrebare. Nu luați o decizie pe baza unei cifre pe care nu ați verificat-o.
+:::{important}
+Asistentul poate interpreta greșit o întrebare. Nu luați o decizie pe baza unei cifre pe care nu ați verificat-o.
+:::
 
 ## 5. Cereți o modificare
 
@@ -96,7 +100,9 @@ Răspunsurile sunt mai bune dacă precizați perioada și cereți întâi totalu
 
 Modificarea este posibilă numai dacă administratorul a permis-o. Odoo nu mai cere o confirmare: modificarea se face imediat, în numele utilizatorului conectat.
 
-**Atenție:** aplicațiile AI oferă și opțiunea de a aproba automat toate acțiunile. Nu o activați pentru creare și modificare.
+:::{warning}
+Aplicațiile AI oferă și opțiunea de a aproba automat toate acțiunile. Nu o activați pentru creare și modificare.
+:::
 
 ## 6. Opriți accesul
 

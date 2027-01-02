@@ -22,7 +22,9 @@
 - Decideți dacă **Notificare** rămâne activă.
 - Apăsați **Partajează**.
 
-**Atenție:** cu **Notificare** activă, Odoo trimite un e-mail persoanei când apăsați **Partajează**.
+:::{note}
+Cu **Notificare** activă, Odoo trimite un e-mail persoanei când apăsați **Partajează**.
+:::
 
 ![Invitarea unui contact, cu rolul, notificarea dezactivată și butonul Partajează](images/dpa2_invitatie.png)
 
@@ -39,7 +41,9 @@ Dacă persoana nu este utilizator al bazei, la următoarea deschidere Odoo afiș
 
 Odoo setează **Acces prin link** pe **Telespectator** și **Descoperibil** pe **Nu**.
 
-**Atenție:** după activare, oricine are linkul vede fișierele, fără cont și fără parolă. Persoana care primește linkul îl poate trimite mai departe.
+:::{important}
+După activare, oricine are linkul vede fișierele, fără cont și fără parolă. Persoana care primește linkul îl poate trimite mai departe.
+:::
 
 ## 4. Verificați accesul general
 

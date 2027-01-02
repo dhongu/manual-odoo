@@ -32,7 +32,9 @@ Aveți două variante:
 
 Bifa este vizibilă doar aprobatorilor. La salvare, Odoo reține valoarea comenzii ca sumă aprobată.
 
-**Atenție:** bifați după ce salvați comanda. Dacă bifați înainte de prima salvare, Odoo nu reține suma, iar aprobarea acoperă orice valoare.
+:::{important}
+Bifați după ce salvați comanda. Dacă bifați înainte de prima salvare, Odoo nu reține suma, iar aprobarea acoperă orice valoare.
+:::
 
 ## 3. Aprobați din nou dacă oferta crește
 

@@ -41,7 +41,9 @@ Fără **Jurnal avansuri (542)**, butonul **Avans** dă eroarea **Lipsește cont
 
 ## 2. Acordați avansul
 
-**Atenție:** **Avans** postează direct nota contabilă a avansului.
+:::{warning}
+**Avans** postează direct nota contabilă a avansului.
+:::
 
 - Apăsați **Avans** (⑩ în prima imagine). Decontul primește numărul **DEC/…** și trece în starea **Avans** ①.
 
@@ -72,7 +74,9 @@ Contul propus este 623 (protocol). Pentru deplasări, selectați 625.
 | **Diurnă** | O diurnă în plus față de cea din antet. | 625 = 542 |
 | **Plată furnizor** | Angajatul a plătit o factură a firmei. | 401 = 542 |
 
-**Atenție:** puneți taxă numai dacă documentul dă drept de deducere. Aceasta înseamnă o factură pe numele firmei sau un bon fiscal de cel mult 100 euro, cu TVA inclus. Pe bon, codul de TVA al firmei trebuie să fie tipărit de casa de marcat. În exemplu, cazarea și trenul au factură pe numele firmei.
+:::{important}
+Puneți taxă numai dacă documentul dă drept de deducere. Aceasta înseamnă o factură pe numele firmei sau un bon fiscal de cel mult 100 euro, cu TVA inclus. Pe bon, codul de TVA al firmei trebuie să fie tipărit de casa de marcat. În exemplu, cazarea și trenul au factură pe numele firmei.
+:::
 
 La **Plată furnizor**, butonul **Facturi plătite** deschide facturile furnizorului. Partea nealocată devine avans la furnizor, pe contul 4092. Pentru bunuri sau imobilizări, reclasificați suma pe contul de avansuri potrivit.
 
@@ -80,7 +84,9 @@ La **Plată furnizor**, butonul **Facturi plătite** deschide facturile furnizor
 
 **Diferență** = cheltuieli + diurnă − avans. O valoare negativă înseamnă că angajatul restituie restul.
 
-**Atenție:** **Validează** postează direct toate notele contabile.
+:::{warning}
+**Validează** postează direct toate notele contabile.
+:::
 
 - Verificați **Diferență** ①.
 - Apăsați **Validează** ②.
@@ -118,7 +124,9 @@ Cu funcția de plafon instalată, secțiunea **Calcul fiscal diurnă** arată **
 - Comparați diurna cu **Limită neimpozabilă/zi** ③.
 - Dacă apare banda galbenă, transmiteți surplusul ④ la salarii.
 
-**Atenție:** la orice deplasare externă, comparați **Cuantum legal aplicabil** cu anexa HG 518/1995 în vigoare și corectați-l dacă diferă. Valorile propuse de Odoo pot depăși anexa:
+:::{important}
+La orice deplasare externă, comparați **Cuantum legal aplicabil** cu anexa HG 518/1995 în vigoare și corectați-l dacă diferă. Valorile propuse de Odoo pot depăși anexa:
+:::
 
 | Țara | Propus de Odoo, pe zi | În anexă, pe zi |
 |---|---:|---:|
@@ -132,7 +140,9 @@ Cu funcția de plafon instalată, secțiunea **Calcul fiscal diurnă** arată **
 
 În exemplu, 2 zile × 80 lei fac 160 lei. Limita este de 115 lei, deci surplusul este de 45 lei.
 
-**Atenție:** fără legătura cu salarizarea Odoo, banda spune că surplusul se plătește prin fluturaș, dar decontul contează și plătește toată diurna introdusă. Surplusul rămâne venit din salarii: se impozitează și intră în contribuții, dar nu se plătește a doua oară. Odoo înregistrează toată diurna pe 625 = 542. Stabiliți prin politica contabilă dacă este necesară o corecție.
+:::{important}
+Fără legătura cu salarizarea Odoo, banda spune că surplusul se plătește prin fluturaș, dar decontul contează și plătește toată diurna introdusă. Surplusul rămâne venit din salarii: se impozitează și intră în contribuții, dar nu se plătește a doua oară. Odoo înregistrează toată diurna pe 625 = 542. Stabiliți prin politica contabilă dacă este necesară o corecție.
+:::
 
 Cu legătura instalată, decontul plătește numai partea neimpozabilă, iar surplusul ajunge în fluturaș.
 

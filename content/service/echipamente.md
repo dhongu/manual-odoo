@@ -52,7 +52,9 @@ Dacă echipamentul a trecut prin stocul dumneavoastră, completați și **Produs
 
 ![Fila Verificări a echipamentului, cu bifa Este OK](images/ecp_05_verificari.png)
 
-**Atenție:** **Număr de inventar** și **Tip proprietate** sunt informații. Ele nu creează un mijloc fix și nu schimbă evidența contabilă.
+:::{important}
+**Număr de inventar** și **Tip proprietate** sunt informații. Ele nu creează un mijloc fix și nu schimbă evidența contabilă.
+:::
 
 ## 4. Adăugați contoarele și citirile
 

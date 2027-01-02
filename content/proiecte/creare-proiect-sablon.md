@@ -21,7 +21,9 @@ Etapele și sarcinile din model apar în fiecare proiect creat din șablon.
 
 ## 2. Convertiți proiectul în șablon
 
-**Atenție:** Odoo creează șablonul ca o copie și arhivează proiectul original. Nu convertiți un proiect la care încă lucrați.
+:::{important}
+Odoo creează șablonul ca o copie și arhivează proiectul original. Nu convertiți un proiect la care încă lucrați.
+:::
 
 - Deschideți fișa proiectului model.
 - Apăsați pictograma ⚙ de lângă numele lui.

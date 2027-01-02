@@ -23,7 +23,9 @@ Odoo preia de aici antetul facturilor, al avizelor și al celorlalte documente t
 
 ![Fișa companiei cu denumirea, adresa, codul fiscal, moneda și fusul orar](images/cfg_01_companie.png)
 
-**Atenție:** moneda companiei nu se mai poate schimba după ce există înregistrări contabile. Verificați-o înainte de prima factură.
+:::{warning}
+Moneda companiei nu se mai poate schimba după ce există înregistrări contabile. Verificați-o înainte de prima factură.
+:::
 
 ## 2. Alegeți limba utilizatorilor
 
@@ -44,7 +46,9 @@ Localizarea aduce planul de conturi românesc, taxele, pozițiile fiscale și ra
 
 ![Secțiunea Localizare Fiscală cu pachetul România](images/cfg_04_localizare.png)
 
-**Atenție:** nu apăsați **Reîncarcă** după ce ați început lucrul. Butonul reia conturile și taxele din pachet și poate schimba configurarea făcută de contabil.
+:::{important}
+Nu apăsați **Reîncarcă** după ce ați început lucrul. Butonul reia conturile și taxele din pachet și poate schimba configurarea făcută de contabil.
+:::
 
 ## 4. Stabiliți taxele implicite
 

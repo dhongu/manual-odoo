@@ -11,7 +11,9 @@ Vindeți la tejghea unui client care nu cere factură. Odoo livrează marfa, în
 
 Tipul de comandă se definește în **Vânzări → Configurare → Tipuri comandă**.
 
-**Atenție:** nu modificați datele clientului **Generic**. Orice modificare poate altera înregistrările contabile. Administratorul poate bifa în setări **Protejează partenerul generic**.
+:::{important}
+Nu modificați datele clientului **Generic**. Orice modificare poate altera înregistrările contabile. Administratorul poate bifa în setări **Protejează partenerul generic**.
+:::
 
 ## 1. Creați oferta
 
@@ -72,7 +74,9 @@ Factura preia încasarea bonului și apare **Plătit**. Odoo mută suma de pe cl
 
 - Transmiteți factura în RO e-Factura, în termenul legal.
 
-**Atenție:** dacă clientul este firmă, plafonul de numerar este de 5.000 lei pe zi, nu 10.000 lei.
+:::{important}
+Dacă clientul este firmă, plafonul de numerar este de 5.000 lei pe zi, nu 10.000 lei.
+:::
 
 ## Cazuri speciale
 
@@ -82,7 +86,9 @@ Factura preia încasarea bonului și apare **Plătit**. Odoo mută suma de pe cl
 | La factură apare „… nu poate fi validată: „Generic” este partenerul generic …” | Setați clientul real pe factură, apoi confirmați. |
 | Apare „Bonul … are data …, într-o altă lună decât data facturii …” | Nu schimbați data facturii ca să treacă de mesaj. Cereți contabilului să emită factura. |
 
-**Atenție:** nu înregistrați încă o dată în contabilitate vânzările de pe raportul Z. Odoo le-a înregistrat deja. Păstrați raportul Z ca document justificativ. Comparați-l cu totalul din **Bonuri fiscale** plus facturile încasate cu bon în acea zi. Un bon transformat ulterior apare la data facturii.
+:::{important}
+Nu înregistrați încă o dată în contabilitate vânzările de pe raportul Z. Odoo le-a înregistrat deja. Păstrați raportul Z ca document justificativ. Comparați-l cu totalul din **Bonuri fiscale** plus facturile încasate cu bon în acea zi. Un bon transformat ulterior apare la data facturii.
+:::
 
 Pentru clientul care cere factură de la început, consultați [Vânzarea din magazin cu factură și bon fiscal](vanzarea-din-magazin-cu-factura-si-bon-fiscal.md). Pentru încasările în numerar, consultați **Plafoane de numerar**.
 

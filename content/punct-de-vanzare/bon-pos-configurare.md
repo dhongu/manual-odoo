@@ -45,7 +45,9 @@ Casa de marcat recunoaște cotele de TVA după poziția pe care sunt programate.
 - Completați **Cod ECR** cu poziția cotei programate pe aparat, nu cu litera tipărită pe bon.
 - Folosiți o poziție separată pentru garanția SGR și alta pentru taxarea inversă, ca sumele să nu se amestece pe raportul Z.
 
-**Atenție:** aceeași poziție poate avea altă literă pe alt model de casă de marcat. Dacă aveți mai multe aparate, verificați raportul de programare al fiecăruia.
+:::{important}
+Aceeași poziție poate avea altă literă pe alt model de casă de marcat. Dacă aveți mai multe aparate, verificați raportul de programare al fiecăruia.
+:::
 
 ## 5. Completați codul pe metodele de plată
 

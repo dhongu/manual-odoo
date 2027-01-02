@@ -76,7 +76,9 @@ FAN Courier și Sameday au variante pentru Odoo Online. Comanda nu primește pre
 - Apăsați **AWB**, apoi **Tipărește eticheta AWB** pentru o etichetă nouă.
 - Pentru anulare, apăsați **Anulează AWB**.
 
-**Atenție:** pe Odoo Online, rambursul nu se completează singur. Completați **Ramburs** înainte de **AWB**.
+:::{warning}
+Pe Odoo Online, rambursul nu se completează singur. Completați **Ramburs** înainte de **AWB**.
+:::
 
 Varianta Sameday nu livrează în locker.
 

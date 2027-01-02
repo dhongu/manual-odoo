@@ -30,7 +30,9 @@ Un cont nou apare cu roșu în fișă, deoarece nu este marcat de încredere.
 
 ![Cont bancar neverificat, afișat cu roșu în pagina Contabilitate](images/con22_cont_pe_contact.png)
 
-**Atenție:** fraudele cu facturi folosesc conturi bancare false. Confirmați IBAN-ul cu furnizorul, de exemplu telefonic, la un număr pe care îl aveți deja.
+:::{warning}
+Fraudele cu facturi folosesc conturi bancare false. Confirmați IBAN-ul cu furnizorul, de exemplu telefonic, la un număr pe care îl aveți deja.
+:::
 
 - După verificare, apăsați pe contul din fișă.
 - Activați comutatorul **Plată**. Starea se schimbă din **Nesigur**.

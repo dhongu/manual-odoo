@@ -28,7 +28,9 @@ Pachetul pentru România adaugă un plan cu nume în engleză. Planul acordă 20
 - Dacă zilele neutilizate trec în anul următor, bifați **Aveți nevoie de un report al zilelor acumulate de la un an la altul?**.
 - Selectați când are loc transferul: **La începutul anului**, **La data alocării** sau o **Dată personalizată**.
 
-**Atenție:** pentru concediul de odihnă, bifați reportul. Nu activați calculul după timpul lucrat: concediul medical și maternitatea se consideră perioade lucrate.
+:::{warning}
+Pentru concediul de odihnă, bifați reportul. Nu activați calculul după timpul lucrat: concediul medical și maternitatea se consideră perioade lucrate.
+:::
 
 ![Planul nou, cu acumulare la sfârșitul perioadei și report la începutul anului](images/acu_02_plan.png)
 
@@ -41,7 +43,9 @@ Reperul (nivelul) spune cât acumulează angajatul și de când.
 - Selectați ritmul, de exemplu **Lunar**, și ziua din lună.
 - La **Acest reper va fi atins**, selectați **La crearea alocării** sau **După** un număr de zile, luni ori ani.
 
-**Atenție:** fiecare reper are propria regulă de report, implicit **Pierdut(ă)**. Pentru report, selectați **Reportat** la fiecare reper.
+:::{important}
+Fiecare reper are propria regulă de report, implicit **Pierdut(ă)**. Pentru report, selectați **Reportat** la fiecare reper.
+:::
 
 - La **Reportat**, puteți limita numărul de zile și valabilitatea zilelor reportate.
 - Dacă este nevoie, definiți un plafon anual sau un plafon de sold.

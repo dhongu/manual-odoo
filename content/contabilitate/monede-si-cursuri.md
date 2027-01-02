@@ -37,7 +37,9 @@ Odoo poate prelua singur cursurile de la BNR, deci nu mai trebuie să le introdu
 
 ![Cursurile monedei EUR, cu data și valoarea în lei](images/val_02_curs.png)
 
-**Atenție:** nu scrieți cursul în coloana **Unitate pe RON**. Ea arată câți euro valorează un leu, deci o valoare ca 5,12 ar strica toate conversiile.
+:::{warning}
+Nu scrieți cursul în coloana **Unitate pe RON**. Ea arată câți euro valorează un leu, deci o valoare ca 5,12 ar strica toate conversiile.
+:::
 
 ## 4. Folosiți moneda pe documente
 

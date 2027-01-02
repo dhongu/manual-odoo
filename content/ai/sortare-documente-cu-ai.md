@@ -39,7 +39,9 @@ Odoo deschide fereastra cu regulile, în care găsiți un text de pornire pe car
 
 Asistentul mută documente numai în dosarele inserate cu selectorul. Dacă scrieți numai numele dosarului, Odoo afișează un avertisment în fereastră.
 
-**Atenție:** păstrați la început numai acțiunea **AI: Mută în Dosar**. Adăugați crearea facturilor după ce ați verificat că documentele sunt recunoscute corect.
+:::{important}
+Păstrați la început numai acțiunea **AI: Mută în Dosar**. Adăugați crearea facturilor după ce ați verificat că documentele sunt recunoscute corect.
+:::
 
 ## 3. Sortați documentele existente
 
@@ -60,7 +62,9 @@ Odoo mută fiecare document și afișează o notificare cu dosarul de destinați
 
 Documentele primite prin e-mail sunt sortate cu o mică întârziere, deoarece Odoo le prelucrează în fundal.
 
-**Atenție:** conținutul documentelor este trimis furnizorului AI. Nu activați sortarea pe dosare cu acte de identitate, salarii sau alte date sensibile fără acordul companiei.
+:::{important}
+Conținutul documentelor este trimis furnizorului AI. Nu activați sortarea pe dosare cu acte de identitate, salarii sau alte date sensibile fără acordul companiei.
+:::
 
 ## Cazuri speciale
 

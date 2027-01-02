@@ -33,7 +33,9 @@ Completați produsul **înainte** de facturare. Linia facturii preia țara de or
 
 ![Câmpurile Incoterm și Mod Transport Intrastat pe factură](images/ist_02_factura.png)
 
-**Atenție:** modul de transport nu are o valoare implicită în setări, deci îl completați pe fiecare factură. Dacă lipsește, fișierul XML primește codul **5** (trimiteri poștale), fără avertizare la export.
+:::{warning}
+Modul de transport nu are o valoare implicită în setări, deci îl completați pe fiecare factură. Dacă lipsește, fișierul XML primește codul **5** (trimiteri poștale), fără avertizare la export.
+:::
 
 Dacă factura nu are Incoterm, exportul folosește **Incoterm implicit** din setări, dacă este completat.
 
@@ -66,7 +68,9 @@ Incoterm arată ce cost scrieți și ce face Odoo cu el:
 
 De exemplu, la o expediere DAP de 4.000 lei, cu un cost de 100 lei, valoarea statistică este 3.900 lei. Odoo împarte costul pe liniile facturii, proporțional cu valoarea lor. Dacă factura are bunuri cu coduri NC8 diferite, verificați împărțirea pe fiecare cod.
 
-**Atenție:** exemplul presupune că transportul este inclus în prețul bunurilor. Dacă transportul este pe o linie separată, Odoo nu îl adaugă la valoarea bunurilor, dar INS îl cere în valoarea facturată. Corectați valorile în aplicația INS. Regula este valabilă și la declarația standard.
+:::{warning}
+Exemplul presupune că transportul este inclus în prețul bunurilor. Dacă transportul este pe o linie separată, Odoo nu îl adaugă la valoarea bunurilor, dar INS îl cere în valoarea facturată. Corectați valorile în aplicația INS. Regula este valabilă și la declarația standard.
+:::
 
 ## 4. Deschideți raportul
 
@@ -123,7 +127,9 @@ INS cere câte un fișier pentru fiecare direcție. Fără o direcție aleasă, 
 
 ![Direcția Expediere aleasă și butonul XML](images/ist_06_xml.png)
 
-**Atenție:** exportul nu verifică toate datele lipsă. De exemplu, o linie fără cod NC8 ajunge în fișier. Faceți întâi pasul 6.
+:::{important}
+Exportul nu verifică toate datele lipsă. De exemplu, o linie fără cod NC8 ajunge în fișier. Faceți întâi pasul 6.
+:::
 
 ## 8. Depuneți declarația
 
