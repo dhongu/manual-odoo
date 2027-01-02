@@ -77,8 +77,8 @@ msgstr "search for the customer in the return register"
 msgid "2. Dați verdictul"
 msgstr "2\\. Give the verdict"
 
-msgid "Verificați **Cantitate primită**. Odoo o completează cu cantitatea cerută, iar **Cantitate lipsă** arată diferența."
-msgstr "Check **Quantity Received**. Odoo fills it in with the requested quantity, and **Quantity Missing** shows the difference."
+msgid "Verificați **Cantitate primită**. Odoo o completează cu cantitatea cerută. Dacă au venit mai puține bucăți, corectați-o, iar **Cantitate lipsă** arată diferența."
+msgstr "Check **Quantity Received**. Odoo fills it in with the requested quantity. If fewer pieces came, correct it, and **Quantity Missing** shows the difference."
 
 msgid "Selectați pe fiecare linie **Verdict**: **Bun, se repune în stoc**, **Defect confirmat**, **Nu are defectul reclamat**, **Deteriorat de client sau la transport** sau **Nu a ajuns în colet**."
 msgstr "Select on each line the **Verdict**: **Good, back to stock**, **Defect confirmed**, **No defect found**, **Damaged by the customer or in transit** or **Not in the parcel**."
@@ -92,11 +92,17 @@ msgstr "![The received request, with the All Good button and the Verdict column]
 msgid "Cererea primită, cu butonul Toate sunt bune și coloana Verdict"
 msgstr "The received request, with the All Good button and the Verdict column"
 
+msgid "Suma de returnat și nota de credit urmează cantitatea primită, nu pe cea cerută. Un produs cu verdictul **Nu a ajuns în colet** nu se creditează."
+msgstr "The amount to refund and the credit note follow the received quantity, not the requested one. A product with the verdict **Not in the parcel** is not credited."
+
 msgid "Fără verdict pe fiecare produs, Odoo nu trece mai departe și afișează **Pune verdictul pe fiecare produs**."
 msgstr "Without a verdict on every product, Odoo does not go further and shows **Give a verdict on every product**."
 
 msgid "3. Repuneți marfa în stoc"
 msgstr "3\\. Put the goods back in stock"
+
+msgid "Dacă înapoiați banii, îi păstrați în contul clientului sau faceți un schimb pe o comandă nouă, puteți trece direct la [rezolvarea cererii](05-rezolvarea-si-inchiderea.md). Acolo, butonul **Primește și creditează** face și transferul de retur. În celelalte cazuri, urmați pașii de mai jos."
+msgstr "If you refund the money, keep it in the customer account or make an exchange on a new order, you can go straight to the [resolution of the request](05-rezolvarea-si-inchiderea.md). There, the **Receive and Credit** button also makes the return transfer. In the other cases, follow the steps below."
 
 msgid "Alegeți **Rezolvare** înainte de **Repune în stoc** dacă există produse defecte și o locație pentru marfa defectă."
 msgstr "Select the **Resolution** before **Put Back In Stock** if there are defective products and a location for defective goods."
@@ -160,4 +166,7 @@ msgstr "click **Put Back In Stock** again; the new transfer is linked to the req
 
 msgid "Următorul articol: [Rezolvarea și închiderea cererii](05-rezolvarea-si-inchiderea.md)."
 msgstr "Next article: [Resolving and closing the request](05-rezolvarea-si-inchiderea.md)."
+
+msgid "**Proces:** VZ025"
+msgstr "**Process:** VZ025"
 

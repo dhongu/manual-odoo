@@ -14,6 +14,7 @@ vz005
 vz007
 vz008
 vz020
+vz025
 ```
 
 | Proces | Începe când |
@@ -27,5 +28,6 @@ vz020
 | [VZ008 – Generare AWB curieri](vz008.md) | Clientul alege livrarea prin curier. |
 | [VZ020 – Vânzare de produse făcute la comandă (MTO)](vz020.md) | Clientul comandă un produs care nu se ține în stoc. |
 | [VZ021 – Comandă de vânzare - livrare parțială fără restanță](vz002.md) | Clientul comandă mai mult decât este în stoc. |
+| [VZ025 – Retururi și garanții cu cerere de retur (RMA)](vz025.md) | Clientul trimite o cerere de retur din contul lui sau anunță firma, care înregistrează cererea. |
 
 Toate procesele cu articol în manual sunt în [lista proceselor](../procese.md).

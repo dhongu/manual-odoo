@@ -64,3 +64,5 @@ Clientul poate scrie mesaje pe pagina cererii. Vede doar cererile lui și ale fi
 | Comanda vine dintr-un marketplace, cu modulul de legătură instalat | clientul cere returul în contul de marketplace |
 
 Următorul articol: [Aprobarea cererii și trimiterea coletului](03-aprobarea-si-trimiterea-coletului.md).
+
+**Proces:** VZ025
