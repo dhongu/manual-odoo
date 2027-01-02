@@ -1,0 +1,265 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Preluarea datelor firmelor din ANAF"
+msgstr "Get company data from ANAF"
+
+msgid "Pentru o firmă din România, Odoo poate lua datele din registrul ANAF după codul unic de înregistrare (CUI). Nu mai tastați denumirea și adresa, iar factura ajunge să poarte datele oficiale ale clientului."
+msgstr "For a company in Romania, Odoo can get the data from the register of ANAF (the Romanian tax authority) by the tax identification number (CUI). You do not type the name and the address, and the invoice shows the official data of the customer."
+
+msgid "Registrul ANAF arată și starea firmei: plătitor de TVA, TVA la încasare, contribuabil inactiv sau firmă radiată. Odoo păstrează aceste informații pe contact, le verifică periodic și vă avertizează la facturare."
+msgstr "The ANAF register also shows the status of the company: VAT payer, VAT on payment, inactive taxpayer or struck-off company. Odoo keeps this information on the contact, checks it periodically and warns you at invoicing."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră. Pe Odoo Online există o variantă separată, cu un buton **ANAF** lângă codul fiscal; pașii de mai jos nu o descriu."
+msgstr "The screens appear only if the features are installed in your database. On Odoo Online there is a separate version, with an **ANAF** button next to the tax ID. The steps below do not describe it."
+
+msgid "Aveți nevoie de legătură la internet. Datele vin din serviciul public ANAF, fără credite."
+msgstr "You need an internet connection. The data comes from the public ANAF service, without credits."
+
+msgid "Setați **România** ca țară a firmei dumneavoastră și a contactelor românești."
+msgstr "Set **Romania** as the country of your company and of the Romanian contacts."
+
+msgid "Crearea contactului și a adreselor este descrisă în [Gestionare contacte](gestionare-contacte.md)."
+msgstr "[Manage contacts](gestionare-contacte.md) describes how to create the contact and the addresses."
+
+msgid "1. Creați contactul după CUI"
+msgstr "1\\. Create the contact by CUI"
+
+msgid "Deschideți **Contacte → Contacte** și apăsați **Nou(ă)**."
+msgstr "Open **Contacts → Contacts** and click **New**."
+
+msgid "Tastați CUI-ul ① în câmpul numelui. Merge cu sau fără **RO**. În câmpul **TVA** scrieți-l cu **RO**."
+msgstr "Type the CUI ① in the name field. It works with or without **RO**. In the **VAT** field, type it with **RO**."
+
+msgid "Alegeți sugestia cu denumirea firmei ②. Dacă apare de două ori, oricare dintre cele două rânduri este bun."
+msgstr "Select the suggestion with the company name ②. If it appears twice, you can use either of the two rows."
+
+msgid "![Sugestia ANAF la CUI-ul tastat în numele contactului](images/anf_sugestie.png)"
+msgstr "![The ANAF suggestion for the CUI typed in the contact name](images/anf_sugestie.png)"
+
+msgid "Sugestia ANAF la CUI-ul tastat în numele contactului"
+msgstr "The ANAF suggestion for the CUI typed in the contact name"
+
+msgid "Nu folosiți **Căutare la nivel mondial** pentru o firmă din România, deoarece caută în alt serviciu, care poate consuma credite."
+msgstr "Do not use **Search Worldwide** for a company in Romania, because it searches in a different service, which can use credits."
+
+msgid "Odoo completează și salvează contactul. Completează denumirea, adresa ① (la București, localitatea este sectorul), codul fiscal ② (cu **RO** numai la plătitorii de TVA), **NRC** ③, **Plătitor TVA** ④ și, dacă ANAF îl are, telefonul. În istoric apare nota „Datele firmei au fost preluate din ANAF”."
+msgstr "Odoo fills in and saves the contact. It fills in the name, the address ① (in Bucharest, the city is the sector), the tax ID ② (with **RO** only for VAT payers), **NRC** ③, **VAT Payer** ④ and, if ANAF has it, the phone number. The chatter shows the note “Company data taken from ANAF”."
+
+msgid "![Contactul completat din ANAF, cu fila Monitorizare ANAF](images/anf_completat.png)"
+msgstr "![The contact filled in from ANAF, with the ANAF Monitoring tab](images/anf_completat.png)"
+
+msgid "Contactul completat din ANAF, cu fila Monitorizare ANAF"
+msgstr "The contact filled in from ANAF, with the ANAF Monitoring tab"
+
+msgid "Starea de inactiv sau radiat nu se completează în acest moment. Ea vine la prima sincronizare din fila **Monitorizare ANAF** ⑤."
+msgstr "Odoo does not fill in the inactive or struck-off status at this time. It is filled in at the first synchronization on the **ANAF Monitoring** tab ⑤."
+
+msgid "**Atenție:** dacă lăsați CUI-ul în câmpul numelui și părăsiți formularul, contactul se salvează și se completează la fel. Verificați banda **Posibile duplicate**, ca să nu aveți firma de două ori."
+msgstr "**Warning:** if you leave the CUI in the name field and leave the form, Odoo saves and fills in the contact in the same way. Check the **Potential duplicates** banner, so that you do not have the company twice."
+
+msgid "2. Sincronizați și citiți situația fiscală"
+msgstr "2\\. Synchronize and read the tax status"
+
+msgid "Contactele noi din România, cu CUI, se sincronizează automat la câteva minute după creare. Pentru a face verificarea pe loc:"
+msgstr "New contacts in Romania that have a CUI are synchronized automatically a few minutes after you create them. To check immediately:"
+
+msgid "Deschideți contactul, fila **Monitorizare ANAF**, și apăsați **Sincronizează cu ANAF** ①."
+msgstr "Open the contact, go to the **ANAF Monitoring** tab and click **Sync with ANAF** ①."
+
+msgid "Verificați **TVA la încasare (RTVAI)** ② și data de început."
+msgstr "Check **VAT on Payment (RTVAI)** ② and the start date."
+
+msgid "Verificați **Perioade TVA** ③."
+msgstr "Check **VAT Periods** ③."
+
+msgid "![Fila Monitorizare ANAF la un furnizor care aplică TVA la încasare](images/anf_fila.png)"
+msgstr "![The ANAF Monitoring tab for a vendor that applies VAT on payment](images/anf_fila.png)"
+
+msgid "Fila Monitorizare ANAF la un furnizor care aplică TVA la încasare"
+msgstr "The ANAF Monitoring tab for a vendor that applies VAT on payment"
+
+msgid "În fila apar și codul CAEN, **Stare înregistrare ANAF**, **Radiat la ANAF**, **Inactiv ANAF** și **Ultima verificare ANAF**. Sincronizarea actualizează și denumirea și adresa, dar nu completează **NRC** și telefonul."
+msgstr "The tab also shows the CAEN code (business activity code), **ANAF Registration State**, **Struck Off at ANAF**, **ANAF Inactive** and **Last ANAF Check**. The synchronization also updates the name and the address, but does not fill in **NRC** or the phone number."
+
+msgid "**Perioade TVA** este istoricul înregistrării în scopuri de TVA și al TVA la încasare. Odoo alege după el regimul valabil la data unei facturi. Perioadele de TVA la încasare se adună de la o sincronizare la alta, deoarece ANAF comunică numai perioada curentă. Odoo tratează **Dată sfârșit** ca prima zi în care regimul nu se mai aplică. Pentru deducerea TVA, verificați și data înscrierii anulării în registrul ANAF. Efectul asupra facturilor de la furnizori este explicat în [TVA la încasare](../contabilitate/tva-incasare.md)."
+msgstr "**VAT Periods** is the history of the VAT registration and of VAT on payment. Odoo uses it to select the regime that applies on the date of an invoice. The VAT on payment periods accumulate from one synchronization to the next, because ANAF sends only the current period. Odoo treats **End Date** as the first day on which the regime no longer applies. For the VAT deduction, also check the date on which the cancellation was entered in the ANAF register. [VAT on payment (cash basis VAT)](../contabilitate/tva-incasare.md) explains the effect on vendor bills."
+
+msgid "Schimbările rămân în lista **Log modificări date ANAF** din aceeași filă. Lista tuturor contactelor este în **Contabilitate → Configurare → Contabilitate → Log Modificări ANAF**, filtrată la început pe **Stare neconformă** (inactivi și radiați). Unele denumiri de câmp din log apar în engleză."
+msgstr "The changes remain in the **ANAF Data Change Log** list on the same tab. The list for all contacts is in **Accounting → Configuration → Accounting → ANAF Change Log**, filtered at first by **Non-compliant State** (inactive and struck off). Some field names in the log are in English in all interface languages."
+
+msgid "3. Confirmați adresa preluată"
+msgstr "3\\. Confirm the retrieved address"
+
+msgid "Odoo nu arată diferențele înainte de a le scrie. Sincronizarea scrie direct, iar dacă schimbă adresa, marchează contactul ca neconfirmat. Banda galbenă ① începe cu textul în engleză „Address taken from ANAF, not confirmed” (adresă preluată din ANAF, neconfirmată) și enumeră problemele găsite, de exemplu „Strada nu are număr”."
+msgstr "Odoo does not show the differences before it writes them. The synchronization writes directly, and if it changes the address, it marks the contact as unconfirmed. The yellow banner ① starts with the text “Address taken from ANAF, not confirmed” and lists the problems found, for example “The street has no number”."
+
+msgid "Comparați adresa cu documentele firmei și corectați-o dacă este cazul."
+msgstr "Compare the address with the company documents and correct it if necessary."
+
+msgid "Apăsați **Confirmă adresa** ②. Confirmarea rămâne în istoric."
+msgstr "Click **Confirm Address** ②. The confirmation remains in the chatter."
+
+msgid "![Banda de adresă neconfirmată și butonul Confirmă adresa](images/anf_confirmare.png)"
+msgstr "![The unconfirmed address banner and the Confirm Address button](images/anf_confirmare.png)"
+
+msgid "Banda de adresă neconfirmată și butonul Confirmă adresa"
+msgstr "The unconfirmed address banner and the Confirm Address button"
+
+msgid "Confirmarea este refuzată dacă lipsesc strada, localitatea, județul, țara sau, la București, sectorul. Contactele rămase de verificat le găsiți în **Contacte**, cu filtrul **Date ANAF de confirmat**. Banda apare numai după sincronizare, nu și după crearea din sugestie sau după butonul de la pasul 4."
+msgstr "Odoo refuses the confirmation if the street, city, county, country or, in Bucharest, the sector is missing. To find the contacts that you still have to check, use the **ANAF Data to Confirm** filter in **Contacts**. The banner appears only after a synchronization, not after you create the contact from the suggestion or after you use the button in step 4."
+
+msgid "4. Actualizați un contact existent"
+msgstr "4\\. Update an existing contact"
+
+msgid "Lângă câmpul **TVA** apare butonul **Actualizează din ANAF** (săgeata circulară). În exemplu, contactul avea **Str. Veche Nr. 2**, cod poștal 550001. După apăsare, are **Str. Nouă Nr. 45** ① și 550178. Nota „Actualizat din ANAF” ② arată fiecare câmp, cu valoarea veche și cea nouă."
+msgstr "The **Update from ANAF** button (the circular arrow) appears next to the **VAT** field. In the example, the contact had **Str. Veche Nr. 2**, postal code 550001. After you click the button, it has **Str. Nouă Nr. 45** ① and 550178. The “Updated from ANAF” note ② shows each field, with the old value and the new value."
+
+msgid "![Contactul actualizat și nota cu modificările](images/anf_actualizare.png)"
+msgstr "![The updated contact and the note with the changes](images/anf_actualizare.png)"
+
+msgid "Contactul actualizat și nota cu modificările"
+msgstr "The updated contact and the note with the changes"
+
+msgid "Butonul rescrie denumirea, adresa, codul fiscal, **NRC** și **Plătitor TVA**, dar păstrează telefonul existent. Dacă ANAF arată firma radiată sau inactivă, nota o spune; câmpurile de stare se actualizează numai prin **Sincronizează cu ANAF**."
+msgstr "The button overwrites the name, the address, the tax ID, **NRC** and **VAT Payer**, but keeps the existing phone number. If ANAF shows the company as struck off or inactive, the note says so. Only **Sync with ANAF** updates the status fields."
+
+msgid "5. Păstrați o adresă ținută de mână"
+msgstr "5\\. Keep a manually maintained address"
+
+msgid "Dacă corectați adresa după o sincronizare, sincronizările următoare păstrează corectura cât timp ANAF comunică aceeași adresă. Dacă firma se mută, adresa nouă se scrie peste corectură și banda de confirmare reapare."
+msgstr "If you correct the address after a synchronization, the next synchronizations keep your correction as long as ANAF sends the same address. If the company moves, the new address overwrites your correction and the confirmation banner appears again."
+
+msgid "Pentru a scoate adresa complet din sincronizare, bifați **Nu actualiza adresa din ANAF** în fila **Monitorizare ANAF**."
+msgstr "To exclude the address completely from the synchronization, select **Keep Address Out of ANAF Sync** on the **ANAF Monitoring** tab."
+
+msgid "**Atenție:** butonul **Actualizează din ANAF** de lângă **TVA** rescrie adresa chiar și cu această bifă. La contactele cu adresă ținută de mână folosiți numai **Sincronizează cu ANAF**."
+msgstr "**Warning:** the **Update from ANAF** button next to **VAT** overwrites the address even if this checkbox is selected. For contacts with a manually maintained address, use only **Sync with ANAF**."
+
+msgid "6. Actualizați mai multe contacte"
+msgstr "6\\. Update several contacts"
+
+msgid "Pentru contactele cu câmpuri goale, bifați-le în listă, deschideți **Acțiuni** ① și alegeți **Îmbogățire** ②. Se completează numai câmpurile goale; datele existente rămân."
+msgstr "For contacts with empty fields, select them in the list, open **Actions** ① and select **Enrich** ②. Odoo fills in only the empty fields. The existing data remains."
+
+msgid "![Acțiunea Îmbogățire pe contactele selectate](images/anf_actiuni.png)"
+msgstr "![The Enrich action on the selected contacts](images/anf_actiuni.png)"
+
+msgid "Acțiunea Îmbogățire pe contactele selectate"
+msgstr "The Enrich action on the selected contacts"
+
+msgid "Selectați numai contacte cu cod fiscal, deoarece pentru celelalte Odoo poate folosi serviciul său cu credite."
+msgstr "Select only contacts with a tax ID, because for the others Odoo can use its credit-based service."
+
+msgid "Toate contactele românești cu CUI se reverifică zilnic prin acțiunea planificată **RO: Sincronizare date parteneri cu ANAF**, iar cele noi prin **RO: Sincronizare parteneri noi cu ANAF**. Administratorul le vede, cu modul dezvoltator activ, în **Setări → Tehnic → Automatizare → Acțiuni planificate**. Contactele firmei dumneavoastră și persoanele de contact nu se sincronizează."
+msgstr "The **RO: Sync partner data with ANAF** scheduled action checks all Romanian contacts with a CUI again every day, and **RO: Sync new partners with ANAF** checks the new ones. With developer mode enabled, the administrator sees them in **Settings → Technical → Automation → Scheduled Actions**. Odoo does not synchronize the contacts of your own company or contact persons."
+
+msgid "7. Avertismente la facturare"
+msgstr "7\\. Warnings at invoicing"
+
+msgid "Un partener radiat are pe fișă banda **RADIAT ANAF** ①, iar unul din registrul inactivilor banda **INACTIV ANAF**. Cele două stări sunt diferite: o firmă poate fi radiată fără să fie în registrul inactivilor. La schimbare, Odoo creează și o activitate de avertizare."
+msgstr "The form of a struck-off partner has the **RADIAT ANAF** banner ① (struck off), and the form of a partner in the inactive taxpayer register has the **INACTIV ANAF** banner (inactive). These banners are in Romanian in all interface languages. The two statuses are different: a company can be struck off without being in the inactive taxpayer register. When the status changes, Odoo also creates a warning activity."
+
+msgid "![Partener radiat la ANAF](images/anf_radiat.png)"
+msgstr "![Partner struck off at ANAF](images/anf_radiat.png)"
+
+msgid "Partener radiat la ANAF"
+msgstr "Partner struck off at ANAF"
+
+msgid "Implicit, factura către client se poate valida și primește o notă de avertizare în istoric. Nota despre inactiv sau radiat este în engleză („INACTIVE at ANAF”, „STRUCK OFF at ANAF”). Pentru a opri validarea, bifați în **Setări**, secțiunea **Monitorizare parteneri ANAF (RO)**:"
+msgstr "By default, you can post the customer invoice, and it gets a warning note in the chatter. The note says that the partner is “INACTIVE at ANAF” or “STRUCK OFF at ANAF”. To stop the posting, select these options in **Settings**, **ANAF Partner Monitoring (RO)** section:"
+
+msgid "**Blochează partenerii inactivi ANAF**;"
+msgstr "**Block ANAF-Inactive Partners**;"
+
+msgid "**Blochează partenerii radiați la ANAF**;"
+msgstr "**Block Partners Struck Off at ANAF**;"
+
+msgid "**Blocare parteneri cu date ANAF neconfirmate**."
+msgstr "**Block Partners with Unconfirmed ANAF Data**."
+
+msgid "![Setările de monitorizare ANAF](images/anf_setari.png)"
+msgstr "![The ANAF monitoring settings](images/anf_setari.png)"
+
+msgid "Setările de monitorizare ANAF"
+msgstr "The ANAF monitoring settings"
+
+msgid "De exemplu, cu a doua bifă, o factură de 1.000 lei plus TVA 21% (total 1.210 lei) către firma radiată rămâne ciornă, iar mesajul „Operație invalidă” ① spune motivul."
+msgstr "For example, with the second option, an invoice of 1,000 lei plus 21% VAT (total 1,210 lei) to the struck-off company remains a draft, and the “Invalid Operation” message ① gives the reason."
+
+msgid "![Validarea facturii blocată pentru un partener radiat](images/anf_blocare.png)"
+msgstr "![Invoice posting blocked for a struck-off partner](images/anf_blocare.png)"
+
+msgid "Validarea facturii blocată pentru un partener radiat"
+msgstr "Invoice posting blocked for a struck-off partner"
+
+msgid "Avertismentele și blocajele privesc facturile către clienți, nu notele de credit și nici facturile de la furnizori. Cheltuiala și TVA pentru achizițiile de la un furnizor înscris în Registrul contribuabililor inactivi/reactivați nu se deduc, cu excepțiile din art. 11 alin. (7) din Codul fiscal. Comenzile de vânzare și de achiziție nu avertizează, deci verificați banda de pe contact înainte de a confirma o comandă. Pe facturile de la furnizori pot apărea benzi separate despre TVA la încasare sau despre un furnizor neînregistrat în scopuri de TVA."
+msgstr "The warnings and blocks apply to customer invoices, not to credit notes or vendor bills. The expense and the VAT on purchases from a vendor listed in the Register of inactive/reactivated taxpayers are not deductible, with the exceptions in art. 11 para. (7) of the Romanian Fiscal Code. Sales orders and purchase orders do not warn you, so check the banner on the contact before you confirm an order. Vendor bills can show separate banners about VAT on payment or about a vendor that is not registered for VAT."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul de actualizare afișează „ANAF nu a răspuns. Încercați din nou peste puțin timp.”"
+msgstr "The update button shows “ANAF did not answer. Try again in a moment.”"
+
+msgid "Reîncercați mai târziu. Datele contactului rămân neschimbate."
+msgstr "Try again later. The contact data remains unchanged."
+
+msgid "Ați sincronizat în timp ce ANAF nu răspundea"
+msgstr "You synchronized while ANAF did not answer"
+
+msgid "Nu apare niciun mesaj, dar **Ultima verificare ANAF** primește totuși data zilei. Nu o considerați dovadă: dacă **Stare înregistrare ANAF** este goală, reluați sincronizarea."
+msgstr "No message appears, but **Last ANAF Check** still gets today's date. Do not treat it as proof: if **ANAF Registration State** is empty, synchronize again."
+
+msgid "La tastarea CUI-ului nu apare sugestia ANAF"
+msgstr "The ANAF suggestion does not appear when you type the CUI"
+
+msgid "Verificați CUI-ul și țara contactului. Dacă ANAF nu răspunde, sugestiile pot veni din serviciul cu credite al Odoo; nu le alegeți, reveniți mai târziu."
+msgstr "Check the CUI and the country of the contact. If ANAF does not answer, the suggestions can come from the credit-based service of Odoo. Do not select them. Try again later."
+
+msgid "Lipsește fila **Monitorizare ANAF** sau butonul de sincronizare"
+msgstr "The **ANAF Monitoring** tab or the synchronization button is missing"
+
+msgid "Completați codul fiscal și țara **România** pe firmă, nu pe persoana de contact."
+msgstr "Fill in the tax ID and the country **Romania** on the company, not on the contact person."
+
+msgid "Căutați toate firmele cu probleme"
+msgstr "You look for all companies with problems"
+
+msgid "În **Contacte**, folosiți filtrele **Inactiv ANAF**, **Radiat la ANAF** sau **TVA la încasare (RTVAI)**."
+msgstr "In **Contacts**, use the **ANAF Inactive**, **Struck Off at ANAF** or **VAT on Payment (RTVAI)** filters."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Gestionare contacte](gestionare-contacte.md)"
+msgstr "[Manage contacts](gestionare-contacte.md)"
+
+msgid "[Îmbinare contacte](imbinare-contacte.md)"
+msgstr "[Merge contacts](imbinare-contacte.md)"
+
+msgid "[TVA la încasare](../contabilitate/tva-incasare.md)"
+msgstr "[VAT on payment (cash basis VAT)](../contabilitate/tva-incasare.md)"
+

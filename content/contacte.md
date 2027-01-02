@@ -6,6 +6,7 @@ Fișele de clienți, furnizori și persoane: creare, date comerciale, îmbinare,
 :maxdepth: 1
 
 contacte/gestionare-contacte
+contacte/date-anaf
 contacte/date-comerciale-contact
 contacte/date-personale-si-partener-generic
 contacte/imbinare-contacte

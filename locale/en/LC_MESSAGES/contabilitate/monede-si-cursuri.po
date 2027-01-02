@@ -68,6 +68,9 @@ msgstr "In **Interval** ②, select **Daily**. With **Manual**, the rates are br
 msgid "Verificați data de la **Următoarea execuție** ③, apoi apăsați **Salvează**."
 msgstr "Check the date in **Next Run** ③, then click **Save**."
 
+msgid "**Atenție:** cursul BNR preluat automat primește data din ziua următoare publicării, deci se aplică cu o zi mai târziu. De exemplu, o factură de vineri poate primi cursul publicat miercuri, nu joi. Înainte de a confirma un document în valută, comparați cursul cu cel publicat de BNR în ultima zi bancară dinaintea operațiunii. Dacă diferă, întrebați contabilul."
+msgstr "**Warning:** the BNR (National Bank of Romania) rate that Odoo imports automatically gets the date of the day after publication, so it applies one day later. For example, an invoice dated Friday can get the rate published on Wednesday, not on Thursday. Before you confirm a document in a foreign currency, compare its rate with the one that the BNR published on the last banking day before the transaction. If they differ, ask the accountant."
+
 msgid "![Cursurile valutare automate, cu serviciul, intervalul și următoarea execuție](images/val_03_automat.png)"
 msgstr "![Automatic currency rates, with the service, interval and next run](images/val_03_automat.png)"
 
@@ -83,8 +86,8 @@ msgstr "Open the currency from the list of currencies and check that it is activ
 msgid "Pe pagina **Tarife**, verificați data și cursul celor mai noi linii, ca să știți dacă actualizarea funcționează."
 msgstr "On the **Rates** tab, check the date and the rate of the newest lines, so that you know whether the update works."
 
-msgid "Pentru a introduce un curs, apăsați **Adăugă o linie** ② și completați ziua următoare publicării. Cursul publicat vineri se scrie cu data de sâmbătă și se aplică până luni inclusiv."
-msgstr "To enter a rate, click **Add a line** ② and fill in the day after publication. The rate published on Friday is entered with the date of Saturday and applies up to and including Monday."
+msgid "Pentru a introduce un curs, apăsați **Adăugă o linie** ② și completați data publicării. Odoo aplică un curs numai documentelor de după data lui. Cursul publicat vineri se scrie cu data de vineri și se aplică de sâmbătă până luni inclusiv."
+msgstr "To enter a rate, click **Add a line** ② and fill in the publication date. Odoo applies a rate only to documents dated after it. Enter the rate published on Friday with the date of Friday; it applies from Saturday up to and including Monday."
 
 msgid "Scrieți cursul în coloana **Bază/Unitate** ③, de exemplu **5,12** lei pentru un euro. Cealaltă coloană se calculează singură."
 msgstr "Enter the rate in the **Base/Unit** column ③, for example **5.12** lei for one euro. The other column is calculated automatically."
@@ -107,8 +110,8 @@ msgstr "Select the currency on the invoice before you add the lines, so that the
 msgid "Verificați cursul folosit, mai ales la facturile primite cu dată mai veche."
 msgstr "Check the rate used, especially on received bills with an older date."
 
-msgid "Dacă nu există curs în ziua documentului, Odoo folosește ultimul curs dinaintea ei, de exemplu în weekend sau de sărbători."
-msgstr "If there is no rate on the day of the document, Odoo uses the last rate before it, for example on weekends or holidays."
+msgid "Odoo folosește ultimul curs cu dată anterioară documentului. După un weekend sau o sărbătoare, acesta este cursul din ultima zi bancară dinainte."
+msgstr "Odoo uses the last rate dated before the document. After a weekend or a public holiday, this is the rate of the last banking day before it."
 
 msgid "La plata facturii, cursul este de obicei altul, iar Odoo înregistrează singur diferența în jurnalul **Diferență curs**."
 msgstr "When the invoice is paid, the rate is usually different, and Odoo records the difference by itself in the **Exchange Difference** journal."

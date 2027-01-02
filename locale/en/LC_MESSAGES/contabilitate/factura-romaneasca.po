@@ -1,0 +1,289 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Factura și chitanța în format românesc"
+msgstr "Invoice and receipt in the Romanian format"
+
+msgid "Factura tipărită din Odoo poate fi adusă la forma obișnuită în România: furnizorul și clientul față în față, cu codul fiscal și numărul din registrul comerțului, prețul fără TVA și valoarea TVA pe fiecare linie, delegatul și mențiunea că factura este valabilă fără semnătură și ștampilă. Din încasarea în numerar tipăriți chitanța, cu suma în litere."
+msgstr "The invoice printed from Odoo can have the usual Romanian layout: the vendor and the customer side by side, with the tax identification number and the Trade Register number, the price without VAT and the VAT amount on each line, the delegate, and the statement that the invoice is valid without signature and stamp. From a cash collection you print the receipt (*chitanță*), with the amount in words."
+
+msgid "Articolul arată de unde vin datele tipărite și cum obțineți factura, factura în valută, factura de stornare și chitanța. Transmiterea în SPV este descrisă în [E-factura clienți](e-factura-clienti.md): între firme din România, factura este numai cea transmisă prin RO e-Factura, iar originalul este fișierul XML cu sigiliul electronic al Ministerului Finanțelor. Pe acesta îl arhivați. Documentul tipărit este o copie pentru citire. Persoanei fizice îi dați și factura, tipărită sau în PDF, pe lângă transmiterea în sistem."
+msgstr "This article shows where the printed data comes from and how to get the invoice, the invoice in a foreign currency, the reversal invoice and the receipt. The sending to SPV is described in [Customer E-Factura](e-factura-clienti.md): between companies in Romania, the invoice is only the one sent through RO e-Factura, and the original is the XML file with the electronic seal of the Ministry of Finance. Archive that file. The printed document is a copy for reading. To an individual you also give the invoice, printed or as PDF, in addition to sending it in the system."
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The screens appear only if the features are installed in your database."
+
+msgid "În exemplu, Compania Demo SRL vinde firmei Client Demo SRL patru filtre de apă la 100 lei și un montaj la 200 lei. Factura are 600 lei fără TVA, 126 lei TVA (21%) și 726 lei în total."
+msgstr "In the example, Compania Demo SRL sells to Client Demo SRL four water filters at 100 lei and one installation service at 200 lei. The invoice has 600 lei without VAT, 126 lei VAT (21%) and 726 lei in total."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți dreptul de a emite facturi. Pentru setări aveți nevoie de drept de administrator."
+msgstr "You have the right to issue invoices. For the settings you need the administrator right."
+
+msgid "Pentru încasarea în numerar există un jurnal de tip **Numerar**, cu un nume potrivit pentru tipărire: el apare pe chitanță la rubrica **Casieria**."
+msgstr "For cash collection there is a journal of type **Cash**, with a name suitable for printing: it appears on the receipt in the **Casieria** (cash desk) field."
+
+msgid "Taxele au la eticheta de pe factură textul pe care vreți să îl vadă clientul, de exemplu „TVA 21%”. Eticheta se tipărește așa cum este configurată, chiar dacă este în engleză."
+msgstr "The invoice label of each tax has the text that you want the customer to see, for example \"TVA 21%\" (VAT 21%). The label is printed as configured, even if it is in English."
+
+msgid "1. Completați datele firmei și ale clientului"
+msgstr "1\\. Fill in the data of your company and of the customer"
+
+msgid "Deschideți contactul firmei dumneavoastră în **Contacte**. Completați adresa, **TVA** ① (codul fiscal) și **NRC** ② (numărul din registrul comerțului)."
+msgstr "Open the contact of your company in **Contacts**. Fill in the address, **VAT** ① (tax identification number) and **NRC** ② (Trade Register number)."
+
+msgid "Capitalul social se completează separat, în **Setări → Utilizatori & Companii → Companii**, în câmpul **Capital Social**. Este obligatoriu pe facturile unui SRL. La o societate pe acțiuni se trec capitalul subscris și cel vărsat."
+msgstr "The share capital is filled in separately, in **Settings → Users & Companies → Companies**, in the **Share Capital** field. It is mandatory on the invoices of an SRL (limited liability company). For a joint-stock company, state the subscribed capital and the paid-up capital."
+
+msgid "Pentru contul bancar, deschideți pe contactul firmei tabul **Facturare**, apoi contul din **Conturi bancare**, și bifați **Tipărit în raport**. Factura arată cel mult trei conturi bifate, numai în moneda facturii."
+msgstr "For the bank account, open the **Invoicing** tab on the contact of the company, then the account in **Bank accounts**, and select **Romania - Print in Report**. The invoice shows at most three selected accounts, only in the currency of the invoice."
+
+msgid "Pe contactul clientului completați adresa, **TVA** și **NRC**."
+msgstr "On the customer contact, fill in the address, **VAT** and **NRC**."
+
+msgid "![Contactul firmei, cu codul fiscal și numărul din registrul comerțului](images/frm_01_firma.png)"
+msgstr "![Company contact, with the tax identification number and the Trade Register number](images/frm_01_firma.png)"
+
+msgid "Contactul firmei, cu codul fiscal și numărul din registrul comerțului"
+msgstr "Company contact, with the tax identification number and the Trade Register number"
+
+msgid "2. Alegeți ce arată factura"
+msgstr "2\\. Choose what the invoice shows"
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea de facturare. Opțiunile sunt separate pentru fiecare companie. După modificare apăsați **Salvează**."
+msgstr "Open **Accounting → Configuration → Settings**, the invoicing section. The options are separate for each company. After a change, click **Save**."
+
+msgid "**Afișează delegatul pe factură** ① tipărește rândurile **Întocmit**, **Delegat** și **Mijloc de transport**. Opțiunea este activă de la început. Legea nu cere delegatul și mijlocul de transport pe factură, deci o puteți debifa."
+msgstr "**Show invoice delegate** ① prints the **Întocmit** (prepared by), **Delegat** (delegate) and **Mijloc de transport** (means of transport) rows. The option is active from the start. The law does not require the delegate and the means of transport on the invoice, so you can clear it."
+
+msgid "**Arată nr. crt.** ② numerotează liniile."
+msgstr "**Show index line** ② numbers the lines."
+
+msgid "Celelalte opțiuni adaugă e-mailul sau telefonul în adrese, totalul cu TVA pe linie ori prețul fără reducere, sau ascund comunicarea de plată și livrările."
+msgstr "The other options add the email or the phone in the addresses, the total with VAT on each line or the price without discount, or hide the payment communication and the deliveries."
+
+msgid "![Opțiunile de tipărire a facturii din setări](images/frm_02_setari.png)"
+msgstr "![Invoice printing options in the settings](images/frm_02_setari.png)"
+
+msgid "Opțiunile de tipărire a facturii din setări"
+msgstr "Invoice printing options in the settings"
+
+msgid "3. Completați delegatul și confirmați factura"
+msgstr "3\\. Fill in the delegate and confirm the invoice"
+
+msgid "Deschideți **Contabilitate → Clienți → Facturi** și creați factura."
+msgstr "Open **Accounting → Customers → Invoices** and create the invoice."
+
+msgid "Alegeți mai întâi **Delegat** ①, apoi scrieți **Mijloc transport** ②. La alegerea delegatului, Odoo rescrie mijlocul de transport."
+msgstr "First select **Delegate** ①, then type **Mean transport** ②. When you select the delegate, Odoo overwrites the means of transport."
+
+msgid "Dacă ați livrat înainte de data facturii, completați **Data livrării** în tabul **Alte informații**: data este obligatorie pe factură. La fel, data încasării este obligatorie pe o factură de avans, dacă diferă de data facturii."
+msgstr "If you delivered before the invoice date, fill in **Delivery Date** on the **Other Info** tab: the date is mandatory on the invoice. Likewise, the collection date is mandatory on an advance invoice, if it differs from the invoice date."
+
+msgid "Apăsați **Confirmă**. Cât timp factura este ciornă, documentul tipărit are titlul **Proformă** și nu are mențiunea despre semnătură și ștampilă."
+msgstr "Click **Confirm**. While the invoice is a draft, the printed document has the title **Proformă** (pro forma) and does not have the statement about signature and stamp."
+
+msgid "![Factura confirmată, cu delegatul și mijlocul de transport](images/frm_03_factura.png)"
+msgstr "![Confirmed invoice, with the delegate and the means of transport](images/frm_03_factura.png)"
+
+msgid "Factura confirmată, cu delegatul și mijlocul de transport"
+msgstr "Confirmed invoice, with the delegate and the means of transport"
+
+msgid "4. Tipăriți factura"
+msgstr "4\\. Print the invoice"
+
+msgid "Apăsați pictograma ⋮ de lângă numărul facturii ① și alegeți **Tipăriți → Facturi în limba companiei** ②."
+msgstr "Click the ⋮ icon next to the invoice number ① and select **Print → Invoices in company language** ②."
+
+msgid "Acest document folosește limba setată pe contactul firmei dumneavoastră, chiar dacă clientul are altă limbă. **Factură PDF** și **PDF fără plată** folosesc limba clientului. În plus, **Factură PDF** adaugă sub factura încasată în numerar un chenar cu chitanța."
+msgstr "This document uses the language set on the contact of your company, even if the customer has another language. **Invoice PDF** and **PDF without Payment** use the language of the customer. In addition, **Invoice PDF** adds a box with the receipt under an invoice collected in cash."
+
+msgid "![Meniul de tipărire al facturii](images/frm_04_meniu.png)"
+msgstr "![Print menu of the invoice](images/frm_04_meniu.png)"
+
+msgid "Meniul de tipărire al facturii"
+msgstr "Print menu of the invoice"
+
+msgid "Verificați pe document datele celor două firme, liniile, cota și totalurile: în exemplu 600 lei, 126 lei și 726 lei, ca pe ecran. Antetul coloanei de preț apare parțial în engleză, **(without taxes)**, și înseamnă „fără TVA”."
+msgstr "On the document, check the data of the two companies, the lines, the rate and the totals: in the example 600 lei, 126 lei and 726 lei, as on the screen. Part of the price column header is printed in English, **(without taxes)**, and means \"excluding VAT\"."
+
+msgid "![Factura tipărită în limba companiei](images/frm_05_factura_tiparita.png)"
+msgstr "![Invoice printed in the company language](images/frm_05_factura_tiparita.png)"
+
+msgid "Factura tipărită în limba companiei"
+msgstr "Invoice printed in the company language"
+
+msgid "5. Factura în valută"
+msgstr "5\\. Invoice in a foreign currency"
+
+msgid "Alegeți moneda în câmpul **Moneda** înainte de confirmare. Odoo ia ultimul curs cu dată anterioară documentului (vedeți [Monede și cursuri](monede-si-cursuri.md)). Pentru TVA, cursul corect este ultimul comunicat de BNR, adică cel din ziua bancară anterioară, valabil la data exigibilității: ziua livrării, dacă ați livrat înainte de factură, sau ziua încasării, la avans. Contractul poate prevedea cursul unei bănci. Verificați cursul înainte de a confirma."
+msgstr "Select the currency in the **Currency** field before you confirm. Odoo takes the last rate dated before the document (see [Currencies and exchange rates](monede-si-cursuri.md)). For VAT, the correct rate is the last one published by the BNR (National Bank of Romania), that is, the one of the previous banking day, valid at the date when the VAT becomes chargeable: the delivery day, if you delivered before the invoice, or the collection day, for an advance. The contract can set the rate of a commercial bank. Check the rate before you confirm."
+
+msgid "În exemplu, o factură de 100 EUR plus 21 EUR TVA, la un curs de 5 lei, primește sub totaluri un tabel **Taxe RON** cu 500 lei, 105 lei TVA și 605 lei în total. Cursul în sine nu se tipărește; legea cere TVA în lei, iar tabelul o arată. Verificați și contul de la **Comunicație plată**, din josul facturii, care poate fi cel în lei."
+msgstr "In the example, an invoice of 100 EUR plus 21 EUR VAT, at a rate of 5 lei, gets a **Taxes RON** table under the totals, with 500 lei, 105 lei VAT and 605 lei in total. The rate itself is not printed; the law requires the VAT in lei, and the table shows it. Also check the account in **Payment Communication**, at the bottom of the invoice, which can be the one in lei."
+
+msgid "![Factura în euro, cu sumele și în lei](images/frm_06_factura_valuta.png)"
+msgstr "![Invoice in euros, with the amounts also in lei](images/frm_06_factura_valuta.png)"
+
+msgid "Factura în euro, cu sumele și în lei"
+msgstr "Invoice in euros, with the amounts also in lei"
+
+msgid "6. Încasați în numerar și tipăriți chitanța"
+msgstr "6\\. Collect cash and print the receipt"
+
+msgid "**Atenție:** la vânzarea cu amănuntul încasată în numerar sau cu cardul emiteți bon fiscal, chiar dacă plătește o firmă. Nu dați chitanță în locul bonului. Folosiți chitanța când nu aveți obligația de bon; dacă nu sunteți sigur, întrebați contabilul."
+msgstr "**Warning:** for a retail sale paid in cash or by card, issue a fiscal receipt (*bon fiscal*), even if a company pays. Do not give a receipt (*chitanță*) instead of the fiscal receipt. Use the receipt when you are not obliged to issue a fiscal receipt; if you are not sure, ask the accountant."
+
+msgid "Chitanța o emite cel care primește banii, în momentul încasării. Se tipărește din încasare. Înainte de a primi numerarul, verificați [plafoanele de numerar](../casierie/02-plafoane-de-numerar.md)."
+msgstr "The receipt is issued by the person who receives the money, at the moment of the collection. It is printed from the payment. Before you receive the cash, check the [cash limits](../casierie/02-plafoane-de-numerar.md)."
+
+msgid "Pe factura confirmată apăsați **Plătește**."
+msgstr "On the confirmed invoice, click **Pay**."
+
+msgid "La **Jurnal** ① alegeți casa, verificați **Valoare** ② și **Data plății** ③, apoi apăsați **Crează plata** ④."
+msgstr "In **Journal** ① select the cash desk, check **Amount** ② and **Payment Date** ③, then click **Create Payment** ④."
+
+msgid "![Încasarea facturii prin casă](images/frm_07_plata.png)"
+msgstr "![Collection of the invoice through the cash desk](images/frm_07_plata.png)"
+
+msgid "Încasarea facturii prin casă"
+msgstr "Collection of the invoice through the cash desk"
+
+msgid "Deschideți încasarea (butonul **Plăți** de pe factură)."
+msgstr "Open the payment (the **Payments** button on the invoice)."
+
+msgid "Apăsați pictograma ⋮ ① și alegeți **Tipăriți → Chitanță** ②. Opțiunea **Încasare** din același meniu este documentul standard Odoo, nu chitanța românească."
+msgstr "Click the ⋮ icon ① and select **Print → Voucher / Payment** ②. The **Payment Receipt** option in the same menu is the standard Odoo document, not the Romanian receipt."
+
+msgid "![Meniul de tipărire al încasării](images/frm_08_meniu_chitanta.png)"
+msgstr "![Print menu of the payment](images/frm_08_meniu_chitanta.png)"
+
+msgid "Meniul de tipărire al încasării"
+msgstr "Print menu of the payment"
+
+msgid "Chitanța poartă codul 14-4-1 și numărul încasării. Firma dumneavoastră apare ca **Beneficiar**, clientul ca **Plătitor**. Verificați casieria, suma (726,00 lei) și suma în cuvinte („șapte sute douăzeci și șase de lei”). Documentul nu are rubrici de semnătură preimprimate: casierul semnează pe exemplarul tipărit."
+msgstr "The receipt has the code 14-4-1 and the number of the payment. Your company appears as **Beneficiar** (beneficiary), the customer as **Plătitor** (payer). Check the cash desk, the amount (726.00 lei) and the amount in words (\"șapte sute douăzeci și șase de lei\", seven hundred twenty-six lei). The document has no preprinted signature fields: the cashier signs on the printed copy."
+
+msgid "![Chitanța pentru încasarea în numerar](images/frm_09_chitanta.png)"
+msgstr "![Receipt for the cash collection](images/frm_09_chitanta.png)"
+
+msgid "Chitanța pentru încasarea în numerar"
+msgstr "Receipt for the cash collection"
+
+msgid "Nota contabilă vine din încasare, nu din tipărire: 5311 = 4111. Zilnic, mișcarea apare în [registrul de casă](../casierie/01-registrul-de-casa.md)."
+msgstr "The journal entry comes from the payment, not from the printing: 5311 = 4111. Each day, the movement appears in the [cash register](../casierie/01-registrul-de-casa.md)."
+
+msgid "7. Stornați factura"
+msgstr "7\\. Reverse the invoice"
+
+msgid "O factură confirmată se corectează printr-o notă de credit. În exemplu, clientul returnează un filtru."
+msgstr "A confirmed invoice is corrected with a credit note. In the example, the customer returns one filter."
+
+msgid "Pe factură apăsați **Notă credit**."
+msgstr "On the invoice, click **Credit Note**."
+
+msgid "Completați **Motiv afișat pe nota de credit** ① și **Dată Inversare** ②, adică data emiterii notei de credit, nu data facturii inițiale. Apoi apăsați **Inversare** ③."
+msgstr "Fill in **Reason displayed on Credit Note** ① and **Reversal date** ②, that is, the issue date of the credit note, not the date of the original invoice. Then click **Reverse** ③."
+
+msgid "În ciorna creată ștergeți linia de montaj, puneți cantitatea 1 la filtru și apăsați **Confirmă**."
+msgstr "In the draft that is created, delete the installation line, set the quantity of the filter to 1 and click **Confirm**."
+
+msgid "![Fereastra pentru nota de credit](images/frm_10_nota_credit.png)"
+msgstr "![Credit note window](images/frm_10_nota_credit.png)"
+
+msgid "Fereastra pentru nota de credit"
+msgstr "Credit note window"
+
+msgid "Documentul tipărit arată **Factura corectată**, cu numărul și data facturii inițiale, și sume cu minus: -100 lei, -21 lei TVA, -121 lei. TVA se reduce în luna returului. Înregistrați și reintrarea filtrului în stoc. Nota de credit nu tipărește rândurile **Întocmit** și **Delegat**. Transmiterea ei în SPV este descrisă în [corectarea e-Facturii](e-factura-clienti-corectare-si-trimitere-automata.md)."
+msgstr "The printed document shows **Factura corectată** (corrected invoice), with the number and date of the original invoice, and negative amounts: -100 lei, -21 lei VAT, -121 lei. The VAT is reduced in the month of the return. Also record the return of the filter to stock. The credit note does not print the **Întocmit** (prepared by) and **Delegat** (delegate) rows. Its sending to SPV is described in [correction of the e-Factura](e-factura-clienti-corectare-si-trimitere-automata.md)."
+
+msgid "![Nota de credit tipărită](images/frm_11_storno_tiparit.png)"
+msgstr "![Printed credit note](images/frm_11_storno_tiparit.png)"
+
+msgid "Nota de credit tipărită"
+msgstr "Printed credit note"
+
+msgid "Dacă restituiți banii din casă, apăsați **Plătește** pe nota de credit și alegeți casa. Aceeași opțiune **Chitanță** tipărește atunci o **Dispoziție de plată**, cod 14-4-4, cu un rând pentru actul de identitate. Puteți restitui în numerar cel mult 5.000 lei către o firmă și 10.000 lei către o persoană fizică. Dacă vânzarea a avut bon fiscal, urmați procedura de retur pentru bonuri. Nu mai întocmiți pentru aceeași sumă încă o [dispoziție de casă](../casierie/04-dispozitia-de-casa.md)."
+msgstr "If you refund the money from the cash desk, click **Pay** on the credit note and select the cash desk. The same **Voucher / Payment** option then prints a **Dispoziție de plată** (cash payment order), code 14-4-4, with a row for the identity document. You can refund in cash at most 5,000 lei to a company and 10,000 lei to an individual. If the sale had a fiscal receipt, follow the procedure for returns with fiscal receipts. Do not issue another [cash order](../casierie/04-dispozitia-de-casa.md) for the same amount."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Chitanță sau plată în valută"
+msgstr "Receipt or payment in a foreign currency"
+
+msgid "Tipărirea se oprește cu eroare. La fel **Factură PDF** pentru o factură în valută încasată în numerar: tipăriți factura cu **Facturi în limba companiei**."
+msgstr "The printing stops with an error. The same applies to **Invoice PDF** for a foreign currency invoice collected in cash: print the invoice with **Invoices in company language**."
+
+msgid "Contul bancar nu apare în antetul facturii în valută"
+msgstr "The bank account does not appear in the header of the foreign currency invoice"
+
+msgid "Adăugați un cont în moneda facturii și bifați **Tipărit în raport**."
+msgstr "Add an account in the currency of the invoice and select **Romania - Print in Report**."
+
+msgid "Text propriu pentru un client"
+msgstr "Custom text for a customer"
+
+msgid "Completați **Informații suplimentare în factură**, în tabul **Facturare** al contactului."
+msgstr "Fill in **Additional info for invoice**, on the **Invoicing** tab of the contact."
+
+msgid "TVA la încasare"
+msgstr "VAT on payment"
+
+msgid "Verificați că mențiunea apare pe factură, ca în [TVA la încasare](tva-incasare.md)."
+msgstr "Check that the statement appears on the invoice, as in [VAT on payment](tva-incasare.md)."
+
+msgid "Factură de avans"
+msgstr "Advance invoice"
+
+msgid "Vedeți [facturile de avans](facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md)."
+msgstr "See the [advance invoices](facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md)."
+
+msgid "Aviz de însoțire a mărfii"
+msgstr "Delivery notice (*aviz de însoțire a mărfii*)"
+
+msgid "Avizul se tipărește din livrare, nu din factură: [NIR, aviz și alte documente](../inventar/documente-gestiune.md)."
+msgstr "The delivery notice is printed from the delivery, not from the invoice: [Goods received note, delivery notice and other documents](../inventar/documente-gestiune.md)."
+
+msgid "Bază Odoo Online"
+msgstr "Odoo Online database"
+
+msgid "Există o variantă fără cod a aceleiași funcții. Opțiunile de la pasul 2 sunt atunci pe fișa companiei, în tabul **Factură România**."
+msgstr "There is a variant without code of the same feature. The options from step 2 are then on the company form, on the **Romanian Invoice** tab."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[E-factura clienți](e-factura-clienti.md)"
+msgstr "[Customer E-Factura](e-factura-clienti.md)"
+
+msgid "[Registrul de casă](../casierie/01-registrul-de-casa.md)"
+msgstr "[Cash register](../casierie/01-registrul-de-casa.md)"
+
+msgid "[Facturi de avans cu TVA](facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md)"
+msgstr "[Advance invoices with VAT](facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md)"
+
+msgid "[TVA la încasare](tva-incasare.md)"
+msgstr "[VAT on payment](tva-incasare.md)"
+

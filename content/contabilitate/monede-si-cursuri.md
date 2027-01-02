@@ -26,13 +26,15 @@ Odoo poate prelua singur cursurile de la BNR, deci nu mai trebuie să le introdu
 - La **Interval** ②, alegeți **Zilnic**. Cu **Manual**, cursurile se aduc doar când apăsați butonul de actualizare.
 - Verificați data de la **Următoarea execuție** ③, apoi apăsați **Salvează**.
 
+**Atenție:** cursul BNR preluat automat primește data din ziua următoare publicării, deci se aplică cu o zi mai târziu. De exemplu, o factură de vineri poate primi cursul publicat miercuri, nu joi. Înainte de a confirma un document în valută, comparați cursul cu cel publicat de BNR în ultima zi bancară dinaintea operațiunii. Dacă diferă, întrebați contabilul.
+
 ![Cursurile valutare automate, cu serviciul, intervalul și următoarea execuție](images/val_03_automat.png)
 
 ## 3. Verificați sau introduceți cursul manual
 
 - Deschideți moneda din lista de valute și verificați că este activă ①.
 - Pe pagina **Tarife**, verificați data și cursul celor mai noi linii, ca să știți dacă actualizarea funcționează.
-- Pentru a introduce un curs, apăsați **Adăugă o linie** ② și completați ziua următoare publicării. Cursul publicat vineri se scrie cu data de sâmbătă și se aplică până luni inclusiv.
+- Pentru a introduce un curs, apăsați **Adăugă o linie** ② și completați data publicării. Odoo aplică un curs numai documentelor de după data lui. Cursul publicat vineri se scrie cu data de vineri și se aplică de sâmbătă până luni inclusiv.
 - Scrieți cursul în coloana **Bază/Unitate** ③, de exemplu **5,12** lei pentru un euro. Cealaltă coloană se calculează singură.
 
 ![Cursurile monedei EUR, cu data și valoarea în lei](images/val_02_curs.png)
@@ -44,7 +46,7 @@ Odoo poate prelua singur cursurile de la BNR, deci nu mai trebuie să le introdu
 - Alegeți moneda pe factură înainte de a adăuga liniile, ca prețurile să fie introduse direct în valută.
 - Verificați cursul folosit, mai ales la facturile primite cu dată mai veche.
 
-Dacă nu există curs în ziua documentului, Odoo folosește ultimul curs dinaintea ei, de exemplu în weekend sau de sărbători.
+Odoo folosește ultimul curs cu dată anterioară documentului. După un weekend sau o sărbătoare, acesta este cursul din ultima zi bancară dinainte.
 
 La plata facturii, cursul este de obicei altul, iar Odoo înregistrează singur diferența în jurnalul **Diferență curs**.
 
