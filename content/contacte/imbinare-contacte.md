@@ -2,7 +2,7 @@
 
 Îmbinarea unește contactele duplicate într-o singură fișă. Documentele fișelor absorbite trec pe fișa păstrată.
 
-:::{warning}
+:::{danger}
 Îmbinarea este definitivă. Fișele absorbite se șterg. Verificați că sunt aceeași persoană sau aceeași firmă.
 :::
 

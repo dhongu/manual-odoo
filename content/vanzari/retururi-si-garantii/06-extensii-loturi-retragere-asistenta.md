@@ -54,20 +54,29 @@ Clientul primește pe e-mail fișa de retur, cu un mesaj care nu vorbește despr
 
 Clientul fără cont deschide pagina returului din linkul **Retururile mele** al mesajului. Acolo poate scrie mesaje, de exemplu numărul de expediere. Butoanele din pagină cer autentificare.
 
-:::{important}
+:::{warning}
 Oricine are linkul poate vedea returul și poate scrie pe pagina lui.
 :::
 
-Continuați cu recepția, verificarea și **Notă credit**, ca la orice retur.
+Continuați cu recepția, verificarea și **Primește și creditează**, ca la orice retur.
 
-:::{important}
+Dacă setarea **IBAN obligatoriu la rambursare** este bifată, cererea cere **IBAN pentru returnarea banilor** înainte de **Rezolvat**, chiar dacă banii se întorc pe card.
+
+:::{warning}
 Returnați banii în cel mult 14 zile de la data la care ați primit declarația de retragere. Folosiți aceeași metodă de plată, dacă nu ați convenit alta cu clientul. Puteți aștepta până primiți produsele sau dovada că au fost trimise, dacă nu v-ați oferit să le ridicați dumneavoastră.
 :::
 
 Apoi, pe retragere, apăsați **Marchează ca rambursat**.
 
 :::{warning}
-Faceți o singură notă de credit pe retragere. Nota creată din cerere cuprinde doar produsele. La retragerea din toată comanda, adăugați în ciornă și costul livrării standard plătit de client.
+Nu faceți de mână altă notă de credit pentru aceleași produse. La retragerea din toată comanda, clientul primește înapoi și costul livrării standard:
+
+- Dacă setarea **Taxa de transport** este **Când s-a întors toată marfa facturată**, Odoo adaugă transportul pe notă. Dacă clientul a ales o livrare mai scumpă decât cea standard, corectați suma în ciornă.
+- Dacă setarea este **Niciodată**, adăugați în ciornă costul livrării standard.
+:::
+
+:::{important}
+Dacă setarea **Înregistrează notele de credit ale retururilor** este bifată, nota se poate înregistra automat, fără ciornă. Pentru retrageri, alegeți la **Taxa de transport** opțiunea **Când s-a întors toată marfa facturată**. Dacă transportul de pe nota înregistrată lipsește sau diferă de livrarea standard, anunțați contabilul înainte să returnați banii.
 :::
 
 Motivul rezervat retragerii nu apare în formularul din portal.

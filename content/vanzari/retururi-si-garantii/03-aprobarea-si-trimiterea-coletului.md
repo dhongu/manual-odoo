@@ -33,7 +33,7 @@ Puteți crea cererea și din registru, cu **Nou(ă)**. Cererea primește ca **Re
 
 Dacă motivul cere poze și clientul nu a trimis niciuna, Odoo afișează un avertisment. Cereți pozele înainte de aprobare.
 
-**Termen limită** este data până la care ați promis un răspuns. La aprobare, Odoo programează o activitate pentru responsabil, cu această dată.
+**Termen limită** este data până la care ați promis un răspuns. Câmpul nu se completează singur din setarea **Răspundem în**; îl scrieți manual. La aprobare, Odoo programează o activitate cu această dată.
 
 ## 4. Aprobați sau refuzați cererea
 
@@ -58,3 +58,5 @@ La refuz, cererea trece în **Refuzat**, iar clientul primește un e-mail cu exp
 Când clientul scrie numărul AWB, cererea trece în **Așteptăm coletul**. Echipa poate face același lucru cu butonul **Coletul e pe drum**.
 
 Următorul articol: [Recepția coletului și verificarea produselor](04-receptia-si-verificarea.md).
+
+**Proces:** VZ025
