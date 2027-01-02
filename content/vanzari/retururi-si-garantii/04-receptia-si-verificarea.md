@@ -12,7 +12,7 @@ Depozitul primește coletul, dă un verdict pe fiecare produs și repune în sto
 
 Spațiile, cratimele și literele mari sau mici din cod nu contează.
 
-:::{warning}
+:::{important}
 Nu scanați din nou o cerere **Verificată**. Scanarea o readuce la **Primit** și rescrie data primirii. Scanați numai cereri pe care le-ați aprobat.
 :::
 
@@ -47,7 +47,7 @@ Alegeți **Rezolvare** înainte de **Repune în stoc** dacă există produse def
 
 ![Transferul de retur pregătit, cu butonul Validează și documentul sursă](../images/rma_16_transfer_retur.png)
 
-:::{warning}
+:::{important}
 Marfa intră în stoc abia după validarea transferului.
 :::
 
