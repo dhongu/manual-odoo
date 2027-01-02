@@ -1,0 +1,328 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Contabilitatea producției: manopera și producția în curs"
+msgstr "Manufacturing accounting: labour and work in progress"
+
+msgid "Când fabricați un produs, materialele ies din stoc și devin cheltuială, iar produsul finit intră în stoc la costul lui de producție. Odoo face singur aceste note la finalizarea comenzii de producție, dacă produsele sunt în categorii cu evaluare automată și cu conturile potrivite."
+msgstr "When you manufacture a product, the materials leave stock and become an expense, and the finished product enters stock at its production cost. Odoo creates these entries itself when you complete the manufacturing order, if the products are in categories with automated valuation and with the correct accounts."
+
+msgid "Manopera nu are notă proprie pe comandă. Ea intră în costul produsului finit, prin orele lucrate și tariful centrului de lucru, iar cheltuiala cu salariile vine din statul de plată. În acest fel, contul 711 compensează cheltuielile lunii cu valoarea a ceea ce s-a produs și a rămas în stoc."
+msgstr "Labour does not have its own entry on the order. It is included in the cost of the finished product through the hours worked and the rate of the work center, and the salary expense comes from the payroll. In this way, account 711 offsets the expenses of the month with the value of what was produced and remained in stock."
+
+msgid "Articolul arată configurarea, notele unei comenzi terminate și legătura cu vânzarea. Comenzile neterminate la sfârșitul lunii sunt descrise în [Producția în curs la închiderea lunii](productia-in-curs.md). Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "This article shows the configuration, the entries of a completed order and the link with the sale. Orders that are not complete at the end of the month are described in [Work in progress at month-end](productia-in-curs.md). The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Produsul finit are o listă de materiale cu operații (vedeți [Gestionare liste de materiale](gestionare-liste-de-materiale.md) și [Gestionare operații producție](gestionare-operatii-productie.md))."
+msgstr "The finished product has a bill of materials with operations (see [Manage bills of materials](gestionare-liste-de-materiale.md) and [Manage manufacturing operations](gestionare-operatii-productie.md))."
+
+msgid "Centrul de lucru are completat **Cost pe ora** (vedeți [Definire centre de lucru](definire-centre-de-lucru.md)). Tariful trebuie să cuprindă numai costuri de producție: manopera directă, cu contribuțiile angajatorului, și cota de regie de producție, alocată la capacitatea normală. Cheltuielile generale de administrație nu intră în costul produsului."
+msgstr "The work center has **Cost per hour** filled in (see [Define work centers](definire-centre-de-lucru.md)). The rate must contain only production costs: direct labour, with the employer contributions, and the share of production overheads, allocated at normal capacity. General administration expenses are not included in the product cost."
+
+msgid "Aveți drept de contabil."
+msgstr "You have accountant access rights."
+
+msgid "În exemplu, o „Etajeră Demo” se face din 2 plăci PAL a 50,00 lei și un set de feronerie de 20,00 lei, plus 30 de minute de asamblare la 60,00 lei pe oră. Costul unei bucăți este 100,00 + 20,00 + 30,00 = **150,00 lei**."
+msgstr "In the example, one “Demo Shelf Unit” is made of 2 chipboard panels at 50.00 lei and one hardware set of 20.00 lei, plus 30 minutes of assembly at 60.00 lei per hour. The cost of one unit is 100.00 + 20.00 + 30.00 = **150.00 lei**."
+
+msgid "1. Configurați categoriile de produse"
+msgstr "1\\. Configure the product categories"
+
+msgid "Conturile din note se iau de pe categoria produsului, deci aveți nevoie de o categorie pentru materii prime și de una pentru produse finite."
+msgstr "The accounts in the entries come from the product category. Therefore, you need one category for raw materials and one for finished products."
+
+msgid "Deschideți **Inventar → Configurare → Produse → Categorii** și alegeți categoria."
+msgstr "Open **Inventory → Configuration → Products → Categories** and select the category."
+
+msgid "La **Evaluare stocuri** ①, alegeți **Perpetuă (la facturare)**. Cu evaluarea periodică, comenzile de producție nu fac note contabile."
+msgstr "In **Inventory Valuation** ①, select **Perpetual (at invoicing)**. With periodic valuation, manufacturing orders do not create journal entries."
+
+msgid "La **Metodă de cost** ②, alegeți metoda din politica contabilă. În exemplu este **Cost mediu ponderat (CMP)**."
+msgstr "In **Costing Method** ②, select the method from the accounting policy. In the example it is **Average Cost (AVCO)**."
+
+msgid "Completați **Cont stoc** ③, **Cont de cheltuieli** ④ și **Cont de venituri** ⑤."
+msgstr "Fill in **Stock Account** ③, **Expense Account** ④ and **Income Account** ⑤."
+
+msgid "Categorie"
+msgstr "Category"
+
+msgid "Cont stoc"
+msgstr "Stock Account"
+
+msgid "Cont de cheltuieli"
+msgstr "Expense Account"
+
+msgid "Cont de venituri"
+msgstr "Income Account"
+
+msgid "Materii prime"
+msgstr "Raw materials"
+
+msgid "301"
+msgstr "301"
+
+msgid "601"
+msgstr "601"
+
+msgid "–"
+msgstr "–"
+
+msgid "Produse finite"
+msgstr "Finished products"
+
+msgid "345"
+msgstr "345"
+
+msgid "711"
+msgstr "711"
+
+msgid "7015"
+msgstr "7015"
+
+msgid "![Categoria Produse finite, cu evaluarea, metoda de cost și conturile 345, 711 și 7015](images/cpr_11_categorie.png)"
+msgstr "![The finished products category, with the valuation, the costing method and accounts 345, 711 and 7015](images/cpr_11_categorie.png)"
+
+msgid "Categoria Produse finite, cu evaluarea, metoda de cost și conturile 345, 711 și 7015"
+msgstr "The finished products category, with the valuation, the costing method and accounts 345, 711 and 7015"
+
+msgid "**Atenție:** o categorie nouă pornește cu 301 la stoc și 607 la cheltuieli. Dacă le lăsați așa, consumul ajunge pe 607, iar produsul finit ajunge pe 301. Detalii găsiți în [Categorii de produse](../inventar/categorii-de-produse.md)."
+msgstr "**Warning:** a new category starts with 301 for stock and 607 for expenses. If you leave them like this, the consumption goes to 607 and the finished product goes to 301. For details, see [Product categories](../inventar/categorii-de-produse.md)."
+
+msgid "2. Verificați contul 711 și locația de producție"
+msgstr "2\\. Check account 711 and the production location"
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea **Conturi Producție (OMFP 1802)**."
+msgstr "Open **Accounting → Configuration → Settings**, section **MRP Accounts (OMFP 1802)**. In Romania, Order no. 1802/2014 of the Ministry of Public Finance (OMFP 1802/2014) sets the accounting regulations."
+
+msgid "Verificați **Cont variație stocuri din producție** ①. Acesta este contul cu care se înregistrează intrarea produsului finit în stoc."
+msgstr "Check **Production Stock Variation Account** ①. Odoo uses this account to record the entry of the finished product into stock."
+
+msgid "![Setarea Cont variație stocuri din producție, cu valoarea 711000](images/cpr_12_cont_711.png)"
+msgstr "![The Production Stock Variation Account setting, with the value 711000](images/cpr_12_cont_711.png)"
+
+msgid "Setarea Cont variație stocuri din producție, cu valoarea 711000"
+msgstr "The Production Stock Variation Account setting, with the value 711000"
+
+msgid "Contul de manoperă din aceeași secțiune este doar o referință și nu intră în nicio notă."
+msgstr "The labour account in the same section is only a reference and is not used in any entry."
+
+msgid "Deschideți **Inventar → Configurare → Gestiunea depozitului → Locații** și alegeți locația de tip **Producție**."
+msgstr "Open **Inventory → Configuration → Warehouse Management → Locations** and select the location of type **Production**."
+
+msgid "Verificați că **Costul producției** ① este gol."
+msgstr "Check that **Cost of Production** ① is empty."
+
+msgid "![Locația de producție, cu câmpul Costul producției gol](images/cpr_13_locatie.png)"
+msgstr "![The production location, with the Cost of Production field empty](images/cpr_13_locatie.png)"
+
+msgid "Locația de producție, cu câmpul Costul producției gol"
+msgstr "The production location, with the Cost of Production field empty"
+
+msgid "**Atenție:** un cont completat aici înlocuiește atât 601 la consum, cât și 711 la obținere. Nu puneți 331: contul 331 se mișcă numai la sfârșitul perioadei, prin 711."
+msgstr "**Warning:** an account filled in here replaces both 601 on consumption and 711 on production. Do not enter 331: account 331 moves only at the end of the period, through 711."
+
+msgid "3. Finalizați comanda de producție"
+msgstr "3\\. Complete the manufacturing order"
+
+msgid "Lucrați comanda ca în [Comenzi de producție](comenzi-de-productie.md)."
+msgstr "Process the order as described in [Manufacturing orders](comenzi-de-productie.md)."
+
+msgid "În pagina **Comenzi de lucru**, verificați **Durata reală** ①, pentru că din ea se calculează manopera. Dacă nu s-a înregistrat niciun timp, Odoo folosește durata estimată."
+msgstr "On the **Work Orders** tab, check **Real Duration** ①, because Odoo calculates the labour from it. If no time was recorded, Odoo uses the expected duration."
+
+msgid "Apăsați **Produce**."
+msgstr "Click **Produce**."
+
+msgid "![Comanda de 10 bucăți terminată, cu durata reală de 5 ore](images/cpr_14_manopera.png)"
+msgstr "![The completed order of 10 units, with a real duration of 5 hours](images/cpr_14_manopera.png)"
+
+msgid "Comanda de 10 bucăți terminată, cu durata reală de 5 ore"
+msgstr "The completed order of 10 units, with a real duration of 5 hours"
+
+msgid "**Atenție:** notele poartă data la care apăsați **Produce**, nu data la care s-a lucrat. Terminați în Odoo comenzile lunii înainte de sfârșitul ei. O comandă închisă pe 2 ianuarie are notele în ianuarie."
+msgstr "**Warning:** the entries have the date on which you click **Produce**, not the date on which the work was done. Complete the orders of the month in Odoo before the end of the month. An order closed on 2 January has its entries in January."
+
+msgid "4. Verificați notele comenzii"
+msgstr "4\\. Check the entries of the order"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Tranzacții → Note contabile** și căutați numărul comenzii. Îl găsiți la **Referință**."
+msgstr "Open **Accounting → Accounting → Transactions → Journal Entries** and search for the order number. You find it in **Reference**."
+
+msgid "Comanda din exemplu are 10 bucăți: 20 de plăci, 10 seturi de feronerie și 5 ore de lucru. Odoo face două note."
+msgstr "The order in the example has 10 units: 20 panels, 10 hardware sets and 5 hours of work. Odoo creates two entries."
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Sumă"
+msgstr "Amount"
+
+msgid "Consum plăci PAL"
+msgstr "Consumption of chipboard panels"
+
+msgid "1.000,00 lei"
+msgstr "1,000.00 lei"
+
+msgid "Consum feronerie"
+msgstr "Consumption of hardware sets"
+
+msgid "200,00 lei"
+msgstr "200.00 lei"
+
+msgid "Obținerea produselor finite"
+msgstr "Production of the finished products"
+
+msgid "1.500,00 lei"
+msgstr "1,500.00 lei"
+
+msgid "![Nota de consum ①, cu 601 în debit și 301 în credit pentru fiecare material](images/cpr_15_nota_consum.png)"
+msgstr "![The consumption entry ①, with 601 on debit and 301 on credit for each material](images/cpr_15_nota_consum.png)"
+
+msgid "Nota de consum ①, cu 601 în debit și 301 în credit pentru fiecare material"
+msgstr "The consumption entry ①, with 601 on debit and 301 on credit for each material"
+
+msgid "![Nota de obținere ①, cu 345 în debit și 711 în credit, 1.500,00 lei](images/cpr_16_nota_obtinere.png)"
+msgstr "![The production entry ①, with 345 on debit and 711 on credit, 1,500.00 lei](images/cpr_16_nota_obtinere.png)"
+
+msgid "Nota de obținere ①, cu 345 în debit și 711 în credit, 1.500,00 lei"
+msgstr "The production entry ①, with 345 on debit and 711 on credit, 1,500.00 lei"
+
+msgid "Cei 1.500,00 lei sunt materialele de 1.200,00 lei și manopera de 300,00 lei (5 ore × 60,00 lei). Costul unei bucăți este 150,00 lei."
+msgstr "The 1,500.00 lei are the materials of 1,200.00 lei and the labour of 300.00 lei (5 hours × 60.00 lei). The cost of one unit is 150.00 lei."
+
+msgid "Cei 300,00 lei nu apar pe o linie separată. Cheltuiala reală cu salariile se înregistrează din statul de plată (641 = 421), așa cum arată [Import note salarii](../contabilitate/import-note-salarii.md). Comparați periodic orele × tariful cu salariile directe ale secției. Dacă diferența este mare, corectați tariful, altfel stocul de produse finite este evaluat greșit."
+msgstr "The 300.00 lei do not appear on a separate line. The actual salary expense is recorded from the payroll (641 = 421), as shown in [Import of payroll entries](../contabilitate/import-note-salarii.md). Periodically compare the hours × the rate with the direct salaries of the production department. If the difference is large, correct the rate. Otherwise, the stock of finished products is valued incorrectly."
+
+msgid "5. Verificați descărcarea la vânzare"
+msgstr "5\\. Check the stock removal on sale"
+
+msgid "Ieșirea produsului finit din gestiune se înregistrează la postarea facturii de client, nu la livrare. În exemplu, vindeți 4 bucăți cu 250,00 lei bucata, plus TVA."
+msgstr "The removal of the finished product from inventory is recorded when you post the customer invoice, not at delivery. In the example, you sell 4 units at 250.00 lei each, plus VAT."
+
+msgid "Deschideți factura, pagina **Elemente jurnal**."
+msgstr "Open the invoice, **Journal Items** tab."
+
+msgid "Verificați linia 345 ① și linia 711 ②: 711 = 345, 4 × 150,00 = 600,00 lei."
+msgstr "Check line 345 ① and line 711 ②: 711 = 345, 4 × 150.00 = 600.00 lei."
+
+msgid "![Factura de client, cu liniile 345 și 711 de 600,00 lei](images/cpr_17_factura.png)"
+msgstr "![The customer invoice, with lines 345 and 711 of 600.00 lei](images/cpr_17_factura.png)"
+
+msgid "Factura de client, cu liniile 345 și 711 de 600,00 lei"
+msgstr "The customer invoice, with lines 345 and 711 of 600.00 lei"
+
+msgid "Venitul din vânzare este separat, pe 7015 (1.000,00 lei). Câștigul celor 4 bucăți este 400,00 lei."
+msgstr "The sales revenue is separate, on 7015 (1,000.00 lei). The profit on the 4 units is 400.00 lei."
+
+msgid "**Atenție:** dacă livrați în decembrie și facturați în ianuarie, produsele rămân în 345 la 31 decembrie, deși au plecat din depozit. Pentru livrările nefacturate, înregistrați la sfârșitul lunii venitul (418 = 7015, plus TVA) și descărcarea (711 = 345), pe baza avizelor (OMFP 1802/2014, pct. 310). Stornați-le la facturare."
+msgstr "**Warning:** if you deliver in December and invoice in January, the products remain in 345 at 31 December, although they have left the warehouse. In Romania, for deliveries that are not invoiced, record at the end of the month the revenue (418 = 7015, plus VAT) and the stock removal (711 = 345), based on the delivery notes (OMFP 1802/2014, point 310). Reverse these entries when you invoice."
+
+msgid "6. Verificați consumul peste rețetă"
+msgstr "6\\. Check consumption above the bill of materials"
+
+msgid "Dacă în comandă consumați altă cantitate decât cea din lista de materiale, la **Produce** apare fereastra **Avertisment de consum**. **Confirmă** păstrează cantitatea consumată, iar **Actualizează cantitățile și validează** revine la cea din rețetă."
+msgstr "If you consume a quantity on the order that is different from the one in the bill of materials, the **Consumption Warning** window appears when you click **Produce**. **Confirm** keeps the consumed quantity, and **Update Quantities & Validate** returns to the quantity in the bill of materials."
+
+msgid "În exemplu, o comandă de 2 bucăți a folosit 5 plăci în loc de 4 ①, iar lucrul a durat o oră. Consumul este 290,00 lei (601 = 301), iar produsele intră în stoc cu 350,00 lei (345 = 711), adică 175,00 lei bucata."
+msgstr "In the example, an order of 2 units used 5 panels instead of 4 ①, and the work took one hour. The consumption is 290.00 lei (601 = 301), and the products enter stock at 350.00 lei (345 = 711), that is 175.00 lei per unit."
+
+msgid "![Comanda de 2 bucăți, cu 4 plăci de consumat și 5 consumate](images/cpr_18_peste_reteta.png)"
+msgstr "![The order of 2 units, with 4 panels to consume and 5 consumed](images/cpr_18_peste_reteta.png)"
+
+msgid "Comanda de 2 bucăți, cu 4 plăci de consumat și 5 consumate"
+msgstr "The order of 2 units, with 4 panels to consume and 5 consumed"
+
+msgid "**Atenție:** Odoo pune în costul produsului tot ce s-a consumat. Pierderile peste limitele normal admise nu se includ însă în costul stocului, ci rămân cheltuială a perioadei (OMFP 1802/2014, pct. 79). Dacă placa în plus este o astfel de pierdere, scoateți valoarea ei din cost:"
+msgstr "**Warning:** Odoo includes in the product cost everything that was consumed. However, in Romania, losses above the normally accepted limits are not included in the cost of stock. They remain an expense of the period (OMFP 1802/2014, point 79). If the extra panel is such a loss, remove its value from the cost:"
+
+msgid "Deschideți **Inventar → Raportare → Analiză mișcări** și treceți pe vizualizarea listă."
+msgstr "Open **Inventory → Reporting → Moves Analysis** and switch to the list view."
+
+msgid "Bifați mișcarea prin care produsul finit a intrat în stoc din comanda respectivă."
+msgstr "Select the move by which the finished product of that order entered stock."
+
+msgid "Apăsați **Acțiuni → Ajustează evaluarea**."
+msgstr "Click **Actions → Adjust Valuation**."
+
+msgid "La **Valoare nouă**, treceți costul fără pierdere, aici 300,00 lei. Apăsați **Salvează**."
+msgstr "In **New Value**, enter the cost without the loss, here 300.00 lei. Click **Save**."
+
+msgid "Păstrați motivul într-o notă justificativă: Odoo înlocuiește textul de la **Descriere**."
+msgstr "Keep the reason in a supporting memo: Odoo replaces the text in **Description**."
+
+msgid "Nota 345 = 711 devine 300,00 lei, iar consumul rămâne 290,00 lei pe 601. Faceți ajustarea înainte de a vinde produsele și înainte de blocarea lunii. Verificați și ajustarea TVA pentru pierderile peste norma proprie de consum (Codul fiscal, art. 304, și normele lui)."
+msgstr "The 345 = 711 entry becomes 300.00 lei, and the consumption remains 290.00 lei on 601. Make the adjustment before you sell the products and before you lock the month. Also check the VAT adjustment for losses above your own consumption norm (Romanian Fiscal Code, art. 304, and its implementing rules)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Comanda terminată nu are nicio notă."
+msgstr "The completed order has no entry."
+
+msgid "Categoria are evaluare periodică. Verificați **Evaluare stocuri**."
+msgstr "The category has periodic valuation. Check **Inventory Valuation**."
+
+msgid "Consumul apare pe 607."
+msgstr "The consumption appears on 607."
+
+msgid "Categoria materialului nu are contul 601. Completați-l pentru comenzile următoare; notele postate se corectează separat."
+msgstr "The category of the material does not have account 601. Fill it in for the next orders; correct the posted entries separately."
+
+msgid "Consumul și obținerea folosesc același cont."
+msgstr "The consumption and the production use the same account."
+
+msgid "Goliți **Costul producției** de pe locația de producție."
+msgstr "Empty **Cost of Production** on the production location."
+
+msgid "Comanda nu este gata la sfârșitul lunii."
+msgstr "The order is not ready at the end of the month."
+
+msgid "Urmați [Producția în curs la închiderea lunii](productia-in-curs.md)."
+msgstr "Follow [Work in progress at month-end](productia-in-curs.md)."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Producția în curs la închiderea lunii](productia-in-curs.md)"
+msgstr "[Work in progress at month-end](productia-in-curs.md)"
+
+msgid "[Comenzi de producție](comenzi-de-productie.md)"
+msgstr "[Manufacturing orders](comenzi-de-productie.md)"
+
+msgid "[Gestionare comenzi de lucru](gestionare-comenzi-de-lucru.md)"
+msgstr "[Manage work orders](gestionare-comenzi-de-lucru.md)"
+
+msgid "[Gestionare comenzi de dezmembrare](gestionare-comenzi-de-dezmembrare.md)"
+msgstr "[Manage unbuild orders](gestionare-comenzi-de-dezmembrare.md)"
+
+msgid "[Categorii de produse](../inventar/categorii-de-produse.md)"
+msgstr "[Product categories](../inventar/categorii-de-produse.md)"
+

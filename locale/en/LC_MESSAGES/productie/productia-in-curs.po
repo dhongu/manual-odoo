@@ -1,0 +1,391 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Producția în curs la închiderea lunii"
+msgstr "Work in progress at month-end"
+
+msgid "La sfârșitul lunii, unele comenzi de producție sunt începute, dar neterminate. Materialele sunt deja tăiate sau montate și s-au lucrat ore, însă Odoo nu a făcut nicio notă: notele apar abia la finalizarea comenzii. Fără o înregistrare separată, luna suportă salariile, dar nu arată valoarea a ceea ce s-a lucrat."
+msgstr "At the end of the month, some manufacturing orders are started but not complete. The materials are already cut or assembled and hours were worked, but Odoo has not created any entry: the entries appear only when you complete the order. Without a separate record, the month bears the salaries but does not show the value of the work done."
+
+msgid "Această valoare se înregistrează în contul 331, prin 711, la ultima zi a lunii, și se reia la începutul lunii următoare. Odoo calculează suma din comenzile deschise și postează ambele note. Consumul materialelor din aceste comenzi îl înregistrați dumneavoastră, la pasul 3."
+msgstr "In Romania, this value is recorded in account 331, through 711, on the last day of the month, and is taken back at the start of the next month. Odoo calculates the amount from the open orders and posts both entries. You record the material consumption of these orders yourself, at step 3."
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Categoriile, conturile și tariful centrelor de lucru sunt configurate ca în [Contabilitatea producției](contabilitate-productie.md)."
+msgstr "The categories, the accounts and the work center rates are configured as in [Manufacturing accounting](contabilitate-productie.md)."
+
+msgid "Comenzile terminate fizic în lună sunt finalizate și în Odoo."
+msgstr "The orders that are physically complete in the month are also completed in Odoo."
+
+msgid "Aveți lista producției neterminate, inventariată în secție la sfârșitul lunii. Soldul contului 331 se stabilește pe bază de inventar, iar calculul din Odoo trebuie să corespundă cu el."
+msgstr "You have the list of unfinished production, counted in the workshop at the end of the month. The balance of account 331 is established by physical count, and the Odoo calculation must match it."
+
+msgid "Aveți un jurnal de tip **Diverse** pentru aceste note."
+msgstr "You have a journal of type **Miscellaneous** for these entries."
+
+msgid "**Atenție:** faceți calculul înainte de a finaliza în ianuarie comenzile rămase din decembrie. Evaluarea ia numai comenzile deschise în momentul calculului, chiar dacă data ei este 31 decembrie."
+msgstr "**Warning:** do the calculation before you complete in January the orders left from December. The evaluation takes only the orders that are open at the time of the calculation, even if its date is 31 December."
+
+msgid "În exemplu, la 31 decembrie 2026 este deschisă o comandă de 5 etajere. S-au folosit 10 plăci PAL (500,00 lei) și 5 seturi de feronerie (100,00 lei) și s-a lucrat o oră și jumătate la 60,00 lei pe oră (90,00 lei)."
+msgstr "In the example, an order of 5 shelf units is open at 31 December 2026. 10 chipboard panels (500.00 lei) and 5 hardware sets (100.00 lei) were used, and one and a half hours were worked at 60.00 lei per hour (90.00 lei)."
+
+msgid "1. Verificați comenzile neterminate"
+msgstr "1\\. Check the unfinished orders"
+
+msgid "Deschideți **Producție → Operații → Comenzi de producție**. Filtrul **De făcut** arată comenzile nefinalizate."
+msgstr "Open **Manufacturing → Operations → Manufacturing Orders**. The **To Do** filter shows the orders that are not complete."
+
+msgid "Deschideți fiecare comandă începută ①."
+msgstr "Open each started order ①."
+
+msgid "Comparați coloana **Consumat** ② cu ce s-a folosit în secție. Cantitatea preluată apare cu verde."
+msgstr "Compare the **Consumed** column ② with what was used in the workshop. A picked quantity is shown in green."
+
+msgid "În pagina **Comenzi de lucru**, verificați **Durata reală**."
+msgstr "On the **Work Orders** tab, check **Real Duration**."
+
+msgid "![Comanda de 5 bucăți în desfășurare, cu materialele consumate](images/cpr_22_neterminata.png)"
+msgstr "![The order of 5 units in progress, with the consumed materials](images/cpr_22_neterminata.png)"
+
+msgid "Comanda de 5 bucăți în desfășurare, cu materialele consumate"
+msgstr "The order of 5 units in progress, with the consumed materials"
+
+msgid "Calculul ia numai materialele preluate pe comandă și timpul înregistrat până la data evaluării. Ce nu este trecut pe comandă lipsește din valoare."
+msgstr "The calculation takes only the materials picked on the order and the time recorded up to the evaluation date. What is not entered on the order is missing from the value."
+
+msgid "Materialele aflate în secție, dar neprelucrate, nu sunt producție în curs (OMFP 2861/2009, pct. 25). Scoateți valoarea lor din coloana **Componente** a evaluării și din nota de la pasul 3; ele rămân în 301."
+msgstr "In Romania, materials that are in the workshop but not processed are not work in progress (Order no. 2861/2009 of the Ministry of Public Finance, OMFP 2861/2009, point 25). Remove their value from the **Components** column of the evaluation and from the entry at step 3; they remain in 301."
+
+msgid "2. Calculați producția în curs"
+msgstr "2\\. Calculate the work in progress"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Închidere → WIP Producție în Curs (OMFP 1802)** și apăsați **Nou(ă)**. WIP înseamnă producție în curs."
+msgstr "Open **Accounting → Accounting → Closing → WIP Work in Progress (OMFP 1802)** and click **New**. WIP means work in progress. OMFP 1802/2014 is Order no. 1802/2014 of the Ministry of Public Finance."
+
+msgid "La **Dată evaluare** ①, alegeți ultima zi a lunii. Odoo propune ziua curentă."
+msgstr "In **Evaluation Date** ①, select the last day of the month. Odoo proposes the current day."
+
+msgid "Verificați **Dată stornare** ②. Odoo pune prima zi a lunii următoare."
+msgstr "Check **Reversal Date** ②. Odoo sets the first day of the next month."
+
+msgid "Alegeți **Jurnal** ③ și apăsați **Calculează WIP** ④."
+msgstr "Select the **Journal** ③ and click **Compute WIP** ④."
+
+msgid "Comparați fiecare rând ⑤ cu lista inventariată."
+msgstr "Compare each row ⑤ with the counted list."
+
+msgid "![Evaluarea la 31 decembrie, cu componente de 600,00 lei și manoperă de 90,00 lei](images/cpr_23_evaluare.png)"
+msgstr "![The evaluation at 31 December, with components of 600.00 lei and labour of 90.00 lei](images/cpr_23_evaluare.png)"
+
+msgid "Evaluarea la 31 decembrie, cu componente de 600,00 lei și manoperă de 90,00 lei"
+msgstr "The evaluation at 31 December, with components of 600.00 lei and labour of 90.00 lei"
+
+msgid "Nu apăsați încă **Postează**. Notați totalul coloanei **Componente**, pentru pasul următor."
+msgstr "Do not click **Post** yet. Write down the total of the **Components** column for the next step."
+
+msgid "3. Înregistrați consumul materialelor"
+msgstr "3\\. Record the material consumption"
+
+msgid "Materialele din comenzile deschise sunt încă în contul 301, pentru că Odoo le trece pe cheltuială abia la finalizare. Dacă ați posta acum numai nota 331 = 711, aceleași materiale ar fi de două ori în activ, în 301 și în 331, iar profitul ar fi mai mare cu valoarea lor."
+msgstr "The materials of the open orders are still in account 301, because Odoo moves them to expenses only on completion. If you posted only the 331 = 711 entry now, the same materials would be in assets twice, in 301 and in 331, and the profit would be higher by their value."
+
+msgid "Deschideți **Contabilitate → Contabilitate → Tranzacții → Note contabile** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Accounting → Transactions → Journal Entries** and click **New**."
+
+msgid "La **Dată contabilă** ①, puneți ultima zi a lunii și alegeți jurnalul ②."
+msgstr "In **Accounting Date** ①, enter the last day of the month and select the journal ②."
+
+msgid "Adăugați liniile 601 în debit și 301 în credit ③, cu valoarea componentelor: 600,00 lei. Dacă aveți și alte feluri de materiale, folosiți perechea lor, de exemplu 602 = 302."
+msgstr "Add the lines 601 on debit and 301 on credit ③, with the value of the components: 600.00 lei. If you also have other types of materials, use their pair, for example 602 = 302."
+
+msgid "Atașați la notă bonurile de consum și lista de inventariere."
+msgstr "Attach the consumption slips and the count list to the entry."
+
+msgid "Apăsați **Postează**."
+msgstr "Click **Post**."
+
+msgid "![Nota 601 = 301 de 600,00 lei, la 31 decembrie](images/cpr_24_nota_consum.png)"
+msgstr "![The 601 = 301 entry of 600.00 lei, at 31 December](images/cpr_24_nota_consum.png)"
+
+msgid "Nota 601 = 301 de 600,00 lei, la 31 decembrie"
+msgstr "The 601 = 301 entry of 600.00 lei, at 31 December"
+
+msgid "Nota se anulează la începutul lunii următoare, fiindcă Odoo va înregistra singur același consum la finalizarea comenzii."
+msgstr "You cancel out this entry at the start of the next month, because Odoo will record the same consumption itself when you complete the order."
+
+msgid "Pe nota postată, apăsați **Intrare inversă** (④ în imaginea de mai sus)."
+msgstr "On the posted entry, click **Reverse Entry** (④ in the image above)."
+
+msgid "La **Dată Inversare** ①, puneți prima zi a lunii următoare. Apăsați **Inversare** ②."
+msgstr "In **Reversal date** ①, enter the first day of the next month. Click **Reverse** ②."
+
+msgid "![Fereastra Inversare, cu data de 1 ianuarie](images/cpr_25_inversare.png)"
+msgstr "![The Reverse Journal Entry window, with the date of 1 January](images/cpr_25_inversare.png)"
+
+msgid "Fereastra Inversare, cu data de 1 ianuarie"
+msgstr "The Reverse Journal Entry window, with the date of 1 January"
+
+msgid "4. Postați producția în curs"
+msgstr "4\\. Post the work in progress"
+
+msgid "Reveniți la evaluare și apăsați **Postează**, apoi **Ok** în fereastra de confirmare."
+msgstr "Go back to the evaluation and click **Post**, then **Ok** in the confirmation window."
+
+msgid "Odoo face nota de la sfârșitul lunii ① și stornarea ei ②, ambele postate."
+msgstr "Odoo creates the month-end entry ① and its reversal ②, both posted."
+
+msgid "![Evaluarea postată, cu legăturile către cele două note și butonul PV PDF](images/cpr_26_postata.png)"
+msgstr "![The posted evaluation, with the links to the two entries and the PV PDF button](images/cpr_26_postata.png)"
+
+msgid "Evaluarea postată, cu legăturile către cele două note și butonul PV PDF"
+msgstr "The posted evaluation, with the links to the two entries and the PV PDF button"
+
+msgid "Stornarea este în roșu: aceleași conturi, pe aceleași părți, cu minus ①. Are același efect ca nota 711 = 331."
+msgstr "The reversal is a negative (red) reversal: the same accounts, on the same sides, with a minus sign ①. It has the same effect as a 711 = 331 entry."
+
+msgid "![Stornarea de la 1 ianuarie, cu 331 și 711 la -690,00 lei](images/cpr_27_storno.png)"
+msgstr "![The reversal of 1 January, with 331 and 711 at -690.00 lei](images/cpr_27_storno.png)"
+
+msgid "Stornarea de la 1 ianuarie, cu 331 și 711 la -690,00 lei"
+msgstr "The reversal of 1 January, with 331 and 711 at -690.00 lei"
+
+msgid "Pentru documentul justificativ, apăsați **PV PDF** (③ în imaginea evaluării). Procesul-verbal are valoarea pe fiecare comandă și loc pentru trei semnături."
+msgstr "For the supporting document, click **PV PDF** (③ in the image of the evaluation). The report has the value for each order and space for three signatures."
+
+msgid "**Atenție:** sub titlul procesului-verbal este tipărit „pct. 302–305” din OMFP 1802/2014. Aceste puncte se referă la conturile la bănci și la casierie. Înainte de semnare, corectați trimiterea: temeiul este pct. 288 din OMFP 1802/2014 și pct. 23–25 din OMFP 2861/2009."
+msgstr "**Warning:** under the title of the report, “pct. 302–305” of OMFP 1802/2014 is printed. These points refer to bank accounts and cash. Before you sign, correct the reference: the legal basis is point 288 of OMFP 1802/2014 and points 23–25 of OMFP 2861/2009."
+
+msgid "5. Verificați notele și soldurile"
+msgstr "5\\. Check the entries and the balances"
+
+msgid "Data"
+msgstr "Date"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Sumă"
+msgstr "Amount"
+
+msgid "31.12.2026"
+msgstr "31.12.2026"
+
+msgid "Consum în comenzile neterminate"
+msgstr "Consumption in the unfinished orders"
+
+msgid "601"
+msgstr "601"
+
+msgid "301"
+msgstr "301"
+
+msgid "600,00 lei"
+msgstr "600.00 lei"
+
+msgid "Producția în curs"
+msgstr "Work in progress"
+
+msgid "331"
+msgstr "331"
+
+msgid "711"
+msgstr "711"
+
+msgid "690,00 lei"
+msgstr "690.00 lei"
+
+msgid "01.01.2027"
+msgstr "01.01.2027"
+
+msgid "Stornarea consumului"
+msgstr "Reversal of the consumption"
+
+msgid "-600,00 lei"
+msgstr "-600.00 lei"
+
+msgid "Stornarea producției în curs"
+msgstr "Reversal of the work in progress"
+
+msgid "-690,00 lei"
+msgstr "-690.00 lei"
+
+msgid "02.01.2027"
+msgstr "02.01.2027"
+
+msgid "Consum la finalizarea comenzii"
+msgstr "Consumption on completion of the order"
+
+msgid "Obținerea celor 5 bucăți"
+msgstr "Production of the 5 units"
+
+msgid "345"
+msgstr "345"
+
+msgid "750,00 lei"
+msgstr "750.00 lei"
+
+msgid "În ianuarie s-a mai lucrat o oră, deci comanda s-a încheiat la 690,00 + 60,00 = 750,00 lei. Contul 711 rămâne în ianuarie cu 60,00 lei, adică exact munca acelei luni."
+msgstr "In January one more hour was worked, so the order was completed at 690.00 + 60.00 = 750.00 lei. Account 711 keeps 60.00 lei in January, that is exactly the work of that month."
+
+msgid "Deschideți **Contabilitate → Raportare → Registre → Balanța de verificare** și alegeți luna ①."
+msgstr "Open **Accounting → Reporting → Ledgers → Trial Balance** and select the month ①."
+
+msgid "![Balanța lunii decembrie, cu soldurile conturilor 301, 331, 345, 601 și 711](images/cpr_28_balanta.png)"
+msgstr "![The trial balance for December, with the balances of accounts 301, 331, 345, 601 and 711](images/cpr_28_balanta.png)"
+
+msgid "Balanța lunii decembrie, cu soldurile conturilor 301, 331, 345, 601 și 711"
+msgstr "The trial balance for December, with the balances of accounts 301, 331, 345, 601 and 711"
+
+msgid "Cont"
+msgstr "Account"
+
+msgid "Sold la 31.12.2026"
+msgstr "Balance at 31.12.2026"
+
+msgid "Ce verificați"
+msgstr "What to check"
+
+msgid "301 ②"
+msgstr "301 ②"
+
+msgid "310,00 lei"
+msgstr "310.00 lei"
+
+msgid "Materialele rămase în depozit: 5 plăci și 3 seturi."
+msgstr "The materials left in the warehouse: 5 panels and 3 sets."
+
+msgid "331 ③"
+msgstr "331 ③"
+
+msgid "Totalul procesului-verbal."
+msgstr "The total of the report."
+
+msgid "345 ④"
+msgstr "345 ④"
+
+msgid "1.250,00 lei"
+msgstr "1,250.00 lei"
+
+msgid "8 etajere în stoc: 1.500,00 + 350,00 – 600,00 lei."
+msgstr "8 shelf units in stock: 1,500.00 + 350.00 – 600.00 lei."
+
+msgid "601 ⑤"
+msgstr "601 ⑤"
+
+msgid "2.090,00 lei"
+msgstr "2,090.00 lei"
+
+msgid "1.200,00 + 290,00 lei la comenzile terminate și 600,00 lei la cea deschisă."
+msgstr "1,200.00 + 290.00 lei for the completed orders and 600.00 lei for the open one."
+
+msgid "711 ⑥"
+msgstr "711 ⑥"
+
+msgid "1.940,00 lei, creditor"
+msgstr "1,940.00 lei, credit"
+
+msgid "345 și 331 la un loc: 1.250,00 + 690,00 lei."
+msgstr "345 and 331 together: 1,250.00 + 690.00 lei."
+
+msgid "Ultima egalitate este valabilă când nu aveați stocuri de produse la începutul perioadei. Altfel, 711 arată diferența dintre stocul final și cel inițial."
+msgstr "The last equality is valid when you had no product stock at the start of the period. Otherwise, 711 shows the difference between the closing stock and the opening stock."
+
+msgid "Rezultatul confirmă înregistrările: venituri de 1.000,00 lei (7015) și 1.940,00 lei (711), minus materiale de 2.090,00 lei și salarii de 450,00 lei, dau 400,00 lei. Atât au adus cele 4 etajere vândute, cu 100,00 lei bucata. Salariile din exemplu sunt egale cu orele × tariful; în practică rămâne o diferență."
+msgstr "The result confirms the records: revenue of 1,000.00 lei (7015) and 1,940.00 lei (711), minus materials of 2,090.00 lei and salaries of 450.00 lei, gives 400.00 lei. This is what the 4 shelf units sold brought, at 100.00 lei each. The salaries in the example are equal to the hours × the rate; in practice, a difference remains."
+
+msgid "După aceste verificări puteți face [închiderea prin contul 121](../contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md)."
+msgstr "After these checks, you can do the [closing through account 121](../contabilitate/inchiderea-veniturilor-si-cheltuielilor-prin-contul-121.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați finalizat deja comanda în ianuarie."
+msgstr "You already completed the order in January."
+
+msgid "Ea nu mai apare la **Calculează WIP**. Apăsați **Adăugă o linie** în evaluare și completați **Componente** și **Manoperă** cu valorile de la 31 decembrie. Rândul nu arată numărul comenzii, deci păstrați calculul la dosar."
+msgstr "It no longer appears at **Compute WIP**. Click **Add a line** in the evaluation and fill in **Components** and **Labour** with the values at 31 December. The row does not show the order number, so keep the calculation on file."
+
+msgid "Comanda rămâne deschisă mai multe luni."
+msgstr "The order stays open for several months."
+
+msgid "Repetați evaluarea și nota 601 = 301 la fiecare sfârșit de lună, cu valoarea cumulată, și stornați-le la 1 ale lunii următoare."
+msgstr "Repeat the evaluation and the 601 = 301 entry at each month-end, with the cumulative value, and reverse them on the 1st of the next month."
+
+msgid "Ați postat evaluarea cu o valoare greșită."
+msgstr "You posted the evaluation with an incorrect value."
+
+msgid "Apăsați **Anulează**, apoi **Resetează la Ciornă**. Notele vechi rămân cu starea **Anulat**. Corectați și postați din nou. Luna nu trebuie să fie blocată."
+msgstr "Click **Cancel**, then **Reset to Draft**. The old entries remain in the **Cancelled** state. Correct and post again. The month must not be locked."
+
+msgid "Valoarea este zero."
+msgstr "The value is zero."
+
+msgid "Materialele nu sunt preluate pe comandă sau timpul nu este înregistrat. Reluați pasul 1."
+msgstr "The materials are not picked on the order or the time is not recorded. Do step 1 again."
+
+msgid "Valoarea stocului din rapoarte este mai mare decât soldul 301 la 31 decembrie."
+msgstr "The stock value in the reports is higher than the balance of 301 at 31 December."
+
+msgid "Diferența este consumul de la pasul 3 (în exemplu, 600,00 lei). În **Contabilitate → Examinare → Inventar → Evaluarea stocurilor**, nu apăsați **Generează înregistrări** pentru ea: ați pune materialele la loc în 301."
+msgstr "The difference is the consumption from step 3 (in the example, 600.00 lei). In **Accounting → Review → Inventory → Inventory Valuation**, do not click **Generate Entries** for it: you would put the materials back into 301."
+
+msgid "Vedeți acțiunea **Postează înregistrare contabilă WIP** în lista comenzilor de producție."
+msgstr "You see the **Post WIP Accounting Entry** action in the list of manufacturing orders."
+
+msgid "Este altă metodă, cu alte conturi. Nu o folosiți împreună cu evaluarea de aici, fiindcă producția în curs s-ar înregistra de două ori."
+msgstr "It is another method, with other accounts. Do not use it together with the evaluation described here, because the work in progress would be recorded twice."
+
+msgid "Vreți **Închidere WIP Automată**, din **Contabilitate → Configurare → Setări**."
+msgstr "You want **Automatic WIP Closing**, from **Accounting → Configuration → Settings**."
+
+msgid "Nu o recomandăm la comenzi cu materiale: postează numai 331 = 711, iar nota de la pasul 3 rămâne nefăcută."
+msgstr "We do not recommend it for orders with materials: it posts only 331 = 711, and the entry at step 3 is not made."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Contabilitatea producției: manopera și producția în curs](contabilitate-productie.md)"
+msgstr "[Manufacturing accounting: labour and work in progress](contabilitate-productie.md)"
+
+msgid "[Comenzi de producție](comenzi-de-productie.md)"
+msgstr "[Manufacturing orders](comenzi-de-productie.md)"
+
+msgid "[Închiderea lunii și a anului](../contabilitate/inchiderea-lunii-si-a-anului.md)"
+msgstr "[Month-end and year-end closing](../contabilitate/inchiderea-lunii-si-a-anului.md)"
+
+msgid "[Închiderea de lună – checklist de închidere a perioadei](../contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)"
+msgstr "[Month-end closing – period closing checklist](../contabilitate/inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)"
+
+msgid "[Registrul-inventar anual](../contabilitate/registru-inventar.md)"
+msgstr "[The annual inventory register](../contabilitate/registru-inventar.md)"
+

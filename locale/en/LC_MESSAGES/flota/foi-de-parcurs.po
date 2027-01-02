@@ -1,0 +1,293 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Foaia de parcurs a vehiculului"
+msgstr "Vehicle map sheet"
+
+msgid "Foaia de parcurs adună, pentru un vehicul și o perioadă, cursele făcute, alimentările și kilometrii de la bord. Din ele Odoo calculează consumul normat, adică litrii pe care vehiculul ar fi trebuit să îi consume pentru distanța parcursă. Comparând acest număr cu alimentările, vedeți dacă consumul real se abate de la normă."
+msgstr "The map sheet collects, for one vehicle and one period, the trips made, the refuellings and the odometer kilometres. From these data Odoo calculates the normal consumption. This is the number of litres that the vehicle should have used for the distance travelled. Compare this number with the refuellings to see if the actual consumption differs from the standard."
+
+msgid "Puteți ține o foaie pe zi sau o foaie pe lună. Perioada o stabiliți dumneavoastră, prin data de început și de sfârșit. În exemplu, vehiculul B 101 DEM are o foaie pentru decembrie 2026, cu patru curse și o alimentare. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "You can keep one sheet per day or one sheet per month. You set the period with the start date and the end date. In the example, vehicle B 101 DEM has a sheet for December 2026, with four trips and one refuelling. The screens appear only if the features are installed in your database."
+
+#, python-format
+msgid "Foaia are și un rol fiscal. Pentru un vehicul de cel mult 3.500 kg și cel mult 9 scaune, folosit exclusiv în activitatea economică, foaia de parcurs este obligatorie ca să deduceți integral TVA și cheltuielile. Ea cuprinde cel puțin categoria vehiculului, scopul și locul deplasării, kilometrii parcurși și norma proprie de consum. Dacă deduceți 50% din TVA, foaia nu este cerută pentru TVA (HG 1/2016, titlul VII, pct. 68, și titlul II, pct. 16)."
+msgstr "The sheet also has a tax role. In Romania, consider a vehicle of at most 3,500 kg and at most 9 seats that you use only in the economic activity. For such a vehicle, the map sheet is mandatory to deduct the VAT and the expenses in full. It contains at least the vehicle category, the purpose and place of the trip, the kilometres travelled and your own consumption standard. If you deduct 50% of the VAT, the sheet is not required for VAT (Government Decision (GD) 1/2016, Title VII, point 68, and Title II, point 16)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Vehiculul există în **Flotă**. Vedeți [Crearea unui nou vehicul](crearea-unui-nou-vehicul.md)."
+msgstr "The vehicle exists in **Fleet**. See [Create a new vehicle](crearea-unui-nou-vehicul.md)."
+
+msgid "Foile de parcurs, traseele parcurse și datele de bază pot fi completate doar de un utilizator **administrator** al aplicației **Flotă**."
+msgstr "Only an **Administrator** user of the **Fleet** app can fill in map sheets, route logs and master data."
+
+msgid "Vehiculul are cel puțin o citire de kilometraj de la începutul perioadei sau dinainte. În exemplu, ea vine de la un plin din 30 noiembrie, la 45.000 km."
+msgstr "The vehicle has at least one odometer reading from the start of the period or earlier. In the example, it comes from a refuelling on 30 November, at 45,000 km."
+
+msgid "1. Completați norma de consum"
+msgstr "1\\. Fill in the consumption standard"
+
+msgid "Deschideți vehiculul, fila **Consum**. Completați **Consum mediu** ①, în litri la 100 km, și **Capacitate rezervor** ②. Foaia de parcurs folosește **Consum mediu** ca normă. Odoo propune 8 l/100 km; corectați valoarea, altfel consumul normat este greșit. Câmpurile **Consum mediu urban** și **Consum mediu extraurban** sunt informative și nu intră în calculul foii."
+msgstr "Open the vehicle, on the **Consumption** tab. Fill in **Average Consumption** ①, in litres per 100 km, and **Reservoir capacity** ②. The map sheet uses **Average Consumption** as the standard. Odoo suggests 8 l/100 km. Correct the value, or the normal consumption is wrong. The **Average Consumption Urban** and **Average Consumption Exterior** fields are for information only. The sheet calculation does not use them."
+
+msgid "![Fila Consum a vehiculului B 101 DEM: consum mediu 9 și capacitate rezervor 70](images/fpc_01_consum_vehicul.png)"
+msgstr "![The Consumption tab of vehicle B 101 DEM: average consumption 9 and reservoir capacity 70](images/fpc_01_consum_vehicul.png)"
+
+msgid "Fila Consum a vehiculului B 101 DEM: consum mediu 9 și capacitate rezervor 70"
+msgstr "The Consumption tab of vehicle B 101 DEM: average consumption 9 and reservoir capacity 70"
+
+msgid "Completați pe aceeași fișă și **Categorie vehicul**: este obligatorie pe foaia de parcurs și apare pe documentul tipărit. **Serie motor** este opțională."
+msgstr "On the same form, also fill in **Vehicle Category**. It is mandatory on the map sheet and appears on the printed document. **Engine Serial Number** is optional."
+
+msgid "2. Definiți locațiile și traseele"
+msgstr "2\\. Define the locations and the routes"
+
+msgid "Deschideți **Flotă → Flotă → Date de bază → Locații** și creați locurile între care circulă vehiculele."
+msgstr "Open **Fleet → Fleet → Master data → Locations** and create the places between which the vehicles travel."
+
+msgid "Deschideți **Flotă → Flotă → Date de bază → Trasee**. Completați **De la**, **Către**, **Distanță** și **Durată**."
+msgstr "Open **Fleet → Fleet → Master data → Routes**. Fill in **From**, **To**, **Distance** and **Duration**."
+
+msgid "Apăsați butonul de creare de lângă **Traseu invers**, ca să obțineți și drumul de întoarcere."
+msgstr "Click the create button next to **Reverse route** to get the return trip too."
+
+msgid "În **Date de bază → Scop** definiți motivele deplasărilor, de exemplu „Livrare marfă”."
+msgstr "In **Master data → Scope**, define the reasons for the trips, for example \"Goods delivery\"."
+
+msgid "3. Înregistrați cursele"
+msgstr "3\\. Record the trips"
+
+msgid "Fiecare cursă este un rând de traseu parcurs. Deschideți **Flotă → Flotă → Traseu parcurs**, apăsați **Nou(ă)** și completați **Vehicul** ①, **Dată început** ② și **Traseu** ③. Alegeți traseul din lista derulantă, fără să scrieți în câmp: căutarea după text afișează în prezent o eroare. Odoo completează **Dată sfârșit** din durată și **Distanță** ④ din traseu, apoi calculează **Consum normat**."
+msgstr "Each trip is one route log line. Open **Fleet → Fleet → Route Log**, click **New** and fill in **Vehicle** ①, **Date Begin** ② and **Route** ③. Pick the route from the drop-down list without typing in the field. A text search currently shows an error. Odoo fills in **Date End** from the duration and **Distance** ④ from the route. Then it calculates **Normal Consumption**."
+
+msgid "![Formularul unei curse: vehicul, dată de început, traseu și distanță](images/fpc_02_traseu.png)"
+msgstr "![The form of a trip: vehicle, start date, route and distance](images/fpc_02_traseu.png)"
+
+msgid "Formularul unei curse: vehicul, dată de început, traseu și distanță"
+msgstr "The form of a trip: vehicle, start date, route and distance"
+
+msgid "4. Creați foaia de parcurs"
+msgstr "4\\. Create the map sheet"
+
+msgid "Deschideți **Flotă → Flotă → Foi de parcurs** și apăsați **Nou(ă)**. Aveți și butonul **Foi de parcurs** pe fișa vehiculului."
+msgstr "Open **Fleet → Fleet → Map Sheets** and click **New**. The **Map Sheets** button is also on the vehicle form."
+
+msgid "Alegeți **Vehicul** ①. Odoo completează șoferul, categoria și consumul mediu."
+msgstr "Select the **Vehicle** ①. Odoo fills in the driver, the category and the average consumption."
+
+msgid "Completați **Dată început** ② și **Dată sfârșit**. Pentru o foaie zilnică, ambele sunt în aceeași zi."
+msgstr "Fill in **Date Start** ② and **Date End**. For a daily sheet, both are on the same day."
+
+msgid "Verificați **Km bord plecare** ③. El vine din ultima citire de kilometraj de la începutul perioadei sau dinainte."
+msgstr "Check **Odometer Start** ③. It comes from the last odometer reading from the start of the period or earlier."
+
+msgid "Scrieți **Km bord sosire** cu valoarea citită la bord. Dacă nu există o citire de la sfârșitul perioadei sau de după ea, Odoo afișează plecarea plus distanța curselor. Această cifră nu arată curse uitate."
+msgstr "Enter **Odometer End** with the value read on the dashboard. If there is no reading from the end of the period or later, Odoo shows the start value plus the distance of the trips. This figure does not reveal forgotten trips."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "**Distanță totală** ④ și **Consum normat** ⑤ se completează după ce aduceți cursele, la pasul 5. Câmpul **Dată** de sus este data creării foii și nu se modifică."
+msgstr "**Total Distance** ④ and **Normal Consumption** ⑤ are filled in after you get the trips, in step 5. The **Date** field at the top is the creation date of the sheet. You cannot change it."
+
+msgid "![Foaia MS/00010 completată: vehicul, dată de început, kilometri la plecare, distanță totală și consum normat](images/fpc_03_foaie.png)"
+msgstr "![Map sheet MS/00010 filled in: vehicle, start date, odometer at departure, total distance and normal consumption](images/fpc_03_foaie.png)"
+
+msgid "Foaia MS/00010 completată: vehicul, dată de început, kilometri la plecare, distanță totală și consum normat"
+msgstr "Map sheet MS/00010 filled in: vehicle, start date, odometer at departure, total distance and normal consumption"
+
+msgid "5. Aduceți cursele și alimentările"
+msgstr "5\\. Get the trips and the refuellings"
+
+msgid "În fila **Traseu parcurs**, apăsați **Preluare trasee parcurse** ①. Odoo aduce cursele vehiculului din perioada foii care nu sunt deja pe altă foaie. Verificați coloana **Distanță** ②, apoi alegeți **Scop** ③ la fiecare cursă, inclusiv la întoarcere. Odoo nu îl cere, dar foaia trebuie să îl conțină."
+msgstr "On the **Route Log** tab, click **Get route log** ①. Odoo gets the trips of the vehicle in the sheet period that are not yet on another sheet. Check the **Distance** ② column. Then select the **Scope** ③ on each trip, including the return. Odoo does not require it, but the sheet must contain it."
+
+msgid "![Fila Traseu parcurs cu patru curse și butonul Preluare trasee parcurse](images/fpc_04_trasee.png)"
+msgstr "![The Route Log tab with four trips and the Get route log button](images/fpc_04_trasee.png)"
+
+msgid "Fila Traseu parcurs cu patru curse și butonul Preluare trasee parcurse"
+msgstr "The Route Log tab with four trips and the Get route log button"
+
+msgid "Pe o foaie deja salvată, care are curse, nu adăugați rânduri din **Adăugă o linie**: Odoo afișează în prezent o eroare. Înregistrați cursa ca la pasul 3 și reluați preluarea."
+msgstr "On a sheet that is already saved and has trips, do not add lines with **Add a line**. Odoo currently shows an error. Record the trip as in step 3 and get the trips again."
+
+msgid "În fila **Alimentări combustibil**, apăsați **Preluare alimentări** ①. Alimentarea din perioadă ② apare cu litrii, prețul și costul. Cum ajung alimentările în Flotă aflați în [Alimentări și carduri de combustibil](alimentari-combustibil.md)."
+msgstr "On the **Fuel Logs** tab, click **Get fuel log** ①. The refuelling of the period ② appears with the litres, the price and the cost. To learn how refuellings reach Fleet, see [Fuel logs and fuel cards](alimentari-combustibil.md)."
+
+msgid "![Fila Alimentări combustibil cu plinul din 16 decembrie](images/fpc_05_alimentari.png)"
+msgstr "![The Fuel Logs tab with the refuelling of 16 December](images/fpc_05_alimentari.png)"
+
+msgid "Fila Alimentări combustibil cu plinul din 16 decembrie"
+msgstr "The Fuel Logs tab with the refuelling of 16 December"
+
+msgid "6. Verificați consumul"
+msgstr "6\\. Check the consumption"
+
+msgid "Antetul foii arată, în exemplu:"
+msgstr "The sheet header shows, in the example:"
+
+msgid "Indicator"
+msgstr "Indicator"
+
+msgid "Calcul"
+msgstr "Calculation"
+
+msgid "Valoare"
+msgstr "Value"
+
+msgid "Distanță totală"
+msgstr "Total distance"
+
+msgid "60 + 60 + 115 + 115"
+msgstr "60 + 60 + 115 + 115"
+
+msgid "350 km"
+msgstr "350 km"
+
+msgid "Consum normat"
+msgstr "Normal consumption"
+
+msgid "350 × 9 / 100"
+msgstr "350 × 9 / 100"
+
+msgid "31,5 l"
+msgstr "31.5 l"
+
+msgid "Total litri"
+msgstr "Total litres"
+
+msgid "plinul din 16 decembrie"
+msgstr "refuelling of 16 December"
+
+msgid "34 l"
+msgstr "34 l"
+
+msgid "Km bord"
+msgstr "Odometer distance"
+
+msgid "45.350 − 45.000"
+msgstr "45,350 − 45,000"
+
+msgid "Nivel rezervor la sosire"
+msgstr "Reservoir level at the end"
+
+msgid "50 + 34 − 31,5"
+msgstr "50 + 34 − 31.5"
+
+msgid "52,5 l"
+msgstr "52.5 l"
+
+msgid "Diferența dintre kilometrii de la bord și **Distanță totală** trebuie să fie zero. Dacă nu este, lipsește o cursă sau un kilometraj este greșit."
+msgstr "The difference between the odometer kilometres and **Total Distance** must be zero. If it is not, a trip is missing or an odometer value is wrong."
+
+msgid "Consumul real se citește între două plinuri: 34 l la 350 km înseamnă 9,71 l/100 km, adică 2,5 l (aproximativ 7,9%) peste normă. Odoo afișează această cifră în coloana **Consum** din lista alimentărilor, dacă folosiți controlul carburantului."
+msgstr "You read the actual consumption between two full tanks: 34 l for 350 km is 9.71 l/100 km, that is 2.5 l (about 7.9%) above the standard. Odoo shows this figure in the **Consumption** column of the fuel log list, if you use fuel control."
+
+msgid "**Nivel rezervor** este calculat, nu măsurat: alimentările minus consumul normat al curselor. O alimentare sau o cursă lipsă îl deformează."
+msgstr "**Level Reservoir** is calculated, not measured: refuellings minus the normal consumption of the trips. A missing refuelling or trip distorts it."
+
+msgid "7. Confirmați și închideți foaia"
+msgstr "7\\. Confirm and close the sheet"
+
+msgid "Apăsați **Confirmare**. Foaia trece în **În desfășurare** ②. Apoi apăsați **Efectuat** ①. Odoo închide foaia și marchează alimentările ei ca terminate. O foaie cu distanța zero nu se poate închide."
+msgstr "Click **Confirm**. The sheet moves to **In Progress** ②. Then click **Done** ①. Odoo closes the sheet and marks its refuellings as done. You cannot close a sheet with a distance of zero."
+
+msgid "![Foaia în starea În desfășurare, cu butonul Efectuat](images/fpc_06_confirmare.png)"
+msgstr "![The sheet in the In Progress state, with the Done button](images/fpc_06_confirmare.png)"
+
+msgid "Foaia în starea În desfășurare, cu butonul Efectuat"
+msgstr "The sheet in the In Progress state, with the Done button"
+
+msgid "8. Tipăriți foaia"
+msgstr "8\\. Print the sheet"
+
+msgid "Documentul tipărit conține antetul, tabelul **Trasee parcurse** și tabelul **Alimentări combustibil**, fiecare cu totaluri. **Consum mediu** este norma de consum, în litri la 100 km. Documentul nu conține rubrici de semnătură și nu afișează consumul real. Păstrați PDF-ul foii închise: o retipărire arată norma actuală a vehiculului."
+msgstr "The printed document contains the header, the **Route log** table and the **Fuel log** table, each with totals. **Average consumption** is the consumption standard, in litres per 100 km. The document has no signature fields and does not show the actual consumption. Keep the PDF of the closed sheet: a reprint shows the current standard of the vehicle."
+
+msgid "![Foaia de parcurs tipărită, cu traseele, consumul normat și alimentarea](images/fpc_07_tiparit.png)"
+msgstr "![The printed map sheet, with the routes, the normal consumption and the refuelling](images/fpc_07_tiparit.png)"
+
+msgid "Foaia de parcurs tipărită, cu traseele, consumul normat și alimentarea"
+msgstr "The printed map sheet, with the routes, the normal consumption and the refuelling"
+
+msgid "Dacă meniul ⋮ al foii nu are comanda **Foaie de parcurs**, un administrator o adaugă o singură dată: activează modul dezvoltator, deschide **Setări → Tehnic → Raportare → Rapoarte**, alege raportul **Foaie de parcurs** și apasă **Adăugare în meniul „Tipărire”**."
+msgstr "If the ⋮ menu of the sheet does not have the **Map Sheet** command, an administrator adds it once: activate developer mode, open **Settings → Technical → Reporting → Reports**, select the **Map Sheet** report and click **Add to the 'Print' menu**."
+
+msgid "Costul pe kilometru"
+msgstr "Cost per kilometre"
+
+msgid "**Flotă → Raportare → Raport distanțe** arată, pe perioada aleasă, costul, distanța și prețul pe kilometru al fiecărui vehicul. În exemplu, pentru decembrie: 204,00 lei la 350 km, adică 0,58 lei pe kilometru. Costul cuprinde toate costurile vehiculului din **Flotă**, nu doar carburantul."
+msgstr "**Fleet → Reporting → Distance Report** shows, for the selected period, the cost, the distance and the price per kilometre of each vehicle. In the example, for December: 204.00 lei for 350 km, that is 0.58 lei per kilometre. The cost contains all the costs of the vehicle in **Fleet**, not only the fuel."
+
+msgid "Legătura cu ordinul de deplasare (opțional)"
+msgstr "Link with the travel order (optional)"
+
+msgid "Dacă firma folosește ordine de deplasare, alegeți **Vehicul** pe ordin. Pe un ordin aprobat apare butonul **Creează foaia de parcurs**, iar foaia preia vehiculul, șoferul și perioada deplasării."
+msgstr "If the company uses travel orders, select the **Vehicle** on the order. On an approved order, the **Create Map Sheet** button appears. The sheet takes the vehicle, the driver and the period of the trip."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Nu vedeți sau nu puteți deschide foile."
+msgstr "You do not see or cannot open the sheets."
+
+msgid "Aveți nevoie de rolul de administrator al aplicației **Flotă**."
+msgstr "You need the Administrator role of the **Fleet** app."
+
+msgid "Ați schimbat **Consum mediu** după închiderea unor foi."
+msgstr "You changed **Average Consumption** after you closed some sheets."
+
+msgid "Consumul normat al curselor deja calculate rămâne. Antetul și tipărirea arată noul consum mediu."
+msgstr "The normal consumption of the trips already calculated stays. The header and the printout show the new average consumption."
+
+msgid "Schimbați **Dată început** pe o foaie."
+msgstr "You change **Date Start** on a sheet."
+
+msgid "Cursele neefectuate se mută cu aceeași diferență. Verificați datele lor."
+msgstr "The trips that are not done move by the same difference. Check their dates."
+
+msgid "Aveți nevoie de foaia pentru ziua următoare."
+msgstr "You need the sheet for the next day."
+
+msgid "Folosiți **Duplicare** din meniul ⋮: datele avansează cu o zi, fără alimentări."
+msgstr "Use **Duplicate** from the ⋮ menu: the dates move forward by one day, without refuellings."
+
+msgid "Livrați cu flota proprie."
+msgstr "You deliver with your own fleet."
+
+msgid "Planificarea curselor de livrare este descrisă în [Livrări cu flota proprie](../livrari-flota-proprie.md)."
+msgstr "The planning of delivery trips is described in [Deliveries with your own fleet](../livrari-flota-proprie.md)."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Alimentări și carduri de combustibil](alimentari-combustibil.md)"
+msgstr "[Fuel logs and fuel cards](alimentari-combustibil.md)"
+
+msgid "[Crearea unui nou vehicul](crearea-unui-nou-vehicul.md)"
+msgstr "[Create a new vehicle](crearea-unui-nou-vehicul.md)"
+
+msgid "[Creare formular de service](creare-formular-de-service.md)"
+msgstr "[Create a service record](creare-formular-de-service.md)"
+
