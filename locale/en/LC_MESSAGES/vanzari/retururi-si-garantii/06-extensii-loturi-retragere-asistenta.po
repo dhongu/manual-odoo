@@ -119,8 +119,11 @@ msgstr "If the **Delivery Charge** setting is **When all the invoiced goods came
 msgid "Dacă setarea este **Niciodată**, adăugați în ciornă costul livrării standard."
 msgstr "If the setting is **Never**, add the cost of standard delivery in draft."
 
-msgid "Dacă setarea **Înregistrează notele de credit ale retururilor** este bifată, nota se poate înregistra automat, fără ciornă. Pentru retrageri, alegeți la **Taxa de transport** opțiunea **Când s-a întors toată marfa facturată**. Dacă transportul de pe nota înregistrată lipsește sau diferă de livrarea standard, anunțați contabilul înainte să returnați banii."
-msgstr "If the **Post The Credit Notes Of Returns** setting is selected, the credit note can be posted automatically, without a draft. For withdrawals, choose the option **When all the invoiced goods came back** at **Delivery Charge**. If the delivery charge on the posted credit note is missing or differs from standard delivery, tell the accountant before you refund the money."
+msgid "Dacă setarea **Înregistrează notele de credit ale retururilor** este bifată, Odoo înregistrează singur nota în cazurile simple. La retragerea din toată comanda, nota rămâne în ciornă dacă transportul facturat nu este creditat. Motivul apare în istoricul cererii. Adăugați pe notă costul livrării standard înainte de înregistrare."
+msgstr "If the **Post The Credit Notes Of Returns** setting is selected, Odoo posts the credit note automatically in simple cases. For a withdrawal from the whole order, the credit note stays in draft if the invoiced delivery charge is not credited. The reason appears in the history of the request. Add the cost of standard delivery to the credit note before it is posted."
+
+msgid "Dacă transportul este deja pe notă, ea se poate înregistra automat. Comparați transportul de pe notă cu livrarea standard. Dacă sumele diferă, anunțați contabilul înainte să returnați banii."
+msgstr "If the delivery charge is already on the credit note, the credit note can be posted automatically. Compare the delivery charge on the credit note with standard delivery. If the amounts differ, tell the accountant before you refund the money."
 
 msgid "Motivul rezervat retragerii nu apare în formularul din portal."
 msgstr "The reason reserved for withdrawal does not appear in the portal form."

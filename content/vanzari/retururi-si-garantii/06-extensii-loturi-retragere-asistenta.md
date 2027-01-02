@@ -64,7 +64,9 @@ Nu faceți de mână altă notă de credit pentru aceleași produse. La retrager
 :::
 
 :::{important}
-Dacă setarea **Înregistrează notele de credit ale retururilor** este bifată, nota se poate înregistra automat, fără ciornă. Pentru retrageri, alegeți la **Taxa de transport** opțiunea **Când s-a întors toată marfa facturată**. Dacă transportul de pe nota înregistrată lipsește sau diferă de livrarea standard, anunțați contabilul înainte să returnați banii.
+Dacă setarea **Înregistrează notele de credit ale retururilor** este bifată, Odoo înregistrează singur nota în cazurile simple. La retragerea din toată comanda, nota rămâne în ciornă dacă transportul facturat nu este creditat. Motivul apare în istoricul cererii. Adăugați pe notă costul livrării standard înainte de înregistrare.
+
+Dacă transportul este deja pe notă, ea se poate înregistra automat. Comparați transportul de pe notă cu livrarea standard. Dacă sumele diferă, anunțați contabilul înainte să returnați banii.
 :::
 
 Motivul rezervat retragerii nu apare în formularul din portal.
