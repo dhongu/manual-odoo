@@ -949,7 +949,10 @@
 <li><p>reserves previously deducted and used or canceled in the quarter.</p></li>
 </ul>
 <p>If you have such amounts, correct the income directly on the calculation, while it is in <strong>Draft</strong>, and write down the reason in the messages on the right. Do not click <strong>Compute Revenues</strong> again afterwards, because Odoo replaces the modified amounts.</p>
-<p><strong>Warning:</strong> check separately the excluded accounts that have a debit balance for the quarter, for example 711 when inventories decrease. In this case, Odoo does not remove them from the calculation, and the tax comes out too low. For sales of 100,000 lei and a debit balance of 30,000 lei on 711, the correct base is 100,000 lei, not 70,000 lei.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Check separately the excluded accounts that have a debit balance for the quarter, for example 711 when inventories decrease. In this case, Odoo does not remove them from the calculation, and the tax comes out too low. For sales of 100,000 lei and a debit balance of 30,000 lei on 711, the correct base is 100,000 lei, not 70,000 lei.</p>
+</div>
 <p>To correct the calculation, while it is in <strong>Draft</strong>:</p>
 <ul class="simple">
 <li><p>add the debit balance back to <strong>Total Operating Revenues</strong>: 70,000 + 30,000 = 100,000 lei;</p></li>

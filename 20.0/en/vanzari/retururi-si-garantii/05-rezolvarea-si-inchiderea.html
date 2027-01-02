@@ -913,7 +913,10 @@
 <p><img alt="The received request, with Refund the money in Resolution, the IBAN and the Receive and Credit button" src="../../_images/rma_35_primeste_crediteaza.png" /></p>
 <p>Odoo validates the return transfers, then creates one credit note for each invoice of the products. If there is a handling fee, Odoo also creates a separate draft invoice for the fee.</p>
 <p>The person responsible for the request receives one activity for the money to refund, one for the products that were not in the parcel and one for the extra products. Odoo does not make the payment to the customer.</p>
-<p><strong>Warning:</strong> before the payment, check with the accountant whether the original invoice was paid. If it was not, the credit note reduces the debt of the customer, and you refund only the amount collected in excess.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Before the payment, check with the accountant whether the original invoice was paid. If it was not, the credit note reduces the debt of the customer, and you refund only the amount collected in excess.</p>
+</div>
 <ul class="simple">
 <li><p>Open the credit notes with the <strong>Credit Notes</strong> button and check the total.</p></li>
 </ul>
@@ -921,7 +924,10 @@
 <p><img alt="The draft credit note" src="../../_images/rma_26_nota_credit_ciorna.png" /></p>
 <p>The total of the credit notes is equal to <strong>Total</strong> on the request. If the <strong>Delivery Charge</strong> setting requires it and all the invoiced goods came back, the credit notes also include the delivery charge, and the amount appears on the request at <strong>Delivery Charge Credited</strong>.</p>
 <p>The credit notes minus the fee invoice give the amount in <strong>Refundable To The Customer</strong>. The fee line also appears on the original order of the customer.</p>
-<p><strong>Warning:</strong> if the credit note is in draft, the accountant confirms it from <strong>Accounting → Customers → Credit Notes</strong>. Only then does it become an accounting document. If the credit note goes to RO e-Factura, the accountant sends it within 5 working days of issue. The term also applies to credit notes posted automatically.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>If the credit note is in draft, the accountant confirms it from <strong>Accounting → Customers → Credit Notes</strong>. Only then does it become an accounting document. If the credit note goes to RO e-Factura, the accountant sends it within 5 working days of issue. The term also applies to credit notes posted automatically.</p>
+</div>
 <p>The credit note keeps the VAT rate of the original invoice. For invoices in foreign currency, it also keeps the exchange rate of the original invoice, even if you change the date of the credit note.</p>
 <ul class="simple">
 <li><p>A product without a confirmed invoice does not get a credit note. Adjust the order.</p></li>

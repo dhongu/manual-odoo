@@ -933,7 +933,10 @@
 </ul>
 <p><img alt="The obligation for non-residents, archived on 2 January 2027" src="../_images/sfs_04_arhivat.png" /></p>
 <p>The date is that of the download in which the obligation was missing, not the legal date of removal from records. You find the latter in the SPV document or in the filed return 700.</p>
-<p><strong>Warning:</strong> if all obligations disappear at once, the received answer was probably incomplete. Do not conclude that the company no longer has obligations. Check in SPV and request the data again.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>If all obligations disappear at once, the received answer was probably incomplete. Do not conclude that the company no longer has obligations. Check in SPV and request the data again.</p>
+</div>
 <p>When only the periodicity changes, Odoo replaces the old value and does not keep its history. Before a change, save the SPV document.</p>
 </section>
 <section id="cititi-fisa-pe-rol">
@@ -945,7 +948,10 @@
 </ul>
 <p><img alt="The tax ledger grouped by day, with the overdue VAT of 1,500 lei and the charges of 5 lei" src="../_images/sfs_05_fisa.png" /></p>
 <p>Each download adds a new snapshot, and the old ones remain. In the example, the VAT of 1,500 lei for November was due on 10 December. On 2 January it had become overdue and has late payment charges of 5 lei. The deadline was 21 December, not 25.</p>
-<p><strong>Warning:</strong> the total at the bottom of the list adds up all the downloads. In the example it shows 3,005 lei, because it counts the same VAT twice, although on 2 January the total is 1,505 lei. Use only the group total.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The total at the bottom of the list adds up all the downloads. In the example it shows 3,005 lei, because it counts the same VAT twice, although on 2 January the total is 1,505 lei. Use only the group total.</p>
+</div>
 <p><strong>Total Due</strong> adds up the three columns. Compare it with the SPV document. If the amount due in the document already includes the overdue amount, the Odoo total counts it twice.</p>
 <p>Odoo keeps a single snapshot per day. A second download on the same day does not update the amounts, so after a payment check on the next day or later.</p>
 </section>

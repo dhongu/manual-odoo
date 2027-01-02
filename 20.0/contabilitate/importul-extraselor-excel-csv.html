@@ -945,7 +945,10 @@
 <li><p>apăsați <strong>Test</strong>, apoi <strong>Importă</strong>.</p></li>
 </ul>
 <p><img alt="Potrivirea coloanelor în valută și separatorul zecimal Punct" src="../_images/iex2_05.png" /></p>
-<p><strong>Atenție:</strong> cu virgulă la zecimale, importul se oprește cu o eroare. Cu punct în fișier și separatorul lăsat pe <strong>Virgulă</strong>, sumele ies greșite, fără avertisment.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Cu virgulă la zecimale, importul se oprește cu o eroare. Cu punct în fișier și separatorul lăsat pe <strong>Virgulă</strong>, sumele ies greșite, fără avertisment.</p>
+</div>
 <p>Odoo calculează suma în lei cu ultimul curs înregistrat înaintea datei tranzacției. Verificați că este cursul BNR din ultima zi bancară anterioară (vedeți <a class="reference internal" href="monede-si-cursuri.html"><span class="std std-doc">Monede și cursuri de schimb</span></a>). În exemplu, 200,00 euro din 18 decembrie, la cursul de 5,10 lei din 17 decembrie, dau 1.020,00 lei. Comisionul de 12,50 lei este deja în lei. Soldul trece de la 23.010,00 la 21.977,50 lei.</p>
 <p>Comparați suma în lei cu cea din extrasul băncii. Banca folosește de obicei cursul ei, iar contul în lei trebuie să scadă exact cu suma debitată de bancă. Dacă suma diferă:</p>
 <ul class="simple">

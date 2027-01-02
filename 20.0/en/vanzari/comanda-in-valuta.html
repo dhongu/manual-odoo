@@ -866,7 +866,10 @@
 <span id="comandă-de-vânzare-în-valută"></span><h1>Sales order in a foreign currency<a class="headerlink" href="#comanda-de-vanzare-in-valuta" title="Link to this heading">¶</a></h1>
 <p>This article is for companies that negotiate prices in a foreign currency, for example in euros, but invoice in lei.</p>
 <p>Without the Terrabit module, the invoice takes the currency of the order. With the module, the invoice gets the currency of the journal selected on the order. If there is no such currency, the invoice is in lei. Odoo converts the order prices into the invoice currency.</p>
-<p><strong>Warning:</strong> the rule applies to all invoices created from sales orders.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The rule applies to all invoices created from sales orders.</p>
+</div>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -877,7 +880,10 @@
 <li><p>You have the right to create invoices.</p></li>
 <li><p>For down payments, the <strong>Downpayment Account</strong> field is filled in under <strong>Accounting → Configuration → Settings</strong>. Ask the accountant for the account.</p></li>
 </ul>
-<p><strong>Warning:</strong> with the automatic import from BNR, Odoo records the rate with the date of the day after publication. It therefore applies the rate one day later than with manual entry. Check the <strong>Customer Rate</strong> on each invoice. If it differs from the required rate, enter the correct rate.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>With the automatic import from BNR, Odoo records the rate with the date of the day after publication. It therefore applies the rate one day later than with manual entry. Check the <strong>Customer Rate</strong> on each invoice. If it differs from the required rate, enter the correct rate.</p>
+</div>
 </section>
 <section id="creati-comanda-in-valuta">
 <span id="1-creați-comanda-în-valută"></span><h2>1. Create the order in the foreign currency<a class="headerlink" href="#creati-comanda-in-valuta" title="Link to this heading">¶</a></h2>
@@ -909,7 +915,10 @@
 <p><img alt="Draft invoice in lei, with the Customer Rate and the converted price" src="../_images/cvv_03_factura_lei.en.png" /></p>
 <p>Odoo uses the rate valid on the invoice date, that is, the latest rate with an earlier date. If all the goods were delivered on a single day, before the invoice, it uses the rate valid on the delivery day. For deliveries on different days, check the rate of each delivery.</p>
 <p>For a partial delivery, check the <strong>Customer Rate</strong>. Or invoice the delivered quantity separately.</p>
-<p><strong>Warning:</strong> compare the rate used with the latest rate communicated by BNR before the delivery day. If the invoice is issued before delivery, compare with the latest rate before the invoice date.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Compare the rate used with the latest rate communicated by BNR before the delivery day. If the invoice is issued before delivery, compare with the latest rate before the invoice date.</p>
+</div>
 </section>
 <section id="completati-data-facturii">
 <span id="3-completați-data-facturii"></span><h2>3. Fill in the invoice date<a class="headerlink" href="#completati-data-facturii" title="Link to this heading">¶</a></h2>
@@ -921,7 +930,10 @@
 <p>When you change the <strong>Invoice Date</strong>, Odoo recalculates the rate and the prices. The recalculation starts from the order price and takes the unit of measure of the line into account.</p>
 <p><img alt="Invoice with the changed date and the recalculated price" src="../_images/cvv_04_data_facturii.en.png" /></p>
 <p>After you save, the message <strong>The date the tax becomes due changed since the prices were converted</strong> can appear, although the prices are already recalculated. Check the prices. If you have an agreed rate, do not click <strong>Convert again at the current rate</strong>.</p>
-<p><strong>Warning:</strong> when you change the date, you lose the prices changed manually on the lines that come from the order. Fill in the date first, then change the prices.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>When you change the date, you lose the prices changed manually on the lines that come from the order. Fill in the date first, then change the prices.</p>
+</div>
 <p>The module does not recalculate the lines added manually on the invoice.</p>
 </section>
 <section id="introduceti-cursul-convenit-cu-clientul">

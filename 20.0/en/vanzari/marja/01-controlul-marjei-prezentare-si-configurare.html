@@ -908,7 +908,10 @@
 <li><p>Fill in the <strong>Cost</strong> field on the products, on the <strong>General Information</strong> tab. Without a cost, Odoo flags nothing.</p></li>
 <li><p>Decide with management what happens at a sale below cost. It is a management decision.</p></li>
 </ul>
-<p><strong>Warning:</strong> in Romania, the law (Government Ordinance 99/2000, art. 17) forbids traders to sell at a loss, that is at a price equal to or lower than the acquisition cost. There are exceptions, for example liquidation and clearance sales. Confirm the permitted cases with a legal adviser.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>In Romania, the law (Government Ordinance 99/2000, art. 17) forbids traders to sell at a loss, that is at a price equal to or lower than the acquisition cost. There are exceptions, for example liquidation and clearance sales. Confirm the permitted cases with a legal adviser.</p>
+</div>
 </section>
 <section id="alegeti-reactia-la-vanzarea-sub-cost">
 <span id="1-alegeți-reacția-la-vânzarea-sub-cost"></span><h2>1. Choose the reaction to a sale below cost<a class="headerlink" href="#alegeti-reactia-la-vanzarea-sub-cost" title="Link to this heading">¶</a></h2>
@@ -941,7 +944,10 @@
 </table>
 </div>
 <p><img alt="Sales settings, Pricing section: the Selling below cost field set to Warn only and Margin limit" src="../../_images/mrj_01_setari_politica.png" /></p>
-<p><strong>Warning:</strong> the mode is set for each company. A new company starts with <strong>Block the sale</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The mode is set for each company. A new company starts with <strong>Block the sale</strong>.</p>
+</div>
 <p><img alt="The Selling below cost settings, with the Check margin on confirmation only checkbox, and Today's cost on undelivered lines" src="../../_images/mrj_14_verifica_la_confirmare.png" /></p>
 </section>
 <section id="stabiliti-limita-de-marja">
@@ -1000,7 +1006,10 @@
 </div>
 <p>Confirmation compares the price with the cost on the line. A product price increase after the quotation does not stop the confirmation.</p>
 <p>Orders from the online store and from the marketplace are not checked.</p>
-<p><strong>Warning:</strong> the limit and the checkbox are shared by all companies. Only the mode differs from one company to another.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The limit and the checkbox are shared by all companies. Only the mode differs from one company to another.</p>
+</div>
 <p>A negative value tolerates the loss when marking the line. In the <strong>Block the sale</strong> mode, a price below cost is refused also with a negative limit.</p>
 </section>
 <section id="folositi-costul-de-azi-optional">
@@ -1062,8 +1071,14 @@
 </table>
 </div>
 <p>For a sale below cost in the blocked mode, the user usually needs both override rights. With a limit of 0 or positive, the cost right alone is not enough.</p>
-<p><strong>Warning:</strong> the cost group hides the figures on the order and invoice screens. An export can still show them.</p>
-<p><strong>Tip:</strong> do not give operators the right to see the cost. The line flag does not reveal the cost.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The cost group hides the figures on the order and invoice screens. An export can still show them.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Do not give operators the right to see the cost. The line flag does not reveal the cost.</p>
+</div>
 <p>For the <strong>Sale Margin Report</strong> and for cost recalculation, give the <strong>Administrator</strong> role on Sales.</p>
 </section>
 <section id="continuati-cu">

@@ -898,7 +898,10 @@
 </ul>
 <p>Odoo aduce lista mesajelor din ultimele zile, cel mult 60. Un mesaj nou are starea <strong>Ciornă</strong>. Odoo face această actualizare și automat, o dată pe zi.</p>
 <p>Ultima sincronizare reușită apare în setările <strong>E-Factura românească</strong>, la <strong>Ultima sincronizare a mesajelor SPV</strong>. Acolo administratorul modifică și numărul de zile. Dacă sincronizarea automată eșuează, contabilii-șefi și administratorii primesc o notificare.</p>
-<p><strong>Atenție:</strong> mesajele se pot descărca timp de 60 de zile. După aceea, ANAF le arhivează și le eliberează numai la cerere. Verificați data ultimei sincronizări.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Mesajele se pot descărca timp de 60 de zile. După aceea, ANAF le arhivează și le eliberează numai la cerere. Verificați data ultimei sincronizări.</p>
+</div>
 </section>
 <section id="cititi-lista">
 <span id="3-citiți-lista"></span><h2>3. Citiți lista<a class="headerlink" href="#cititi-lista" title="Link to this heading">¶</a></h2>
@@ -1005,7 +1008,10 @@
 </ul>
 <p>Pentru mai multe erori, selectați mesajele, apăsați <strong>Găsește factură</strong>, apoi <strong>Arată factură</strong>. Corectați facturile și trimiteți-le în lot.</p>
 <p><img alt="Mesaj de eroare legat de factura respinsă, cu textul erorii ANAF" src="../_images/spv_07_eroare.png" /></p>
-<p><strong>Atenție:</strong> pe factura găsită, Odoo șterge fișierele XML și PDF și golește starea de e-Factura. Corectați factura imediat, deoarece trimiterea automată o poate trimite din nou.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Pe factura găsită, Odoo șterge fișierele XML și PDF și golește starea de e-Factura. Corectați factura imediat, deoarece trimiterea automată o poate trimite din nou.</p>
+</div>
 <p>Apoi trimiteți factura, ca în articolul <a class="reference internal" href="e-factura-clienti.html"><span class="std std-doc">E-factura clienți</span></a>. La fiecare <strong>Actualizare</strong>, Odoo șterge mesajele de eroare și le aduce din nou în <strong>Ciornă</strong>.</p>
 </section>
 <section id="cazuri-speciale">

@@ -886,7 +886,10 @@
 <p><img alt="Lista de comenzi, cu coloana Costul mărfurilor și totalul ei" src="../../_images/mrj_10_lista_costul_marfurilor.png" /></p>
 <p>Odoo calculează suma la confirmarea comenzii. Înmulțește <strong>Cost</strong> din fișa produsului cu cantitatea comandată, în unitatea și moneda comenzii.</p>
 <p>O ofertă neconfirmată are cost 0. O modificare ulterioară a comenzii sau a costului nu schimbă suma. Suma este o valoare de analiză. Nu este costul înregistrat în contabilitate la livrare.</p>
-<p><strong>Atenție:</strong> această coloană ia <strong>Cost</strong> din fișa produsului, și pentru kituri. Nu adună componentele. Dacă kitul nu are <strong>Cost</strong> completat, coloana nu include costul lui.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Această coloană ia <strong>Cost</strong> din fișa produsului, și pentru kituri. Nu adună componentele. Dacă kitul nu are <strong>Cost</strong> completat, coloana nu include costul lui.</p>
+</div>
 </section>
 <section id="recalculati-costul-administrator">
 <span id="2-recalculați-costul-administrator"></span><h2>2. Recalculați costul (administrator)<a class="headerlink" href="#recalculati-costul-administrator" title="Link to this heading">¶</a></h2>
@@ -895,7 +898,10 @@
 <li><p>Apăsați <strong>Acțiuni → Calculează costul mărfurilor</strong>.</p></li>
 </ul>
 <p><img alt="Lista de comenzi, cu acțiunea Calculează costul mărfurilor" src="../../_images/mrj_11_actiune_calcul_cost.png" /></p>
-<p><strong>Atenție:</strong> acțiunea recalculează toate comenzile confirmate, nu doar pe cele selectate. Ea suprascrie costul din momentul confirmării, cu costul curent.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Acțiunea recalculează toate comenzile confirmate, nu doar pe cele selectate. Ea suprascrie costul din momentul confirmării, cu costul curent.</p>
+</div>
 <p>Folosiți acțiunea pentru comenzile confirmate înainte de instalarea funcției.</p>
 </section>
 <section id="definiti-kitul">

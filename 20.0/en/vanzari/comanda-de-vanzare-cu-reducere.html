@@ -938,7 +938,10 @@
 <p>The untaxed amount becomes 1,710 lei, and the total becomes 2,069.10 lei.</p>
 <p>If the lines have different taxes, Odoo adds one discount line for each tax.</p>
 <p><img alt="The order with the product line and the separate discount line" src="../_images/vz005_04_rezultat_reducere_globala.en.png" /></p>
-<p><strong>Warning:</strong> the discount line is not recalculated. If you change the order, delete the discount line and apply the discount again.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The discount line is not recalculated. If you change the order, delete the discount line and apply the discount again.</p>
+</div>
 </section>
 <section id="confirmati-comanda">
 <span id="5-confirmați-comanda"></span><h2>5. Confirm the order<a class="headerlink" href="#confirmati-comanda" title="Link to this heading">¶</a></h2>
@@ -947,7 +950,10 @@
 <li><p>Click <strong>Confirm</strong>.</p></li>
 </ul>
 <p>The quotation changes to the <strong>Sales Order</strong> state, and Odoo creates the delivery.</p>
-<p><strong>Warning:</strong> with a discount line, the <strong>Create Invoice</strong> button can appear before delivery. Do not use it before delivery: Odoo creates a credit note for the discount only, without an invoiced sale. If you have created it, delete the draft.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>With a discount line, the <strong>Create Invoice</strong> button can appear before delivery. Do not use it before delivery: Odoo creates a credit note for the discount only, without an invoiced sale. If you have created it, delete the draft.</p>
+</div>
 <p><img alt="The confirmed sales order, with the Delivery button and the discount line" src="../_images/vz005_05_confirmare_comanda_de_vanzare.en.png" /></p>
 <p>Validate the delivery first. Then create the invoice: it contains the products and the discount line.</p>
 <p>The delivery and the invoice are described in the article <a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html"><span class="std std-doc">Sales order - full delivery</span></a>.</p>

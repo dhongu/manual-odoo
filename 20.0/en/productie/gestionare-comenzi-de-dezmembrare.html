@@ -883,11 +883,15 @@
 </section>
 <section id="completati-comanda">
 <span id="2-completați-comanda"></span><h2>2. Fill in the order<a class="headerlink" href="#completati-comanda" title="Link to this heading">¶</a></h2>
-<ul class="simple">
+<ul>
 <li><p>If the product comes from a manufacturing order, select the <strong>Manufacturing Order</strong>. Odoo fills in <strong>Product</strong> and <strong>Bill of Materials</strong>.</p></li>
 <li><p>Otherwise, select the <strong>Product</strong> and the <strong>Bill of Materials</strong>.</p></li>
-<li><p>Check the <strong>Quantity</strong>. With a source order, Odoo proposes the whole produced quantity, so change it if you unbuild less.</p></li>
-<li><p><strong>Warning:</strong> <strong>Unbuild</strong> moves the stock and posts the journal entries. A done order cannot be deleted or canceled.</p></li>
+<li><p>Check the <strong>Quantity</strong>. With a source order, Odoo proposes the whole produced quantity, so change it if you unbuild less.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p><strong>Unbuild</strong> moves the stock and posts the journal entries. A done order cannot be deleted or canceled.</p>
+</div>
+</li>
 <li><p>Click <strong>Unbuild</strong>.</p></li>
 </ul>
 <p><img alt="Draft unbuild order, with the source order, the product, quantity 1 and the Unbuild button highlighted" src="../_images/dez_02_comanda.png" /></p>
@@ -939,7 +943,10 @@
 </table>
 </div>
 <p>The components return at 160.00 lei. The difference of 42.63 lei comes, in the example, from the cost of the operations. It does not return to stock and it reduces the result of the month. No other journal entry is needed. If the prices of the components changed, the difference can be another one.</p>
-<p><strong>Warning:</strong> Odoo returns all components as good ones. If some are damaged or missing, use the disassembly report, if you have it installed.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Odoo returns all components as good ones. If some are damaged or missing, use the disassembly report, if you have it installed.</p>
+</div>
 </section>
 <section id="cand-folositi-procesul-verbal-de-dezmembrare">
 <span id="când-folosiți-procesul-verbal-de-dezmembrare"></span><h2>When to use the disassembly report<a class="headerlink" href="#cand-folositi-procesul-verbal-de-dezmembrare" title="Link to this heading">¶</a></h2>

@@ -896,7 +896,10 @@
 <li><p>Click <strong>Import File</strong> ④.</p></li>
 </ul>
 <p><img alt="A new reconciliation for November 2026, with the file uploaded" src="../_images/etv_02_import.png" /></p>
-<p><strong>Warning:</strong> Odoo does not compare the period and the tax identification number in the file with those on the screen. Check that the file belongs to your company and to the chosen month, otherwise all lines will show differences.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo does not compare the period and the tax identification number in the file with those on the screen. Check that the file belongs to your company and to the chosen month, otherwise all lines will show differences.</p>
+</div>
 </section>
 <section id="comparati-cu-d300">
 <span id="3-comparați-cu-d300"></span><h2>3. Compare with D300<a class="headerlink" href="#comparati-cu-d300" title="Link to this heading">¶</a></h2>
@@ -907,7 +910,10 @@
 </ul>
 <p><img alt="The comparison line by line: seven critical errors, the first at row 24" src="../_images/etv_03_reconciliere.png" /></p>
 <p>The <strong>ANAF Base</strong> and <strong>ANAF VAT</strong> columns come from the file. <strong>Internal Base</strong> and <strong>Internal VAT</strong> come from the D300 calculated by Odoo for the same period. The difference is the ANAF amount minus the Odoo amount: a positive value means that ANAF has more than you have in accounting.</p>
-<p><strong>Warning:</strong> compare the name of the line, not only the number. The pre-filled form has a different numbering from D300 starting with row 26: the total deductible VAT is at row 31, not at row 30, and the adjustments are at row 34, not at row 33. Odoo displays the numbers and names from D300. Check that the amount in <strong>ANAF VAT</strong> is the one on the line with the same name in the received return. If it is not, do not use the comparison for that line and report the situation to your Odoo consultant.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Compare the name of the line, not only the number. The pre-filled form has a different numbering from D300 starting with row 26: the total deductible VAT is at row 31, not at row 30, and the adjustments are at row 34, not at row 33. Odoo displays the numbers and names from D300. Check that the amount in <strong>ANAF VAT</strong> is the one on the line with the same name in the received return. If it is not, do not use the comparison for that line and report the situation to your Odoo consultant.</p>
+</div>
 <p>Scroll the table to the right to see the base difference ①, the VAT difference ② and <strong>Severity</strong> ③.</p>
 <p><img alt="The differences and the severity of each line" src="../_images/etv_04_severitate.png" /></p>
 <div class="table-wrapper colwidths-auto docutils container">
@@ -996,7 +1002,10 @@
 </ul>
 <p><img alt="The November reconciliation, with the remaining critical errors and the explanations below the table" src="../_images/etv_06_explicatii.png" /></p>
 <p>The printed report includes the lines and their severity, but not the notes. Keep the explanations separately too, next to the PDF.</p>
-<p><strong>Warning:</strong> as long as there are critical errors, leave the reconciliation in the <strong>Reconciled</strong> state. The <strong>Mark as Justified</strong> button requires a justification on each critical line, and the <strong>Difference Justification</strong> column cannot be filled in from this screen. Do not raise the thresholds only to make the errors disappear.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>As long as there are critical errors, leave the reconciliation in the <strong>Reconciled</strong> state. The <strong>Mark as Justified</strong> button requires a justification on each critical line, and the <strong>Difference Justification</strong> column cannot be filled in from this screen. Do not raise the thresholds only to make the errors disappear.</p>
+</div>
 <p>If the reconciliation has only warnings, click <strong>Mark as Justified</strong>, then <strong>Close</strong>. The state becomes <strong>Closed</strong>.</p>
 </section>
 <section id="notati-concluzia-in-declaratia-perioadei">

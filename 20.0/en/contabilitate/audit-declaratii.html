@@ -895,7 +895,10 @@
 </div>
 <p>Only the first section compares amounts between returns. It does not check D390 and does not read the D394 file: it compares D300 with the VAT journals. Also, it does <strong>not</strong> compare the SAF-T totals with D300, does not look for unrecorded invoices in SPV and does not check the issued invoices. For missing invoices use <a class="reference internal" href="etva.html"><span class="std std-doc">Reconciliation with the pre-filled e-VAT return</span></a> and the <a class="reference internal" href="mesaje-spv.html"><span class="std std-doc">SPV messages</span></a> list.</p>
 <p>If the feature from which the data are taken is not installed, the section shows <strong>Verificare indisponibilă (modul neinstalat).</strong> (check unavailable, module not installed). Without D300 or without the VAT journals the first comparison is missing, without the SAF-T validator the second is missing, and without e-Factura deduplication the third is missing.</p>
-<p><strong>Warning:</strong> the VAT section can show <strong>Verificare indisponibilă</strong> (check unavailable) even when D300 and the VAT journals are installed. The message means that the amounts <strong>were not compared</strong>, not that they match. Make the comparison following step 5.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The VAT section can show <strong>Verificare indisponibilă</strong> (check unavailable) even when D300 and the VAT journals are installed. The message means that the amounts <strong>were not compared</strong>, not that they match. Make the comparison following step 5.</p>
+</div>
 </section>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
@@ -1001,7 +1004,10 @@
 </ul>
 <p><img alt="The audit after the corrections: SAF-T and e-Factura are consistent" src="../_images/adc_06_raport_curat.png" /></p>
 <p>The PDF shows the situation at the time of printing. If the first section remains <strong>Verificare indisponibilă</strong> (check unavailable), keep next to it the comparison made at step 5.</p>
-<p><strong>Warning:</strong> a report without findings does not mean that the SAF-T declaration will be accepted. The audit runs only some of the checks. For example, it does not look for partners without a county, products without a category or the missing VAT closing entry. Also run <strong>Accounting → Reporting → SAF-T Validator</strong>, then validate the file following the steps in <a class="reference internal" href="depunere-declaratii.html"><span class="std std-doc">Validating and filing ANAF returns</span></a>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A report without findings does not mean that the SAF-T declaration will be accepted. The audit runs only some of the checks. For example, it does not look for partners without a county, products without a category or the missing VAT closing entry. Also run <strong>Accounting → Reporting → SAF-T Validator</strong>, then validate the file following the steps in <a class="reference internal" href="depunere-declaratii.html"><span class="std std-doc">Validating and filing ANAF returns</span></a>.</p>
+</div>
 </section>
 <section id="cazuri-speciale">
 <h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>

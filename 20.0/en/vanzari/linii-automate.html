@@ -871,11 +871,14 @@
 <li><p><strong>Extra Line:</strong> a product requires a second product (steps 1-4);</p></li>
 <li><p><strong>Palletizing:</strong> a quantity fills a pallet (steps 5-8).</p></li>
 </ul>
-<p><strong>Warning:</strong> Odoo takes the tax and the account from the added product. Set them with your accountant before the first sale:</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo takes the tax and the account from the added product. Set them with your accountant before the first sale:</p>
 <ul class="simple">
 <li><p>In Romania, the SGR packaging deposit is outside the scope of VAT. Put it on a separate line, without VAT and outside the revenue accounts.</p></li>
 <li><p>Invoiced pallets and packaging have VAT. Those given against a money deposit, without invoicing, have different rules.</p></li>
 </ul>
+</div>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -944,7 +947,10 @@
 <li><p>Select the product and enter the returned quantity. Click <strong>Refund</strong>.</p></li>
 </ul>
 <p>The register fills in the quantity of the extra line, but you must first complete an unpaid refund that has the same line.</p>
-<p><strong>Warning:</strong> the return is not recorded on the fiscal cash register. Prepare the return documents agreed with your accountant.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The return is not recorded on the fiscal cash register. Prepare the return documents agreed with your accountant.</p>
+</div>
 <p><img alt="Refund from a paid receipt: one bottle of water to return and a deposit filled in automatically" src="../_images/lin_06_casa_retur.en.png" /></p>
 </section>
 </section>
@@ -975,7 +981,10 @@
 <p>Odoo adds the pallet line only for full pallets: 250 at 100 per pallet give 2 pallets.</p>
 <p>Products that use the same pallet are added together. For example, 60 and 60, at 100 per pallet, give one pallet.</p>
 <p>Pallets are added in the order form. When you add products from the <strong>Catalog</strong>, the pallet line does not appear; then change a line in the form and check the pallets.</p>
-<p><strong>Warning:</strong> enter the quantity in the unit of measure of the product. Odoo does not convert packs or dozens when it calculates the pallets.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Enter the quantity in the unit of measure of the product. Odoo does not convert packs or dozens when it calculates the pallets.</p>
+</div>
 <p>Odoo overwrites the quantity on the pallet line at every change of the lines. So keep a single line for each pallet.</p>
 <p><img alt="Quotation with 250 bricks and the EURO Pallet line with quantity 2" src="../_images/lin_09_oferta_paleti.en.png" /></p>
 </section>

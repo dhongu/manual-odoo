@@ -881,7 +881,10 @@
 <li><p>At <strong>Deferred Revenue Entries</strong>, check <strong>Account</strong>. The correct account is 472 Deferred revenue.</p></li>
 </ul>
 <p><img alt="The Deferred Revenue Entries setting, with account 472 highlighted" src="../_images/cab_09_cont_amanare.png" /></p>
-<p><strong>Warning:</strong> in standard Odoo, the account proposed at installation can be wrong, for example an account from group 16. The Terrabit localization for deferred revenue and prepaid expenses sets the correct account on its own. In both cases, check the account before the first invoice. The setting requires accounting access rights.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>In standard Odoo, the account proposed at installation can be wrong, for example an account from group 16. The Terrabit localization for deferred revenue and prepaid expenses sets the correct account on its own. In both cases, check the account before the first invoice. The setting requires accounting access rights.</p>
+</div>
 <p>The list shows only accounts of the <strong>Current Liabilities</strong> type. If 472 is missing from the list, ask the accountant to set the account type.</p>
 </section>
 <section id="creati-oferta">
@@ -921,7 +924,10 @@
 <section id="facturati">
 <span id="5-facturați"></span><h2>5. Invoice<a class="headerlink" href="#facturati" title="Link to this heading">¶</a></h2>
 <p>Odoo invoices the due subscriptions on its own, through a daily scheduled action.</p>
-<p><strong>Warning:</strong> the scheduled action confirms the invoice and sends it to the customer by email, without asking you. Check the data before the due date.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The scheduled action confirms the invoice and sends it to the customer by email, without asking you. Check the data before the due date.</p>
+</div>
 <p>In Romania, the email does not replace e-Factura (the national electronic invoicing system). Send the invoice to SPV (the ANAF private virtual space) within 5 working days from the issue date, both for companies and for individuals. Check <strong>E-Factura Status</strong> on each invoice.</p>
 <p>You can also invoice manually:</p>
 <ul class="simple">
@@ -935,7 +941,10 @@
 <li><p>Click <strong>Send</strong>. Check that <strong>Send E-Factura to SPV</strong> is selected.</p></li>
 </ul>
 <p><img alt="The invoice sending window, with the Send E-Factura to SPV checkbox" src="../_images/cab_10_trimite_efactura.png" /></p>
-<p><strong>Warning:</strong> confirming posts the invoice in accounting. While the invoice is a draft, the scheduled action skips the subscription.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Confirming posts the invoice in accounting. While the invoice is a draft, the scheduled action skips the subscription.</p>
+</div>
 <p><img alt="The draft invoice with the subscription period" src="../_images/cab_06_factura_ciorna.png" /></p>
 <p>Example for a service of 200 lei plus 21% VAT, with the period in the same month as the invoice. The accounts depend on the configuration, so confirm them with the accountant.</p>
 <div class="table-wrapper colwidths-auto docutils container">
@@ -974,7 +983,10 @@
 <li><p><strong>Renew</strong>: Odoo creates a new quotation, which starts on the next invoice date.</p></li>
 <li><p><strong>Close</strong>: select the date and the <strong>Reason</strong>, then click <strong>Submit</strong> in the window.</p></li>
 </ul>
-<p><strong>Warning:</strong> on closing, Odoo does not refund the amount for unused days on its own. If you agreed on a refund, create a credit note from the original invoice, only for the period not provided. Keep the tax from the original invoice. Send the credit note through e-Factura too, then check <strong>Next Invoice</strong>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>On closing, Odoo does not refund the amount for unused days on its own. If you agreed on a refund, create a credit note from the original invoice, only for the period not provided. Keep the tax from the original invoice. Send the credit note through e-Factura too, then check <strong>Next Invoice</strong>.</p>
+</div>
 <p><img alt="The Upsell, Renew and Close buttons" src="../_images/cab_08_reinnoire_inchidere.png" /></p>
 </section>
 <section id="cazuri-speciale">

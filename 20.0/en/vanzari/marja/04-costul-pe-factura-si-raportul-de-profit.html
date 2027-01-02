@@ -966,8 +966,14 @@
 <li><p>Leave <strong>Price from delivery</strong> selected and click <strong>Apply</strong>.</p></li>
 </ul>
 <p><img alt="The Update Purchase Price wizard with the For all lines and Price from delivery checkboxes" src="../../_images/mrj_05_actualizare_pret_achizitie.png" /></p>
-<p><strong>Warning:</strong> the recalculation changes the profit already reported. The journal entries do not change. For closed periods, ask for the approval of management.</p>
-<p><strong>Warning:</strong> <strong>For all lines</strong> recalculates the whole history, not only the selection.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The recalculation changes the profit already reported. The journal entries do not change. For closed periods, ask for the approval of management.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p><strong>For all lines</strong> recalculates the whole history, not only the selection.</p>
+</div>
 <p>Without <strong>Price from delivery</strong>, Odoo takes the current product cost on the invoices. This cost can differ from that of the goods delivered then. Use the selected option.</p>
 <p>On credit notes, Odoo does not take the current cost. A reversal at the same price takes the cost from the invoice. A price reduction stays with cost 0.</p>
 <p>Once a day, Odoo also recalculates the lines invoiced in the last 7 days. This run never writes a cost of 0.</p>

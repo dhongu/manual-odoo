@@ -883,7 +883,10 @@
 <li><p>Give rights only in the applications you will ask about.</p></li>
 </ul>
 <p><img alt="The assistant's user, with ① the User role and rights only in Sales" src="../_images/mcp_01_utilizator.png" /></p>
-<p><strong>Warning:</strong> an assistant connected with an administrator account can read and change almost anything in Odoo.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>An assistant connected with an administrator account can read and change almost anything in Odoo.</p>
+</div>
 </section>
 <section id="conectati-claude-sau-chatgpt">
 <span id="2-conectați-claude-sau-chatgpt"></span><h2>2. Connect Claude or ChatGPT<a class="headerlink" href="#conectati-claude-sau-chatgpt" title="Link to this heading">¶</a></h2>
@@ -897,7 +900,10 @@
 </ul>
 <p><img alt="The Grant Access page, with ① the access duration and ② the Allow button" src="../_images/mcp_02_acorda_acces.png" /></p>
 <p>The AI application returns to the list of connectors, where Odoo appears as connected. The names in AI applications change often and may differ from the ones above.</p>
-<p><strong>Warning:</strong> access granted this way also allows changes, within the rights of the user. If you did not ask for the connection yourself, click <strong>Deny</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Access granted this way also allows changes, within the rights of the user. If you did not ask for the connection yourself, click <strong>Deny</strong>.</p>
+</div>
 </section>
 <section id="conectati-o-aplicatie-cu-cheie-api">
 <span id="3-conectați-o-aplicație-cu-cheie-api"></span><h2>3. Connect an application with an API key<a class="headerlink" href="#conectati-o-aplicatie-cu-cheie-api" title="Link to this heading">¶</a></h2>
@@ -918,7 +924,10 @@
 <li><p>Copy the key and the connection details to the AI application, then click <strong>Done, I have saved it</strong>. The key cannot be shown again later.</p></li>
 </ul>
 <p><img alt="The key and the connection details: server address, name and header" src="../_images/mcp_05_detalii.png" /></p>
-<p><strong>Warning:</strong> on the Romanian screen, the header appears as “Autorizare”. In the AI application, write the name in English, <code class="docutils literal notranslate"><span class="pre">Authorization</span></code>, otherwise the connection is refused.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>On the Romanian screen, the header appears as “Autorizare”. In the AI application, write the name in English, <code class="docutils literal notranslate"><span class="pre">Authorization</span></code>, otherwise the connection is refused.</p>
+</div>
 <p>For Claude Code, use the command below, with your address and key:</p>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>claude mcp add --transport http odoo https://firma-dvs.odoo.com/mcp --header "Authorization: Bearer CHEIA"
 </pre></div>
@@ -959,7 +968,10 @@
 <li><p>Open the same list in Odoo and compare the figures.</p></li>
 </ul>
 <p>The answers are better if you state the period and ask for totals first, then for details. When a figure looks wrong, ask for a few document numbers and check them in Odoo.</p>
-<p><strong>Warning:</strong> the assistant can misinterpret a question. Do not make a decision based on a figure you have not checked.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The assistant can misinterpret a question. Do not make a decision based on a figure you have not checked.</p>
+</div>
 </section>
 <section id="cereti-o-modificare">
 <span id="5-cereți-o-modificare"></span><h2>5. Ask for a change<a class="headerlink" href="#cereti-o-modificare" title="Link to this heading">¶</a></h2>
@@ -969,7 +981,10 @@
 <li><p>Open the record in Odoo and check the change.</p></li>
 </ul>
 <p>Odoo does not ask for another confirmation: the change is made immediately, in the name of the connected user.</p>
-<p><strong>Warning:</strong> AI applications also offer the option to approve all actions automatically. Do not turn it on for creating and changing records.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>AI applications also offer the option to approve all actions automatically. Do not turn it on for creating and changing records.</p>
+</div>
 </section>
 <section id="opriti-accesul">
 <span id="6-opriți-accesul"></span><h2>6. Stop the access<a class="headerlink" href="#opriti-accesul" title="Link to this heading">¶</a></h2>
@@ -1019,7 +1034,10 @@
 <li><p>If the provider does not offer such an address, select <strong>Allow Dynamic Client Registration (DCR)</strong> ②.</p></li>
 </ul>
 <p><img alt="The MCP OAuth settings, with ① the accepted applications and ② the dynamic registration" src="../_images/mcp_07_setari.png" /></p>
-<p><strong>Warning:</strong> with the second option, any application can ask for access. The user still approves it on the <strong>Grant Access</strong> page.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>With the second option, any application can ask for access. The user still approves it on the <strong>Grant Access</strong> page.</p>
+</div>
 </section>
 </section>
 <section id="articole-conexe">

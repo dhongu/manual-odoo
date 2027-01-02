@@ -932,7 +932,10 @@
 <li><p>În fereastra <strong>Încasează plata</strong>, verificați suma de încasat și apăsați <strong>Confirmă plata</strong> (①).</p></li>
 </ul>
 <p><img alt="Fereastra Încasează plata, cu suma de 1.119,25 lei de încasat" src="../_images/rbs_09_incaseaza.png" /></p>
-<p><strong>Atenție:</strong> această fereastră este doar un memento. Butonul <strong>Confirmă plata</strong> nu înregistrează niciun ban. Comanda rămâne neîncasată până validați situația curierului.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Această fereastră este doar un memento. Butonul <strong>Confirmă plata</strong> nu înregistrează niciun ban. Comanda rămâne neîncasată până validați situația curierului.</p>
+</div>
 </section>
 <section id="emiteti-factura">
 <span id="3-emiteți-factura"></span><h2>3. Emiteți factura<a class="headerlink" href="#emiteti-factura" title="Link to this heading">¶</a></h2>
@@ -943,7 +946,10 @@
 <p>Completați AWB-ul pe livrare înainte de a confirma factura. Altfel, referința rămâne numărul comenzii sau al facturii.</p>
 <p><img alt="Factura comenzii, cu numărul AWB la Referință plată" src="../_images/rbs_10_factura.png" /></p>
 <p>Emiteți factură pentru fiecare comandă și trimiteți-o în RO e-Factura, și pentru persoane fizice. În acest flux, Odoo nu emite bon fiscal.</p>
-<p><strong>Atenție:</strong> dacă livrați cu mașina firmei sau clientul plătește la sediu, în numerar sau cu cardul, emiteți bon fiscal. Pentru livrarea prin curier, confirmați cu contabilul că vi se aplică excepția pentru vânzarea prin corespondență.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Dacă livrați cu mașina firmei sau clientul plătește la sediu, în numerar sau cu cardul, emiteți bon fiscal. Pentru livrarea prin curier, confirmați cu contabilul că vi se aplică excepția pentru vânzarea prin corespondență.</p>
+</div>
 </section>
 <section id="inregistrati-situatia-curierului">
 <span id="4-înregistrați-situația-curierului"></span><h2>4. Înregistrați situația curierului<a class="headerlink" href="#inregistrati-situatia-curierului" title="Link to this heading">¶</a></h2>
@@ -959,7 +965,10 @@
 <p>Starea <strong>Efectuat</strong> înseamnă că valoarea rândului este egală cu suma comenzii, factura este achitată și plata este creată. Data plății este data înregistrată la validare, deci validați situația în luna în care ați primit-o.</p>
 <p>Starea <strong>Eroare</strong> înseamnă că suma diferă, fie și cu un ban, sau că referința nu a fost găsită. Nu se înregistrează nimic. Lămuriți diferența cu curierul.</p>
 <p>Rândurile din această listă sunt temporare. Validați-le în aceeași sesiune și păstrați fișierul curierului ca document justificativ.</p>
-<p><strong>Atenție:</strong> dacă introduceți doar numărul unei comenzi care nu are o tranzacție de ramburs, Odoo creează una cu valoarea din rând, fără să o compare cu totalul comenzii. Verificați mai întâi că acea comandă este ramburs și că nu a fost deja încasată altfel.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Dacă introduceți doar numărul unei comenzi care nu are o tranzacție de ramburs, Odoo creează una cu valoarea din rând, fără să o compare cu totalul comenzii. Verificați mai întâi că acea comandă este ramburs și că nu a fost deja încasată altfel.</p>
+</div>
 <p>Nu marcați manual plata ramburs ca efectuată. Odoo refuză acest lucru, ca suma să nu fie înregistrată de două ori.</p>
 </section>
 <section id="verificati-nota-platii">

@@ -925,7 +925,10 @@
 </ul>
 <p><img alt="The form of the income certificate, with the employee, the type, the months, the date, the recipient and the signatories framed" src="../_images/adv_formular.png" /></p>
 <p>The <strong>Text</strong> tab is filled in by itself from the employee form.</p>
-<p><strong>Warning:</strong> if you change a field on the form, Odoo rewrites the text and you lose your changes. Fill in the fields first and edit the text at the end.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If you change a field on the form, Odoo rewrites the text and you lose your changes. Fill in the fields first and edit the text at the end.</p>
+</div>
 </section>
 <section id="verificati-datele">
 <span id="verificați-datele"></span><h2>Check the data<a class="headerlink" href="#verificati-datele" title="Link to this heading">¶</a></h2>
@@ -934,7 +937,10 @@
 <li><p>Read the yellow warning, if it appears. It shows that months are missing.</p></li>
 </ul>
 <p><img alt="The Data tab of the income certificate, with the table and the Issue button framed" src="../_images/adv_date.png" /></p>
-<p><strong>Warning:</strong> the table of a draft does not update when you validate a payslip. Change <strong>Months</strong> or <strong>Issue Date</strong>, then return to the value you want.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The table of a draft does not update when you validate a payslip. Change <strong>Months</strong> or <strong>Issue Date</strong>, then return to the value you want.</p>
+</div>
 <p>In the income certificate, the net income is the gross income minus CAS, CASS and income tax. Meal tickets, garnishments and medical allowances have separate columns, when they exist.</p>
 </section>
 <section id="emiteti-si-tipariti">
@@ -952,11 +958,17 @@
 <li><p>Click <strong>Cancel</strong> on the wrong certificate.</p></li>
 <li><p>Click <strong>New</strong> and create another certificate.</p></li>
 </ul>
-<p><strong>Warning:</strong> do not reuse the cancelled certificate with <strong>Set to Draft</strong>. It keeps the old text and table, and the official forms also keep the old number.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Do not reuse the cancelled certificate with <strong>Set to Draft</strong>. It keeps the old text and table, and the official forms also keep the old number.</p>
+</div>
 </section>
 <section id="baza-pentru-concediul-medical">
 <h2>The base for sick leave<a class="headerlink" href="#baza-pentru-concediul-medical" title="Link to this heading">¶</a></h2>
-<p><strong>Warning:</strong> this is not the certificate requested by the doctor. The doctor requires the template from Annex no. 7 to the Norms of OUG 158/2005. Odoo does not generate it through this type.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>This is not the certificate requested by the doctor. The doctor requires the template from Annex no. 7 to the Norms of OUG 158/2005. Odoo does not generate it through this type.</p>
+</div>
 <p>The certificate contains the 12 months before the month of issue. The realized income is the base of the labor insurance contribution, without the non-taxable amount. The sick leave allowances paid from FNUASS are added to it.</p>
 <p>The new employer calculates the base from the last 6 months of the contribution period, at the date of the leave.</p>
 <p>This certificate always has 12 months. A month without a payslip in Odoo appears with empty cells and a note. This situation is common for the months before payroll started in Odoo.</p>

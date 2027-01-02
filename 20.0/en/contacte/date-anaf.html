@@ -887,7 +887,10 @@
 <p>Odoo fills in and saves the contact. It fills in the name, the address ① (in Bucharest, the city is the sector), the tax ID ② (with <strong>RO</strong> only for VAT payers), <strong>NRC</strong> ③, <strong>VAT Payer</strong> ④ and, if ANAF has it, the phone number. The chatter shows the note “Company data taken from ANAF”.</p>
 <p><img alt="The contact filled in from ANAF, with the ANAF Monitoring tab" src="../_images/anf_completat.png" /></p>
 <p>Odoo does not fill in the inactive or struck-off status at this time. It is filled in at the first synchronization on the <strong>ANAF Monitoring</strong> tab ⑤.</p>
-<p><strong>Warning:</strong> if you leave the CUI in the name field and leave the form, Odoo saves and fills in the contact in the same way. Check the <strong>Potential duplicates</strong> banner, so that you do not have the company twice.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>If you leave the CUI in the name field and leave the form, Odoo saves and fills in the contact in the same way. Check the <strong>Potential duplicates</strong> banner, so that you do not have the company twice.</p>
+</div>
 </section>
 <section id="sincronizati-si-cititi-situatia-fiscala">
 <span id="2-sincronizați-și-citiți-situația-fiscală"></span><h2>2. Synchronize and read the tax status<a class="headerlink" href="#sincronizati-si-cititi-situatia-fiscala" title="Link to this heading">¶</a></h2>
@@ -922,7 +925,10 @@
 <span id="5-păstrați-o-adresă-ținută-de-mână"></span><h2>5. Keep a manually maintained address<a class="headerlink" href="#pastrati-o-adresa-tinuta-de-mana" title="Link to this heading">¶</a></h2>
 <p>If you correct the address after a synchronization, the next synchronizations keep your correction as long as ANAF sends the same address. If the company moves, the new address overwrites your correction and the confirmation banner appears again.</p>
 <p>To exclude the address completely from the synchronization, select <strong>Keep Address Out of ANAF Sync</strong> on the <strong>ANAF Monitoring</strong> tab.</p>
-<p><strong>Warning:</strong> the <strong>Update from ANAF</strong> button next to <strong>VAT</strong> overwrites the address even if this checkbox is selected. For contacts with a manually maintained address, use only <strong>Sync with ANAF</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The <strong>Update from ANAF</strong> button next to <strong>VAT</strong> overwrites the address even if this checkbox is selected. For contacts with a manually maintained address, use only <strong>Sync with ANAF</strong>.</p>
+</div>
 </section>
 <section id="actualizati-mai-multe-contacte">
 <span id="6-actualizați-mai-multe-contacte"></span><h2>6. Update several contacts<a class="headerlink" href="#actualizati-mai-multe-contacte" title="Link to this heading">¶</a></h2>

@@ -873,7 +873,10 @@
 <li><p>Set the codes together with the accountant who works in SAGA.</p></li>
 <li><p>If you already have a SAGA database, first import the partners and the items, from step 6. In this way, you keep the original codes.</p></li>
 </ul>
-<p><strong>Warning:</strong> if a partner has different codes in Odoo and in SAGA, the export can create duplicates in SAGA.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>If a partner has different codes in Odoo and in SAGA, the export can create duplicates in SAGA.</p>
+</div>
 </section>
 <section id="alegeti-cum-se-formeaza-codurile">
 <span id="1-alegeți-cum-se-formează-codurile"></span><h2>1. Select how the codes are created<a class="headerlink" href="#alegeti-cum-se-formeaza-codurile" title="Link to this heading">¶</a></h2>
@@ -931,7 +934,10 @@
 <li><p>On the <strong>Advanced Options</strong> tab, in <strong>Code SAGA Deducere</strong> ①, enter <strong>N50</strong> for 50% deductible VAT or <strong>I</strong> for non-deductible VAT.</p></li>
 </ul>
 <p><img alt="The 21% tax with 50% deduction, with the code N50" src="../_images/sagi_04_taxa.png" /></p>
-<p><strong>Warning:</strong> the code is only a label for SAGA and does not change the calculation in Odoo. The accountant checks that the tax in Odoo also splits the amount in the same way.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>The code is only a label for SAGA and does not change the calculation in Odoo. The accountant checks that the tax in Odoo also splits the amount in the same way.</p>
+</div>
 </section>
 <section id="completati-codul-pe-pozitiile-fiscale">
 <span id="5-completați-codul-pe-pozițiile-fiscale"></span><h2>5. Fill in the code on the fiscal positions<a class="headerlink" href="#completati-codul-pe-pozitiile-fiscale" title="Link to this heading">¶</a></h2>
@@ -995,7 +1001,10 @@
 </tbody>
 </table>
 </div>
-<p><strong>Warning:</strong> Odoo recognizes an existing partner by the SAGA code or by the tax identification number. Without either of them, Odoo creates a new partner, even if the name is identical.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo recognizes an existing partner by the SAGA code or by the tax identification number. Without either of them, Odoo creates a new partner, even if the name is identical.</p>
+</div>
 <p>Import the partners first, then the invoices and the journal entries. For these, also check the journals in the window.</p>
 </section>
 <section id="verificati-rezultatul">

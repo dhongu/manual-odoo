@@ -883,7 +883,10 @@
 </ul>
 <p><img alt="The Sales app settings, with the Pricelists option selected" src="../_images/vz006_00_activare_liste_de_preturi.en.png" /></p>
 <p>The <strong>Pricelists</strong> menu appears. Odoo creates the <strong>Default</strong> pricelist, in the company currency.</p>
-<p><strong>Warning:</strong> if you clear the option, Odoo archives all active pricelists.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If you clear the option, Odoo archives all active pricelists.</p>
+</div>
 </section>
 <section id="deschideti-listele-de-preturi">
 <span id="2-deschideți-listele-de-prețuri"></span><h2>2. Open the pricelists<a class="headerlink" href="#deschideti-listele-de-preturi" title="Link to this heading">¶</a></h2>
@@ -945,7 +948,10 @@
 <li><p><strong>Round off to</strong>: Odoo rounds the price to a multiple of this value.</p></li>
 <li><p><strong>Add</strong>: a fixed amount, added after rounding. A negative value is subtracted.</p></li>
 </ul>
-<p><strong>Tip:</strong> for prices that end in 9.99, fill in <strong>Round off to</strong> with 10 and <strong>Add</strong> with -0.01.</p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>For prices that end in 9.99, fill in <strong>Round off to</strong> with 10 and <strong>Add</strong> with -0.01.</p>
+</div>
 <p>At the bottom of the window, Odoo shows a calculation example for a price of 100 lei.</p>
 </section>
 <section id="limitati-regula-la-o-cantitate-si-o-perioada">
@@ -956,7 +962,10 @@
 <li><p>In the calendar, click <strong>Range</strong> to change from a single date to a range. Select the start date and the end date.</p></li>
 <li><p>Click <strong>Apply</strong>.</p></li>
 </ul>
-<p><strong>Warning:</strong> the dates also have a time. To include the last day, set the end time to 23:59.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The dates also have a time. To include the last day, set the end time to 23:59.</p>
+</div>
 <p><img alt="The complete rule: 10% discount for the office armchair, from 10 units, with a validity period" src="../_images/vz006_10_introducere_cantitate_minima.en.png" /></p>
 </section>
 <section id="salvati-regula-si-lista">
@@ -988,7 +997,10 @@
 <p><img alt="The quotation with Wholesale List and the unit price of 900 lei" src="../_images/vz006_13_pret_aplicat_pe_oferta.en.png" /></p>
 <p>If the <strong>Discounts</strong> option is active in the settings, Odoo shows separately the discount of a simple rule of the <strong>Discount</strong> type. In the example, <strong>Unit Price</strong> stays 1,000 lei, and <strong>Disc.%</strong> becomes 10. A rule with <strong>Round off to</strong> or <strong>Add</strong> shows the reduced price directly.</p>
 <p>You can select another pricelist directly on the quotation. Odoo then recalculates the line prices and the discounts.</p>
-<p><strong>Warning:</strong> when you change the pricelist, you can lose the prices and discounts entered manually. After the order is confirmed, you can no longer change the pricelist.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>When you change the pricelist, you can lose the prices and discounts entered manually. After the order is confirmed, you can no longer change the pricelist.</p>
+</div>
 </section>
 <section id="adaugati-sau-modificati-mai-multe-reguli-deodata">
 <span id="10-adăugați-sau-modificați-mai-multe-reguli-deodată"></span><h2>10. Add or change several rules at once<a class="headerlink" href="#adaugati-sau-modificati-mai-multe-reguli-deodata" title="Link to this heading">¶</a></h2>
@@ -1028,7 +1040,10 @@
 </ul>
 <p><img alt="The Apply Formula window" src="../_images/lp_13_fereastra_aplica_formula.en.png" /></p>
 <p>The <strong>Apply Formula</strong> button appears only if the pricelist has rules. The fields that are not selected stay unchanged on each rule.</p>
-<p><strong>Warning:</strong> a new computation replaces the old one. For example, the old fixed price is lost.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>A new computation replaces the old one. For example, the old fixed price is lost.</p>
+</div>
 </section>
 </section>
 <section id="cautati-regulile-intr-o-lista-separata">
@@ -1055,7 +1070,10 @@
 <p><strong>Sales Price</strong> is then read in this currency, and <strong>Cost</strong> stays in the company currency.</p>
 <p>On a quotation in lei, Odoo converts the price at the rate on the quotation date. The invoice rate can be different. A rule with <strong>Fixed Price</strong> stays in the pricelist currency, without conversion.</p>
 <p><img alt="The quotation in lei: the price of 300 euros appears converted to 1,500 lei" src="../_images/lp_17_oferta_pret_convertit.en.png" /></p>
-<p><strong>Warning:</strong> changing the currency does not convert the existing prices. For example, 600 lei become 600 euros. Update the product prices after the change.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Changing the currency does not convert the existing prices. For example, 600 lei become 600 euros. Update the product prices after the change.</p>
+</div>
 <p>At installation, each company gets its own currency. On a database with an older version of the module, check whether the euro remained.</p>
 </section>
 <section id="cazuri-speciale">

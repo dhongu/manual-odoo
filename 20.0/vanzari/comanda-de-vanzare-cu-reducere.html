@@ -943,7 +943,10 @@
 <p>Valoarea fără taxe devine 1.710 lei, iar totalul devine 2.069,10 lei.</p>
 <p>Dacă liniile au taxe diferite, Odoo adaugă câte o linie de reducere pentru fiecare taxă.</p>
 <p><img alt="Comanda cu linia de produs și linia separată de reducere" src="../_images/vz005_04_rezultat_reducere_globala.png" /></p>
-<p><strong>Atenție:</strong> linia de reducere nu se recalculează. Dacă modificați comanda, ștergeți linia de reducere și aplicați reducerea din nou.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Linia de reducere nu se recalculează. Dacă modificați comanda, ștergeți linia de reducere și aplicați reducerea din nou.</p>
+</div>
 </section>
 <section id="confirmati-comanda">
 <span id="5-confirmați-comanda"></span><h2>5. Confirmați comanda<a class="headerlink" href="#confirmati-comanda" title="Link to this heading">¶</a></h2>
@@ -952,7 +955,10 @@
 <li><p>Apăsați <strong>Confirmă</strong>.</p></li>
 </ul>
 <p>Oferta trece în starea <strong>Comandă de vânzare</strong>, iar Odoo creează livrarea.</p>
-<p><strong>Atenție:</strong> cu o linie de reducere, butonul <strong>Crează factura</strong> poate apărea înainte de livrare. Nu îl folosiți înainte de livrare: Odoo creează o factură de storno doar pentru reducere, fără o vânzare facturată. Dacă ați creat-o, ștergeți ciorna.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Cu o linie de reducere, butonul <strong>Crează factura</strong> poate apărea înainte de livrare. Nu îl folosiți înainte de livrare: Odoo creează o factură de storno doar pentru reducere, fără o vânzare facturată. Dacă ați creat-o, ștergeți ciorna.</p>
+</div>
 <p><img alt="Comanda de vânzare confirmată, cu butonul Livrare și linia de reducere" src="../_images/vz005_05_confirmare_comanda_de_vanzare.png" /></p>
 <p>Validați întâi livrarea. Apoi creați factura: ea conține produsele și linia de reducere.</p>
 <p>Livrarea și factura sunt descrise în articolul <a class="reference internal" href="comanda-de-vanzare-livrare-integrala.html"><span class="std std-doc">Comandă de vânzare - livrare integrală</span></a>.</p>

@@ -867,7 +867,10 @@
 <p>Many customers ask, together with the goods, for a declaration that the products comply with the standards and specifications of the manufacturer. Odoo prints this declaration from the lot, from the delivery or from the invoice, with a number and a date.</p>
 <p>This article is for the quality manager, the warehouse keeper and the invoicing operator.</p>
 <p>At the first printing, Odoo creates the declaration and gives it a number in the form DC/00001. At later printings, Odoo uses the same declaration again.</p>
-<p><strong>Warning:</strong> the text of the declaration is fixed. This declaration does not replace the EU declaration of conformity for products with CE marking. If a customer asks for another form, you need a separate report.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The text of the declaration is fixed. This declaration does not replace the EU declaration of conformity for products with CE marking. If a customer asks for another form, you need a separate report.</p>
+</div>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <p>You do the configuration only once. You need:</p>
@@ -910,7 +913,10 @@
 <li><p>In the <strong>Information</strong> section, fill in <strong>Production Date</strong>. Save.</p></li>
 </ul>
 <p>The production date becomes the date of the lot declaration. For lots with an expiration date, it is also the date of the quality control plan. <strong>Production Date</strong> does not change the expiration date.</p>
-<p><strong>Warning:</strong> fill in the date before the first printing. The declaration keeps the date it has when it is created. If you delete the date, Odoo puts back the creation date of the lot.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Fill in the date before the first printing. The declaration keeps the date it has when it is created. If you delete the date, Odoo puts back the creation date of the lot.</p>
+</div>
 <p><img alt="The form of a lot, with the Production Date field in the Information section" src="../_images/dcf_02_lot_data_producere.en.png" /></p>
 </section>
 <section id="tipariti-declaratia-din-lot">
@@ -955,7 +961,10 @@
 <li><p>Select <strong>Declaration of Conformity 2</strong>.</p></li>
 </ul>
 <p>Use the form only for products for which the company can support this commitment. The quality manager approves its use.</p>
-<p><strong>Warning:</strong> do not use the form for products with a use-by date. Keep a copy of the signed document.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Do not use the form for products with a use-by date. Keep a copy of the signed document.</p>
+</div>
 <p>The document shows the company, the work point of the warehouse, the customer’s order and a table with the products. The <strong>Storage Conditions</strong> column takes the text from <strong>Standards</strong> on the product.</p>
 <p>The <strong>Expiration Date</strong> column shows the date from the <strong>Expiration</strong> field of the lot.</p>
 <p>The customer’s reference appears next to the order, so fill in <strong>Customer Reference</strong> on the order. Form 2 has no number or form code and does not appear in the list of declarations.</p>
@@ -983,7 +992,10 @@
 <p><img alt="The list of declarations of conformity, with number, date, product and lot" src="../_images/dcf_08_lista_declaratii.en.png" /></p>
 <p>Declarations created earlier from receipts or from vendor bills stay in the list. Check them and decide what to do with them.</p>
 <p>In the form of a declaration, you can correct <strong>Product</strong>, <strong>Lot</strong> and <strong>Date of Declaration</strong>. The quality references are only displayed. You change them on the product.</p>
-<p><strong>Warning:</strong> a reprinted declaration shows the current references of the product and the current code of the company, not those from the first printing.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A reprinted declaration shows the current references of the product and the current code of the company, not those from the first printing.</p>
+</div>
 <p>To reprint, click the <strong>⋮</strong> menu and select <strong>Print → Declaration of Conformity</strong>.</p>
 <p><img alt="The form of declaration DC/00001, with the product, the lot, the date and the quality references" src="../_images/dcf_09_declaratie_formular.en.png" /></p>
 <p>For a declaration that you make without printing, click <strong>New</strong> in the list. Enter the number manually, because Odoo numbers only the declarations created at printing.</p>

@@ -940,16 +940,25 @@
 <li><p>Dacă aveți pierderi reportate, apăsați <strong>Sugerează deducere pierdere</strong>.</p></li>
 </ul>
 <p><img alt="Rezultatul contabil, ajustările fiscale și butonul de deducere a pierderii" src="../_images/imp_04_rezultat_ajustari.png" /></p>
-<p><strong>Atenție:</strong> fără acest buton, pierderea dedusă rămâne 0 și impozitul iese mai mare.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Fără acest buton, pierderea dedusă rămâne 0 și impozitul iese mai mare.</p>
+</div>
 <p><img alt="Pierderea reportată, pierderea dedusă și baza impozabilă" src="../_images/imp_05_pierdere_baza.png" /></p>
 <p><img alt="Impozitul calculat și suma de plată" src="../_images/imp_06_impozit_de_plata.png" /></p>
-<p><strong>Atenție:</strong> la calculul pentru T2, T3 și anual, completați <strong>Impozit datorat pentru trimestrele anterioare (cumulat)</strong> cu impozitul declarat prin D100 pentru același an. Odoo nu îl preia singur. Altfel, nota înregistrează impozitul a doua oară.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>La calculul pentru T2, T3 și anual, completați <strong>Impozit datorat pentru trimestrele anterioare (cumulat)</strong> cu impozitul declarat prin D100 pentru același an. Odoo nu îl preia singur. Altfel, nota înregistrează impozitul a doua oară.</p>
+</div>
 <p>În exemplu, baza este 69.087 lei, iar impozitul de plată este 11.054 lei.</p>
 <p>Câmpul <strong>Cotă impozit (%)</strong> poate afișa 1600. Calculul folosește 16%.</p>
 </section>
 <section id="postati-calculul">
 <span id="5-postați-calculul"></span><h2>5. Postați calculul<a class="headerlink" href="#postati-calculul" title="Link to this heading">¶</a></h2>
-<p><strong>Atenție:</strong> butonul creează nota contabilă și blochează calculul.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Butonul creează nota contabilă și blochează calculul.</p>
+</div>
 <ul class="simple">
 <li><p>Apăsați <strong>Postează nota Dr 691 = Cr 441</strong>.</p></li>
 </ul>
@@ -982,8 +991,14 @@
 <li><p>Închideți 697 pe 121.</p></li>
 <li><p>Completați manual declarația: D100 pentru trimestrele I–III, D101 la sfârșitul anului.</p></li>
 </ul>
-<p><strong>Atenție:</strong> nu apăsați <strong>Postează nota Dr 691 = Cr 441</strong>. Odoo ar înregistra și impozitul pe profit.</p>
-<p><strong>Atenție:</strong> Odoo nu trece impozitul minim în D100 și nu generează D101 dintr-un calcul în ciornă. Dacă generați D100 pentru alte obligații, adăugați impozitul minim înainte de depunere.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Nu apăsați <strong>Postează nota Dr 691 = Cr 441</strong>. Odoo ar înregistra și impozitul pe profit.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo nu trece impozitul minim în D100 și nu generează D101 dintr-un calcul în ciornă. Dacă generați D100 pentru alte obligații, adăugați impozitul minim înainte de depunere.</p>
+</div>
 <p>Rândurile finale ale registrului pornesc de la impozitul de 16%, nu de la impozitul minim. Nu folosiți suma de plată sau de recuperat din registru. Notați separat impozitul minim datorat.</p>
 <p>Dacă ați dedus o pierdere, scădeți-o din evidența proprie. Odoo o scade din listă numai la postare, deci anul următor propune din nou aceeași sumă. Corectați suma manual.</p>
 <p>La perioada următoare, treceți în <strong>Impozit datorat pentru trimestrele anterioare (cumulat)</strong> tot impozitul datorat, inclusiv impozitul minim.</p>

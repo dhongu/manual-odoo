@@ -888,7 +888,10 @@
 <li><p>Dați drepturi numai în aplicațiile despre care veți pune întrebări.</p></li>
 </ul>
 <p><img alt="Utilizatorul asistentului, cu ① rolul User și drepturi numai la Vânzări" src="../_images/mcp_01_utilizator.png" /></p>
-<p><strong>Atenție:</strong> un asistent conectat cu un cont de administrator poate citi și modifica aproape orice din Odoo.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Un asistent conectat cu un cont de administrator poate citi și modifica aproape orice din Odoo.</p>
+</div>
 </section>
 <section id="conectati-claude-sau-chatgpt">
 <span id="2-conectați-claude-sau-chatgpt"></span><h2>2. Conectați Claude sau ChatGPT<a class="headerlink" href="#conectati-claude-sau-chatgpt" title="Link to this heading">¶</a></h2>
@@ -902,7 +905,10 @@
 </ul>
 <p><img alt="Pagina Acordă acces, cu ① durata accesului și ② butonul Permite" src="../_images/mcp_02_acorda_acces.png" /></p>
 <p>Aplicația AI revine la lista de conectori, iar Odoo apare conectat. Denumirile din aplicațiile AI se schimbă des și pot fi diferite de cele de mai sus.</p>
-<p><strong>Atenție:</strong> accesul acordat astfel permite și modificări, în limita drepturilor utilizatorului. Dacă nu ați cerut dumneavoastră conectarea, apăsați <strong>Respinge</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Accesul acordat astfel permite și modificări, în limita drepturilor utilizatorului. Dacă nu ați cerut dumneavoastră conectarea, apăsați <strong>Respinge</strong>.</p>
+</div>
 </section>
 <section id="conectati-o-aplicatie-cu-cheie-api">
 <span id="3-conectați-o-aplicație-cu-cheie-api"></span><h2>3. Conectați o aplicație cu cheie API<a class="headerlink" href="#conectati-o-aplicatie-cu-cheie-api" title="Link to this heading">¶</a></h2>
@@ -923,7 +929,10 @@
 <li><p>Copiați cheia și datele de conectare în aplicația AI, apoi apăsați <strong>Done, I have saved it</strong>. Cheia nu mai poate fi afișată ulterior.</p></li>
 </ul>
 <p><img alt="Cheia și datele de conectare: adresa serverului, numele și antetul" src="../_images/mcp_05_detalii.png" /></p>
-<p><strong>Atenție:</strong> în ecranul în limba română, antetul apare ca „Autorizare”. În aplicația AI, scrieți numele în engleză, <code class="docutils literal notranslate"><span class="pre">Authorization</span></code>, altfel conectarea este refuzată.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>În ecranul în limba română, antetul apare ca „Autorizare”. În aplicația AI, scrieți numele în engleză, <code class="docutils literal notranslate"><span class="pre">Authorization</span></code>, altfel conectarea este refuzată.</p>
+</div>
 <p>Pentru Claude Code, folosiți comanda de mai jos, cu adresa și cheia dumneavoastră:</p>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>claude mcp add --transport http odoo https://firma-dvs.odoo.com/mcp --header "Authorization: Bearer CHEIA"
 </pre></div>
@@ -964,7 +973,10 @@
 <li><p>Deschideți aceeași listă în Odoo și comparați cifrele.</p></li>
 </ul>
 <p>Răspunsurile sunt mai bune dacă precizați perioada și cereți întâi totalurile, apoi detaliile. Când o cifră pare greșită, cereți câteva numere de documente și verificați-le în Odoo.</p>
-<p><strong>Atenție:</strong> asistentul poate interpreta greșit o întrebare. Nu luați o decizie pe baza unei cifre pe care nu ați verificat-o.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Asistentul poate interpreta greșit o întrebare. Nu luați o decizie pe baza unei cifre pe care nu ați verificat-o.</p>
+</div>
 </section>
 <section id="cereti-o-modificare">
 <span id="5-cereți-o-modificare"></span><h2>5. Cereți o modificare<a class="headerlink" href="#cereti-o-modificare" title="Link to this heading">¶</a></h2>
@@ -974,7 +986,10 @@
 <li><p>Deschideți înregistrarea în Odoo și verificați modificarea.</p></li>
 </ul>
 <p>Odoo nu mai cere o confirmare: modificarea se face imediat, în numele utilizatorului conectat.</p>
-<p><strong>Atenție:</strong> aplicațiile AI oferă și opțiunea de a aproba automat toate acțiunile. Nu o activați pentru creare și modificare.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Aplicațiile AI oferă și opțiunea de a aproba automat toate acțiunile. Nu o activați pentru creare și modificare.</p>
+</div>
 </section>
 <section id="opriti-accesul">
 <span id="6-opriți-accesul"></span><h2>6. Opriți accesul<a class="headerlink" href="#opriti-accesul" title="Link to this heading">¶</a></h2>
@@ -1024,7 +1039,10 @@
 <li><p>Dacă furnizorul nu oferă o astfel de adresă, bifați <strong>Permite înregistrarea dinamică a clienților (DCR)</strong> ②.</p></li>
 </ul>
 <p><img alt="Setările OAuth MCP, cu ① aplicațiile acceptate și ② înregistrarea dinamică" src="../_images/mcp_07_setari.png" /></p>
-<p><strong>Atenție:</strong> cu a doua opțiune, orice aplicație poate cere accesul. Utilizatorul îl aprobă în continuare în pagina <strong>Acordă acces</strong>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Cu a doua opțiune, orice aplicație poate cere accesul. Utilizatorul îl aprobă în continuare în pagina <strong>Acordă acces</strong>.</p>
+</div>
 </section>
 </section>
 <section id="articole-conexe">

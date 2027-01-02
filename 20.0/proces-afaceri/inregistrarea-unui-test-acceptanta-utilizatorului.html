@@ -871,7 +871,10 @@
 <span id="înregistrarea-unui-test-acceptanța-utilizatorului-uat"></span><h1>Înregistrarea unui Test Acceptanța Utilizatorului (UAT)<a class="headerlink" href="#inregistrarea-unui-test-acceptanta-utilizatorului-uat" title="Link to this heading">¶</a></h1>
 <p>Testul de acceptanță arată că un proces funcționează așa cum aveți nevoie. Parcurgeți pașii procesului și notați rezultatul fiecăruia în aplicația <strong>Proces afaceri</strong>.</p>
 <p>Aplicația apare numai dacă funcția de procese de implementare este instalată.</p>
-<p><strong>Atenție:</strong> porniți testul și notați rezultatele în baza de lucru. Executați operațiunile descrise de pași numai în <strong>baza de test</strong>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Porniți testul și notați rezultatele în baza de lucru. Executați operațiunile descrise de pași numai în <strong>baza de test</strong>.</p>
+</div>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -904,7 +907,10 @@
 <li><p>Reveniți la proces și apăsați butonul <strong>Pornire test</strong> (2) din dreapta sus.</p></li>
 </ul>
 <p><img alt="Formularul procesului, cu butoanele Documente și Pornire test" src="../_images/uat_02_proces.png" /></p>
-<p><strong>Atenție:</strong> apăsați butonul o singură dată. Fiecare apăsare creează un test nou, cu pașii procesului. De exemplu, a doua apăsare creează <strong>Test VZ01 #2</strong>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Apăsați butonul o singură dată. Fiecare apăsare creează un test nou, cu pașii procesului. De exemplu, a doua apăsare creează <strong>Test VZ01 #2</strong>.</p>
+</div>
 <p>Un proces aflat în <strong>Proiectare</strong> are și un buton <strong>Pornire test</strong> în stânga. Acela trece procesul în starea <strong>Test</strong> și nu creează un test.</p>
 </section>
 <section id="incepeti-testarea">
@@ -940,7 +946,10 @@
 <li><p>Descrieți problema în câmpul <strong>Descriere</strong> (1).</p></li>
 <li><p>Apăsați <strong>Trimite</strong> (2).</p></li>
 </ul>
-<p><strong>Atenție:</strong> la salvarea unei probleme noi, Odoo trimite managerului de proiect un e-mail, dacă e-mailul este configurat.</p>
+<div class="admonition note">
+<p class="admonition-title">Notă</p>
+<p>La salvarea unei probleme noi, Odoo trimite managerului de proiect un e-mail, dacă e-mailul este configurat.</p>
+</div>
 <p><img alt="Problema nouă, cu descrierea completată și butonul Trimite" src="../_images/uat_06_problema.png" /></p>
 <p>Problema trece în starea <strong>Deschis</strong>, iar pasul rămâne <strong>Eșuat</strong>. Echipa internă o rezolvă. Când problema este închisă și pasul nu mai are alte probleme deschise, Odoo îl trece pe <strong>Trecut</strong>.</p>
 </section>
@@ -951,8 +960,14 @@
 <li><p>Apăsați <strong>Efectuat</strong> (1).</p></li>
 </ul>
 <p><img alt="Testul cu toți pașii trecuți, progres 100 % și butonul Efectuat" src="../_images/uat_07_efectuat.png" /></p>
-<p><strong>Atenție:</strong> la 100 % testul nu se închide singur. Trebuie apăsat <strong>Efectuat</strong>.</p>
-<p><strong>Atenție:</strong> <strong>Efectuat</strong> închide testul și când există pași eșuați. Pașii neevaluați devin <strong>Trecut</strong>, iar procesul poate trece în <strong>Gata</strong>. Închideți testul numai după rezolvarea problemelor.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>La 100 % testul nu se închide singur. Trebuie apăsat <strong>Efectuat</strong>.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p><strong>Efectuat</strong> închide testul și când există pași eșuați. Pașii neevaluați devin <strong>Trecut</strong>, iar procesul poate trece în <strong>Gata</strong>. Închideți testul numai după rezolvarea problemelor.</p>
+</div>
 </section>
 <section id="cazuri-speciale">
 <h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>

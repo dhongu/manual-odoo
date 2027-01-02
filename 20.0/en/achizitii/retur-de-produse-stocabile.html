@@ -909,7 +909,10 @@
 </ul>
 <p>The return moves to the <strong>Done</strong> state. Odoo removes the goods from stock and from the <strong>Received</strong> column of the order.</p>
 <p>Usually, goods received on a delivery notice leave at the receipt price. In some cases, Odoo uses the current cost: with standard cost, with valuation by lot or if the goods of the receipt were already consumed.</p>
-<p><strong>Warning:</strong> for a receipt without a <strong>408</strong> entry, the return does not generate a journal entry. Until the credit note, the stock account also includes the returned goods. If the note does not arrive by the end of the month, tell the accountant.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>For a receipt without a <strong>408</strong> entry, the return does not generate a journal entry. Until the credit note, the stock account also includes the returned goods. If the note does not arrive by the end of the month, tell the accountant.</p>
+</div>
 <p><img alt="Validated return, with the Exchange button" src="../_images/ac002_04_retur_validat.png" /></p>
 </section>
 <section id="creati-nota-de-credit">

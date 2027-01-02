@@ -909,7 +909,10 @@
 </table>
 </div>
 <p><img alt="The finished products category, with the valuation, the costing method and accounts 345, 711 and 7015" src="../_images/cpr_11_categorie.png" /></p>
-<p><strong>Warning:</strong> a new category starts with 301 for stock and 607 for expenses. If you leave them like this, the consumption goes to 607 and the finished product goes to 301. For details, see <a class="reference internal" href="../inventar/categorii-de-produse.html"><span class="std std-doc">Product categories</span></a>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A new category starts with 301 for stock and 607 for expenses. If you leave them like this, the consumption goes to 607 and the finished product goes to 301. For details, see <a class="reference internal" href="../inventar/categorii-de-produse.html"><span class="std std-doc">Product categories</span></a>.</p>
+</div>
 </section>
 <section id="verificati-contul-711-si-locatia-de-productie">
 <span id="2-verificați-contul-711-și-locația-de-producție"></span><h2>2. Check account 711 and the production location<a class="headerlink" href="#verificati-contul-711-si-locatia-de-productie" title="Link to this heading">¶</a></h2>
@@ -924,7 +927,10 @@
 <li><p>Check that <strong>Cost of Production</strong> ① is empty.</p></li>
 </ul>
 <p><img alt="The production location, with the Cost of Production field empty" src="../_images/cpr_13_locatie.png" /></p>
-<p><strong>Warning:</strong> an account filled in here replaces both 601 on consumption and 711 on production. Do not enter 331: account 331 moves only at the end of the period, through 711.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>An account filled in here replaces both 601 on consumption and 711 on production. Do not enter 331: account 331 moves only at the end of the period, through 711.</p>
+</div>
 </section>
 <section id="finalizati-comanda-de-productie">
 <span id="3-finalizați-comanda-de-producție"></span><h2>3. Complete the manufacturing order<a class="headerlink" href="#finalizati-comanda-de-productie" title="Link to this heading">¶</a></h2>
@@ -934,7 +940,10 @@
 <li><p>Click <strong>Produce</strong>.</p></li>
 </ul>
 <p><img alt="The completed order of 10 units, with a real duration of 5 hours" src="../_images/cpr_14_manopera.png" /></p>
-<p><strong>Warning:</strong> the entries have the date on which you click <strong>Produce</strong>, not the date on which the work was done. Complete the orders of the month in Odoo before the end of the month. An order closed on 2 January has its entries in January.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The entries have the date on which you click <strong>Produce</strong>, not the date on which the work was done. Complete the orders of the month in Odoo before the end of the month. An order closed on 2 January has its entries in January.</p>
+</div>
 </section>
 <section id="verificati-notele-comenzii">
 <span id="4-verificați-notele-comenzii"></span><h2>4. Check the entries of the order<a class="headerlink" href="#verificati-notele-comenzii" title="Link to this heading">¶</a></h2>
@@ -984,14 +993,20 @@
 </ul>
 <p><img alt="The customer invoice, with lines 345 and 711 of 600.00 lei" src="../_images/cpr_17_factura.png" /></p>
 <p>The sales revenue is separate, on 7015 (1,000.00 lei). The profit on the 4 units is 400.00 lei.</p>
-<p><strong>Warning:</strong> if you deliver in December and invoice in January, the products remain in 345 at 31 December, although they have left the warehouse. In Romania, for deliveries that are not invoiced, record at the end of the month the revenue (418 = 7015, plus VAT) and the stock removal (711 = 345), based on the delivery notes (OMFP 1802/2014, point 310). Reverse these entries when you invoice.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If you deliver in December and invoice in January, the products remain in 345 at 31 December, although they have left the warehouse. In Romania, for deliveries that are not invoiced, record at the end of the month the revenue (418 = 7015, plus VAT) and the stock removal (711 = 345), based on the delivery notes (OMFP 1802/2014, point 310). Reverse these entries when you invoice.</p>
+</div>
 </section>
 <section id="verificati-consumul-peste-reteta">
 <span id="6-verificați-consumul-peste-rețetă"></span><h2>6. Check consumption above the bill of materials<a class="headerlink" href="#verificati-consumul-peste-reteta" title="Link to this heading">¶</a></h2>
 <p>If you consume a quantity on the order that is different from the one in the bill of materials, the <strong>Consumption Warning</strong> window appears when you click <strong>Produce</strong>. <strong>Confirm</strong> keeps the consumed quantity, and <strong>Update Quantities &amp; Validate</strong> returns to the quantity in the bill of materials.</p>
 <p>In the example, an order of 2 units used 5 panels instead of 4 ①, and the work took one hour. The consumption is 290.00 lei (601 = 301), and the products enter stock at 350.00 lei (345 = 711), that is 175.00 lei per unit.</p>
 <p><img alt="The order of 2 units, with 4 panels to consume and 5 consumed" src="../_images/cpr_18_peste_reteta.png" /></p>
-<p><strong>Warning:</strong> Odoo includes in the product cost everything that was consumed. However, in Romania, losses above the normally accepted limits are not included in the cost of stock. They remain an expense of the period (OMFP 1802/2014, point 79). If the extra panel is such a loss, remove its value from the cost:</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Odoo includes in the product cost everything that was consumed. However, in Romania, losses above the normally accepted limits are not included in the cost of stock. They remain an expense of the period (OMFP 1802/2014, point 79). If the extra panel is such a loss, remove its value from the cost:</p>
+</div>
 <ul class="simple">
 <li><p>Open <strong>Inventory → Reporting → Moves Analysis</strong> and switch to the list view.</p></li>
 <li><p>Select the move by which the finished product of that order entered stock.</p></li>

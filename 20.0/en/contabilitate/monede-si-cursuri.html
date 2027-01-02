@@ -891,7 +891,10 @@
 <li><p>In <strong>Interval</strong> ②, select <strong>Daily</strong>. With <strong>Manual</strong>, the rates are brought in only when you click the update button.</p></li>
 <li><p>Check the date in <strong>Next Run</strong> ③, then click <strong>Save</strong>.</p></li>
 </ul>
-<p><strong>Warning:</strong> the BNR (National Bank of Romania) rate that Odoo imports automatically gets the date of the day after publication, so it applies one day later. For example, an invoice dated Friday can get the rate published on Wednesday, not on Thursday. Before you confirm a document in a foreign currency, compare its rate with the one that the BNR published on the last banking day before the transaction. If they differ, ask the accountant.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The BNR (National Bank of Romania) rate that Odoo imports automatically gets the date of the day after publication, so it applies one day later. For example, an invoice dated Friday can get the rate published on Wednesday, not on Thursday. Before you confirm a document in a foreign currency, compare its rate with the one that the BNR published on the last banking day before the transaction. If they differ, ask the accountant.</p>
+</div>
 <p><img alt="Automatic currency rates, with the service, interval and next run" src="../_images/val_03_automat.png" /></p>
 </section>
 <section id="verificati-sau-introduceti-cursul-manual">
@@ -903,7 +906,10 @@
 <li><p>Enter the rate in the <strong>Base/Unit</strong> column ③, for example <strong>5.12</strong> lei for one euro. The other column is calculated automatically.</p></li>
 </ul>
 <p><img alt="The rates of the EUR currency, with the date and the value in lei" src="../_images/val_02_curs.png" /></p>
-<p><strong>Warning:</strong> do not enter the rate in the <strong>Unit/Base</strong> column. It shows how many euros one leu is worth, so a value such as 5.12 would break all conversions.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Do not enter the rate in the <strong>Unit/Base</strong> column. It shows how many euros one leu is worth, so a value such as 5.12 would break all conversions.</p>
+</div>
 </section>
 <section id="folositi-moneda-pe-documente">
 <span id="4-folosiți-moneda-pe-documente"></span><h2>4. Use the currency on documents<a class="headerlink" href="#folositi-moneda-pe-documente" title="Link to this heading">¶</a></h2>

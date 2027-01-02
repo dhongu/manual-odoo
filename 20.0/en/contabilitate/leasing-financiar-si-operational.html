@@ -934,7 +934,10 @@
 <li><p>If they are different, correct the data and click <strong>Generate Schedule</strong> again.</p></li>
 </ul>
 <p>In the example, instalment 1 has principal 2,614.99, interest 800.00, commission 50.00 and VAT 727.65: total 4,192.64 lei.</p>
-<p><strong>Warning:</strong> after activation, the financial parameters and the instalments can no longer be changed. Check the schedule first.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>After activation, the financial parameters and the instalments can no longer be changed. Check the schedule first.</p>
+</div>
 <ul class="simple">
 <li><p>Click <strong>Activate Contract</strong>.</p></li>
 </ul>
@@ -1021,7 +1024,10 @@
 </ul>
 <p>Odoo compares the principal, the interest and the commission on the bill with the selected instalment. If they are different, it blocks the confirmation and shows the difference.</p>
 <p>Correct the bill or click <strong>Skip</strong> on the instalment. If the difference is real, select <strong>Accept Differences from Schedule</strong> and fill in <strong>Reason for Differences</strong>.</p>
-<p><strong>Warning:</strong> an accepted difference in the principal stays on the debt account. Ask the accountant for the correction entry, otherwise the contract cannot be closed.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>An accepted difference in the principal stays on the debt account. Ask the accountant for the correction entry, otherwise the contract cannot be closed.</p>
+</div>
 </section>
 <section id="rulati-notele-de-sfarsit-de-luna">
 <span id="5-rulați-notele-de-sfârșit-de-lună"></span><h2>5. Run the month-end entries<a class="headerlink" href="#rulati-notele-de-sfarsit-de-luna" title="Link to this heading">¶</a></h2>
@@ -1031,7 +1037,10 @@
 <li><p>Check the <strong>Month-end Entries</strong> tab.</p></li>
 </ul>
 <p><img alt="The entries for reclassification within one year, with the entry of October 31" src="../_images/lea_05_note_luna.png" /></p>
-<p><strong>Warning:</strong> the entries are posted directly. In the example, on October 31: 167200 debit 2,832.03 lei, 167100 credit 2,832.03 lei.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The entries are posted directly. In the example, on October 31: 167200 debit 2,832.03 lei, 167100 credit 2,832.03 lei.</p>
+</div>
 <p>Odoo creates the entries only for the finished months. The interest between the last due date and the end of the period is not calculated automatically. The accountant records it manually (666000 = 168710) and reverses the entry at the start of the following month.</p>
 </section>
 <section id="cazuri-speciale">

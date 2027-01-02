@@ -902,7 +902,10 @@
 <li><p>Fill in <strong>Cod ECR</strong> ② with the position reserved for the deposit on the fiscal cash register.</p></li>
 </ul>
 <p><img alt="The SGR tax with the value zero and the code for the fiscal cash register" src="../_images/sgr_03_taxa.png" /></p>
-<p><strong>Warning:</strong> do not use the same position for other sales without VAT, for example the reverse charge, because the amounts would mix on the Z report.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Do not use the same position for other sales without VAT, for example the reverse charge, because the amounts would mix on the Z report.</p>
+</div>
 <p>After the change, close the register and open it again, so that the point of sale receives the new code.</p>
 </section>
 <section id="vindeti-produsul">
@@ -915,7 +918,10 @@
 <p>For six bottles, the deposit is 6 × 0.50 = 3.00 lei. It is included in the total paid by the customer, but not in the VAT base.</p>
 <p><img alt="The order with the SGR deposit line, with its separate tax" src="../_images/sgr_05_comanda.png" /></p>
 <p>On an invoice written directly, without an order, the deposit line does not appear automatically and you must add it yourself.</p>
-<p><strong>Warning:</strong> the deposit must not be reduced, but Odoo does not protect it from discounts. Create promotions and pricelists with rules on products or categories, without the SGR item.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The deposit must not be reduced, but Odoo does not protect it from discounts. Create promotions and pricelists with rules on products or categories, without the SGR item.</p>
+</div>
 </section>
 <section id="cumparati-produsul">
 <span id="5-cumpărați-produsul"></span><h2>5. Buy the product<a class="headerlink" href="#cumparati-produsul" title="Link to this heading">¶</a></h2>
@@ -930,7 +936,10 @@
 <section id="inregistrati-ambalajele-returnate">
 <span id="6-înregistrați-ambalajele-returnate"></span><h2>6. Record the returned packages<a class="headerlink" href="#inregistrati-ambalajele-returnate" title="Link to this heading">¶</a></h2>
 <p>Use this step if the store receives packages from customers and refunds the deposit to them.</p>
-<p><strong>Warning:</strong> do not accept packages that have no SGR mark, are deformed or are not empty.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Do not accept packages that have no SGR mark, are deformed or are not empty.</p>
+</div>
 <ul class="simple">
 <li><p>Open <strong>Accounting → Accounting → SGR Package Return</strong>.</p></li>
 <li><p>Select <strong>Cash refund</strong> or <strong>Credit note to customer</strong> ①, depending on how you give the money back.</p></li>

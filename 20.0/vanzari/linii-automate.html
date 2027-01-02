@@ -876,11 +876,14 @@
 <li><p><strong>Linie suplimentară:</strong> un produs cere un al doilea produs (pașii 1-4);</p></li>
 <li><p><strong>Paletizare:</strong> o cantitate umple un palet (pașii 5-8).</p></li>
 </ul>
-<p><strong>Atenție:</strong> Odoo ia taxa și contul de pe produsul adăugat. Stabiliți-le cu contabilul înainte de prima vânzare:</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo ia taxa și contul de pe produsul adăugat. Stabiliți-le cu contabilul înainte de prima vânzare:</p>
 <ul class="simple">
 <li><p>Garanția SGR nu intră în sfera TVA. Puneți-o pe linie separată, fără TVA și în afara conturilor de venituri.</p></li>
 <li><p>Paleții și ambalajele facturate au TVA. Cele date cu garanție bănească, fără facturare, au alt regim.</p></li>
 </ul>
+</div>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -949,7 +952,10 @@
 <li><p>Selectați produsul și introduceți cantitatea returnată. Apăsați <strong>Retur</strong>.</p></li>
 </ul>
 <p>Casa completează cantitatea liniei suplimentare, dar un retur neîncasat cu aceeași linie trebuie finalizat întâi.</p>
-<p><strong>Atenție:</strong> returul nu se înregistrează pe casa de marcat fiscală. Întocmiți documentele de retur stabilite cu contabilul.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Returul nu se înregistrează pe casa de marcat fiscală. Întocmiți documentele de retur stabilite cu contabilul.</p>
+</div>
 <p><img alt="Retur de pe un bon plătit: o sticlă de apă de returnat și o garanție completată automat" src="../_images/lin_06_casa_retur.png" /></p>
 </section>
 </section>
@@ -980,7 +986,10 @@
 <p>Odoo adaugă linia de palet doar pentru paleții plini: 250 la 100 pe palet dau 2 paleți.</p>
 <p>Produsele care folosesc același palet se adună. De exemplu, 60 și 60, la 100 pe palet, dau un palet.</p>
 <p>Paleții se adaugă în formularul comenzii. La adăugarea din <strong>Catalog</strong>, linia de palet nu apare; modificați apoi o linie în formular și verificați paleții.</p>
-<p><strong>Atenție:</strong> introduceți cantitatea în unitatea de măsură a produsului. Odoo nu convertește baxurile sau duzinele la calculul paleților.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Introduceți cantitatea în unitatea de măsură a produsului. Odoo nu convertește baxurile sau duzinele la calculul paleților.</p>
+</div>
 <p>Odoo rescrie cantitatea de pe linia de palet la fiecare modificare a liniilor. Deci păstrați o singură linie pentru fiecare palet.</p>
 <p><img alt="Ofertă cu 250 de cărămizi și linia Palet EURO cu cantitatea 2" src="../_images/lin_09_oferta_paleti.png" /></p>
 </section>

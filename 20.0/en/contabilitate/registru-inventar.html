@@ -894,7 +894,10 @@
 <p>If the difference is already in the accounting records, the two values match and you do not enter it again. If it is not, record the journal entry, then generate the lines again. When the inventory value of an item is higher than its book value, keep the book value.</p>
 <p><img alt="The register lines, with the book value, the inventory value and the reasons for differences" src="../_images/rin_2.png" /></p>
 <p>In the example, the assets total 268,500 lei (fixed assets 50,000, inventories 29,000, receivables 33,600, money 155,900). Equity of 222,113 lei and liabilities of 46,387 lei also give 268,500 lei. The total row in Odoo (537,000 lei) adds the assets to the liabilities and equity, so do not use it as the balance sheet total.</p>
-<p><strong>Warning:</strong> if you have a loss, distributed profit (129), loans (16x) or adjustments for receivables (49x), compare the lines with the trial balance and correct them manually. Odoo does not handle these accounts correctly in the register.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If you have a loss, distributed profit (129), loans (16x) or adjustments for receivables (49x), compare the lines with the trial balance and correct them manually. Odoo does not handle these accounts correctly in the register.</p>
+</div>
 <p>The values in the <strong>Summary</strong> column are in English on screen, in the PDF and in the Excel file, even when the interface is in Romanian. On the <strong>Register Lines</strong> tab, the <strong>Category</strong> column shows the names in the interface language. On the detail tabs, the categories are also in English, even when the interface is in Romanian.</p>
 </section>
 <section id="detaliati-mijloacele-fixe">
@@ -912,7 +915,10 @@
 <li><p>Click <strong>Generate Analytical Annexes</strong> ①. Receivables and payables are also detailed by <strong>Partner</strong> ②, which helps with the <a class="reference internal" href="confirmarea-soldurilor-cu-partenerii-extras-de-cont.html"><span class="std std-doc">balance confirmation</span></a>.</p></li>
 </ul>
 <p><img alt="The analytical annexes, by account and by partner" src="../_images/rin_4.png" /></p>
-<p><strong>Warning:</strong> the annexes show the gross balances. The depreciation and adjustment accounts (for example 2813 and 397) do not appear, so the van shows 60,000 lei and the goods 30,000 lei. The total of the annexes does not match the register.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The annexes show the gross balances. The depreciation and adjustment accounts (for example 2813 and 397) do not appear, so the van shows 60,000 lei and the goods 30,000 lei. The total of the annexes does not match the register.</p>
+</div>
 </section>
 <section id="confirmati-si-tipariti">
 <span id="5-confirmați-și-tipăriți"></span><h2>5. Confirm and print<a class="headerlink" href="#confirmati-si-tipariti" title="Link to this heading">¶</a></h2>

@@ -962,8 +962,14 @@
 </div>
 <p>The fee on a line can be changed only within the range of the reason.</p>
 <p><img alt="The Return Reasons list, with the three categories expanded" src="../../_images/rma_20_motive_de_retur.png" /></p>
-<p><strong>Warning:</strong> under the legal warranty for consumers, repair and replacement are free of charge, including transport. Leave the fee at 0 on warranty reasons and select <strong>We Pay The Return Carriage</strong>.</p>
-<p><strong>Warning:</strong> the <strong>I changed my mind</strong> reason comes with a minimum fee of 10%. If a consumer requests the return within the legal period, treat the request as a withdrawal, without a fee.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Under the legal warranty for consumers, repair and replacement are free of charge, including transport. Leave the fee at 0 on warranty reasons and select <strong>We Pay The Return Carriage</strong>.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The <strong>I changed my mind</strong> reason comes with a minimum fee of 10%. If a consumer requests the return within the legal period, treat the request as a withdrawal, without a fee.</p>
+</div>
 <p>Optionally, fill in <strong>Returns → Configuration → Tags</strong> and <strong>Closing Reasons</strong>, for reporting.</p>
 </section>
 <section id="excludeti-produsele-care-nu-se-pot-returna">
@@ -1031,7 +1037,10 @@
 </ul>
 <p>At <strong>Delivery Charge</strong>, Odoo credits the delivery charge only after all the invoiced goods of the order came back, through one request or several. On a partial return, the delivery charge is not credited. The last option in the list also credits the delivery charge at an exchange on a new order.</p>
 <p>When a consumer withdraws from the whole order, the cost of standard delivery is refunded even if the setting is <strong>Never</strong>.</p>
-<p><strong>Warning:</strong> select <strong>Post The Credit Notes Of Returns</strong> only with the agreement of the accountant. If it is not selected, all the credit notes stay in draft and the accountant confirms them.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Select <strong>Post The Credit Notes Of Returns</strong> only with the agreement of the accountant. If it is not selected, all the credit notes stay in draft and the accountant confirms them.</p>
+</div>
 <p>If a request withholds a fee and the product is not set, Odoo does not create the credit note. The account and the VAT of the fee depend on the clause in the commercial terms. Set them with the accountant before the first request with a fee.</p>
 <p>The approval, refusal and resolution emails can be adapted from <strong>Settings → Technical → Email Templates</strong>. Then send a test message.</p>
 </section>

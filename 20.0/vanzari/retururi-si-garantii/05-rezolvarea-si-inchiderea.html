@@ -918,7 +918,10 @@
 <p><img alt="Cererea primită, cu Returnăm banii în Rezolvare, IBAN-ul și butonul Primește și creditează" src="../../_images/rma_35_primeste_crediteaza.png" /></p>
 <p>Odoo validează transferurile de retur, apoi creează câte o notă de credit pentru fiecare factură a produselor. Dacă există taxă de manipulare, Odoo creează și o factură separată pentru taxă, în ciornă.</p>
 <p>Responsabilul cererii primește câte o activitate pentru banii de returnat, pentru produsele care nu au fost în colet și pentru cele venite în plus. Odoo nu face plata către client.</p>
-<p><strong>Atenție:</strong> înainte de plată, verificați cu contabilul dacă factura inițială a fost încasată. Dacă nu, nota scade datoria clientului și returnați doar suma încasată în plus.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Înainte de plată, verificați cu contabilul dacă factura inițială a fost încasată. Dacă nu, nota scade datoria clientului și returnați doar suma încasată în plus.</p>
+</div>
 <ul class="simple">
 <li><p>Deschideți notele cu butonul <strong>Note de credit</strong> și verificați totalul.</p></li>
 </ul>
@@ -926,7 +929,10 @@
 <p><img alt="Nota de credit în ciornă" src="../../_images/rma_26_nota_credit_ciorna.png" /></p>
 <p>Totalul notelor este egal cu <strong>Total</strong> de pe cerere. Dacă setarea <strong>Taxa de transport</strong> o cere și s-a întors toată marfa facturată, notele cuprind și transportul, iar suma apare pe cerere la <strong>Transport creditat</strong>.</p>
 <p>Notele minus factura de taxă dau suma din <strong>De returnat clientului</strong>. Linia de taxă apare și pe comanda inițială a clientului.</p>
-<p><strong>Atenție:</strong> dacă nota este în ciornă, contabilul o confirmă din <strong>Contabilitate → Clienți → Note credit</strong>. Abia atunci ea devine document contabil. Dacă nota intră în RO e-Factura, contabilul o transmite în cel mult 5 zile lucrătoare de la emitere. Termenul curge și pentru notele înregistrate automat.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Dacă nota este în ciornă, contabilul o confirmă din <strong>Contabilitate → Clienți → Note credit</strong>. Abia atunci ea devine document contabil. Dacă nota intră în RO e-Factura, contabilul o transmite în cel mult 5 zile lucrătoare de la emitere. Termenul curge și pentru notele înregistrate automat.</p>
+</div>
 <p>Nota păstrează cota TVA a facturii inițiale. La facturile în valută, nota păstrează și cursul facturii inițiale, chiar dacă modificați data notei.</p>
 <ul class="simple">
 <li><p>Un produs fără factură confirmată nu primește notă de credit. Ajustați comanda.</p></li>

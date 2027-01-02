@@ -907,9 +907,15 @@
 </table>
 </div>
 <p>Odoo stabilește plafonul după codul fiscal al partenerului: cu cod fiscal aplică 5.000 lei, fără cod fiscal aplică 10.000 lei.</p>
-<p><strong>Atenție:</strong> completați codul fiscal pe contactul fiecărei firme și al fiecărui PFA înainte de prima operațiune în numerar. Altfel, Odoo permite 10.000 lei, deși legea permite 5.000 lei.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Completați codul fiscal pe contactul fiecărei firme și al fiecărui PFA înainte de prima operațiune în numerar. Altfel, Odoo permite 10.000 lei, deși legea permite 5.000 lei.</p>
+</div>
 <p>Legea prevede o amendă de 25% din suma care depășește plafonul, dar nu mai puțin de 500 lei.</p>
-<p><strong>Atenție:</strong> legea interzice numerarul la împrumuturile cu persoane fizice, inclusiv la restituirea lor, indiferent de sumă. De exemplu, asociatul nu poate împrumuta firma în numerar. Odoo nu verifică această regulă.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Legea interzice numerarul la împrumuturile cu persoane fizice, inclusiv la restituirea lor, indiferent de sumă. De exemplu, asociatul nu poate împrumuta firma în numerar. Odoo nu verifică această regulă.</p>
+</div>
 <p>Odoo adună separat încasările și separat plățile în numerar din aceeași zi cu același partener. Dacă partenerul este o companie cu mai multe contacte, Odoo adună operațiunile tuturor contactelor.</p>
 <p>Sumele în valută se convertesc în moneda companiei la data plății. Plățile din jurnalele de bancă nu se verifică.</p>
 <p>Odoo verifică zilnic soldul fiecărei case și trimite alerta responsabilului de trezorerie. Depuneți la bancă suma peste plafon în cel mult două zile lucrătoare. Legea admite depășirea timp de trei zile lucrătoare pentru salarii și alte operațiuni cu persoane fizice.</p>
@@ -929,7 +935,10 @@
 <li><p>Selectați <strong>Responsabilul de trezorerie</strong>. Fără el, Odoo nu trimite alerta de sold.</p></li>
 <li><p>Verificați valorile celor patru plafoane și salvați.</p></li>
 </ul>
-<p><strong>Atenție:</strong> modificați plafoanele doar împreună cu contabilul. Un plafon modificat se aplică tuturor partenerilor, atât la încasări, cât și la plăți. Dacă debifați opțiunea, Odoo nu mai blochează nicio operațiune.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Modificați plafoanele doar împreună cu contabilul. Un plafon modificat se aplică tuturor partenerilor, atât la încasări, cât și la plăți. Dacă debifați opțiunea, Odoo nu mai blochează nicio operațiune.</p>
+</div>
 <p>Legea prevede plafoane mai mari pentru unele magazine:</p>
 <ul class="simple">
 <li><p>Magazinele cash and carry pot încasa 10.000 lei pe zi de la o firmă. Plafonul plăților către furnizorii obișnuiți rămâne 5.000 lei.</p></li>
@@ -951,12 +960,18 @@
 <p>Dacă în aceeași zi confirmați o a doua plată de 1.500 lei către același partener, totalul zilei ajunge la 5.500 lei. Odoo blochează plata și afișează plafonul, partenerul, data și totalul.</p>
 <p><img alt="Mesajul de blocare la depășirea plafonului zilnic pentru un partener" src="../_images/cb_03_eroare_plafon.png" /></p>
 <p>Pentru a continua, plătiți diferența prin bancă sau în altă zi.</p>
-<p><strong>Atenție:</strong> dacă suma ține de aceeași factură, plata în altă zi nu este permisă. Vedeți pasul 4.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Dacă suma ține de aceeași factură, plata în altă zi nu este permisă. Vedeți pasul 4.</p>
+</div>
 </section>
 <section id="ce-se-intampla-la-o-factura-peste-plafon">
 <span id="4-ce-se-întâmplă-la-o-factură-peste-plafon"></span><h2>4. Ce se întâmplă la o factură peste plafon<a class="headerlink" href="#ce-se-intampla-la-o-factura-peste-plafon" title="Link to this heading">¶</a></h2>
 <p>O factură cu valoare peste plafon se achită în numerar cel mult până la plafon. Diferența se achită prin bancă, chiar dacă plățile sunt în zile diferite.</p>
-<p><strong>Sfat:</strong> plătiți partea în numerar într-o singură tranșă, deoarece legea interzice plățile fragmentate. Odoo permite mai multe tranșe dacă împreună nu depășesc plafonul.</p>
+<div class="admonition tip">
+<p class="admonition-title">Sfat</p>
+<p>Plătiți partea în numerar într-o singură tranșă, deoarece legea interzice plățile fragmentate. Odoo permite mai multe tranșe dacă împreună nu depășesc plafonul.</p>
+</div>
 <p>Exemplu, pentru o factură de 12.100 lei către o firmă:</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">

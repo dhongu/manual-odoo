@@ -883,12 +883,15 @@
 <ul class="simple">
 <li><p>Open the expense and check the document, the amount, and <strong>Included taxes</strong>.</p></li>
 </ul>
-<p><strong>Warning:</strong> Odoo fills in the default tax of the product. In Romania, deduct VAT from a fiscal receipt only if:</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo fills in the default tax of the product. In Romania, deduct VAT from a fiscal receipt only if:</p>
 <ul class="simple">
 <li><p>the VAT number of the company is printed on the receipt by the cash register, not written by hand;</p></li>
 <li><p>the receipt is at most 100 euros, VAT included;</p></li>
 <li><p>the expense is for the taxable activity of the company.</p></li>
 </ul>
+</div>
 <p>Otherwise, delete the tax before approval. Above 100 euros, ask for an invoice. For expenses with cars that are also used for personal purposes, the deductible VAT is usually 50%.</p>
 <p>If you deduct VAT, ask the accountant to check the recorded vendor, because Odoo puts the employee there.</p>
 <p><img alt="The expense to approve, with the included tax, the employee, the account, and the Approve and Refuse buttons" src="../_images/ch_07_de_aprobat.png" /></p>
@@ -925,7 +928,10 @@
 <section id="inregistrati-cheltuiala-platita-cu-cardul-companiei">
 <span id="3-înregistrați-cheltuiala-plătită-cu-cardul-companiei"></span><h2>3. Record the expense paid with the company card<a class="headerlink" href="#inregistrati-cheltuiala-platita-cu-cardul-companiei" title="Link to this heading">¶</a></h2>
 <p>On approval, Odoo creates a draft payment and moves the expense directly to the <strong>Paid</strong> state.</p>
-<p><strong>Warning:</strong> the <strong>Paid</strong> state does not mean that the journal entry is confirmed.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The <strong>Paid</strong> state does not mean that the journal entry is confirmed.</p>
+</div>
 <ul class="simple">
 <li><p>On the expense, the accountant clicks <strong>Payment</strong>, checks the data, and clicks <strong>Confirm</strong>.</p></li>
 </ul>

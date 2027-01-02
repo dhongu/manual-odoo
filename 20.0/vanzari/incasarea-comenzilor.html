@@ -871,7 +871,10 @@
 <span id="încasarea-comenzilor-de-vânzare"></span><h1>Încasarea comenzilor de vânzare<a class="headerlink" href="#incasarea-comenzilor-de-vanzare" title="Link to this heading">¶</a></h1>
 <p>Acest articol descrie cum urmăriți banii primiți pentru o comandă de vânzare. Este util când clientul plătește înainte de livrare, prin transfer bancar, card sau la livrare.</p>
 <p>Pe fiecare comandă vedeți suma încasată, furnizorul de plată și starea încasării. În exemplu, o comandă de 1.210,00 lei se plătește prin transfer bancar.</p>
-<p><strong>Atenție:</strong> banii primiți înainte de livrare și de factură sunt un avans de la client. Factura pentru avans se emite cel târziu în a 15-a zi a lunii următoare încasării. Dacă marfa este deja livrată, termenul se socotește de la livrare. Dacă ați emis deja factura, nu mai este nevoie de alta.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Banii primiți înainte de livrare și de factură sunt un avans de la client. Factura pentru avans se emite cel târziu în a 15-a zi a lunii următoare încasării. Dacă marfa este deja livrată, termenul se socotește de la livrare. Dacă ați emis deja factura, nu mai este nevoie de alta.</p>
+</div>
 <p>Discutați cu contabilul despre factura de avans. Pașii sunt în articolul <a class="reference internal" href="comanda-de-vanzare-cu-factura-de-avans.html"><span class="std std-doc">Comandă de vânzare cu factură de avans</span></a>.</p>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
@@ -890,7 +893,10 @@
 </ul>
 <p><img alt="Setările din Vânzări, cu opțiunile Plata online și Facturare automată bifate" src="../_images/icv_06_setari_plata_online.png" /></p>
 <p>Cu facturarea automată, Odoo facturează comanda confirmată când se confirmă o plată. Dacă plata este parțială, Odoo creează o factură de avans.</p>
-<p><strong>Atenție:</strong> la plata integrală, Odoo emite factura întregii comenzi, chiar dacă marfa nu este livrată. Întrebați contabilul înainte de a activa opțiunea.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>La plata integrală, Odoo emite factura întregii comenzi, chiar dacă marfa nu este livrată. Întrebați contabilul înainte de a activa opțiunea.</p>
+</div>
 </section>
 <section id="verificati-starea-incasarii-pe-comanda">
 <span id="1-verificați-starea-încasării-pe-comandă"></span><h2>1. Verificați starea încasării pe comandă<a class="headerlink" href="#verificati-starea-incasarii-pe-comanda" title="Link to this heading">¶</a></h2>
@@ -956,7 +962,10 @@
 <li><p>În <strong>Dată încasare</strong>, introduceți data din extras.</p></li>
 </ul>
 <p><img alt="Fereastra Confirmă încasarea, completată cu Transfer bancar și 1.210,00 lei" src="../_images/icv_03_wizard_confirma_incasarea.png" /></p>
-<p><strong>Atenție:</strong> <strong>Confirmă</strong> înregistrează banii ca primiți. Odoo poate confirma oferta și poate trimite clientului un e-mail.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p><strong>Confirmă</strong> înregistrează banii ca primiți. Odoo poate confirma oferta și poate trimite clientului un e-mail.</p>
+</div>
 <ul class="simple">
 <li><p>Apăsați <strong>Confirmă</strong>.</p></li>
 </ul>
@@ -976,7 +985,10 @@
 <li><p>Dacă a rămas <strong>Ofertă</strong>, apăsați <strong>Confirmă</strong>.</p></li>
 </ul>
 <p>La <strong>Transfer bancar</strong>, Odoo creează și plata în jurnalul de bancă, cu data din <strong>Dată încasare</strong>.</p>
-<p><strong>Atenție:</strong> nu înregistrați încă o plată pe factură. Altfel, aceeași încasare apare de două ori. Anunțați contabilul, care leagă plata de extras.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Nu înregistrați încă o plată pe factură. Altfel, aceeași încasare apare de două ori. Anunțați contabilul, care leagă plata de extras.</p>
+</div>
 <p>Dacă există o linie de extras cu aceeași referință, același partener și aceeași sumă, Odoo poate confirma singur transferul.</p>
 </section>
 <section id="urmariti-incasarile-in-lista-comenzilor">
@@ -991,12 +1003,18 @@
 <li><p>Pentru toate stările, selectați <strong>Grupează după → Stare încasare</strong>.</p></li>
 </ul>
 <p><img alt="Lista comenzilor grupată după Stare încasare, cu grupurile Fără, Parțială, Efectuată și În așteptare" src="../_images/icv_05_lista_grupata_stare_incasare.png" /></p>
-<p><strong>Sfat:</strong> verificați zilnic filtrele <strong>Plată în așteptare</strong> și <strong>Plătită parțial</strong>. La plata în avans, livrați doar după starea <strong>Efectuată</strong>.</p>
+<div class="admonition tip">
+<p class="admonition-title">Sfat</p>
+<p>Verificați zilnic filtrele <strong>Plată în așteptare</strong> și <strong>Plătită parțial</strong>. La plata în avans, livrați doar după starea <strong>Efectuată</strong>.</p>
+</div>
 </section>
 <section id="incasarea-in-numerar">
 <span id="încasarea-în-numerar"></span><h2>Încasarea în numerar<a class="headerlink" href="#incasarea-in-numerar" title="Link to this heading">¶</a></h2>
 <p>Fereastra <strong>Confirmă încasarea</strong> nu înregistrează bani în casă.</p>
-<p><strong>Atenție:</strong> numerarul are plafon zilnic: 5.000 lei de la o firmă și 10.000 lei de la o persoană fizică. Nu împărțiți suma în tranșe ca să evitați plafonul.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Numerarul are plafon zilnic: 5.000 lei de la o firmă și 10.000 lei de la o persoană fizică. Nu împărțiți suma în tranșe ca să evitați plafonul.</p>
+</div>
 <ul class="simple">
 <li><p>La vânzarea cu amănuntul către populație, încasarea în numerar sau cu cardul cere bon fiscal.</p></li>
 <li><p>La ramburs prin curier, confirmați cu contabilul cine emite documentul de încasare. Întrebați și dacă este nevoie de bon fiscal și dacă suma intră în plafonul de numerar.</p></li>

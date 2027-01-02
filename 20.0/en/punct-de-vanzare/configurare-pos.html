@@ -962,8 +962,14 @@
 </ul>
 <p><img alt="The Accounting section with the time of the accounting entry, the hour and the two journals" src="../_images/cfg_04_jurnale.png" /></p>
 <p>In <strong>Daily</strong> mode, the entry is made at the chosen hour even if nobody has closed the register. It does not replace the closing, because the cashier still has to count the cash in the drawer.</p>
-<p><strong>Warning:</strong> the entry gets the date of the day when it is made, not the date of the sales. What you sell after the chosen hour goes into the next entry, so at the end of the month sales can reach the wrong month. Check the hour after the change to summer or winter time too.</p>
-<p><strong>Warning:</strong> if an order has an unsolved fiscalization error, the daily entry is not made, and Odoo does not notify you. Ask the accountant to check the entry every morning.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The entry gets the date of the day when it is made, not the date of the sales. What you sell after the chosen hour goes into the next entry, so at the end of the month sales can reach the wrong month. Check the hour after the change to summer or winter time too.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If an order has an unsolved fiscalization error, the daily entry is not made, and Odoo does not notify you. Ask the accountant to check the entry every morning.</p>
+</div>
 <ul class="simple">
 <li><p>In the <strong>Inventory</strong> section, check the stock operation type, because it determines the warehouse that the sold goods leave from.</p></li>
 </ul>
@@ -978,7 +984,10 @@
 <li><p>Click <strong>Save</strong> to keep all the settings.</p></li>
 </ul>
 <p><img alt="The Bills and Receipts section with the header, automatic printing and the gift receipt" src="../_images/cfg_05_bonuri.png" /></p>
-<p><strong>Warning:</strong> this document is not a fiscal receipt and does not replace it. The fiscal receipt is printed by the fiscal cash register (see <a class="reference internal" href="bon-pos-configurare.html"><span class="std std-doc">Point of sale fiscal receipt: configuration</span></a>).</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This document is not a fiscal receipt and does not replace it. The fiscal receipt is printed by the fiscal cash register (see <a class="reference internal" href="bon-pos-configurare.html"><span class="std std-doc">Point of sale fiscal receipt: configuration</span></a>).</p>
+</div>
 </section>
 <section id="faceti-o-vanzare-de-proba">
 <span id="8-faceți-o-vânzare-de-probă"></span><h2>8. Make a test sale<a class="headerlink" href="#faceti-o-vanzare-de-proba" title="Link to this heading">¶</a></h2>

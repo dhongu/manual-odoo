@@ -902,9 +902,15 @@
 </table>
 </div>
 <p>Odoo chooses the limit from the tax ID of the partner: with a tax ID it applies RON 5,000, without a tax ID it applies RON 10,000.</p>
-<p><strong>Warning:</strong> fill in the tax ID on the contact of every company and every sole trader (PFA) before the first cash operation. Otherwise, Odoo allows RON 10,000, although the law allows RON 5,000.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Fill in the tax ID on the contact of every company and every sole trader (PFA) before the first cash operation. Otherwise, Odoo allows RON 10,000, although the law allows RON 5,000.</p>
+</div>
 <p>The law sets a fine of 25% of the amount above the limit, but not less than RON 500.</p>
-<p><strong>Warning:</strong> the law forbids cash for loans with private individuals, including their repayment, whatever the amount. For example, a shareholder cannot lend cash to the company. Odoo does not check this rule.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The law forbids cash for loans with private individuals, including their repayment, whatever the amount. For example, a shareholder cannot lend cash to the company. Odoo does not check this rule.</p>
+</div>
 <p>Odoo adds up cash receipts and cash payments separately, for the same day and the same partner. If the partner is a company with several contacts, Odoo adds up the operations of all its contacts.</p>
 <p>Amounts in foreign currency are converted to the company currency at the payment date. Payments from bank journals are not checked.</p>
 <p>Odoo checks the balance of each cash desk every day and sends the alert to the treasury responsible. Deposit the amount above the limit at the bank within two working days. The law allows a higher balance for three working days for salaries and other operations with private individuals.</p>
@@ -924,7 +930,10 @@
 <li><p>Select the <strong>Treasury Responsible</strong>. Without it, Odoo does not send the balance alert.</p></li>
 <li><p>Check the values of the four limits and save.</p></li>
 </ul>
-<p><strong>Warning:</strong> change the limits only together with the accountant. A changed limit applies to all partners, for both receipts and payments. If you clear the option, Odoo no longer blocks any operation.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Change the limits only together with the accountant. A changed limit applies to all partners, for both receipts and payments. If you clear the option, Odoo no longer blocks any operation.</p>
+</div>
 <p>The law sets higher limits for some stores:</p>
 <ul class="simple">
 <li><p>Cash and carry stores can receive RON 10,000 per day from one company. The limit for payments to regular vendors stays RON 5,000.</p></li>
@@ -946,12 +955,18 @@
 <p>If you confirm a second payment of RON 1,500 to the same partner on the same day, the total of the day reaches RON 5,500. Odoo blocks the payment and shows the limit, the partner, the date and the total.</p>
 <p><img alt="The blocking message when the daily limit for a partner is exceeded" src="../_images/cb_03_eroare_plafon.png" /></p>
 <p>To continue, pay the difference by bank or on another day.</p>
-<p><strong>Warning:</strong> if the amount belongs to the same invoice, payment on another day is not allowed. See step 4.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>If the amount belongs to the same invoice, payment on another day is not allowed. See step 4.</p>
+</div>
 </section>
 <section id="ce-se-intampla-la-o-factura-peste-plafon">
 <span id="4-ce-se-întâmplă-la-o-factură-peste-plafon"></span><h2>4. What happens for an invoice above the limit<a class="headerlink" href="#ce-se-intampla-la-o-factura-peste-plafon" title="Link to this heading">¶</a></h2>
 <p>An invoice with a value above the limit can be paid in cash only up to the limit. The difference is paid by bank, even if the payments are on different days.</p>
-<p><strong>Tip:</strong> pay the cash part in a single payment, because the law forbids split payments. Odoo allows several payments if together they do not exceed the limit.</p>
+<div class="admonition tip">
+<p class="admonition-title">Tip</p>
+<p>Pay the cash part in a single payment, because the law forbids split payments. Odoo allows several payments if together they do not exceed the limit.</p>
+</div>
 <p>Example, for an invoice of RON 12,100 to a company:</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">

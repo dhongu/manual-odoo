@@ -892,7 +892,10 @@
 </ul>
 <p>Apoi apăsați <strong>Confirmă</strong>.</p>
 <p><img alt="Fereastra de reaprovizionare cu depozitul, traseul, cantitatea și Confirmă" src="../_images/tdp_07_fereastra_reaprovizionare.png" /></p>
-<p><strong>Atenție:</strong> când schimbați depozitul, <strong>Cantitate</strong> revine la 1. <strong>Traseul preferat</strong> nu se schimbă singur, deci un traseu greșit trimite marfa în alt depozit.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Când schimbați depozitul, <strong>Cantitate</strong> revine la 1. <strong>Traseul preferat</strong> nu se schimbă singur, deci un traseu greșit trimite marfa în alt depozit.</p>
+</div>
 <p>Titlul ferestrei apare în engleză. Odoo afișează numărul recepției create și creează și transferul de ieșire.</p>
 </section>
 <section id="deschideti-documentul-de-lucru">
@@ -919,7 +922,10 @@
 <span id="4-recepționați-la-destinație"></span><h2>4. Recepționați la destinație<a class="headerlink" href="#receptionati-la-destinatie" title="Link to this heading">¶</a></h2>
 <p>Până la validarea ieșirii, recepția stă în starea <strong>În așteptarea altei operații</strong>, cu <strong>Cantitate</strong> 0.</p>
 <p><img alt="Recepția în așteptarea ieșirii, cu cantitatea 0" src="../_images/tdp_10_receptie_asteptare.png" /></p>
-<p><strong>Atenție:</strong> Odoo nu blochează o recepție cu cantitatea completată manual. Validați recepția numai după ieșirea din depozitul central.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo nu blochează o recepție cu cantitatea completată manual. Validați recepția numai după ieșirea din depozitul central.</p>
+</div>
 <ul class="simple">
 <li><p>După ieșire, recepția trece în <strong>Pregătit</strong>, cu cantitatea completată.</p></li>
 <li><p>La sosirea mărfii, verificați produsele și apăsați <strong>Validează</strong>.</p></li>
@@ -968,7 +974,10 @@
 <li><p>Validați ieșirea, apoi recepția, ca în pașii 3 și 4.</p></li>
 </ul>
 <p>Recepția copiază cantitățile din momentul creării. Modificările făcute apoi pe ieșire nu trec pe recepție.</p>
-<p><strong>Atenție:</strong> nu folosiți butonul pe tranzitul rutei de aprovizionare. Odoo creează acolo și recepția standard, deci apar două recepții pentru aceeași marfă.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Nu folosiți butonul pe tranzitul rutei de aprovizionare. Odoo creează acolo și recepția standard, deci apar două recepții pentru aceeași marfă.</p>
+</div>
 <p>Cu opțiunea <strong>Transfer secundar automat</strong> pe tipul de ieșire, recepția apare la validare. Completați atunci <strong>Contact</strong> cu adresa depozitului destinatar.</p>
 </section>
 <section id="verificari-rapide">

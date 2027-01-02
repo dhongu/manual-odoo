@@ -886,7 +886,10 @@
 <li><p>La <strong>Înregistrări de venituri amânate</strong>, verificați <strong>Cont</strong>. Contul corect este 472 Venituri înregistrate în avans.</p></li>
 </ul>
 <p><img alt="Setarea Înregistrări de venituri amânate, cu contul 472 încadrat" src="../_images/cab_09_cont_amanare.png" /></p>
-<p><strong>Atenție:</strong> în Odoo standard, contul propus la instalare poate fi greșit, de exemplu un cont din grupa 16. Localizarea Terrabit pentru venituri și cheltuieli în avans stabilește singură contul corect. În ambele cazuri, verificați contul înainte de prima factură. Setarea cere drepturi de contabilitate.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>În Odoo standard, contul propus la instalare poate fi greșit, de exemplu un cont din grupa 16. Localizarea Terrabit pentru venituri și cheltuieli în avans stabilește singură contul corect. În ambele cazuri, verificați contul înainte de prima factură. Setarea cere drepturi de contabilitate.</p>
+</div>
 <p>Lista arată numai conturile de tip <strong>Datorii Curente</strong>. Dacă 472 lipsește din listă, cereți contabilului să stabilească tipul contului.</p>
 </section>
 <section id="creati-oferta">
@@ -926,7 +929,10 @@
 <section id="facturati">
 <span id="5-facturați"></span><h2>5. Facturați<a class="headerlink" href="#facturati" title="Link to this heading">¶</a></h2>
 <p>Odoo facturează singur abonamentele scadente, printr-o acțiune programată zilnică.</p>
-<p><strong>Atenție:</strong> acțiunea programată confirmă factura și o trimite clientului prin e-mail, fără să vă întrebe. Verificați datele înainte de scadență.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Acțiunea programată confirmă factura și o trimite clientului prin e-mail, fără să vă întrebe. Verificați datele înainte de scadență.</p>
+</div>
 <p>E-mailul nu înlocuiește e-Factura. Transmiteți factura în SPV în cel mult 5 zile lucrătoare de la emitere, și pentru firme, și pentru persoane fizice. Verificați <strong>Stare E-Factura</strong> pe fiecare factură.</p>
 <p>Puteți factura și manual:</p>
 <ul class="simple">
@@ -940,7 +946,10 @@
 <li><p>Apăsați <strong>Trimite</strong>. Verificați că este bifată <strong>Trimite E-Factura către SPV</strong>.</p></li>
 </ul>
 <p><img alt="Fereastra de trimitere a facturii, cu bifa Trimite E-Factura către SPV" src="../_images/cab_10_trimite_efactura.png" /></p>
-<p><strong>Atenție:</strong> confirmarea înregistrează factura în contabilitate. Cât timp factura este ciornă, acțiunea programată sare peste abonament.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Confirmarea înregistrează factura în contabilitate. Cât timp factura este ciornă, acțiunea programată sare peste abonament.</p>
+</div>
 <p><img alt="Ciorna facturii cu perioada abonamentului" src="../_images/cab_06_factura_ciorna.png" /></p>
 <p>Exemplu pentru un serviciu de 200 lei plus TVA 21%, cu perioada în aceeași lună cu factura. Conturile depind de configurare, deci confirmați-le cu contabilul.</p>
 <div class="table-wrapper colwidths-auto docutils container">
@@ -979,7 +988,10 @@
 <li><p><strong>Reînnoire</strong>: Odoo creează o ofertă nouă, care începe la data următoarei facturi.</p></li>
 <li><p><strong>Închide</strong>: alegeți data și <strong>Motiv</strong>, apoi apăsați <strong>Trimite</strong> din fereastră.</p></li>
 </ul>
-<p><strong>Atenție:</strong> la închidere, Odoo nu returnează singur suma pentru zilele nefolosite. Dacă ați convenit returnarea, faceți o notă de credit din factura inițială, numai pentru perioada neprestată. Păstrați taxa din factura inițială. Transmiteți nota și în e-Factura, apoi verificați <strong>Următoarea factură client</strong>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>La închidere, Odoo nu returnează singur suma pentru zilele nefolosite. Dacă ați convenit returnarea, faceți o notă de credit din factura inițială, numai pentru perioada neprestată. Păstrați taxa din factura inițială. Transmiteți nota și în e-Factura, apoi verificați <strong>Următoarea factură client</strong>.</p>
+</div>
 <p><img alt="Butoanele Vânzare suplimentară, Reînnoire și Închide" src="../_images/cab_08_reinnoire_inchidere.png" /></p>
 </section>
 <section id="cazuri-speciale">

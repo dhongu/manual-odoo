@@ -892,7 +892,10 @@
 </tbody>
 </table>
 </div>
-<p><strong>Warning:</strong> without the delivery hold, the reasons before delivery are only a signal. The delivery can be validated.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Without the delivery hold, the reasons before delivery are only a signal. The delivery can be validated.</p>
+</div>
 <p>The <strong>Postpone</strong> and <strong>Release</strong> buttons are described in the article <a class="reference internal" href="amanare-livrare.html"><span class="std std-doc">Delaying a delivery until payment</span></a>.</p>
 </section>
 <section id="inainte-de-a-incepe">
@@ -948,7 +951,10 @@
 <p>These six rules are off at installation. You change the threshold, the minutes and the <strong>Approval Group</strong> in the list.</p>
 <p><img alt="The list of review rules, with the gate, the kind, the cash on delivery threshold and the approval group" src="../_images/vco_01_reguli.en.png" /></p>
 <p>A reason of the <strong>Temporary</strong> kind disappears by itself, together with the condition. A reason of the <strong>Manual Approval</strong> kind waits for a user, and the unfinished payment gets here after 120 minutes.</p>
-<p><strong>Warning:</strong> the threshold of 3,500 is an internal verification rule, not a legal limit. The approval in Odoo does not change the rules on cash collections. For the cash limit on cash on delivery, confirm with your accountant.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The threshold of 3,500 is an internal verification rule, not a legal limit. The approval in Odoo does not change the rules on cash collections. For the cash limit on cash on delivery, confirm with your accountant.</p>
+</div>
 </section>
 <section id="marcati-metodele-si-produsele">
 <span id="2-marcați-metodele-și-produsele"></span><h2>2. Mark the methods and the products<a class="headerlink" href="#marcati-metodele-si-produsele" title="Link to this heading">¶</a></h2>
@@ -981,7 +987,10 @@
 <li><p>Click <strong>Approve</strong> next to the reason.</p></li>
 </ul>
 <p>For all the reasons at once, click <strong>Approve Reviews</strong>, fill in <strong>Note</strong> and click <strong>Approve</strong>.</p>
-<p><strong>Warning:</strong> a temporary reason can also be approved. For the payment reasons, first check that the money has arrived.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A temporary reason can also be approved. For the payment reasons, first check that the money has arrived.</p>
+</div>
 <p>Odoo saves who approved and when. If the checked amount changes, the reason opens again.</p>
 <p><img alt="The list of reasons of an order, with one approved reason and one open reason" src="../_images/vco_06_istoric.en.png" /></p>
 </section>
@@ -992,7 +1001,10 @@
 </ul>
 <p>If you can approve the reasons, the <strong>Confirm Held Order</strong> window opens. Click <strong>Approve</strong>, and Odoo confirms the quotation. Otherwise, Odoo shows the list of reasons and the quotation stays unconfirmed.</p>
 <p><img alt="The Confirm Held Order window, with the waiting window reason and the Approve button" src="../_images/vco_13_confirmare_retinuta.en.png" /></p>
-<p><strong>Warning:</strong> this stop acts only on the <strong>Confirm</strong> button on the form. <strong>Actions → Confirm Orders</strong> from the list, the online signature or the online payment confirm the quotation without this check, and the waiting window reason closes. The rules before delivery apply in that case too.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This stop acts only on the <strong>Confirm</strong> button on the form. <strong>Actions → Confirm Orders</strong> from the list, the online signature or the online payment confirm the quotation without this check, and the waiting window reason closes. The rules before delivery apply in that case too.</p>
+</div>
 </section>
 <section id="lucrati-coada-zilnica">
 <span id="6-lucrați-coada-zilnică"></span><h2>6. Work through the daily queue<a class="headerlink" href="#lucrati-coada-zilnica" title="Link to this heading">¶</a></h2>
@@ -1039,7 +1051,10 @@
 <p><img alt="The Send to Carrier window, with the held order and the reason" src="../_images/vco_11_trimite_la_curier.en.png" /></p>
 <p><img alt="Validate Deliveries, with the notification that names the hold reason" src="../_images/vco_12_validare_livrari.en.png" /></p>
 <p>For <strong>High cash on delivery</strong>, the courier verification evaluates the amount still to collect. It subtracts the online payments that are done or authorized. An order without a carrier is not cash on delivery.</p>
-<p><strong>Warning:</strong> any order with a carrier that is not paid is counted as cash on delivery, even when the customer has credit terms. You approve such orders manually.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Any order with a carrier that is not paid is counted as cash on delivery, even when the customer has credit terms. You approve such orders manually.</p>
+</div>
 <p>Without this function, cash on delivery is recognized only if the payment of the order is of the cash on delivery type.</p>
 </section>
 <section id="cazuri-speciale">

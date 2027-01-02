@@ -871,7 +871,10 @@
 <span id="comandă-de-vânzare-în-valută"></span><h1>Comandă de vânzare în valută<a class="headerlink" href="#comanda-de-vanzare-in-valuta" title="Link to this heading">¶</a></h1>
 <p>Acest articol este pentru firmele care negociază prețurile în valută, de exemplu în euro, dar facturează în lei.</p>
 <p>Fără modulul Terrabit, factura preia moneda comenzii. Cu modulul, factura primește moneda jurnalului ales pe comandă. Dacă nu există o astfel de monedă, factura este în lei. Odoo convertește prețurile din comandă în moneda facturii.</p>
-<p><strong>Atenție:</strong> regula se aplică tuturor facturilor create din comenzile de vânzare.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Regula se aplică tuturor facturilor create din comenzile de vânzare.</p>
+</div>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -882,7 +885,10 @@
 <li><p>Aveți dreptul de a crea facturi.</p></li>
 <li><p>Pentru avansuri, câmpul <strong>Cont plată în avans</strong> este completat în <strong>Contabilitate → Configurare → Setări</strong>. Cereți contul de la contabil.</p></li>
 </ul>
-<p><strong>Atenție:</strong> la importul automat de la BNR, Odoo înregistrează cursul cu data zilei următoare publicării. Îl aplică deci cu o zi mai târziu decât la introducerea manuală. Verificați <strong>Curs client</strong> pe fiecare factură. Dacă diferă de cursul cerut, scrieți cursul corect.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>La importul automat de la BNR, Odoo înregistrează cursul cu data zilei următoare publicării. Îl aplică deci cu o zi mai târziu decât la introducerea manuală. Verificați <strong>Curs client</strong> pe fiecare factură. Dacă diferă de cursul cerut, scrieți cursul corect.</p>
+</div>
 </section>
 <section id="creati-comanda-in-valuta">
 <span id="1-creați-comanda-în-valută"></span><h2>1. Creați comanda în valută<a class="headerlink" href="#creati-comanda-in-valuta" title="Link to this heading">¶</a></h2>
@@ -914,7 +920,10 @@
 <p><img alt="Factura ciornă în lei, cu Curs client și prețul convertit" src="../_images/cvv_03_factura_lei.png" /></p>
 <p>Odoo folosește cursul valabil la data facturii, adică ultimul curs cu o dată anterioară. Dacă toată marfa a fost livrată într-o singură zi, înainte de factură, folosește cursul valabil în ziua livrării. La livrări în zile diferite, verificați cursul fiecărei livrări.</p>
 <p>La o livrare parțială, verificați <strong>Curs client</strong>. Sau facturați separat cantitatea livrată.</p>
-<p><strong>Atenție:</strong> comparați cursul folosit cu ultimul curs comunicat de BNR înainte de ziua livrării. Dacă factura este emisă înainte de livrare, comparați cu ultimul curs dinaintea datei facturii.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Comparați cursul folosit cu ultimul curs comunicat de BNR înainte de ziua livrării. Dacă factura este emisă înainte de livrare, comparați cu ultimul curs dinaintea datei facturii.</p>
+</div>
 </section>
 <section id="completati-data-facturii">
 <span id="3-completați-data-facturii"></span><h2>3. Completați data facturii<a class="headerlink" href="#completati-data-facturii" title="Link to this heading">¶</a></h2>
@@ -926,7 +935,10 @@
 <p>Când modificați <strong>Data facturii</strong>, Odoo recalculează cursul și prețurile. Recalcularea pornește din prețul din comandă și ține cont de unitatea de măsură a liniei.</p>
 <p><img alt="Factura cu data schimbată și prețul recalculat" src="../_images/cvv_04_data_facturii.png" /></p>
 <p>După salvare poate apărea mesajul <strong>Data la care devine exigibilă taxa s-a schimbat</strong>, deși prețurile sunt deja recalculate. Verificați prețurile. Dacă aveți un curs convenit, nu apăsați <strong>Convertește din nou la cursul curent</strong>.</p>
-<p><strong>Atenție:</strong> la schimbarea datei se pierd prețurile modificate manual pe liniile venite din comandă. Completați întâi data, apoi modificați prețurile.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>La schimbarea datei se pierd prețurile modificate manual pe liniile venite din comandă. Completați întâi data, apoi modificați prețurile.</p>
+</div>
 <p>Liniile adăugate manual pe factură nu sunt recalculate de modul.</p>
 </section>
 <section id="introduceti-cursul-convenit-cu-clientul">

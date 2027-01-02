@@ -873,7 +873,10 @@
 <li><p>Create the analytic account of the project in <strong>Accounting → Configuration → Analytic Accounting</strong>.</p></li>
 <li><p>Check the type of accounts 475110 and 475120. The correct types are <strong>Current Liabilities</strong> and <strong>Non-current Liabilities</strong>, in this order, not <strong>Other Income</strong>.</p></li>
 </ul>
-<p><strong>Warning:</strong> with the type <strong>Other Income</strong>, the deferred grant appears in the result. Ask the accountant to correct the type before the first tranche.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>With the type <strong>Other Income</strong>, the deferred grant appears in the result. Ask the accountant to correct the type before the first tranche.</p>
+</div>
 </section>
 <section id="creati-contractul-de-finantare">
 <span id="1-creați-contractul-de-finanțare"></span><h2>1. Create the financing contract<a class="headerlink" href="#creati-contractul-de-finantare" title="Link to this heading">¶</a></h2>
@@ -909,7 +912,10 @@
 </section>
 <section id="inregistrati-transa-primita">
 <span id="4-înregistrați-tranșa-primită"></span><h2>4. Record the received tranche<a class="headerlink" href="#inregistrati-transa-primita" title="Link to this heading">¶</a></h2>
-<p><strong>Warning:</strong> <strong>Post</strong> directly posts the entry for the receipt in the bank. Use the button only after the money arrives.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p><strong>Post</strong> directly posts the entry for the receipt in the bank. Use the button only after the money arrives.</p>
+</div>
 <ul class="simple">
 <li><p>On the <strong>Received Tranches</strong> tab, click <strong>Add a line</strong>.</p></li>
 <li><p>Fill in <strong>Tranche Name</strong>, <strong>Date Received</strong> and <strong>Amount Received</strong>, then save.</p></li>
@@ -939,7 +945,10 @@
 </div>
 <p>If the receipt also appears in the bank statement, do not record it a second time. Ask the accountant how to reconcile the statement line with the tranche entry.</p>
 <p>Odoo 20 does not record the receivable for an amount that is due but not collected. The accountant records it manually (445100 = 475110 or 475120).</p>
-<p><strong>Warning:</strong> if this entry exists, <strong>Post</strong> on the tranche doubles account 475. Decide in advance how the receivable is closed.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If this entry exists, <strong>Post</strong> on the tranche doubles account 475. Decide in advance how the receivable is closed.</p>
+</div>
 </section>
 <section id="inregistrati-cheltuielile-si-actualizati-eligibilitatea">
 <span id="5-înregistrați-cheltuielile-și-actualizați-eligibilitatea"></span><h2>5. Record the expenses and update the eligibility<a class="headerlink" href="#inregistrati-cheltuielile-si-actualizati-eligibilitatea" title="Link to this heading">¶</a></h2>
@@ -983,7 +992,10 @@
 </tbody>
 </table>
 </div>
-<p><strong>Warning:</strong> Odoo does not check if the amount exceeds the remaining deferred income. Compare the amount with <strong>Remaining Deferred (475/131)</strong>. The field shows only the posted tranches in the contract, not the receivable recorded manually.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo does not check if the amount exceeds the remaining deferred income. Compare the amount with <strong>Remaining Deferred (475/131)</strong>. The field shows only the posted tranches in the contract, not the receivable recorded manually.</p>
+</div>
 <p>There is also a scheduled action for monthly recognition for asset grants, which is off by default. It calculates by the duration of the project, not by the depreciation. Turn it on only with the agreement of the accountant.</p>
 <p>The continuation, with steps 7–9, is in <a class="reference internal" href="subventii-cereri-de-rambursare.html"><span class="std std-doc">The reimbursement request and completion</span></a>.</p>
 </section>

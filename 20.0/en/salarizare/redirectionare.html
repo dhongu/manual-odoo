@@ -889,13 +889,22 @@
 <li><p>Fill in <strong>Applies From</strong> and <strong>Applies Until</strong>.</p></li>
 </ul>
 <p><img alt="The redirection form, with the employee, the type, the beneficiary, the CIF, the share and the period framed" src="../_images/red_formular.png" /></p>
-<p><strong>Warning:</strong> the share field starts at 3.5. For an entity, change it, otherwise Odoo does not save.</p>
-<p><strong>Warning:</strong> always fill in the end date. Without it, the redirection applies without a limit.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The share field starts at 3.5. For an entity, change it, otherwise Odoo does not save.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Always fill in the end date. Without it, the redirection applies without a limit.</p>
+</div>
 <p>Check the CIF carefully. Odoo also accepts a wrong one, and D112 rejects it only when the file is generated.</p>
 <p>For a private scholarship, choose <strong>Private Scholarship</strong>. Fill in the CNP of the beneficiary, the number and date of the contract, then the share, at most 3.5.</p>
 <p>The law allows several beneficiaries. Odoo accepts at most one entity and one scholarship in the same period. Their shares added together do not exceed 3.5.</p>
 <p>The law allows up to 3.5% also for a single entity. In Odoo, the share of an entity is only 1 or 2. For a share of 3.5% to one entity, do not accept the request through Odoo. The employee can use form 230.</p>
-<p><strong>Warning:</strong> Odoo generates D112 for a scholarship only if there is also an entity. This is a limit of the program, not of the law.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo generates D112 for a scholarship only if there is also an entity. This is a limit of the program, not of the law.</p>
+</div>
 <p>The scholarship beneficiary cannot be a relative by blood or by marriage up to the fourth degree.</p>
 </section>
 <section id="pregatiti-nota-contabila">
@@ -934,7 +943,10 @@
 </ul>
 <p><img alt="The D112 declaration, with the income tax total and the Generate XML button framed" src="../_images/red_d112.png" /></p>
 <p><strong>Total Income Tax</strong> shows the whole income tax, here 690 lei. The redirected amount reduces the tax to pay only in the XML file: here 676 lei.</p>
-<p><strong>Warning:</strong> the declaration screen does not show the beneficiary. Check the name, the CIF, the share and the amount in the XML file.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The declaration screen does not show the beneficiary. Check the name, the CIF, the share and the amount in the XML file.</p>
+</div>
 <p>Odoo takes over the redirection when it adds the line of the employee to the declaration. If you change it, click <strong>Reset</strong>, delete the line and click <strong>Compute</strong>.</p>
 </section>
 <section id="platiti-beneficiarii">

@@ -895,7 +895,10 @@
 <span id="2-deblocați-o-factură-neindexată"></span><h2>2. Deblocați o factură neindexată<a class="headerlink" href="#deblocati-o-factura-neindexata" title="Link to this heading">¶</a></h2>
 <p>Starea <strong>Neindexat</strong> apare când ANAF nu a răspuns cu un index. Odoo caută factura în SPV la sincronizarea următoare.</p>
 <p>După mai mult de 3 zile, Odoo marchează factura <strong>Respins</strong> și cere să o duplicați.</p>
-<p><strong>Atenție:</strong> nu duplicați factura imediat, deoarece rămân două facturi confirmate pentru aceeași vânzare.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Nu duplicați factura imediat, deoarece rămân două facturi confirmate pentru aceeași vânzare.</p>
+</div>
 <ul class="simple">
 <li><p>Căutați factura în SPV.</p></li>
 <li><p>Dacă factura există în SPV, nu o retrimiteți și anunțați contabilul.</p></li>
@@ -917,7 +920,10 @@
 <li><p>sunt din ultimele 30 de zile, fără cele de azi;</p></li>
 <li><p>sunt pentru clienți din România.</p></li>
 </ul>
-<p><strong>Atenție:</strong> trimiterea automată este activă de la instalare. Corectați o factură înainte de ziua următoare.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Trimiterea automată este activă de la instalare. Corectați o factură înainte de ziua următoare.</p>
+</div>
 <p>Termenul de trimitere este de cel mult 5 zile lucrătoare de la emitere. Verificați zilnic facturile fără stare, deoarece trimiterea automată poate trimite o factură și după termen.</p>
 <p>Odoo reîncearcă de cel mult 3 ori o trimitere eșuată. Odoo nu retrimite singur facturile <strong>Respins</strong>.</p>
 <p>După <strong>Validat</strong>, Odoo trimite factura pe e-mail, dacă nu a plecat deja și clientul are e-mailul ca metodă de trimitere. Administratorul oprește e-mailul cu <strong>Trimite în SPV fără email (cron)</strong>. Un raport al trimiterilor ajunge la adresele din <strong>Email raport cron SPV</strong>.</p>

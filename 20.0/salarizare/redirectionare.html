@@ -894,13 +894,22 @@
 <li><p>Completați <strong>Se aplică de la</strong> și <strong>Se aplică până la</strong>.</p></li>
 </ul>
 <p><img alt="Formularul redirecționării, cu angajatul, tipul, beneficiarul, CIF-ul, cota și perioada încadrate" src="../_images/red_formular.png" /></p>
-<p><strong>Atenție:</strong> câmpul cotei pornește de la 3,5. La o entitate, schimbați-l, altfel Odoo nu salvează.</p>
-<p><strong>Atenție:</strong> completați mereu data de sfârșit. Fără ea, redirecționarea se aplică fără limită.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Câmpul cotei pornește de la 3,5. La o entitate, schimbați-l, altfel Odoo nu salvează.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Completați mereu data de sfârșit. Fără ea, redirecționarea se aplică fără limită.</p>
+</div>
 <p>Verificați cu atenție CIF-ul. Odoo îl acceptă și greșit, iar D112 îl respinge abia la generarea fișierului.</p>
 <p>Pentru o bursă privată, alegeți <strong>Bursă privată</strong>. Completați CNP-ul beneficiarului, numărul și data contractului, apoi cota, cel mult 3,5.</p>
 <p>Legea permite mai mulți beneficiari. Odoo acceptă cel mult o entitate și o bursă în aceeași perioadă. Cotele lor însumate nu depășesc 3,5.</p>
 <p>Legea permite până la 3,5% și pentru o singură entitate. În Odoo, cota unei entități este doar 1 sau 2. Pentru o cotă de 3,5% către o entitate, nu acceptați cererea prin Odoo. Salariatul poate folosi formularul 230.</p>
-<p><strong>Atenție:</strong> Odoo generează D112 pentru o bursă doar dacă există și o entitate. Este o limită a programului, nu a legii.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo generează D112 pentru o bursă doar dacă există și o entitate. Este o limită a programului, nu a legii.</p>
+</div>
 <p>Beneficiarul bursei nu poate fi rudă sau afin până la gradul al IV-lea.</p>
 </section>
 <section id="pregatiti-nota-contabila">
@@ -939,7 +948,10 @@
 </ul>
 <p><img alt="Declarația D112, cu totalul impozitului și butonul Generează XML încadrate" src="../_images/red_d112.png" /></p>
 <p><strong>Total impozit venit</strong> arată impozitul întreg, aici 690 lei. Suma redirecționată scade impozitul de plată numai în fișierul XML: aici 676 lei.</p>
-<p><strong>Atenție:</strong> ecranul declarației nu arată beneficiarul. Verificați în fișierul XML denumirea, CIF-ul, cota și suma.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Ecranul declarației nu arată beneficiarul. Verificați în fișierul XML denumirea, CIF-ul, cota și suma.</p>
+</div>
 <p>Odoo preia redirecționarea când adaugă linia angajatului în declarație. Dacă o schimbați, apăsați <strong>Resetează</strong>, ștergeți linia și apăsați <strong>Calculează</strong>.</p>
 </section>
 <section id="platiti-beneficiarii">

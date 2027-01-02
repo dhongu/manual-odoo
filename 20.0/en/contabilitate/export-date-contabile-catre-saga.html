@@ -895,7 +895,10 @@
 <li><p>Keep <strong>Options</strong> as in the previous month.</p></li>
 <li><p>Click <strong>Export</strong> and wait until it is finished.</p></li>
 </ul>
-<p><strong>Warning:</strong> with <strong>Ignore Errors</strong> selected, the export continues past the documents with errors. Read the messages after the export.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>With <strong>Ignore Errors</strong> selected, the export continues past the documents with errors. Read the messages after the export.</p>
+</div>
 <p>If the export stops at a step, click <strong>Generate the remaining parts</strong>.</p>
 <p><img alt="The Export Saga window filled in for November 2026" src="../_images/sag_02_fereastra_export.png" /></p>
 </section>
@@ -914,7 +917,10 @@
 <li><p>Scroll to <strong>Reconciliation (revenue vs. exported total)</strong>.</p></li>
 <li><p><strong>Difference</strong> must be zero, or you must be able to explain it. The check covers only the revenue.</p></li>
 </ul>
-<p><strong>Warning:</strong> do not click <strong>Send to SAGA</strong> for the manual import. The button sends the files directly to SAGA.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Do not click <strong>Send to SAGA</strong> for the manual import. The button sends the files directly to SAGA.</p>
+</div>
 <p><img alt="The control total, with a difference of zero and the Send to SAGA button" src="../_images/sag_04_control_total.png" /></p>
 </section>
 <section id="importati-fisierele-in-saga">
@@ -958,7 +964,10 @@
 </tbody>
 </table>
 </div>
-<p><strong>Warning:</strong> do not import the same invoices or the same partners from both XML and DBF. Do not import the NC_ files of the bank and cash journals: their operations are in I_ and P_.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Do not import the same invoices or the same partners from both XML and DBF. Do not import the NC_ files of the bank and cash journals: their operations are in I_ and P_.</p>
+</div>
 <p>Do not redo in SAGA the currency revaluation, the depreciation or the 471/472 deferral entries, if the entries come from Odoo.</p>
 <p>After the import, compare the trial balance in SAGA with the one in Odoo, including VAT, 401, 4111 and 512.</p>
 <p>The file names in the archive can be slightly different, depending on the journals. Only the files with documents appear in the archive.</p>
@@ -974,7 +983,10 @@
 <li><p>Click <strong>Download</strong> for the old archive, or <strong>Export again</strong> for the same interval and the same options.</p></li>
 </ul>
 <p><img alt="The saved export, with the Download and Export again buttons" src="../_images/sag_06_export_salvat.png" /></p>
-<p><strong>Warning:</strong> if the month is already in SAGA, import from the new archive only the documents that are missing.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If the month is already in SAGA, import from the new archive only the documents that are missing.</p>
+</div>
 </section>
 <section id="cazuri-speciale">
 <h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>

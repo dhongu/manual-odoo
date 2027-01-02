@@ -899,7 +899,10 @@
 </table>
 </div>
 <p>The measures (quantities and amounts) are the standard Odoo measures. If you have the full accounting app, the <strong>Invoicing</strong> menu is named <strong>Accounting</strong>.</p>
-<p><strong>Warning:</strong> <strong>Margin</strong> and <strong>Inventory Value</strong> use the current cost of the product, not the cost on the invoice date. Do not use them as an accounting result.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p><strong>Margin</strong> and <strong>Inventory Value</strong> use the current cost of the product, not the cost on the invoice date. Do not use them as an accounting result.</p>
+</div>
 <p>You cannot compare the analysis directly with the trial balance. It does not include income recorded without an invoice and manual entries, but it includes down payment invoices.</p>
 <p>The analysis and the <strong>History</strong> tab do not replace the VAT journals and are not a basis for tax returns.</p>
 <section id="inainte-de-a-incepe">
@@ -936,7 +939,10 @@
 <p>If you have just validated invoices, click <strong>Refresh</strong> under the table.</p>
 <p><img alt="Product form, History tab: the years 2026, 2025 and 2024 with Qty In and Qty Out, the Invoiced button at the top and the Refresh button under the table" src="../_images/avf_01_produs_istoric.en.png" /></p>
 <p>These are invoiced quantities, not stock quantities. They can differ from receipts and deliveries. For stock, use the reports in <strong>Inventory</strong>.</p>
-<p><strong>Warning:</strong> a credit note only for the price, with a quantity on the product line, also decreases the quantity in the history.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A credit note only for the price, with a quantity on the product line, also decreases the quantity in the history.</p>
+</div>
 </section>
 <section id="ce-cantitate-si-ce-valoare-am-facturat-dintr-un-produs-pe-ani">
 <span id="2-ce-cantitate-și-ce-valoare-am-facturat-dintr-un-produs-pe-ani"></span><h2>2. What quantity and what amount of a product did we invoice, by year?<a class="headerlink" href="#ce-cantitate-si-ce-valoare-am-facturat-dintr-un-produs-pe-ani" title="Link to this heading">¶</a></h2>
@@ -964,7 +970,10 @@
 <li><p>In the search bar, remove only the grouping by month.</p></li>
 <li><p>Under <strong>Group By</strong>, select <strong>Region</strong>.</p></li>
 </ul>
-<p><strong>Warning:</strong> if you remove the <strong>Customers</strong> filter, vendor bills also appear, with a minus sign.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>If you remove the <strong>Customers</strong> filter, vendor bills also appear, with a minus sign.</p>
+</div>
 <p><img alt="Invoices Analysis with the Invoiced and Customers filters, grouped by Region: three counties in rows and the product categories in columns" src="../_images/avf_03_analiza_judet.en.png" /></p>
 <p>The county is the one on the form of the customer company, as it is filled in today. If you change the address, the distribution of old invoices also changes.</p>
 <p>With the <strong>Product</strong> grouping, you see the sales by product, in the same report.</p>

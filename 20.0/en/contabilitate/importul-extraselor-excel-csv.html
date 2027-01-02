@@ -940,7 +940,10 @@
 <li><p>click <strong>Test</strong>, then <strong>Import</strong>.</p></li>
 </ul>
 <p><img alt="Matching the foreign currency columns and the Dot decimals separator" src="../_images/iex2_05.png" /></p>
-<p><strong>Warning:</strong> with a decimal comma, the import stops with an error. With a dot in the file and the separator left on <strong>Comma</strong>, the amounts are wrong, without a warning.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>With a decimal comma, the import stops with an error. With a dot in the file and the separator left on <strong>Comma</strong>, the amounts are wrong, without a warning.</p>
+</div>
 <p>Odoo calculates the amount in lei with the last exchange rate recorded before the transaction date. Check that it is the BNR (National Bank of Romania) rate of the previous banking day (see <a class="reference internal" href="monede-si-cursuri.html"><span class="std std-doc">Currencies and exchange rates</span></a>). In the example, 200.00 euros on 18 December, at the rate of 5.10 lei from 17 December, give 1,020.00 lei. The fee of 12.50 lei is already in lei. The balance goes from 23,010.00 to 21,977.50 lei.</p>
 <p>Compare the amount in lei with the amount in the bank statement. The bank usually uses its own rate, and the lei account must decrease by exactly the amount that the bank debited. If the amount differs:</p>
 <ul class="simple">

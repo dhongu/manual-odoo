@@ -878,7 +878,10 @@
 <li><p>Creați contul analitic al proiectului în <strong>Contabilitate → Configurare → Contabilitate analitică</strong>.</p></li>
 <li><p>Verificați tipul conturilor 475110 și 475120. Tipul corect este <strong>Datorii Curente</strong>, respectiv <strong>Pasivele Imobilizate</strong>, nu <strong>Alte venituri</strong>.</p></li>
 </ul>
-<p><strong>Atenție:</strong> cu tipul <strong>Alte venituri</strong>, subvenția amânată apare în rezultat. Cereți contabilului să corecteze tipul înainte de prima tranșă.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Cu tipul <strong>Alte venituri</strong>, subvenția amânată apare în rezultat. Cereți contabilului să corecteze tipul înainte de prima tranșă.</p>
+</div>
 </section>
 <section id="creati-contractul-de-finantare">
 <span id="1-creați-contractul-de-finanțare"></span><h2>1. Creați contractul de finanțare<a class="headerlink" href="#creati-contractul-de-finantare" title="Link to this heading">¶</a></h2>
@@ -914,7 +917,10 @@
 </section>
 <section id="inregistrati-transa-primita">
 <span id="4-înregistrați-tranșa-primită"></span><h2>4. Înregistrați tranșa primită<a class="headerlink" href="#inregistrati-transa-primita" title="Link to this heading">¶</a></h2>
-<p><strong>Atenție:</strong> <strong>Contabilizează</strong> postează direct nota de încasare în bancă. Folosiți butonul numai după ce banii au intrat.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p><strong>Contabilizează</strong> postează direct nota de încasare în bancă. Folosiți butonul numai după ce banii au intrat.</p>
+</div>
 <ul class="simple">
 <li><p>În pagina <strong>Tranșe primite</strong>, apăsați <strong>Adăugă o linie</strong>.</p></li>
 <li><p>Completați <strong>Denumire tranșă</strong>, <strong>Data primirii</strong> și <strong>Sumă primită</strong>, apoi salvați.</p></li>
@@ -944,7 +950,10 @@
 </div>
 <p>Dacă încasarea apare și în extrasul bancar, nu o înregistrați a doua oară. Cereți contabilului cum se reconciliază linia de extras cu nota tranșei.</p>
 <p>Odoo 20 nu înregistrează creanța pentru o sumă cuvenită, dar neîncasată. Contabilul o înregistrează manual (445100 = 475110 sau 475120).</p>
-<p><strong>Atenție:</strong> dacă există această notă, <strong>Contabilizează</strong> pe tranșă dublează contul 475. Stabiliți înainte cum se închide creanța.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Dacă există această notă, <strong>Contabilizează</strong> pe tranșă dublează contul 475. Stabiliți înainte cum se închide creanța.</p>
+</div>
 </section>
 <section id="inregistrati-cheltuielile-si-actualizati-eligibilitatea">
 <span id="5-înregistrați-cheltuielile-și-actualizați-eligibilitatea"></span><h2>5. Înregistrați cheltuielile și actualizați eligibilitatea<a class="headerlink" href="#inregistrati-cheltuielile-si-actualizati-eligibilitatea" title="Link to this heading">¶</a></h2>
@@ -988,7 +997,10 @@
 </tbody>
 </table>
 </div>
-<p><strong>Atenție:</strong> Odoo nu verifică dacă suma depășește venitul rămas amânat. Comparați suma cu <strong>Rămas amânat (475/131)</strong>. Câmpul arată numai tranșele contabilizate din contract, nu și creanța înregistrată manual.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo nu verifică dacă suma depășește venitul rămas amânat. Comparați suma cu <strong>Rămas amânat (475/131)</strong>. Câmpul arată numai tranșele contabilizate din contract, nu și creanța înregistrată manual.</p>
+</div>
 <p>Există și o acțiune programată de recunoaștere lunară pentru subvențiile de active, dezactivată implicit. Ea calculează după durata proiectului, nu după amortizare. Activați-o numai cu acordul contabilului.</p>
 <p>Continuarea, cu pașii 7–9, este în <a class="reference internal" href="subventii-cereri-de-rambursare.html"><span class="std std-doc">Cererea de rambursare și finalizarea</span></a>.</p>
 </section>

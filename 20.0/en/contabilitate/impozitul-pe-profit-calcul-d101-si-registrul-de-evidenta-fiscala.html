@@ -935,16 +935,25 @@
 <li><p>If you have carried-forward losses, click <strong>Suggest Loss Deduction</strong>.</p></li>
 </ul>
 <p><img alt="The accounting result, the tax adjustments and the button for deducting the loss" src="../_images/imp_04_rezultat_ajustari.png" /></p>
-<p><strong>Warning:</strong> without this button, the deducted loss stays 0 and the tax is higher.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Without this button, the deducted loss stays 0 and the tax is higher.</p>
+</div>
 <p><img alt="The carried-forward loss, the deducted loss and the taxable base" src="../_images/imp_05_pierdere_baza.png" /></p>
 <p><img alt="The calculated tax and the amount to pay" src="../_images/imp_06_impozit_de_plata.png" /></p>
-<p><strong>Warning:</strong> for the Q2, Q3 and annual calculation, fill in <strong>Tax Due for Prior Quarters (YTD)</strong> with the tax declared with D100 for the same year. Odoo does not take it automatically. Otherwise, the entry records the tax a second time.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>For the Q2, Q3 and annual calculation, fill in <strong>Tax Due for Prior Quarters (YTD)</strong> with the tax declared with D100 for the same year. Odoo does not take it automatically. Otherwise, the entry records the tax a second time.</p>
+</div>
 <p>In the example, the base is 69,087 lei, and the tax to pay is 11,054 lei.</p>
 <p>The <strong>Tax Rate (%)</strong> field can show 1600. The calculation uses 16%.</p>
 </section>
 <section id="postati-calculul">
 <span id="5-postați-calculul"></span><h2>5. Post the calculation<a class="headerlink" href="#postati-calculul" title="Link to this heading">¶</a></h2>
-<p><strong>Warning:</strong> the button creates the journal entry and locks the calculation.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The button creates the journal entry and locks the calculation.</p>
+</div>
 <ul class="simple">
 <li><p>Click <strong>Post Accounting Note (Dr 691 = Cr 441)</strong>.</p></li>
 </ul>
@@ -977,8 +986,14 @@
 <li><p>Close 697 on 121.</p></li>
 <li><p>Fill in the declaration manually: D100 for quarters I–III, D101 at the end of the year.</p></li>
 </ul>
-<p><strong>Warning:</strong> do not click <strong>Post Accounting Note (Dr 691 = Cr 441)</strong>. Odoo would also record the corporate income tax.</p>
-<p><strong>Warning:</strong> Odoo does not include the minimum tax in D100 and does not generate D101 from a draft calculation. If you generate D100 for other obligations, add the minimum tax before submission.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Do not click <strong>Post Accounting Note (Dr 691 = Cr 441)</strong>. Odoo would also record the corporate income tax.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo does not include the minimum tax in D100 and does not generate D101 from a draft calculation. If you generate D100 for other obligations, add the minimum tax before submission.</p>
+</div>
 <p>The final rows of the register start from the 16% tax, not from the minimum tax. Do not use the amount to pay or to recover from the register. Write down the minimum tax due separately.</p>
 <p>If you deducted a loss, subtract it in your own records. Odoo subtracts it from the list only at posting, so the next year it proposes the same amount again. Correct the amount manually.</p>
 <p>For the next period, enter in <strong>Tax Due for Prior Quarters (YTD)</strong> all the tax due, including the minimum tax.</p>

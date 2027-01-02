@@ -896,7 +896,10 @@
 <p><img alt="The order confirmed by the approver" src="../../_images/credit_13_confirmare_aprobator.png" /></p>
 <p><img alt="The Other Info tab of the quotation, with the Allow Over Credit checkbox" src="../../_images/credit_06_sale_order_allow_overcredit.png" /></p>
 <p>The checkbox is visible only to approvers. On save, Odoo keeps the order value as the approved amount.</p>
-<p><strong>Warning:</strong> if you select it during creation, before the first save, Odoo does not keep an amount. The approval then covers any value.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>If you select it during creation, before the first save, Odoo does not keep an amount. The approval then covers any value.</p>
+</div>
 <p>The same happens for new orders that the approver imports with the checkbox selected. On duplication, Odoo does not copy the checkbox.</p>
 <p>Only the approver can select the checkbox, also through import. If another user imports an order with the checkbox selected, Odoo refuses the import:</p>
 <p><strong>“Only the members of the group ‘Can approve sale order over credit limit’ can set ‘Allow Over Credit?’ or the approved amount on an order.”</strong></p>

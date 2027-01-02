@@ -927,7 +927,10 @@
 <li><p>In the <strong>Collect Payment</strong> window, check the amount to collect and click <strong>Confirm Payment</strong> (①).</p></li>
 </ul>
 <p><img alt="The Collect Payment window, with the amount of 1,119.25 lei to collect" src="../_images/rbs_09_incaseaza.png" /></p>
-<p><strong>Warning:</strong> this window is only a reminder. The <strong>Confirm Payment</strong> button records no money. The order remains unpaid until you validate the courier’s statement.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This window is only a reminder. The <strong>Confirm Payment</strong> button records no money. The order remains unpaid until you validate the courier’s statement.</p>
+</div>
 </section>
 <section id="emiteti-factura">
 <span id="3-emiteți-factura"></span><h2>3. Issue the invoice<a class="headerlink" href="#emiteti-factura" title="Link to this heading">¶</a></h2>
@@ -938,7 +941,10 @@
 <p>Fill in the AWB on the delivery before you confirm the invoice. Otherwise, the reference remains the order number or the invoice number.</p>
 <p><img alt="The order invoice, with the AWB number in Payment Reference" src="../_images/rbs_10_factura.png" /></p>
 <p>In Romania, issue an invoice for each order and send it to RO e-Factura, also for private individuals. In this flow, Odoo does not issue a fiscal receipt.</p>
-<p><strong>Warning:</strong> in Romania, if you deliver with the company car or the customer pays at your premises, in cash or by card, issue a fiscal receipt. For delivery by courier, confirm with the accountant that the exception for mail-order sales applies to you.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>In Romania, if you deliver with the company car or the customer pays at your premises, in cash or by card, issue a fiscal receipt. For delivery by courier, confirm with the accountant that the exception for mail-order sales applies to you.</p>
+</div>
 </section>
 <section id="inregistrati-situatia-curierului">
 <span id="4-înregistrați-situația-curierului"></span><h2>4. Record the courier’s statement<a class="headerlink" href="#inregistrati-situatia-curierului" title="Link to this heading">¶</a></h2>
@@ -954,7 +960,10 @@
 <p>The <strong>Done</strong> state means that the line amount is equal to the order amount, the invoice is paid and the payment is created. The payment date is the date recorded at validation, so validate the statement in the month in which you received it.</p>
 <p>The <strong>Error</strong> state means that the amount differs, even by one ban, or that the reference was not found. Nothing is recorded. Clarify the difference with the courier.</p>
 <p>The lines in this list are temporary. Validate them in the same session and keep the courier’s file as a supporting document.</p>
-<p><strong>Warning:</strong> if you enter only the number of an order that has no Cash on Delivery transaction, Odoo creates one with the amount on the line, without comparing it with the order total. First check that the order is Cash on Delivery and that it was not already paid in another way.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If you enter only the number of an order that has no Cash on Delivery transaction, Odoo creates one with the amount on the line, without comparing it with the order total. First check that the order is Cash on Delivery and that it was not already paid in another way.</p>
+</div>
 <p>Do not manually set the Cash on Delivery payment as done. Odoo refuses this, so that the amount is not recorded twice.</p>
 </section>
 <section id="verificati-nota-platii">

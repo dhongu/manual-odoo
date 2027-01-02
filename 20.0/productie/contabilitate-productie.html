@@ -914,7 +914,10 @@
 </table>
 </div>
 <p><img alt="Categoria Produse finite, cu evaluarea, metoda de cost și conturile 345, 711 și 7015" src="../_images/cpr_11_categorie.png" /></p>
-<p><strong>Atenție:</strong> o categorie nouă pornește cu 301 la stoc și 607 la cheltuieli. Dacă le lăsați așa, consumul ajunge pe 607, iar produsul finit ajunge pe 301. Detalii găsiți în <a class="reference internal" href="../inventar/categorii-de-produse.html"><span class="std std-doc">Categorii de produse</span></a>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>O categorie nouă pornește cu 301 la stoc și 607 la cheltuieli. Dacă le lăsați așa, consumul ajunge pe 607, iar produsul finit ajunge pe 301. Detalii găsiți în <a class="reference internal" href="../inventar/categorii-de-produse.html"><span class="std std-doc">Categorii de produse</span></a>.</p>
+</div>
 </section>
 <section id="verificati-contul-711-si-locatia-de-productie">
 <span id="2-verificați-contul-711-și-locația-de-producție"></span><h2>2. Verificați contul 711 și locația de producție<a class="headerlink" href="#verificati-contul-711-si-locatia-de-productie" title="Link to this heading">¶</a></h2>
@@ -929,7 +932,10 @@
 <li><p>Verificați că <strong>Costul producției</strong> ① este gol.</p></li>
 </ul>
 <p><img alt="Locația de producție, cu câmpul Costul producției gol" src="../_images/cpr_13_locatie.png" /></p>
-<p><strong>Atenție:</strong> un cont completat aici înlocuiește atât 601 la consum, cât și 711 la obținere. Nu puneți 331: contul 331 se mișcă numai la sfârșitul perioadei, prin 711.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Un cont completat aici înlocuiește atât 601 la consum, cât și 711 la obținere. Nu puneți 331: contul 331 se mișcă numai la sfârșitul perioadei, prin 711.</p>
+</div>
 </section>
 <section id="finalizati-comanda-de-productie">
 <span id="3-finalizați-comanda-de-producție"></span><h2>3. Finalizați comanda de producție<a class="headerlink" href="#finalizati-comanda-de-productie" title="Link to this heading">¶</a></h2>
@@ -939,7 +945,10 @@
 <li><p>Apăsați <strong>Produce</strong>.</p></li>
 </ul>
 <p><img alt="Comanda de 10 bucăți terminată, cu durata reală de 5 ore" src="../_images/cpr_14_manopera.png" /></p>
-<p><strong>Atenție:</strong> notele poartă data la care apăsați <strong>Produce</strong>, nu data la care s-a lucrat. Terminați în Odoo comenzile lunii înainte de sfârșitul ei. O comandă închisă pe 2 ianuarie are notele în ianuarie.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Notele poartă data la care apăsați <strong>Produce</strong>, nu data la care s-a lucrat. Terminați în Odoo comenzile lunii înainte de sfârșitul ei. O comandă închisă pe 2 ianuarie are notele în ianuarie.</p>
+</div>
 </section>
 <section id="verificati-notele-comenzii">
 <span id="4-verificați-notele-comenzii"></span><h2>4. Verificați notele comenzii<a class="headerlink" href="#verificati-notele-comenzii" title="Link to this heading">¶</a></h2>
@@ -989,14 +998,20 @@
 </ul>
 <p><img alt="Factura de client, cu liniile 345 și 711 de 600,00 lei" src="../_images/cpr_17_factura.png" /></p>
 <p>Venitul din vânzare este separat, pe 7015 (1.000,00 lei). Câștigul celor 4 bucăți este 400,00 lei.</p>
-<p><strong>Atenție:</strong> dacă livrați în decembrie și facturați în ianuarie, produsele rămân în 345 la 31 decembrie, deși au plecat din depozit. Pentru livrările nefacturate, înregistrați la sfârșitul lunii venitul (418 = 7015, plus TVA) și descărcarea (711 = 345), pe baza avizelor (OMFP 1802/2014, pct. 310). Stornați-le la facturare.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Dacă livrați în decembrie și facturați în ianuarie, produsele rămân în 345 la 31 decembrie, deși au plecat din depozit. Pentru livrările nefacturate, înregistrați la sfârșitul lunii venitul (418 = 7015, plus TVA) și descărcarea (711 = 345), pe baza avizelor (OMFP 1802/2014, pct. 310). Stornați-le la facturare.</p>
+</div>
 </section>
 <section id="verificati-consumul-peste-reteta">
 <span id="6-verificați-consumul-peste-rețetă"></span><h2>6. Verificați consumul peste rețetă<a class="headerlink" href="#verificati-consumul-peste-reteta" title="Link to this heading">¶</a></h2>
 <p>Dacă în comandă consumați altă cantitate decât cea din lista de materiale, la <strong>Produce</strong> apare fereastra <strong>Avertisment de consum</strong>. <strong>Confirmă</strong> păstrează cantitatea consumată, iar <strong>Actualizează cantitățile și validează</strong> revine la cea din rețetă.</p>
 <p>În exemplu, o comandă de 2 bucăți a folosit 5 plăci în loc de 4 ①, iar lucrul a durat o oră. Consumul este 290,00 lei (601 = 301), iar produsele intră în stoc cu 350,00 lei (345 = 711), adică 175,00 lei bucata.</p>
 <p><img alt="Comanda de 2 bucăți, cu 4 plăci de consumat și 5 consumate" src="../_images/cpr_18_peste_reteta.png" /></p>
-<p><strong>Atenție:</strong> Odoo pune în costul produsului tot ce s-a consumat. Pierderile peste limitele normal admise nu se includ însă în costul stocului, ci rămân cheltuială a perioadei (OMFP 1802/2014, pct. 79). Dacă placa în plus este o astfel de pierdere, scoateți valoarea ei din cost:</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Odoo pune în costul produsului tot ce s-a consumat. Pierderile peste limitele normal admise nu se includ însă în costul stocului, ci rămân cheltuială a perioadei (OMFP 1802/2014, pct. 79). Dacă placa în plus este o astfel de pierdere, scoateți valoarea ei din cost:</p>
+</div>
 <ul class="simple">
 <li><p>Deschideți <strong>Inventar → Raportare → Analiză mișcări</strong> și treceți pe vizualizarea listă.</p></li>
 <li><p>Bifați mișcarea prin care produsul finit a intrat în stoc din comanda respectivă.</p></li>

@@ -881,7 +881,10 @@
 <p><img alt="The list of orders, with the Cost of Goods column and its total" src="../../_images/mrj_10_lista_costul_marfurilor.png" /></p>
 <p>Odoo calculates the amount when the order is confirmed. It multiplies the <strong>Cost</strong> from the product form by the ordered quantity, in the unit and currency of the order.</p>
 <p>An unconfirmed quotation has cost 0. A later change of the order or of the cost does not change the amount. The amount is an analysis value. It is not the cost recorded in accounting at delivery.</p>
-<p><strong>Warning:</strong> this column takes the <strong>Cost</strong> from the product form, also for kits. It does not add up the components. If the kit has no <strong>Cost</strong> filled in, the column does not include its cost.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>This column takes the <strong>Cost</strong> from the product form, also for kits. It does not add up the components. If the kit has no <strong>Cost</strong> filled in, the column does not include its cost.</p>
+</div>
 </section>
 <section id="recalculati-costul-administrator">
 <span id="2-recalculați-costul-administrator"></span><h2>2. Recalculate the cost (administrator)<a class="headerlink" href="#recalculati-costul-administrator" title="Link to this heading">¶</a></h2>
@@ -890,7 +893,10 @@
 <li><p>Click <strong>Actions → Calculate Cost of Goods</strong>.</p></li>
 </ul>
 <p><img alt="The list of orders, with the Calculate Cost of Goods action" src="../../_images/mrj_11_actiune_calcul_cost.png" /></p>
-<p><strong>Warning:</strong> the action recalculates all confirmed orders, not only the selected ones. It overwrites the cost from the moment of confirmation with the current cost.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The action recalculates all confirmed orders, not only the selected ones. It overwrites the cost from the moment of confirmation with the current cost.</p>
+</div>
 <p>Use the action for orders confirmed before the function was installed.</p>
 </section>
 <section id="definiti-kitul">

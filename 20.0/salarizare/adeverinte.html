@@ -930,7 +930,10 @@
 </ul>
 <p><img alt="Formularul adeverinței de venit, cu angajatul, tipul, lunile, data, destinatarul și semnatarii încadrați" src="../_images/adv_formular.png" /></p>
 <p>Fila <strong>Text</strong> se completează singură din fișa angajatului.</p>
-<p><strong>Atenție:</strong> dacă schimbați un câmp din formular, Odoo rescrie textul și pierdeți modificările voastre. Completați întâi câmpurile și editați textul la sfârșit.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Dacă schimbați un câmp din formular, Odoo rescrie textul și pierdeți modificările voastre. Completați întâi câmpurile și editați textul la sfârșit.</p>
+</div>
 </section>
 <section id="verificati-datele">
 <span id="verificați-datele"></span><h2>Verificați datele<a class="headerlink" href="#verificati-datele" title="Link to this heading">¶</a></h2>
@@ -939,7 +942,10 @@
 <li><p>Citiți avertismentul galben, dacă apare. El arată că lipsesc luni.</p></li>
 </ul>
 <p><img alt="Fila Date a adeverinței de venit, cu tabelul și butonul Emite încadrate" src="../_images/adv_date.png" /></p>
-<p><strong>Atenție:</strong> tabelul unei ciorne nu se actualizează când validați un fluturaș. Schimbați <strong>Luni</strong> sau <strong>Data emiterii</strong>, apoi reveniți la valoarea dorită.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Tabelul unei ciorne nu se actualizează când validați un fluturaș. Schimbați <strong>Luni</strong> sau <strong>Data emiterii</strong>, apoi reveniți la valoarea dorită.</p>
+</div>
 <p>La adeverința de venit, venitul net este brutul minus CAS, CASS și impozit. Tichetele de masă, popririle și indemnizațiile medicale au coloane separate, când există.</p>
 </section>
 <section id="emiteti-si-tipariti">
@@ -957,11 +963,17 @@
 <li><p>Apăsați <strong>Anulează</strong> pe adeverința greșită.</p></li>
 <li><p>Apăsați <strong>Nou</strong> și creați altă adeverință.</p></li>
 </ul>
-<p><strong>Atenție:</strong> nu refolosiți adeverința anulată prin <strong>Setează ca ciornă</strong>. Ea păstrează textul și tabelul vechi, iar formularele oficiale păstrează și numărul vechi.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Nu refolosiți adeverința anulată prin <strong>Setează ca ciornă</strong>. Ea păstrează textul și tabelul vechi, iar formularele oficiale păstrează și numărul vechi.</p>
+</div>
 </section>
 <section id="baza-pentru-concediul-medical">
 <h2>Baza pentru concediul medical<a class="headerlink" href="#baza-pentru-concediul-medical" title="Link to this heading">¶</a></h2>
-<p><strong>Atenție:</strong> aceasta nu este adeverința cerută de medic. Medicul cere modelul din Anexa nr. 7 la Normele OUG 158/2005. Odoo nu îl generează prin acest tip.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Aceasta nu este adeverința cerută de medic. Medicul cere modelul din Anexa nr. 7 la Normele OUG 158/2005. Odoo nu îl generează prin acest tip.</p>
+</div>
 <p>Adeverința cuprinde cele 12 luni dinaintea lunii emiterii. Venitul realizat este baza contribuției asiguratorii pentru muncă, fără suma neimpozabilă. La ea se adaugă indemnizațiile de concediu medical plătite din FNUASS.</p>
 <p>Noul angajator calculează baza din ultimele 6 luni ale stagiului, la data concediului.</p>
 <p>Această adeverință are mereu 12 luni. O lună fără fluturaș în Odoo apare cu celule goale și o observație. Această situație este frecventă pentru lunile dinaintea pornirii salarizării în Odoo.</p>

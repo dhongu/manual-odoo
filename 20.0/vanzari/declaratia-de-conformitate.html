@@ -872,7 +872,10 @@
 <p>Mulți clienți cer, odată cu marfa, o declarație că produsele respectă standardele și specificațiile producătorului. Odoo tipărește această declarație din lot, din livrare sau din factură, cu număr și dată.</p>
 <p>Articolul este pentru responsabilul de calitate, gestionar și operatorul de facturare.</p>
 <p>La prima tipărire, Odoo creează declarația și îi dă un număr de forma DC/00001. La tipăririle următoare, Odoo folosește din nou aceeași declarație.</p>
-<p><strong>Atenție:</strong> textul declarației este fix. Această declarație nu înlocuiește declarația UE de conformitate pentru produsele cu marcaj CE. Dacă un client cere alt formular, aveți nevoie de un raport separat.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Textul declarației este fix. Această declarație nu înlocuiește declarația UE de conformitate pentru produsele cu marcaj CE. Dacă un client cere alt formular, aveți nevoie de un raport separat.</p>
+</div>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <p>Configurarea se face o singură dată. Aveți nevoie de:</p>
@@ -915,7 +918,10 @@
 <li><p>În secțiunea <strong>Informații</strong>, completați <strong>Data producere</strong>. Salvați.</p></li>
 </ul>
 <p>Data producerii devine data declarației lotului. La loturile cu dată de expirare, ea este și data planului de control al calității. <strong>Data producere</strong> nu modifică data expirării.</p>
-<p><strong>Atenție:</strong> completați data înainte de prima tipărire. Declarația păstrează data pe care o are la creare. Dacă ștergeți data, Odoo pune la loc data creării lotului.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Completați data înainte de prima tipărire. Declarația păstrează data pe care o are la creare. Dacă ștergeți data, Odoo pune la loc data creării lotului.</p>
+</div>
 <p><img alt="Formularul unui lot, cu câmpul Data producere în secțiunea Informații" src="../_images/dcf_02_lot_data_producere.png" /></p>
 </section>
 <section id="tipariti-declaratia-din-lot">
@@ -960,7 +966,10 @@
 <li><p>Selectați <strong>Declarație de conformitate 2</strong>.</p></li>
 </ul>
 <p>Folosiți formularul doar pentru produsele la care firma poate susține acest angajament. Responsabilul de calitate aprobă folosirea lui.</p>
-<p><strong>Atenție:</strong> nu folosiți formularul la produsele cu dată limită de consum. Păstrați o copie a documentului semnat.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Nu folosiți formularul la produsele cu dată limită de consum. Păstrați o copie a documentului semnat.</p>
+</div>
 <p>Documentul arată compania, punctul de lucru al depozitului, comanda clientului și un tabel cu produsele. Coloana <strong>Condiții de păstrare și transport</strong> preia textul din <strong>Standarde</strong> de pe produs.</p>
 <p>Coloana <strong>Data expirării</strong> arată data din câmpul <strong>Expirare</strong> al lotului.</p>
 <p>La comandă apare referința clientului, deci completați <strong>Referință Client</strong> în comandă. Formularul 2 nu are număr sau cod de formular și nu apare în lista declarațiilor.</p>
@@ -988,7 +997,10 @@
 <p><img alt="Lista declarațiilor de conformitate, cu număr, dată, produs și lot" src="../_images/dcf_08_lista_declaratii.png" /></p>
 <p>Declarațiile create anterior din recepții sau din facturi de furnizor rămân în listă. Verificați-le și decideți ce faceți cu ele.</p>
 <p>În formularul unei declarații puteți corecta <strong>Produs</strong>, <strong>Lot</strong> și <strong>Data Declarație</strong>. Referințele de calitate doar se afișează. Le modificați pe produs.</p>
-<p><strong>Atenție:</strong> o declarație retipărită arată referințele actuale ale produsului și codul actual al companiei, nu cele de la prima tipărire.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>O declarație retipărită arată referințele actuale ale produsului și codul actual al companiei, nu cele de la prima tipărire.</p>
+</div>
 <p>Pentru a retipări, apăsați meniul <strong>⋮</strong> și selectați <strong>Tipăriți → Declarație de conformitate</strong>.</p>
 <p><img alt="Formularul declarației DC/00001, cu produsul, lotul, data și referințele de calitate" src="../_images/dcf_09_declaratie_formular.png" /></p>
 <p>Pentru o declarație pe care o faceți fără tipărire, apăsați <strong>Nou(ă)</strong> în listă. Introduceți numărul manual, deoarece Odoo numerotează doar declarațiile create la tipărire.</p>

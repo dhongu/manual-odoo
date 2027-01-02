@@ -935,8 +935,14 @@
 </table>
 </div>
 <p>The October and November invoices are missing, because they carry Romanian VAT and are declared in <a class="reference internal" href="decontul-de-tva-d300-generare-verificare-si-depunere.html"><span class="std std-doc">D300</span></a>, on row 17. The screen shows 634.51, one cent less, because the file rounds goods and services separately.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
 <p><strong>Watch out for invoices issued in euros.</strong> The Romanian Fiscal Code requires conversion only for amounts paid in other currencies (art. 315 para. (12)). However, Odoo converts all amounts from lei, including those invoiced directly in euros: 634.52 instead of 637.00. If you invoice in euros, compare the report with the invoices and correct the amounts on the ANAF form before you submit it. If you invoice only in lei, the difference does not appear.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
 <p><strong>The base also goes into D300.</strong> The value of OSS sales, without VAT, is also declared on row 3 of the VAT return for the month of the invoices. Odoo does not fill it in. In the example, all three invoices are from December, so the December return receives 3,300 EUR × 5.10 = 16,830 lei. Add the amount on the ANAF PDF form before you submit it, after you confirm the row with the consultant.</p>
+</div>
 </section>
 <section id="verificati-bunurile-si-serviciile">
 <span id="3-verificați-bunurile-și-serviciile"></span><h2>3. Check the goods and services<a class="headerlink" href="#verificati-bunurile-si-serviciile" title="Link to this heading">¶</a></h2>

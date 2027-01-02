@@ -866,7 +866,10 @@
 <span id="înregistrarea-unui-test-acceptanța-utilizatorului-uat"></span><h1>Record a User Acceptance Test (UAT)<a class="headerlink" href="#inregistrarea-unui-test-acceptanta-utilizatorului-uat" title="Link to this heading">¶</a></h1>
 <p>The acceptance test shows that a process works the way that you need. Go through the steps of the process and record the result of each step in the <strong>Business process</strong> app.</p>
 <p>The app appears only if the implementation processes feature is installed.</p>
-<p><strong>Warning:</strong> start the test and record the results in the work database. Do the operations described by the steps only in the <strong>test database</strong>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Start the test and record the results in the work database. Do the operations described by the steps only in the <strong>test database</strong>.</p>
+</div>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -899,7 +902,10 @@
 <li><p>Return to the process and click the <strong>Start Test</strong> button (2) at the top right.</p></li>
 </ul>
 <p><img alt="The process form, with the Documents and Start Test buttons" src="../_images/uat_02_proces.png" /></p>
-<p><strong>Warning:</strong> click the button only once. Each click creates a new test, with the steps of the process. For example, the second click creates <strong>Test VZ01 #2</strong>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Click the button only once. Each click creates a new test, with the steps of the process. For example, the second click creates <strong>Test VZ01 #2</strong>.</p>
+</div>
 <p>A process in the <strong>Design</strong> state also has a <strong>Start Test</strong> button on the left. That button moves the process to the <strong>Test</strong> state and does not create a test.</p>
 </section>
 <section id="incepeti-testarea">
@@ -935,7 +941,10 @@
 <li><p>Describe the issue in the <strong>Description</strong> field (1).</p></li>
 <li><p>Click <strong>Send</strong> (2).</p></li>
 </ul>
-<p><strong>Warning:</strong> when you save a new issue, Odoo sends an email to the project manager, if email is configured.</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>When you save a new issue, Odoo sends an email to the project manager, if email is configured.</p>
+</div>
 <p><img alt="The new issue, with the description filled in and the Send button" src="../_images/uat_06_problema.png" /></p>
 <p>The issue moves to the <strong>Open</strong> state, and the step remains <strong>Failed</strong>. The internal team solves it. When the issue is closed and the step has no other open issues, Odoo moves the step to <strong>Passed</strong>.</p>
 </section>
@@ -946,8 +955,14 @@
 <li><p>Click <strong>Done</strong> (1).</p></li>
 </ul>
 <p><img alt="The test with all steps passed, 100% progress, and the Done button" src="../_images/uat_07_efectuat.png" /></p>
-<p><strong>Warning:</strong> at 100% the test does not close by itself. You must click <strong>Done</strong>.</p>
-<p><strong>Warning:</strong> <strong>Done</strong> closes the test even when there are failed steps. The steps that were not evaluated become <strong>Passed</strong>, and the process can move to <strong>Ready</strong>. Close the test only after the issues are solved.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>At 100% the test does not close by itself. You must click <strong>Done</strong>.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p><strong>Done</strong> closes the test even when there are failed steps. The steps that were not evaluated become <strong>Passed</strong>, and the process can move to <strong>Ready</strong>. Close the test only after the issues are solved.</p>
+</div>
 </section>
 <section id="cazuri-speciale">
 <h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
