@@ -68,7 +68,7 @@ Comparați cu jurnalele de TVA. Dacă un rând diferă, verificați documentul �
 
 ![Verificările declarației D300](images/d300_06_verificari.png)
 
-Cardul **Opțiuni decont D300** servește pentru cererea de rambursare. Completați-l înainte de generare.
+Pentru cererea de rambursare, alegeți opțiunea înainte de generarea fișierului. Urmați pașii din [Cererile de rambursare a TVA](rambursare-tva.md), pentru că verificarea **Opțiuni decont D300** poate să nu se deschidă la apăsare.
 
 ## 7. Închideți TVA
 
@@ -100,7 +100,7 @@ Dacă ați greșit și decontul **nu este depus la ANAF**, apăsați meniul **�
 | Cheltuială cu vehicul, deductibilă 50%. | Folosiți taxa **21% ND 50%**. TVA integrală apare la rd. 24, iar partea dedusă la rd. 31. La cumpărarea vehiculului, stabiliți înregistrarea cu contabilul. |
 | Cheltuială fără drept de deducere. | Folosiți **21% ND 100%** sau **11% ND 100%**. |
 | TVA la încasare. | TVA intră în decont la încasare sau la plată. Rândurile A, A1, B și B1 arată TVA rămasă neexigibilă sau nededusă și se completează în fișierul ANAF. B și B1 cuprind și facturile primite de la furnizori cu TVA la încasare. |
-| Sold negativ de TVA. | Soldul se reportează în decontul următor. Rambursarea se poate cere numai peste 5.000 lei, din **Opțiuni decont D300**, înainte de generare. |
+| Sold negativ de TVA. | Soldul se reportează în decontul următor. Rambursarea se poate cere numai peste 5.000 lei, înainte de generare. Vedeți [Cererile de rambursare a TVA](rambursare-tva.md). |
 | Perioada este blocată și trebuie corectat un document. | Stabiliți corecția cu contabilul. Pentru un decont depus nu se face decont rectificativ. Corecția intră în decontul unei perioade următoare, la rândurile de regularizări. |
 
 Dacă exportul se oprește din cauza codului CAEN, completați un cod real de 4 cifre.

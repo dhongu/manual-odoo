@@ -1,0 +1,412 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Declarația 700: modificarea vectorului fiscal"
+msgstr "Return 700: changing the tax vector"
+
+msgid "Vectorul fiscal este lista obligațiilor pentru care firma este înregistrată la ANAF, fiecare cu periodicitatea ei. Când situația firmei se schimbă, de exemplu angajați primul salariat sau treceți la declararea lunară a salariilor, anunțați ANAF prin declarația 700. Nu este o declarație periodică: o depuneți numai când apare o schimbare."
+msgstr "The tax vector is the list of obligations for which the company is registered with ANAF, each with its own periodicity. When the situation of the company changes, for example you hire the first employee or you move to monthly payroll reporting, you inform ANAF through return 700. It is not a periodic return: you file it only when a change occurs."
+
+msgid "Odoo păstrează cererea, verifică forma ei și generează fișierul XML. Nu o depune singur și nu schimbă setările contabile ale firmei. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "Odoo keeps the request, checks its format and generates the XML file. It does not file it and does not change the accounting settings of the company. The screens appear only if the features are installed in your database."
+
+msgid "Ce puteți cere din Odoo"
+msgstr "What you can request from Odoo"
+
+msgid "Formularul ANAF are mai multe secțiuni decât ecranul din Odoo. Verificați întâi unde se încadrează schimbarea dumneavoastră."
+msgstr "The ANAF form has more sections than the Odoo screen. First check where your change belongs."
+
+msgid "Schimbarea"
+msgstr "The change"
+
+msgid "Unde o completați"
+msgstr "Where you fill it in"
+
+msgid "Salarii și contribuții: luare în evidență, scoatere sau altă periodicitate"
+msgstr "Salaries and contributions: registration, removal or a different periodicity"
+
+msgid "În Odoo, secțiunea D"
+msgstr "In Odoo, section D"
+
+msgid "Accize, redevențe și alte taxe"
+msgstr "Excise duties, royalties and other taxes"
+
+msgid "În Odoo, secțiunea F. Excepție: luarea în evidență a codului 712 cere un cod CAEN, pe care Odoo nu îl exportă. Folosiți formularul ANAF."
+msgstr "In Odoo, section F. Exception: the registration of code 712 requires a CAEN code, which Odoo does not export. Use the ANAF form."
+
+msgid "Trecerea la TVA la încasare"
+msgstr "Moving to VAT on payment"
+
+msgid "În Odoo, secțiunea B"
+msgstr "In Odoo, section B"
+
+msgid "Scoaterea din evidență a impozitului pentru drepturi de autor sau contracte sportive"
+msgstr "Removal of the tax for copyright or sports contracts"
+
+msgid "În Odoo, secțiunea E"
+msgstr "In Odoo, section E"
+
+msgid "Luarea în evidență a acelorași obligații din secțiunea E"
+msgstr "Registration of the same section E obligations"
+
+msgid "Pe formularul ANAF"
+msgstr "On the ANAF form"
+
+msgid "Perioada fiscală de TVA, din trimestru în lună sau invers"
+msgstr "VAT tax period, from quarter to month or the reverse"
+
+msgid "Pe formularul ANAF, subsecțiunea B.II"
+msgstr "On the ANAF form, subsection B.II"
+
+msgid "Înregistrarea în scopuri de TVA sau anularea ei, renunțarea la TVA la încasare"
+msgstr "VAT registration or its cancellation, waiving VAT on payment"
+
+msgid "Pe formularul ANAF, secțiunea B"
+msgstr "On the ANAF form, section B"
+
+msgid "Impozit pe profit sau pe veniturile microîntreprinderilor"
+msgstr "Profit tax or tax on the income of micro-enterprises"
+
+msgid "Pe formularul ANAF, secțiunea C"
+msgstr "On the ANAF form, section C"
+
+msgid "**Atenție:** nu folosiți bifa **Schimbare perioadă fiscală TVA** pentru a trece de la TVA trimestrial la TVA lunar. În fișier, ea completează subsecțiunea B.III, adică opțiunea de a aplica TVA din țara clientului la vânzările la distanță și la serviciile electronice către persoane fizice din UE. Opțiunea se aplică cel puțin doi ani calendaristici. Vedeți [Regimul OSS](oss.md)."
+msgstr "**Warning:** do not use the **Change of VAT period** checkbox to move from quarterly VAT to monthly VAT. In the file, it fills in subsection B.III, that is, the option to apply the VAT of the customer's country to distance sales and to electronic services for private individuals in the EU. The option applies for at least two calendar years. See [The OSS scheme](oss.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți drept de administrator în **Contabilitate**. Ceilalți contabili pot doar să citească declarațiile."
+msgstr "You have administrator rights in **Accounting**. The other accountants can only read the returns."
+
+msgid "Compania are cod fiscal, adresă și județ."
+msgstr "The company has a tax identification number, an address and a county."
+
+msgid "În **Contabilitate → Configurare → Setări**, secțiunea **Declarații ANAF România**, câmpul **Întocmit de** este completat. Scrieți numele persoanei în ordinea nume, prenume, iar pe contact completați funcția, telefonul și e-mailul."
+msgstr "In **Accounting → Configuration → Settings**, section **Romanian ANAF Declarations**, the **Prepared By** field is filled in. Write the name of the person in the order last name, first name, and fill in the job position, the phone and the email on the contact."
+
+msgid "Știți ce este înregistrat acum la ANAF. Vedeți [Vectorul fiscal și fișa pe plătitor](situatia-fiscala.md)."
+msgstr "You know what is currently registered with ANAF. See [The tax vector and the taxpayer record](situatia-fiscala.md)."
+
+msgid "Exemplul folosit"
+msgstr "The example used"
+
+msgid "Compania Demo SRL depune D112 trimestrial și vrea să treacă la depunerea lunară din ianuarie 2027. Firma are perioada fiscală de TVA luna, pentru că în 2026 a făcut o achiziție intracomunitară, și vrea să aplice TVA la încasare de la 1 februarie 2027. Cifra de afaceri din 2026 este 450.000 lei. Ambele cereri intră în aceeași declarație."
+msgstr "Compania Demo SRL files D112 quarterly and wants to move to monthly filing from January 2027. The company has a monthly VAT tax period, because it made an intra-Community acquisition in 2026, and it wants to apply VAT on payment from 1 February 2027. The 2026 turnover is 450,000 lei. Both requests go into the same return."
+
+msgid "Cererea"
+msgstr "The request"
+
+msgid "Termenul"
+msgstr "The deadline"
+
+msgid "Opțiunea pentru D112 lunar"
+msgstr "The option for monthly D112"
+
+msgid "31 ianuarie inclusiv. În 2027 este duminică, deci depuneți până vineri, 29 ianuarie."
+msgstr "31 January inclusive. In 2027 it is a Sunday, so you file by Friday, 29 January."
+
+msgid "Opțiunea pentru TVA la încasare"
+msgstr "The option for VAT on payment"
+
+msgid "Data de 20 inclusiv a lunii dinaintea perioadei fiscale din care aplicați sistemul. În exemplu: 20 ianuarie 2027."
+msgstr "The 20th inclusive of the month before the tax period from which you apply the system. In the example: 20 January 2027."
+
+msgid "Celelalte modificări, dacă legea nu prevede alt termen"
+msgstr "The other changes, if the law does not set a different deadline"
+
+msgid "15 zile de la producerea modificării"
+msgstr "15 days from the date of the change"
+
+msgid "Pentru o declarație comună, respectați termenul cel mai apropiat."
+msgstr "For a joint return, meet the earliest deadline."
+
+msgid "1. Creați cererea"
+msgstr "1\\. Create the request"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → D700 Vector fiscal** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → D700 Tax Vector** and click **New**."
+
+msgid "Completați **Data cererii** ①. În fișier ajung luna și anul."
+msgstr "Fill in **Request Date** ①. The month and the year go into the file."
+
+msgid "Verificați **Tip contribuabil** ②. Pentru o societate comercială românească rămâne 010."
+msgstr "Check **Taxpayer Type** ②. For a Romanian commercial company it remains 010."
+
+msgid "La **Tip declarație** ③, păstrați **2 — Mențiuni**. **3 — Radiere** se folosește la radierea înregistrării fiscale a firmei, nu la scoaterea unei singure obligații."
+msgstr "In **Declaration Kind** ③, keep **2 — Amendment**. **3 — Deregistration** is used to cancel the tax registration of the company, not to remove a single obligation."
+
+msgid "Lăsați **Semnat de** ④ gol dacă semnează persoana din setări."
+msgstr "Leave **Signed By** ④ empty if the person in the settings signs."
+
+msgid "![Antetul declarației 700, cu data cererii, tipul contribuabilului, tipul declarației și semnatarul](images/d70_01_antet.png)"
+msgstr "![The header of return 700, with the request date, the taxpayer type, the declaration kind and the signer](images/d70_01_antet.png)"
+
+msgid "Antetul declarației 700, cu data cererii, tipul contribuabilului, tipul declarației și semnatarul"
+msgstr "The header of return 700, with the request date, the taxpayer type, the declaration kind and the signer"
+
+msgid "Dacă firma nu este de tip 010, alegeți după codul formularului cu care s-a înregistrat la ANAF, nu după descrierea din listă. De exemplu, 015 este formularul nerezidenților fără sediu permanent, deși Odoo îl descrie altfel."
+msgstr "If the company is not of type 010, choose according to the code of the form with which it registered with ANAF, not according to the description in the list. For example, 015 is the form of non-residents without a permanent establishment, although Odoo describes it differently."
+
+msgid "2. Completați opțiunea pentru TVA la încasare"
+msgstr "2\\. Fill in the option for VAT on payment"
+
+msgid "Completați acest pas numai dacă cereți intrarea în sistem. Cele trei date au înțelesuri diferite, pe care etichetele nu le arată."
+msgstr "Complete this step only if you request to enter the system. The three dates have different meanings, which the labels do not show."
+
+msgid "Bifați **TVA la încasare** ①."
+msgstr "Tick **Cash accounting for VAT** ①."
+
+msgid "În **Data TVA la încasare** ② și **Data TVA la încasare 2** ③, scrieți începutul și sfârșitul perioadei pentru care declarați cifra de afaceri: 01.01.2026 și 31.12.2026."
+msgstr "In **Cash accounting date** ② and **Cash accounting date 2** ③, write the start and the end of the period for which you report the turnover: 01/01/2026 and 12/31/2026."
+
+msgid "În **Data TVA la încasare 3** ④, scrieți data de la care aplicați sistemul: 01.02.2027."
+msgstr "In **Cash accounting date 3** ④, write the date from which you apply the system: 02/01/2027."
+
+msgid "Completați **Cifră de afaceri** ⑤ pentru perioada declarată: 450.000 lei."
+msgstr "Fill in **Turnover** ⑤ for the reported period: 450,000 lei."
+
+msgid "![Opțiunea TVA la încasare, cu perioada cifrei de afaceri, data de aplicare și suma](images/d70_02_tva_incasare.png)"
+msgstr "![The VAT on payment option, with the turnover period, the application date and the amount](images/d70_02_tva_incasare.png)"
+
+msgid "Opțiunea TVA la încasare, cu perioada cifrei de afaceri, data de aplicare și suma"
+msgstr "The VAT on payment option, with the turnover period, the application date and the amount"
+
+msgid "Data de aplicare este prima zi a unei perioade fiscale. La TVA lunar, cererea depusă până la 20 ianuarie produce efecte de la 1 februarie. La TVA trimestrial, cererea depusă până la 20 martie produce efecte de la 1 aprilie."
+msgstr "The application date is the first day of a tax period. With monthly VAT, a request filed by 20 January takes effect from 1 February. With quarterly VAT, a request filed by 20 March takes effect from 1 April."
+
+msgid "Odoo nu compară cifra de afaceri cu plafonul. Cifra de afaceri din 2026 nu trebuie să depășească 5.000.000 lei, iar cea din 2027, până la data cererii, 5.500.000 lei."
+msgstr "Odoo does not compare the turnover with the threshold. The 2026 turnover must not exceed 5,000,000 lei, and the 2027 turnover, up to the date of the request, must not exceed 5,500,000 lei."
+
+msgid "Lăsați nebifate **B.I**, **B.II**, **B.VII** și **B.VIII**. Ele cer date pe care Odoo nu le are, deci exportul se oprește cu un mesaj."
+msgstr "Leave **B.I**, **B.II**, **B.VII** and **B.VIII** unticked. They require data that Odoo does not have, so the export stops with a message."
+
+msgid "3. Completați obligațiile"
+msgstr "3\\. Fill in the obligations"
+
+msgid "În tabelul **Obligații fiscale (secțiunile D / E / F)** apăsați **Adăugă o linie** și completați câte un rând pentru fiecare cod. D112 cuprinde patru obligații, așa că schimbarea periodicității cere patru rânduri: 602, 412, 432 și 480."
+msgstr "In the **Tax Obligations (sections D / E / F)** table, click **Add a line** and fill in one line for each code. D112 covers four obligations, so the change of periodicity requires four lines: 602, 412, 432 and 480."
+
+msgid "Alegeți secțiunea, apoi codul ① din coloana ei."
+msgstr "Choose the section, then the code ① from its column."
+
+msgid "Alegeți **Periodicitate** ②: **06 — Lunar, prin opțiune**."
+msgstr "Choose **Periodicity** ②: **06 — Monthly by option**."
+
+msgid "Completați **Valabil de la** ③ cu 01.01.2027 și **Valabil până la** ④ cu 31.12.2026."
+msgstr "Fill in **Valid From** ③ with 01/01/2027 and **Valid To** ④ with 12/31/2026."
+
+msgid "Bifați **Modificare** ⑤."
+msgstr "Tick **Amendment** ⑤."
+
+msgid "![Cele patru obligații din secțiunea D, cu periodicitatea lunară și bifa Modificare](images/d70_03_obligatii.png)"
+msgstr "![The four obligations in section D, with monthly periodicity and the Amendment checkbox](images/d70_03_obligatii.png)"
+
+msgid "Cele patru obligații din secțiunea D, cu periodicitatea lunară și bifa Modificare"
+msgstr "The four obligations in section D, with monthly periodicity and the Amendment checkbox"
+
+msgid "Datele par inversate, dar așa cere formularul: regimul vechi se închide la 31 decembrie, iar cel nou începe în ziua următoare. Forma rândului depinde de operație:"
+msgstr "The dates look reversed, but this is what the form requires: the old regime ends on 31 December, and the new one starts on the next day. The shape of the line depends on the operation:"
+
+msgid "Operația"
+msgstr "The operation"
+
+msgid "Periodicitate"
+msgstr "Periodicity"
+
+msgid "Valabil de la"
+msgstr "Valid From"
+
+msgid "Valabil până la"
+msgstr "Valid To"
+
+msgid "Modificare"
+msgstr "Amendment"
+
+msgid "Luare în evidență"
+msgstr "Registration"
+
+msgid "Da (la F rămâne goală)"
+msgstr "Yes (empty for F)"
+
+msgid "Da"
+msgstr "Yes"
+
+msgid "Gol"
+msgstr "Empty"
+
+msgid "Nu"
+msgstr "No"
+
+msgid "Scoatere din evidență"
+msgstr "Removal"
+
+msgid "Altă periodicitate, numai la secțiunea D"
+msgstr "Different periodicity, section D only"
+
+msgid "Periodicitatea nouă"
+msgstr "The new periodicity"
+
+msgid "Ziua dinainte"
+msgstr "The day before"
+
+msgid "De exemplu, dacă firma angajează primul salariat la 1 februarie 2027, adăugați aceleași patru coduri, cu **Valabil de la** 01.02.2027, fără **Modificare**. Alegeți **02 — Trimestrial** dacă firma se încadrează la declararea trimestrială și **07 — Lunar, conform legii** dacă nu se încadrează. La declararea trimestrială se încadrează firmele care în anul anterior au avut în medie sub 3 salariați. Pentru plătitorii de impozit pe profit se cer și venituri de până la 100.000 euro în acel an."
+msgstr "For example, if the company hires the first employee on 1 February 2027, add the same four codes, with **Valid From** 02/01/2027, without **Amendment**. Choose **02 — Quarterly** if the company qualifies for quarterly reporting and **07 — Monthly as required by law** if it does not. Companies that had on average fewer than 3 employees in the previous year qualify for quarterly reporting. Profit tax payers also need income of at most 100,000 euros in that year."
+
+msgid "La schimbarea periodicității, **Valabil până la** este ultima zi a regimului vechi. La scoatere, data ajunge în formular la „Scoatere din evidență începând cu data de”. După acest text, ea este prima zi în care obligația nu mai există. Confirmați data cu organul fiscal înainte de depunere."
+msgstr "When you change the periodicity, **Valid To** is the last day of the old regime. At removal, the date goes into the form at “Scoatere din evidență începând cu data de” (removal from records starting from). According to this text, it is the first day on which the obligation no longer exists. Confirm the date with the tax office before you file."
+
+msgid "4. Exportați și corectați erorile"
+msgstr "4\\. Export and correct the errors"
+
+msgid "Apăsați **Exportă XML**. Dacă lipsește ceva, Odoo arată toate erorile odată ① și nu creează fișierul."
+msgstr "Click **Export XML**. If something is missing, Odoo shows all the errors at once ① and does not create the file."
+
+msgid "Apăsați **Închide**, corectați și exportați din nou."
+msgstr "Click **Close**, make the corrections and export again."
+
+msgid "![Fereastra cu două erori: cifra de afaceri lipsă și data de sfârșit lipsă la obligația 602](images/d70_04_erori.png)"
+msgstr "![The window with two errors: missing turnover and missing end date on obligation 602](images/d70_04_erori.png)"
+
+msgid "Fereastra cu două erori: cifra de afaceri lipsă și data de sfârșit lipsă la obligația 602"
+msgstr "The window with two errors: missing turnover and missing end date on obligation 602"
+
+msgid "După un export reușit:"
+msgstr "After a successful export:"
+
+msgid "Fișierul descărcat cu **Exportă XML** ① rămâne și în **Fișier XML D700** ③. Reîncărcați pagina dacă nu îl vedeți."
+msgstr "The file downloaded with **Export XML** ① also remains in **D700 XML File** ③. Reload the page if you do not see it."
+
+msgid "Apăsați **Confirmă**. Declarația trece în starea **Confirmată** ②, iar câmpurile nu se mai pot modifica."
+msgstr "Click **Confirm**. The return moves to the **Confirmed** state ②, and the fields can no longer be changed."
+
+msgid "![Declarația confirmată, cu fișierul XML generat](images/d70_05_export.png)"
+msgstr "![The confirmed return, with the generated XML file](images/d70_05_export.png)"
+
+msgid "Declarația confirmată, cu fișierul XML generat"
+msgstr "The confirmed return, with the generated XML file"
+
+msgid "Confirmarea nu verifică declarația și nu înseamnă depunere. Dacă găsiți o greșeală, apăsați **Resetează la ciornă**, corectați și exportați din nou, altfel rămâne fișierul vechi."
+msgstr "Confirming does not check the return and does not mean filing. If you find a mistake, click **Reset to Draft**, make the corrections and export again, otherwise the old file remains."
+
+msgid "5. Validați și citiți formularul"
+msgstr "5\\. Validate and read the form"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Depuneri electronice** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → Electronic Submissions** and click **New**."
+
+msgid "La **Tip declarație** ①, alegeți D700 și completați perioada."
+msgstr "In **Declaration Type** ①, choose D700 and fill in the period."
+
+msgid "Încărcați fișierul XML în **Fișier depunere** ② și salvați."
+msgstr "Upload the XML file in **Submission File** ② and save."
+
+msgid "Apăsați **Validare DUK** ③ sau validați fișierul direct în DUKIntegrator."
+msgstr "Click **DUK Validation** ③ or validate the file directly in DUKIntegrator."
+
+msgid "![Depunerea D700 cu fișierul atașat și butonul Validare DUK](images/d70_07_depunere.png)"
+msgstr "![The D700 submission with the attached file and the DUK Validation button](images/d70_07_depunere.png)"
+
+msgid "Depunerea D700 cu fișierul atașat și butonul Validare DUK"
+msgstr "The D700 submission with the attached file and the DUK Validation button"
+
+msgid "Validatorul verifică forma, nu intenția. De aceea citiți și formularul PDF pe care îl creează și urmăriți textul oficial: perioada și cifra de afaceri ①, data de aplicare ②, datele ③, periodicitatea ④ și codurile ⑤."
+msgstr "The validator checks the format, not the intention. Therefore, also read the PDF form that it creates and follow the official text: the period and the turnover ①, the application date ②, the dates ③, the periodicity ④ and the codes ⑤."
+
+msgid "![Formularul 700 creat de programul ANAF, cu secțiunile B.IV și D completate](images/d70_06_formular.png)"
+msgstr "![Form 700 created by the ANAF program, with sections B.IV and D filled in](images/d70_06_formular.png)"
+
+msgid "Formularul 700 creat de programul ANAF, cu secțiunile B.IV și D completate"
+msgstr "Form 700 created by the ANAF program, with sections B.IV and D filled in"
+
+msgid "Avertismentul „Formularul urmeaza sa fie prelucrat la organul fiscal competent” este normal."
+msgstr "The warning “Formularul urmeaza sa fie prelucrat la organul fiscal competent” (the form will be processed by the competent tax office) is normal."
+
+msgid "**Atenție:** verificați și prima pagină a formularului. Adresa firmei apare la „Adresa reprezentanta”, iar întrebarea despre contabilitatea ținută pe bază de contract rămâne fără răspuns. Dacă aceste date nu corespund situației firmei, completați cererea pe formularul ANAF și folosiți declarația din Odoo ca model."
+msgstr "**Warning:** also check the first page of the form. The company address appears at “Adresa reprezentanta” (representative's address), and the question about bookkeeping done under a contract remains unanswered. If these data do not match the situation of the company, fill in the request on the ANAF form and use the Odoo return as a model."
+
+msgid "Semnarea, depunerea și recipisa sunt descrise în [Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md)."
+msgstr "Signing, filing and the receipt are described in [Validating and filing ANAF returns](depunere-declaratii.md)."
+
+msgid "6. Actualizați Odoo după acceptare"
+msgstr "6\\. Update Odoo after acceptance"
+
+msgid "Citiți recipisa, apoi verificați [vectorul fiscal](situatia-fiscala.md) după ce ANAF a prelucrat cererea."
+msgstr "Read the receipt, then check the [tax vector](situatia-fiscala.md) after ANAF has processed the request."
+
+msgid "La data intrării în vigoare, schimbați setările din Odoo. Pentru TVA la încasare, urmați [TVA la încasare](tva-incasare.md)."
+msgstr "On the effective date, change the settings in Odoo. For VAT on payment, follow [VAT on payment](tva-incasare.md)."
+
+msgid "Depuneți declarațiile după noua periodicitate. În exemplu, D112 pentru ianuarie 2027 are termenul 25 februarie 2027."
+msgstr "File the returns according to the new periodicity. In the example, the deadline for the January 2027 D112 is 25 February 2027."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What you do"
+
+msgid "Validatorul respinge o cifră de afaceri între 4.500.000 și 5.000.000 lei."
+msgstr "The validator rejects a turnover between 4,500,000 and 5,000,000 lei."
+
+msgid "La 2 ianuarie 2027, validatorul folosea încă plafonul vechi. Actualizați-l, iar dacă eroarea persistă, completați cererea pe formularul ANAF."
+msgstr "On 2 January 2027, the validator still used the old threshold. Update it, and if the error persists, fill in the request on the ANAF form."
+
+msgid "„B.IV: a doua dată trebuie să fie ulterioară primei…”, deși datele sunt corecte."
+msgstr "“B.IV: the second date must be later than the first one…”, although the dates are correct."
+
+msgid "Comparația începe cu ziua din lună. Folosiți anul calendaristic întreg, 01.01–31.12."
+msgstr "The comparison starts with the day of the month. Use the whole calendar year, 1 January – 31 December."
+
+msgid "PDF-ul nu se creează pentru o obligație nouă din secțiunea E."
+msgstr "The PDF is not created for a new obligation in section E."
+
+msgid "Periodicitățile din Odoo nu se potrivesc cu formularul. Completați secțiunea pe formularul ANAF."
+msgstr "The periodicities in Odoo do not match the form. Fill in the section on the ANAF form."
+
+msgid "„codul … nu este permis pentru tipul de contribuabil…”."
+msgstr "“…code … is not allowed for taxpayer type…”."
+
+msgid "Verificați codul și **Tip contribuabil**. Mesajul arată tipurile permise."
+msgstr "Check the code and **Taxpayer Type**. The message shows the allowed types."
+
+msgid "Aveți TVA trimestrial și în anul precedent ați rămas sub plafonul de 100.000 euro, fără achiziții intracomunitare."
+msgstr "You have quarterly VAT and in the previous year you stayed under the 100,000 euro threshold, with no intra-Community acquisitions."
+
+msgid "Depuneți până la 25 ianuarie mențiunea privind cifra de afaceri, pe formularul ANAF, subsecțiunea B.II."
+msgstr "File the statement about the turnover by 25 January, on the ANAF form, subsection B.II."
+
+msgid "Aveți TVA trimestrial și faceți o achiziție intracomunitară de bunuri."
+msgstr "You have quarterly VAT and you make an intra-Community acquisition of goods."
+
+msgid "Perioada devine lunară. Depuneți mențiunea pe formularul ANAF în cel mult 5 zile lucrătoare de la sfârșitul lunii în care intervine exigibilitatea. Vedeți și [D390](d390-declaratie-recapitulativa-ue.md)."
+msgstr "The period becomes monthly. File the statement on the ANAF form within 5 working days from the end of the month in which the tax becomes chargeable. See also [D390](d390-declaratie-recapitulativa-ue.md)."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Vectorul fiscal și fișa pe plătitor din SPV](situatia-fiscala.md)"
+msgstr "[The tax vector and the taxpayer record in SPV](situatia-fiscala.md)"
+
+msgid "[Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md)"
+msgstr "[Validating and filing ANAF returns](depunere-declaratii.md)"
+
+msgid "[TVA la încasare](tva-incasare.md)"
+msgstr "[VAT on payment](tva-incasare.md)"
+

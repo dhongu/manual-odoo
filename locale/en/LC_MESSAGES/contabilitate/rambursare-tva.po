@@ -1,0 +1,409 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Cererile de rambursare a TVA"
+msgstr "VAT refund requests"
+
+msgid "Într-o lună cu investiții sau cu stocuri mari, TVA deductibilă poate depăși TVA colectată. Diferența este o sumă negativă de TVA: o creanță față de buget, ținută în contul 4424 „TVA de recuperat”. Aveți două variante. O **reportați** și ea scade TVA de plată din decontul următor sau cereți **rambursarea** ei."
+msgstr "In a month with investments or large stocks, deductible VAT can be higher than collected VAT. The difference is a negative VAT amount: a receivable from the state budget, held in account 4424 “VAT to be recovered”. You have two options. You **carry it forward**, and it reduces the VAT payable on the next return, or you request its **refund**."
+
+msgid "Cererea de rambursare este chiar decontul D300 depus cu opțiunea bifată. Nu există un formular separat. În Odoo, cererea este o fișă de urmărire: ține termenul, decizia ANAF, dobânda și notele contabile. Ea nu trimite nimic la ANAF."
+msgstr "The refund request is the D300 return itself, filed with the refund option ticked. There is no separate form. In Odoo, the request is a tracking form: it holds the deadline, the ANAF decision, the interest and the journal entries. It does not send anything to ANAF."
+
+msgid "Contează soldul cumulat de la rd. 45 al decontului: suma negativă a lunii plus cea reportată din lunile anterioare. Aceeași sumă nu poate fi și reportată, și cerută la rambursare. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "What counts is the cumulative balance in row 45 of the return: the negative amount of the month plus the amount carried forward from previous months. The same amount cannot be both carried forward and claimed for refund. The screens appear only if the features are installed in your database."
+
+msgid "Reportare sau rambursare"
+msgstr "Carry-forward or refund"
+
+msgid "Reportare"
+msgstr "Carry-forward"
+
+msgid "Rambursare"
+msgstr "Refund"
+
+msgid "Când"
+msgstr "When"
+
+msgid "La orice sold de la rd. 45. Este obligatorie până la 5.000 lei inclusiv."
+msgstr "For any balance in row 45. It is mandatory up to and including 5,000 lei."
+
+msgid "Numai dacă soldul de la rd. 45 trece de 5.000 lei."
+msgstr "Only if the balance in row 45 is more than 5,000 lei."
+
+msgid "În decont"
+msgstr "In the return"
+
+msgid "Suma trece la rd. 41 al decontului următor."
+msgstr "The amount goes to row 41 of the next return."
+
+msgid "Decontul are opțiunea de rambursare și contul bancar. Suma nu se mai reportează."
+msgstr "The return has the refund option and the bank account. The amount is no longer carried forward."
+
+msgid "Ce faceți în Odoo"
+msgstr "What you do in Odoo"
+
+msgid "Numai **Validează** pe declarația lunii."
+msgstr "Only **Validate** on the month's return."
+
+msgid "Pașii de mai jos."
+msgstr "The steps below."
+
+msgid "Cum se stinge 4424"
+msgstr "How 4424 is cleared"
+
+msgid "Prin nota manuală 4423 = 4424, cu cel mai mic dintre cele două solduri, la sfârșitul lunii cu TVA de plată. Închiderea TVA nu o face singură."
+msgstr "By the manual entry 4423 = 4424, with the smaller of the two balances, at the end of the month with VAT payable. The VAT closing does not make this entry."
+
+msgid "Prin încasare sau prin compensarea făcută de ANAF."
+msgstr "By receiving the money or through the offset made by ANAF."
+
+msgid "**La reportare nu folosiți fereastra de la pasul 1**, deși ea conține și varianta **Reportez soldul în D300 luna viitoare**. Nota de închidere a TVA înregistrează deja soldul în 4424, iar fereastra l-ar înregistra a doua oară."
+msgstr "**For a carry-forward, do not use the window from step 1**, although it also contains the **Carry forward balance to next D300** option. The VAT closing entry already records the balance in 4424, and the window would record it a second time."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Facturile lunii sunt confirmate și [decontul D300](decontul-de-tva-d300-generare-verificare-si-depunere.md) este verificat."
+msgstr "The invoices of the month are confirmed and the [D300 return](decontul-de-tva-d300-generare-verificare-si-depunere.md) is checked."
+
+msgid "Compania are un cont bancar cu IBAN. Odoo îl scrie în decont."
+msgstr "The company has a bank account with an IBAN. Odoo writes it in the return."
+
+msgid "Nu ați depus încă decontul. Opțiunea trebuie aleasă înainte de generarea fișierului."
+msgstr "You have not filed the return yet. You must choose the option before you generate the file."
+
+msgid "Depuneți decontul în termenul legal. Dacă îl depuneți după termen, suma nu se rambursează și se preia în decontul următor."
+msgstr "File the return within the legal deadline. If you file it after the deadline, the amount is not refunded and is taken over into the next return."
+
+msgid "Exemplul: în septembrie 2026, firma are TVA deductibilă de 10.500 lei și TVA colectată de 4.200 lei. Nu are sume reportate, deci soldul de la rd. 45 este de 6.300 lei."
+msgstr "The example: in September 2026, the company has deductible VAT of 10,500 lei and collected VAT of 4,200 lei. It has no amounts carried forward, so the balance in row 45 is 6,300 lei."
+
+msgid "1. Alegeți rambursarea"
+msgstr "1\\. Choose the refund"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Închidere → Declarații fiscale** și apăsați **Revizuire** pe cardul D300 al lunii."
+msgstr "Open **Accounting → Accounting → Closing → Tax Returns** and click **Review** on the D300 card of the month."
+
+msgid "Apăsați pe titlul verificării **TVA de recuperat — alegere opțiune**."
+msgstr "Click the title of the check **TVA de recuperat — alegere opțiune** (VAT to be recovered: choose an option)."
+
+msgid "Alegeți decontul ① și scrieți tot soldul de la rd. 45 ②, inclusiv suma reportată din lunile anterioare. Odoo nu le completează singur și nu verifică nici suma, nici limita de 5.000 lei."
+msgstr "Choose the return ① and enter the whole balance of row 45 ②, including the amount carried forward from previous months. Odoo does not fill them in by itself and does not check the amount or the 5,000 lei limit."
+
+msgid "Alegeți **Solicit rambursarea de la ANAF** ③ și apăsați **Confirmă** ④."
+msgstr "Choose **Request refund from ANAF** ③ and click **Confirm** ④."
+
+msgid "![Fereastra de alegere, cu decontul pe septembrie, suma de 6.300 lei și opțiunea de rambursare](images/rbt_01_optiune.png)"
+msgstr "![The choice window, with the September return, the amount of 6,300 lei and the refund option](images/rbt_01_optiune.png)"
+
+msgid "Fereastra de alegere, cu decontul pe septembrie, suma de 6.300 lei și opțiunea de rambursare"
+msgstr "The choice window, with the September return, the amount of 6,300 lei and the refund option"
+
+msgid "Odoo marchează decontul cu cerere de rambursare, alege primul cont bancar al companiei și deschide cererea creată. Confirmați o singură dată: fiecare confirmare creează altă cerere."
+msgstr "Odoo marks the return as having a refund request, selects the first bank account of the company and opens the request it created. Confirm only once: each confirmation creates another request."
+
+msgid "2. Anulați nota provizorie"
+msgstr "2\\. Cancel the provisional entry"
+
+msgid "La confirmare, Odoo postează și nota 4424 = 4426 cu suma cerută ①. O găsiți în câmpul **Notă 4424** ②. Când validați declarația, nota de închidere a TVA înregistrează aceeași creanță. Dacă rămân ambele, 4424 arată 12.600 lei în loc de 6.300, iar 4426 rămâne cu sold creditor de 6.300 lei."
+msgstr "On confirmation, Odoo also posts the entry 4424 = 4426 with the requested amount ①. You find it in the **Entry 4424** field ②. When you validate the return, the VAT closing entry records the same receivable. If both entries remain, 4424 shows 12,600 lei instead of 6,300, and 4426 keeps a credit balance of 6,300 lei."
+
+msgid "Apăsați pe nota din câmpul **Notă 4424** ②."
+msgstr "Click the entry in the **Entry 4424** field ②."
+
+msgid "Apăsați **Resetare la Ciornă**, apoi **Anulează înregistrarea**."
+msgstr "Click **Reset to Draft**, then **Cancel Entry**."
+
+msgid "Lăsați butonul **Depune la ANAF** ③ pentru pasul 4."
+msgstr "Leave the **Submit to ANAF** button ③ for step 4."
+
+msgid "![Cererea în starea Draft, cu suma solicitată și nota 4424](images/rbt_02_cerere.png)"
+msgstr "![The request in the Draft state, with the requested amount and the 4424 entry](images/rbt_02_cerere.png)"
+
+msgid "Cererea în starea Draft, cu suma solicitată și nota 4424"
+msgstr "The request in the Draft state, with the requested amount and the 4424 entry"
+
+msgid "Păstrați nota numai dacă închideți TVA manual, fără butonul **Validează**. Atunci mai înregistrați 4427 = 4426 cu TVA colectată."
+msgstr "Keep the entry only if you close VAT manually, without the **Validate** button. In that case, also record 4427 = 4426 with the collected VAT."
+
+msgid "3. Generați decontul și închideți TVA"
+msgstr "3\\. Generate the return and close VAT"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Declarație 300** și alegeți luna. Verificați luna și când intrați din verificarea **Generează D300 (TVA)**, fiindcă raportul se poate deschide pe altă perioadă."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → D300 Declaration** and choose the month. Check the month also when you come from the **Generate D300 (VAT)** check, because the report can open on another period."
+
+msgid "Generați fișierul și verificați în el opțiunea de rambursare, banca, IBAN-ul și rd. 45: 6.300 lei."
+msgstr "Generate the file and check in it the refund option, the bank, the IBAN and row 45: 6,300 lei."
+
+msgid "Depuneți decontul. Vedeți [Depunerea declarațiilor](depunere-declaratii.md)."
+msgstr "File the return. See [Filing declarations](depunere-declaratii.md)."
+
+msgid "Apăsați **Validează** pe declarația lunii."
+msgstr "Click **Validate** on the month's return."
+
+msgid "Nota de închidere stinge 4427 ① și 4426 ②, iar diferența intră în debitul 4424 ③."
+msgstr "The closing entry clears 4427 ① and 4426 ②, and the difference goes to the debit of 4424 ③."
+
+msgid "![Nota de închidere a TVA pe septembrie: 4.200 lei în 442700, 10.500 lei în 442600 și 6.300 lei în 442400](images/rbt_03_inchidere.png)"
+msgstr "![The September VAT closing entry: 4,200 lei in 442700, 10,500 lei in 442600 and 6,300 lei in 442400](images/rbt_03_inchidere.png)"
+
+msgid "Nota de închidere a TVA pe septembrie: 4.200 lei în 442700, 10.500 lei în 442600 și 6.300 lei în 442400"
+msgstr "The September VAT closing entry: 4,200 lei in 442700, 10,500 lei in 442600 and 6,300 lei in 442400"
+
+msgid "Verificați în [fișa contului](fisa-de-cont.md) 4424 că luna are o singură înregistrare, de 6.300 lei, și că 4426 și 4427 nu au sold."
+msgstr "Check in the [account ledger](fisa-de-cont.md) of 4424 that the month has a single entry, of 6,300 lei, and that 4426 and 4427 have no balance."
+
+msgid "4. Urmăriți termenul"
+msgstr "4\\. Follow the deadline"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Rambursare TVA** și cererea."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → VAT Refund** and then the request."
+
+msgid "Completați **Data depunere** ① cu data din recipisa decontului, apoi apăsați **Depune la ANAF**. Butonul schimbă numai starea. Dacă data este goală, Odoo pune data de azi."
+msgstr "Fill in **Submission Date** ① with the date on the filing receipt of the return, then click **Submit to ANAF**. The button only changes the state. If the date is empty, Odoo enters today's date."
+
+msgid "Odoo calculează **Termen ANAF (45 zile)** ②. După termen arată zilele de depășire ③ și dobânda estimată ④, de 0,02% pe zi: 6.300 × 0,02% × 26 zile = 32,76 lei. În listă, cererea depășită apare cu roșu."
+msgstr "Odoo calculates the **ANAF Deadline (45 days)** ②. After the deadline, it shows the overdue days ③ and the estimated interest ④, at 0.02% per day: 6,300 × 0.02% × 26 days = 32.76 lei. In the list, an overdue request is shown in red."
+
+msgid "![Cererea depusă pe 23 octombrie, cu termenul 7 decembrie depășit cu 26 de zile](images/rbt_04_termen.png)"
+msgstr "![The request submitted on 23 October, with the 7 December deadline exceeded by 26 days](images/rbt_04_termen.png)"
+
+msgid "Cererea depusă pe 23 octombrie, cu termenul 7 decembrie depășit cu 26 de zile"
+msgstr "The request submitted on 23 October, with the 7 December deadline exceeded by 26 days"
+
+msgid "Dacă rambursarea cere inspecție fiscală, apăsați **În inspecție fiscală**. Termenul este atunci de cel mult 90 de zile de la înregistrare, fără perioadele de suspendare. Se poate prelungi și când ANAF cere probe. Odoo calculează în continuare de la 45 de zile, deci termenul și dobânda afișate nu mai sunt corecte."
+msgstr "If the refund requires a tax inspection, click **Under Tax Inspection**. The deadline is then at most 90 days from registration, not counting the suspension periods. It can also be extended when ANAF asks for evidence. Odoo still counts from 45 days, so the deadline and the interest shown are no longer correct."
+
+msgid "Dobânda estimată nu se înregistrează în contabilitate; ea se acordă la cererea dumneavoastră."
+msgstr "The estimated interest is not recorded in accounting; it is granted at your request."
+
+msgid "5. Înregistrați aprobarea și încasarea"
+msgstr "5\\. Record the approval and the receipt"
+
+msgid "ANAF aprobă toată suma, iar banii intră pe 17 decembrie, la 10 zile după termen, cu o dobândă de 12,60 lei."
+msgstr "ANAF approves the whole amount, and the money arrives on 17 December, 10 days after the deadline, with an interest of 12.60 lei."
+
+msgid "Apăsați **Aprobat integral**. Odoo completează suma aprobată."
+msgstr "Click **Approve in Full**. Odoo fills in the approved amount."
+
+msgid "Completați **Data soluționare** ① cu data din extras, nu cu data deciziei. Ea oprește calculul dobânzii și dă data notei."
+msgstr "Fill in **Resolution Date** ① with the date on the bank statement, not with the date of the decision. It stops the interest calculation and gives the date of the entry."
+
+msgid "Completați **Sumă virată / compensată** ② și, numai dacă decizia o prevede, **Dobândă acordată de ANAF** ③."
+msgstr "Fill in **Amount Paid / Compensated** ② and, only if the decision provides for it, **Interest Granted by ANAF** ③."
+
+msgid "Apăsați **Înregistrează virat ANAF** ④."
+msgstr "Click **Register ANAF Payment** ④."
+
+msgid "![Cererea aprobată, cu data soluționării, suma virată și dobânda acordată](images/rbt_05_aprobata.png)"
+msgstr "![The approved request, with the resolution date, the amount paid and the interest granted](images/rbt_05_aprobata.png)"
+
+msgid "Cererea aprobată, cu data soluționării, suma virată și dobânda acordată"
+msgstr "The approved request, with the resolution date, the amount paid and the interest granted"
+
+msgid "Nota stinge creanța ① și trece dobânda la venituri ②."
+msgstr "The entry clears the receivable ① and records the interest as income ②."
+
+msgid "![Nota de încasare: 6.300 lei din 442400 și 12,60 lei în 758800, prin 512100](images/rbt_06_nota_incasare.png)"
+msgstr "![The receipt entry: 6,300 lei from 442400 and 12.60 lei in 758800, through 512100](images/rbt_06_nota_incasare.png)"
+
+msgid "Nota de încasare: 6.300 lei din 442400 și 12,60 lei în 758800, prin 512100"
+msgstr "The receipt entry: 6,300 lei from 442400 and 12.60 lei in 758800, through 512100"
+
+msgid "Aceeași sumă vine și în extrasul de bancă. Nota de mai sus folosește contul 512100, iar jurnalul de bancă are contul lui, de exemplu 512101. Ca încasarea să nu apară de două ori:"
+msgstr "The same amount also arrives in the bank statement. The entry above uses account 512100, while the bank journal has its own account, for example 512101. To avoid recording the receipt twice:"
+
+msgid "În [extrasul băncii](reconcilieri-extrase-standard-odoo.md), la linia de 6.312,60 lei, apăsați **Setează contul** ①."
+msgstr "In the [bank statement](reconcilieri-extrase-standard-odoo.md), on the line of 6,312.60 lei, click **Set Account** ①."
+
+msgid "Alegeți 512100, contul din nota de încasare."
+msgstr "Choose 512100, the account in the receipt entry."
+
+msgid "![Linia din extras, cu butonul Setează contul](images/rbt_07_extras.png)"
+msgstr "![The statement line, with the Set Account button](images/rbt_07_extras.png)"
+
+msgid "Linia din extras, cu butonul Setează contul"
+msgstr "The statement line, with the Set Account button"
+
+msgid "La final, 512100 nu mai are sold, banii sunt în 512101, iar 4424 este zero."
+msgstr "At the end, 512100 has no balance, the money is in 512101, and 4424 is zero."
+
+msgid "6. Aprobare parțială și compensare"
+msgstr "6\\. Partial approval and offset"
+
+msgid "ANAF poate aproba mai puțin și poate stinge cu suma aprobată alte obligații. În octombrie, firma cere 7.350 lei. ANAF aprobă 7.000 și îi compensează cu TVA de plată pe noiembrie, de 8.400 lei, scadentă pe 21 decembrie. Compensarea are loc numai când ambele sume sunt exigibile, deci nu înainte de această dată."
+msgstr "ANAF can approve less and can use the approved amount to settle other liabilities. In October, the company requests 7,350 lei. ANAF approves 7,000 and offsets it against the VAT payable for November, of 8,400 lei, due on 21 December. The offset takes place only when both amounts are due, so not before this date."
+
+msgid "Completați **Sumă aprobată de ANAF** ①, apoi apăsați **Aprobat parțial**."
+msgstr "Fill in **Amount Approved by ANAF** ①, then click **Partially Approve**."
+
+msgid "Completați **Data soluționare** cu data compensării din decizia ANAF, nu cu data comunicării."
+msgstr "Fill in **Resolution Date** with the offset date in the ANAF decision, not with the date of its communication."
+
+msgid "Completați **Sumă virată / compensată** ②. Odoo nu verifică dacă suma depășește ce s-a aprobat."
+msgstr "Fill in **Amount Paid / Compensated** ②. Odoo does not check whether the amount is higher than the approved one."
+
+msgid "Alegeți **Cont datorie compensată** ③. Odoo propune 4423. Pentru alt impozit sau pentru contribuții, alegeți contul datoriei."
+msgstr "Choose the **Compensated Liability Account** ③. Odoo proposes 4423. For another tax or for social contributions, choose the account of that liability."
+
+msgid "Apăsați **Înregistrează compensare** ④."
+msgstr "Click **Register Compensation** ④."
+
+msgid "![Cererea aprobată parțial, cu 7.000 lei compensați în contul 442310](images/rbt_08_partial.png)"
+msgstr "![The partially approved request, with 7,000 lei offset in account 442310](images/rbt_08_partial.png)"
+
+msgid "Cererea aprobată parțial, cu 7.000 lei compensați în contul 442310"
+msgstr "The partially approved request, with 7,000 lei offset in account 442310"
+
+msgid "Nota este 4423 ① = 4424 ②, cu 7.000 lei. Diferența de 1.400 lei din TVA pe noiembrie se plătește prin bancă până la aceeași dată."
+msgstr "The entry is 4423 ① = 4424 ②, with 7,000 lei. You pay the difference of 1,400 lei of the November VAT through the bank by the same date."
+
+msgid "![Nota de compensare: 7.000 lei în debitul 442310 și în creditul 442400](images/rbt_09_compensare.png)"
+msgstr "![The offset entry: 7,000 lei in the debit of 442310 and in the credit of 442400](images/rbt_09_compensare.png)"
+
+msgid "Nota de compensare: 7.000 lei în debitul 442310 și în creditul 442400"
+msgstr "The offset entry: 7,000 lei in the debit of 442310 and in the credit of 442400"
+
+msgid "**Suma respinsă**, aici 350 lei, rămâne în 4424. Odoo nu face nicio notă pentru ea, nici la **Aprobat parțial**, nici la **Respins**. Citiți motivul din decizie:"
+msgstr "The **rejected amount**, here 350 lei, remains in 4424. Odoo makes no entry for it, either on **Partially Approve** or on **Rejected**. Read the reason in the decision:"
+
+msgid "dacă o contestați, depuneți contestația în 45 de zile de la comunicarea deciziei. Lăsați suma în 4424 până la soluționare, dar nu o reportați în decont;"
+msgstr "if you dispute it, file the appeal within 45 days from the communication of the decision. Leave the amount in 4424 until it is settled, but do not carry it forward in the return;"
+
+msgid "dacă acceptați că TVA este nedeductibilă și ea se leagă de o achiziție anume, înregistrați contul cheltuielii sau al bunului = 4424. Altfel, înregistrați 635 = 4424;"
+msgstr "if you accept that the VAT is non-deductible and it relates to a specific purchase, record the expense or asset account = 4424. Otherwise, record 635 = 4424;"
+
+msgid "dacă suma vine dintr-o eroare dintr-un an încheiat, înregistrați 1174 = 4424. Erorile nesemnificative pot merge pe cheltuieli, dacă politica contabilă permite."
+msgstr "if the amount comes from an error in a closed year, record 1174 = 4424. Immaterial errors can go to expenses, if the accounting policy allows it."
+
+msgid "Confirmați nota cu contabilul firmei. După ea, 4424 are sold zero."
+msgstr "Confirm the entry with the company's accountant. After it, 4424 has a zero balance."
+
+msgid "7. Evitați folosirea sumei de două ori"
+msgstr "7\\. Avoid using the amount twice"
+
+msgid "Odoo completează rd. 41 al decontului cu soldul contului 4424 de la sfârșitul perioadei precedente. Îl lasă gol numai în decontul **imediat următor** celui cu cerere de rambursare. Sumele cerute și nesoluționate la începutul perioadei reapar în deconturile de după. Cu cererile din exemplul de mai sus:"
+msgstr "Odoo fills in row 41 of the return with the balance of account 4424 at the end of the previous period. It leaves it empty only in the return **immediately following** the one with a refund request. Amounts requested and not yet settled at the start of the period appear again in the later returns. With the requests in the example above:"
+
+msgid "Decont"
+msgstr "Return"
+
+msgid "Rd. 41 în fișier"
+msgstr "Row 41 in the file"
+
+msgid "Corect"
+msgstr "Correct"
+
+msgid "Septembrie, cu cerere de 6.300 lei"
+msgstr "September, with a request of 6,300 lei"
+
+msgid "0"
+msgstr "0"
+
+msgid "Octombrie, cu cerere de 7.350 lei"
+msgstr "October, with a request of 7,350 lei"
+
+msgid "Noiembrie, cu TVA de plată"
+msgstr "November, with VAT payable"
+
+msgid "Decembrie"
+msgstr "December"
+
+msgid "**6.650**"
+msgstr "**6,650**"
+
+msgid "La 30 noiembrie, 4424 avea 13.650 lei, din ambele cereri. Odoo a scăzut din ei 7.000 lei: TVA pe noiembrie stinsă prin compensare, pe care nu o consideră plătită."
+msgstr "On 30 November, 4424 had 13,650 lei, from both requests. Odoo subtracted 7,000 lei from it: the November VAT settled by offset, which it does not treat as paid."
+
+msgid "Validatorul ANAF nu semnalează eroarea, iar TVA de plată iese mai mică decât cea datorată. Raportul de pe ecran nu arată rd. 41, deci verificați fișierul generat. Cât timp aveți o cerere nesoluționată la începutul perioadei:"
+msgstr "The ANAF validator does not report the error, and the VAT payable comes out lower than the amount due. The report on screen does not show row 41, so check the generated file. As long as you have an unsettled request at the start of the period:"
+
+msgid "comparați rd. 41 cu soldul 4424 **fără** sumele cerute la rambursare și fără cele respinse;"
+msgstr "compare row 41 with the 4424 balance **without** the amounts claimed for refund and without the rejected ones;"
+
+msgid "verificați și rd. 38: aici intră numai TVA de plată din decontul precedent, neachitată până la depunere. Odoo o poate afișa prea mare, dacă ați stins-o prin compensare sau ați plătit-o după sfârșitul perioadei. O poate afișa prea mică, fiindcă scade din ea soldul 4424, chiar dacă l-ați cerut la rambursare;"
+msgstr "also check row 38: only the VAT payable from the previous return, unpaid at the filing date, goes here. Odoo can show it too high if you settled it by offset or paid it after the end of the period. It can show it too low, because it subtracts the 4424 balance from it, even if you claimed that balance for refund;"
+
+msgid "dacă rândurile nu corespund, nu depuneți fișierul XML generat. Corectați rândurile în formularul PDF ANAF și verificați totalurile înainte de semnare."
+msgstr "if the rows do not match, do not file the generated XML file. Correct the rows in the ANAF PDF form and check the totals before you sign."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What you do"
+
+msgid "Cardul **Opțiuni decont D300** nu se deschide."
+msgstr "The **D300 Return Options** card does not open."
+
+msgid "Folosiți fereastra de la pasul 1. Ea bifează cererea de rambursare în decont."
+msgstr "Use the window from step 1. It ticks the refund request in the return."
+
+msgid "Ați folosit fereastra pentru reportare."
+msgstr "You used the window for a carry-forward."
+
+msgid "Anulați nota 4424 = 4426 din jurnalul de operațiuni diverse."
+msgstr "Cancel the entry 4424 = 4426 in the miscellaneous operations journal."
+
+msgid "ANAF compensează o parte și virează restul."
+msgstr "ANAF offsets one part and pays the rest."
+
+msgid "O cerere se închide cu o singură înregistrare. Înregistrați compensarea pe cerere, iar în extras puneți virarea direct pe 442400, cu **Setează contul**."
+msgstr "A request is closed with a single registration. Register the offset on the request, and in the bank statement post the payment directly to 442400, with **Set Account**."
+
+msgid "ANAF compensează și dobânda."
+msgstr "ANAF also offsets the interest."
+
+msgid "Lăsați gol câmpul dobânzii, altfel compensarea se oprește. Înregistrați manual contul datoriei = 7588."
+msgstr "Leave the interest field empty, otherwise the offset stops. Record manually the liability account = 7588."
+
+msgid "Ați înregistrat greșit încasarea."
+msgstr "You recorded the receipt wrongly."
+
+msgid "Anulați nota din **Notă încasare** și înregistrați manual nota corectă. Starea cererii nu revine singură."
+msgstr "Cancel the entry in **Payment Entry** and record the correct entry manually. The state of the request does not revert by itself."
+
+msgid "Renunțați la rambursare."
+msgstr "You give up the refund."
+
+msgid "Depuneți o notificare la ANAF înainte de comunicarea deciziei. Suma se preia în decontul perioadei următoare notificării."
+msgstr "File a notification with ANAF before the decision is communicated. The amount is taken over into the return of the period following the notification."
+
+msgid "Ați creat cererea cu **Nou(ă)**, din listă."
+msgstr "You created the request with **New**, from the list."
+
+msgid "Cererea nu bifează opțiunea în decont. Folosiți această cale numai pentru deconturi deja depuse cu rambursare."
+msgstr "The request does not tick the option in the return. Use this route only for returns already filed with a refund."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Decontul de TVA (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+msgstr "[VAT return (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+
+msgid "[Regularizarea anuală a pro-ratei](regularizare-pro-rata.md)"
+msgstr "[Annual pro-rata adjustment](regularizare-pro-rata.md)"
+
+msgid "[TVA deductibil integral, parțial sau nedeductibil](deductibilitate-tva.md)"
+msgstr "[Fully, partially or non-deductible VAT](deductibilitate-tva.md)"
+
+msgid "[Rambursarea TVA plătite în alt stat UE (D318)](rambursare-tva-ue.md)"
+msgstr "[Refund of VAT paid in another EU state (D318)](rambursare-tva-ue.md)"
+

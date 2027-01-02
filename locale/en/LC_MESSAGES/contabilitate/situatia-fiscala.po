@@ -1,0 +1,370 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Vectorul fiscal și fișa pe plătitor din SPV"
+msgstr "The tax vector and the taxpayer record in SPV"
+
+msgid "Două documente din SPV arată cum vede ANAF firma dumneavoastră. **Vectorul fiscal** spune ce declarații trebuie să depuneți și cât de des. **Fișa pe plătitor** spune ce sume aveți de plată, ce a rămas restant și ce accesorii s-au calculat. În Odoo, al doilea document se numește **Fișa pe rol**."
+msgstr "Two documents in SPV show how ANAF sees your company. The **tax vector** says which returns you must file and how often. The **taxpayer record** says what amounts you have to pay, what is overdue and what late payment charges were calculated. In Odoo, the second document is called **Tax Ledger**."
+
+msgid "Odoo le cere prin calculatorul la care este conectat certificatul digital și le păstrează lângă contabilitate. Astfel observați din timp o declarație nedepusă, o periodicitate greșită sau o plată care nu a stins obligația corectă. Informațiile sunt numai pentru verificare: Odoo nu face note contabile și nu modifică declarațiile pe baza lor."
+msgstr "Odoo requests them through the computer to which the digital certificate is connected and keeps them next to the accounting. This way you notice in time a return that was not filed, a wrong periodicity or a payment that did not settle the right obligation. The information is for checking only: Odoo does not create journal entries and does not change the returns based on it."
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră. La primele folosiri, comparați datele din Odoo cu documentele din SPV. Documentul din SPV este cel care contează."
+msgstr "The screens appear only if the features are installed in your database. On the first uses, compare the data in Odoo with the documents in SPV. The SPV document is the one that counts."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Certificatul digital are acces în SPV pentru firmă."
+msgstr "The digital certificate has access to SPV for the company."
+
+msgid "Stația cu Terrabit Connect este înregistrată și pornită, după pașii din [Conectarea la ANAF](../administrare/conectare-anaf.md). Tokenul SPV folosit la e-Factura nu este suficient."
+msgstr "The station with Terrabit Connect is registered and started, following the steps in [Connecting to ANAF](../administrare/conectare-anaf.md). The SPV token used for e-Factura is not enough."
+
+msgid "Codul fiscal al companiei este completat."
+msgstr "The tax identification number of the company is filled in."
+
+msgid "Pentru a cere datele aveți drept de administrator în **Contabilitate**. Ceilalți contabili pot doar să le citească."
+msgstr "To request the data you have administrator rights in **Accounting**. The other accountants can only read them."
+
+msgid "1. Cereți datele"
+msgstr "1\\. Request the data"
+
+msgid "Deschideți **Contabilitate → Configurare → Stație ANAF** și alegeți stația."
+msgstr "Open **Accounting → Configuration → ANAF Station** and choose the station."
+
+msgid "Apăsați **Descarcă vector + fișă rol** ①. Nu apare niciun mesaj, dar numărul de la **Joburi** ② crește."
+msgstr "Click **Download Vector + Ledger** ①. No message appears, but the number at **Jobs** ② increases."
+
+msgid "![Stația cu butonul Descarcă vector + fișă rol și numărul de joburi](images/sfs_01_statie.png)"
+msgstr "![The station with the Download Vector + Ledger button and the number of jobs](images/sfs_01_statie.png)"
+
+msgid "Stația cu butonul Descarcă vector + fișă rol și numărul de joburi"
+msgstr "The station with the Download Vector + Ledger button and the number of jobs"
+
+msgid "Deschideți **Contabilitate → Configurare → Joburi TC** și căutați cererea cu tipul **Status fiscal (vector + fișă rol)** ①."
+msgstr "Open **Accounting → Configuration → Joburi TC** (TC jobs) and look for the request with the type **Fiscal Status (Vector + Ledger)** ①."
+
+msgid "Verificați starea ②. La **Finalizat**, datele sunt în Odoo. La **În așteptare**, stația nu a preluat încă cererea. La **Eroare**, deschideți cererea și citiți motivul."
+msgstr "Check the state ②. At **Done**, the data are in Odoo. At **Pending**, the station has not picked up the request yet. At **Error**, open the request and read the reason."
+
+msgid "![Cererea de status fiscal în starea Finalizat](images/sfs_02_job.png)"
+msgstr "![The fiscal status request in the Done state](images/sfs_02_job.png)"
+
+msgid "Cererea de status fiscal în starea Finalizat"
+msgstr "The fiscal status request in the Done state"
+
+msgid "Starea **Finalizat** arată că stația a răspuns, nu că răspunsul era complet. Verificați întotdeauna data descărcării, la pașii următori. Administratorul poate porni și descărcarea zilnică automată, care este oprită implicit."
+msgstr "The **Done** state shows that the station answered, not that the answer was complete. Always check the download date, at the next steps. The administrator can also start the daily automatic download, which is off by default."
+
+msgid "2. Verificați vectorul fiscal"
+msgstr "2\\. Check the tax vector"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Vector fiscal**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → Fiscal Vector**."
+
+msgid "Parcurgeți obligațiile ①, declarația asociată ② și **Periodicitate** ③."
+msgstr "Go through the obligations ①, the associated return ② and **Periodicity** ③."
+
+msgid "Verificați **Ultima descărcare** ④. Dacă data este veche, reluați pasul 1."
+msgstr "Check **Last Download** ④. If the date is old, repeat step 1."
+
+msgid "![Vectorul fiscal cu TVA lunar, impozit micro și salarii trimestriale](images/sfs_03_vector.png)"
+msgstr "![The tax vector with monthly VAT, micro-enterprise tax and quarterly salaries](images/sfs_03_vector.png)"
+
+msgid "Vectorul fiscal cu TVA lunar, impozit micro și salarii trimestriale"
+msgstr "The tax vector with monthly VAT, micro-enterprise tax and quarterly salaries"
+
+msgid "Comparați lista cu ce pregătiți efectiv:"
+msgstr "Compare the list with what you actually prepare:"
+
+msgid "Ce comparați"
+msgstr "What you compare"
+
+msgid "Ce căutați"
+msgstr "What you look for"
+
+msgid "Fiecare rând cu [depunerile electronice](depunere-declaratii.md)"
+msgstr "Each line with the [electronic submissions](depunere-declaratii.md)"
+
+msgid "O declarație pentru fiecare perioadă, acceptată de ANAF"
+msgstr "A return for each period, accepted by ANAF"
+
+msgid "Periodicitatea TVA cu [decontul de TVA](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+msgstr "The VAT periodicity with the [VAT return](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+
+msgid "Aceeași perioadă, lunară sau trimestrială"
+msgstr "The same period, monthly or quarterly"
+
+msgid "Regimul de impozit cu setarea companiei"
+msgstr "The tax regime with the company setting"
+
+msgid "[Impozit micro](impozit-micro.md) sau [impozit pe profit](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md), nu amândouă"
+msgstr "[Micro-enterprise tax](impozit-micro.md) or [profit tax](impozitul-pe-profit-calcul-d101-si-registrul-de-evidenta-fiscala.md), not both"
+
+msgid "Salariile cu D112"
+msgstr "The salaries with D112"
+
+msgid "Aceeași periodicitate și nicio lună lipsă"
+msgstr "The same periodicity and no missing month"
+
+msgid "**Declarație** este o asociere orientativă, făcută de Odoo după tipul obligației. Unele declarații nu apar ca rând separat, deci vectorul nu înlocuiește calendarul dumneavoastră de declarații. De exemplu, impozitul pe profit este asociat cu D101, deși plățile din cursul anului se declară prin [D100](declaratia-100.md)."
+msgstr "**Declaration** is an indicative association, made by Odoo according to the type of obligation. Some returns do not appear as a separate line, so the vector does not replace your calendar of returns. For example, profit tax is associated with D101, although the payments during the year are declared through [D100](declaratia-100.md)."
+
+msgid "3. Urmăriți obligațiile închise"
+msgstr "3\\. Follow the closed obligations"
+
+msgid "Dacă o obligație nu mai apare într-o descărcare nouă, Odoo o arhivează. Pentru a o vedea:"
+msgstr "If an obligation no longer appears in a new download, Odoo archives it. To see it:"
+
+msgid "Scoateți filtrul **În vigoare** din căutare și alegeți filtrul **Arhivat** ①."
+msgstr "Remove the **In Force** filter from the search and choose the **Archived** filter ①."
+
+msgid "Citiți **Valabil până la** ②."
+msgstr "Read **Valid Until** ②."
+
+msgid "![Obligația pentru nerezidenți, arhivată la 2 ianuarie 2027](images/sfs_04_arhivat.png)"
+msgstr "![The obligation for non-residents, archived on 2 January 2027](images/sfs_04_arhivat.png)"
+
+msgid "Obligația pentru nerezidenți, arhivată la 2 ianuarie 2027"
+msgstr "The obligation for non-residents, archived on 2 January 2027"
+
+msgid "Data este cea a descărcării în care obligația a lipsit, nu data legală a scoaterii din evidență. Pe aceasta o găsiți în documentul din SPV sau în declarația 700 depusă."
+msgstr "The date is that of the download in which the obligation was missing, not the legal date of removal from records. You find the latter in the SPV document or in the filed return 700."
+
+msgid "**Atenție:** dacă toate obligațiile dispar odată, răspunsul primit a fost probabil incomplet. Nu trageți concluzia că firma nu mai are obligații. Verificați în SPV și cereți datele din nou."
+msgstr "**Warning:** if all obligations disappear at once, the received answer was probably incomplete. Do not conclude that the company no longer has obligations. Check in SPV and request the data again."
+
+msgid "Când se schimbă numai periodicitatea, Odoo înlocuiește valoarea veche și nu păstrează istoricul ei. Înainte de o schimbare, salvați documentul din SPV."
+msgstr "When only the periodicity changes, Odoo replaces the old value and does not keep its history. Before a change, save the SPV document."
+
+msgid "4. Citiți fișa pe rol"
+msgstr "4\\. Read the tax ledger"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Fișa pe rol**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → Tax Ledger**."
+
+msgid "În căutare, la **Grupează după**, alegeți **Data snapshot**, apoi **Zi**."
+msgstr "In the search, at **Group By**, choose **Snapshot Date**, then **Day**."
+
+msgid "Deschideți grupul celei mai recente descărcări ① și citiți **Sumă de plată** ②, **Restanță** ③ și **Accesorii** ④."
+msgstr "Open the group of the most recent download ① and read **Amount Due** ②, **Overdue Amount** ③ and **Accessories** ④ (late payment charges)."
+
+msgid "![Fișa pe rol grupată pe zile, cu restanța de TVA de 1.500 lei și accesoriile de 5 lei](images/sfs_05_fisa.png)"
+msgstr "![The tax ledger grouped by day, with the overdue VAT of 1,500 lei and the charges of 5 lei](images/sfs_05_fisa.png)"
+
+msgid "Fișa pe rol grupată pe zile, cu restanța de TVA de 1.500 lei și accesoriile de 5 lei"
+msgstr "The tax ledger grouped by day, with the overdue VAT of 1,500 lei and the charges of 5 lei"
+
+msgid "Fiecare descărcare adaugă o fotografie nouă, iar cele vechi rămân. În exemplu, TVA de 1.500 lei pentru noiembrie era de plată la 10 decembrie. La 2 ianuarie a trecut la restanță și are accesorii de 5 lei. Termenul a fost 21 decembrie, nu 25."
+msgstr "Each download adds a new snapshot, and the old ones remain. In the example, the VAT of 1,500 lei for November was due on 10 December. On 2 January it had become overdue and has late payment charges of 5 lei. The deadline was 21 December, not 25."
+
+msgid "**Atenție:** totalul din josul listei adună toate descărcările. În exemplu arată 3.005 lei, pentru că numără de două ori aceeași TVA, deși la 2 ianuarie totalul este 1.505 lei. Folosiți numai totalul grupului."
+msgstr "**Warning:** the total at the bottom of the list adds up all the downloads. In the example it shows 3,005 lei, because it counts the same VAT twice, although on 2 January the total is 1,505 lei. Use only the group total."
+
+msgid "**Total datorat** adună cele trei coloane. Comparați-l cu documentul din SPV. Dacă suma de plată din document include deja restanța, totalul din Odoo o numără de două ori."
+msgstr "**Total Due** adds up the three columns. Compare it with the SPV document. If the amount due in the document already includes the overdue amount, the Odoo total counts it twice."
+
+msgid "Odoo păstrează o singură fotografie pe zi. O a doua descărcare în aceeași zi nu actualizează sumele, deci după o plată verificați a doua zi sau mai târziu."
+msgstr "Odoo keeps a single snapshot per day. A second download on the same day does not update the amounts, so after a payment check on the next day or later."
+
+msgid "5. Comparați cu soldurile din contabilitate"
+msgstr "5\\. Compare with the accounting balances"
+
+msgid "Deschideți **Contabilitate → Raportare → Registre → Balanța de verificare** și alegeți data descărcării."
+msgstr "Open **Accounting → Reporting → Ledgers → Trial Balance** and choose the download date."
+
+msgid "Comparați fiecare creanță cu soldul contului ei: TVA de plată ① și impozitul pe dividende ②."
+msgstr "Compare each ANAF claim with the balance of its account: VAT payable ① and dividend tax ②."
+
+msgid "![Balanța cu soldurile 442310 de 5.700 lei și 446200 de 1.600 lei](images/sfs_06_balanta.png)"
+msgstr "![The trial balance with the balances of 442310 of 5,700 lei and of 446200 of 1,600 lei](images/sfs_06_balanta.png)"
+
+msgid "Balanța cu soldurile 442310 de 5.700 lei și 446200 de 1.600 lei"
+msgstr "The trial balance with the balances of 442310 of 5,700 lei and of 446200 of 1,600 lei"
+
+msgid "Obligația"
+msgstr "The obligation"
+
+msgid "Fișa pe rol"
+msgstr "Tax ledger"
+
+msgid "Contabilitate"
+msgstr "Accounting"
+
+msgid "Diferența"
+msgstr "The difference"
+
+msgid "TVA"
+msgstr "VAT"
+
+msgid "1.505 lei"
+msgstr "1,505 lei"
+
+msgid "442310: 5.700 lei"
+msgstr "442310: 5,700 lei"
+
+msgid "4.195 lei"
+msgstr "4,195 lei"
+
+msgid "Impozit pe dividende"
+msgstr "Dividend tax"
+
+msgid "0"
+msgstr "0"
+
+msgid "446200: 1.600 lei"
+msgstr "446200: 1,600 lei"
+
+msgid "1.600 lei"
+msgstr "1,600 lei"
+
+msgid "Diferența la TVA se explică astfel:"
+msgstr "The VAT difference is explained as follows:"
+
+msgid "4.200 lei sunt TVA pentru decembrie. Datoria este înregistrată, dar decontul se depune în ianuarie, deci ANAF nu o cunoaște încă."
+msgstr "4,200 lei is VAT for December. The debt is recorded, but the return is filed in January, so ANAF does not know it yet."
+
+msgid "5 lei sunt accesoriile, pe care contabilitatea nu le are încă: 1.500 lei × 0,03% pe zi × 12 zile, rotunjit la leu."
+msgstr "5 lei are the late payment charges, which the accounting does not have yet: 1,500 lei × 0.03% per day × 12 days, rounded to the leu."
+
+msgid "Rămân 1.500 lei, TVA pentru noiembrie, care apare la fel în ambele părți."
+msgstr "1,500 lei remain, the VAT for November, which appears the same on both sides."
+
+msgid "Așadar, 5.700 − 4.200 + 5 = 1.505 lei."
+msgstr "So, 5,700 − 4,200 + 5 = 1,505 lei."
+
+msgid "Impozitul de 1.600 lei este pentru dividende plătite în decembrie. [Declarația 100](declaratia-100.md) se depune până la 25 ianuarie, deci ANAF nu cunoaște suma la 2 ianuarie. Ea apare în fișă numai după ce declarația este depusă și prelucrată."
+msgstr "The tax of 1,600 lei is for dividends paid in December. [Return 100](declaratia-100.md) is filed by 25 January, so ANAF does not know the amount on 2 January. It appears in the record only after the return is filed and processed."
+
+msgid "O diferență explicată nu cere nicio corecție, ci doar urmărire. În exemplu, plătiți restanța de 1.500 lei și accesoriile, după ce verificați în SPV suma lor la zi."
+msgstr "An explained difference needs no correction, only follow-up. In the example, you pay the overdue 1,500 lei and the late payment charges, after you check in SPV their up-to-date amount."
+
+msgid "Accesoriile le înregistrați pe baza deciziei ANAF, nu a fișei, pe cheltuiala cu penalitățile (658100) și în creditul contului pentru alte datorii față de buget (448110)."
+msgstr "You record the late payment charges based on the ANAF decision, not on the record, on the expense account for penalties (658100) and in the credit of the account for other debts to the state budget (448110)."
+
+msgid "Dacă diferența nu se explică, verificați pe rând:"
+msgstr "If the difference cannot be explained, check one by one:"
+
+msgid "perioada și starea ultimei declarații depuse;"
+msgstr "the period and the state of the last filed return;"
+
+msgid "plățile din [extrasul de cont](importul-extraselor-bancare.md): contul de trezorerie, codul fiscal și data;"
+msgstr "the payments in the [bank statement](importul-extraselor-bancare.md): the treasury account, the tax identification number and the date;"
+
+msgid "declarațiile rectificative care nu au fost înregistrate și în contabilitate;"
+msgstr "the amending returns that were not also recorded in accounting;"
+
+msgid "compensările sau rambursările de TVA în curs."
+msgstr "the ongoing VAT offsets or refunds."
+
+msgid "6. Corectați un vector care nu corespunde"
+msgstr "6\\. Correct a vector that does not match"
+
+msgid "Aflați întâi cine are dreptate: situația firmei, setarea din Odoo sau evidența ANAF."
+msgstr "First find out who is right: the situation of the company, the setting in Odoo or the ANAF records."
+
+msgid "Ce găsiți"
+msgstr "What you find"
+
+msgid "Ce faceți"
+msgstr "What you do"
+
+msgid "Situația firmei s-a schimbat, dar ANAF nu știe."
+msgstr "The situation of the company has changed, but ANAF does not know."
+
+msgid "Depuneți [declarația 700](declaratia-700.md). Până la prelucrarea ei, verificați în ce regim declarați."
+msgstr "File [return 700](declaratia-700.md). Until it is processed, check under which regime you report."
+
+msgid "Vectorul este corect, dar Odoo folosește altă perioadă."
+msgstr "The vector is correct, but Odoo uses a different period."
+
+msgid "Corectați periodicitatea din Odoo și verificați declarațiile deja depuse."
+msgstr "Correct the periodicity in Odoo and check the returns already filed."
+
+msgid "Ați depus declarația 700, dar vectorul a rămas vechi."
+msgstr "You filed return 700, but the vector is still the old one."
+
+msgid "Citiți recipisa și cereți din nou datele. Dacă nu s-a schimbat nimic, trimiteți o solicitare organului fiscal, cu numărul recipisei."
+msgstr "Read the receipt and request the data again. If nothing has changed, send a request to the tax office, with the receipt number."
+
+msgid "O obligație apare în vector, deși firma nu o mai are."
+msgstr "An obligation appears in the vector, although the company no longer has it."
+
+msgid "Scoateți-o din evidență prin declarația 700. Până la data scoaterii, obligația de declarare rămâne, chiar dacă nu aveți sume de plată."
+msgstr "Remove it from records through return 700. Until the removal date, the filing obligation remains, even if you have no amounts to pay."
+
+msgid "În exemplu, firma vrea D112 lunar din ianuarie 2027, iar vectorul arată **Trimestrial**. Pregătiți declarația 700, iar după prelucrare verificați că rândul arată **Lunar**."
+msgstr "In the example, the company wants monthly D112 from January 2027, and the vector shows **Quarterly**. Prepare return 700, and after processing check that the line shows **Monthly**."
+
+msgid "Administratorul poate modifica rândurile direct în Odoo, dar aceasta nu schimbă nimic la ANAF, iar următoarea descărcare înlocuiește valorile."
+msgstr "The administrator can change the lines directly in Odoo, but this changes nothing at ANAF, and the next download replaces the values."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Cererea rămâne **În așteptare**."
+msgstr "The request stays **Pending**."
+
+msgid "Porniți calculatorul și Terrabit Connect, apoi verificați **Văzut ultima dată** pe stație."
+msgstr "Start the computer and Terrabit Connect, then check **Last Seen** on the station."
+
+msgid "Cererea este **Finalizat**, dar data descărcării nu s-a schimbat."
+msgstr "The request is **Done**, but the download date has not changed."
+
+msgid "Răspunsul nu a putut fi citit. Descărcați documentul din SPV și trimiteți situația consultantului."
+msgstr "The answer could not be read. Download the document from SPV and send the situation to your consultant."
+
+msgid "Aveți mai multe companii."
+msgstr "You have several companies."
+
+msgid "Alegeți compania din dreapta sus. Fiecare are stația, vectorul și fișa ei."
+msgstr "Choose the company at the top right. Each one has its own station, vector and record."
+
+msgid "Căutați numai datoriile restante."
+msgstr "You look only for overdue debts."
+
+msgid "În **Fișa pe rol**, folosiți filtrul **Cu restanțe** și citiți numai ultima dată."
+msgstr "In **Tax Ledger**, use the **With Overdue Amounts** filter and read only the last date."
+
+msgid "O plată făcută ieri apare încă restantă."
+msgstr "A payment made yesterday still appears as overdue."
+
+msgid "Așteptați prelucrarea ei și comparați din nou. Păstrați ordinul de plată."
+msgstr "Wait for it to be processed and compare again. Keep the payment order."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Declarația 700: modificarea vectorului fiscal](declaratia-700.md)"
+msgstr "[Return 700: changing the tax vector](declaratia-700.md)"
+
+msgid "[Conectarea la ANAF](../administrare/conectare-anaf.md)"
+msgstr "[Connecting to ANAF](../administrare/conectare-anaf.md)"
+
+msgid "[Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md)"
+msgstr "[Validating and filing ANAF returns](depunere-declaratii.md)"
+
+msgid "[Declarația 100 și rectificarea ei](declaratia-100.md)"
+msgstr "[Return 100 and its amendment](declaratia-100.md)"
+
+msgid "[Verificarea declarațiilor](audit-declaratii.md)"
+msgstr "[Checking the returns](audit-declaratii.md)"
+

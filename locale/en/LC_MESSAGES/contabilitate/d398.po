@@ -1,0 +1,325 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Declarația specială de TVA (D398)"
+msgstr "The special VAT return (D398)"
+
+msgid "Prin D398 declarați la ANAF TVA datorată în alte state ale Uniunii Europene pentru vânzările în regimul OSS. ANAF transmite apoi sumele fiecărui stat. Declarația este trimestrială și se întocmește în euro, pe state și pe cote, separat pentru bunuri și pentru servicii."
+msgstr "Through D398 you declare to ANAF the VAT due in other European Union states for sales under the OSS scheme. ANAF then forwards the amounts to each state. The return is quarterly and is prepared in euros, by state and by rate, separately for goods and for services."
+
+msgid "O depuneți și pentru un trimestru fără vânzări, cât timp firma este înscrisă în regim. Termenul este ultima zi calendaristică a lunii de după trimestru, chiar dacă este zi nelucrătoare. Pentru trimestrul IV 2026, termenul este 31 ianuarie 2027. Până la aceeași dată plătiți și taxa, în euro, în contul special indicat de ANAF."
+msgstr "You also submit it for a quarter with no sales, as long as the company is registered in the scheme. The deadline is the last calendar day of the month after the quarter, even if it is a non-working day. For the fourth quarter of 2026, the deadline is January 31, 2027. By the same date you also pay the tax, in euros, into the special account indicated by ANAF."
+
+msgid "Când intrați în regim și cum se pun taxele statelor vedeți în [Vânzări la distanță în UE: pragul OSS](oss.md). Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "For when you enter the scheme and how the taxes of the other states are set, see [EU distance sales: the OSS threshold](oss.md). The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Facturile și notele de credit ale trimestrului sunt confirmate."
+msgstr "The invoices and credit notes of the quarter are confirmed."
+
+msgid "Produsele au **Tip produs** corect. Declarația ia de aici împărțirea între bunuri și servicii."
+msgstr "The products have the correct **Product Type**. The return takes the split between goods and services from it."
+
+msgid "Compania are CUI, adresă completă și județ."
+msgstr "The company has a VAT number, a complete address and a county."
+
+msgid "Dacă vindeți ca furnizor prezumat, printr-o platformă pe care o administrați, bifați **Interfață electronică OSS** în **Contabilitate → Configurare → Setări**, secțiunea **Declarații ANAF România**."
+msgstr "If you sell as a deemed supplier, through a platform that you manage, select **OSS Electronic Interface** in **Accounting → Configuration → Settings**, section **Romanian ANAF Declarations**."
+
+msgid "1. Verificați cursul BCE"
+msgstr "1\\. Check the ECB rate"
+
+msgid "Sumele în alte monede se convertesc la cursul Băncii Centrale Europene din ultima zi a trimestrului sau, dacă nu s-a publicat, din ziua următoare. Cursul BNR folosit în contabilitate nu este potrivit aici."
+msgstr "Amounts in other currencies are converted at the European Central Bank rate of the last day of the quarter or, if none was published, of the following day. The BNR rate used in accounting is not suitable here."
+
+msgid "Deschideți **Contabilitate → Configurare → Cursuri de schimb BCE**."
+msgstr "Open **Accounting → Configuration → ECB Exchange Rates**."
+
+msgid "Verificați rândul ultimei zile din trimestru ①. Odoo îl descarcă singur la prima afișare a raportului."
+msgstr "Check the row of the last day of the quarter ①. Odoo downloads it by itself the first time the report is displayed."
+
+msgid "Dacă lipsește, apăsați **Nou(ă)** și introduceți cursul publicat de BCE. Fără el, exportul este refuzat."
+msgstr "If it is missing, click **New** and enter the rate published by the ECB. Without it, the export is refused."
+
+msgid "![Cursul BCE folosit pentru trimestrul IV 2026](images/oss_d398_01_curs.png)"
+msgstr "![The ECB rate used for the fourth quarter of 2026](images/oss_d398_01_curs.png)"
+
+msgid "Cursul BCE folosit pentru trimestrul IV 2026"
+msgstr "The ECB rate used for the fourth quarter of 2026"
+
+msgid "Cursul de 5,12 lei din exemplu este fictiv."
+msgstr "The rate of 5.12 lei in the example is fictitious."
+
+msgid "2. Citiți raportul"
+msgstr "2\\. Read the report"
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Declarație 398**."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → Declarație 398**. The menu keeps its Romanian name."
+
+msgid "Selectați trimestrul ①. Regimul UE nu se poate exporta pe o lună."
+msgstr "Select the quarter ①. The Union scheme cannot be exported for a month."
+
+msgid "Verificați sumele fiecărui stat și coloana **TVA (EUR)** ②."
+msgstr "Check the amounts of each state and the **Tax (EUR)** column ②."
+
+msgid "![Raportul D398 pe trimestrul IV 2026](images/oss_d398_02_raport.png)"
+msgstr "![The D398 report for the fourth quarter of 2026](images/oss_d398_02_raport.png)"
+
+msgid "Raportul D398 pe trimestrul IV 2026"
+msgstr "The D398 report for the fourth quarter of 2026"
+
+msgid "Primele două coloane, **Amount excl. VAT** și **VAT**, sunt în lei. În exemplu, trimestrul are trei facturi OSS, înregistrate la 5,10 lei:"
+msgstr "The first two columns, **Amount excl. VAT** and **VAT**, are in lei. In the example, the quarter has three OSS invoices, recorded at 5.10 lei:"
+
+msgid "Factura"
+msgstr "Invoice"
+
+msgid "Bază"
+msgstr "Base"
+
+msgid "TVA"
+msgstr "VAT"
+
+msgid "TVA în lei"
+msgstr "VAT in lei"
+
+msgid "TVA la cursul BCE"
+msgstr "VAT at the ECB rate"
+
+msgid "2 decembrie, Germania, bunuri"
+msgstr "December 2, Germany, goods"
+
+msgid "2.000 EUR"
+msgstr "2,000 EUR"
+
+msgid "380 EUR"
+msgstr "380 EUR"
+
+msgid "1.938,00"
+msgstr "1,938.00"
+
+msgid "378,52 EUR"
+msgstr "378.52 EUR"
+
+msgid "15 decembrie, Germania, abonament online"
+msgstr "December 15, Germany, online subscription"
+
+msgid "300 EUR"
+msgstr "300 EUR"
+
+msgid "57 EUR"
+msgstr "57 EUR"
+
+msgid "290,70"
+msgstr "290.70"
+
+msgid "56,78 EUR"
+msgstr "56.78 EUR"
+
+msgid "10 decembrie, Franța, bunuri"
+msgstr "December 10, France, goods"
+
+msgid "1.000 EUR"
+msgstr "1,000 EUR"
+
+msgid "200 EUR"
+msgstr "200 EUR"
+
+msgid "1.020,00"
+msgstr "1,020.00"
+
+msgid "199,22 EUR"
+msgstr "199.22 EUR"
+
+msgid "**Total**"
+msgstr "**Total**"
+
+msgid "**3.300 EUR**"
+msgstr "**3,300 EUR**"
+
+msgid "**637 EUR**"
+msgstr "**637 EUR**"
+
+msgid "**3.248,70**"
+msgstr "**3,248.70**"
+
+msgid "**634,52 EUR**"
+msgstr "**634.52 EUR**"
+
+msgid "Facturile din octombrie și noiembrie lipsesc, pentru că au TVA din România și se declară în [D300](decontul-de-tva-d300-generare-verificare-si-depunere.md), la rd. 17. Ecranul arată 634,51, cu un cent mai puțin, fiindcă fișierul rotunjește separat bunurile și serviciile."
+msgstr "The October and November invoices are missing, because they carry Romanian VAT and are declared in [D300](decontul-de-tva-d300-generare-verificare-si-depunere.md), on row 17. The screen shows 634.51, one cent less, because the file rounds goods and services separately."
+
+msgid "**Atenție la facturile emise în euro.** Codul fiscal cere conversie numai pentru sumele plătite în alte monede (art. 315 alin. (12)). Odoo convertește însă toate sumele din lei, deci și pe cele facturate direct în euro: 634,52 în loc de 637,00. Dacă facturați în euro, comparați raportul cu facturile și corectați sumele în formularul ANAF înainte de depunere. Dacă facturați numai în lei, diferența nu apare."
+msgstr "**Watch out for invoices issued in euros.** The Romanian Fiscal Code requires conversion only for amounts paid in other currencies (art. 315 para. (12)). However, Odoo converts all amounts from lei, including those invoiced directly in euros: 634.52 instead of 637.00. If you invoice in euros, compare the report with the invoices and correct the amounts on the ANAF form before you submit it. If you invoice only in lei, the difference does not appear."
+
+msgid "**Baza se trece și în D300.** Valoarea vânzărilor OSS, fără TVA, se declară și la rd. 3 din decontul lunii în care sunt facturile. Odoo nu o completează. În exemplu, toate cele trei facturi sunt din decembrie, deci decontul pe decembrie primește 3.300 EUR × 5,10 = 16.830 de lei. Adăugați suma în formularul PDF al ANAF, înainte de depunere, după ce confirmați rândul cu consultantul."
+msgstr "**The base also goes into D300.** The value of OSS sales, without VAT, is also declared on row 3 of the VAT return for the month of the invoices. Odoo does not fill it in. In the example, all three invoices are from December, so the December return receives 3,300 EUR × 5.10 = 16,830 lei. Add the amount on the ANAF PDF form before you submit it, after you confirm the row with the consultant."
+
+msgid "3. Verificați bunurile și serviciile"
+msgstr "3\\. Check the goods and services"
+
+msgid "Raportul are un singur rând pe cotă, dar fișierul împarte suma după produsele de pe facturi. Transportul urmează bunurile livrate, iar avansul urmează comanda."
+msgstr "The report has a single row per rate, but the file splits the amount according to the products on the invoices. Transport follows the goods delivered, and a down payment follows the order."
+
+msgid "Când o factură are și bunuri, și servicii ori are o linie fără produs, apare avertismentul **D398: de verificat bunuri/servicii**. Apăsați **Vedeți facturile** și verificați fiecare document. Avertismentul nu oprește exportul și nu schimbă TVA totală a statului."
+msgstr "When an invoice has both goods and services, or has a line without a product, the **D398 goods/services split to check** warning appears. Click **Check the invoices** and check each document. The warning does not stop the export and does not change the total VAT of the state."
+
+msgid "4. Căutați corecțiile pentru trimestre anterioare"
+msgstr "4\\. Look for corrections for earlier quarters"
+
+msgid "Un retur sau o reducere pentru o vânzare deja declarată nu se scade din vânzările curente. Se declară într-o secțiune separată a declarației următoare, cu statul, trimestrul inițial și TVA corectată. Aveți la dispoziție trei ani de la termenul declarației inițiale."
+msgstr "A return or a discount for a sale already declared is not deducted from current sales. It is declared in a separate section of the next return, with the state, the original quarter and the corrected VAT. You have three years from the deadline of the original return."
+
+msgid "Odoo nu completează această secțiune. Ce se întâmplă depinde de celelalte vânzări ale statului:"
+msgstr "Odoo does not fill in this section. What happens depends on the other sales of the state:"
+
+msgid "Dacă TVA a cotei devine negativă, exportul se oprește cu mesajul „TVA este negativă pentru…”."
+msgstr "If the VAT for the rate becomes negative, the export stops with the message “The VAT is negative for…”."
+
+msgid "Dacă există și vânzări mai mari, nota de credit se scade din ele **fără niciun mesaj**, iar declarația iese greșită."
+msgstr "If there are also larger sales, the credit note is deducted from them **without any message**, and the return comes out wrong."
+
+msgid "![Exportul refuzat pentru o notă de credit din trimestrul anterior](images/oss_d398_03_corectie.png)"
+msgstr "![The export refused for a credit note from the previous quarter](images/oss_d398_03_corectie.png)"
+
+msgid "Exportul refuzat pentru o notă de credit din trimestrul anterior"
+msgstr "The export refused for a credit note from the previous quarter"
+
+msgid "În exemplu, clientul din Franța returnează în ianuarie 2027 marfa din decembrie, cu TVA de 200 EUR. Dacă în același trimestru vindeți în Franța marfă cu TVA de 300 EUR, raportul arată 100 EUR. Corect se declară 300 EUR la vânzări și −200 EUR la corecții, pentru trimestrul IV 2026."
+msgstr "In the example, the customer in France returns the December goods in January 2027, with VAT of 200 EUR. If in the same quarter you sell goods in France with VAT of 300 EUR, the report shows 100 EUR. The correct declaration is 300 EUR under sales and −200 EUR under corrections, for the fourth quarter of 2026."
+
+msgid "Deschideți **Contabilitate → Clienți → Facturi** și căutați notele de credit din trimestru emise către persoane fizice din UE."
+msgstr "Open **Accounting → Customers → Invoices** and look for the credit notes of the quarter issued to EU private individuals."
+
+msgid "Pentru fiecare, verificați data facturii inițiale. Dacă este din alt trimestru, completați corecția direct în formularul ANAF și refaceți acolo suma vânzărilor curente."
+msgstr "For each one, check the date of the original invoice. If it is from another quarter, fill in the correction directly on the ANAF form and restore there the amount of current sales."
+
+msgid "O notă de credit din același trimestru cu factura se scade corect și nu cere nimic."
+msgstr "A credit note from the same quarter as the invoice is deducted correctly and requires nothing."
+
+msgid "5. Generați și validați fișierul"
+msgstr "5\\. Generate and validate the file"
+
+msgid "Apăsați **D398 file XML (Soft J)** ③ din raport pentru fișierul de validare."
+msgstr "Click **D398 file XML (Soft J)** ③ in the report to get the validation file."
+
+msgid "Dacă aveți de corectat sume sau de adăugat corecții, apăsați **D398 file XDP (Soft A)** și lucrați în formularul PDF al ANAF."
+msgstr "If you have amounts to correct or corrections to add, click **D398 file XDP (Soft A)** and work in the ANAF PDF form."
+
+msgid "Validați fișierul direct în DUKIntegrator. Butonul de validare din Odoo nu acoperă D398."
+msgstr "Validate the file directly in DUKIntegrator. The validation button in Odoo does not cover D398."
+
+msgid "Semnați declarația, depuneți-o pe portalul ANAF și păstrați recipisa. Vedeți [Validarea și depunerea declarațiilor](depunere-declaratii.md)."
+msgstr "Sign the return, submit it on the ANAF portal and keep the receipt. See [Validating and filing ANAF returns](depunere-declaratii.md)."
+
+msgid "Validatorul verifică structura și calculele, nu și sumele. Nu va semnala o corecție compensată greșit sau o cotă veche."
+msgstr "The validator checks the structure and the calculations, not the amounts. It will not report a wrongly offset correction or an old rate."
+
+msgid "6. Închideți TVA trimestrului"
+msgstr "6\\. Close the VAT of the quarter"
+
+msgid "O singură dată, deschideți **Contabilitate → Configurare → Contabilitate → Tipuri de returnare**, tipul **Retur vânzări OSS (CG)**. În **Termen limită** ①, scrieți 30 de zile, ca termenul afișat să nu treacă de sfârșitul lunii. Altfel, Odoo afișează termenul general al companiei, care nu este cel al D398."
+msgstr "Only once, open **Accounting → Configuration → Accounting → Return Types**, the **OSS Sales Return (CG)** type. In **Deadline** ①, enter 30 days, so that the displayed deadline does not go past the end of the month. Otherwise, Odoo displays the general deadline of the company, which is not the D398 deadline."
+
+msgid "![Termenul declarației OSS](images/oss_d398_04_termen.png)"
+msgstr "![The deadline of the OSS return](images/oss_d398_04_termen.png)"
+
+msgid "Termenul declarației OSS"
+msgstr "The deadline of the OSS return"
+
+msgid "Deschideți **Contabilitate → Contabilitate → Închidere → Declarații fiscale** și apăsați **Revizuire** pe cardul **Retur vânzări OSS (CG)**."
+msgstr "Open **Accounting → Accounting → Closing → Tax Returns** and click **Review** on the **OSS Sales Return (CG)** card."
+
+msgid "Parcurgeți verificările. **Moneda EUR** apare mereu ca **Anomalie** la o firmă cu evidența în lei și nu cere nimic."
+msgstr "Go through the checks. **EUR Currency** always appears as **Anomaly** for a company that keeps its books in lei, and it requires nothing."
+
+msgid "Apăsați **Validează** ①."
+msgstr "Click **Validate** ①."
+
+msgid "![Verificările declarației OSS](images/oss_d398_05_revizuire.png)"
+msgstr "![The checks of the OSS return](images/oss_d398_05_revizuire.png)"
+
+msgid "Verificările declarației OSS"
+msgstr "The checks of the OSS return"
+
+msgid "Odoo face nota de închidere la 31 decembrie: 442701 = 442311, cu 3.248,70 lei. OSS are conturi proprii, deci închiderea D300 nu este afectată."
+msgstr "Odoo creates the closing entry on December 31: 442701 = 442311, for 3,248.70 lei. OSS has its own accounts, so the D300 closing is not affected."
+
+msgid "Datoria se plătește în euro, deci soldul contului 442311 se reevaluează la cursul BNR de la sfârșitul fiecărei luni și al anului. Nota din Odoo este numai în lei, iar [reevaluarea valutară lunară](reevaluare-valutara-lunara-omfp-1802-fara-stornare.md) nu ia acest sold. Înregistrați diferența manual, în 665 sau 765:"
+msgstr "The debt is paid in euros, so the balance of account 442311 is revalued at the BNR rate at the end of each month and of the year. The Odoo entry is only in lei, and the [monthly currency revaluation](reevaluare-valutara-lunara-omfp-1802-fara-stornare.md) does not pick up this balance. Record the difference manually, in 665 or 765:"
+
+msgid "Înmulțiți TVA din declarația depusă, în euro, cu cursul BNR de la sfârșitul lunii."
+msgstr "Multiply the VAT of the submitted return, in euros, by the BNR rate at the end of the month."
+
+msgid "Scădeți soldul contului 442311. De exemplu, la un curs de 5,15 lei: 637 × 5,15 − 3.248,70 = 31,85 lei, cu nota 665 = 442311. Dacă diferența este negativă, nota este 442311 = 765."
+msgstr "Subtract the balance of account 442311. For example, at a rate of 5.15 lei: 637 × 5.15 − 3,248.70 = 31.85 lei, with the entry 665 = 442311. If the difference is negative, the entry is 442311 = 765."
+
+msgid "La plată, înregistrați numai diferența față de ultima reevaluare, ca soldul trimestrului să fie zero."
+msgstr "On payment, record only the difference from the last revaluation, so that the balance of the quarter is zero."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Trimestrul nu are vânzări OSS."
+msgstr "The quarter has no OSS sales."
+
+msgid "Generați fișierul. Odoo face declarația fără operațiuni, pe care o depuneți."
+msgstr "Generate the file. Odoo creates the return without operations, which you submit."
+
+msgid "O factură lipsește din raport."
+msgstr "An invoice is missing from the report."
+
+msgid "Verificați poziția fiscală OSS și taxa de pe linie. Vedeți pasul 5 din [Pragul OSS](oss.md)."
+msgstr "Check the OSS fiscal position and the tax on the line. See step 5 of [The OSS threshold](oss.md)."
+
+msgid "Mesaj: „Cursul de schimb BCE pentru … nu este disponibil”."
+msgstr "Message: “The ECB exchange rate for … is not available”."
+
+msgid "Introduceți cursul manual, ca la pasul 1, apoi repetați exportul."
+msgstr "Enter the rate manually, as in step 1, then repeat the export."
+
+msgid "Ați livrat dintr-un depozit din alt stat UE."
+msgstr "You delivered from a warehouse in another EU state."
+
+msgid "Fișierul nu cuprinde aceste livrări. Completați-le în formularul ANAF."
+msgstr "The file does not include these deliveries. Fill them in on the ANAF form."
+
+msgid "Aplicați regimul de import (IOSS)."
+msgstr "You apply the import scheme (IOSS)."
+
+msgid "Este o declarație separată, lunară. În raport, alegeți varianta **OSS Imports** din butonul **Raport** și completați **Număr IOSS** pe companie."
+msgstr "It is a separate, monthly return. In the report, choose the **OSS Imports** variant from the **Report** button and fill in **IOSS Number** on the company."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Vânzări la distanță în UE: pragul OSS](oss.md)"
+msgstr "[EU distance sales: the OSS threshold](oss.md)"
+
+msgid "[Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md)"
+msgstr "[Validating and filing ANAF returns](depunere-declaratii.md)"
+
+msgid "[D390 — Declarație recapitulativă UE](d390-declaratie-recapitulativa-ue.md)"
+msgstr "[D390 — EU recapitulative statement](d390-declaratie-recapitulativa-ue.md)"
+

@@ -1,0 +1,477 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Vânzări la distanță în UE: pragul OSS"
+msgstr "EU distance sales: the OSS threshold"
+
+msgid "Când vindeți bunuri unei persoane fizice din alt stat al Uniunii Europene și le expediați din România, TVA depinde de volumul acestor vânzări. Dacă firma este stabilită numai în România, se aplică un prag: cât timp totalul anual nu depășește 10.000 de euro și nici anul precedent nu l-a depășit, facturați cu TVA din România. De la depășirea pragului, datorați TVA în statul clientului, cu cota acelui stat. Aceeași regulă și același prag se aplică serviciilor electronice, de telecomunicații și de radiodifuziune prestate către persoane neimpozabile."
+msgstr "When you sell goods to a private individual in another European Union state and ship them from Romania, the VAT depends on the volume of these sales. If the company is established only in Romania, a threshold applies: as long as the annual total does not exceed 10,000 euros, and did not exceed it in the previous year either, you invoice with Romanian VAT. Once you exceed the threshold, you owe VAT in the customer's state, at the rate of that state. The same rule and the same threshold apply to electronic, telecommunications and broadcasting services supplied to non-taxable persons."
+
+msgid "Regimul OSS (One Stop Shop) vă scutește de înregistrarea în scopuri de TVA în fiecare stat: declarați trimestrial la ANAF, prin D398, toată taxa datorată în celelalte state. Articolul acesta arată cum urmăriți pragul și cum treceți la taxele statelor. Declarația este în [Declarația specială de TVA (D398)](d398.md)."
+msgstr "The OSS (One Stop Shop) scheme saves you from registering for VAT in each state: every quarter you declare to ANAF, through D398, all the tax due in the other states. This article shows how to track the threshold and how to switch to the taxes of those states. The return is described in [The special VAT return (D398)](d398.md)."
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Clienții au țara completată, iar persoanele fizice nu au cod de TVA. Odoo recunoaște astfel vânzările la distanță."
+msgstr "The customers have the country filled in, and private individuals have no VAT number. This is how Odoo recognises distance sales."
+
+msgid "Dacă livrați în altă țară decât cea a clientului, documentul are adresa de livrare corectă. Contează țara unde ajunge marfa."
+msgstr "If you deliver to a country other than the customer's, the document has the correct delivery address. What counts is the country where the goods arrive."
+
+msgid "Moneda EUR este activă și are cursuri. Vedeți [Monede și cursuri](monede-si-cursuri.md)."
+msgstr "The EUR currency is active and has exchange rates. See [Currencies and exchange rates](monede-si-cursuri.md)."
+
+msgid "Serviciile și bunurile au taxe diferite pe produs. Vedeți [Taxele implicite pentru servicii](taxe-servicii.md)."
+msgstr "Services and goods have different taxes on the product. See [The default taxes for services](taxe-servicii.md)."
+
+msgid "1. Pregătiți taxele de sub prag"
+msgstr "1\\. Prepare the taxes used below the threshold"
+
+#, python-format
+msgid "Sub prag, vânzarea la distanță are TVA din România, dar se declară separat, la rd. 17 din D300. Odoo are pentru ea taxele **21% VD** și **11% VD**, pe care nu le aplică singur. În plus, poziția fiscală **Regim intracomunitar scutit**, pusă automat persoanelor fizice din UE, înlocuiește cota de 21% cu 0%, ca la o livrare către o firmă. Corectați ambele înainte de prima vânzare."
+msgstr "Below the threshold, a distance sale carries Romanian VAT, but it is declared separately, on row 17 of D300. Odoo has the **21% VD** and **11% VD** taxes for it, but does not apply them by itself. In addition, the **Exempted Intra-Community Regime** fiscal position, set automatically for EU private individuals, replaces the 21% rate with 0%, as for a delivery to a company. Correct both before the first sale."
+
+#, python-format
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Taxe** și taxa de vânzare **0% EU G**. În **Poziție fiscală**, ștergeți eticheta **Regim intracomunitar scutit** și lăsați **Schema intracomunitară (TVA)**, folosită pentru firme. Salvați și faceți la fel pentru **0% EU S**."
+msgstr "Open **Accounting → Configuration → Accounting → Taxes** and the **0% EU G** sales tax. In **Fiscal Position**, delete the **Exempted Intra-Community Regime** tag and keep **Intra-Community Scheme (VAT)**, which is used for companies. Save and do the same for **0% EU S**."
+
+#, python-format
+msgid "Deschideți taxa **21% VD**. În **Poziție fiscală** ①, adăugați **Regim intracomunitar scutit**, iar în **Înlocuiește** ②, **21% G**. Salvați."
+msgstr "Open the **21% VD** tax. In **Fiscal Position** ①, add **Exempted Intra-Community Regime**, and in **Replaces** ②, add **21% G**. Save."
+
+#, python-format
+msgid "Dacă vindeți bunuri cu cotă redusă, faceți la fel pentru **11% VD**, care înlocuiește **11% G**."
+msgstr "If you sell goods at the reduced rate, do the same for **11% VD**, which replaces **11% G**."
+
+msgid "![Taxa 21% VD, legată de poziția fiscală a persoanelor fizice din UE](images/oss_01_taxa_vd.png)"
+msgstr "![The 21% VD tax, linked to the fiscal position of EU private individuals](images/oss_01_taxa_vd.png)"
+
+msgid "Taxa 21% VD, legată de poziția fiscală a persoanelor fizice din UE"
+msgstr "The 21% VD tax, linked to the fiscal position of EU private individuals"
+
+msgid "Verificați apoi o factură în ciornă către o persoană fizică din UE:"
+msgstr "Then check a draft invoice to an EU private individual:"
+
+msgid "Ce vindeți"
+msgstr "What you sell"
+
+msgid "Taxa de pe linie"
+msgstr "Tax on the line"
+
+msgid "D300"
+msgstr "D300"
+
+msgid "Bunuri expediate în alt stat UE"
+msgstr "Goods shipped to another EU state"
+
+msgid "**21% VD**, pusă de Odoo"
+msgstr "**21% VD**, set by Odoo"
+
+msgid "rd. 17"
+msgstr "row 17"
+
+msgid "Servicii electronice, de telecomunicații, de radiodifuziune"
+msgstr "Electronic, telecommunications and broadcasting services"
+
+msgid "**21% VD**, aleasă de dumneavoastră pe linie în loc de **21% S**"
+msgstr "**21% VD**, chosen by you on the line instead of **21% S**"
+
+msgid "Servicii obișnuite, de exemplu consultanță"
+msgstr "Ordinary services, for example consulting"
+
+msgid "**21% S**"
+msgstr "**21% S**"
+
+msgid "rd. 9"
+msgstr "row 9"
+
+#, python-format
+msgid "Nu puneți **21% VD** pe produs: facturile către ceilalți clienți ar ieși fără TVA. Facturile confirmate înainte nu se schimbă, deci căutați-le pe cele cu 0% sau **21% G**."
+msgstr "Do not set **21% VD** on the product: invoices to other customers would be issued without VAT. Invoices confirmed earlier do not change, so look for those with 0% or **21% G**."
+
+msgid "D300 cere și totalul acestor vânzări, fără TVA, pe anul precedent și pe anul curent. Odoo lasă zero în ambele câmpuri. Completați-le în formularul PDF al ANAF, înainte de depunere. În exemplul de la pasul 3, decontul pe noiembrie are 43.350 de lei pentru anul curent."
+msgstr "D300 also asks for the total of these sales, without VAT, for the previous year and the current year. Odoo leaves zero in both fields. Fill them in on the ANAF PDF form before you submit it. In the example in step 3, the November return has 43,350 lei for the current year."
+
+msgid "2. Stabiliți pragul și avertizarea"
+msgstr "2\\. Set the threshold and the warning"
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea **OSS — Prag €10.000 (B2C UE)**."
+msgstr "Open **Accounting → Configuration → Settings**, section **OSS — Threshold €10,000 (B2C EU)**."
+
+msgid "Lăsați **Înregistrat OSS** ① nebifat cât timp firma nu este înscrisă în regim."
+msgstr "Leave **Registered for OSS** ① cleared as long as the company is not registered in the scheme."
+
+#, python-format
+msgid "Verificați **Prag OSS (EUR/an)** ② și **Avertizare la % din prag** ③. La 80%, avertizarea începe de la 8.000 de euro."
+msgstr "Check **OSS Threshold (EUR/year)** ② and **Warning at % of Threshold** ③. At 80%, the warning starts from 8,000 euros."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Setările pragului OSS](images/oss_02_setari.png)"
+msgstr "![The settings of the OSS threshold](images/oss_02_setari.png)"
+
+msgid "Setările pragului OSS"
+msgstr "The settings of the OSS threshold"
+
+msgid "**Atenție:** Codul fiscal fixează echivalentul pragului la 46.337 lei (art. 278^1 alin. (5)), pe când Odoo compară totalul în euro cu 10.000. La un curs de 5,10 lei, suma din lege înseamnă numai 9.085 de euro. Pentru o avertizare mai apropiată de pragul în lei, scrieți în **Prag OSS (EUR/an)** rezultatul împărțirii 46.337 la cel mai mare curs din an. Calculul este aproximativ, deci comparați și totalul în lei. Textele avertizărilor arată în continuare 10.000."
+msgstr "**Warning:** The Romanian Fiscal Code sets the equivalent of the threshold at 46,337 lei (art. 278^1 para. (5)), while Odoo compares the total in euros with 10,000. At a rate of 5.10 lei, the amount in the law means only 9,085 euros. For a warning closer to the threshold in lei, enter in **OSS Threshold (EUR/year)** the result of dividing 46,337 by the highest rate of the year. The calculation is approximate, so also compare the total in lei. The warning texts still show 10,000."
+
+msgid "3. Urmăriți totalul anului"
+msgstr "3\\. Track the total of the year"
+
+msgid "Deschideți **Contabilitate → Raportare → Verificare Prag OSS**."
+msgstr "Open **Accounting → Reporting → OSS Threshold Check**."
+
+msgid "Alegeți **Anul** și apăsați **Verifică**."
+msgstr "Choose the **Year** and click **Check**."
+
+msgid "Citiți totalul ①, procentul ② și statusul ③."
+msgstr "Read the total ①, the percentage ② and the status ③."
+
+msgid "![Verificarea pragului pe 2026, cu 8.500 de euro și statusul de atenționare](images/oss_03_verificare.png)"
+msgstr "![The threshold check for 2026, with 8,500 euros and the warning status](images/oss_03_verificare.png)"
+
+msgid "Verificarea pragului pe 2026, cu 8.500 de euro și statusul de atenționare"
+msgstr "The threshold check for 2026, with 8,500 euros and the warning status"
+
+msgid "În exemplu, firma a avut în 2026 patru documente către persoane fizice, la un curs constant de 5,10 lei:"
+msgstr "In the example, in 2026 the company had four documents to private individuals, at a constant rate of 5.10 lei:"
+
+msgid "Data"
+msgstr "Date"
+
+msgid "Document"
+msgstr "Document"
+
+msgid "Fără TVA"
+msgstr "Without VAT"
+
+msgid "Total cumulat"
+msgstr "Running total"
+
+msgid "6 octombrie"
+msgstr "October 6"
+
+msgid "Factură, client din Franța"
+msgstr "Invoice, customer in France"
+
+msgid "3.000 EUR"
+msgstr "3,000 EUR"
+
+msgid "20 octombrie"
+msgstr "October 20"
+
+msgid "Notă de credit pentru factura din Franța"
+msgstr "Credit note for the invoice to France"
+
+msgid "−500 EUR"
+msgstr "−500 EUR"
+
+msgid "2.500 EUR"
+msgstr "2,500 EUR"
+
+msgid "3 noiembrie"
+msgstr "November 3"
+
+msgid "Factură, client din Germania"
+msgstr "Invoice, customer in Germany"
+
+msgid "5.000 EUR"
+msgstr "5,000 EUR"
+
+msgid "7.500 EUR"
+msgstr "7,500 EUR"
+
+msgid "16 noiembrie"
+msgstr "November 16"
+
+msgid "Factură în lei, client din Germania"
+msgstr "Invoice in lei, customer in Germany"
+
+msgid "5.100 lei = 1.000 EUR"
+msgstr "5,100 lei = 1,000 EUR"
+
+msgid "8.500 EUR"
+msgstr "8,500 EUR"
+
+msgid "Totalul adună vânzările către toate statele, fără TVA, din documentele confirmate. Notele de credit se scad în anul datei lor, iar sumele în altă monedă se convertesc la cursul din data facturii. În lei, totalul exemplului este 43.350, deci sub prag."
+msgstr "The total adds up the sales to all states, without VAT, from confirmed documents. Credit notes are deducted in the year of their date, and amounts in another currency are converted at the rate of the invoice date. In lei, the total in the example is 43,350, so it is below the threshold."
+
+msgid "Vânzările către firme cu cod de TVA, către clienți din afara UE și cele livrate în România nu se numără. Trei lucruri le verificați dumneavoastră:"
+msgstr "Sales to companies with a VAT number, to customers outside the EU and goods delivered in Romania are not counted. You check three things yourself:"
+
+msgid "**Serviciile obișnuite.** Odoo le numără, deși în prag intră numai cele electronice, de telecomunicații și de radiodifuziune. Scădeți-le."
+msgstr "**Ordinary services.** Odoo counts them, although only electronic, telecommunications and broadcasting services are included in the threshold. Subtract them."
+
+msgid "**Vânzările fără factură.** Bonurile și comenzile nefacturate nu apar în total."
+msgstr "**Sales without an invoice.** Receipts and uninvoiced orders do not appear in the total."
+
+msgid "**Anul precedent.** Rulați verificarea și pentru el. Dacă a depășit pragul, TVA din statul clientului se aplică de la 1 ianuarie, chiar dacă totalul anului nou este mic."
+msgstr "**Previous year.** Run the check for it too. If it exceeded the threshold, the VAT of the customer's state applies from January 1, even if the total of the new year is small."
+
+msgid "La statusurile **Atenție** și **Depășit**, factura către un client de acest fel arată și un mesaj galben ①. El nu oprește confirmarea și nu schimbă taxa. Mesajul folosește totalul anului în care vă aflați, nu al anului facturii, deci nu vă avertizează în ianuarie pentru depășirea din anul trecut."
+msgstr "For the **Warning** and **Exceeded** statuses, an invoice to a customer of this kind also shows a yellow message ①. It does not stop the confirmation and does not change the tax. The message uses the total of the current year, not of the invoice year, so in January it does not warn you that the threshold was exceeded last year."
+
+msgid "![Avertismentul de pe factură](images/oss_04_avertisment.png)"
+msgstr "![The warning on the invoice](images/oss_04_avertisment.png)"
+
+msgid "Avertismentul de pe factură"
+msgstr "The warning on the invoice"
+
+msgid "4. Activați taxele statelor"
+msgstr "4\\. Activate the taxes of the other states"
+
+msgid "Regula se schimbă din momentul depășirii. De aceea, înainte de a confirma o factură mare, adunați valoarea ei la total. În exemplu, urmează pe 2 decembrie o vânzare de 2.000 de euro către Germania: 8.500 + 2.000 = 10.500, deci factura are deja TVA din Germania, pe toată valoarea. Confirmați cu un consultant tratamentul facturii care trece pragul."
+msgstr "The rule changes from the moment the threshold is exceeded. So, before you confirm a large invoice, add its value to the total. In the example, a sale of 2,000 euros to Germany follows on December 2: 8,500 + 2,000 = 10,500, so in the example the invoice already has German VAT, on the whole value. Confirm with a consultant how to treat the invoice that crosses the threshold."
+
+msgid "Depuneți la ANAF, în format electronic, declarația de începere a activității în regimul OSS. Odoo nu face înscrierea. Puteți opta pentru TVA din statul clientului și sub prag, caz în care opțiunea se aplică cel puțin doi ani calendaristici."
+msgstr "Submit to ANAF, electronically, the declaration that you start activity under the OSS scheme. Odoo does not do the registration. You can also opt for the VAT of the customer's state below the threshold, in which case the option applies for at least two calendar years."
+
+msgid "Respectați termenul. Regimul începe din trimestrul următor declarației. Poate începe chiar de la prima livrare, dacă depuneți declarația până la data de 10 a lunii următoare ei: în exemplu, până la 10 ianuarie 2027. Altfel, pentru livrările de dinainte vă înregistrați în scopuri de TVA direct în statul clientului."
+msgstr "Keep to the deadline. The scheme starts in the quarter after the declaration. It can start as early as the first delivery, if you submit the declaration by the 10th of the month after that delivery: in the example, by January 10, 2027. Otherwise, for the earlier deliveries you register for VAT directly in the customer's state."
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea **Taxe**, și apăsați **Mapare taxe OSS** ①."
+msgstr "Open **Accounting → Configuration → Settings**, section **Taxes**, and click **OSS Tax mapping** ①."
+
+msgid "![Butonul Mapare taxe OSS](images/oss_05_mapare.png)"
+msgstr "![The OSS Tax mapping button](images/oss_05_mapare.png)"
+
+msgid "Butonul Mapare taxe OSS"
+msgstr "The OSS Tax mapping button"
+
+msgid "Odoo creează câte o poziție fiscală pentru fiecare stat, de exemplu **OSS B2C Germania**, și taxele cu cotele lui. De acum, ele se pun singure pe facturile noi către persoanele fizice din acel stat. Nu apăsați butonul mai devreme, fiindcă pozițiile se aplică îndată, indiferent de prag."
+msgstr "Odoo creates a fiscal position for each state, for example **OSS B2C Germany**, and the taxes with its rates. From now on, they are set automatically on new invoices to private individuals in that state. Do not click the button earlier, because the positions apply immediately, whatever the threshold."
+
+msgid "5. Completați și verificați taxele"
+msgstr "5\\. Complete and check the taxes"
+
+msgid "Fiecare taxă nouă înlocuiește o singură taxă românească. De obicei, cota de 21% pentru bunuri este preluată, dar cea pentru servicii și cota de 11% nu. Un produs cu o taxă nepreluată ajunge pe factură **fără TVA**, fără niciun avertisment."
+msgstr "Each new tax replaces only one Romanian tax. Usually the 21% rate for goods is taken over, but the rate for services and the 11% rate are not. A product with a tax that is not taken over reaches the invoice **without VAT**, with no warning."
+
+msgid "Deschideți **Contabilitate → Configurare → Contabilitate → Taxe** și taxa statului în care vindeți, de exemplu **19.0% DE TVA**."
+msgstr "Open **Accounting → Configuration → Accounting → Taxes** and the tax of the state where you sell, for example **19.0% DE VAT**."
+
+msgid "Verificați **Poziție fiscală** ①."
+msgstr "Check **Fiscal Position** ①."
+
+#, python-format
+msgid "În **Înlocuiește** ②, adăugați taxele românești lipsă: **21% S** dacă vindeți servicii electronice și, la cota redusă, **11% G** sau **11% S**."
+msgstr "In **Replaces** ②, add the missing Romanian taxes: **21% S** if you sell electronic services and, at the reduced rate, **11% G** or **11% S**."
+
+#, python-format
+msgid "Nu adăugați taxele **VD**. Produsele poartă **21% G**, pe care poziția statului o înlocuiește direct."
+msgstr "Do not add the **VD** taxes. Products carry **21% G**, which the state's position replaces directly."
+
+msgid "Comparați cota cu cea în vigoare în statul respectiv. Odoo propune o corespondență generală. Un produs cu cotă redusă în România poate avea cota standard în alt stat, iar cotele se pot schimba după livrarea programului."
+msgstr "Compare the rate with the one in force in that state. Odoo proposes a general mapping. A product with a reduced rate in Romania may have the standard rate in another state, and rates may change after the software is released."
+
+msgid "![Taxa pentru Germania, după adăugarea taxei de servicii](images/oss_06_taxa_stat.png)"
+msgstr "![The tax for Germany, after adding the services tax](images/oss_06_taxa_stat.png)"
+
+msgid "Taxa pentru Germania, după adăugarea taxei de servicii"
+msgstr "The tax for Germany, after adding the services tax"
+
+msgid "Repetați pentru fiecare stat în care vindeți. Apoi, în secțiunea **OSS — Prag €10.000 (B2C UE)** din setări, bifați **Înregistrat OSS** ① și apăsați **Salvează** ②. Bifa oprește numai avertizările. Taxele se schimbă prin pasul 4."
+msgstr "Repeat for each state where you sell. Then, in the **OSS — Threshold €10,000 (B2C EU)** section of the settings, select **Registered for OSS** ① and click **Save** ②. The checkbox only stops the warnings. The taxes change through step 4."
+
+msgid "![Firma marcată ca înregistrată în OSS](images/oss_07_inregistrat.png)"
+msgstr "![The company marked as registered for OSS](images/oss_07_inregistrat.png)"
+
+msgid "Firma marcată ca înregistrată în OSS"
+msgstr "The company marked as registered for OSS"
+
+msgid "6. Verificați facturile de după prag"
+msgstr "6\\. Check the invoices after the threshold"
+
+msgid "Creați factura ca de obicei. În fila **Alte informații**, **Poziție fiscală** trebuie să fie **OSS B2C Germania**."
+msgstr "Create the invoice as usual. On the **Other Info** tab, **Fiscal Position** must be **OSS B2C Germany**."
+
+msgid "Verificați taxa de pe linie ① și totalul ②: 2.000 + 380 = 2.380 de euro."
+msgstr "Check the tax on the line ① and the total ②: 2,000 + 380 = 2,380 euros."
+
+msgid "![Factura către Germania cu TVA de 19%](images/oss_08_factura.png)"
+msgstr "![The invoice to Germany with 19% VAT](images/oss_08_factura.png)"
+
+msgid "Factura către Germania cu TVA de 19%"
+msgstr "The invoice to Germany with 19% VAT"
+
+msgid "După confirmare, deschideți fila **Elemente jurnal**. TVA este într-un cont separat, 442701 „TVA colectată OSS” ①."
+msgstr "After you confirm it, open the **Journal Items** tab. The VAT is on a separate account, 442701 “VAT collected OSS” ①."
+
+msgid "![Nota facturii, cu TVA pe contul OSS](images/oss_09_nota.png)"
+msgstr "![The invoice entry, with VAT on the OSS account](images/oss_09_nota.png)"
+
+msgid "Nota facturii, cu TVA pe contul OSS"
+msgstr "The invoice entry, with VAT on the OSS account"
+
+msgid "Înainte de prag, 3 noiembrie"
+msgstr "Before the threshold, November 3"
+
+msgid "După prag, 2 decembrie"
+msgstr "After the threshold, December 2"
+
+msgid "Valoare fără TVA"
+msgstr "Value without VAT"
+
+msgid "5.000 EUR = 25.500 lei"
+msgstr "5,000 EUR = 25,500 lei"
+
+msgid "2.000 EUR = 10.200 lei"
+msgstr "2,000 EUR = 10,200 lei"
+
+msgid "Taxă"
+msgstr "Tax"
+
+msgid "**21% VD**, România"
+msgstr "**21% VD**, Romania"
+
+msgid "**19.0% DE TVA**, Germania"
+msgstr "**19.0% DE VAT**, Germany"
+
+msgid "TVA"
+msgstr "VAT"
+
+msgid "5.355 lei, în 4427"
+msgstr "5,355 lei, in 4427"
+
+msgid "1.938 lei, în 442701"
+msgstr "1,938 lei, in 442701"
+
+msgid "Client, în 4111"
+msgstr "Customer, in 4111"
+
+msgid "30.855 lei"
+msgstr "30,855 lei"
+
+msgid "12.138 lei"
+msgstr "12,138 lei"
+
+msgid "Se declară în"
+msgstr "Declared in"
+
+msgid "[D300](decontul-de-tva-d300-generare-verificare-si-depunere.md), rd. 17"
+msgstr "[D300](decontul-de-tva-d300-generare-verificare-si-depunere.md), row 17"
+
+msgid "[D398](d398.md), iar baza și în D300, rd. 3"
+msgstr "[D398](d398.md), and the base also in D300, row 3"
+
+msgid "Odoo nu pune baza vânzărilor OSS la rd. 3. O adăugați dumneavoastră în formularul PDF al ANAF, înainte de depunere, după ce confirmați rândul cu consultantul. Calculul este în [D398](d398.md), pasul 2."
+msgstr "Odoo does not put the base of OSS sales on row 3. You add it on the ANAF PDF form before you submit it, after you confirm the row with the consultant. The calculation is in [D398](d398.md), step 2."
+
+msgid "O notă de credit emisă după trecerea la OSS pentru o factură de dinainte păstrează TVA din România. Creați-o din factura inițială, cu butonul **Notă credit**, ca taxa să fie cea corectă. Dacă vânzarea a fost declarată într-un decont depus, schimbați pe ciornă **21% VD** în **21% VD REG**, care merge la rd. 18."
+msgstr "A credit note issued after you switch to OSS, for an earlier invoice, keeps Romanian VAT. Create it from the original invoice, with the **Credit Note** button, so that the tax is correct. If the sale was declared in a submitted return, change **21% VD** on the draft to **21% VD REG**, which goes to row 18."
+
+msgid "Ce nu intră în regim"
+msgstr "What is not included in the scheme"
+
+msgid "Operațiune"
+msgstr "Operation"
+
+msgid "Unde o tratați"
+msgstr "Where you handle it"
+
+msgid "Vânzări către firme cu cod de TVA valid din UE"
+msgstr "Sales to companies with a valid EU VAT number"
+
+msgid "Livrare intracomunitară, în [D390](d390-declaratie-recapitulativa-ue.md)."
+msgstr "Intra-Community supply, in [D390](d390-declaratie-recapitulativa-ue.md)."
+
+msgid "Bunuri expediate în afara UE"
+msgstr "Goods shipped outside the EU"
+
+msgid "Export, dacă puteți dovedi că bunurile au ieșit din UE. Nu ajunge ca clientul să fie din afara UE."
+msgstr "Export, if you can prove that the goods left the EU. It is not enough that the customer is from outside the EU."
+
+msgid "Bunuri pe care le montați la client, direct sau printr-o firmă care lucrează în numele dumneavoastră"
+msgstr "Goods that you install at the customer's site, directly or through a company working on your behalf"
+
+msgid "TVA se datorează în statul montajului. Discutați cu un consultant înregistrarea în acel stat. Dacă montajul este făcut de altcineva, ales de client, cereți o analiză separată."
+msgstr "VAT is due in the state where the goods are installed. Discuss registration in that state with a consultant. If the installation is done by someone else, chosen by the customer, ask for a separate analysis."
+
+msgid "Bunuri predate clientului în România"
+msgstr "Goods handed over to the customer in Romania"
+
+msgid "TVA din România, oricare ar fi țara clientului."
+msgstr "Romanian VAT, whatever the customer's country."
+
+msgid "Bunuri expediate din afara UE"
+msgstr "Goods shipped from outside the EU"
+
+msgid "Regimul de import (IOSS), cu declarație lunară separată, numai pentru loturi de cel mult 150 de euro, fără produse accizabile."
+msgstr "The import scheme (IOSS), with a separate monthly return, only for consignments of at most 150 euros, without excisable products."
+
+msgid "Bunuri expediate dintr-un depozit din alt stat UE"
+msgstr "Goods shipped from a warehouse in another EU state"
+
+msgid "Nu se numără corect în verificare și nu se completează în D398 din Odoo. Le declarați în formularul ANAF."
+msgstr "They are not counted correctly in the check and are not filled in on D398 by Odoo. You declare them on the ANAF form."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Factura după prag nu are TVA."
+msgstr "The invoice after the threshold has no VAT."
+
+msgid "Taxa produsului nu este în **Înlocuiește**. Completați-o ca la pasul 5, apoi refaceți linia facturii."
+msgstr "The product's tax is not in **Replaces**. Complete it as in step 5, then redo the invoice line."
+
+msgid "Serviciu obișnuit, de exemplu consultanță, pentru o persoană fizică din UE."
+msgstr "Ordinary service, for example consulting, for an EU private individual."
+
+msgid "TVA este din România. După pasul 4, alegeți poziția **Regimul național (TVA)** și apăsați **Actualizează taxele și conturile**, ca linia să aibă **21% S**."
+msgstr "The VAT is Romanian. After step 4, choose the **National Regime (VAT)** position and click **Update Taxes and Accounts**, so that the line has **21% S**."
+
+msgid "Serviciu legat de un imobil, transport de călători sau eveniment din alt stat UE, pentru o persoană fizică."
+msgstr "Service related to immovable property, passenger transport or an event in another EU state, for a private individual."
+
+msgid "TVA este din acel stat de la prima vânzare, fără prag, și se poate declara prin OSS. La fel, din 1 septembrie 2025, evenimentele online, cu TVA din statul clientului. Odoo nu le recunoaște, deci alegeți pe linie taxa acelui stat, creată la pasul 4, și nu le socotiți în prag."
+msgstr "The VAT is that of the other state from the first sale, with no threshold, and it can be declared through OSS. The same applies, from September 1, 2025, to online events, with the VAT of the customer's state. Odoo does not recognise them, so choose on the line the tax of that state, created in step 4, and do not count them in the threshold."
+
+msgid "Taxele **21% VD** și **11% VD** lipsesc din listă."
+msgstr "The **21% VD** and **11% VD** taxes are missing from the list."
+
+msgid "Cereți administratorului să instaleze sau să actualizeze funcțiile pentru D300."
+msgstr "Ask the administrator to install or update the D300 features."
+
+msgid "Vindeți prin magazinul online."
+msgstr "You sell through the online store."
+
+msgid "Faceți o [comandă de test](../website/comanda-online-in-calitate-de-client.md) cu adresă din alt stat și verificați taxa înainte de facturare."
+msgstr "Place a [test order](../website/comanda-online-in-calitate-de-client.md) with an address in another state and check the tax before invoicing."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Declarația specială de TVA (D398)](d398.md)"
+msgstr "[The special VAT return (D398)](d398.md)"
+
+msgid "[Taxele implicite pentru servicii](taxe-servicii.md)"
+msgstr "[The default taxes for services](taxe-servicii.md)"
+
+msgid "[Jurnale de TVA: vânzări și cumpărări](jurnale-de-tva-vanzari-si-cumparari.md)"
+msgstr "[VAT journals: sales and purchases](jurnale-de-tva-vanzari-si-cumparari.md)"
+
