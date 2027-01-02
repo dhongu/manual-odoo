@@ -827,9 +827,18 @@
 <section id="inregistrati-un-transfer-de-numerar-cu-banca">
 <span id="5-înregistrați-un-transfer-de-numerar-cu-banca"></span><h2>5. Înregistrați un transfer de numerar cu banca<a class="headerlink" href="#inregistrati-un-transfer-de-numerar-cu-banca" title="Link to this heading">¶</a></h2>
 <p>Folosiți butonul <strong>Operație</strong> pentru mișcările fără factură: transferul cu banca, un avans de trezorerie sau restituirea unui avans.</p>
-<p><strong>Atenție:</strong> Odoo nu verifică plafoanele de numerar la mișcările făcute cu <strong>Operație</strong>.</p>
-<p><strong>Atenție:</strong> nu folosiți <strong>Operație</strong> pentru o factură, deoarece factura rămâne neîncasată în Odoo.</p>
-<p><strong>Atenție:</strong> sensul operației se referă la casă, nu la bancă. Dacă selectați sensul greșit, soldul casei este greșit.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo nu verifică plafoanele de numerar la mișcările făcute cu <strong>Operație</strong>.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Nu folosiți <strong>Operație</strong> pentru o factură, deoarece factura rămâne neîncasată în Odoo.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Sensul operației se referă la casă, nu la bancă. Dacă selectați sensul greșit, soldul casei este greșit.</p>
+</div>
 <ul class="simple">
 <li><p><strong>Depunere</strong>: banii intră în casă, ridicați de la bancă, de exemplu pentru mărunt sau pentru plăți curente.</p></li>
 <li><p><strong>Retragere</strong>: banii ies din casă și se depun la bancă.</p></li>
@@ -843,7 +852,10 @@
 <li><p>Pentru un avans de trezorerie sau restituirea lui, înlocuiți contul cu 542. Completați <strong>Partener</strong> cu titularul avansului.</p></li>
 <li><p>Apăsați <strong>Confirmare</strong>.</p></li>
 </ul>
-<p><strong>Atenție:</strong> <strong>Operație</strong> nu emite dispoziția de plată sau de încasare. Întocmiți-o separat și treceți numărul ei în <strong>Descriere</strong>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p><strong>Operație</strong> nu emite dispoziția de plată sau de încasare. Întocmiți-o separat și treceți numărul ei în <strong>Descriere</strong>.</p>
+</div>
 <p><img alt="Fereastra Operațiune registrul de casă, cu câmpurile Operație, Suma, Descriere, Partener și Cont" src="../_images/zi_04_wizard_operatiune.png" /></p>
 <p>Odoo generează nota contabilă și adaugă mișcarea în registru. Nota conține doar partea de casă a transferului, deci partea de bancă se înregistrează separat, din extrasul de cont.</p>
 <section id="transferul-intre-doua-case">
@@ -922,7 +934,10 @@
 <li><p>Verificați că în coloana <strong>Sold</strong> nu există valori negative, apoi apăsați <strong>PDF</strong> sau <strong>XLSX</strong>.</p></li>
 </ul>
 <p>Odoo generează fișierul pentru intervalul selectat.</p>
-<p><strong>Atenție:</strong> soldul casei nu poate fi negativ. Un sold negativ arată că lipsește o operațiune sau că o operațiune are data greșită.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Soldul casei nu poate fi negativ. Un sold negativ arată că lipsește o operațiune sau că o operațiune are data greșită.</p>
+</div>
 </section>
 </section>
 <section id="pasul-urmator">
@@ -933,7 +948,10 @@
 <li><p>Dacă apare o diferență, stabiliți cu contabilul contul potrivit și apăsați <strong>Înregistrează diferența</strong>.</p></li>
 <li><p>Apăsați <strong>Închide ziua</strong> și confirmați cu <strong>Ok</strong>.</p></li>
 </ul>
-<p><strong>Atenție:</strong> după închidere, Odoo blochează orice notă contabilă pe contul casei cu data zilei închise sau cu o dată anterioară.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>După închidere, Odoo blochează orice notă contabilă pe contul casei cu data zilei închise sau cu o dată anterioară.</p>
+</div>
 <p><strong>Proces:</strong> CB007</p>
 </section>
 </section>

@@ -762,7 +762,10 @@
 <span id="diferențele-de-curs-la-sfârșitul-lunii"></span><h3>Exchange differences at the end of the month<a class="headerlink" href="#diferentele-de-curs-la-sfarsitul-lunii" title="Link to this heading">¶</a></h3>
 <p>At the end of each month, the debt in foreign currency is revalued at the BNR rate of the last banking day. The difference goes to 665 or 765.</p>
 <p>The leasing contract does not create this entry. A separate function creates it: <strong>Accounting → Accounting → RO Currency Revaluation</strong>. The menu appears only if the function is installed.</p>
-<p><strong>Warning:</strong> the revaluation in Odoo does not subtract the principal invoiced in lei. Do not post its entry for 1671 and 1672 without a check.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The revaluation in Odoo does not subtract the principal invoiced in lei. Do not post its entry for 1671 and 1672 without a check.</p>
+</div>
 <p>If the instalments are invoiced in lei, check the debt each month:</p>
 <ul class="simple">
 <li><p>On the contract, read the <strong>Outstanding Principal</strong>, in EUR.</p></li>
@@ -813,7 +816,10 @@
 <span id="4-închideți-contractul-înainte-de-termen"></span><h2>4. Close the contract before its term<a class="headerlink" href="#inchideti-contractul-inainte-de-termen" title="Link to this heading">¶</a></h2>
 <p>The leasing company issues a closing bill with the remaining principal, and possibly interest and commission.</p>
 <p>The steps apply if the company buys the asset. If it returns the asset, set the entries according to the accounting policy. For the closing commission, set the account and the VAT in the same way.</p>
-<p><strong>Warning:</strong> for VAT, a purchase in the first 12 months is treated as a supply from the handover date. Check the VAT before the closing.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>For VAT, a purchase in the first 12 months is treated as a supply from the handover date. Check the VAT before the closing.</p>
+</div>
 <ul class="simple">
 <li><p>Enter the bill in <strong>Accounting → Vendors → Bills</strong>, with the principal on 167100.</p></li>
 <li><p>On the <strong>Journal Items</strong> tab, change the vendor account to 404100 and confirm the bill.</p></li>
@@ -823,7 +829,10 @@
 <li><p>Click <strong>Close Contract</strong> ⑤, then <strong>Ok</strong>.</p></li>
 </ul>
 <p><img alt="The early closing window, with the bill and the remaining principal" src="../_images/leg_02_inchidere.png" /></p>
-<p><strong>Warning:</strong> the remaining instalments are cancelled. The contract becomes <strong>Closed</strong>, with a <strong>Remaining Amount</strong> of zero.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The remaining instalments are cancelled. The contract becomes <strong>Closed</strong>, with a <strong>Remaining Amount</strong> of zero.</p>
+</div>
 <p>Example: the contract in section 5, which started on 01/01/2025, is closed on 12/31/2026, after 24 months. The bill has principal 53,804.14 lei and VAT 11,298.87 lei. Odoo moves 29,091.70 lei from 167200 to 167100.</p>
 <p>If you set the closing bill back to draft or cancel it, the contract is reopened.</p>
 </section>

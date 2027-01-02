@@ -802,7 +802,10 @@
 <li><p>If they are different, correct the data and click <strong>Generate Schedule</strong> again.</p></li>
 </ul>
 <p>In the example, instalment 1 has principal 2,614.99, interest 800.00, commission 50.00 and VAT 727.65: total 4,192.64 lei.</p>
-<p><strong>Warning:</strong> after activation, the financial parameters and the instalments can no longer be changed. Check the schedule first.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>After activation, the financial parameters and the instalments can no longer be changed. Check the schedule first.</p>
+</div>
 <ul class="simple">
 <li><p>Click <strong>Activate Contract</strong>.</p></li>
 </ul>
@@ -835,7 +838,10 @@
 <li><p>Create the asset from the <strong>Assets</strong> list, with the value in the activation entry (140,000 lei).</p></li>
 <li><p>Fill it in and confirm it according to the article <a class="reference internal" href="mijloace-fixe.html"><span class="std std-doc">Fixed assets</span></a>, from step 5.</p></li>
 </ul>
-<p><strong>Warning:</strong> do not create another bill or entry on 213300. The value is already recorded at activation.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Do not create another bill or entry on 213300. The value is already recorded at activation.</p>
+</div>
 </section>
 <section id="inregistrati-facturile-ratelor">
 <span id="4-înregistrați-facturile-ratelor"></span><h2>4. Record the instalment bills<a class="headerlink" href="#inregistrati-facturile-ratelor" title="Link to this heading">¶</a></h2>
@@ -900,7 +906,10 @@
 </ul>
 <p>Odoo compares the principal, the interest and the commission on the bill with the selected instalment. If they are different, it blocks the confirmation and shows the difference.</p>
 <p>Correct the bill. If the difference is real, select <strong>Accept Differences from Schedule</strong> and fill in the reason.</p>
-<p><strong>Warning:</strong> an accepted difference in the principal stays on the debt account. Set the correction entry according to the accounting policy, otherwise the contract cannot be closed.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>An accepted difference in the principal stays on the debt account. Set the correction entry according to the accounting policy, otherwise the contract cannot be closed.</p>
+</div>
 </section>
 </section>
 <section id="rulati-notele-de-sfarsit-de-luna">
@@ -911,7 +920,10 @@
 <li><p>Open the <strong>Month-end Entries</strong> tab ② and check the entries ③.</p></li>
 </ul>
 <p><img alt="The entries for reclassification within one year, with the entry of October 31" src="../_images/lef_05_note_luna.png" /></p>
-<p><strong>Warning:</strong> the entries are posted directly. In the example, on October 31: 167200 debit 2,832.03 lei, 167100 credit 2,832.03 lei.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The entries are posted directly. In the example, on October 31: 167200 debit 2,832.03 lei, 167100 credit 2,832.03 lei.</p>
+</div>
 <p>Odoo creates the entries only for the finished months. The interest between the last due date and the end of the period is not calculated automatically. Record it manually (666000 = 168710) and reverse the entry at the start of the following month.</p>
 <p>The future interest is kept off the balance sheet, in account 8051. Odoo does not create this entry.</p>
 </section>

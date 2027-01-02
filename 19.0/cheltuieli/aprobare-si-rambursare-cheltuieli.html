@@ -751,12 +751,15 @@
 <ul class="simple">
 <li><p>Deschideți cheltuiala și verificați documentul, suma și <strong>Taxe incluse</strong>.</p></li>
 </ul>
-<p><strong>Atenție:</strong> Odoo completează taxa implicită a produsului. Deduceți TVA de pe un bon fiscal numai dacă:</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo completează taxa implicită a produsului. Deduceți TVA de pe un bon fiscal numai dacă:</p>
 <ul class="simple">
 <li><p>codul de TVA al firmei este tipărit pe bon de casa de marcat, nu scris de mână;</p></li>
 <li><p>bonul are cel mult 100 euro, cu TVA;</p></li>
 <li><p>cheltuiala este pentru activitatea taxabilă a firmei.</p></li>
 </ul>
+</div>
 <p>Altfel, ștergeți taxa înainte de aprobare. Peste 100 euro, cereți factură. La cheltuielile cu mașini folosite și în interes personal, TVA se deduce de regulă 50%.</p>
 <p>Dacă deduceți TVA, documentul trebuie înregistrat pe furnizorul de pe bon, cu codul lui de TVA. Odoo trece angajatul, deci cereți contabilului corecția înainte de declarații.</p>
 <p><img alt="Cheltuiala de aprobat, cu taxa inclusă, angajatul, contul și butoanele Aprobă și Refuzați" src="../_images/ch_07_de_aprobat.png" /></p>
@@ -780,10 +783,15 @@
 <p><img alt="Fereastra Postați cheltuielile, cu jurnalul, data contabilă și butonul de postare" src="../_images/ch_09_postare.png" /></p>
 <p>Dacă luna cheltuielii este închisă, întrebați contabilul.</p>
 <p>Odoo creează o chitanță de cumpărare confirmată, cu angajatul la <strong>Furnizor</strong>. Pentru suma de rambursat, Odoo folosește contul de datorii din fișa de contact a angajatului.</p>
-<p><strong>Atenție:</strong> contul implicit este 401, pentru furnizori. Datoria față de angajat se ține pe 4281. Înainte de prima cheltuială, contabilul face această setare, o dată pentru fiecare angajat:</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Contul implicit este 401, pentru furnizori. Datoria față de angajat se ține pe 4281. Înainte de prima cheltuială, contabilul face această setare, o dată pentru fiecare angajat:</p>
 <ul class="simple">
 <li><p>creează un analitic 4281 de tip <strong>De plătit</strong>, cu reconciliere;</p></li>
 <li><p>îl pune pe contactul angajatului, la contul de datorii.</p></li>
+</ul>
+</div>
+<ul class="simple">
 <li><p>Apăsați <strong>Plătește</strong>.</p></li>
 </ul>
 <p><img alt="Chitanța de cumpărare confirmată, cu butonul Plătește" src="../_images/ch_10_bon.png" /></p>

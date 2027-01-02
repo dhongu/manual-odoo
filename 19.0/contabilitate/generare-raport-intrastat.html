@@ -764,7 +764,10 @@
 <li><p>Completați <strong>Incoterm</strong> ① și <strong>Mod Transport Intrastat</strong> ②, înainte de confirmare.</p></li>
 </ul>
 <p><img alt="Câmpurile Incoterm și Mod Transport Intrastat pe factură" src="../_images/ist_02_factura.png" /></p>
-<p><strong>Atenție:</strong> modul de transport nu are o valoare implicită în setări, deci îl completați pe fiecare factură. Dacă lipsește, fișierul XML primește codul <strong>5</strong> (trimiteri poștale), fără avertizare la export.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Modul de transport nu are o valoare implicită în setări, deci îl completați pe fiecare factură. Dacă lipsește, fișierul XML primește codul <strong>5</strong> (trimiteri poștale), fără avertizare la export.</p>
+</div>
 <p>Dacă factura nu are Incoterm, exportul folosește <strong>Incoterm implicit</strong> din setări, dacă este completat.</p>
 </section>
 <section id="declaratia-extinsa-completati-costul-de-transport">
@@ -812,7 +815,10 @@
 </table>
 </div>
 <p>De exemplu, la o expediere DAP de 4.000 lei, cu un cost de 100 lei, valoarea statistică este 3.900 lei. Odoo împarte costul pe liniile facturii, proporțional cu valoarea lor. Dacă factura are bunuri cu coduri NC8 diferite, verificați împărțirea pe fiecare cod.</p>
-<p><strong>Atenție:</strong> exemplul presupune că transportul este inclus în prețul bunurilor. Dacă transportul este pe o linie separată, Odoo nu îl adaugă la valoarea bunurilor, dar INS îl cere în valoarea facturată. Corectați valorile în aplicația INS. Regula este valabilă și la declarația standard.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Exemplul presupune că transportul este inclus în prețul bunurilor. Dacă transportul este pe o linie separată, Odoo nu îl adaugă la valoarea bunurilor, dar INS îl cere în valoarea facturată. Corectați valorile în aplicația INS. Regula este valabilă și la declarația standard.</p>
+</div>
 </section>
 <section id="deschideti-raportul">
 <span id="4-deschideți-raportul"></span><h2>4. Deschideți raportul<a class="headerlink" href="#deschideti-raportul" title="Link to this heading">¶</a></h2>
@@ -861,7 +867,10 @@
 <li><p>Apăsați <strong>XML</strong> ②. Fișierul se descarcă pe calculator.</p></li>
 </ul>
 <p><img alt="Direcția Expediere aleasă și butonul XML" src="../_images/ist_06_xml.png" /></p>
-<p><strong>Atenție:</strong> exportul nu verifică toate datele lipsă. De exemplu, o linie fără cod NC8 ajunge în fișier. Faceți întâi pasul 6.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Exportul nu verifică toate datele lipsă. De exemplu, o linie fără cod NC8 ajunge în fișier. Faceți întâi pasul 6.</p>
+</div>
 </section>
 <section id="depuneti-declaratia">
 <span id="8-depuneți-declarația"></span><h2>8. Depuneți declarația<a class="headerlink" href="#depuneti-declaratia" title="Link to this heading">¶</a></h2>

@@ -771,9 +771,13 @@
 </section>
 <section id="introduceti-cantitatea-produsa">
 <span id="4-introduceți-cantitatea-produsă"></span><h2>4. Introduceți cantitatea produsă<a class="headerlink" href="#introduceti-cantitatea-produsa" title="Link to this heading">¶</a></h2>
-<ul class="simple">
-<li><p>La <strong>Cantitate</strong>, introduceți cantitatea fabricată, de exemplu 3. Odoo recalculează coloana <strong>Consumat</strong>.</p></li>
-<li><p><strong>Atenție:</strong> <strong>Produce</strong> mișcă stocul și înregistrează notele contabile. Verificați cantitățile înainte.</p></li>
+<ul>
+<li><p>La <strong>Cantitate</strong>, introduceți cantitatea fabricată, de exemplu 3. Odoo recalculează coloana <strong>Consumat</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p><strong>Produce</strong> mișcă stocul și înregistrează notele contabile. Verificați cantitățile înainte.</p>
+</div>
+</li>
 <li><p>Apăsați <strong>Produce</strong>.</p></li>
 </ul>
 <p>Dacă fabricați toată cantitatea comenzii fără să o modificați, butonul se numește <strong>Produce tot</strong>.</p>
@@ -837,7 +841,10 @@
 </div>
 <p>Valoarea produsului finit include costul operațiilor, calculat cu costul pe oră al centrului de lucru. Stabiliți costul pe oră cu contabilul, pe baza cheltuielilor reale.</p>
 <p>În exemplu, Odoo nu face notă separată pentru operații. Dacă locația de producție are un cont de evaluare, Odoo poate genera și o astfel de notă. Salariile se înregistrează din statul de plată.</p>
-<p><strong>Atenție:</strong> Odoo nu înregistrează automat producția în curs (331). La sfârșitul lunii, trimiteți contabilului lista comenzilor neterminate, cu materialele consumate, orele lucrate și stadiul lor. Contabilul înregistrează 331 = 711 și reia suma la începutul lunii următoare.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo nu înregistrează automat producția în curs (331). La sfârșitul lunii, trimiteți contabilului lista comenzilor neterminate, cu materialele consumate, orele lucrate și stadiul lor. Contabilul înregistrează 331 = 711 și reia suma la începutul lunii următoare.</p>
+</div>
 <p>Notele se văd în <strong>Facturare → Contabilitate → Tranzacții → Note contabile</strong>. Stabiliți conturile cu contabilul.</p>
 </section>
 <section id="cazuri-speciale">

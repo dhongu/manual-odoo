@@ -750,7 +750,10 @@
 </ul>
 <p>Then click <strong>Confirm</strong>.</p>
 <p><img alt="Replenish window with the warehouse, route, quantity and Confirm" src="../_images/tdp_07_fereastra_reaprovizionare.png" /></p>
-<p><strong>Warning:</strong> when you change the warehouse, <strong>Quantity</strong> goes back to 1. <strong>Preferred Route</strong> does not change by itself, so a wrong route sends the goods to another warehouse.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>When you change the warehouse, <strong>Quantity</strong> goes back to 1. <strong>Preferred Route</strong> does not change by itself, so a wrong route sends the goods to another warehouse.</p>
+</div>
 <p>Odoo shows the number of the created receipt and also creates the outgoing transfer.</p>
 </section>
 <section id="deschideti-documentul-de-lucru">
@@ -777,7 +780,10 @@
 <span id="4-recepționați-la-destinație"></span><h2>4. Receive at the destination<a class="headerlink" href="#receptionati-la-destinatie" title="Link to this heading">¶</a></h2>
 <p>Until the issue is validated, the receipt stays in the <strong>Waiting Another Operation</strong> state, with <strong>Quantity</strong> 0.</p>
 <p><img alt="Receipt waiting for the issue, with quantity 0" src="../_images/tdp_10_receptie_asteptare.png" /></p>
-<p><strong>Warning:</strong> Odoo does not block a receipt with a manually entered quantity. Validate the receipt only after the issue from the central warehouse.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo does not block a receipt with a manually entered quantity. Validate the receipt only after the issue from the central warehouse.</p>
+</div>
 <ul class="simple">
 <li><p>After the issue, the receipt moves to <strong>Ready</strong>, with the quantity filled in.</p></li>
 <li><p>When the goods arrive, check the products and click <strong>Validate</strong>.</p></li>
@@ -803,7 +809,10 @@
 <li><p>In <strong>Contact</strong>, select the address of the destination warehouse, then add the products.</p></li>
 <li><p>Click <strong>Validate</strong>.</p></li>
 </ul>
-<p><strong>Warning:</strong> Odoo does not create the receipt itself. Create it manually, after the goods leave:</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo does not create the receipt itself. Create it manually, after the goods leave:</p>
+</div>
 <ul class="simple">
 <li><p>Create a transfer with the <strong>Receipts</strong> type of the destination warehouse.</p></li>
 <li><p>In <strong>Source Location</strong>, select <strong>Inter-warehouse transit</strong>.</p></li>
@@ -832,7 +841,10 @@
 <li><p>Validate the issue, then the receipt, as in steps 3 and 4.</p></li>
 </ul>
 <p>The receipt copies the quantities at the time of creation. Changes made afterwards on the issue do not pass to the receipt.</p>
-<p><strong>Warning:</strong> do not use the button on the transit of the resupply route. The replenishment creates the receipt there too, so two receipts appear for the same goods.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Do not use the button on the transit of the resupply route. The replenishment creates the receipt there too, so two receipts appear for the same goods.</p>
+</div>
 <p>With the <strong>Create Second Transfer Automatically</strong> option on the outgoing type, the receipt appears on validation. Then fill in <strong>Contact</strong> with the address of the destination warehouse.</p>
 </section>
 <section id="verificari-rapide">

@@ -766,9 +766,13 @@
 </section>
 <section id="introduceti-cantitatea-produsa">
 <span id="4-introduceți-cantitatea-produsă"></span><h2>4. Enter the produced quantity<a class="headerlink" href="#introduceti-cantitatea-produsa" title="Link to this heading">¶</a></h2>
-<ul class="simple">
-<li><p>In <strong>Quantity</strong>, enter the manufactured quantity, for example 3. Odoo recalculates the <strong>Consumed</strong> column.</p></li>
-<li><p><strong>Warning:</strong> <strong>Produce</strong> moves the stock and posts the journal entries. Check the quantities first.</p></li>
+<ul>
+<li><p>In <strong>Quantity</strong>, enter the manufactured quantity, for example 3. Odoo recalculates the <strong>Consumed</strong> column.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p><strong>Produce</strong> moves the stock and posts the journal entries. Check the quantities first.</p>
+</div>
+</li>
 <li><p>Click <strong>Produce</strong>.</p></li>
 </ul>
 <p>If you manufacture the whole quantity of the order and do not change it, the button is named <strong>Produce All</strong>.</p>
@@ -832,7 +836,10 @@
 </div>
 <p>The value of the finished product includes the cost of the operations, calculated with the hourly cost of the work center. Set the hourly cost with your accountant, based on the actual expenses.</p>
 <p>In the example, Odoo does not create a separate entry for operations. If the production location has a valuation account, Odoo can also generate such an entry. Salaries are recorded from the payslip run.</p>
-<p><strong>Warning:</strong> Odoo does not record work in progress (331) automatically. At the end of the month, send your accountant the list of unfinished orders, with the consumed materials, the worked hours and their status. The accountant records 331 = 711 and reverses the amount at the start of the next month.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo does not record work in progress (331) automatically. At the end of the month, send your accountant the list of unfinished orders, with the consumed materials, the worked hours and their status. The accountant records 331 = 711 and reverses the amount at the start of the next month.</p>
+</div>
 <p>You can see the entries in <strong>Invoicing → Accounting → Transactions → Journal Entries</strong>. Agree the accounts with your accountant.</p>
 </section>
 <section id="cazuri-speciale">

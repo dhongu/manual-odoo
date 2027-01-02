@@ -807,7 +807,10 @@
 <li><p>If the vendor applies cash basis VAT or the reverse charge, ask the accountant which tax to select.</p></li>
 </ul>
 <p><img alt="The bill created from the message, with the account and the tax proposed by Odoo" src="../_images/fsp_07_factura_creata.png" /></p>
-<p><strong>Warning:</strong> for a service, Odoo can propose the account for the cost of goods sold, <strong>607000</strong>, and a tax for goods. In the example, a cleaning service, change the account to <strong>628000</strong> and the tax to <strong>21% S</strong>. Other services have another account, for example rent, transport or repairs.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>For a service, Odoo can propose the account for the cost of goods sold, <strong>607000</strong>, and a tax for goods. In the example, a cleaning service, change the account to <strong>628000</strong> and the tax to <strong>21% S</strong>. Other services have another account, for example rent, transport or repairs.</p>
+</div>
 <p>At the end of the month, the expense belongs to the month when the service was provided. The VAT is deducted at the earliest in the period when you have the bill. If the two months are different, tell the accountant.</p>
 <p>Odoo looks for the product on the line by the vendor code, the barcode, the internal code and the name. If it does not find it, the line stays without a product. On a line with a product, the account comes from the product category.</p>
 </section>

@@ -757,7 +757,10 @@
 </ul>
 <p>Odoo gets the list of messages from the last days, 60 at most. A new message has the <strong>Draft</strong> state. Odoo also does this update automatically, once a day.</p>
 <p>The last successful synchronization appears in the <strong>Romanian E-Factura</strong> settings, at <strong>Last SPV message sync</strong>. The administrator also changes the number of days there. If the automatic synchronization fails, the chief accountants and the administrators receive a notification.</p>
-<p><strong>Warning:</strong> the messages can be downloaded for 60 days. After that, ANAF archives them and releases them only on request. Check the date of the last synchronization.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The messages can be downloaded for 60 days. After that, ANAF archives them and releases them only on request. Check the date of the last synchronization.</p>
+</div>
 </section>
 <section id="cititi-lista">
 <span id="3-citiți-lista"></span><h2>3. Read the list<a class="headerlink" href="#cititi-lista" title="Link to this heading">¶</a></h2>
@@ -864,7 +867,10 @@
 </ul>
 <p>For several errors, select the messages, click <strong>Get Invoice</strong>, then <strong>Show Invoice</strong>. Correct the invoices and send them in a batch.</p>
 <p><img alt="Error message linked to the refused invoice, with the text of the ANAF error" src="../_images/spv_07_eroare.png" /></p>
-<p><strong>Warning:</strong> on the invoice found, Odoo deletes the XML and PDF files and clears the E-Factura status. Correct the invoice immediately, because the automatic sending can send it again.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>On the invoice found, Odoo deletes the XML and PDF files and clears the E-Factura status. Correct the invoice immediately, because the automatic sending can send it again.</p>
+</div>
 <p>Then send the invoice, as in the article <a class="reference internal" href="e-factura-clienti.html"><span class="std std-doc">Customer E-Factura</span></a>. At each <strong>Refresh</strong>, Odoo deletes the error messages and gets them again in <strong>Draft</strong>.</p>
 </section>
 <section id="cazuri-speciale">

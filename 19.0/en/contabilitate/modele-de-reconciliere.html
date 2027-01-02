@@ -755,7 +755,10 @@
 <li><p>In <strong>Label</strong>, select <strong>Contains</strong>, <strong>Not Contains</strong> or <strong>Match Regex</strong> and enter the text.</p></li>
 </ul>
 <p>A transaction must meet all the conditions that are filled in. <strong>Match Regex</strong> uses a search expression, useful when the description has codes that change.</p>
-<p><strong>Warning:</strong> the amount is compared with its sign, and payments are negative. The condition <strong>Is lower than or equal to</strong> 10 includes any payment. For payments of 50 lei at most, use <strong>Is between</strong> -50 and 0.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The amount is compared with its sign, and payments are negative. The condition <strong>Is lower than or equal to</strong> 10 includes any payment. For payments of 50 lei at most, use <strong>Is between</strong> -50 and 0.</p>
+</div>
 </section>
 <section id="adaugati-contrapartida">
 <span id="3-adăugați-contrapartida"></span><h2>3. Add the counterpart<a class="headerlink" href="#adaugati-contrapartida" title="Link to this heading">¶</a></h2>
@@ -778,7 +781,10 @@
 <ul class="simple">
 <li><p>Save.</p></li>
 </ul>
-<p><strong>Warning:</strong> when you save, Odoo also applies the model to the transactions already open that meet the conditions.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>When you save, Odoo also applies the model to the transactions already open that meet the conditions.</p>
+</div>
 </section>
 <section id="probati-modelul-manual">
 <span id="4-probați-modelul-manual"></span><h2>4. Test the model manually<a class="headerlink" href="#probati-modelul-manual" title="Link to this heading">¶</a></h2>
@@ -799,7 +805,10 @@
 <p><img alt="The model with the Automated state and the Set Manual button" src="../_images/mod_05_model_automatizat.png" /></p>
 <p>Odoo saves immediately and reconciles the open transactions that meet the conditions. Then it applies the model to the new transactions, after it first looked for a matching invoice or payment.</p>
 <p><img alt="A new fee transaction, reconciled automatically" src="../_images/mod_06_reconciliere_automata.png" /></p>
-<p><strong>Warning:</strong> an automated model without any condition takes all the transactions that are still open. The receipts and payments go to a wrong account, and the invoices stay unpaid. Check the conditions before <strong>Automate</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>An automated model without any condition takes all the transactions that are still open. The receipts and payments go to a wrong account, and the invoices stay unpaid. Check the conditions before <strong>Automate</strong>.</p>
+</div>
 <p>To stop the automatic application, click <strong>Set Manual</strong>. The transactions already reconciled do not change.</p>
 </section>
 <section id="cazuri-speciale">

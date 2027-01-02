@@ -747,7 +747,10 @@
 </ul>
 <p>Dacă identifică toate liniile după cod sau cod de bare și totalul corespunde, Odoo importă direct. Afișează notificarea <strong>Factură importată</strong>. Altfel deschide fereastra <strong>Import factură</strong>.</p>
 <p>Pe o comandă care are deja linii, Odoo caută produsele numai între liniile comenzii. Un produs din factură care lipsește din comandă apare <strong>Negăsit</strong>, chiar dacă există în Odoo.</p>
-<p><strong>Atenție:</strong> importul schimbă cantitatea și prețul din comandă după factură, chiar și pe o comandă confirmată. Totalul corespunde după schimbare, deci importul direct nu vă întreabă. Comparați comanda cu factura și citiți istoricul comenzii.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Importul schimbă cantitatea și prețul din comandă după factură, chiar și pe o comandă confirmată. Totalul corespunde după schimbare, deci importul direct nu vă întreabă. Comparați comanda cu factura și citiți istoricul comenzii.</p>
+</div>
 </section>
 <section id="verificati-previzualizarea">
 <span id="2-verificați-previzualizarea"></span><h2>2. Verificați previzualizarea<a class="headerlink" href="#verificati-previzualizarea" title="Link to this heading">¶</a></h2>
@@ -785,7 +788,10 @@
 <li><p>Apăsați <strong>Importă</strong>.</p></li>
 </ul>
 <p>Produsele care lipseau din comandă se adaugă ca linii noi, chiar dacă avertismentul din fereastră spune altceva. Linia cu <strong>Ignoră</strong> nu ajunge pe comandă. Fereastra arată rezultatul: diferențele de total, produsele create și liniile neasociate.</p>
-<p><strong>Atenție:</strong> linia ignorată lipsește și din factura furnizor creată prin import. Adăugați-o pe factura ciornă, cu contul și taxa potrivite.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Linia ignorată lipsește și din factura furnizor creată prin import. Adăugați-o pe factura ciornă, cu contul și taxa potrivite.</p>
+</div>
 <p>Un produs nou nu are categorie și nici cod intern. Completați-le și verificați politica de facturare.</p>
 </section>
 <section id="factura-furnizor">

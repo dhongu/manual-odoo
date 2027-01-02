@@ -763,7 +763,10 @@
 <li><p>Lăsați <strong>Opțiuni</strong> ca luna trecută.</p></li>
 <li><p>Apăsați <strong>Export</strong> și așteptați finalizarea.</p></li>
 </ul>
-<p><strong>Atenție:</strong> cu <strong>Ignoră erorile</strong> bifat, exportul continuă peste documentele cu erori. Citiți mesajele după export.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Cu <strong>Ignoră erorile</strong> bifat, exportul continuă peste documentele cu erori. Citiți mesajele după export.</p>
+</div>
 <p>Dacă exportul se oprește la un pas, apăsați <strong>Generează bucățile rămase</strong>.</p>
 <p><img alt="Fereastra Export SAGA completată pentru decembrie 2026, cu tipul datei, perioada, formatele, tipul exportului, jurnalele și butonul Export" src="../_images/sag_02_fereastra_export.png" /></p>
 </section>
@@ -782,7 +785,10 @@
 <li><p>Derulați la <strong>Reconciliere (venituri vs. total exportat)</strong>.</p></li>
 <li><p>Verificați ca <strong>Diferență</strong> să fie zero sau să o puteți explica. Controlul acoperă numai veniturile.</p></li>
 </ul>
-<p><strong>Atenție:</strong> nu apăsați <strong>Trimite în SAGA</strong> pentru importul manual. Butonul trimite fișierele direct către SAGA.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Nu apăsați <strong>Trimite în SAGA</strong> pentru importul manual. Butonul trimite fișierele direct către SAGA.</p>
+</div>
 <p><img alt="Controlul total, cu venituri de 13.540 lei, același total exportat și diferența zero" src="../_images/sag_04_control_total.png" /></p>
 </section>
 <section id="importati-fisierele-in-saga">
@@ -826,16 +832,25 @@
 </tbody>
 </table>
 </div>
-<p><strong>Atenție:</strong> nu importați aceleași facturi sau aceiași parteneri și din XML, și din DBF. Nu importați fișierele NC_ ale jurnalelor de bancă și casă: operațiunile lor sunt în I_ și P_.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Nu importați aceleași facturi sau aceiași parteneri și din XML, și din DBF. Nu importați fișierele NC_ ale jurnalelor de bancă și casă: operațiunile lor sunt în I_ și P_.</p>
+</div>
 <p>Notele de închidere postate în Odoo pleacă și ele în fișierele NC_.</p>
-<p><strong>Atenție:</strong> nu refaceți în SAGA notele care vin din Odoo:</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Nu refaceți în SAGA notele care vin din Odoo:</p>
 <ul class="simple">
 <li><p>reevaluarea, amortizarea și repartizarea 471/472;</p></li>
 <li><p>salariile și închiderea TVA;</p></li>
 <li><p>impozitul și închiderea pe 121.</p></li>
 </ul>
+</div>
 <p>După import, comparați balanța din SAGA cu cea din Odoo, inclusiv TVA, 401, 4111 și 512.</p>
-<p><strong>Atenție:</strong> în anul nou, balanța nu arată soldul inițial al conturilor 28x și 29x. Verificați soldul lor în registrul imobilizărilor.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>În anul nou, balanța nu arată soldul inițial al conturilor 28x și 29x. Verificați soldul lor în registrul imobilizărilor.</p>
+</div>
 <p>Numele fișierelor din arhivă pot diferi puțin, în funcție de jurnale. Numai fișierele cu documente apar în arhivă.</p>
 </section>
 <section id="refaceti-sau-descarcati-din-nou-un-export">
@@ -849,7 +864,10 @@
 <li><p>Apăsați <strong>Descarcă</strong> pentru arhiva veche, sau <strong>Exportă din nou</strong> pentru același interval și aceleași opțiuni.</p></li>
 </ul>
 <p><img alt="Exportul salvat, cu butoanele Descarcă și Exportă din nou" src="../_images/sag_06_export_salvat.png" /></p>
-<p><strong>Atenție:</strong> dacă luna este deja în SAGA, importați din noua arhivă numai documentele care lipsesc.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Dacă luna este deja în SAGA, importați din noua arhivă numai documentele care lipsesc.</p>
+</div>
 </section>
 <section id="cazuri-speciale">
 <h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>

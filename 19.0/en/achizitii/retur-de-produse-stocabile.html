@@ -760,7 +760,10 @@
 <li><p>Click <strong>Return</strong>.</p></li>
 </ul>
 <p>To return all the goods, click <strong>Return All</strong>. If the vendor sends other units instead, click <strong>Return for Exchange</strong>.</p>
-<p><strong>Warning:</strong> deleting a line can bring back the initial quantity on the other lines. Check the quantities before you click <strong>Return</strong>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Deleting a line can bring back the initial quantity on the other lines. Check the quantities before you click <strong>Return</strong>.</p>
+</div>
 <p><img alt="Return window, with quantity 3 and the Return button" src="../_images/ac002_02_cantitate_returnata.png" /></p>
 </section>
 <section id="validati-returul">
@@ -774,7 +777,10 @@
 <p>If you received the goods on a delivery notice, do not select anything extra on the return. On validation, Odoo reverses the <strong>408</strong> entry of the receipt.</p>
 <p>The return moves to the <strong>Done</strong> state. Odoo removes the goods from stock and from the <strong>Received</strong> column of the order.</p>
 <p>Usually, goods received on a delivery notice leave at the receipt price. In some cases, Odoo uses the current cost: with standard cost, with valuation by lot or if the goods of the receipt were already consumed.</p>
-<p><strong>Warning:</strong> for a receipt without a <strong>408</strong> entry, the return does not generate a journal entry. Until the credit note, the stock account also includes the returned goods. If the note does not arrive by the end of the month, tell the accountant.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>For a receipt without a <strong>408</strong> entry, the return does not generate a journal entry. Until the credit note, the stock account also includes the returned goods. If the note does not arrive by the end of the month, tell the accountant.</p>
+</div>
 <p><img alt="Validated return, in the Done state" src="../_images/ac002_04_retur_validat.png" /></p>
 </section>
 <section id="creati-nota-de-credit">

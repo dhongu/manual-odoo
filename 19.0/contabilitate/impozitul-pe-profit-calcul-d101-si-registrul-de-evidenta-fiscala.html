@@ -743,7 +743,10 @@
 <li><p>Ați postat documentele perioadei.</p></li>
 <li><p>Conturile 475 și 478 nu au tip de venit în <strong>Plan de Conturi</strong>.</p></li>
 </ul>
-<p><strong>Atenție:</strong> verificați în <strong>Plan de Conturi</strong> tipul conturilor 475 și 478. Planul standard le creează ca <strong>Alte venituri</strong>. Tipul corect este <strong>Datorii Curente</strong> sau <strong>Pasivele Imobilizate</strong>, după termen. Altfel, soldurile lor intră în veniturile impozabile.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Verificați în <strong>Plan de Conturi</strong> tipul conturilor 475 și 478. Planul standard le creează ca <strong>Alte venituri</strong>. Tipul corect este <strong>Datorii Curente</strong> sau <strong>Pasivele Imobilizate</strong>, după termen. Altfel, soldurile lor intră în veniturile impozabile.</p>
+</div>
 </section>
 <section id="configurati-ajustarile-fiscale">
 <span id="1-configurați-ajustările-fiscale"></span><h2>1. Configurați ajustările fiscale<a class="headerlink" href="#configurati-ajustarile-fiscale" title="Link to this heading">¶</a></h2>
@@ -755,7 +758,10 @@
 <li><p>Lăsați <strong>Procent (%)</strong> neschimbat pentru o ajustare integrală, chiar dacă ecranul arată 10000.</p></li>
 <li><p>Salvați și verificați în listă că <strong>Procent (%)</strong> este 100,00.</p></li>
 </ul>
-<p><strong>Atenție:</strong> dacă scrieți 100 în ecranul regulii, Odoo salvează 1%, iar impozitul iese mai mic. Pentru o ajustare de 50%, scrieți 5000.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Dacă scrieți 100 în ecranul regulii, Odoo salvează 1%, iar impozitul iese mai mic. Pentru o ajustare de 50%, scrieți 5000.</p>
+</div>
 <p><img alt="Lista ajustărilor fiscale, cu contul, tipul ajustării și procentul" src="../_images/imp_01_ajustari.png" /></p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
@@ -787,7 +793,10 @@
 <li><p>Adăugați pentru fiecare an cu pierdere <strong>An fiscal pierdere</strong> și <strong>Pierdere fiscală inițială</strong>.</p></li>
 </ul>
 <p>Odoo aplică limita de 70% din profitul impozabil și termenul de recuperare: 5 ani pentru pierderile din 2024 încoace, 7 ani pentru cele de până în 2023.</p>
-<p><strong>Atenție:</strong> introduceți pierderea din 2019 înainte de sfârșitul lui 2026. În 2027, Odoo o consideră expirată, deși este valabilă pentru calculul anului 2026.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Introduceți pierderea din 2019 înainte de sfârșitul lui 2026. În 2027, Odoo o consideră expirată, deși este valabilă pentru calculul anului 2026.</p>
+</div>
 <p><img alt="Lista pierderilor fiscale, cu anul, pierderea inițială și suma rămasă" src="../_images/imp_02_pierderi.png" /></p>
 <p>Pierderea anului curent nu se adaugă singură. Adăugați-o după depunerea declarației.</p>
 </section>
@@ -800,7 +809,10 @@
 <li><p>Apăsați <strong>Calculează din contabilitate</strong>.</p></li>
 </ul>
 <p><img alt="Calculul în ciornă, cu anul, perioada, jurnalul și butonul Calculează din contabilitate" src="../_images/imp_03_calcul_ciorna.png" /></p>
-<p><strong>Atenție:</strong> la un calcul nou, bifa <strong>Sumă la ieșire modificată manual</strong> este pornită. Cât timp rămâne, Odoo nu completează suma nedeductibilă de la ieșirea activelor.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>La un calcul nou, bifa <strong>Sumă la ieșire modificată manual</strong> este pornită. Cât timp rămâne, Odoo nu completează suma nedeductibilă de la ieșirea activelor.</p>
+</div>
 <p>Calculul citește rulajele anului. Notele de închidere pe 121 sunt excluse, deci închiderea lunară nu golește calculul.</p>
 </section>
 <section id="verificati-rezultatul-si-pierderea">
@@ -813,9 +825,15 @@
 </ul>
 <p>Rezerva legală nu are câmp propriu. Adăugați deducerea separat și verificați rândul ei din D101. <strong>Calculează din contabilitate</strong> șterge suma adăugată manual.</p>
 <p><img alt="Rezultatul contabil, ajustările fiscale și butonul de deducere a pierderii" src="../_images/imp_04_rezultat_ajustari.png" /></p>
-<p><strong>Atenție:</strong> fără acest buton, pierderea dedusă rămâne 0 și impozitul iese mai mare.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Fără acest buton, pierderea dedusă rămâne 0 și impozitul iese mai mare.</p>
+</div>
 <p><img alt="Pierderea reportată, pierderea dedusă și baza impozabilă" src="../_images/imp_05_pierdere_baza.png" /></p>
-<p><strong>Atenție:</strong> la T2, T3 și anual, butonul propune numai pierderea rămasă. El nu include pierderea dedusă în trimestrele anterioare.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>La T2, T3 și anual, butonul propune numai pierderea rămasă. El nu include pierderea dedusă în trimestrele anterioare.</p>
+</div>
 <ul class="simple">
 <li><p>Scrieți în <strong>Pierdere dedusă efectiv</strong> totalul cumulat de la 1 ianuarie.</p></li>
 <li><p>După postare, comparați coloana <strong>Rămasă</strong> din lista pierderilor cu evidența proprie.</p></li>
@@ -823,13 +841,19 @@
 <p>Odoo scade din listă și suma trimestrială, și totalul cumulat. De exemplu, la o pierdere de 10.000 lei deduceți 2.000 lei la T1 și 5.000 lei cumulat la anual. Lista arată 3.000 lei rămași, în loc de 5.000 lei.</p>
 <p>Utilizările nu se pot modifica din ecran. Țineți o evidență proprie a pierderii rămase și folosiți-o la calculele din anii următori. Stabiliți corectarea listei cu consultantul.</p>
 <p><img alt="Impozitul calculat și suma de plată" src="../_images/imp_06_impozit_de_plata.png" /></p>
-<p><strong>Atenție:</strong> la calculul pentru T2, T3 și anual, completați <strong>Impozit datorat pentru trimestrele anterioare (cumulat)</strong> cu impozitul declarat prin D100 pentru același an. Odoo nu îl preia singur. Altfel, nota înregistrează impozitul a doua oară.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>La calculul pentru T2, T3 și anual, completați <strong>Impozit datorat pentru trimestrele anterioare (cumulat)</strong> cu impozitul declarat prin D100 pentru același an. Odoo nu îl preia singur. Altfel, nota înregistrează impozitul a doua oară.</p>
+</div>
 <p>Faceți un singur calcul anual. Odoo permite și al doilea calcul pentru același an și înregistrează din nou impozitul.</p>
 <p>În exemplu, profitul contabil este 15.609 lei. Se adaugă amenda de 500 lei și se scade pierderea de 2.000 lei. Baza este 14.109 lei, iar impozitul de plată este 2.257 lei.</p>
 </section>
 <section id="postati-calculul">
 <span id="5-postați-calculul"></span><h2>5. Postați calculul<a class="headerlink" href="#postati-calculul" title="Link to this heading">¶</a></h2>
-<p><strong>Atenție:</strong> butonul creează nota contabilă și blochează calculul.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Butonul creează nota contabilă și blochează calculul.</p>
+</div>
 <ul class="simple">
 <li><p>Apăsați <strong>Postează nota Dr 691 = Cr 441</strong>.</p></li>
 </ul>
@@ -862,8 +886,14 @@
 <li><p>Închideți 697 pe 121.</p></li>
 <li><p>Completați manual declarația: D100 pentru trimestrele I–III, D101 la sfârșitul anului.</p></li>
 </ul>
-<p><strong>Atenție:</strong> nu apăsați <strong>Postează nota Dr 691 = Cr 441</strong>. Odoo ar înregistra și impozitul pe profit.</p>
-<p><strong>Atenție:</strong> Odoo nu trece impozitul minim în D100 și nu generează D101 dintr-un calcul în ciornă. Dacă generați D100 pentru alte obligații, adăugați impozitul minim înainte de depunere.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Nu apăsați <strong>Postează nota Dr 691 = Cr 441</strong>. Odoo ar înregistra și impozitul pe profit.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo nu trece impozitul minim în D100 și nu generează D101 dintr-un calcul în ciornă. Dacă generați D100 pentru alte obligații, adăugați impozitul minim înainte de depunere.</p>
+</div>
 <p>Rândurile finale ale registrului pornesc de la impozitul de 16%, nu de la impozitul minim. Nu folosiți suma de plată sau de recuperat din registru. Notați separat impozitul minim datorat.</p>
 <p>Dacă ați dedus o pierdere, scădeți-o din evidența proprie. Odoo o scade din listă numai la postare, deci anul următor propune din nou aceeași sumă. Corectați suma manual.</p>
 <p>La perioada următoare, treceți în <strong>Impozit datorat pentru trimestrele anterioare (cumulat)</strong> tot impozitul datorat, inclusiv impozitul minim.</p>

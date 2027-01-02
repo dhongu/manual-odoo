@@ -767,7 +767,10 @@
 <span id="diferențele-de-curs-la-sfârșitul-lunii"></span><h3>Diferențele de curs la sfârșitul lunii<a class="headerlink" href="#diferentele-de-curs-la-sfarsitul-lunii" title="Link to this heading">¶</a></h3>
 <p>La sfârșitul fiecărei luni, datoria în valută se reevaluează la cursul BNR din ultima zi bancară. Diferența merge pe 665 sau 765.</p>
 <p>Contractul de leasing nu face această notă. O face o funcție separată: <strong>Contabilitate → Contabilitate → Reevaluare valutară RO</strong>. Meniul apare numai dacă funcția este instalată.</p>
-<p><strong>Atenție:</strong> reevaluarea din Odoo nu scade principalul facturat în lei. Nu postați nota ei pentru 1671 și 1672 fără verificare.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Reevaluarea din Odoo nu scade principalul facturat în lei. Nu postați nota ei pentru 1671 și 1672 fără verificare.</p>
+</div>
 <p>Dacă ratele sunt facturate în lei, verificați datoria lunar:</p>
 <ul class="simple">
 <li><p>Pe contract, citiți <strong>Principal rămas</strong>, în EUR.</p></li>
@@ -818,7 +821,10 @@
 <span id="4-închideți-contractul-înainte-de-termen"></span><h2>4. Închideți contractul înainte de termen<a class="headerlink" href="#inchideti-contractul-inainte-de-termen" title="Link to this heading">¶</a></h2>
 <p>Societatea de leasing emite o factură de închidere cu principalul rămas, eventual dobândă și comision.</p>
 <p>Pașii se aplică dacă firma cumpără bunul. Dacă îl restituie, stabiliți notele prin politica contabilă. Pentru comisionul de închidere, stabiliți la fel contul și TVA.</p>
-<p><strong>Atenție:</strong> cumpărarea în primele 12 luni se tratează la TVA ca livrare de la data predării. Verificați TVA înainte de închidere.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Cumpărarea în primele 12 luni se tratează la TVA ca livrare de la data predării. Verificați TVA înainte de închidere.</p>
+</div>
 <ul class="simple">
 <li><p>Introduceți factura în <strong>Contabilitate → Furnizori → Facturi</strong>, cu principalul pe 167100.</p></li>
 <li><p>În pagina <strong>Elemente jurnal</strong>, schimbați contul furnizorului pe 404100 și confirmați factura.</p></li>
@@ -828,7 +834,10 @@
 <li><p>Apăsați <strong>Închide contractul</strong> ⑤, apoi <strong>Ok</strong>.</p></li>
 </ul>
 <p><img alt="Fereastra de închidere anticipată, cu factura și principalul rămas" src="../_images/leg_02_inchidere.png" /></p>
-<p><strong>Atenție:</strong> ratele rămase se anulează. Contractul devine <strong>Finalizat</strong>, cu <strong>Rest de plată</strong> zero.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Ratele rămase se anulează. Contractul devine <strong>Finalizat</strong>, cu <strong>Rest de plată</strong> zero.</p>
+</div>
 <p>Exemplu: contractul din secțiunea 5, început la 01.01.2025, este închis la 31.12.2026, după 24 de luni. Factura are principal 53.804,14 lei și TVA 11.298,87 lei. Odoo trece 29.091,70 lei de pe 167200 pe 167100.</p>
 <p>Dacă aduceți factura de închidere la ciornă sau o anulați, contractul se redeschide.</p>
 </section>

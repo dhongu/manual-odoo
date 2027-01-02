@@ -822,9 +822,18 @@
 <section id="inregistrati-un-transfer-de-numerar-cu-banca">
 <span id="5-înregistrați-un-transfer-de-numerar-cu-banca"></span><h2>5. Record a cash transfer with the bank<a class="headerlink" href="#inregistrati-un-transfer-de-numerar-cu-banca" title="Link to this heading">¶</a></h2>
 <p>Use the <strong>Operation</strong> button for movements without an invoice: a transfer with the bank, a cash advance to an employee or the return of an advance.</p>
-<p><strong>Warning:</strong> Odoo does not check the cash limits for movements made with <strong>Operation</strong>.</p>
-<p><strong>Warning:</strong> do not use <strong>Operation</strong> for an invoice, because the invoice stays unpaid in Odoo.</p>
-<p><strong>Warning:</strong> the direction of the operation refers to the cash desk, not to the bank. If you select the wrong direction, the cash balance is wrong.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo does not check the cash limits for movements made with <strong>Operation</strong>.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Do not use <strong>Operation</strong> for an invoice, because the invoice stays unpaid in Odoo.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The direction of the operation refers to the cash desk, not to the bank. If you select the wrong direction, the cash balance is wrong.</p>
+</div>
 <ul class="simple">
 <li><p><strong>Cash In</strong>: money enters the cash desk after a withdrawal from the bank, for example for change or for current payments.</p></li>
 <li><p><strong>Cash Out</strong>: money leaves the cash desk and is deposited at the bank.</p></li>
@@ -838,7 +847,10 @@
 <li><p>For a cash advance to an employee or its return, replace the account with 542. Fill in <strong>Partner</strong> with the holder of the advance.</p></li>
 <li><p>Click <strong>Confirm</strong>.</p></li>
 </ul>
-<p><strong>Warning:</strong> <strong>Operation</strong> does not issue the payment or collection order. Prepare it separately and write its number in <strong>Description</strong>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p><strong>Operation</strong> does not issue the payment or collection order. Prepare it separately and write its number in <strong>Description</strong>.</p>
+</div>
 <p><img alt="The Cash Register Operation window, with the Operation, Amount, Description, Partner and Account fields" src="../_images/zi_04_wizard_operatiune.png" /></p>
 <p>Odoo generates the journal entry and adds the movement to the register. The entry contains only the cash side of the transfer, so the bank side is recorded separately, from the bank statement.</p>
 <section id="transferul-intre-doua-case">
@@ -917,7 +929,10 @@
 <li><p>Make sure that there are no negative values in the <strong>Balance</strong> column, then click <strong>PDF</strong> or <strong>XLSX</strong>.</p></li>
 </ul>
 <p>Odoo generates the file for the selected range.</p>
-<p><strong>Warning:</strong> the cash balance cannot be negative. A negative balance shows that an operation is missing or has the wrong date.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The cash balance cannot be negative. A negative balance shows that an operation is missing or has the wrong date.</p>
+</div>
 </section>
 </section>
 <section id="pasul-urmator">
@@ -928,7 +943,10 @@
 <li><p>If there is a difference, agree on the correct account with the accountant and click <strong>Record Difference</strong>.</p></li>
 <li><p>Click <strong>Close Day</strong> and confirm with <strong>Ok</strong>.</p></li>
 </ul>
-<p><strong>Warning:</strong> after closing, Odoo blocks any journal entry on the cash account dated on the closed day or earlier.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>After closing, Odoo blocks any journal entry on the cash account dated on the closed day or earlier.</p>
+</div>
 <p><strong>Process:</strong> CB007</p>
 </section>
 </section>

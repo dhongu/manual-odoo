@@ -785,14 +785,20 @@
 <p>In the example, the 5% global discount applies on top of the line discount. Odoo adds the <strong>Discount</strong> line with -90 lei.</p>
 <p><img alt="The quotation with the -90 lei Discount line highlighted" src="../_images/vz005_03_globala.png" /></p>
 <p>The untaxed amount becomes 1,710 lei, and the total becomes 2,069.10 lei. If the lines have different taxes, Odoo creates one discount line for each tax.</p>
-<p><strong>Warning:</strong> the discount line is not recalculated. If you change the order, delete the discount line and apply the discount again.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The discount line is not recalculated. If you change the order, delete the discount line and apply the discount again.</p>
+</div>
 </section>
 <section id="confirmati-comanda-si-facturati">
 <span id="4-confirmați-comanda-și-facturați"></span><h2>4. Confirm the order and invoice<a class="headerlink" href="#confirmati-comanda-si-facturati" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Check the total and click <strong>Confirm</strong>.</p></li>
 </ul>
-<p><strong>Warning:</strong> with a discount line and invoicing on <strong>Delivered quantities</strong>, do not invoice before delivery. Odoo then creates a credit note only for the discount. If you created it, delete the draft.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>With a discount line and invoicing on <strong>Delivered quantities</strong>, do not invoice before delivery. Odoo then creates a credit note only for the discount. If you created it, delete the draft.</p>
+</div>
 <ul class="simple">
 <li><p>Validate the delivery first.</p></li>
 <li><p>Then click <strong>Create Invoice</strong>, select <strong>Regular invoice</strong> and click <strong>Create Draft</strong>.</p></li>

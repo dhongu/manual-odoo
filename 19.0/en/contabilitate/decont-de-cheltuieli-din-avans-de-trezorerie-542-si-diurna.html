@@ -782,7 +782,10 @@
 </section>
 <section id="acordati-avansul">
 <span id="2-acordați-avansul"></span><h2>2. Give the advance<a class="headerlink" href="#acordati-avansul" title="Link to this heading">¶</a></h2>
-<p><strong>Warning:</strong> <strong>Advance</strong> posts the journal entry of the advance directly.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p><strong>Advance</strong> posts the journal entry of the advance directly.</p>
+</div>
 <ul class="simple">
 <li><p>Click <strong>Advance</strong> (⑩ in the first image). The expense report gets the number <strong>DEC/…</strong> and moves to the <strong>Advance</strong> state ①.</p></li>
 </ul>
@@ -826,13 +829,19 @@
 </tbody>
 </table>
 </div>
-<p><strong>Warning:</strong> set a tax only if the document gives the right to deduct VAT. In Romania, this means an invoice in the name of the company or a fiscal receipt of 100 euro at most, VAT included. On the receipt, the VAT number of the company must be printed by the cash register. In the example, the accommodation and the train have an invoice in the name of the company.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Set a tax only if the document gives the right to deduct VAT. In Romania, this means an invoice in the name of the company or a fiscal receipt of 100 euro at most, VAT included. On the receipt, the VAT number of the company must be printed by the cash register. In the example, the accommodation and the train have an invoice in the name of the company.</p>
+</div>
 <p>For <strong>Supplier Payment</strong>, the <strong>Bills Paid</strong> button opens the bills of the vendor. The unallocated part becomes an advance to the vendor, on account 4092. For goods or fixed assets, reclassify the amount to the correct advance account.</p>
 </section>
 <section id="verificati-diferenta-si-validati">
 <span id="4-verificați-diferența-și-validați"></span><h2>4. Check the difference and validate<a class="headerlink" href="#verificati-diferenta-si-validati" title="Link to this heading">¶</a></h2>
 <p><strong>Difference</strong> = expenses + per diem − advance. A negative value means that the employee returns the rest.</p>
-<p><strong>Warning:</strong> <strong>Validate</strong> posts all the journal entries directly.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p><strong>Validate</strong> posts all the journal entries directly.</p>
+</div>
 <ul class="simple">
 <li><p>Check the <strong>Difference</strong> ①.</p></li>
 <li><p>Click <strong>Validate</strong> ②.</p></li>
@@ -897,7 +906,10 @@
 <li><p>Compare the per diem with the <strong>Deductible Limit/Day</strong> ③.</p></li>
 <li><p>If the yellow banner appears, send the excess ④ to payroll.</p></li>
 </ul>
-<p><strong>Warning:</strong> for all trips abroad, compare the <strong>Applicable Legal Rate</strong> with the annex to HG 518/1995 (the Romanian government decision on trips abroad) in force, and correct it if it is different. The values proposed by Odoo can be higher than the annex:</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>For all trips abroad, compare the <strong>Applicable Legal Rate</strong> with the annex to HG 518/1995 (the Romanian government decision on trips abroad) in force, and correct it if it is different. The values proposed by Odoo can be higher than the annex:</p>
+</div>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
@@ -932,7 +944,10 @@
 </div>
 <p><img alt="The expense report with a per diem above the limit, with the warning and the taxable excess" src="../_images/dct_07_diurna_peste_plafon.png" /></p>
 <p>In the example, 2 days × 80 lei is 160 lei. The limit is 115 lei, so the excess is 45 lei.</p>
-<p><strong>Warning:</strong> without the link to Odoo payroll, the banner says that the excess is paid through the payslip, but the expense report posts and pays the full per diem that you entered. The excess stays salary income: it is taxed and is included in the contributions, but it is not paid a second time. Odoo records the full per diem on 625 = 542. Decide in the accounting policy if a correction is necessary.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Without the link to Odoo payroll, the banner says that the excess is paid through the payslip, but the expense report posts and pays the full per diem that you entered. The excess stays salary income: it is taxed and is included in the contributions, but it is not paid a second time. Odoo records the full per diem on 625 = 542. Decide in the accounting policy if a correction is necessary.</p>
+</div>
 <p>If the link is installed, the expense report pays only the non-taxable part, and the excess goes to the payslip.</p>
 <p>The non-taxable per diem is also limited to 3 base salaries, calculated for the days of the trip. The lower limit applies. Without the link to payroll, Odoo does not check this limit; check it in payroll. For trips abroad, check the limit of 3 salaries manually.</p>
 </section>

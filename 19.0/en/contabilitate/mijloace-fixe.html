@@ -728,7 +728,10 @@
           <section id="mijloace-fixe">
 <h1>Fixed assets<a class="headerlink" href="#mijloace-fixe" title="Link to this heading">¶</a></h1>
 <p>A fixed asset is an asset that the company uses for more than one year and that has at least the value set by law. For assets recorded from fiscal year 2026 onwards, the tax threshold in Romania is 5,000 lei. The vendor bill creates the fixed asset, and Odoo then calculates the depreciation.</p>
-<p><strong>Warning:</strong> Odoo does not check the value threshold. Set the classification of the asset and the depreciation duration in the accounting policy.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Odoo does not check the value threshold. Set the classification of the asset and the depreciation duration in the accounting policy.</p>
+</div>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Before you start<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -747,7 +750,10 @@
 <li><p>In <strong>Journal</strong> ③, select the depreciation journal of the company.</p></li>
 </ul>
 <p><img alt="The depreciation model with the two accounts and the journal" src="../_images/mfa_01_model.png" /></p>
-<p><strong>Warning:</strong> the loaded models can get a wrong journal, for example the tax returns journal. Check the journal on each model that you use.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The loaded models can get a wrong journal, for example the tax returns journal. Check the journal on each model that you use.</p>
+</div>
 </section>
 <section id="verificati-contul-de-imobilizari">
 <span id="2-verificați-contul-de-imobilizări"></span><h2>2. Check the fixed assets account<a class="headerlink" href="#verificati-contul-de-imobilizari" title="Link to this heading">¶</a></h2>
@@ -817,7 +823,10 @@
 <li><p>Check <strong>Asset Model</strong>, <strong>Method</strong>, <strong>Duration</strong>, <strong>Depreciation Account</strong>, <strong>Expense Account</strong> and <strong>Journal</strong>.</p></li>
 <li><p>Click <strong>Generate Inventory Number</strong> or fill in <strong>Inventory Number</strong> manually.</p></li>
 </ul>
-<p><strong>Warning:</strong> check the model for each asset. Account 213300 can propose the model for cars, and 213200 the model for measuring devices. For a van or a computer, change the model.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Check the model for each asset. Account 213300 can propose the model for cars, and 213200 the model for measuring devices. For a van or a computer, change the model.</p>
+</div>
 <p>On the <strong>RO Information</strong> tab ①:</p>
 <ul class="simple">
 <li><p>Fill in <strong>Commissioning Date (PIF)</strong> ②, which is the date when the asset is put in use.</p></li>
@@ -852,7 +861,10 @@
 </section>
 <section id="confirmati-mijlocul-fix">
 <span id="6-confirmați-mijlocul-fix"></span><h2>6. Confirm the fixed asset<a class="headerlink" href="#confirmati-mijlocul-fix" title="Link to this heading">¶</a></h2>
-<p><strong>Warning:</strong> the entries for months that are already past are posted immediately. Check the dates and the accounts before confirmation.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The entries for months that are already past are posted immediately. Check the dates and the accounts before confirmation.</p>
+</div>
 <ul class="simple">
 <li><p>Click <strong>Confirm</strong> ⑤.</p></li>
 </ul>
@@ -886,7 +898,10 @@
 <p>The entries of the following months stay in draft and are posted on their date.</p>
 <section id="amortizarea-cumulata-in-anul-urmator">
 <span id="amortizarea-cumulată-în-anul-următor"></span><h3>The accumulated depreciation in the following year<a class="headerlink" href="#amortizarea-cumulata-in-anul-urmator" title="Link to this heading">¶</a></h3>
-<p><strong>Warning:</strong> on January 1, the <strong>Trial Balance</strong> does not carry forward the balance of the 28x accounts. The amount appears in <strong>Result Brought Forward</strong>, although it is not a result.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>On January 1, the <strong>Trial Balance</strong> does not carry forward the balance of the 28x accounts. The amount appears in <strong>Result Brought Forward</strong>, although it is not a result.</p>
+</div>
 <p>In the example, account 281300 has a credit balance of 1,114.58 lei on 12/31/2026. In the trial balance for January 2027, the account no longer appears.</p>
 <ul class="simple">
 <li><p>Check the accumulated depreciation in the <strong>Fixed Assets Register (RO)</strong>, not in the trial balance of the new year.</p></li>

@@ -780,7 +780,11 @@
 </table>
 </div>
 <p>The fixed asset moves to the <strong>Closed</strong> state, and the future depreciation entries that are not posted disappear. By default, the month of the disposal is not depreciated. If the entry of that month was already posted, Odoo removes it.</p>
-<p>If the asset was revalued, Odoo moves the remaining reserve from 105 to 117500. <strong>Warning:</strong> this entry is posted directly, as soon as you click <strong>Dispose</strong>.</p>
+<p>If the asset was revalued, Odoo moves the remaining reserve from 105 to 117500.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>This entry is posted directly, as soon as you click <strong>Dispose</strong>.</p>
+</div>
 <p>After the disposal, open the <strong>RO Information</strong> tab. In the <strong>Disposal</strong> group, fill in the number of the decision, the reason and the committee.</p>
 <p>For the disposal of a capital asset, the deducted VAT is not adjusted. For missing assets, adjust the deducted VAT. Exception: proven loss, destruction or theft. For a sale without VAT, check the adjustment. The recovered parts are recorded separately.</p>
 </section>
@@ -842,7 +846,10 @@
 </table>
 </div>
 <p>The customer receivable goes automatically to account 461.</p>
-<p><strong>Warning:</strong> if the company uses <strong>Storno Accounting</strong>, the entry is different from the table. Odoo puts 213 on <strong>Debit</strong> and 281 on <strong>Credit</strong>, both with a minus sign. The balances are correct, but the turnovers are not.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If the company uses <strong>Storno Accounting</strong>, the entry is different from the table. Odoo puts 213 on <strong>Debit</strong> and 281 on <strong>Credit</strong>, both with a minus sign. The balances are correct, but the turnovers are not.</p>
+</div>
 <p>If you change only the amounts, Odoo puts the minus sign back after you save. Create the lines again before you click <strong>Post</strong>:</p>
 <ul class="simple">
 <li><p>Delete the three lines of the entry.</p></li>
@@ -851,13 +858,19 @@
 <li><p>Add the third line: 658300, with 22,750 on <strong>Debit</strong>.</p></li>
 <li><p>Save and check the amounts, then click <strong>Post</strong>.</p></li>
 </ul>
-<p><strong>Warning:</strong> keep the order of the lines. In a different order, the register shows a remaining value for the sold asset.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Keep the order of the lines. In a different order, the register shows a remaining value for the sold asset.</p>
+</div>
 <p>For a sale with a gain, the <strong>Loss Account</strong> field does not appear. Odoo then uses the account saved at a previous disposal or sale. If the company does not have this account yet, Odoo stops the operation with a message. Ask the consultant to fill it in.</p>
 </section>
 <section id="reevaluati-un-mijloc-fix">
 <span id="3-reevaluați-un-mijloc-fix"></span><h2>3. Revalue a fixed asset<a class="headerlink" href="#reevaluati-un-mijloc-fix" title="Link to this heading">¶</a></h2>
 <p>The revaluation is done at the end of the fiscal year, for the whole category to which the asset belongs. Ask for the report of the valuer.</p>
-<p><strong>Warning:</strong> first post the depreciation of the month.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>First post the depreciation of the month.</p>
+</div>
 <ul class="simple">
 <li><p>Open the fixed asset and the <strong>RO Information</strong> tab.</p></li>
 <li><p>Click <strong>Revalue Fixed Asset</strong>.</p></li>
@@ -868,7 +881,10 @@
 <li><p>Click <strong>Confirm Revaluation</strong> ⑥.</p></li>
 </ul>
 <p><img alt="The revaluation window with the date, the method, the fair value and the reserve account" src="../_images/mfo_04_reevaluare.png" /></p>
-<p><strong>Warning:</strong> the revaluation entries are posted directly.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The revaluation entries are posted directly.</p>
+</div>
 <p>Example, the <strong>Net</strong> method: a piece of furniture of 7,500 lei, with a depreciation of 416.67 lei, is revalued to 8,000 lei. Odoo posts two entries, at the end of the month:</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
@@ -920,7 +936,10 @@
 <li><p>Fill in <strong>Gross Increase Account</strong> (the account of the asset) and <strong>Asset Counterpart Account</strong> (404 or 231).</p></li>
 </ul>
 <p>Select account 231 if the bill for the work is already recorded on 231. With 404, the debt would appear twice. The cost is depreciated over the remaining duration of the asset.</p>
-<p><strong>Warning:</strong> the entry has the date of the following day. If you select December 31, the entry is dated January 1. For the current year, enter December 30.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The entry has the date of the following day. If you select December 31, the entry is dated January 1. For the current year, enter December 30.</p>
+</div>
 </section>
 </section>
 <section id="puneti-in-functiune-din-231">
@@ -934,7 +953,10 @@
 <li><p>Click <strong>Commission</strong> ⑥.</p></li>
 </ul>
 <p><img alt="The commissioning window with two bills from account 231" src="../_images/mfo_05_punere_functiune.png" /></p>
-<p><strong>Warning:</strong> the journal entry is posted directly. In the example: 213100 debit 35,000 lei, 231000 credit 35,000 lei.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The journal entry is posted directly. In the example: 213100 debit 35,000 lei, 231000 credit 35,000 lei.</p>
+</div>
 <p>The fixed asset appears in draft, with the model from the account. Check the model, the duration and the journal. Generate the inventory number, then confirm the asset.</p>
 </section>
 <section id="lucrati-cu-grila-transferul-si-inventarul">
@@ -978,7 +1000,10 @@
 </ul>
 <p><img alt="The month closing with an unconfirmed asset and a reconciliation difference" src="../_images/mfo_07_inchidere.png" /></p>
 <p>In the example, a compressor of 8,000 lei is still in draft. For this reason, the register differs from the trial balance by 8,000 lei. After you confirm the asset, the difference is zero.</p>
-<p><strong>Warning:</strong> the warnings do not stop the closing, and the depreciation is posted directly. Check the month first. An unfinished month cannot be closed. The accounting manager can then click <strong>Lock Period</strong>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The warnings do not stop the closing, and the depreciation is posted directly. Check the month first. An unfinished month cannot be closed. The accounting manager can then click <strong>Lock Period</strong>.</p>
+</div>
 </section>
 <section id="verificati-registrul-imobilizarilor">
 <span id="7-verificați-registrul-imobilizărilor"></span><h2>7. Check the fixed assets register<a class="headerlink" href="#verificati-registrul-imobilizarilor" title="Link to this heading">¶</a></h2>

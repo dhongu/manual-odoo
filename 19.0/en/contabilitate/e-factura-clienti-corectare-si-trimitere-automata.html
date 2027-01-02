@@ -753,7 +753,10 @@
 <span id="2-deblocați-o-factură-neindexată"></span><h2>2. Unblock an invoice that is not indexed<a class="headerlink" href="#deblocati-o-factura-neindexata" title="Link to this heading">¶</a></h2>
 <p>The <strong>Not indexed</strong> state appears when ANAF did not respond with an index. Odoo looks for the invoice in SPV at the next synchronization.</p>
 <p>After more than 3 days, Odoo marks the invoice as <strong>Refused</strong> and asks you to duplicate it.</p>
-<p><strong>Warning:</strong> do not duplicate the invoice immediately, because two confirmed invoices stay for the same sale.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Do not duplicate the invoice immediately, because two confirmed invoices stay for the same sale.</p>
+</div>
 <ul class="simple">
 <li><p>Look for the invoice in SPV.</p></li>
 <li><p>If the invoice exists in SPV, do not send it again and tell the accountant.</p></li>
@@ -766,8 +769,14 @@
 <li><p>On the invoice, click <strong>Resetează trimiterea SPV</strong> (reset the SPV sending) and confirm.</p></li>
 </ul>
 <p>Odoo looks for the invoice only in the SPV messages of the last day. If it finds the invoice, it does not reset anything. If it does not find it, it moves the invoice to <strong>Refused</strong>, and you send it again.</p>
-<p><strong>Warning:</strong> for an invoice sent more than one day ago, the search from Odoo is not sufficient. If you did not check directly in SPV, you can send the invoice twice.</p>
-<p><strong>Warning:</strong> do not click the button immediately after the sending, because ANAF can still be processing the invoice. The button does not check how much time passed.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>For an invoice sent more than one day ago, the search from Odoo is not sufficient. If you did not check directly in SPV, you can send the invoice twice.</p>
+</div>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Do not click the button immediately after the sending, because ANAF can still be processing the invoice. The button does not check how much time passed.</p>
+</div>
 </section>
 <section id="trimitere-automata">
 <span id="3-trimitere-automată"></span><h2>3. Automatic sending<a class="headerlink" href="#trimitere-automata" title="Link to this heading">¶</a></h2>
@@ -778,7 +787,10 @@
 <li><p>they are for customers in Romania.</p></li>
 </ul>
 <p>For a customer from another country, ask the accountant if the invoice must be sent to SPV. Odoo does not send it automatically.</p>
-<p><strong>Warning:</strong> the automatic sending is active from the installation. Correct an invoice before the next day.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The automatic sending is active from the installation. Correct an invoice before the next day.</p>
+</div>
 <p>The sending deadline is 5 working days from the issue date, but not later than 5 working days from the issue deadline. The issue deadline is the 15th day of the month after the delivery, the service or the receipt of the advance. A refusal does not extend the deadline. Check the invoices without a status every day, because the automatic sending can also send an invoice after the deadline.</p>
 <p>Odoo tries a failed sending again 3 times at most. Odoo does not send the <strong>Refused</strong> invoices again automatically.</p>
 <p>After <strong>Validated</strong>, Odoo sends the invoice by email, if it was not already sent and the customer has email as the sending method. The administrator stops the email with <strong>Trimite in SPV fara email (cron)</strong> (send to SPV without email). A report of the sendings goes to the addresses in <strong>Email raport cron SPV</strong> (email for the SPV report).</p>

@@ -738,7 +738,10 @@
 <li><p>You posted the documents of the period.</p></li>
 <li><p>Accounts 475 and 478 do not have an income type in the <strong>Chart of Accounts</strong>.</p></li>
 </ul>
-<p><strong>Warning:</strong> in the <strong>Chart of Accounts</strong>, check the type of accounts 475 and 478. The standard chart creates them as <strong>Other Income</strong>. The correct type is <strong>Current Liabilities</strong> or <strong>Non-current Liabilities</strong>, depending on the term. Otherwise, their balances are included in the taxable income.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>In the <strong>Chart of Accounts</strong>, check the type of accounts 475 and 478. The standard chart creates them as <strong>Other Income</strong>. The correct type is <strong>Current Liabilities</strong> or <strong>Non-current Liabilities</strong>, depending on the term. Otherwise, their balances are included in the taxable income.</p>
+</div>
 </section>
 <section id="configurati-ajustarile-fiscale">
 <span id="1-configurați-ajustările-fiscale"></span><h2>1. Configure the tax adjustments<a class="headerlink" href="#configurati-ajustarile-fiscale" title="Link to this heading">¶</a></h2>
@@ -750,7 +753,10 @@
 <li><p>Keep <strong>Percentage (%)</strong> unchanged for a full adjustment, even if the screen shows 10000.</p></li>
 <li><p>Save and check in the list that <strong>Percentage (%)</strong> is 100.00.</p></li>
 </ul>
-<p><strong>Warning:</strong> if you enter 100 on the rule screen, Odoo saves 1%, and the tax is lower. For a 50% adjustment, enter 5000.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>If you enter 100 on the rule screen, Odoo saves 1%, and the tax is lower. For a 50% adjustment, enter 5000.</p>
+</div>
 <p><img alt="The list of tax adjustments, with the account, the adjustment type and the percentage" src="../_images/imp_01_ajustari.png" /></p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
@@ -782,7 +788,10 @@
 <li><p>For each year with a loss, add <strong>Loss Fiscal Year</strong> and <strong>Initial Fiscal Loss</strong>.</p></li>
 </ul>
 <p>Odoo applies the limit of 70% of the taxable profit and the recovery term: 5 years for losses from 2024 onwards, 7 years for losses up to 2023.</p>
-<p><strong>Warning:</strong> enter the loss from 2019 before the end of 2026. In 2027, Odoo considers it expired, although it is valid for the calculation for the year 2026.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Enter the loss from 2019 before the end of 2026. In 2027, Odoo considers it expired, although it is valid for the calculation for the year 2026.</p>
+</div>
 <p><img alt="The list of tax losses, with the year, the initial loss and the remaining amount" src="../_images/imp_02_pierderi.png" /></p>
 <p>The loss of the current year is not added automatically. Add it after you submit the declaration.</p>
 </section>
@@ -795,7 +804,10 @@
 <li><p>Click <strong>Compute from Accounting</strong>.</p></li>
 </ul>
 <p><img alt="The draft calculation, with the year, the period, the journal and the Compute from Accounting button" src="../_images/imp_03_calcul_ciorna.png" /></p>
-<p><strong>Warning:</strong> on a new calculation, the <strong>Exit Amount Edited Manually</strong> checkbox is selected. While it stays selected, Odoo does not fill in the non-deductible amount from the exit of assets.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>On a new calculation, the <strong>Exit Amount Edited Manually</strong> checkbox is selected. While it stays selected, Odoo does not fill in the non-deductible amount from the exit of assets.</p>
+</div>
 <p>The calculation reads the turnovers of the year. The closing entries to 121 are excluded, so the monthly closing does not empty the calculation.</p>
 </section>
 <section id="verificati-rezultatul-si-pierderea">
@@ -808,9 +820,15 @@
 </ul>
 <p>The legal reserve does not have its own field. Add the deduction separately and check its row in D101. <strong>Compute from Accounting</strong> deletes the amount that you added manually.</p>
 <p><img alt="The accounting result, the tax adjustments and the button for deducting the loss" src="../_images/imp_04_rezultat_ajustari.png" /></p>
-<p><strong>Warning:</strong> without this button, the deducted loss stays 0 and the tax is higher.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Without this button, the deducted loss stays 0 and the tax is higher.</p>
+</div>
 <p><img alt="The carried-forward loss, the deducted loss and the taxable base" src="../_images/imp_05_pierdere_baza.png" /></p>
-<p><strong>Warning:</strong> for Q2, Q3 and the annual calculation, the button proposes only the remaining loss. It does not include the loss deducted in the previous quarters.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>For Q2, Q3 and the annual calculation, the button proposes only the remaining loss. It does not include the loss deducted in the previous quarters.</p>
+</div>
 <ul class="simple">
 <li><p>In <strong>Loss Actually Deducted</strong>, enter the cumulative total from January 1.</p></li>
 <li><p>After posting, compare the <strong>Remaining</strong> column in the list of losses with your own records.</p></li>
@@ -818,13 +836,19 @@
 <p>Odoo subtracts from the list both the quarterly amount and the cumulative total. For example, for a loss of 10,000 lei, you deduct 2,000 lei in Q1 and 5,000 lei cumulatively in the annual calculation. The list shows 3,000 lei remaining, instead of 5,000 lei.</p>
 <p>The uses cannot be changed on the screen. Keep your own records of the remaining loss and use them for the calculations in the following years. Decide with the consultant how to correct the list.</p>
 <p><img alt="The calculated tax and the amount to pay" src="../_images/imp_06_impozit_de_plata.png" /></p>
-<p><strong>Warning:</strong> for the Q2, Q3 and annual calculation, fill in <strong>Tax Due for Prior Quarters (YTD)</strong> with the tax declared with D100 for the same year. Odoo does not take it automatically. Otherwise, the entry records the tax a second time.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>For the Q2, Q3 and annual calculation, fill in <strong>Tax Due for Prior Quarters (YTD)</strong> with the tax declared with D100 for the same year. Odoo does not take it automatically. Otherwise, the entry records the tax a second time.</p>
+</div>
 <p>Create only one annual calculation. Odoo also allows a second calculation for the same year and records the tax again.</p>
 <p>In the example, the accounting profit is 15,609 lei. The fine of 500 lei is added and the loss of 2,000 lei is subtracted. The base is 14,109 lei, and the tax to pay is 2,257 lei.</p>
 </section>
 <section id="postati-calculul">
 <span id="5-postați-calculul"></span><h2>5. Post the calculation<a class="headerlink" href="#postati-calculul" title="Link to this heading">¶</a></h2>
-<p><strong>Warning:</strong> the button creates the journal entry and locks the calculation.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The button creates the journal entry and locks the calculation.</p>
+</div>
 <ul class="simple">
 <li><p>Click <strong>Post Accounting Note (Dr 691 = Cr 441)</strong>.</p></li>
 </ul>
@@ -857,8 +881,14 @@
 <li><p>Close 697 on 121.</p></li>
 <li><p>Fill in the declaration manually: D100 for quarters I–III, D101 at the end of the year.</p></li>
 </ul>
-<p><strong>Warning:</strong> do not click <strong>Post Accounting Note (Dr 691 = Cr 441)</strong>. Odoo would also record the corporate income tax.</p>
-<p><strong>Warning:</strong> Odoo does not include the minimum tax in D100 and does not generate D101 from a draft calculation. If you generate D100 for other obligations, add the minimum tax before submission.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>Do not click <strong>Post Accounting Note (Dr 691 = Cr 441)</strong>. Odoo would also record the corporate income tax.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo does not include the minimum tax in D100 and does not generate D101 from a draft calculation. If you generate D100 for other obligations, add the minimum tax before submission.</p>
+</div>
 <p>The final rows of the register start from the 16% tax, not from the minimum tax. Do not use the amount to pay or to recover from the register. Write down the minimum tax due separately.</p>
 <p>If you deducted a loss, subtract it in your own records. Odoo subtracts it from the list only at posting, so the next year it proposes the same amount again. Correct the amount manually.</p>
 <p>For the next period, enter in <strong>Tax Due for Prior Quarters (YTD)</strong> all the tax due, including the minimum tax.</p>

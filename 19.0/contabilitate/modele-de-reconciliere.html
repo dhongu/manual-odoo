@@ -760,7 +760,10 @@
 <li><p>În <strong>Eticheta</strong>, selectați <strong>Conține</strong>, <strong>Nu conține</strong> sau <strong>Potrivire Regex</strong> și introduceți textul.</p></li>
 </ul>
 <p>O tranzacție trebuie să îndeplinească toate condițiile completate. <strong>Potrivire Regex</strong> folosește o expresie de căutare, utilă când descrierea are coduri care se schimbă.</p>
-<p><strong>Atenție:</strong> suma se compară cu semn, iar plățile sunt negative. Condiția <strong>Este mai mic sau egal cu</strong> 10 include orice plată. Pentru plăți de cel mult 50 lei, folosiți <strong>Este între</strong> -50 și 0.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Suma se compară cu semn, iar plățile sunt negative. Condiția <strong>Este mai mic sau egal cu</strong> 10 include orice plată. Pentru plăți de cel mult 50 lei, folosiți <strong>Este între</strong> -50 și 0.</p>
+</div>
 </section>
 <section id="adaugati-contrapartida">
 <span id="3-adăugați-contrapartida"></span><h2>3. Adăugați contrapartida<a class="headerlink" href="#adaugati-contrapartida" title="Link to this heading">¶</a></h2>
@@ -783,7 +786,10 @@
 <ul class="simple">
 <li><p>Salvați.</p></li>
 </ul>
-<p><strong>Atenție:</strong> la salvare, Odoo aplică modelul și pe tranzacțiile deja deschise care respectă condițiile.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>La salvare, Odoo aplică modelul și pe tranzacțiile deja deschise care respectă condițiile.</p>
+</div>
 </section>
 <section id="probati-modelul-manual">
 <span id="4-probați-modelul-manual"></span><h2>4. Probați modelul manual<a class="headerlink" href="#probati-modelul-manual" title="Link to this heading">¶</a></h2>
@@ -804,7 +810,10 @@
 <p><img alt="Modelul cu starea Automatizat și butonul Setați manual" src="../_images/mod_05_model_automatizat.png" /></p>
 <p>Odoo salvează imediat și reconciliază tranzacțiile deschise care respectă condițiile. Apoi aplică modelul la tranzacțiile noi, după ce a căutat mai întâi o factură sau o plată potrivită.</p>
 <p><img alt="O tranzacție nouă de comision, reconciliată automat" src="../_images/mod_06_reconciliere_automata.png" /></p>
-<p><strong>Atenție:</strong> un model automatizat fără nicio condiție preia toate tranzacțiile rămase deschise. Încasările și plățile ajung pe un cont greșit, iar facturile rămân neachitate. Verificați condițiile înainte de <strong>Automatizează</strong>.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Un model automatizat fără nicio condiție preia toate tranzacțiile rămase deschise. Încasările și plățile ajung pe un cont greșit, iar facturile rămân neachitate. Verificați condițiile înainte de <strong>Automatizează</strong>.</p>
+</div>
 <p>Ca să opriți aplicarea automată, apăsați <strong>Setați manual</strong>. Tranzacțiile deja reconciliate rămân așa.</p>
 </section>
 <section id="cazuri-speciale">

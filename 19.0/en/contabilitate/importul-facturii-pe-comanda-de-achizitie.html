@@ -742,7 +742,10 @@
 </ul>
 <p>If Odoo identifies all the lines by code or barcode and the total matches, it imports directly. It shows the notification <strong>Invoice imported</strong>. If not, it opens the <strong>Import Invoice</strong> window.</p>
 <p>On an order that already has lines, Odoo looks for the products only among the lines of the order. A product on the bill that is missing from the order appears as <strong>Not found</strong>, even if it exists in Odoo.</p>
-<p><strong>Warning:</strong> the import changes the quantity and the price in the order to those of the bill, also on a confirmed order. The total matches after the change, so the direct import does not ask you. Compare the order with the bill and read the history of the order.</p>
+<div class="admonition warning">
+<p class="admonition-title">Warning</p>
+<p>The import changes the quantity and the price in the order to those of the bill, also on a confirmed order. The total matches after the change, so the direct import does not ask you. Compare the order with the bill and read the history of the order.</p>
+</div>
 </section>
 <section id="verificati-previzualizarea">
 <span id="2-verificați-previzualizarea"></span><h2>2. Check the preview<a class="headerlink" href="#verificati-previzualizarea" title="Link to this heading">¶</a></h2>
@@ -780,7 +783,10 @@
 <li><p>Click <strong>Import</strong>.</p></li>
 </ul>
 <p>The products that were missing from the order are added as new lines, even if the warning in the window says something else. The line with <strong>Ignore</strong> is not added to the order. The window shows the result: the differences in the total, the products created and the lines that were not matched.</p>
-<p><strong>Warning:</strong> the ignored line is also missing from the vendor bill created by the import. Add it on the draft bill, with the correct account and tax.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The ignored line is also missing from the vendor bill created by the import. Add it on the draft bill, with the correct account and tax.</p>
+</div>
 <p>A new product has no category and no internal code. Fill them in and check the invoicing policy.</p>
 </section>
 <section id="factura-furnizor">

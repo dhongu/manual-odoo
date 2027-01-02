@@ -746,12 +746,15 @@
 <ul class="simple">
 <li><p>Open the expense and check the document, the amount, and <strong>Included taxes</strong>.</p></li>
 </ul>
-<p><strong>Warning:</strong> Odoo fills in the default tax of the product. In Romania, deduct VAT from a fiscal receipt only if:</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Odoo fills in the default tax of the product. In Romania, deduct VAT from a fiscal receipt only if:</p>
 <ul class="simple">
 <li><p>the VAT number of the company is printed on the receipt by the cash register, not written by hand;</p></li>
 <li><p>the receipt is at most 100 euros, VAT included;</p></li>
 <li><p>the expense is for the taxable activity of the company.</p></li>
 </ul>
+</div>
 <p>Otherwise, delete the tax before approval. Above 100 euros, ask for an invoice. For expenses with cars that are also used for personal purposes, the deductible VAT is usually 50%.</p>
 <p>If you deduct VAT, the document must be recorded on the vendor shown on the receipt, with the VAT number of the vendor. Odoo puts the employee there, so ask the accountant to correct it before the tax returns.</p>
 <p><img alt="The expense to approve, with the included tax, the employee, the account, and the Approve and Refuse buttons" src="../_images/ch_07_de_aprobat.png" /></p>
@@ -775,10 +778,15 @@
 <p><img alt="The Post expenses window, with the journal, the accounting date, and the post button" src="../_images/ch_09_postare.png" /></p>
 <p>If the month of the expense is closed, ask the accountant.</p>
 <p>Odoo creates a confirmed purchase receipt, with the employee as <strong>Vendor</strong>. For the amount to reimburse, Odoo uses the payable account on the contact of the employee.</p>
-<p><strong>Warning:</strong> the default account is 401, for vendors. In Romania, the debt to the employee is kept on account 4281. Before the first expense, the accountant does this setup, once for each employee:</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The default account is 401, for vendors. In Romania, the debt to the employee is kept on account 4281. Before the first expense, the accountant does this setup, once for each employee:</p>
 <ul class="simple">
 <li><p>creates a 4281 analytic account of type <strong>Payable</strong>, with reconciliation;</p></li>
 <li><p>sets it as the payable account on the contact of the employee.</p></li>
+</ul>
+</div>
+<ul class="simple">
 <li><p>Click <strong>Pay</strong>.</p></li>
 </ul>
 <p><img alt="The confirmed purchase receipt, with the Pay button" src="../_images/ch_10_bon.png" /></p>

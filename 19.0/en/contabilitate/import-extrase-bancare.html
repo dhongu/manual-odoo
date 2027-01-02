@@ -751,7 +751,10 @@
 </ul>
 <p><img alt="The Salary payment model, with the conditions, the anonymization and account 421000" src="../_images/sle_01_model.png" /></p>
 <p>The <code class="docutils literal notranslate"><span class="pre">^</span></code> sign requires the description to start with this text. If the bank writes something else at the beginning, use <strong>Contains</strong>.</p>
-<p><strong>Warning:</strong> choose a condition that is as strict as possible. The anonymization deletes the original description, so a payment matched by mistake can no longer be recognized in Odoo.</p>
+<div class="admonition danger">
+<p class="admonition-title">Danger</p>
+<p>Choose a condition that is as strict as possible. The anonymization deletes the original description, so a payment matched by mistake can no longer be recognized in Odoo.</p>
+</div>
 </section>
 <section id="verificati-ce-tranzactii-se-potrivesc">
 <span id="2-verificați-ce-tranzacții-se-potrivesc"></span><h2>2. Check which transactions match<a class="headerlink" href="#verificati-ce-tranzactii-se-potrivesc" title="Link to this heading">¶</a></h2>

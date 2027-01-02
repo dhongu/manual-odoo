@@ -785,7 +785,11 @@
 </table>
 </div>
 <p>Mijlocul fix trece în starea <strong>Închis</strong>, iar amortizările viitoare nepostate dispar. Implicit, luna casării nu se amortizează. Dacă nota acelei luni era deja postată, Odoo o elimină.</p>
-<p>Dacă bunul a fost reevaluat, Odoo trece rezerva rămasă din 105 pe 117500. <strong>Atenție:</strong> această notă se postează direct, chiar la <strong>Casează</strong>.</p>
+<p>Dacă bunul a fost reevaluat, Odoo trece rezerva rămasă din 105 pe 117500.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Această notă se postează direct, chiar la <strong>Casează</strong>.</p>
+</div>
 <p>După casare, deschideți pagina <strong>Informații RO</strong>. În grupul <strong>Casare</strong>, completați numărul deciziei, motivul și comisia.</p>
 <p>La casarea unui bun de capital nu se ajustează TVA dedusă. Pentru bunuri lipsă, ajustați TVA dedusă. Excepție: pierderea, distrugerea sau furtul dovedite. La vânzarea fără TVA, verificați ajustarea. Piesele recuperate se înregistrează separat.</p>
 </section>
@@ -847,7 +851,10 @@
 </table>
 </div>
 <p>Creanța clientului merge automat pe contul 461.</p>
-<p><strong>Atenție:</strong> dacă firma folosește <strong>Contabilitate Storno</strong>, nota diferă de tabel. Odoo pune 213 la <strong>Debit</strong> și 281 la <strong>Credit</strong>, ambele cu minus. Soldurile sunt corecte, dar rulajele nu.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Dacă firma folosește <strong>Contabilitate Storno</strong>, nota diferă de tabel. Odoo pune 213 la <strong>Debit</strong> și 281 la <strong>Credit</strong>, ambele cu minus. Soldurile sunt corecte, dar rulajele nu.</p>
+</div>
 <p>Dacă modificați numai sumele, Odoo pune semnul minus la loc după salvare. Refaceți liniile înainte de <strong>Postează</strong>:</p>
 <ul class="simple">
 <li><p>Ștergeți cele trei linii ale notei.</p></li>
@@ -856,13 +863,19 @@
 <li><p>Adăugați a treia linie: 658300, cu 22.750 la <strong>Debit</strong>.</p></li>
 <li><p>Salvați și verificați sumele, apoi apăsați <strong>Postează</strong>.</p></li>
 </ul>
-<p><strong>Atenție:</strong> păstrați ordinea liniilor. În altă ordine, registrul arată o valoare rămasă pentru bunul vândut.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Păstrați ordinea liniilor. În altă ordine, registrul arată o valoare rămasă pentru bunul vândut.</p>
+</div>
 <p>La vânzarea cu câștig, câmpul <strong>Cont Pierderi</strong> nu apare. Odoo folosește atunci contul salvat la o casare sau o vânzare anterioară. Dacă firma nu are încă acest cont, Odoo oprește operațiunea cu un mesaj. Cereți consultantului să îl completeze.</p>
 </section>
 <section id="reevaluati-un-mijloc-fix">
 <span id="3-reevaluați-un-mijloc-fix"></span><h2>3. Reevaluați un mijloc fix<a class="headerlink" href="#reevaluati-un-mijloc-fix" title="Link to this heading">¶</a></h2>
 <p>Reevaluarea se face la sfârșitul exercițiului financiar, pentru toată categoria din care face parte bunul. Cereți raportul evaluatorului.</p>
-<p><strong>Atenție:</strong> postați mai întâi amortizarea lunii.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Postați mai întâi amortizarea lunii.</p>
+</div>
 <ul class="simple">
 <li><p>Deschideți mijlocul fix și pagina <strong>Informații RO</strong>.</p></li>
 <li><p>Apăsați <strong>Reevaluează mijlocul fix</strong>.</p></li>
@@ -873,7 +886,10 @@
 <li><p>Apăsați <strong>Confirmă reevaluarea</strong> ⑥.</p></li>
 </ul>
 <p><img alt="Fereastra de reevaluare cu data, metoda, valoarea justă și contul de rezervă" src="../_images/mfo_04_reevaluare.png" /></p>
-<p><strong>Atenție:</strong> notele de reevaluare se postează direct.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Notele de reevaluare se postează direct.</p>
+</div>
 <p>Exemplu, metoda <strong>Netă</strong>: un mobilier de 7.500 lei, amortizat cu 416,67 lei, este reevaluat la 8.000 lei. Odoo postează două note, la sfârșitul lunii:</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
@@ -925,7 +941,10 @@
 <li><p>Completați <strong>Cont creștere brută</strong> (contul bunului) și <strong>Cont corespondent activ</strong> (404 sau 231).</p></li>
 </ul>
 <p>Alegeți contul 231 dacă factura lucrării este deja înregistrată pe 231. Cu 404, datoria ar apărea de două ori. Costul se amortizează pe durata rămasă a bunului.</p>
-<p><strong>Atenție:</strong> nota are data zilei următoare. Dacă alegeți 31 decembrie, nota intră pe 1 ianuarie. Pentru anul curent, completați 30 decembrie.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Nota are data zilei următoare. Dacă alegeți 31 decembrie, nota intră pe 1 ianuarie. Pentru anul curent, completați 30 decembrie.</p>
+</div>
 </section>
 </section>
 <section id="puneti-in-functiune-din-231">
@@ -939,7 +958,10 @@
 <li><p>Apăsați <strong>Pune în funcțiune</strong> ⑥.</p></li>
 </ul>
 <p><img alt="Fereastra de punere în funcțiune cu două facturi din contul 231" src="../_images/mfo_05_punere_functiune.png" /></p>
-<p><strong>Atenție:</strong> nota contabilă se postează direct. În exemplu: 213100 debit 35.000 lei, 231000 credit 35.000 lei.</p>
+<div class="admonition warning">
+<p class="admonition-title">Atenție</p>
+<p>Nota contabilă se postează direct. În exemplu: 213100 debit 35.000 lei, 231000 credit 35.000 lei.</p>
+</div>
 <p>Mijlocul fix apare în ciornă, cu modelul de pe cont. Verificați modelul, durata și jurnalul. Generați numărul de inventar, apoi confirmați-l.</p>
 </section>
 <section id="lucrati-cu-grila-transferul-si-inventarul">
@@ -983,7 +1005,10 @@
 </ul>
 <p><img alt="Închiderea lunii cu un bun neconfirmat și diferență de reconciliere" src="../_images/mfo_07_inchidere.png" /></p>
 <p>În exemplu, un compresor de 8.000 lei este încă în ciornă. De aceea, registrul diferă de balanță cu 8.000 lei. După confirmarea bunului, diferența este zero.</p>
-<p><strong>Atenție:</strong> avertizările nu opresc închiderea, iar amortizarea se postează direct. Verificați luna înainte. O lună neterminată nu se poate închide. Managerul contabil poate apoi apăsa <strong>Blochează perioada</strong>.</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Avertizările nu opresc închiderea, iar amortizarea se postează direct. Verificați luna înainte. O lună neterminată nu se poate închide. Managerul contabil poate apoi apăsa <strong>Blochează perioada</strong>.</p>
+</div>
 </section>
 <section id="verificati-registrul-imobilizarilor">
 <span id="7-verificați-registrul-imobilizărilor"></span><h2>7. Verificați registrul imobilizărilor<a class="headerlink" href="#verificati-registrul-imobilizarilor" title="Link to this heading">¶</a></h2>
