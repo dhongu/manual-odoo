@@ -13,7 +13,7 @@ Acest articol descrie cum împărțiți livrările unei zile între camioane. Lu
 Agentul de vânzări face acest pas, înainte de confirmarea comenzii.
 
 - Deschideți oferta, apoi pagina **Alte informații**.
-- Verificați câmpul **Zonă de distribuție**. Odoo îl completează din adresa de livrare.
+- Verificați câmpul **Zonă de distribuție**. Odoo îl completează din adresa de livrare sau, dacă adresa nu are zonă, de pe client.
 - Dacă doar această comandă pleacă pe altă rută, selectați altă zonă.
 
 ![Oferta, pagina Alte informații, cu câmpul Zonă de distribuție încadrat](images/base_04_zona_pe_comanda.png)
@@ -43,7 +43,7 @@ Cardurile pot avea o avertizare. Odoo o afișează doar pe cea mai importantă:
 |---|---|
 | **Fără adresă** | Completați adresa de livrare pe transfer. Fără ea, livrarea nu intră într-o cursă. |
 | **Client în două curse** | Mutați livrările clientului în aceeași cursă, dacă încap. |
-| **Fără zonă** | Completați zona pe livrare și pe adresa clientului. |
+| **Fără zonă** | Completați zona pe livrare. Pentru livrările viitoare, completați-o și pe client sau pe adresă. |
 
 ## 4. Rezolvați livrările nealocate
 
@@ -117,7 +117,13 @@ Livrările revin în lista celor nealocate și nu mai sunt alocate automat. În 
 
 Cursa trece în starea **Pregătită** și apare pe telefonul șoferului în ziua plecării. Odoo nu mai adaugă singur livrări în ea. Dumneavoastră le puteți muta în continuare.
 
-Pentru a reveni, apăsați **Înapoi în planificare**.
+Odoo trimite șoferului un e-mail cu data, vehiculul și opririle în ordine. Dacă ruta este calculată, e-mailul arată și orele de sosire.
+
+Dacă schimbați apoi șoferul, data sau vehiculul, Odoo trimite un e-mail nou. Șoferul înlocuit află că nu mai are cursa.
+
+**Atenție:** la schimbarea opririlor sau a ordinii lor nu pleacă niciun e-mail. Apăsați **Trimite șoferului** când planul este gata.
+
+Pentru a reveni, apăsați **Înapoi în planificare**. Odoo anunță șoferul că nu mai are cursa. Îl anunță și când închideți o cursă pregătită.
 
 ## Cazuri speciale
 
@@ -131,6 +137,9 @@ Pentru a reveni, apăsați **Înapoi în planificare**.
 | „Aceste livrări sunt validate și puteau ieși din … doar până la …” | Cereți unui administrator de inventar să facă mutarea. |
 | „Doar un planificator de curse poate muta livrările între curse.” | Cereți rolul **Planificator** sau rugați un planificator să facă mutarea. |
 | „… nu are livrări.” | Adăugați cel puțin o livrare, apoi marcați cursa pregătită. |
+| „Cursa nu are șofer, deci nu a fost anunțat nimeni.” | Alegeți vehiculul sau șoferul. |
+| „… nu are o adresă de e-mail validă, deci șoferul nu a fost anunțat…” | Completați e-mailul pe contactul șoferului, apoi apăsați **Trimite șoferului**. Cursa poate pleca și așa. |
+| „… nu a fost anunțat despre această cursă. Folosiți butonul Trimite șoferului.” | Apăsați **Trimite șoferului**. |
 | „Selectați cel puțin două curse de unit.” | Bifați încă o cursă. |
 | O comandă nouă vine după marcarea cursei | Livrarea rămâne la **Nealocate**. Trageți-o în cursă. |
 | Schimbați **Data planificată** pe o livrare | Livrarea iese din cursă. Dacă este în lot, iese tot lotul. |

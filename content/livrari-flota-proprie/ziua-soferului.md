@@ -10,6 +10,8 @@ Acest articol este pentru șofer. Descrie cum porniți cursa de pe telefon, cum 
 
 ## 1. Deschideți cursa
 
+Înainte de cursă primiți un e-mail cu data, vehiculul și opririle. Butonul **Deschide cursele mele** din e-mail vă duce în portal. Cursa se deschide pe telefon abia în ziua plecării.
+
 - În portal, apăsați **Cursele mele**.
 
 ![Pagina principală a portalului, cu Cursele mele încadrat](images/sofer_10_acasa.png)
@@ -119,6 +121,7 @@ Când toate opririle sunt închise, cursa devine **Finalizată**. Duceți la dep
 | Situație sau mesaj | Ce faceți |
 |---|---|
 | „Nu aveți nicio cursă azi.” | Sunați la birou. Cursa nu este pregătită sau are alt șofer. |
+| Primiți un e-mail că nu mai aveți cursa | Nu mai țineți cont de e-mailul anterior. Dacă primiți din nou cursa, vine alt e-mail. |
 | „Cursa nu poate pleca. …” | Anunțați depozitul. O livrare nu este validată sau nimic nu este marcat ca încărcat. |
 | O oprire are eticheta **Neîncărcată** | Marfa ei nu este în camion. Treceți la oprirea următoare. |
 | „Lipsește semnătura.” | Cereți semnătura. Dacă nu este nimeni, bifați **Nu este nimeni care să primească marfa**. |

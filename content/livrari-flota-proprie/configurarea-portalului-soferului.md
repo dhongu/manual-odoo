@@ -51,7 +51,16 @@ Dacă lăsați câmpul gol, activitatea ajunge la responsabilul lotului sau al l
 
 **Sfat:** completați câmpul. La cursele deschise automat nu există un utilizator care a creat cursa, deci activitatea se poate pierde. Alegeți o persoană cu rolul **Birou distribuție**, ca să poată corecta și rezultatul unei opriri.
 
-## 5. Verificați listele de motive
+## 5. Stabiliți e-mailul către șofer
+
+Când planificatorul marchează cursa pregătită, Odoo trimite șoferului un e-mail cu data, vehiculul și opririle.
+
+- Pe contactul șoferului, verificați adresa de e-mail și limba. E-mailul pleacă în limba contactului.
+- Dacă vreți să trimiteți cursele doar manual, scoateți bifa **E-mail către șofer** din aceleași setări și salvați.
+
+Setarea este activă de la început, pentru fiecare companie.
+
+## 6. Verificați listele de motive
 
 Șoferul alege motivul dintr-o listă, fără să scrie text.
 
@@ -64,7 +73,7 @@ Dacă lăsați câmpul gol, activitatea ajunge la responsabilul lotului sau al l
 
 Odoo vine cu motivele uzuale: **Lăsată în locul convenit**, **Locația este închisă** și **Clientul nu răspunde**, respectiv **Deteriorat la transport**, **Dimensiune greșită**, **Client absent** și **Șantier nepregătit**.
 
-## 6. Pregătiți telefonul șoferului
+## 7. Pregătiți telefonul șoferului
 
 - Cereți șoferului să intre în portal din browserul telefonului și să păstreze pagina la favorite.
 - Cereți-i să nu folosească o filă privată. Într-o filă privată, formularul netrimis nu se păstrează.
@@ -78,6 +87,7 @@ Odoo vine cu motivele uzuale: **Lăsată în locul convenit**, **Locația este �
 |---|---|
 | Șoferul vede „Nu aveți nicio cursă azi.” | Verificați data, starea **Pregătită** și câmpul **Șofer** de pe cursă. |
 | Șoferul nu a primit invitația | Deschideți din nou **Permite acces portal** și apăsați **Invită din nou**. |
+| Șoferul nu a primit e-mailul cursei | Verificați adresa de pe contact, apoi apăsați **Trimite șoferului** pe cursă. |
 | Un șofer pleacă din firmă | Deschideți **Permite acces portal** și apăsați **Revocă accesul**. |
 
 Pentru lucrul zilnic al șoferului, vedeți [Ziua șoferului](ziua-soferului.md).

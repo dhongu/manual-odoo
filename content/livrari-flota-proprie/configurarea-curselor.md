@@ -45,6 +45,8 @@ Un lot se numără ca o singură livrare. Codul apare lângă numărul cursei.
 
 ![Adresa unui client, cu Zonă de distribuție și Descărcare noaptea încadrate](images/base_03_zona_pe_adresa.png)
 
+Dacă o adresă nu are zonă, Odoo folosește zona clientului. Completați întâi zona pe client, apoi doar adresele care sunt în altă zonă.
+
 - Dacă destinatarul primește marfa doar într-un interval, completați **Livrare de la** și **Livrare până la**, în grupul **Interval de livrare**.
 
 ![Grupul Interval de livrare, cu Livrare de la 8h și Livrare până la 10h](images/ruta_01_interval_livrare.png)
