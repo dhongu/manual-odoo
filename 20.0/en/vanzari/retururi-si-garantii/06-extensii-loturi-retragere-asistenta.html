@@ -281,6 +281,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz008.html">VZ008 – Courier AWB generation</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz017.html">VZ017 – Dropshipping</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz020.html">VZ020 – Selling made-to-order products (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../procese/vz025.html">VZ025 – Returns and warranty claims with a return request (RMA)</a></li>
 </ul>
 </li>
 </ul>
@@ -903,10 +904,16 @@
 <p><img alt="The email with the return slip for a withdrawal" src="../../_images/rma_ret_04_mail_fisa_retragere.png" /></p>
 <p>A customer without an account opens the return page from the <strong>My returns</strong> link in the message. There they can write messages, for example the shipment number. The buttons on the page require sign-in.</p>
 <p><strong>Warning:</strong> anyone who has the link can see the return and can write on its page.</p>
-<p>Continue with the receipt, the check and the <strong>Credit Note</strong>, as for any return.</p>
+<p>Continue with the receipt, the inspection and <strong>Receive and Credit</strong>, as for any return.</p>
+<p>If the <strong>IBAN Required For A Refund</strong> setting is selected, the request needs <strong>IBAN For The Refund</strong> before <strong>Resolved</strong>, even if the money goes back to the card.</p>
 <p><strong>Warning:</strong> refund the money within 14 days from the date you received the withdrawal statement. Use the same payment method, unless you agreed otherwise with the customer. You can wait until you receive the products or proof that they were sent, if you did not offer to collect them yourself.</p>
 <p>Then, on the withdrawal, click <strong>Mark Refunded</strong>.</p>
-<p><strong>Warning:</strong> create only one credit note per withdrawal. The note created from the request includes only the products. On withdrawal from the whole order, add to the draft also the cost of standard delivery paid by the customer.</p>
+<p><strong>Warning:</strong> do not make another credit note by hand for the same products. When the customer withdraws from the whole order, they also get back the cost of standard delivery:</p>
+<ul class="simple">
+<li><p>If the <strong>Delivery Charge</strong> setting is <strong>When all the invoiced goods came back</strong>, Odoo adds the delivery charge to the credit note. If the customer chose a more expensive delivery than the standard one, correct the amount in draft.</p></li>
+<li><p>If the setting is <strong>Never</strong>, add the cost of standard delivery in draft.</p></li>
+</ul>
+<p><strong>Warning:</strong> if the <strong>Post The Credit Notes Of Returns</strong> setting is selected, the credit note can be posted automatically, without a draft. For withdrawals, choose the option <strong>When all the invoiced goods came back</strong> at <strong>Delivery Charge</strong>. If the delivery charge on the posted credit note is missing or differs from standard delivery, tell the accountant before you refund the money.</p>
 <p>The reason reserved for withdrawal does not appear in the portal form.</p>
 </section>
 <section id="deschideti-un-retur-dintr-un-tichet-de-asistenta">

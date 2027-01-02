@@ -281,6 +281,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz008.html">VZ008 – Courier AWB generation</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz017.html">VZ017 – Dropshipping</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz020.html">VZ020 – Selling made-to-order products (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../procese/vz025.html">VZ025 – Returns and warranty claims with a return request (RMA)</a></li>
 </ul>
 </li>
 </ul>
@@ -863,9 +864,10 @@
         <article role="main" id="furo-main-content">
           <section id="rezolvarea-si-inchiderea-cererii">
 <span id="rezolvarea-și-închiderea-cererii"></span><h1>Resolving and closing the request<a class="headerlink" href="#rezolvarea-si-inchiderea-cererii" title="Link to this heading">¶</a></h1>
-<p>After the check, decide what the customer receives, prepare the documents and close the request.</p>
+<p>Decide what the customer receives, prepare the documents and close the request.</p>
 <section id="alegeti-rezolvarea">
 <span id="1-alegeți-rezolvarea"></span><h2>1. Select the resolution<a class="headerlink" href="#alegeti-rezolvarea" title="Link to this heading">¶</a></h2>
+<p>The <strong>Resolution</strong> field appears after the request is approved, so you can also decide before the parcel arrives.</p>
 <ul class="simple">
 <li><p>In <strong>Resolution</strong>, select one of the options in the table.</p></li>
 </ul>
@@ -880,66 +882,108 @@
 <tr class="row-even"><td><p><strong>Send a replacement</strong></p></td>
 <td><p><strong>Replacement Order</strong> and, if there is a fee, <strong>Fee Invoice</strong></p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Repair and return</strong></p></td>
+<tr class="row-odd"><td><p><strong>Exchange on a new order</strong></p></td>
+<td><p><strong>Exchange Order</strong> and credit note</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Repair and return</strong></p></td>
 <td><p>no money document</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Refund the money</strong></p></td>
-<td><p><strong>Credit Note</strong>; fill in <strong>IBAN For The Refund</strong></p></td>
+<tr class="row-odd"><td><p><strong>Refund the money</strong></p></td>
+<td><p>credit note; fill in <strong>IBAN For The Refund</strong></p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Keep the money as customer credit</strong></p></td>
-<td><p><strong>Credit Note</strong>, without IBAN</p></td>
+<tr class="row-even"><td><p><strong>Keep the money as customer credit</strong></p></td>
+<td><p>credit note, without an IBAN</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Request refused</strong></p></td>
+<tr class="row-odd"><td><p><strong>Request refused</strong></p></td>
 <td><p>no money document</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p><img alt="The inspected request, with Refund the money in Resolution, the IBAN and the Credit Note button" src="../../_images/rma_15_rezolvare.png" /></p>
 <p>Optionally, fill in <strong>Closing Reason</strong>, for reporting.</p>
+<p>The <strong>Replaced With</strong> and <strong>Remark</strong> columns are hidden at first. Activate them from the column selector of the product list.</p>
 </section>
-<section id="pregatiti-nota-de-credit">
-<span id="2-pregătiți-nota-de-credit"></span><h2>2. Prepare the credit note<a class="headerlink" href="#pregatiti-nota-de-credit" title="Link to this heading">¶</a></h2>
+<section id="primiti-marfa-si-faceti-nota-de-credit">
+<span id="2-primiți-marfa-și-faceți-nota-de-credit"></span><h2>2. Receive the goods and make the credit note<a class="headerlink" href="#primiti-marfa-si-faceti-nota-de-credit" title="Link to this heading">¶</a></h2>
+<p>The <strong>Receive and Credit</strong> button completes the receipt and the crediting in one step. The button appears at <strong>Refund the money</strong>, <strong>Keep the money as customer credit</strong> and <strong>Exchange on a new order</strong>. A warehouse operator without invoicing rights can also use it, if they are a user of the <strong>Inventory</strong> app.</p>
 <ul class="simple">
-<li><p>Click <strong>Credit Note</strong>. Odoo creates the note as a draft, linked to the customer invoice.</p></li>
-<li><p>Open it with the <strong>Credit Note</strong> button and check the total.</p></li>
+<li><p>Check that each product has a verdict and the correct received quantity.</p></li>
+<li><p>Click <strong>Receive and Credit</strong>.</p></li>
 </ul>
+<p><img alt="The received request, with Refund the money in Resolution, the IBAN and the Receive and Credit button" src="../../_images/rma_35_primeste_crediteaza.png" /></p>
+<p>Odoo validates the return transfers, then creates one credit note for each invoice of the products. If there is a handling fee, Odoo also creates a separate draft invoice for the fee.</p>
+<p>The person responsible for the request receives one activity for the money to refund, one for the products that were not in the parcel and one for the extra products. Odoo does not make the payment to the customer.</p>
+<p><strong>Warning:</strong> before the payment, check with the accountant whether the original invoice was paid. If it was not, the credit note reduces the debt of the customer, and you refund only the amount collected in excess.</p>
+<ul class="simple">
+<li><p>Open the credit notes with the <strong>Credit Notes</strong> button and check the total.</p></li>
+</ul>
+<p><img alt="The request after crediting, with the Credit Notes and Transfers buttons" src="../../_images/rma_36_dupa_creditare.png" /></p>
 <p><img alt="The draft credit note" src="../../_images/rma_26_nota_credit_ciorna.png" /></p>
-<p>The note total is equal to the <strong>Total</strong> on the request. If there is a handling fee, Odoo also creates a separate invoice for the fee, also as a draft.</p>
-<p>The note minus the fee invoice gives the amount in <strong>Refundable To The Customer</strong>. The fee line also appears on the original order of the customer.</p>
-<p><strong>Warning:</strong> the accountant confirms the note from <strong>Accounting → Customers → Credit Notes</strong>. Only then does it become an accounting document. In Romania, the accountant then sends it through e-Factura, within 5 working days from issue.</p>
-<p>On invoices in foreign currency, the note keeps the exchange rate of the original invoice. If you change the invoice date in the draft, the accountant checks the rate again.</p>
+<p>The total of the credit notes is equal to <strong>Total</strong> on the request. If the <strong>Delivery Charge</strong> setting requires it and all the invoiced goods came back, the credit notes also include the delivery charge, and the amount appears on the request at <strong>Delivery Charge Credited</strong>.</p>
+<p>The credit notes minus the fee invoice give the amount in <strong>Refundable To The Customer</strong>. The fee line also appears on the original order of the customer.</p>
+<p><strong>Warning:</strong> if the credit note is in draft, the accountant confirms it from <strong>Accounting → Customers → Credit Notes</strong>. Only then does it become an accounting document. If the credit note goes to RO e-Factura, the accountant sends it within 5 working days of issue. The term also applies to credit notes posted automatically.</p>
+<p>The credit note keeps the VAT rate of the original invoice. For invoices in foreign currency, it also keeps the exchange rate of the original invoice, even if you change the date of the credit note.</p>
 <ul class="simple">
 <li><p>A product without a confirmed invoice does not get a credit note. Adjust the order.</p></li>
-<li><p>If the product was sold with a fiscal receipt, ask the accountant for the return invoice.</p></li>
-<li><p>If the products were invoiced on several invoices, the accountant links the note to the right invoice.</p></li>
+<li><p>If the product was sold with a fiscal receipt, ask the accountant for the return documents. A negative fiscal receipt is not issued.</p></li>
 <li><p>With <strong>Keep the money as customer credit</strong>, the amount is offset against an unpaid invoice or the next invoice. Select this resolution only with the customer’s agreement. Otherwise, refund the money.</p></li>
 </ul>
+<section id="cand-ramane-nota-in-ciorna">
+<span id="când-rămâne-nota-în-ciornă"></span><h3>When the credit note stays in draft<a class="headerlink" href="#cand-ramane-nota-in-ciorna" title="Link to this heading">¶</a></h3>
+<p>If the company selected <strong>Post The Credit Notes Of Returns</strong>, Odoo posts the credit note by itself in the simple cases. The credit note still stays in draft, with the reason in the history of the request, for example when:</p>
+<ul class="simple">
+<li><p>the request is a warranty claim, or a credited product does not have the good verdict;</p></li>
+<li><p>the request has a handling fee, or the order has a down payment or a discount line;</p></li>
+<li><p>not all the goods entered stock, or more products came than requested;</p></li>
+<li><p>the sale already has a credit note made by hand;</p></li>
+<li><p>the invoice belongs to another financial year, the period is closed or the parcel was received in another month.</p></li>
+</ul>
+<p>The accountant checks these credit notes and confirms them.</p>
+</section>
+<section id="faceti-documentele-pe-rand">
+<span id="faceți-documentele-pe-rând"></span><h3>Make the documents one by one<a class="headerlink" href="#faceti-documentele-pe-rand" title="Link to this heading">¶</a></h3>
+<p>If you want to check each document before the next one, use the separate buttons:</p>
+<ul class="simple">
+<li><p>Click <strong>Put Back In Stock</strong>, then validate the transfer.</p></li>
+<li><p>Click <strong>Credit Note</strong>. Odoo creates the draft credit notes and, if needed, the fee invoice.</p></li>
+</ul>
+</section>
+</section>
+<section id="schimbati-produsul-pe-o-comanda-noua">
+<span id="3-schimbați-produsul-pe-o-comandă-nouă"></span><h2>3. Exchange the product on a new order<a class="headerlink" href="#schimbati-produsul-pe-o-comanda-noua" title="Link to this heading">¶</a></h2>
+<p>At <strong>Exchange on a new order</strong>, the customer receives another product at its own price. The exchange has two documents: the credit note for the returned product and the invoice of the new order.</p>
+<ul class="simple">
+<li><p>Click <strong>Exchange Order</strong>. Odoo creates a quotation for the same customer, at the usual prices.</p></li>
+<li><p>Check the products, quantities and prices on the quotation, then confirm it and invoice it like any order.</p></li>
+<li><p>After the parcel arrives and is checked, click <strong>Receive and Credit</strong>.</p></li>
+</ul>
+<p><img alt="The request after the exchange, with the Credit Notes, Fee Invoice and Exchange buttons" src="../../_images/rma_37_schimb.png" /></p>
+<p>You can create the order right after approval, before the parcel arrives. If the new order already exists, select it in the <strong>Exchange Order</strong> field instead of clicking the button.</p>
+<p>If the original invoice is unpaid, the posted credit note is first reconciled with it. The remaining amount appears on the new invoice, among the outstanding credits, and the accountant allocates it. The customer pays or receives the difference.</p>
+<p>The handling fee is invoiced separately at an exchange too.</p>
 </section>
 <section id="trimiteti-produsul-inlocuitor-sau-inapoi">
-<span id="3-trimiteți-produsul-înlocuitor-sau-înapoi"></span><h2>3. Send the replacement product or send it back<a class="headerlink" href="#trimiteti-produsul-inlocuitor-sau-inapoi" title="Link to this heading">¶</a></h2>
+<span id="4-trimiteți-produsul-înlocuitor-sau-înapoi"></span><h2>4. Send the replacement product or ship back<a class="headerlink" href="#trimiteti-produsul-inlocuitor-sau-inapoi" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>For a replacement, click <strong>Replacement Order</strong>. Odoo creates a quotation with the product at price 0.</p></li>
 </ul>
 <p><img alt="The inspected request, with the Replacement Order button" src="../../_images/rma_27_comanda_inlocuire.png" /></p>
 <ul class="simple">
-<li><p>Use price 0 only for the same product or for one of the same value.</p></li>
-<li><p>If the value differs, create a credit note for the returned product and a new order, at its price.</p></li>
-<li><p>The replacement product leaves with a delivery notice. Write on the notice that it is a warranty replacement, and the request number.</p></li>
+<li><p>Use price 0 only for the same product, given in exchange under warranty.</p></li>
+<li><p>For another product, even of the same value, choose the resolution <strong>Exchange on a new order</strong>.</p></li>
+<li><p>The replacement product leaves with a delivery notice, with the request number and the real cause.</p></li>
+<li><p>For a warranty, write on the notice “warranty replacement, no invoice”.</p></li>
 <li><p>Decide with the accountant the VAT treatment and the other documents.</p></li>
-<li><p>For another product instead, fill in the <strong>Replaced With</strong> column before you click the button.</p></li>
+<li><p>The <strong>Replaced With</strong> column puts another product on the quotation, also at price 0. Use it only with the agreement of the accountant.</p></li>
 <li><p>Check the quantity and the unit on the quotation. Odoo keeps the unit of the returned line, for example the dozen. If the new product has an incompatible unit, Odoo sets its unit, with the same quantity.</p></li>
 <li><p>If there is a fee, click <strong>Fee Invoice</strong> before <strong>Resolved</strong>.</p></li>
 </ul>
-<p>When the check does not find the defect, return the goods to the customer:</p>
-<ul class="simple">
-<li><p>Validate the return transfer first.</p></li>
-<li><p>Click <strong>Ship Back To Customer</strong> and confirm. The outgoing transfer uses the courier of the request.</p></li>
-</ul>
+<p>When the check does not find the defect, the goods remain the property of the customer. Keep them separate, do not put them back in stock and return them with a delivery notice. The accountant follows them off balance sheet.</p>
+<p>If the goods have already entered stock through a validated return transfer, click <strong>Ship Back To Customer</strong> and confirm. The outgoing transfer uses the courier of the request.</p>
 <p><img alt="The inspected request, with the Ship Back To Customer button" src="../../_images/rma_28_trimite_inapoi.png" /></p>
 </section>
 <section id="inchideti-cererea">
-<span id="4-închideți-cererea"></span><h2>4. Close the request<a class="headerlink" href="#inchideti-cererea" title="Link to this heading">¶</a></h2>
+<span id="5-închideți-cererea"></span><h2>5. Close the request<a class="headerlink" href="#inchideti-cererea" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Click <strong>Resolved</strong>. The customer receives the resolution email.</p></li>
 </ul>
@@ -948,7 +992,7 @@
 <p>With a handling fee, the portal and the slip show the fee and what happens to the money.</p>
 </section>
 <section id="urmariti-retururile">
-<span id="5-urmăriți-retururile"></span><h2>5. Follow the returns<a class="headerlink" href="#urmariti-retururile" title="Link to this heading">¶</a></h2>
+<span id="6-urmăriți-retururile"></span><h2>6. Track the returns<a class="headerlink" href="#urmariti-retururile" title="Link to this heading">¶</a></h2>
 <p>Open <strong>Returns → Analysis</strong>:</p>
 <ul class="simple">
 <li><p><strong>Returns By Month And Type</strong>, for the trend of requests;</p></li>
@@ -966,17 +1010,29 @@
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p><strong>To send the money back we need the IBAN</strong></p></td>
-<td><p>fill in the IBAN or call the customer</p></td>
+<tr class="row-even"><td><p><strong>To send the money back we need the customer’s IBAN</strong></p></td>
+<td><p>fill in the IBAN or call the customer; if the money also goes back another way, the administrator can clear <strong>IBAN Required For A Refund</strong></p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Choose what we do</strong></p></td>
 <td><p>fill in <strong>Resolution</strong></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>There is nothing to credit: no product came back in the parcel</strong></p></td>
+<td><p>correct the received quantity or the verdict; if nothing came, do not make a credit note</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Transfer … does not have the quantity received on the request</strong></p></td>
+<td><p>correct the quantity on the transfer; if the mistake is on the request, cancel the transfer and correct <strong>Quantity Received</strong>, then click again</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Transfer … could not be validated</strong></p></td>
+<td><p>open the transfer, fill in what is missing, for example the lot, and validate it</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Only an inventory user can receive the goods of a return</strong></p></td>
+<td><p>ask for user rights in the <strong>Inventory</strong> app</p></td>
 </tr>
 <tr class="row-even"><td><p><strong>… has no posted invoice</strong></p></td>
 <td><p>adjust the order instead of creating a credit note</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>This request withholds a handling fee</strong></p></td>
-<td><p>set the product for the fee, then click <strong>Credit Note</strong> again</p></td>
+<td><p>set the fee product, then click the button again</p></td>
 </tr>
 <tr class="row-even"><td><p><strong>The handling fee is invoiced on the sale order</strong></p></td>
 <td><p>split the request by order or confirm the order</p></td>
@@ -985,6 +1041,7 @@
 </table>
 </div>
 <p>A refused, canceled or resolved request can be opened again with <strong>Reopen</strong>. The <strong>Cancel</strong> button closes a request without a resolution.</p>
+<p><strong>Process:</strong> <a class="reference internal" href="../../procese/vz025.html">VZ025</a></p>
 </section>
 </section>
 
@@ -1044,10 +1101,15 @@
             <ul>
 <li><a class="reference internal" href="#">Resolving and closing the request</a><ul>
 <li><a class="reference internal" href="#alegeti-rezolvarea">1. Select the resolution</a></li>
-<li><a class="reference internal" href="#pregatiti-nota-de-credit">2. Prepare the credit note</a></li>
-<li><a class="reference internal" href="#trimiteti-produsul-inlocuitor-sau-inapoi">3. Send the replacement product or send it back</a></li>
-<li><a class="reference internal" href="#inchideti-cererea">4. Close the request</a></li>
-<li><a class="reference internal" href="#urmariti-retururile">5. Follow the returns</a></li>
+<li><a class="reference internal" href="#primiti-marfa-si-faceti-nota-de-credit">2. Receive the goods and make the credit note</a><ul>
+<li><a class="reference internal" href="#cand-ramane-nota-in-ciorna">When the credit note stays in draft</a></li>
+<li><a class="reference internal" href="#faceti-documentele-pe-rand">Make the documents one by one</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#schimbati-produsul-pe-o-comanda-noua">3. Exchange the product on a new order</a></li>
+<li><a class="reference internal" href="#trimiteti-produsul-inlocuitor-sau-inapoi">4. Send the replacement product or ship back</a></li>
+<li><a class="reference internal" href="#inchideti-cererea">5. Close the request</a></li>
+<li><a class="reference internal" href="#urmariti-retururile">6. Track the returns</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>

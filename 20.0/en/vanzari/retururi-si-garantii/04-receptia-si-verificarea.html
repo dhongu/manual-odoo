@@ -281,6 +281,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz008.html">VZ008 – Courier AWB generation</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz017.html">VZ017 – Dropshipping</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz020.html">VZ020 – Selling made-to-order products (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../procese/vz025.html">VZ025 – Returns and warranty claims with a return request (RMA)</a></li>
 </ul>
 </li>
 </ul>
@@ -873,6 +874,7 @@
 </ul>
 <p><img alt="The check-in window, with the scan field and the list of expected parcels" src="../../_images/rma_13_receptie_scanare.png" /></p>
 <p>Spaces, hyphens and upper or lower case letters in the code do not matter.</p>
+<p><strong>Warning:</strong> do not scan an <strong>Inspected</strong> request again. Scanning returns it to <strong>Received</strong> and rewrites the receipt date. Scan only requests that you have approved.</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
@@ -884,14 +886,14 @@
 <tr class="row-even"><td><p>The same code matches several requests</p></td>
 <td><p>Odoo shows the list; select the request of the parcel in your hand</p></td>
 </tr>
-<tr class="row-odd"><td><p>The parcel is scanned a second time</p></td>
+<tr class="row-odd"><td><p>A parcel with a <strong>Received</strong> request is scanned a second time</p></td>
 <td><p>the request does not change state; a note remains in the history</p></td>
 </tr>
 <tr class="row-even"><td><p>The request is closed</p></td>
-<td><p>Odoo does not find it by the code on the slip and refuses the tracking number; open the request from the register and click <strong>Reopen</strong></p></td>
+<td><p>Odoo finds it and says that the return is already closed; open the request from the register and click <strong>Reopen</strong></p></td>
 </tr>
 <tr class="row-odd"><td><p>Odoo finds no request</p></td>
-<td><p>search for the customer in the return register; the request may be closed</p></td>
+<td><p>search for the customer in the return register</p></td>
 </tr>
 </tbody>
 </table>
@@ -900,15 +902,17 @@
 <section id="dati-verdictul">
 <span id="2-dați-verdictul"></span><h2>2. Give the verdict<a class="headerlink" href="#dati-verdictul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Check <strong>Quantity Received</strong>. Odoo fills it in with the requested quantity, and <strong>Quantity Missing</strong> shows the difference.</p></li>
+<li><p>Check <strong>Quantity Received</strong>. Odoo fills it in with the requested quantity. If fewer pieces came, correct it, and <strong>Quantity Missing</strong> shows the difference.</p></li>
 <li><p>Select on each line the <strong>Verdict</strong>: <strong>Good, back to stock</strong>, <strong>Defect confirmed</strong>, <strong>No defect found</strong>, <strong>Damaged by the customer or in transit</strong> or <strong>Not in the parcel</strong>.</p></li>
-<li><p>Click <strong>Inspected</strong>. If all products are good, click <strong>All Good</strong>.</p></li>
+<li><p>Click <strong>Inspected</strong>. If all products are good, click <strong>All Good</strong>. The button also replaces the verdicts already selected with <strong>Good</strong>.</p></li>
 </ul>
 <p><img alt="The received request, with the All Good button and the Verdict column" src="../../_images/rma_14_verificare_verdicte.png" /></p>
+<p>The amount to refund and the credit note follow the received quantity, not the requested one. A product with the verdict <strong>Not in the parcel</strong> is not credited.</p>
 <p>Without a verdict on every product, Odoo does not go further and shows <strong>Give a verdict on every product</strong>.</p>
 </section>
 <section id="repuneti-marfa-in-stoc">
 <span id="3-repuneți-marfa-în-stoc"></span><h2>3. Put the goods back in stock<a class="headerlink" href="#repuneti-marfa-in-stoc" title="Link to this heading">¶</a></h2>
+<p>If you refund the money, keep it in the customer account or make an exchange on a new order, you can go straight to the <a class="reference internal" href="05-rezolvarea-si-inchiderea.html"><span class="std std-doc">resolution of the request</span></a>. There, the <strong>Receive and Credit</strong> button also makes the return transfer. In the other cases, follow the steps below.</p>
 <p>Select the <strong>Resolution</strong> before <strong>Put Back In Stock</strong> if there are defective products and a location for defective goods.</p>
 <ul class="simple">
 <li><p>Click <strong>Put Back In Stock</strong>. Odoo creates the return transfer, linked to the original delivery.</p></li>
@@ -917,11 +921,11 @@
 </ul>
 <p><img alt="The return transfer ready, with the Validate button and the source document" src="../../_images/rma_16_transfer_retur.png" /></p>
 <p><strong>Warning:</strong> the goods enter stock only after the transfer is validated.</p>
-<p><strong>Warning:</strong> you can click <strong>Put Back In Stock</strong> only once. Fill in all quantities and verdicts first and do not cancel the created transfer.</p>
+<p>The <strong>Put Back In Stock</strong> button stays visible while there is a received quantity that is not on a transfer. This happens after a canceled transfer or a quantity corrected upward. A new click takes only the difference.</p>
 <p>Products with the verdict <strong>Defect confirmed</strong> or <strong>Damaged by the customer or in transit</strong> enter through a separate transfer, into the location for defective goods. This takes place only if the location is set.</p>
 <p><img alt="The separate transfer, to the Defective Goods location" src="../../_images/rma_25_transfer_marfa_defecta.png" /></p>
 <p>With <strong>Repair and return</strong> or <strong>Request refused</strong>, the defective goods remain the property of the customer and do not enter stock. Keep them separate from the company goods and tell the accountant, who follows them until they are returned. After the defective goods have entered stock, the request can no longer move to these two resolutions.</p>
-<p>If the location is not set, Odoo leaves a note on the request. Tell the accountant.</p>
+<p>If the location is not set and there are also good products, Odoo leaves a note on the request. With only defective products, <strong>Nothing to put back in stock</strong> appears. In both cases, tell the accountant.</p>
 </section>
 <section id="cazuri-speciale">
 <h2>Special cases<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
@@ -940,12 +944,13 @@
 <td><p>part of the quantity has no validated delivery; solve the scheduled activity</p></td>
 </tr>
 <tr class="row-even"><td><p>You canceled the return transfer</p></td>
-<td><p>make the return from the original delivery, with the <strong>Return</strong> button; this transfer is not linked to the request</p></td>
+<td><p>click <strong>Put Back In Stock</strong> again; the new transfer is linked to the request</p></td>
 </tr>
 </tbody>
 </table>
 </div>
 <p>Next article: <a class="reference internal" href="05-rezolvarea-si-inchiderea.html"><span class="std std-doc">Resolving and closing the request</span></a>.</p>
+<p><strong>Process:</strong> <a class="reference internal" href="../../procese/vz025.html">VZ025</a></p>
 </section>
 </section>
 

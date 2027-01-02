@@ -281,6 +281,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz008.html">VZ008 – Generare AWB curieri</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz017.html">VZ017 – Livrare directă (dropshipping)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz020.html">VZ020 – Vânzare de produse făcute la comandă (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../procese/vz025.html">VZ025 – Retururi și garanții cu cerere de retur (RMA)</a></li>
 </ul>
 </li>
 </ul>
@@ -871,7 +872,7 @@
 <p>Cu <strong>Retururi și garanții</strong>, clientul cere singur, din contul lui de pe site, returul sau garanția unui produs. Echipa primește cererea în Odoo și o aprobă sau o refuză.</p>
 <p>Apoi echipa recepționează coletul, verifică marfa și decide ce se întâmplă cu ea. Politica de retur se configurează pe fiecare motiv de retur și se aplică automat.</p>
 <p>Returul comercial și garanția <strong>nu</strong> sunt același lucru cu retragerea legală în 14 zile. Retragerea nu are aprobare și se gestionează separat.</p>
-<p>Termenul de retragere curge de la primirea coletului și se aplică la vânzările la distanță către consumatori. Nu tratați o retragere ca retur excepțional cu taxă.</p>
+<p>Termenul de retragere curge de la primirea coletului și se aplică la vânzările către consumatori la distanță și în afara spațiilor comerciale. Legea prevede și excepții. Termenul se prelungește dacă nu ați informat consumatorul. Nu tratați o retragere ca retur excepțional cu taxă.</p>
 <section id="inainte-de-a-incepe">
 <span id="înainte-de-a-începe"></span><h2>Înainte de a începe<a class="headerlink" href="#inainte-de-a-incepe" title="Link to this heading">¶</a></h2>
 <ul class="simple">
@@ -928,7 +929,7 @@
 <li><p>La termenele promise, valoarea 0 înseamnă că nu promiteți niciun termen.</p></li>
 <li><p>Termenele de eligibilitate se numără de la data comenzii.</p></li>
 </ul>
-<p>Pentru consumatori, garanția legală este de 2 ani de la livrare (OUG 140/2021). Odoo numără de la data comenzii. Setați un termen mai lung, de exemplu 25 de luni, ca să acoperiți durata livrării.</p>
+<p>Pentru consumatori, garanția legală pentru produse noi este de regulă de 2 ani de la livrare (OUG 140/2021). Odoo numără de la data comenzii. Setați un termen mai lung, de exemplu 25 de luni, ca să acoperiți durata livrării.</p>
 <p>Dacă debifați accesul pentru toți, acordați dreptul <strong>Utilizator</strong> sau <strong>Responsabil</strong> la <strong>Retururi și garanții</strong> pe fișa fiecărui utilizator.</p>
 <p><strong>Responsabil</strong> permite în plus configurarea motivelor, a etichetelor și a motivelor de închidere. Numai el poate șterge cereri.</p>
 </section>
@@ -966,7 +967,8 @@
 </div>
 <p>Taxa de pe o linie se poate modifica doar în intervalul motivului.</p>
 <p><img alt="Lista Motive de retur, cu cele trei categorii desfășurate" src="../../_images/rma_20_motive_de_retur.png" /></p>
-<p><strong>Atenție:</strong> la garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite. Lăsați taxa 0 pe motivele de garanție.</p>
+<p><strong>Atenție:</strong> la garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite, inclusiv transportul. Lăsați taxa 0 pe motivele de garanție și bifați <strong>Transportul de retur îl plătim noi</strong>.</p>
+<p><strong>Atenție:</strong> motivul <strong>M-am răzgândit</strong> vine cu taxă minimă de 10%. Dacă un consumator cere returul în termenul legal, tratați cererea ca retragere, fără taxă.</p>
 <p>Opțional, completați <strong>Retururi → Configurare → Etichete</strong> și <strong>Motive de închidere</strong>, pentru raportare.</p>
 </section>
 <section id="excludeti-produsele-care-nu-se-pot-returna">
@@ -980,15 +982,61 @@
 </ul>
 <p>Produsele bifate, serviciile și linia de transport a comenzii nu apar în formularul clientului.</p>
 </section>
-<section id="completati-marfa-defecta-si-taxa-de-manipulare">
-<span id="4-completați-marfa-defectă-și-taxa-de-manipulare"></span><h2>4. Completați marfa defectă și taxa de manipulare<a class="headerlink" href="#completati-marfa-defecta-si-taxa-de-manipulare" title="Link to this heading">¶</a></h2>
+<section id="stabiliti-locatiile-taxa-si-notele-de-credit">
+<span id="4-stabiliți-locațiile-taxa-și-notele-de-credit"></span><h2>4. Stabiliți locațiile, taxa și notele de credit<a class="headerlink" href="#stabiliti-locatiile-taxa-si-notele-de-credit" title="Link to this heading">¶</a></h2>
+<p>Aceste setări hotărăsc unde intră marfa returnată și ce documente pregătește Odoo. Stabiliți-le împreună cu contabilul.</p>
 <ul class="simple">
-<li><p>În blocul <strong>Retururi și garanții</strong>, completați <strong>Marfă defectă</strong> cu o locație internă. Alegeți o locație lângă stocul depozitului, nu sub el.</p></li>
-<li><p>Fără această locație, marfa defectă nu intră în stoc. Contabilul trebuie atunci să înregistreze separat marfa care a redevenit a firmei.</p></li>
-<li><p>La <strong>Motiv obligatoriu</strong>, lăsați bifa dacă doriți ca fiecare linie să aibă un motiv.</p></li>
-<li><p>La <strong>Factura taxei de manipulare</strong>, alegeți <strong>Produs pentru taxa de manipulare</strong>. Produsul este un serviciu.</p></li>
+<li><p>În blocul <strong>Retururi și garanții</strong>, completați setările din tabel și salvați.</p></li>
 </ul>
-<p><img alt="Setările Marfă defectă, Motiv obligatoriu și Factura taxei de manipulare" src="../../_images/rma_22_setari_marfa_defecta_taxa.png" /></p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Setare</p></th>
+<th class="head"><p>Ce face</p></th>
+<th class="head"><p>Valoare inițială</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Marfă defectă</strong></p></td>
+<td><p>locația internă în care intră produsele defecte sau deteriorate</p></td>
+<td><p>necompletat</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Produse bune</strong></p></td>
+<td><p>locația în care intră produsele cu verdictul bun; dacă este goală, produsele intră în locația obișnuită de retur</p></td>
+<td><p>necompletat</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Motiv obligatoriu</strong></p></td>
+<td><p>fiecare linie a cererii are nevoie de un motiv</p></td>
+<td><p>bifată</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Factura taxei de manipulare</strong></p></td>
+<td><p>serviciul pe care Odoo facturează taxa reținută</p></td>
+<td><p>necompletat</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Taxa de transport</strong></p></td>
+<td><p>când creditează Odoo și transportul plătit de client la comandă</p></td>
+<td><p><strong>Niciodată</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>IBAN obligatoriu la rambursare</strong></p></td>
+<td><p>cererea cu <strong>Returnăm banii</strong> nu se închide fără IBAN</p></td>
+<td><p>bifată</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Înregistrează notele de credit ale retururilor</strong></p></td>
+<td><p>butonul <strong>Primește și creditează</strong> înregistrează și nota de credit, în cazurile simple</p></td>
+<td><p>nebifată</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><img alt="Setările pentru locații, taxa de manipulare, transport, IBAN și înregistrarea notelor de credit" src="../../_images/rma_22_setari_credit.png" /></p>
+<ul class="simple">
+<li><p>La <strong>Marfă defectă</strong>, alegeți o locație lângă stocul depozitului, nu sub el, ca marfa să nu fie oferită la vânzare.</p></li>
+<li><p>Fără această locație, marfa defectă nu intră în stoc. Contabilul trebuie atunci să înregistreze separat marfa care a redevenit a firmei.</p></li>
+<li><p>Dacă banii se întorc și pe altă cale, de exemplu pe cardul folosit la plată, debifați <strong>IBAN obligatoriu la rambursare</strong>.</p></li>
+</ul>
+<p>La <strong>Taxa de transport</strong>, Odoo creditează transportul numai după ce s-a întors toată marfa facturată pe comandă, printr-o cerere sau prin mai multe. La un retur parțial, transportul nu se creditează. Ultima opțiune din listă creditează transportul și la schimbul pe o comandă nouă.</p>
+<p>La retragerea consumatorului din toată comanda, costul livrării standard se returnează chiar dacă setarea este <strong>Niciodată</strong>.</p>
+<p><strong>Atenție:</strong> bifați <strong>Înregistrează notele de credit ale retururilor</strong> numai cu acordul contabilului. Fără bifă, toate notele rămân în ciornă și contabilul le confirmă.</p>
 <p>Dacă o cerere reține o taxă și produsul nu este setat, Odoo nu face nota de credit. Contul și TVA-ul taxei depind de clauza din termenii comerciali. Stabiliți-le cu contabilul înainte de prima cerere cu taxă.</p>
 <p>E-mailurile de aprobare, refuz și rezolvare se pot adapta din <strong>Setări → Tehnic → Șabloane e-mail</strong>. Trimiteți apoi un mesaj de test.</p>
 </section>
@@ -1001,6 +1049,7 @@
 <li><p><a class="reference internal" href="05-rezolvarea-si-inchiderea.html"><span class="std std-doc">Rezolvarea și închiderea cererii</span></a></p></li>
 <li><p><a class="reference internal" href="06-extensii-loturi-retragere-asistenta.html"><span class="std std-doc">Extensii: loturi, retragerea din contract și asistența</span></a></p></li>
 </ol>
+<p><strong>Proces:</strong> <a class="reference internal" href="../../procese/vz025.html">VZ025</a></p>
 </section>
 </section>
 
@@ -1063,7 +1112,7 @@
 <li><a class="reference internal" href="#stabiliti-accesul-si-termenele">1. Stabiliți accesul și termenele</a></li>
 <li><a class="reference internal" href="#configurati-motivele-de-retur">2. Configurați motivele de retur</a></li>
 <li><a class="reference internal" href="#excludeti-produsele-care-nu-se-pot-returna">3. Excludeți produsele care nu se pot returna</a></li>
-<li><a class="reference internal" href="#completati-marfa-defecta-si-taxa-de-manipulare">4. Completați marfa defectă și taxa de manipulare</a></li>
+<li><a class="reference internal" href="#stabiliti-locatiile-taxa-si-notele-de-credit">4. Stabiliți locațiile, taxa și notele de credit</a></li>
 <li><a class="reference internal" href="#continuati-cu">Continuați cu</a></li>
 </ul>
 </li>

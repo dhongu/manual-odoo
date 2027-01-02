@@ -281,6 +281,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz008.html">VZ008 – Generare AWB curieri</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz017.html">VZ017 – Livrare directă (dropshipping)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz020.html">VZ020 – Vânzare de produse făcute la comandă (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../procese/vz025.html">VZ025 – Retururi și garanții cu cerere de retur (RMA)</a></li>
 </ul>
 </li>
 </ul>
@@ -878,6 +879,7 @@
 </ul>
 <p><img alt="Fereastra de recepție, cu câmpul de scanare și lista coletelor așteptate" src="../../_images/rma_13_receptie_scanare.png" /></p>
 <p>Spațiile, cratimele și literele mari sau mici din cod nu contează.</p>
+<p><strong>Atenție:</strong> nu scanați din nou o cerere <strong>Verificată</strong>. Scanarea o readuce la <strong>Primit</strong> și rescrie data primirii. Scanați numai cereri pe care le-ați aprobat.</p>
 <div class="table-wrapper colwidths-auto docutils container">
 <table class="docutils align-default">
 <thead>
@@ -889,14 +891,14 @@
 <tr class="row-even"><td><p>Același cod se potrivește la mai multe cereri</p></td>
 <td><p>Odoo afișează lista; alegeți cererea coletului din mână</p></td>
 </tr>
-<tr class="row-odd"><td><p>Coletul este scanat a doua oară</p></td>
+<tr class="row-odd"><td><p>Un colet cu cererea <strong>Primit</strong> este scanat a doua oară</p></td>
 <td><p>cererea nu își schimbă starea; rămâne o notă în istoric</p></td>
 </tr>
 <tr class="row-even"><td><p>Cererea este închisă</p></td>
-<td><p>Odoo nu o găsește după codul de pe fișă și refuză AWB-ul; deschideți cererea din registru și apăsați <strong>Redeschide</strong></p></td>
+<td><p>Odoo o găsește și spune că returul este deja închis; deschideți cererea din registru și apăsați <strong>Redeschide</strong></p></td>
 </tr>
 <tr class="row-odd"><td><p>Odoo nu găsește nicio cerere</p></td>
-<td><p>căutați clientul în registrul de retururi; cererea poate fi închisă</p></td>
+<td><p>căutați clientul în registrul de retururi</p></td>
 </tr>
 </tbody>
 </table>
@@ -905,15 +907,17 @@
 <section id="dati-verdictul">
 <span id="2-dați-verdictul"></span><h2>2. Dați verdictul<a class="headerlink" href="#dati-verdictul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Verificați <strong>Cantitate primită</strong>. Odoo o completează cu cantitatea cerută, iar <strong>Cantitate lipsă</strong> arată diferența.</p></li>
+<li><p>Verificați <strong>Cantitate primită</strong>. Odoo o completează cu cantitatea cerută. Dacă au venit mai puține bucăți, corectați-o, iar <strong>Cantitate lipsă</strong> arată diferența.</p></li>
 <li><p>Selectați pe fiecare linie <strong>Verdict</strong>: <strong>Bun, se repune în stoc</strong>, <strong>Defect confirmat</strong>, <strong>Nu are defectul reclamat</strong>, <strong>Deteriorat de client sau la transport</strong> sau <strong>Nu a ajuns în colet</strong>.</p></li>
-<li><p>Apăsați <strong>Verificat</strong>. Dacă toate produsele sunt bune, apăsați <strong>Toate sunt bune</strong>.</p></li>
+<li><p>Apăsați <strong>Verificat</strong>. Dacă toate produsele sunt bune, apăsați <strong>Toate sunt bune</strong>. Butonul înlocuiește și verdictele deja alese cu <strong>Bun</strong>.</p></li>
 </ul>
 <p><img alt="Cererea primită, cu butonul Toate sunt bune și coloana Verdict" src="../../_images/rma_14_verificare_verdicte.png" /></p>
+<p>Suma de returnat și nota de credit urmează cantitatea primită, nu pe cea cerută. Un produs cu verdictul <strong>Nu a ajuns în colet</strong> nu se creditează.</p>
 <p>Fără verdict pe fiecare produs, Odoo nu trece mai departe și afișează <strong>Pune verdictul pe fiecare produs</strong>.</p>
 </section>
 <section id="repuneti-marfa-in-stoc">
 <span id="3-repuneți-marfa-în-stoc"></span><h2>3. Repuneți marfa în stoc<a class="headerlink" href="#repuneti-marfa-in-stoc" title="Link to this heading">¶</a></h2>
+<p>Dacă înapoiați banii, îi păstrați în contul clientului sau faceți un schimb pe o comandă nouă, puteți trece direct la <a class="reference internal" href="05-rezolvarea-si-inchiderea.html"><span class="std std-doc">rezolvarea cererii</span></a>. Acolo, butonul <strong>Primește și creditează</strong> face și transferul de retur. În celelalte cazuri, urmați pașii de mai jos.</p>
 <p>Alegeți <strong>Rezolvare</strong> înainte de <strong>Repune în stoc</strong> dacă există produse defecte și o locație pentru marfa defectă.</p>
 <ul class="simple">
 <li><p>Apăsați <strong>Repune în stoc</strong>. Odoo creează transferul de retur, legat de livrarea inițială.</p></li>
@@ -922,11 +926,11 @@
 </ul>
 <p><img alt="Transferul de retur pregătit, cu butonul Validează și documentul sursă" src="../../_images/rma_16_transfer_retur.png" /></p>
 <p><strong>Atenție:</strong> marfa intră în stoc abia după validarea transferului.</p>
-<p><strong>Atenție:</strong> puteți apăsa <strong>Repune în stoc</strong> o singură dată. Completați întâi toate cantitățile și verdictele și nu anulați transferul creat.</p>
+<p>Butonul <strong>Repune în stoc</strong> rămâne vizibil cât timp există cantitate primită care nu este pe un transfer. Acest lucru se întâmplă după un transfer anulat sau o cantitate corectată în sus. O nouă apăsare preia doar diferența.</p>
 <p>Produsele cu verdictul <strong>Defect confirmat</strong> sau <strong>Deteriorat de client sau la transport</strong> intră printr-un transfer separat, în locația pentru marfa defectă. Acest lucru are loc doar dacă locația este setată.</p>
 <p><img alt="Transferul separat, spre locația Marfă defectă" src="../../_images/rma_25_transfer_marfa_defecta.png" /></p>
 <p>La <strong>Reparăm și returnăm</strong> sau <strong>Cerere refuzată</strong>, marfa defectă rămâne a clientului și nu intră în stoc. Țineți-o separat de marfa firmei și anunțați contabilul, care o urmărește până la restituire. După ce marfa defectă a intrat în stoc, cererea nu mai poate trece pe aceste două rezolvări.</p>
-<p>Dacă locația nu este setată, Odoo lasă o notă pe cerere. Anunțați contabilul.</p>
+<p>Dacă locația nu este setată și există și produse bune, Odoo lasă o notă pe cerere. Cu numai produse defecte, apare <strong>Nimic de repus în stoc</strong>. În ambele cazuri, anunțați contabilul.</p>
 </section>
 <section id="cazuri-speciale">
 <h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
@@ -945,12 +949,13 @@
 <td><p>o parte din cantitate nu are livrare validată; rezolvați activitatea programată</p></td>
 </tr>
 <tr class="row-even"><td><p>Ați anulat transferul de retur</p></td>
-<td><p>faceți returul din livrarea inițială, cu butonul <strong>Retur</strong>; acest transfer nu se leagă de cerere</p></td>
+<td><p>apăsați din nou <strong>Repune în stoc</strong>; transferul nou se leagă de cerere</p></td>
 </tr>
 </tbody>
 </table>
 </div>
 <p>Următorul articol: <a class="reference internal" href="05-rezolvarea-si-inchiderea.html"><span class="std std-doc">Rezolvarea și închiderea cererii</span></a>.</p>
+<p><strong>Proces:</strong> <a class="reference internal" href="../../procese/vz025.html">VZ025</a></p>
 </section>
 </section>
 
