@@ -47,6 +47,8 @@ Cele două butoane au efecte diferite:
 
 Mesajul albastru apare după orice schimbare care face orele inexacte: altă ordine, o livrare adăugată sau scoasă, altă oră de plecare, altă adresă sau alt interval. Odoo nu schimbă singur ordinea.
 
+Dacă șoferul a primit deja cursa pe e-mail, apăsați **Trimite șoferului**, ca să primească ordinea nouă.
+
 ## 4. Rezolvați întârzierile
 
 O oprire la care camionul ajunge prea târziu rămâne pe rută. Coloana **Întârziere (min)** arată minutele, iar mesajul galben numește adresele.

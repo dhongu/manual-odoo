@@ -41,8 +41,8 @@ msgstr "The salesperson does this step before the confirmation of the order."
 msgid "Deschideți oferta, apoi pagina **Alte informații**."
 msgstr "Open the quotation, then the tab **Other Info**."
 
-msgid "Verificați câmpul **Zonă de distribuție**. Odoo îl completează din adresa de livrare."
-msgstr "Examine the field **Distribution Area**. Odoo gets it from the delivery address."
+msgid "Verificați câmpul **Zonă de distribuție**. Odoo îl completează din adresa de livrare sau, dacă adresa nu are zonă, de pe client."
+msgstr "Examine the field **Distribution Area**. Odoo gets it from the delivery address or, if the address has no area, from the customer."
 
 msgid "Dacă doar această comandă pleacă pe altă rută, selectați altă zonă."
 msgstr "If only this order leaves on another route, select another area."
@@ -113,8 +113,8 @@ msgstr "Move the deliveries of the customer to the same distribution, if there i
 msgid "**Fără zonă**"
 msgstr "**No area**"
 
-msgid "Completați zona pe livrare și pe adresa clientului."
-msgstr "Enter the area on the delivery and on the address of the customer."
+msgid "Completați zona pe livrare. Pentru livrările viitoare, completați-o și pe client sau pe adresă."
+msgstr "Enter the area on the delivery. For the next deliveries, also enter it on the customer or on the address."
 
 msgid "4. Rezolvați livrările nealocate"
 msgstr "4\\. Assign the remaining deliveries"
@@ -254,8 +254,17 @@ msgstr "After you also set the order of the stops, click **Set to Ready**."
 msgid "Cursa trece în starea **Pregătită** și apare pe telefonul șoferului în ziua plecării. Odoo nu mai adaugă singur livrări în ea. Dumneavoastră le puteți muta în continuare."
 msgstr "The distribution changes to **Ready** and appears on the phone of the driver on the departure day. Odoo adds no more deliveries to it. You can still move deliveries."
 
-msgid "Pentru a reveni, apăsați **Înapoi în planificare**."
-msgstr "To go back, click **Back to Planning**."
+msgid "Odoo trimite șoferului un e-mail cu data, vehiculul și opririle în ordine. Dacă ruta este calculată, e-mailul arată și orele de sosire."
+msgstr "Odoo sends the driver an email with the date, the vehicle and the stops in order. If the route is calculated, the email also shows the arrival times."
+
+msgid "Dacă schimbați apoi șoferul, data sau vehiculul, Odoo trimite un e-mail nou. Șoferul înlocuit află că nu mai are cursa."
+msgstr "If you then change the driver, the date or the vehicle, Odoo sends a new email. The replaced driver is informed that they no longer have the trip."
+
+msgid "**Atenție:** la schimbarea opririlor sau a ordinii lor nu pleacă niciun e-mail. Apăsați **Trimite șoferului** când planul este gata."
+msgstr "**Warning:** a change of the stops or of their order sends no email. Click **Send to Driver** when the plan is complete."
+
+msgid "Pentru a reveni, apăsați **Înapoi în planificare**. Odoo anunță șoferul că nu mai are cursa. Îl anunță și când închideți o cursă pregătită."
+msgstr "To go back, click **Back to Planning**. Odoo informs the driver that they no longer have the trip. It also informs the driver when you close a distribution that is ready."
 
 msgid "Cazuri speciale"
 msgstr "Special cases"
@@ -310,6 +319,24 @@ msgstr "\"… has no deliveries.\""
 
 msgid "Adăugați cel puțin o livrare, apoi marcați cursa pregătită."
 msgstr "Add a minimum of one delivery, then set the distribution to ready."
+
+msgid "„Cursa nu are șofer, deci nu a fost anunțat nimeni.”"
+msgstr "\"No driver is set, so nobody was told about this trip.\""
+
+msgid "Alegeți vehiculul sau șoferul."
+msgstr "Select the vehicle or the driver."
+
+msgid "„… nu are o adresă de e-mail validă, deci șoferul nu a fost anunțat…”"
+msgstr "\"… has no valid e-mail address, so the driver was not told…\""
+
+msgid "Completați e-mailul pe contactul șoferului, apoi apăsați **Trimite șoferului**. Cursa poate pleca și așa."
+msgstr "Enter the email address on the contact of the driver, then click **Send to Driver**. The trip can also start without it."
+
+msgid "„… nu a fost anunțat despre această cursă. Folosiți butonul Trimite șoferului.”"
+msgstr "\"… was not told about this trip. Use the button Send to Driver.\""
+
+msgid "Apăsați **Trimite șoferului**."
+msgstr "Click **Send to Driver**."
 
 msgid "„Selectați cel puțin două curse de unit.”"
 msgstr "\"Select at least two distributions to merge.\""

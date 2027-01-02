@@ -6,12 +6,12 @@ msgstr ""
 "POT-Creation-Date: 2026-01-01 00:00+0000\n"
 "PO-Revision-Date: 2026-01-01 00:00+0000\n"
 "Last-Translator: Terrabit Solutions\n"
-"Language-Team: Terrabit Solutions\n"
 "Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "Generated-By: Babel 2.19.0\n"
 
 msgid "Portalul șoferului: acces și dovada livrării"
@@ -131,8 +131,23 @@ msgstr "If the field is empty, the person responsible for the batch or for the d
 msgid "**Sfat:** completați câmpul. La cursele deschise automat nu există un utilizator care a creat cursa, deci activitatea se poate pierde. Alegeți o persoană cu rolul **Birou distribuție**, ca să poată corecta și rezultatul unei opriri."
 msgstr "**Tip:** complete the field. No user creates the distributions that Odoo opens, so the activity can be lost. Select a person with the role **Distribution Office**, so that they can also correct the result of a stop."
 
-msgid "5. Verificați listele de motive"
-msgstr "5\\. Check the lists of reasons"
+msgid "5. Stabiliți e-mailul către șofer"
+msgstr "5\\. Set the email to the driver"
+
+msgid "Când planificatorul marchează cursa pregătită, Odoo trimite șoferului un e-mail cu data, vehiculul și opririle."
+msgstr "When the planner sets a distribution to ready, Odoo sends the driver an email with the date, the vehicle and the stops."
+
+msgid "Pe contactul șoferului, verificați adresa de e-mail și limba. E-mailul pleacă în limba contactului."
+msgstr "On the contact of the driver, make sure that the email address and the language are correct. The email uses the language of the contact."
+
+msgid "Dacă vreți să trimiteți cursele doar manual, scoateți bifa **E-mail către șofer** din aceleași setări și salvați."
+msgstr "To send the trips only manually, clear **E-mail to the Driver** in the same settings and save."
+
+msgid "Setarea este activă de la început, pentru fiecare companie."
+msgstr "The setting is active from the start, for each company."
+
+msgid "6. Verificați listele de motive"
+msgstr "6\\. Check the lists of reasons"
 
 msgid "Șoferul alege motivul dintr-o listă, fără să scrie text."
 msgstr "The driver selects the reason from a list and does not write text."
@@ -155,8 +170,8 @@ msgstr "Open **Inventory → Configuration → Warehouse Management → Refusal 
 msgid "Odoo vine cu motivele uzuale: **Lăsată în locul convenit**, **Locația este închisă** și **Clientul nu răspunde**, respectiv **Deteriorat la transport**, **Dimensiune greșită**, **Client absent** și **Șantier nepregătit**."
 msgstr "Odoo has the usual reasons: **Left at the agreed place**, **The location is closed** and **The customer does not answer** for an absent recipient. For a refusal: **Damaged in transport**, **Wrong size**, **Customer absent** and **Site not ready**."
 
-msgid "6. Pregătiți telefonul șoferului"
-msgstr "6\\. Prepare the phone of the driver"
+msgid "7. Pregătiți telefonul șoferului"
+msgstr "7\\. Prepare the phone of the driver"
 
 msgid "Cereți șoferului să intre în portal din browserul telefonului și să păstreze pagina la favorite."
 msgstr "Ask the driver to sign in to the portal in the browser of the phone. The driver saves the page as a bookmark."
@@ -191,6 +206,12 @@ msgstr "The driver did not get the invitation"
 msgid "Deschideți din nou **Permite acces portal** și apăsați **Invită din nou**."
 msgstr "Open **Grant portal access** again and click **Re-Invite**."
 
+msgid "Șoferul nu a primit e-mailul cursei"
+msgstr "The driver did not get the email about the trip"
+
+msgid "Verificați adresa de pe contact, apoi apăsați **Trimite șoferului** pe cursă."
+msgstr "Make sure that the address on the contact is correct, then click **Send to Driver** on the distribution."
+
 msgid "Un șofer pleacă din firmă"
 msgstr "A driver leaves the company"
 
@@ -202,3 +223,4 @@ msgstr "For the daily work of the driver, see [The day of the driver](ziua-sofer
 
 msgid "**Proces:** DS002"
 msgstr "**Process:** DS002"
+
