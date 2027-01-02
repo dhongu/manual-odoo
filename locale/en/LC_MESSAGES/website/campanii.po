@@ -1,0 +1,223 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Campanii de reduceri pe site"
+msgstr "Discount campaigns on the website"
+
+msgid "O campanie grupează reducerile cu o perioadă comună, cum ar fi Black Friday sau reducerile de iarnă. Împărțiți campania în etape, alegeți produsele, iar Odoo scrie singur în lista de prețuri regulile cu data de început și de sfârșit. Prețurile pornesc și se opresc fără să le schimbați de mână."
+msgstr "A campaign groups the discounts that share a period, such as Black Friday or the winter sales. Divide the campaign into stages and select the products, and Odoo writes the rules with the start date and end date into the pricelist itself. The prices start and stop without manual changes."
+
+msgid "Prețul tăiat este cel mai mic preț din cele 30 de zile dinaintea începutului campaniei, pentru toate etapele. Astfel, o reducere care crește de la o etapă la alta păstrează același reper. Calculul este explicat în [Reducerile de preț și prețul de referință](reduceri.md)."
+msgstr "The crossed-out price is the lowest price in the 30 days before the start of the campaign, for all stages. In this way, a discount that grows from one stage to the next keeps the same reference. The calculation is explained in [Price discounts and the reference price on the website](reduceri.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The screens appear only if the features are installed in your database."
+
+msgid "Opțiunea **Liste de prețuri** este activă în setările **Vânzări**."
+msgstr "The **Pricelists** option is active in the **Sales** settings."
+
+msgid "Lista magazinului are urmărirea istoricului pornită de cel puțin 30 de zile."
+msgstr "The history tracking on the store pricelist has been on for at least 30 days."
+
+msgid "Aveți drepturi de editor al site-ului și acces la **Vânzări**."
+msgstr "You have website editor rights and access to **Sales**."
+
+msgid "Produsele au completat **Cost**, dacă vreți controlul marjei."
+msgstr "The products have the **Cost** filled in, if you want to control the margin."
+
+msgid "1. Creați campania și etapele"
+msgstr "1\\. Create the campaign and the stages"
+
+msgid "Deschideți **Pagină web → Comerț electronic → Produse → Campanii** și apăsați **Nou(ă)**. Completați numele, **Temă** ① și **Text panglică** ②. Tema schimbă aspectul site-ului cât rulează campania; temele se editează în **Pagină web → Configurare → Teme campanii**. **Liste de prețuri** se completează cu listele site-ului."
+msgstr "Open **Website → eCommerce → Products → Campaigns** and click **New**. Fill in the name, the **Theme** ① and the **Ribbon Text** ②. The theme changes the look of the website while the campaign runs; you edit the themes in **Website → Configuration → Campaign Themes**. **Pricelists** is filled in with the website pricelists."
+
+msgid "În pagina **Etape** ③ adăugați pentru fiecare etapă **Nume**, **Început**, **Sfârșit** și **Textul barei de sus**. Etapele nu se pot suprapune. În exemplu, „Runda 1” ține din 2 până în 10 ianuarie, iar „Ultimele zile” din 11 până în 17 ianuarie."
+msgstr "On the **Stages** ③ tab, add for each stage the **Name**, **Start**, **End** and **Top Bar Text**. Stages cannot overlap. In the example, “Round 1” runs from January 2 to January 10, and “Last Days” from January 11 to January 17."
+
+msgid "![Campania în ciornă, cu tema, panglica și două etape](images/cmp_01_etape.png)"
+msgstr "![The draft campaign, with the theme, the ribbon and two stages](images/cmp_01_etape.png)"
+
+msgid "Campania în ciornă, cu tema, panglica și două etape"
+msgstr "The draft campaign, with the theme, the ribbon and two stages"
+
+msgid "2. Adăugați produsele și verificați prețurile"
+msgstr "2\\. Add the products and check the prices"
+
+msgid "În pagina **Produse** alegeți pe fiecare linie **Aplică pe**, produsul, **Tip preț** și **Reducere (%)**. Coloana **Etape**, ascunsă implicit, limitează o linie la anumite etape. Lăsată goală, linia se aplică în toate."
+msgstr "On the **Products** tab, select on each line **Apply On**, the product, the **Price Type** and the **Discount (%)**. The **Stages** column, hidden by default, limits a line to certain stages. If you leave it empty, the line applies to all of them."
+
+msgid "Fierbătorul are două linii, 20% în prima rundă și 35% în ultima. Prăjitorul are o linie de 25% pentru toată campania. Înainte de programare, verificați:"
+msgstr "The kettle has two lines, 20% in the first round and 35% in the last one. The toaster has one line of 25% for the whole campaign. Before you schedule, check:"
+
+msgid "**Preț de referință** ①: la fierbător, 135 de lei, deși prețul de vânzare este 150 de lei;"
+msgstr "**Reference Price** ①: for the kettle, 135 lei, although the sales price is 150 lei;"
+
+msgid "**Reducere reală (%)** ②: 11,1 la reducerea de 20% și 27,8 la cea de 35%;"
+msgstr "**Real Discount (%)** ②: 11.1 for the 20% discount and 27.8 for the 35% discount;"
+
+msgid "**Marjă (%)**: sub **Marjă minimă (%)**, linia apare cu roșu."
+msgstr "**Margin (%)**: below the **Minimum Margin (%)**, the line is shown in red."
+
+msgid "Apoi apăsați **Programează** ③. Cu **Regula marjei** pe **Avertizează**, produsele sub marjă sunt scrise în istoricul campaniei. Cu **Blochează**, programarea se oprește."
+msgstr "Then click **Schedule** ③. With the **Margin Policy** set to **Warn**, the products below the margin are written in the campaign history. With **Block**, the scheduling stops."
+
+msgid "![Produsele campaniei, cu prețul de referință și reducerea reală](images/cmp_02_produse.png)"
+msgstr "![The campaign products, with the reference price and the real discount](images/cmp_02_produse.png)"
+
+msgid "Produsele campaniei, cu prețul de referință și reducerea reală"
+msgstr "The campaign products, with the reference price and the real discount"
+
+msgid "3. Urmăriți starea și regulile"
+msgstr "3\\. Follow the state and the rules"
+
+msgid "Campania trece în **Programată** până la prima etapă, apoi în **În desfășurare** ① și, la final, în **Încheiată**. În exemplu, prima etapă a început deja, deci campania pornește direct."
+msgstr "The campaign goes into the **Scheduled** state until the first stage, then into **Running** ① and, at the end, into **Done**. In the example, the first stage has already started, so the campaign starts directly."
+
+msgid "Butonul **Reguli listă de prețuri** ② arată regulile scrise. Butonul **Anulează** ③ oprește campania."
+msgstr "The **Pricelist Rules** ② button shows the rules written. The **Cancel** ③ button stops the campaign."
+
+msgid "![Campania în desfășurare, cu butonul de reguli și butonul Anulează](images/cmp_03_programata.png)"
+msgstr "![The running campaign, with the rules button and the Cancel button](images/cmp_03_programata.png)"
+
+msgid "Campania în desfășurare, cu butonul de reguli și butonul Anulează"
+msgstr "The running campaign, with the rules button and the Cancel button"
+
+msgid "Fiecare linie și etapă dau câte o regulă, cu perioada în **Dată validare**. Nu modificați regulile de mână: se scriu din nou la următoarea programare."
+msgstr "Each line and stage gives one rule, with the period in **Validity**. Do not change the rules manually: they are written again at the next scheduling."
+
+msgid "![Cele patru reguli ale campaniei în lista de prețuri](images/cmp_04_reguli.png)"
+msgstr "![The four campaign rules in the pricelist](images/cmp_04_reguli.png)"
+
+msgid "Cele patru reguli ale campaniei în lista de prețuri"
+msgstr "The four campaign rules in the pricelist"
+
+msgid "4. Verificați site-ul"
+msgstr "4\\. Check the website"
+
+msgid "Ca vizitator, deschideți magazinul. Apar bara de sus cu numărătoarea inversă, panglica, prețul tăiat și insigna cu procentul față de prețul tăiat. Fierbătorul ① costă 145,20 lei în loc de 163,35 lei (-11%). Prăjitorul ② costă 181,50 lei în loc de 242,00 lei (-25%). Sumele includ TVA."
+msgstr "Open the store as a visitor. You see the top bar with the countdown, the ribbon, the crossed-out price and the badge with the percentage compared with the crossed-out price. The kettle ① costs 145.20 lei instead of 163.35 lei (-11%). The toaster ② costs 181.50 lei instead of 242.00 lei (-25%). The amounts include VAT."
+
+msgid "![Magazinul în timpul campaniei](images/cmp_05_magazin.png)"
+msgstr "![The store during the campaign](images/cmp_05_magazin.png)"
+
+msgid "Magazinul în timpul campaniei"
+msgstr "The store during the campaign"
+
+msgid "Pagina produsului arată aceleași prețuri ① și aceeași insignă."
+msgstr "The product page shows the same prices ① and the same badge."
+
+msgid "![Pagina fierbătorului în campanie](images/cmp_06_produs.png)"
+msgstr "![The kettle page in the campaign](images/cmp_06_produs.png)"
+
+msgid "Pagina fierbătorului în campanie"
+msgstr "The kettle page in the campaign"
+
+msgid "În coș, fierbătorul are 145,20 lei, fără preț tăiat, chiar dacă opțiunea **Reduceri** este activă. Comanda păstrează prețul de campanie."
+msgstr "In the cart, the kettle costs 145.20 lei, with no crossed-out price, even if the **Discounts** option is active. The order keeps the campaign price."
+
+msgid "Câmpul **Pagina campaniei**, din prima pagină a formularului, conține adresa de pus în buletine și reclame. Ea arată magazinul filtrat pe produsele etapei. Butonul **Previzualizează pe site** vă arată prima etapă înainte de început; prețurile apar în previzualizare numai după programare."
+msgstr "The **Campaign Page** field, on the first tab of the form, contains the address to put in newsletters and ads. It shows the store filtered by the products of the stage. The **Preview on Website** button shows you the first stage before it starts; the prices appear in the preview only after scheduling."
+
+msgid "5. Opriți campania"
+msgstr "5\\. Stop the campaign"
+
+msgid "La sfârșitul fiecărei etape, regula expiră și prețul revine. Pentru a opri mai devreme, apăsați **Anulează** și confirmați. Regulile se șterg din lista de prețuri."
+msgstr "At the end of each stage, the rule expires and the price returns. To stop earlier, click **Cancel** and confirm. The rules are deleted from the pricelist."
+
+msgid "Fierbătorul ① revine la 181,50 lei, iar prăjitorul ② la 242,00 lei. Bara de sus, panglica și tema dispar."
+msgstr "The kettle ① returns to 181.50 lei, and the toaster ② to 242.00 lei. The top bar, the ribbon and the theme disappear."
+
+msgid "![Magazinul după anularea campaniei](images/cmp_07_dupa.png)"
+msgstr "![The store after the campaign is cancelled](images/cmp_07_dupa.png)"
+
+msgid "Magazinul după anularea campaniei"
+msgstr "The store after the campaign is cancelled"
+
+msgid "**Înapoi la ciornă** scoate tot regulile, ca să puteți modifica și programa din nou. Arhivarea unei campanii programate sau în desfășurare o anulează."
+msgstr "**Back to Draft** also removes the rules, so that you can change the campaign and schedule it again. If you archive a scheduled or running campaign, it is cancelled."
+
+msgid "Prețurile de campanie rămân în istoric și coboară reperul pentru următoarele 30 de zile. Dacă după campanie puneți 10% la fierbător, el costă 163,35 lei fără preț tăiat, pentru că s-a vândut mai ieftin recent."
+msgstr "The campaign prices stay in the history and lower the reference for the next 30 days. If you set 10% on the kettle after the campaign, it costs 163.35 lei with no crossed-out price, because it was sold cheaper recently."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Programarea este refuzată din cauza listelor de prețuri."
+msgstr "The scheduling is refused because of the pricelists."
+
+msgid "Bifați **Liste de prețuri** în setările **Vânzări**."
+msgstr "Select **Pricelists** in the **Sales** settings."
+
+msgid "Produsul nu are preț înregistrat înainte de începutul campaniei."
+msgstr "The product has no price recorded before the start of the campaign."
+
+msgid "Coloana **Preț de referință** arată prețul de vânzare, iar site-ul nu îl folosește. Site-ul taie un preț mai mic din istoric, dacă există, altfel niciunul, dar panglica rămâne. Scoateți produsul din campanie: un anunț de reducere trebuie să indice prețul anterior."
+msgstr "The **Reference Price** column shows the sales price, and the website does not use it. The website crosses out a lower price from the history, if there is one, otherwise none, but the ribbon stays. Remove the product from the campaign: a discount announcement must indicate the previous price."
+
+msgid "**Reducere reală (%)** este zero sau negativă."
+msgstr "**Real Discount (%)** is zero or negative."
+
+msgid "Produsul nu este mai ieftin decât prețul de referință. Scoateți-l din campanie sau măriți reducerea."
+msgstr "The product is not cheaper than the reference price. Remove it from the campaign or increase the discount."
+
+msgid "Istoricul este mai scurt decât 30 de zile."
+msgstr "The history is shorter than 30 days."
+
+msgid "Afișați coloanele **Preț de referință manual** și **Motiv** și completați-le. Motivul este obligatoriu. Introduceți numai un preț pe care îl puteți dovedi."
+msgstr "Show the **Manual Reference Price** and **Reason** columns and fill them in. The reason is mandatory. Enter only a price that you can prove."
+
+msgid "Lista are deja o regulă pe același produs."
+msgstr "The pricelist already has a rule on the same product."
+
+msgid "Regula campaniei are prioritate cât ține etapa."
+msgstr "The campaign rule has priority while the stage lasts."
+
+msgid "Aveți mai multe liste de prețuri."
+msgstr "You have several pricelists."
+
+msgid "Verificați câmpul **Liste de prețuri** al campaniei. Reperul se calculează separat pentru fiecare listă."
+msgstr "Check the **Pricelists** field of the campaign. The reference is calculated separately for each pricelist."
+
+msgid "Între două etape rămâne o pauză."
+msgstr "There is a break between two stages."
+
+msgid "Evitați pauzele. Reperul comun este permis numai când reducerea crește fără întrerupere, în aceeași campanie. După o pauză, prețurile din etapa anterioară intră în calcul, dar Odoo păstrează reperul vechi. Faceți o campanie nouă."
+msgstr "Avoid breaks. The common reference is allowed only when the discount increases without interruption, in the same campaign. After a break, the prices from the previous stage are part of the calculation, but Odoo keeps the old reference. Make a new campaign."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Reducerile de preț și prețul de referință](reduceri.md)"
+msgstr "[Price discounts and the reference price on the website](reduceri.md)"
+
+msgid "[Configurare liste de preț](../vanzari/configurare-liste-de-pret.md)"
+msgstr "[Pricelist configuration](../vanzari/configurare-liste-de-pret.md)"
+
+msgid "[Adăugare și publicare produse](adaugare-si-publicare-produse.md)"
+msgstr "[Add and publish products](adaugare-si-publicare-produse.md)"
+
+msgid "[Comandă online în calitate de client](comanda-online-in-calitate-de-client.md)"
+msgstr "[Order online as a customer](comanda-online-in-calitate-de-client.md)"
+

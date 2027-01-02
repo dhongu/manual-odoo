@@ -1,0 +1,313 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Plata ramburs: livrare și decontare cu curierul"
+msgstr "Cash on Delivery: delivery and courier settlement"
+
+msgid "După confirmarea comenzii, coletul pleacă fără ca banii să fi intrat în firmă. Curierul îi încasează de la client și îi virează după câteva zile, de obicei într-o singură sumă pentru mai multe colete."
+msgstr "After the order is confirmed, the parcel leaves before the company receives the money. The courier collects it from the customer and transfers it after a few days, usually as one amount for several parcels."
+
+msgid "Acest articol arată cum urmăriți banii până în contul bancar: la livrare, la facturare, la primirea situației de la curier și la virament. Configurarea magazinului și confirmarea comenzii sunt în articolul [Plata ramburs în magazinul online](plata-ramburs.md). Exemplul continuă cu aceeași comandă, de 1.119,25 lei."
+msgstr "This article shows how to follow the money up to the bank account: at delivery, at invoicing, when you receive the courier's statement and at the transfer. The store configuration and the order confirmation are in the article [Cash on Delivery in the online store](plata-ramburs.md). The example continues with the same order, of 1,119.25 lei."
+
+msgid "Traseul banilor în contabilitate este:"
+msgstr "The path of the money in accounting is:"
+
+msgid "Moment"
+msgstr "Moment"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Suma din exemplu"
+msgstr "Amount in the example"
+
+msgid "Factura este confirmată"
+msgstr "The invoice is confirmed"
+
+msgid "4111 Clienți"
+msgstr "4111 Customers"
+
+msgid "707 și 4427"
+msgstr "707 and 4427"
+
+msgid "1.119,25 (925,00 și 194,25)"
+msgstr "1,119.25 (925.00 and 194.25)"
+
+msgid "Validați situația curierului"
+msgstr "You validate the courier's statement"
+
+msgid "512501 Sume în curs de decontare - ramburs curier"
+msgstr "512501 Amounts in transit - courier Cash on Delivery"
+
+msgid "1.119,25"
+msgstr "1,119.25"
+
+msgid "Banii intră în bancă"
+msgstr "The money arrives in the bank"
+
+msgid "5121 Bancă"
+msgstr "5121 Bank"
+
+msgid "512501"
+msgstr "512501"
+
+msgid "Cei 925,00 lei sunt 900,00 lei scaunele și 25,00 lei livrarea. Livrarea este un serviciu: pentru a o urmări separat, puneți contul 704 pe produsul de livrare."
+msgstr "The 925.00 lei are 900.00 lei for the chairs and 25.00 lei for the delivery. The delivery is a service: to follow it separately, set account 704 on the delivery product."
+
+msgid "Soldul contului 512501 arată banii raportați de curier și încă nevirați. Coletele încasate de curier, dar neraportate încă, rămân în 4111."
+msgstr "The balance of account 512501 shows the money that the courier reported and has not yet transferred. The parcels that the courier collected but has not yet reported remain in 4111."
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Comanda este confirmată și livrarea este creată."
+msgstr "The order is confirmed and the delivery is created."
+
+msgid "Importul situației de la curier cere dreptul de administrator în contabilitate."
+msgstr "The import of the courier's statement requires the administrator right in accounting."
+
+msgid "Aveți situația curierului (borderoul de decontare) și extrasul bancar."
+msgstr "You have the courier's statement (the settlement list) and the bank statement."
+
+msgid "1. Pregătiți contul și jurnalul rambursului"
+msgstr "1\\. Prepare the Cash on Delivery account and journal"
+
+msgid "Configurarea se face o singură dată."
+msgstr "You configure them only once."
+
+msgid "Deschideți **Facturare → Configurare → Contabilitate → Plan de Conturi** (în unele baze, aplicația se numește **Contabilitate**) și creați contul 512501, cu tipul **Banca și Numerar** și cu reconcilierea permisă (câmpul **Reconciliere plată**)."
+msgstr "Open **Invoicing → Configuration → Accounting → Chart of Accounts** (in some databases, the app is named **Accounting**) and create account 512501, with the type **Bank and Cash** and with reconciliation allowed (the **Payment Reconciliation** field)."
+
+msgid "Odoo creează odată cu contul un jurnal de tip **Bancă**. Deschideți **Facturare → Configurare → Contabilitate → Jurnale** și redenumiți-l **Ramburs curier**."
+msgstr "Together with the account, Odoo creates a journal of type **Bank**. Open **Invoicing → Configuration → Accounting → Journals** and rename it **Courier COD**."
+
+msgid "Încasarea din ramburs intră în primul jurnal de bancă al companiei. Trageți **Ramburs curier** înaintea celorlalte jurnale de bancă."
+msgstr "The Cash on Delivery collection goes into the first bank journal of the company. Drag **Courier COD** above the other bank journals."
+
+msgid "În fila **Plăți de Primit**, pe linia **Plată manuală**, completați contul 512501 la **Conturi de încasări restante** (①)."
+msgstr "On the **Incoming Payments** tab, on the **Manual Payment** line, fill in account 512501 under **Outstanding Receipts accounts** (①)."
+
+msgid "![Jurnalul Ramburs curier, cu contul 512501 la Conturi de încasări restante](images/rbs_08_jurnal.png)"
+msgstr "![The Courier COD journal, with account 512501 under Outstanding Receipts accounts](images/rbs_08_jurnal.png)"
+
+msgid "Jurnalul Ramburs curier, cu contul 512501 la Conturi de încasări restante"
+msgstr "The Courier COD journal, with account 512501 under Outstanding Receipts accounts"
+
+msgid "Fiind primul jurnal de bancă, **Ramburs curier** poate fi propus și în alte documente. Verificați jurnalul ales când înregistrați alte plăți."
+msgstr "As the first bank journal, **Courier COD** can also be proposed in other documents. Check the selected journal when you record other payments."
+
+msgid "2. Livrați comanda"
+msgstr "2\\. Deliver the order"
+
+msgid "Din comandă, apăsați **Livrare** și completați, în fila **Informații suplimentare**, **Referință de urmărire** cu numărul AWB. Dacă generați AWB din Odoo, vedeți [Generare AWB curieri](../vanzari/generare-awb-curieri.md)."
+msgstr "From the order, click **Delivery** and, on the **Additional Info** tab, fill in the AWB number in **Tracking Reference**. If you generate the AWB from Odoo, see [Courier AWB generation](../vanzari/generare-awb-curieri.md)."
+
+msgid "Apăsați **Validează**."
+msgstr "Click **Validate**."
+
+msgid "Odoo poate cere întâi confirmarea unui SMS către client. Apăsați **Confirmă** doar dacă vreți să îl trimiteți."
+msgstr "Odoo can first ask you to confirm an SMS to the customer. Click **Confirm** only if you want to send it."
+
+msgid "În fereastra **Încasează plata**, verificați suma de încasat și apăsați **Confirmă plata** (①)."
+msgstr "In the **Collect Payment** window, check the amount to collect and click **Confirm Payment** (①)."
+
+msgid "![Fereastra Încasează plata, cu suma de 1.119,25 lei de încasat](images/rbs_09_incaseaza.png)"
+msgstr "![The Collect Payment window, with the amount of 1,119.25 lei to collect](images/rbs_09_incaseaza.png)"
+
+msgid "Fereastra Încasează plata, cu suma de 1.119,25 lei de încasat"
+msgstr "The Collect Payment window, with the amount of 1,119.25 lei to collect"
+
+msgid "**Atenție:** această fereastră este doar un memento. Butonul **Confirmă plata** nu înregistrează niciun ban. Comanda rămâne neîncasată până validați situația curierului."
+msgstr "**Warning:** this window is only a reminder. The **Confirm Payment** button records no money. The order remains unpaid until you validate the courier's statement."
+
+msgid "3. Emiteți factura"
+msgstr "3\\. Issue the invoice"
+
+msgid "Din comandă, apăsați **Crează factura**, verificați factura și apăsați **Confirmă**."
+msgstr "From the order, click **Create Invoice**, check the invoice and click **Confirm**."
+
+msgid "În fila **Alte informații**, verificați **Referință plată** (①). La comanda ramburs, Odoo pune numărul AWB, iar pe factura tipărită apare la **Comunicație plată**."
+msgstr "On the **Other Info** tab, check **Payment Reference** (①). For a Cash on Delivery order, Odoo fills in the AWB number, and on the printed invoice it appears at **Payment Communication**."
+
+msgid "Completați AWB-ul pe livrare înainte de a confirma factura. Altfel, referința rămâne numărul comenzii sau al facturii."
+msgstr "Fill in the AWB on the delivery before you confirm the invoice. Otherwise, the reference remains the order number or the invoice number."
+
+msgid "![Factura comenzii, cu numărul AWB la Referință plată](images/rbs_10_factura.png)"
+msgstr "![The order invoice, with the AWB number in Payment Reference](images/rbs_10_factura.png)"
+
+msgid "Factura comenzii, cu numărul AWB la Referință plată"
+msgstr "The order invoice, with the AWB number in Payment Reference"
+
+msgid "Emiteți factură pentru fiecare comandă și trimiteți-o în RO e-Factura, și pentru persoane fizice. În acest flux, Odoo nu emite bon fiscal."
+msgstr "In Romania, issue an invoice for each order and send it to RO e-Factura, also for private individuals. In this flow, Odoo does not issue a fiscal receipt."
+
+msgid "**Atenție:** dacă livrați cu mașina firmei sau clientul plătește la sediu, în numerar sau cu cardul, emiteți bon fiscal. Pentru livrarea prin curier, confirmați cu contabilul că vi se aplică excepția pentru vânzarea prin corespondență."
+msgstr "**Warning:** in Romania, if you deliver with the company car or the customer pays at your premises, in cash or by card, issue a fiscal receipt. For delivery by courier, confirm with the accountant that the exception for mail-order sales applies to you."
+
+msgid "4. Înregistrați situația curierului"
+msgstr "4\\. Record the courier's statement"
+
+msgid "Deschideți **Facturare → Contabilitate → Importă tranzacție COD**."
+msgstr "Open **Invoicing → Accounting → Import COD transaction**."
+
+msgid "Apăsați **Importă** (①), alegeți fișierul curierului și **Transportator**, apoi **Aplică**. Importul din fișier funcționează numai pentru curierii a căror situație Odoo o poate citi, de exemplu GLS."
+msgstr "Click **Import** (①), select the courier's file and the **Carrier**, then click **Apply**. The file import works only for the couriers whose statement Odoo can read, for example GLS."
+
+msgid "Pentru ceilalți curieri, apăsați **Nou(ă)** și introduceți câte un rând pentru fiecare colet: numărul comenzii la **Referință acceptator plată**, AWB-ul la **Referință de urmărire**, **Valoare** și **Dată**."
+msgstr "For the other couriers, click **New** and enter one line for each parcel: the order number in **Acquirer Reference**, the AWB in **Tracking Reference**, the **Amount** and the **Date**."
+
+msgid "Verificați că totalul rândurilor este egal cu totalul din situația curierului."
+msgstr "Check that the total of the lines is equal to the total of the courier's statement."
+
+msgid "Bifați rândurile și apăsați **Validare** (②)."
+msgstr "Select the lines and click **Validate** (②)."
+
+msgid "Urmăriți coloana **Stare** (③)."
+msgstr "Check the **Status** column (③)."
+
+msgid "![Lista Importă tranzacție COD, cu rândul comenzii în starea Efectuat](images/rbs_11_decont.png)"
+msgstr "![The Import COD transaction list, with the order line in the Done state](images/rbs_11_decont.png)"
+
+msgid "Lista Importă tranzacție COD, cu rândul comenzii în starea Efectuat"
+msgstr "The Import COD transaction list, with the order line in the Done state"
+
+msgid "Starea **Efectuat** înseamnă că valoarea rândului este egală cu suma comenzii, factura este achitată și plata este creată. Data plății este data înregistrată la validare, deci validați situația în luna în care ați primit-o."
+msgstr "The **Done** state means that the line amount is equal to the order amount, the invoice is paid and the payment is created. The payment date is the date recorded at validation, so validate the statement in the month in which you received it."
+
+msgid "Starea **Eroare** înseamnă că suma diferă, fie și cu un ban, sau că referința nu a fost găsită. Nu se înregistrează nimic. Lămuriți diferența cu curierul."
+msgstr "The **Error** state means that the amount differs, even by one ban, or that the reference was not found. Nothing is recorded. Clarify the difference with the courier."
+
+msgid "Rândurile din această listă sunt temporare. Validați-le în aceeași sesiune și păstrați fișierul curierului ca document justificativ."
+msgstr "The lines in this list are temporary. Validate them in the same session and keep the courier's file as a supporting document."
+
+msgid "**Atenție:** dacă introduceți doar numărul unei comenzi care nu are o tranzacție de ramburs, Odoo creează una cu valoarea din rând, fără să o compare cu totalul comenzii. Verificați mai întâi că acea comandă este ramburs și că nu a fost deja încasată altfel."
+msgstr "**Warning:** if you enter only the number of an order that has no Cash on Delivery transaction, Odoo creates one with the amount on the line, without comparing it with the order total. First check that the order is Cash on Delivery and that it was not already paid in another way."
+
+msgid "Nu marcați manual plata ramburs ca efectuată. Odoo refuză acest lucru, ca suma să nu fie înregistrată de două ori."
+msgstr "Do not manually set the Cash on Delivery payment as done. Odoo refuses this, so that the amount is not recorded twice."
+
+msgid "5. Verificați nota plății"
+msgstr "5\\. Check the payment entry"
+
+msgid "Din factură, apăsați **Plăți** și deschideți nota contabilă a plății. Trebuie să fie Dr 512501 = Cr 4111, cu suma rambursului și clientul corect (①)."
+msgstr "From the invoice, click **Payments** and open the journal entry of the payment. It must be Dr 512501 = Cr 4111, with the Cash on Delivery amount and the correct customer (①)."
+
+msgid "![Nota contabilă a plății: 512501 Sume în curs de decontare și 411100 Clienți, 1.119,25 lei](images/rbs_12_nota.png)"
+msgstr "![The journal entry of the payment: 512501 Amounts in transit and 411100 Customers, 1,119.25 lei](images/rbs_12_nota.png)"
+
+msgid "Nota contabilă a plății: 512501 Sume în curs de decontare și 411100 Clienți, 1.119,25 lei"
+msgstr "The journal entry of the payment: 512501 Amounts in transit and 411100 Customers, 1,119.25 lei"
+
+msgid "6. Reconciliați viramentul curierului"
+msgstr "6\\. Reconcile the courier's transfer"
+
+msgid "Când banii intră în bancă, deschideți reconcilierea jurnalului bancar, ca în [Importul extraselor bancare](../contabilitate/importul-extraselor-bancare.md). Potriviți linia viramentului cu liniile deschise din contul 512501. Nota liniei de extras devine Dr 5121 = Cr 512501."
+msgstr "When the money arrives in the bank, open the reconciliation of the bank journal, as in [Importing bank statements](../contabilitate/importul-extraselor-bancare.md). Match the transfer line with the open lines of account 512501. The entry of the statement line becomes Dr 5121 = Cr 512501."
+
+msgid "Dacă curierul virează o sumă mai mică, pentru că și-a reținut comisionul, potriviți plățile la valoarea brută. Diferența se închide pe factura curierului: nota este 5121 (suma virată) + 401 (comisionul reținut) = 512501 (suma brută). Comisionul este cheltuiala firmei (de regulă contul 628), cu TVA deductibilă dacă factura are TVA."
+msgstr "If the courier transfers a smaller amount because it kept its commission, match the payments at the gross value. The difference is closed on the courier's bill: the entry is 5121 (transferred amount) + 401 (commission kept) = 512501 (gross amount). In Romania, the commission is an expense of the company (usually account 628), with deductible VAT if the bill has VAT."
+
+msgid "Dacă firma folosește jurnalul de decontare al curierului, în care viramentul se potrivește direct cu facturile, nu aplicați și pașii 4–6 pentru aceleași colete. Altfel, aceeași încasare se înregistrează de două ori."
+msgstr "If the company uses the courier settlement journal, in which the transfer is matched directly with the invoices, do not also apply steps 4–6 to the same parcels. Otherwise, the same collection is recorded twice."
+
+msgid "7. Colet refuzat"
+msgstr "7\\. Refused parcel"
+
+msgid "Dacă clientul nu primește coletul, curierul îl returnează și nu încasează nimic."
+msgstr "If the customer does not accept the parcel, the courier returns it and collects nothing."
+
+msgid "Din livrare, apăsați **Retur**, apoi **Retur toate** și validați recepția, după ce coletul ajunge în depozit."
+msgstr "From the delivery, click **Return**, then **Return All**, and validate the receipt after the parcel arrives in the warehouse."
+
+msgid "Din factură, apăsați **Notă credit**, completați motivul, apăsați **Stornare** și confirmați nota de credit. Factura apare stornată, iar în 4111 nu mai rămâne nimic de încasat. Trimiteți și nota de credit în RO e-Factura."
+msgstr "From the invoice, click **Credit Note**, fill in the reason, click **Reverse** and confirm the credit note. The invoice appears as reversed, and nothing remains to be collected in 4111. In Romania, also send the credit note to RO e-Factura."
+
+msgid "Anulați comanda."
+msgstr "Cancel the order."
+
+msgid "Nu validați niciun rând de ramburs pentru această comandă. Tranzacția rămâne în așteptare și după anulare."
+msgstr "Do not validate any Cash on Delivery line for this order. The transaction remains pending even after the cancellation."
+
+msgid "În exemplu, nota de credit stornează 925,00 lei din 707, 194,25 lei din 4427 și 1.119,25 lei din 4111. Transportul facturat de curier pentru un colet refuzat rămâne cheltuiala firmei."
+msgstr "In the example, the credit note reverses 925.00 lei from 707, 194.25 lei from 4427 and 1,119.25 lei from 4111. The transport that the courier invoices for a refused parcel remains an expense of the company."
+
+msgid "Dacă clientul anulează înainte de expediere, din link sau la telefon, este suficient să anulați oferta sau comanda: nu există factură."
+msgstr "If the customer cancels before the shipment, from the link or by phone, you only need to cancel the quotation or the order: there is no invoice."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "La validarea situației apare un mesaj despre contul de încasări restante (**outstanding receipts account**)."
+msgstr "When you validate the statement, a message about the **outstanding receipts account** appears."
+
+msgid "Completați contul 512501 pe linia **Plată manuală** a jurnalului."
+msgstr "Fill in account 512501 on the **Manual Payment** line of the journal."
+
+msgid "Plata nu se poate potrivi cu extrasul."
+msgstr "The payment cannot be matched with the bank statement."
+
+msgid "Permiteți reconcilierea pe contul 512501."
+msgstr "Allow reconciliation on account 512501."
+
+msgid "Curierul scrie doar AWB-ul, iar rândul rămâne în **Eroare**."
+msgstr "The courier writes only the AWB, and the line remains in **Error**."
+
+msgid "Completați numărul comenzii la **Referință acceptator plată**."
+msgstr "Fill in the order number in **Acquirer Reference**."
+
+msgid "Rândul este **Eroare** pentru o comandă plătită cu cardul."
+msgstr "The line is **Error** for an order paid by card."
+
+msgid "Lăsați-l. Situația de ramburs nu decontează alte plăți."
+msgstr "Leave it. The Cash on Delivery statement does not settle other payments."
+
+msgid "Suma din factură diferă de cea cerută de curier."
+msgstr "The invoice amount differs from the amount requested by the courier."
+
+msgid "Lămuriți diferența înainte de validare. Rândul cu altă sumă nu se înregistrează."
+msgstr "Clarify the difference before validation. A line with a different amount is not recorded."
+
+msgid "La firmele cu TVA la încasare, Odoo trece TVA la exigibilă la data plății, adică data la care validați situația. La virament, data fiscală este cea din extrasul de cont. Dacă cele două date cad în luni diferite, corectați data plății înainte de decontul de TVA."
+msgstr "In Romania, for companies that apply cash-basis VAT, Odoo makes the VAT chargeable on the payment date, that is the date on which you validate the statement. At the transfer, the tax date is the date on the bank statement. If the two dates are in different months, correct the payment date before the VAT return."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Plata ramburs în magazinul online](plata-ramburs.md)"
+msgstr "[Cash on Delivery in the online store](plata-ramburs.md)"
+
+msgid "[Generare AWB curieri](../vanzari/generare-awb-curieri.md)"
+msgstr "[Courier AWB generation](../vanzari/generare-awb-curieri.md)"
+
+msgid "[Încasarea comenzilor de vânzare](../vanzari/incasarea-comenzilor.md)"
+msgstr "[Collecting payment for sales orders](../vanzari/incasarea-comenzilor.md)"
+
+msgid "[Importul extraselor bancare](../contabilitate/importul-extraselor-bancare.md)"
+msgstr "[Importing bank statements](../contabilitate/importul-extraselor-bancare.md)"
+

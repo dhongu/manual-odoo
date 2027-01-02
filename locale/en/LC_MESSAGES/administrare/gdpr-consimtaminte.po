@@ -1,0 +1,244 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "GDPR: consimțăminte pe site, în birou și la casă"
+msgstr "GDPR: consents on the website, in the office and at the point of sale"
+
+msgid "Pentru prelucrările care se bazează pe acordul persoanei, de exemplu oferte și noutăți, trebuie să puteți dovedi cine a spus „da”, când, pentru ce scop și pe ce text. Odoo păstrează fiecare acord ca dovadă: nu se modifică și nu se șterge, se poate doar retrage."
+msgstr "For processing based on the consent of the data subject, for example offers and news, you must be able to prove who said “yes”, when, for which purpose and on which text. Odoo keeps each consent as proof: it cannot be changed or deleted, it can only be withdrawn."
+
+msgid "Acordul se poate da pe site, la casă, pe ofertă sau de către un coleg din birou. Registrul, cererile persoanelor și ștergerea datelor sunt în [GDPR: registrul și cererile persoanelor](gdpr.md). Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "Consent can be given on the website, at the point of sale, on a quotation or through a colleague in the office. The register, the data subject requests and the erasure of data are described in [GDPR: the register and data subject requests](gdpr.md). The screens appear only if the features are installed in your database."
+
+msgid "Pentru marketing prin e-mail sau SMS aveți nevoie de acordul prealabil expres al persoanei. Excepție fac clienții existenți, prin e-mail, pentru produse similare, dacă se pot opune gratuit la colectarea adresei și în fiecare mesaj (Legea 506/2004, art. 12). Pentru serviciile online oferite direct copiilor sub 16 ani, acordul îl dă părintele."
+msgstr "In Romania, for marketing by e-mail or SMS you need the prior express consent of the person. The exception is existing customers, by e-mail, for similar products, if they can object free of charge when the address is collected and in each message (Law 506/2004, art. 12). For online services offered directly to children under 16, the parent gives the consent."
+
+msgid "Consimțămintele nu sunt legate automat de aplicația de marketing prin e-mail: la retragere, scoateți persoana și din listele de trimitere."
+msgstr "Consents are not linked automatically to the e-mail marketing app: when a consent is withdrawn, also remove the person from the mailing lists."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Pentru politică și setări aveți nevoie de nivelul GDPR **Administrator**. Agenții și casierii nu au nevoie de drepturi GDPR ca să înregistreze un acord din oportunitate, comandă sau casă."
+msgstr "For the policy and the settings you need the GDPR level **Manager**. Salespeople and cashiers do not need GDPR rights to record a consent from an opportunity, an order or the point of sale."
+
+msgid "Scopurile sunt activitățile din **GDPR → Registru** cu temeiul **Consimțământ**. La început există **Comunicări de marketing**."
+msgstr "The purposes are the activities in **GDPR → Register** with the legal basis **Consent**. At the start, **Marketing communications** exists."
+
+msgid "1. Publicați politica de confidențialitate"
+msgstr "1\\. Publish the privacy policy"
+
+msgid "Deschideți **GDPR → Politici de confidențialitate → Nou(ă)**."
+msgstr "Open **GDPR → Privacy policies → New**."
+
+msgid "Completați titlul, **Versiune** (de exemplu „1.0 / 01.12.2026”), **Rezumatul afișat lângă casetele de consimțământ** și **Textul politicii**."
+msgstr "Fill in the title, **Version** (for example “1.0 / 01.12.2026”), **Summary shown next to the consent boxes** and **Policy text**."
+
+msgid "Apăsați **Publică**."
+msgstr "Click **Publish**."
+
+msgid "Politica publicată nu mai poate fi modificată. Pentru o versiune nouă, duplicați-o, modificați copia și publicați-o. Acordurile date pe versiunea veche rămân dovadă, dar apar ca **Acordat pe o politică veche**."
+msgstr "A published policy can no longer be changed. For a new version, duplicate it, change the copy and publish it. Consents given on the old version remain as proof, but appear as **Given on an older policy**."
+
+msgid "În **GDPR → Configurare → Setări**, completați și **URL politică de confidențialitate** cu adresa paginii. Fără el, oferta online din portal nu arată linkul spre politică."
+msgstr "In **GDPR → Configuration → Settings**, also fill in **Privacy policy URL** with the address of the page. Without it, the online quotation in the portal does not show the link to the policy."
+
+msgid "2. Alegeți unde cere site-ul acordul"
+msgstr "2\\. Select where the website asks for consent"
+
+msgid "În **Pagină web → Configurare → Setări**, secțiunea **Consimțământ GDPR**:"
+msgstr "In **Website → Configuration → Settings**, section **GDPR consent**:"
+
+msgid "**Scopuri** ①: câte o casetă pentru fiecare. Gol înseamnă activitatea implicită a firmei."
+msgstr "**Purposes** ①: one checkbox for each purpose. Empty means the default activity of the company."
+
+msgid "**Consimțământ pe toate formularele** ②, inclusiv pagina de contact."
+msgstr "**Consent on all forms** ②, including the contact page."
+
+msgid "**Consimțământ la crearea contului** ③."
+msgstr "**Consent on sign up** ③."
+
+msgid "**Consimțământ la finalizarea comenzii** ④."
+msgstr "**Consent at checkout** ④."
+
+msgid "![Setările consimțământului pe site](images/gdc_setari.png)"
+msgstr "![The consent settings of the website](images/gdc_setari.png)"
+
+msgid "Setările consimțământului pe site"
+msgstr "The consent settings of the website"
+
+msgid "Lăsați **Consimțământ obligatoriu pe formulare** nebifat pentru marketing: ecranul avertizează că un acord forțat nu este dat liber. Casetele nu apar cât timp nu există o politică publicată. Pentru un singur formular, în editorul site-ului alegeți la **Consimțământ GDPR**: **Ca în setările site-ului**, **Se cere** sau **Nu se cere**."
+msgstr "Leave **Consent required on forms** clear for marketing: the screen warns you that a forced consent is not freely given. The checkboxes do not appear while there is no published policy. For a single form, in the website editor, set **GDPR consent** to **Website setting**, **Ask** or **Do not ask**."
+
+msgid "3. Acordul de pe site"
+msgstr "3\\. Consent on the website"
+
+msgid "Vizitatorul bifează caseta ① și trimite formularul ②. Caseta nu este bifată dinainte; dacă rămâne nebifată, nu se înregistrează nimic și un acord mai vechi nu se retrage."
+msgstr "The visitor selects the checkbox ① and submits the form ②. The checkbox is not selected in advance. If it stays clear, nothing is recorded and an older consent is not withdrawn."
+
+msgid "![Formularul de contact cu caseta de consimțământ](images/gdc_site.png)"
+msgstr "![The contact form with the consent checkbox](images/gdc_site.png)"
+
+msgid "Formularul de contact cu caseta de consimțământ"
+msgstr "The contact form with the consent checkbox"
+
+msgid "Acordul se înregistrează pe contactul cu același e-mail, cu canalul **Website**, versiunea politicii, adresa IP și browserul. Dacă nu există un contact, așteaptă în **GDPR → Consimțăminte de pe site fără contact** și trece pe contact când îl creați cu acel e-mail."
+msgstr "The consent is recorded on the contact with the same e-mail, with the channel **Website**, the policy version, the IP address and the browser. If there is no contact, it waits in **GDPR → Website Consents Without Contact** and moves to the contact when you create the contact with that e-mail."
+
+msgid "**Atenție:** adresa tastată într-un formular nu este verificată. Oricine poate bifa caseta cu adresa altcuiva. Confirmați acordul cu titularul adresei înainte de a-l folosi; Odoo nu trimite un e-mail de confirmare."
+msgstr "**Warning:** the address typed in a form is not verified. Anyone can select the checkbox with the address of another person. Confirm the consent with the owner of the address before you use it; Odoo does not send a confirmation e-mail."
+
+msgid "Aceeași casetă apare pe pagina de creare a contului. La comandă, clientul bifează caseta ① pe pasul de adresă și apasă **Confirmă** ②. Acordul are ca sursă comanda; este separat de acceptarea termenilor și nu condiționează cumpărarea. Vedeți [Comandă online în calitate de client](../website/comanda-online-in-calitate-de-client.md)."
+msgstr "The same checkbox appears on the sign-up page. At checkout, the customer selects the checkbox ① on the address step and clicks **Confirm** ②. The source of the consent is the order. The consent is separate from the acceptance of the terms and is not a condition for the purchase. See [Order online as a customer](../website/comanda-online-in-calitate-de-client.md)."
+
+msgid "![Pasul de adresă din magazinul online, cu consimțământul](images/gdc_checkout.png)"
+msgstr "![The address step in the online store, with the consent](images/gdc_checkout.png)"
+
+msgid "Pasul de adresă din magazinul online, cu consimțământul"
+msgstr "The address step in the online store, with the consent"
+
+msgid "4. Înregistrați un acord din birou"
+msgstr "4\\. Record a consent from the office"
+
+msgid "Pe contact, fila **GDPR**, apăsați **Înregistrează consimțământul**. Citiți persoanei rezumatul din caseta albastră, apoi:"
+msgstr "On the contact, **GDPR** tab, click **Record consent**. Read the summary in the blue box to the person, then:"
+
+msgid "Alegeți **Scop** ①."
+msgstr "Select the **Purpose** ①."
+
+msgid "Alegeți **Canal** ②, de exemplu **Formular pe hârtie** sau **Telefon**."
+msgstr "Select the **Channel** ②, for example **Paper form** or **Phone**."
+
+msgid "Atașați **Formular scanat** ③ sau cereți o **Semnătură** pe ecran. Odoo nu obligă la o dovadă, dar păstrați-o: trebuie să puteți demonstra acordul."
+msgstr "Attach the **Scanned form** ③ or ask for a **Signature** on the screen. Odoo does not require proof, but keep it: you must be able to demonstrate the consent."
+
+msgid "Apăsați **Înregistrează consimțământul** ④."
+msgstr "Click **Record consent** ④."
+
+msgid "![Fereastra de înregistrare a consimțământului](images/gdc_asistent.png)"
+msgstr "![The window for recording a consent](images/gdc_asistent.png)"
+
+msgid "Fereastra de înregistrare a consimțământului"
+msgstr "The window for recording a consent"
+
+msgid "Pe contact, câmpul **Consimțământ GDPR** arată **Acordat**, **Acordat pe o politică veche**, **Retras** sau **Necerut**, pentru scopul implicit al firmei."
+msgstr "On the contact, the **GDPR consent** field shows **Given**, **Given on an older policy**, **Withdrawn** or **Not asked**, for the default purpose of the company."
+
+msgid "5. Retrageți un acord"
+msgstr "5\\. Withdraw a consent"
+
+msgid "Deschideți acordul din **GDPR → Consimțăminte** sau din contact, apăsați **Retrage** și confirmați. Retragerea nu se poate anula; dacă persoana revine, înregistrați un acord nou. Se retrag odată toate acordurile aceleiași persoane pentru același scop. Verificați **Data retragerii** ①, **Canal de retragere** ② și **Versiunea politicii** ③."
+msgstr "Open the consent from **GDPR → Consents** or from the contact, click **Withdraw** and confirm. A withdrawal cannot be undone; if the person comes back, record a new consent. All consents of the same person for the same purpose are withdrawn together. Check **Date Withdrawn** ①, **Withdrawal Channel** ② and **Policy version** ③."
+
+msgid "![Un consimțământ retras](images/gdc_retras.png)"
+msgstr "![A withdrawn consent](images/gdc_retras.png)"
+
+msgid "Un consimțământ retras"
+msgstr "A withdrawn consent"
+
+msgid "**Retrage** scrie canalul **Manual**. Dacă cererea a venit prin e-mail sau telefon și canalul trebuie reținut, folosiți o cerere de retragere, ca în [registrul și cererile](gdpr.md). Vizitatorul nu are un buton de retragere pe site, dar retragerea trebuie să fie la fel de simplă ca acordarea (GDPR, art. 7 alin. (3)). Puneți o legătură de dezabonare în fiecare mesaj și o adresă sau un formular pe site, indicate și în politică."
+msgstr "**Withdraw** writes the channel **Manual**. If the request came by e-mail or phone and you must keep the channel, use a withdrawal request, as described in [the register and requests](gdpr.md). The visitor does not have a withdraw button on the website, but withdrawing must be as easy as giving consent (GDPR, art. 7(3)). Put an unsubscribe link in each message, and an address or a form on the website, also stated in the policy."
+
+msgid "6. Acordul din CRM, ofertă și casă"
+msgstr "6\\. Consent from CRM, quotation and point of sale"
+
+msgid "**Oportunitate sau pistă.** În fila **GDPR** bifați **Consimțământ marketing** ①, verificați **Scopul consimțământului** ② și salvați. Când există un client, apare **Consimțământ înregistrat** ③, cu canalul **CRM**; fără client, se înregistrează la conversie."
+msgstr "**Opportunity or lead.** On the **GDPR** tab, select **Marketing consent** ①, check the **Consent purpose** ② and save. When there is a customer, **Recorded consent** ③ appears, with the channel **CRM**. Without a customer, the consent is recorded at conversion."
+
+msgid "![Consimțământul de pe o oportunitate](images/gdc_lead.png)"
+msgstr "![The consent on an opportunity](images/gdc_lead.png)"
+
+msgid "Consimțământul de pe o oportunitate"
+msgstr "The consent on an opportunity"
+
+msgid "**Ofertă sau comandă de vânzare.** Lângă client apare starea acordului ②, numai la persoane fizice. Dacă persoana este de acord, apăsați **Înregistrează consimțământul** ① și confirmați."
+msgstr "**Quotation or sales order.** Next to the customer, the consent state ② appears, only for individuals. If the person agrees, click **Record consent** ① and confirm."
+
+msgid "![Oferta unui client care și-a retras acordul](images/gdc_comanda.png)"
+msgstr "![The quotation of a customer who withdrew their consent](images/gdc_comanda.png)"
+
+msgid "Oferta unui client care și-a retras acordul"
+msgstr "The quotation of a customer who withdrew their consent"
+
+msgid "**Oferta online.** Dacă trimiteți oferta, clientul poate bifa singur caseta ① și apăsa **Salvează opțiunea mea** ②. Acordul are canalul portal, adresa IP și browserul."
+msgstr "**Online quotation.** If you send the quotation, the customer can select the checkbox ① and click **Save my choice** ②. The consent has the portal channel, the IP address and the browser."
+
+msgid "![Caseta de consimțământ pe oferta din portal](images/gdc_portal.png)"
+msgstr "![The consent checkbox on the quotation in the portal](images/gdc_portal.png)"
+
+msgid "Caseta de consimțământ pe oferta din portal"
+msgstr "The consent checkbox on the quotation in the portal"
+
+msgid "**Casa de marcat.** Alegeți clientul, mergeți la plată și apăsați **GDPR: cere consimțământul** ①. Apare rezumatul politicii; alegeți **Clientul este de acord** sau **Nu acum**. Acordul se salvează la validarea plății, cu vânzarea ca sursă. Până atunci, o a doua apăsare îl anulează. Butonul se oprește din **Punct de vânzare → Configurare → Setări**, **Consimțământ GDPR**."
+msgstr "**Point of sale.** Select the customer, go to payment and click **GDPR: ask consent** ①. The policy summary appears; select **The customer agrees** or **Not now**. The consent is saved when the payment is validated, with the sale as its source. Until then, a second click cancels it. To turn off the button, go to **Point of Sale → Configuration → Settings**, **GDPR consent**."
+
+msgid "![Ecranul de plată de la casă cu butonul de consimțământ](images/gdc_pos.png)"
+msgstr "![The payment screen of the point of sale with the consent button](images/gdc_pos.png)"
+
+msgid "Ecranul de plată de la casă cu butonul de consimțământ"
+msgstr "The payment screen of the point of sale with the consent button"
+
+msgid "7. Găsiți persoanele fără acord"
+msgstr "7\\. Find the people without consent"
+
+msgid "În **Contacte** aveți filtrele **GDPR: consimțământ acordat**, **GDPR: fără consimțământ** și **GDPR: restricționat**. Filtrul „fără consimțământ” arată și firmele; luați în calcul numai persoanele fizice. Oportunitățile au filtre asemănătoare, iar la comenzi există **Client fără consimțământ GDPR**."
+msgstr "In **Contacts** you have the filters **GDPR: consent given**, **GDPR: consent missing** and **GDPR: restricted**. The “consent missing” filter also shows companies; consider only the individuals. Opportunities have similar filters, and orders have **Customer without GDPR consent**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Caseta nu apare pe site."
+msgstr "The checkbox does not appear on the website."
+
+msgid "Publicați politica și verificați setările din secțiunea **Consimțământ GDPR**."
+msgstr "Publish the policy and check the settings in the **GDPR consent** section."
+
+msgid "Caseta nu apare la comandă."
+msgstr "The checkbox does not appear at checkout."
+
+msgid "Clientul are deja acordul, este firmă sau are prelucrarea restricționată."
+msgstr "The customer already gave consent, is a company or has restricted processing."
+
+msgid "Butonul de la casă este inactiv."
+msgstr "The button at the point of sale is inactive."
+
+msgid "Alegeți clientul; dacă are deja acordul, nu mai este nimic de cerut."
+msgstr "Select the customer. If the customer already gave consent, there is nothing more to ask."
+
+msgid "Ați înregistrat greșit un acord."
+msgstr "You recorded a consent by mistake."
+
+msgid "Retrageți-l; nu se poate șterge."
+msgstr "Withdraw it; it cannot be deleted."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[GDPR: registrul și cererile persoanelor](gdpr.md)"
+msgstr "[GDPR: the register and data subject requests](gdpr.md)"
+
+msgid "[Comandă online în calitate de client](../website/comanda-online-in-calitate-de-client.md)"
+msgstr "[Order online as a customer](../website/comanda-online-in-calitate-de-client.md)"
+
+msgid "[Utilizatori și drepturi de acces](utilizatori.md)"
+msgstr "[Users and access rights](utilizatori.md)"
+

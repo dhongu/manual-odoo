@@ -1,0 +1,280 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Bannerul de consimțământ pentru cookie-uri"
+msgstr "The cookie consent banner"
+
+msgid "Un cookie este un fișier mic pe care site-ul îl păstrează în browserul vizitatorului. Cele fără de care magazinul nu funcționează (autentificarea, coșul, alegerea despre cookie-uri) se pun fără acord. Pentru statistici și reclamă aveți nevoie de acordul vizitatorului înainte de folosirea lor, pentru că datele lui ajung și la alte firme. El trebuie să poată refuza la fel de ușor cum acceptă și să se poată răzgândi."
+msgstr "A cookie is a small file that the website keeps in the visitor's browser. The cookies without which the store does not work (sign-in, cart, the choice about cookies) are set without consent. For statistics and advertising, you need the visitor's consent before you use them, because the visitor's data also reaches other companies. The visitor must be able to refuse as easily as to accept, and to change their mind."
+
+msgid "Din 22 noiembrie 2026, Legea 219/2026 cere ca refuzul să fie oferit direct, la același nivel cu acceptarea, fără opțiuni bifate dinainte. Tot ea cere dovada acordului și a momentului în care a fost dat. Site-urile existente au la dispoziție 120 de zile pentru conformare."
+msgstr "In Romania, from November 22, 2026, Law 219/2026 requires that the refusal be offered directly, at the same level as the acceptance, without pre-selected options. The same law requires proof of the consent and of the moment it was given. Existing websites have 120 days to comply."
+
+msgid "Odoo are o bară standard cu butoanele **Doar esențiale** și **Sunt de acoord** (scris așa pe ecran). Ea nu permite alegerea pe categorii și nu păstrează nicio dovadă. Bannerul descris aici o înlocuiește: oferă alegerea pe categorii, transmite alegerea către Google prin semnalele Consent Mode v2 și o consemnează într-un jurnal."
+msgstr "Odoo has a standard bar with the **Only essentials** and **I agree** buttons. It does not allow a choice by category and does not keep any proof. The banner described here replaces it: it offers a choice by category, sends the choice to Google through the Consent Mode v2 signals and records it in a log."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The screens appear only if the features are installed in your database."
+
+msgid "Aveți nevoie de drept de administrator pentru setări."
+msgstr "You need administrator rights for the settings."
+
+msgid "Faceți lista serviciilor externe din site: statistici, pixeli de reclamă, videoclipuri, hărți, chat."
+msgstr "Make a list of the external services on the website: statistics, advertising pixels, videos, maps, chat."
+
+msgid "Pregătiți textul politicii de cookie-uri și adresa de contact pentru cererile despre date."
+msgstr "Prepare the text of the cookie policy and the contact address for data requests."
+
+msgid "1. Activați bannerul"
+msgstr "1\\. Activate the banner"
+
+msgid "Deschideți **Pagină web → Configurare → Setări**, blocul **Consimțământ pentru cookie-uri**."
+msgstr "Open **Website → Configuration → Settings**, the **Cookie Consent** block."
+
+msgid "Bifați **Activează consimțământul granular** ①."
+msgstr "Select **Enable Granular Consent** ①."
+
+msgid "La **Eticheta Google înainte de consimțământ** ② alegeți **De bază: încărcare după consimțământ**. Valoarea inițială, **Avansat: încărcare cu valori implicite refuzate**, contactează Google, cu adresa IP a vizitatorului, înainte de acord. Diferența se vede la pasul 5."
+msgstr "At **Google tag before consent** ②, select **Basic: load after consent**. The initial value, **Advanced: load with denied defaults**, contacts Google, with the visitor's IP address, before consent. You see the difference at step 5."
+
+msgid "Verificați **Versiunea politicii de consimțământ** ③, în exemplu `1.0`."
+msgstr "Check the **Consent Policy Version** ③, in the example `1.0`."
+
+msgid "Stabiliți **Valabilitatea consimțământului (zile)** ④, în exemplu 365."
+msgstr "Set the **Consent Expiry (days)** ④, in the example 365."
+
+msgid "Mai jos, în blocul **Urmărire și SEO**, lăsați **Bară Cookies** ⑤ nebifată. Bannerul funcționează fără ea, iar bifarea ei produce problemele din tabelul de la final."
+msgstr "Below, in the **Tracking & SEO** block, leave **Cookies Bar** ⑤ cleared. The banner works without it, and if you select it, you get the problems in the table at the end."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "Lăsați bifată și opțiunea **Anonimizează adresele IP**. **Păstrarea jurnalului de consimțământ (zile)** arată cât se țin dovezile. GDPR nu fixează o durată pentru acord, dar se recomandă reînnoirea lui periodică."
+msgstr "Also leave the **Anonymize IP Addresses** option selected. **Consent Log Retention (days)** shows how long the proof is kept. GDPR does not set a duration for consent, but it is recommended to renew it periodically."
+
+msgid "![Setările site-ului: consimțământul granular, eticheta Google, versiunea, valabilitatea și Bară Cookies](images/ckk_01_setari.png)"
+msgstr "![The website settings: granular consent, Google tag, version, expiry and Cookies Bar](images/ckk_01_setari.png)"
+
+msgid "Setările site-ului: consimțământul granular, eticheta Google, versiunea, valabilitatea și Bară Cookies"
+msgstr "The website settings: granular consent, Google tag, version, expiry and Cookies Bar"
+
+msgid "2. Verificați ce vede vizitatorul"
+msgstr "2\\. Check what the visitor sees"
+
+msgid "Deschideți site-ul într-o fereastră privată. Jos apare bannerul **Apreciem confidențialitatea ta**, cu butoanele **Refuză toate** ①, **Personalizează** ② și **Acceptă toate** ③. După o decizie, bannerul nu mai apare la următoarele pagini."
+msgstr "Open the website in a private window. At the bottom, the **We value your privacy** banner appears, with the **Reject All** ①, **Customize** ② and **Accept All** ③ buttons. After a decision, the banner no longer appears on the next pages."
+
+msgid "![Bannerul la prima vizită](images/ckk_02_banner.png)"
+msgstr "![The banner at the first visit](images/ckk_02_banner.png)"
+
+msgid "Bannerul la prima vizită"
+msgstr "The banner at the first visit"
+
+msgid "**Personalizează** deschide fereastra **Preferințe pentru cookie-uri**. Categoria **Strict necesare** nu poate fi oprită. Celelalte sunt **Funcționale**, **Analiză și statistici**, **Personalizare** și **Marketing și publicitate**, toate oprite la început. În exemplu, vizitatorul pornește numai **Analiză și statistici** ① și apasă **Salvează preferințele** ②."
+msgstr "**Customize** opens the **Cookie Preferences** window. You cannot turn off the **Strictly Necessary** category. The others are **Functional**, **Analytics**, **Personalization** and **Marketing & Advertising**, all turned off at the start. In the example, the visitor turns on only **Analytics** ① and clicks **Save preferences** ②."
+
+msgid "![Preferințele, cu numai Analiză și statistici pornită](images/ckk_03_preferinte.png)"
+msgstr "![The preferences, with only Analytics turned on](images/ckk_03_preferinte.png)"
+
+msgid "Preferințele, cu numai Analiză și statistici pornită"
+msgstr "The preferences, with only Analytics turned on"
+
+msgid "Ca să își schimbe alegerea, vizitatorul apasă butonul rotund cu scut ① sau legătura **Setări cookie-uri** ② din subsol. La retragerea acordului, Odoo șterge și cookie-urile Google Analytics, Google Ads și Meta ale site-ului pentru scopurile refuzate. Datele deja trimise nu pot fi aduse înapoi."
+msgstr "To change the choice, the visitor clicks the round button with a shield ① or the **Cookie settings** ② link in the footer. When the visitor withdraws consent, Odoo also deletes the website's Google Analytics, Google Ads and Meta cookies for the refused purposes. Data already sent cannot be brought back."
+
+msgid "![Butonul cu scut și legătura Setări cookie-uri din subsol](images/ckk_04_redeschidere.png)"
+msgstr "![The shield button and the Cookie settings link in the footer](images/ckk_04_redeschidere.png)"
+
+msgid "Butonul cu scut și legătura Setări cookie-uri din subsol"
+msgstr "The shield button and the Cookie settings link in the footer"
+
+msgid "Textele, descrierile și categoriile se administrează din **Pagină web → Consimțământ pentru cookie-uri → Categorii**. Meniul apare numai cu rolul de la pasul 4. La o categorie, fila **Domenii blocate** cuprinde adresele serviciilor ținute până la acord."
+msgstr "You manage the texts, descriptions and categories in **Website → Cookie Consent → Categories**. The menu appears only with the role from step 4. On a category, the **Blocked Domains** tab contains the addresses of the services held until consent."
+
+msgid "3. Completați politica de cookie-uri"
+msgstr "3\\. Complete the cookie policy"
+
+msgid "Bannerul și subsolul trimit la pagina **Politica privind cookie-urile**, de la adresa `/cookie-policy`. Deschideți-o și editați-o din constructorul de site. Textul livrat este un model, nu politica firmei dumneavoastră."
+msgstr "The banner and the footer link to the **Cookie Policy** page, at the address `/cookie-policy`. Open it and edit it with the website builder. The delivered text is a template, not your company's policy."
+
+msgid "Înlocuiți adresa `privacy@example.com` ① cu adresa dumneavoastră de contact."
+msgstr "Replace the address `privacy@example.com` ① with your contact address."
+
+msgid "Păstrați butonul **Gestionează preferințele pentru cookie-uri** ②."
+msgstr "Keep the **Manage cookie preferences** button ②."
+
+msgid "Actualizați de mână numărul de la **Versiunea politicii** ③ de câte ori schimbați versiunea în setări. Pagina nu îl preia singură."
+msgstr "Update the number at **Policy version** ③ manually each time you change the version in the settings. The page does not take it over by itself."
+
+msgid "Adăugați lista cookie-urilor și a furnizorilor folosiți. Verificați afirmația că transferurile au loc numai după acordul pentru Marketing: în modul **Avansat**, eticheta Google se încarcă înainte de orice acord."
+msgstr "Add the list of cookies and providers that you use. Check the statement that transfers happen only after Marketing consent: in **Advanced** mode, the Google tag loads before any consent."
+
+msgid "![Pagina politicii: contactul, butonul de preferințe și versiunea](images/ckk_05_politica.png)"
+msgstr "![The policy page: the contact, the preferences button and the version](images/ckk_05_politica.png)"
+
+msgid "Pagina politicii: contactul, butonul de preferințe și versiunea"
+msgstr "The policy page: the contact, the preferences button and the version"
+
+msgid "4. Găsiți dovada acordului"
+msgstr "4\\. Find the proof of consent"
+
+msgid "Jurnalul se vede numai cu rolul **Manager de consimțământ pentru cookie-uri**, ales în fișa utilizatorului, câmpul **Pagină web**. Câmpul primește un singur rol, deci cine primește acest rol nu mai poate fi ales acolo și ca editor de site. Unui administrator lista nu îi oferă rolul; cereți consultantului să îl adauge din fișa grupului."
+msgstr "The log is visible only with the **Cookie Consent Manager** role, selected on the user form, in the **Website** field. The field takes a single role, so a user who receives this role can no longer be selected there as a website editor too. The list does not offer the role to an administrator; ask your consultant to add it from the group form."
+
+msgid "Deschideți **Pagină web → Consimțământ pentru cookie-uri → Jurnale de audit**. Fiecare decizie este un rând cu data, identificatorul vizitatorului, **Acțiune**, **Sursa**, site-ul și versiunea. Rândurile nu se pot modifica. În exemplu, rândul încadrat ① este **Salvare personalizată** din **Fereastră de preferințe**."
+msgstr "Open **Website → Cookie Consent → Audit Logs**. Each decision is a row with the date, the visitor identifier, the **Action**, the **Source**, the website and the version. The rows cannot be changed. In the example, the highlighted row ① is **Custom Save** from the **Preferences Modal**."
+
+msgid "![Jurnalul de consimțământ](images/ckk_06_jurnal.png)"
+msgstr "![The consent log](images/ckk_06_jurnal.png)"
+
+msgid "Jurnalul de consimțământ"
+msgstr "The consent log"
+
+msgid "Rândul deschis arată categoriile, semnalele Google, adresa IP (anonimizată, dacă opțiunea este bifată), browserul, pagina și o sumă de control. Pentru o cerere a unei persoane, cereți-i valoarea cookie-ului `consent_mode_uuid` din browserul ei."
+msgstr "The open row shows the categories, the Google signals, the IP address (anonymized, if the option is selected), the browser, the page and a checksum. For a request from a person, ask them for the value of the `consent_mode_uuid` cookie from their browser."
+
+msgid "**Vezi istoricul vizitatorului** ① arată toate deciziile lui."
+msgstr "**View Visitor History** ① shows all the visitor's decisions."
+
+msgid "**Șterge istoricul vizitatorului** ② le șterge definitiv, după confirmare. Pierdeți și dovada acordului, pe care trebuie să o puteți prezenta. Nu ștergeți istoricul cât timp folosiți acordul."
+msgstr "**Erase Visitor History** ② deletes them permanently, after confirmation. You also lose the proof of consent, which you must be able to present. Do not delete the history while you use the consent."
+
+msgid "Fișierul CSV cu istoricul se descarcă de la adresa `/consent/export/` urmată de identificator, cât sunteți autentificat cu acest rol."
+msgstr "You download the CSV file with the history from the address `/consent/export/` followed by the identifier, while you are signed in with this role."
+
+msgid "![O înregistrare din jurnal, cu butoanele de istoric și ștergere](images/ckk_07_inregistrare.png)"
+msgstr "![A log record, with the history and erase buttons](images/ckk_07_inregistrare.png)"
+
+msgid "O înregistrare din jurnal, cu butoanele de istoric și ștergere"
+msgstr "A log record, with the history and erase buttons"
+
+msgid "5. Verificați din browser că statisticile așteaptă acordul"
+msgstr "5\\. Check in the browser that the statistics wait for consent"
+
+msgid "Într-o fereastră privată nouă, deschideți instrumentele pentru dezvoltatori (de obicei tasta F12) și reîncărcați pagina, fără să alegeți nimic în banner."
+msgstr "In a new private window, open the developer tools (usually the F12 key) and reload the page, without selecting anything in the banner."
+
+msgid "În fila **Console**, scrieți `dataLayer`. Trebuie să vedeți `consent_mode_default`, cu `analytics_storage`, `ad_storage`, `ad_user_data` și `ad_personalization` pe `denied`."
+msgstr "On the **Console** tab, type `dataLayer`. You must see `consent_mode_default`, with `analytics_storage`, `ad_storage`, `ad_user_data` and `ad_personalization` set to `denied`."
+
+msgid "În fila **Network**, căutați `google`. În modul **De bază** nu trebuie să apară `googletagmanager.com`. În modul **Avansat** apare: eticheta se încarcă cu semnalele refuzate și este gândită să trimită pinguri fără cookie-uri."
+msgstr "On the **Network** tab, search for `google`. In **Basic** mode, `googletagmanager.com` must not appear. In **Advanced** mode it appears: the tag loads with the signals denied and is designed to send cookieless pings."
+
+msgid "În fila **Application** (în Firefox, **Storage**), la cookie-uri, nu trebuie să existe cookie-uri care încep cu `_ga`, `_gcl` sau `_fbp`."
+msgstr "On the **Application** tab (in Firefox, **Storage**), under cookies, there must be no cookies that start with `_ga`, `_gcl` or `_fbp`."
+
+msgid "Acceptați numai **Analiză și statistici**. În `dataLayer` apare `consent_mode_update`, cu `analytics_storage` pe `granted` și semnalele de reclamă pe `denied`."
+msgstr "Accept only **Analytics**. In `dataLayer`, `consent_mode_update` appears, with `analytics_storage` set to `granted` and the advertising signals set to `denied`."
+
+msgid "Reîncărcați pagina. Bannerul nu mai apare, iar alegerea se păstrează."
+msgstr "Reload the page. The banner no longer appears, and the choice is kept."
+
+msgid "Recomandăm modul **De bază**. În modul **Avansat**, pingurile pot cere și ele acordul vizitatorului, chiar fără cookie-uri."
+msgstr "We recommend the **Basic** mode. In **Advanced** mode, the pings can also require the visitor's consent, even without cookies."
+
+msgid "Fonturile site-ului pot fi încărcate tot de la Google (`fonts.googleapis.com`), iar bannerul nu le controlează: adresa IP ajunge la Google înainte de acord. Găzduiți fonturile pe site."
+msgstr "The website fonts can also be loaded from Google (`fonts.googleapis.com`), and the banner does not control them: the IP address reaches Google before consent. Host the fonts on the website."
+
+msgid "6. Verificați scripturile adăugate de mână"
+msgstr "6\\. Check the scripts added manually"
+
+msgid "Nu presupuneți că bannerul blochează orice cod pus de dumneavoastră în site."
+msgstr "Do not assume that the banner blocks any code that you put on the website."
+
+msgid "Cod adăugat în site"
+msgstr "Code added to the website"
+
+msgid "Ce se întâmplă înainte de acord"
+msgstr "What happens before consent"
+
+msgid "Fragment obișnuit de pixel care încarcă un script de la o adresă din **Domenii blocate**"
+msgstr "A usual pixel snippet that loads a script from an address in **Blocked Domains**"
+
+msgid "Scriptul este ținut. Pornește după acordul pentru categoria respectivă, de la pagina următoare."
+msgstr "The script is held. It starts after consent for that category, from the next page."
+
+msgid "Etichetă `<script src>` sau cadru către Facebook, TikTok, YouTube și alte servicii din lista standard Odoo"
+msgstr "A `<script src>` tag or a frame to Facebook, TikTok, YouTube and other services in the standard Odoo list"
+
+msgid "Este ținut până la acceptarea tuturor categoriilor."
+msgstr "It is held until all categories are accepted."
+
+msgid "Serviciu a cărui adresă nu este în nicio listă"
+msgstr "A service whose address is not in any list"
+
+msgid "**Nu este blocat.** Adăugați domeniul la categoria potrivită înainte de a publica codul."
+msgstr "**It is not blocked.** Add the domain to the suitable category before you publish the code."
+
+msgid "Imagine de urmărire (`<img>`) sau cod care scrie direct un cookie"
+msgstr "A tracking image (`<img>`) or code that writes a cookie directly"
+
+msgid "**Nu este blocat**, nici dacă adresa este în listă. Nu îl publicați până nu găsiți o variantă care așteaptă acordul."
+msgstr "**It is not blocked**, even if the address is in the list. Do not publish it until you find a variant that waits for consent."
+
+msgid "După orice adăugare, repetați verificarea de la pasul 5 și căutați în **Network** adresa serviciului nou."
+msgstr "After any addition, repeat the check from step 5 and search for the address of the new service in **Network**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ați schimbat politica."
+msgstr "You changed the policy."
+
+msgid "Schimbați versiunea, de exemplu în `1.1`, și textul paginii. Bannerul apare din nou tuturor."
+msgstr "Change the version, for example to `1.1`, and the page text. The banner appears again to everyone."
+
+msgid "A trecut perioada de valabilitate."
+msgstr "The validity period has passed."
+
+msgid "Bannerul apare din nou. Cu valoarea 0, alegerea nu expiră în setări, dar cookie-ul tot dispare după un an."
+msgstr "The banner appears again. With the value 0, the choice does not expire in the settings, but the cookie still disappears after one year."
+
+msgid "Aveți mai multe site-uri."
+msgstr "You have several websites."
+
+msgid "Activarea, versiunea, valabilitatea, păstrarea și anonimizarea sunt comune. Modul etichetei Google, identificatorul Google și **Bară Cookies** se aleg pe site. O categorie se poate limita la anumite **Site-uri web**. Verificați politica pe fiecare site."
+msgstr "The activation, version, expiry, retention and anonymization are shared. The Google tag mode, the Google identifier and **Cookies Bar** are set per website. You can limit a category to certain **Websites**. Check the policy on each website."
+
+msgid "Ați bifat **Bară Cookies**."
+msgstr "You selected **Cookies Bar**."
+
+msgid "Apare în subsol legătura **Actualizează preferințele pentru cookie-uri**, care nu deschide nimic. Scripturile puse direct în codul site-ului pot rămâne blocate și după acceptare, iar un pixel poate cere acceptarea tuturor categoriilor. Debifați opțiunea."
+msgstr "The **Update My Cookie Preferences** link appears in the footer and does not open anything. Scripts put directly in the website code can stay blocked even after acceptance, and a pixel can require the acceptance of all categories. Clear the option."
+
+msgid "Păstrarea jurnalului."
+msgstr "Log retention."
+
+msgid "Rândurile vechi se șterg zilnic, dar nu mai devreme de expirarea acordului pe care îl dovedesc."
+msgstr "Old rows are deleted daily, but not before the consent that they prove expires."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Comandă online în calitate de client](comanda-online-in-calitate-de-client.md)"
+msgstr "[Order online as a customer](comanda-online-in-calitate-de-client.md)"
+
+msgid "[Creare și gestionare website](creare-si-gestionare-website.md)"
+msgstr "[Create and manage the website](creare-si-gestionare-website.md)"
+

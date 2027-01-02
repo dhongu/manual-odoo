@@ -1,0 +1,226 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Reducerile de preț și prețul de referință pe site"
+msgstr "Price discounts and the reference price on the website"
+
+msgid "Când anunțați o reducere în magazinul online, prețul tăiat nu poate fi orice preț vechi. Regula din comerțul cu amănuntul este să afișați cel mai mic preț practicat în ultimele 30 de zile dinaintea reducerii (HG 947/2000, art. 4^1). Un produs scumpit cu puțin timp înainte de reducere nu poate fi anunțat cu prețul mărit ca reper."
+msgstr "When you announce a discount in the online store, the crossed-out price cannot be just any old price. In Romania, the rule in retail trade is to show the lowest price applied in the last 30 days before the discount (GD 947/2000, art. 4^1). You cannot announce a product with a raised price as the reference if you increased that price shortly before the discount."
+
+msgid "Odoo poate ține istoricul prețurilor pe o listă de prețuri și poate calcula singur acest preț de referință. Fără istoric, magazinul standard taie prețul de vânzare al produsului. Pentru campanii pe etape, vedeți [Campanii pe site](campanii.md)."
+msgstr "Odoo can keep the price history on a pricelist and calculate this reference price itself. Without a history, the standard store crosses out the sales price of the product. For campaigns with stages, see [Discount campaigns on the website](campanii.md)."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The screens appear only if the features are installed in your database."
+
+msgid "În **Vânzări → Configurare → Setări**, bifați **Liste de prețuri**. Regulile listelor sunt descrise în [Configurare liste de preț](../vanzari/configurare-liste-de-pret.md)."
+msgstr "In **Sales → Configuration → Settings**, select **Pricelists**. The pricelist rules are described in [Pricelist configuration](../vanzari/configurare-liste-de-pret.md)."
+
+msgid "Porniți urmărirea cu cel puțin 30 de zile înainte de prima reducere. Odoo cunoaște doar prețurile înregistrate de atunci."
+msgstr "Start the tracking at least 30 days before the first discount. Odoo knows only the prices recorded from that moment."
+
+msgid "În **Pagină web → Configurare → Setări**, alegeți la **Afișează prețurile produselor** valoarea **Taxe incluse**, dacă vindeți persoanelor fizice."
+msgstr "In **Website → Configuration → Settings**, set **Display Product Prices** to **Tax Included** if you sell to private individuals."
+
+msgid "1. Porniți istoricul pe lista magazinului"
+msgstr "1\\. Start the history on the store pricelist"
+
+msgid "Deschideți **Vânzări → Produse → Liste de prețuri** și lista folosită pe site, aici **Magazin online**."
+msgstr "Open **Sales → Products → Pricelists** and the pricelist used on the website, here **Online store**."
+
+msgid "Bifați **Urmărește istoricul prețurilor** ① și salvați."
+msgstr "Select **Track Price History** ① and save."
+
+msgid "Apăsați **Înregistrează prețurile acum** ②. Butonul este vizibil administratorilor și fixează punctul de plecare."
+msgstr "Click **Record Prices Now** ②. The button is visible to administrators and sets the starting point."
+
+msgid "Butonul **Istoric prețuri** ③ arată câte înregistrări are lista."
+msgstr "The **Price History** ③ button shows how many records the pricelist has."
+
+msgid "![Lista de prețuri Magazin online, cu urmărirea istoricului bifată](images/red_01_lista_urmarita.png)"
+msgstr "![The Online store pricelist, with price history tracking selected](images/red_01_lista_urmarita.png)"
+
+msgid "Lista de prețuri Magazin online, cu urmărirea istoricului bifată"
+msgstr "The Online store pricelist, with price history tracking selected"
+
+msgid "De acum, Odoo înregistrează un preț doar când acesta se schimbă: imediat la schimbarea prețului de vânzare sau a unei reguli pe produs, variantă ori categorie, din oră în oră pentru regulile cu dată de început sau de sfârșit și noaptea pentru toate produsele."
+msgstr "From now on, Odoo records a price only when it changes: immediately when you change the sales price or a rule on a product, variant or category, every hour for the rules with a start date or an end date, and at night for all products."
+
+msgid "2. Adăugați reducerea"
+msgstr "2\\. Add the discount"
+
+msgid "În exemplu, cafetiera a costat 230 de lei, apoi 200 de lei din 12 decembrie, apoi s-a scumpit la 250 de lei din 22 decembrie. Pe 2 ianuarie primește o reducere de 30%. Sumele sunt fără TVA, ca prețul de vânzare din fișa produsului."
+msgstr "In the example, the coffee maker cost 230 lei, then 200 lei from December 12, and then its price went up to 250 lei from December 22. On January 2, it gets a 30% discount. The amounts are without VAT, like the sales price on the product form."
+
+msgid "În lista de prețuri, adăugați o regulă cu **Aplică**: **Reducere**, alegeți **Produs** ①, completați **Reducere** ② și apăsați **Salvează** ③, apoi salvați lista. Prețul redus, 175 de lei, intră pe loc în istoric."
+msgstr "In the pricelist, add a rule with **Apply**: **Discount**, select the **Product** ①, fill in **Discount** ② and click **Save** ③, then save the pricelist. The reduced price, 175 lei, goes into the history at once."
+
+msgid "![Regula de reducere de 30% pentru cafetieră](images/red_02_regula.png)"
+msgstr "![The 30% discount rule for the coffee maker](images/red_02_regula.png)"
+
+msgid "Regula de reducere de 30% pentru cafetieră"
+msgstr "The 30% discount rule for the coffee maker"
+
+msgid "Prețul tăiat apare pe site la regulile de tip **Reducere**, calculate din prețul de vânzare sau din altă listă. O regulă cu **Preț fixat** sau **Majorare**, ori o simplă scădere a prețului de vânzare, nu este afișată ca reducere. Toate intră însă în istoric."
+msgstr "The crossed-out price appears on the website for **Discount** rules, calculated from the sales price or from another pricelist. A rule with a **Fixed Price** or a **Surcharge**, or a simple decrease of the sales price, is not shown as a discount. However, all of them go into the history."
+
+msgid "3. Verificați prețul de referință"
+msgstr "3\\. Check the reference price"
+
+msgid "Pe produs, apăsați **Istoric prețuri**. Lista arată prețurile din toate listele urmărite."
+msgstr "On the product, click **Price History**. The list shows the prices from all tracked pricelists."
+
+msgid "![Istoricul cafetierei, cu patru prețuri](images/red_03_istoric.png)"
+msgstr "![The coffee maker history, with four prices](images/red_03_istoric.png)"
+
+msgid "Istoricul cafetierei, cu patru prețuri"
+msgstr "The coffee maker history, with four prices"
+
+msgid "① 175 de lei este prețul redus. El nu intră în calcul."
+msgstr "① 175 lei is the reduced price. It is not part of the calculation."
+
+msgid "② 250 de lei este prețul de după scumpire."
+msgstr "② 250 lei is the price after the increase."
+
+msgid "③ 200 de lei este cel mai mic preț din cele 30 de zile dinaintea reducerii. Acesta este prețul de referință."
+msgstr "③ 200 lei is the lowest price in the 30 days before the discount. This is the reference price."
+
+msgid "④ 230 de lei era în vigoare la începutul celor 30 de zile. Și un asemenea preț se ia în calcul."
+msgstr "④ 230 lei was in force at the start of the 30 days. Such a price is also part of the calculation."
+
+msgid "Perioada se numără înapoi de la momentul în care a început prețul curent, nu de la ziua în care priviți pagina."
+msgstr "The period is counted back from the moment the current price started, not from the day you look at the page."
+
+msgid "4. Verificați magazinul"
+msgstr "4\\. Check the store"
+
+msgid "Deschideți magazinul ca vizitator neautentificat. Cafetiera ① costă 211,75 lei, cu 242,00 lei tăiat: 175 și 200 de lei, fiecare cu TVA 21%. Fără istoric, magazinul ar fi tăiat 302,50 lei."
+msgstr "Open the store as a visitor who is not signed in. The coffee maker ① costs 211.75 lei, with 242.00 lei crossed out: 175 and 200 lei, each with 21% VAT. Without a history, the store would have crossed out 302.50 lei."
+
+msgid "![Magazinul, cu un preț tăiat la cafetieră și fără preț tăiat la râșniță](images/red_04_magazin.png)"
+msgstr "![The store, with a crossed-out price on the coffee maker and no crossed-out price on the grinder](images/red_04_magazin.png)"
+
+msgid "Magazinul, cu un preț tăiat la cafetieră și fără preț tăiat la râșniță"
+msgstr "The store, with a crossed-out price on the coffee maker and no crossed-out price on the grinder"
+
+msgid "Râșnița ② are și ea o reducere, de 10%, dar istoricul ei nu conține niciun preț anterior. Magazinul arată doar 108,90 lei. Așa se întâmplă și în prima zi după pornirea urmăririi."
+msgstr "The grinder ② also has a discount, of 10%, but its history contains no previous price. The store shows only 108.90 lei. This also happens on the first day after you start the tracking."
+
+msgid "Pagina produsului arată aceleași două prețuri ①. O reducere simplă din listă nu afișează un procent; insigna cu procent apare doar în campanii. Față de prețul de referință, reducerea reală din exemplu este de 12,5%, deși regula spune 30%."
+msgstr "The product page shows the same two prices ①. A simple pricelist discount does not show a percentage; the percentage badge appears only in campaigns. Compared with the reference price, the real discount in the example is 12.5%, although the rule says 30%."
+
+msgid "![Pagina cafetierei, cu prețul redus și prețul de referință tăiat](images/red_05_produs.png)"
+msgstr "![The coffee maker page, with the reduced price and the reference price crossed out](images/red_05_produs.png)"
+
+msgid "Pagina cafetierei, cu prețul redus și prețul de referință tăiat"
+msgstr "The coffee maker page, with the reduced price and the reference price crossed out"
+
+msgid "5. Verificați coșul"
+msgstr "5\\. Check the cart"
+
+msgid "**Atenție:** coșul nu folosește prețul de referință. Când opțiunea **Reduceri** este activă în setările **Vânzări**, coșul taie prețul de vânzare ①, aici 302,50 lei, în loc de 242,00 lei. Coșul anunță astfel o reducere față de un reper mai mare decât cel permis. Aplicați una dintre soluțiile de mai jos înainte de a porni reducerea."
+msgstr "**Warning:** the cart does not use the reference price. When the **Discounts** option is active in the **Sales** settings, the cart crosses out the sales price ①, here 302.50 lei, instead of 242.00 lei. The cart thus announces a discount compared with a higher reference than the one allowed. Apply one of the solutions below before you start the discount."
+
+msgid "![Coșul taie prețul de vânzare, nu prețul de referință](images/red_06_cos.png)"
+msgstr "![The cart crosses out the sales price, not the reference price](images/red_06_cos.png)"
+
+msgid "Coșul taie prețul de vânzare, nu prețul de referință"
+msgstr "The cart crosses out the sales price, not the reference price"
+
+msgid "Pentru reducerile anunțate pe site aveți două soluții:"
+msgstr "For discounts announced on the website, you have two solutions:"
+
+msgid "folosiți o [campanie](campanii.md), la care coșul nu taie niciun preț;"
+msgstr "use a [campaign](campanii.md), for which the cart does not cross out any price;"
+
+msgid "debifați **Reduceri** în **Vânzări → Configurare → Setări**. Coșul arată atunci doar 211,75 lei. Astfel dispare și coloana de reducere din oferte, descrisă în [Comandă de vânzare cu reducere](../vanzari/comanda-de-vanzare-cu-reducere.md)."
+msgstr "clear **Discounts** in **Sales → Configuration → Settings**. The cart then shows only 211.75 lei. This also removes the discount column from quotations, described in [Sales order with a discount](../vanzari/comanda-de-vanzare-cu-reducere.md)."
+
+msgid "6. Liste diferite pentru grupuri de clienți"
+msgstr "6\\. Different pricelists for customer groups"
+
+msgid "Istoricul și prețul de referință se calculează separat pentru fiecare listă de prețuri. Bifați urmărirea pe fiecare listă pe care o vede un client în magazin."
+msgstr "The history and the reference price are calculated separately for each pricelist. Select the tracking on each pricelist that a customer sees in the store."
+
+msgid "De exemplu, o listă nouă „Clienți fideli” dă 35% la cafetieră. Clientul cu această listă vede 196,63 lei, fără preț tăiat, fiindcă lista nu are încă istoric. Vizitatorii văd în continuare 211,75 lei, cu 242,00 lei tăiat."
+msgstr "For example, a new pricelist “Loyal Customers” gives 35% on the coffee maker. The customer with this pricelist sees 196.63 lei, with no crossed-out price, because the pricelist has no history yet. Visitors still see 211.75 lei, with 242.00 lei crossed out."
+
+msgid "Regula privește reducerile anunțate. Avantajele permanente de fidelitate nu intră, de regulă, sub ea, dar o reducere anunțată membrilor, da."
+msgstr "The rule applies to announced discounts. Permanent loyalty benefits are usually not covered by it, but a discount announced to members is."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Ieftiniți și mai mult un produs deja redus, în afara unei campanii."
+msgstr "You reduce further the price of an already discounted product, outside a campaign."
+
+msgid "Prețul redus anterior devine reper: la 40%, cafetiera costă 181,50 lei, cu 211,75 lei tăiat. Pentru reduceri în trepte, folosiți etapele unei campanii."
+msgstr "The previous reduced price becomes the reference: at 40%, the coffee maker costs 181.50 lei, with 211.75 lei crossed out. For stepped discounts, use the stages of a campaign."
+
+msgid "Scădeți prețul de vânzare înainte de o reducere."
+msgstr "You lower the sales price before a discount."
+
+msgid "Prețul scăzut intră în istoric și coboară prețul de referință."
+msgstr "The lowered price goes into the history and lowers the reference price."
+
+msgid "Produsul are completat **Comparați cu preț**."
+msgstr "The product has **Compare to Price** filled in."
+
+msgid "La o reducere din lista urmărită fără preț anterior în istoric, magazinul nu taie nici acest preț. Verificați-l la celelalte produse, fiindcă este introdus manual."
+msgstr "For a discount from the tracked pricelist with no previous price in the history, the store does not cross out this price either. Check it on the other products, because you enter it manually."
+
+msgid "Vindeți produse care se deteriorează repede sau produse noi."
+msgstr "You sell products that spoil quickly or new products."
+
+msgid "Perioada de 30 de zile este o singură setare pentru toată baza, iar magazinul nu afișează perioada în care s-a aplicat prețul anterior. La produsele care se deteriorează repede, reperul este cel mai mic preț din ultimele 10 zile. La cele vândute de mai puțin de 30 de zile, este cel mai mic preț de la punerea în vânzare și trebuie să afișați perioada în care s-a aplicat. Nu anunțați reducerea înainte de a face aceste corecții de mână."
+msgstr "The 30-day period is a single setting for the whole database, and the store does not show the period in which the previous price applied. In Romania, for products that spoil quickly, the reference is the lowest price in the last 10 days. For products sold for less than 30 days, it is the lowest price since they went on sale, and you must show the period in which it applied. Do not announce the discount before you make these corrections manually."
+
+msgid "Regula pe toate produsele nu apare în istoric."
+msgstr "The rule on all products does not appear in the history."
+
+msgid "Apăsați **Înregistrează prețurile acum** sau așteptați înregistrarea de noapte."
+msgstr "Click **Record Prices Now** or wait for the night recording."
+
+msgid "Aveți nevoie de dovada prețului de referință."
+msgstr "You need proof of the reference price."
+
+msgid "Păstrați istoricul; nu ștergeți înregistrări."
+msgstr "Keep the history; do not delete records."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Campanii pe site](campanii.md)"
+msgstr "[Discount campaigns on the website](campanii.md)"
+
+msgid "[Configurare liste de preț](../vanzari/configurare-liste-de-pret.md)"
+msgstr "[Pricelist configuration](../vanzari/configurare-liste-de-pret.md)"
+
+msgid "[Comandă de vânzare cu reducere](../vanzari/comanda-de-vanzare-cu-reducere.md)"
+msgstr "[Sales order with a discount](../vanzari/comanda-de-vanzare-cu-reducere.md)"
+
+msgid "[Comandă online în calitate de client](comanda-online-in-calitate-de-client.md)"
+msgstr "[Order online as a customer](comanda-online-in-calitate-de-client.md)"
+
