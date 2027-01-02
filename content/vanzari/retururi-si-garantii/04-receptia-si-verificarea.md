@@ -25,15 +25,19 @@ Nu scanați din nou o cerere **Verificată**. Scanarea o readuce la **Primit** �
 
 ## 2. Dați verdictul
 
-- Verificați **Cantitate primită**. Odoo o completează cu cantitatea cerută, iar **Cantitate lipsă** arată diferența.
+- Verificați **Cantitate primită**. Odoo o completează cu cantitatea cerută. Dacă au venit mai puține bucăți, corectați-o, iar **Cantitate lipsă** arată diferența.
 - Selectați pe fiecare linie **Verdict**: **Bun, se repune în stoc**, **Defect confirmat**, **Nu are defectul reclamat**, **Deteriorat de client sau la transport** sau **Nu a ajuns în colet**.
 - Apăsați **Verificat**. Dacă toate produsele sunt bune, apăsați **Toate sunt bune**. Butonul înlocuiește și verdictele deja alese cu **Bun**.
 
 ![Cererea primită, cu butonul Toate sunt bune și coloana Verdict](../images/rm_14_verificare.png)
 
+Suma de returnat și nota de credit urmează cantitatea primită, nu pe cea cerută. Un produs cu verdictul **Nu a ajuns în colet** nu se creditează.
+
 Fără verdict pe fiecare produs, Odoo nu trece mai departe și afișează **Pune verdictul pe fiecare produs**.
 
 ## 3. Repuneți marfa în stoc
+
+Dacă înapoiați banii, îi păstrați în contul clientului sau faceți un schimb pe o comandă nouă, puteți trece direct la [rezolvarea cererii](05-rezolvarea-si-inchiderea.md). Acolo, butonul **Primește și creditează** face și transferul de retur. În celelalte cazuri, urmați pașii de mai jos.
 
 Alegeți **Rezolvare** înainte de **Repune în stoc** dacă există produse defecte și o locație pentru marfa defectă.
 
@@ -64,3 +68,5 @@ Dacă locația nu este setată și există și produse bune, Odoo lasă o notă 
 | Ați anulat transferul de retur | apăsați din nou **Repune în stoc**; transferul nou se leagă de cerere |
 
 Următorul articol: [Rezolvarea și închiderea cererii](05-rezolvarea-si-inchiderea.md).
+
+**Proces:** VZ025

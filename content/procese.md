@@ -370,6 +370,7 @@ procese/vanzari
 | VZ022 | Facturare pe etape (milestones) per proiect | [Facturare pe etape de proiect](vanzari/facturare-pe-etape.md) |
 | VZ023 | Confirmare comercială („accept client”) fără impact imediat pe stoc | [Faze ale comenzilor de vânzare](vanzari/faze-comenzi.md) |
 | VZ024 | Retragere produse din comandă (drept de retragere) | [Retragerea clientului din contract](vanzari/retragere.md) |
+| VZ025 | [Retururi și garanții cu cerere de retur (RMA)](procese/vz025.md) | [Retururi și garanții (RMA)](vanzari/retururi-si-garantii/01-retururi-si-garantii-rma.md)<br>[Cererea de retur din contul clientului](vanzari/retururi-si-garantii/02-cererea-de-retur-din-portal.md)<br>[Aprobarea cererii și trimiterea coletului](vanzari/retururi-si-garantii/03-aprobarea-si-trimiterea-coletului.md)<br>[Recepția coletului și verificarea produselor](vanzari/retururi-si-garantii/04-receptia-si-verificarea.md)<br>[Rezolvarea și închiderea cererii](vanzari/retururi-si-garantii/05-rezolvarea-si-inchiderea.md) |
 
 ## Website
 

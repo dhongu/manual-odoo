@@ -25,7 +25,7 @@ Un model de reconciliere rezolvă ambele probleme: trece plățile pe contul 421
 
 Semnul `^` cere ca descrierea să înceapă cu acest text. Dacă banca scrie altceva la început, folosiți **Conține**.
 
-:::{warning}
+:::{danger}
 Alegeți o condiție cât mai strictă. Anonimizarea șterge descrierea originală, deci o plată prinsă din greșeală nu mai poate fi recunoscută în Odoo.
 :::
 
