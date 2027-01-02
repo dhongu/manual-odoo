@@ -1,0 +1,322 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Plata online cu cardul"
+msgstr "Online card payment"
+
+msgid "Clientul care plătește cu cardul în magazinul online își achită comanda pe loc. Dumneavoastră vedeți comanda confirmată și încasarea înregistrată, fără să urmăriți extrasul pentru fiecare client. Cardul se introduce pe pagina sau în fereastra procesatorului de plăți (banca sau firma cu care aveți contract)."
+msgstr "A customer who pays by card in the online store pays for the order immediately. You see the confirmed order and the recorded payment. You do not have to follow the bank statement for each customer. The customer enters the card on the page or in the window of the payment provider (the bank or company that you have a contract with)."
+
+msgid "Articolul descrie pașii comuni tuturor procesatorilor: ce pregătiți, cum configurați, ce vede clientul, cum urmăriți plata și cum restituiți banii. Particularitățile fiecăruia sunt în [Plata cu cardul: procesatori](plata-card-procesatori.md). Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "This article describes the steps that are common to all providers: what to prepare, how to configure, what the customer sees, how to track the payment and how to refund the money. The particularities of each provider are in [Card payment: providers](plata-card-procesatori.md). The screens appear only if the features are installed in your database."
+
+msgid "În exemplu, clientul Andrei Demo cumpără 2 scaune de birou a câte 450,00 lei fără TVA, în total **1.089,00 lei** cu TVA 21%."
+msgstr "In the example, the customer Andrei Demo buys 2 office chairs at 450.00 lei each without VAT, **1,089.00 lei** in total with 21% VAT."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Cereți de la bancă sau de la procesator:"
+msgstr "Ask the bank or the provider for:"
+
+msgid "contractul pentru plăți online și monedele permise de el;"
+msgstr "the contract for online payments and the currencies that it allows;"
+
+msgid "datele de acces pentru mediul de test și, separat, pentru producție;"
+msgstr "the credentials for the test environment and, separately, for the live environment;"
+
+msgid "modul de încasare: imediată sau în doi pași (autorizare, apoi capturare);"
+msgstr "the collection mode: immediate or in two steps (authorization, then capture);"
+
+msgid "cum se fac rambursările și în ce termen;"
+msgstr "how refunds are made and within what time;"
+
+msgid "dacă trebuie să primească de la dumneavoastră o adresă de notificare."
+msgstr "whether it must receive a notification address from you."
+
+msgid "Mai aveți nevoie de un site accesibil din internet prin HTTPS, cu domeniul corect, ca procesatorul să poată trimite rezultatul plății. Produsele și livrarea trebuie să fie configurate. Aveți nevoie de drepturi de administrator contabil."
+msgstr "You also need a website that is accessible from the internet over HTTPS, with the correct domain, so that the provider can send the payment result. The products and the delivery must be configured. You need accounting administrator rights."
+
+msgid "1. Deschideți furnizorul de plată"
+msgstr "1\\. Open the payment provider"
+
+msgid "Mergeți la **Contabilitate (sau Facturare) → Configurare → Plăți online**. Din aplicația site-ului, drumul este **Pagină web → Configurare → Comerț electronic → Plăți**. Fiecare procesator are un card cu două etichete: mediul (**Testează** sau **Producție**) și vizibilitatea (**Publicat** sau **Nepublicat**). Deschideți procesatorul cu care aveți contract ①. Furnizorul **Demo** ② este doar pentru încercări, nu încasează bani."
+msgstr "Go to **Accounting (or Invoicing) → Configuration → Online Payments**. From the website application, the path is **Website → Configuration → eCommerce → Payments**. Each provider has a card with two labels: the environment (**Test** or **Live**) and the visibility (**Published** or **Unpublished**). Open the provider that you have a contract with ①. The **Demo** provider ② is only for trials and does not collect money."
+
+msgid "![Lista furnizorilor de plată, cu BT iPay și Demo încadrați](images/crd_01_furnizori.png)"
+msgstr "![List of payment providers, with BT iPay and Demo highlighted](images/crd_01_furnizori.png)"
+
+msgid "Lista furnizorilor de plată, cu BT iPay și Demo încadrați"
+msgstr "List of payment providers, with BT iPay and Demo highlighted"
+
+msgid "2. Completați datele de acces și jurnalul"
+msgstr "2\\. Fill in the credentials and the journal"
+
+msgid "Cât timp bifa **Producție** ① este goală, formularul poartă panglica **Mod testare** și folosește mediul de test. În fila **Configurare**, completați datele primite de la procesator. La BT iPay, ele sunt **Utilizator BT iPay** ② și **Parolă BT iPay** ③. Alegeți **Jurnal plată** ④, un jurnal de bancă: aici se înregistrează încasările. Butonul **Publicat / Nepublicat** ⑤ arată dacă furnizorul apare în magazin."
+msgstr "While the **Live** checkbox ① is not selected, the form has the **Test Mode** ribbon and uses the test environment. On the **Configuration** tab, fill in the data that you received from the provider. For BT iPay, these are **BT iPay User** ② and **BT iPay Password** ③. Select **Payment Journal** ④, a bank journal: the payments are recorded there. The **Published / Unpublished** button ⑤ shows whether the provider appears in the store."
+
+msgid "![Fila Configurare a furnizorului BT iPay, cu câmpurile de acces goale](images/crd_02_configurare.png)"
+msgstr "![Configuration tab of the BT iPay provider, with empty credential fields](images/crd_02_configurare.png)"
+
+msgid "Fila Configurare a furnizorului BT iPay, cu câmpurile de acces goale"
+msgstr "Configuration tab of the BT iPay provider, with empty credential fields"
+
+msgid "Verificați în jurnalul ales, în fila **Plăți de Primit**, că metoda procesatorului are completat **Cont Plată**. Banii stau în acest cont de decontare până când apar în extrasul de bancă."
+msgstr "In the selected journal, on the **Incoming Payments** tab, check that the provider's method has **Payment Account** filled in. The money stays in this outstanding account until it appears on the bank statement."
+
+msgid "În fila **Restricții**, limitați **Monede** la cele din contract. Un câmp gol înseamnă toate monedele pe care le permite procesatorul. Tot aici puteți limita țările și suma."
+msgstr "On the **Restrictions** tab, limit **Currencies** to those in the contract. An empty field means all the currencies that the provider allows. You can also limit the countries and the amount there."
+
+msgid "Când bifați sau debifați **Producție**, Odoo publică, respectiv retrage automat furnizorul. Nu lăsați un furnizor în mod de testare publicat pe un magazin deschis publicului: oricine cunoaște un card de test ar putea confirma comenzi."
+msgstr "When you select or clear **Live**, Odoo automatically publishes or unpublishes the provider. Do not leave a provider in test mode published on a store that is open to the public: anyone who knows a test card could confirm orders."
+
+msgid "3. Testați, apoi treceți în producție"
+msgstr "3\\. Test, then go live"
+
+msgid "Cu datele de test, publicați furnizorul doar pe durata încercării și parcurgeți o comandă."
+msgstr "With the test data, publish the provider only for the duration of the trial and complete an order."
+
+msgid "Treceți datele de producție, bifați **Producție** și verificați că starea este **Publicat**."
+msgstr "Enter the live data, select **Live** and check that the state is **Published**."
+
+msgid "Faceți o comandă cu o sumă mică, plătită cu un card real."
+msgstr "Make an order for a small amount, paid with a real card."
+
+msgid "Verificați tranzacția, încasarea și, după câteva zile, intrarea banilor în bancă."
+msgstr "Check the transaction, the payment and, after a few days, the arrival of the money in the bank."
+
+msgid "Rambursați suma, din Odoo sau din contul procesatorului."
+msgstr "Refund the amount, from Odoo or from the provider account."
+
+msgid "4. Ce vede clientul"
+msgstr "4\\. What the customer sees"
+
+msgid "La pasul de plată, clientul alege furnizorul ① și apasă **Pay now** ③. Textul butonului se configurează și poate apărea în engleză. Furnizorul Demo afișează și lista **Status plată** ②, cu care alegeți rezultatul simulat. La un procesator real, clientul ajunge pe pagina sau în fereastra lui, unde introduce cardul și trece de autentificarea băncii."
+msgstr "At the payment step, the customer selects the provider ① and clicks **Pay now** ③. The button text can be configured and can be in English in all interface languages. The Demo provider also shows the **Payment Status** list ②, where you select the simulated result. With a real provider, the customer goes to its page or window, enters the card there and completes the bank authentication."
+
+msgid "![Pasul de plată din magazin cu furnizorul Demo](images/crd_03_plata_magazin.png)"
+msgstr "![Payment step in the store with the Demo provider](images/crd_03_plata_magazin.png)"
+
+msgid "Pasul de plată din magazin cu furnizorul Demo"
+msgstr "Payment step in the store with the Demo provider"
+
+msgid "După plată, clientul vede numărul comenzii, suma și mesajul **Plata dvs. a fost procesată.**"
+msgstr "After the payment, the customer sees the order number, the amount and the message **Your payment has been processed.**"
+
+msgid "![Pagina de confirmare a comenzii după plata reușită](images/crd_04_confirmare.png)"
+msgstr "![Order confirmation page after a successful payment](images/crd_04_confirmare.png)"
+
+msgid "Pagina de confirmare a comenzii după plata reușită"
+msgstr "Order confirmation page after a successful payment"
+
+msgid "5. Verificați comanda și încasarea"
+msgstr "5\\. Check the order and the payment"
+
+msgid "Deschideți comanda din **Pagină web → Comerț electronic → Comenzi → Comenzi**. La o plată reușită, comanda este **Comandă de vânzare** ①. În istoric apare mesajul că plata a fost înregistrată, cu legătură spre ea ②."
+msgstr "Open the order from **Website → eCommerce → Orders → Orders**. After a successful payment, the order is a **Sales Order** ①. The history shows the message that the payment has been recorded, with a link to it ②."
+
+msgid "![Comanda confirmată, cu legătura spre plata înregistrată](images/crd_05_comanda.png)"
+msgstr "![Confirmed order, with the link to the recorded payment](images/crd_05_comanda.png)"
+
+msgid "Comanda confirmată, cu legătura spre plata înregistrată"
+msgstr "Confirmed order, with the link to the recorded payment"
+
+msgid "Dacă în baza dumneavoastră comenzile se confirmă la prima plată, o plată parțială confirmă și ea comanda. Comparați suma tranzacției cu totalul comenzii înainte de livrare."
+msgstr "If orders in your database are confirmed at the first payment, a partial payment also confirms the order. Compare the transaction amount with the order total before delivery."
+
+msgid "Tranzacția se deschide din legătura din istoricul comenzii sau din butonul **Tranzacții** de pe furnizor (scoateți filtrul ca să vedeți și plățile neconfirmate). Starea ① spune ce s-a întâmplat. **Referință furnizor** ② este codul cu care găsiți plata la procesator. Fila **Contabilitate** ③ duce la încasare."
+msgstr "Open the transaction from the link in the order history or from the **Transactions** button on the provider (remove the filter to see the unconfirmed payments too). The state ① tells you what happened. **Provider Reference** ② is the code that you use to find the payment at the provider. The **Accounting** tab ③ leads to the payment."
+
+msgid "![Tranzacția de plată în starea Confirmat](images/crd_06_tranzactie.png)"
+msgstr "![Payment transaction in the Confirmed state](images/crd_06_tranzactie.png)"
+
+msgid "Tranzacția de plată în starea Confirmat"
+msgstr "Payment transaction in the Confirmed state"
+
+msgid "Starea tranzacției"
+msgstr "Transaction state"
+
+msgid "Ce înseamnă"
+msgstr "What it means"
+
+msgid "Ciornă"
+msgstr "Draft"
+
+msgid "Clientul a pornit plata, dar nu există încă un răspuns."
+msgstr "The customer started the payment, but there is no answer yet."
+
+msgid "În așteptare"
+msgstr "Pending"
+
+msgid "Procesatorul sau banca nu a dat rezultatul final. Comanda este **Ofertă trimisă**."
+msgstr "The provider or the bank has not given the final result. The order is in the **Quotation Sent** state."
+
+msgid "Autorizat"
+msgstr "Authorized"
+
+msgid "Suma este blocată pe card, dar neîncasată. Comanda este confirmată."
+msgstr "The amount is blocked on the card, but not collected. The order is confirmed."
+
+msgid "Confirmat"
+msgstr "Confirmed"
+
+msgid "Plata este făcută și se creează încasarea."
+msgstr "The payment is made and the payment record is created."
+
+msgid "Anulat(ă)"
+msgstr "Canceled"
+
+msgid "Plata a fost abandonată, refuzată sau autorizarea a fost anulată."
+msgstr "The payment was abandoned or refused, or the authorization was voided."
+
+msgid "Eroare"
+msgstr "Error"
+
+msgid "Plata a eșuat sau răspunsul nu corespunde. Comanda nu se confirmă."
+msgstr "The payment failed or the response does not match. The order is not confirmed."
+
+msgid "La o plată confirmată, Odoo creează o încasare în starea **Plătit**. În exemplu, nota este 512102 (încasări în curs de decontare) = 4111 cu 1.089,00 lei. Conturile pot diferi după configurarea jurnalului. Suma ajunge în contul bancar la reconcilierea extrasului (vedeți [Importul extraselor bancare](../contabilitate/importul-extraselor-bancare.md)). Potriviți încasările la valoarea brută. Comisionul reținut se înregistrează pe 627, după factura sau raportul procesatorului; regimul de TVA se ia tot din acel document."
+msgstr "For a confirmed payment, Odoo creates a payment in the **Paid** state. In the example, the entry is 512102 (receipts in transit) = 4111 for 1,089.00 lei. The accounts can differ depending on the journal configuration. The amount reaches the bank account when you reconcile the statement (see [Importing bank statements](../contabilitate/importul-extraselor-bancare.md)). Match the payments at gross value. Record the withheld fee on account 627, based on the invoice or report of the provider; take the VAT treatment from the same document."
+
+msgid "Plata primită înainte de livrare este avans, iar TVA devine exigibilă la încasare. Emiteți factura cel târziu în ziua de 15 a lunii următoare. Dacă livrați și facturați în aceeași lună, ajunge factura finală. Dacă livrați în altă lună, emiteți [factura de avans](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md). Trimiteți factura în RO e-Factura și pentru persoane fizice, în 5 zile lucrătoare de la emitere."
+msgstr "In Romania, a payment received before delivery is a down payment, and VAT becomes chargeable when you collect it. Issue the invoice by the 15th of the following month at the latest. If you deliver and invoice in the same month, the final invoice is enough. If you deliver in another month, issue the [down payment invoice](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md). Send the invoice to RO e-Factura, also for individuals, within 5 working days from the issue date."
+
+msgid "Factura nu se emite singură, decât dacă bifați **Facturare automată** în **Pagină web → Configurare → Setări**. Cu această bifă, comanda plătită integral primește direct factura finală, chiar dacă nu este livrată. Altfel, o creați de pe comandă. Vedeți [Încasarea comenzilor de vânzare](../vanzari/incasarea-comenzilor.md)."
+msgstr "The invoice is not issued automatically, unless you select **Automatic Invoicing** in **Website → Configuration → Settings**. With this option, a fully paid order gets the final invoice directly, even if it is not delivered. Otherwise, create the invoice from the order. See [Collecting payment for sales orders](../vanzari/incasarea-comenzilor.md)."
+
+msgid "6. Capturați suma autorizată"
+msgstr "6\\. Capture the authorized amount"
+
+msgid "Cu **Captați Valoarea Manual** bifat în fila **Configurare** (numai la procesatorii care permit), plata rămâne **Autorizat**. Pe comandă apar **Captați Tranzacție** ① și **Tranzacție nulă** ②."
+msgstr "With **Capture Amount Manually** selected on the **Configuration** tab (only for providers that allow it), the payment stays **Authorized**. **Capture Transaction** ① and **Void Transaction** ② appear on the order."
+
+msgid "![Comanda cu butoanele de capturare și de anulare a autorizării](images/crd_07_capturare.png)"
+msgstr "![Order with the buttons to capture and to void the authorization](images/crd_07_capturare.png)"
+
+msgid "Comanda cu butoanele de capturare și de anulare a autorizării"
+msgstr "Order with the buttons to capture and to void the authorization"
+
+msgid "**Captați Tranzacție** deschide fereastra **Capturare**. Verificați **Valoare de Capturat** și apăsați **Capturare**. Încasarea se creează abia acum, pe o tranzacție nouă cu prefixul **P-**."
+msgstr "**Capture Transaction** opens the **Capture** window. Check **Amount To Capture** and click **Capture**. The payment is created only now, on a new transaction with the **P-** prefix."
+
+msgid "**Tranzacție nulă** eliberează suma de pe card. Folosiți-o dacă nu livrați."
+msgstr "**Void Transaction** releases the amount on the card. Use it if you do not deliver."
+
+msgid "Autorizarea expiră după termenul băncii, deci capturați la livrare, nu peste săptămâni. Starea se poate actualiza cu o mică întârziere."
+msgstr "The authorization expires after the bank's time limit, so capture at delivery, not weeks later. The state can be updated with a short delay."
+
+msgid "7. Rambursați plata"
+msgstr "7\\. Refund the payment"
+
+msgid "Deschideți încasarea și apăsați **Retur**. În fereastra **Rambursare**, completați **Valoare de rambursare** ① și apăsați **Retur** ②. În exemplu, clientul returnează un scaun, deci 544,50 lei. Butonul există numai la procesatorii care permit rambursarea din Odoo."
+msgstr "Open the payment and click **Refund**. In the **Refund** window, fill in **Refund Amount** ① and click **Refund** ②. In the example, the customer returns one chair, so 544.50 lei. The button exists only for providers that allow refunds from Odoo."
+
+msgid "![Fereastra de rambursare cu suma de 544,50 lei](images/crd_08_rambursare.png)"
+msgstr "![Refund window with the amount of 544.50 lei](images/crd_08_rambursare.png)"
+
+msgid "Fereastra de rambursare cu suma de 544,50 lei"
+msgstr "Refund window with the amount of 544.50 lei"
+
+msgid "Odoo creează tranzacția **R-** cu sumă negativă ②. Când ajunge **Confirmat** ①, se înregistrează plata de restituire: 4111 = 512102 cu 544,50 lei. Mai puteți rambursa cel mult restul de 544,50 lei."
+msgstr "Odoo creates the **R-** transaction with a negative amount ②. When it reaches **Confirmed** ①, the refund payment is recorded: 4111 = 512102 for 544.50 lei. You can still refund at most the remaining 544.50 lei."
+
+msgid "![Tranzacția de rambursare în starea Confirmat](images/crd_09_retur.png)"
+msgstr "![Refund transaction in the Confirmed state](images/crd_09_retur.png)"
+
+msgid "Tranzacția de rambursare în starea Confirmat"
+msgstr "Refund transaction in the Confirmed state"
+
+msgid "Rambursarea nu schimbă comanda și nu emite factură de stornare. Dacă ați facturat, emiteți stornarea din factură și reconciliați-o cu plata de restituire. Dacă marfa a fost livrată, dar nefacturată, emiteți întâi factura. Dacă ați restituit un avans nefacturat, stabiliți cu contabilul cum se declară TVA."
+msgstr "The refund does not change the order and does not issue a credit note. If you invoiced, issue the credit note from the invoice and reconcile it with the refund payment. If the goods were delivered but not invoiced, issue the invoice first. If you refunded a down payment that was not invoiced, agree with your accountant how to declare the VAT."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Clientul plătește cu cardul la sediu sau la livrarea cu mașina firmei"
+msgstr "The customer pays by card at your premises or on delivery by the company vehicle"
+
+msgid "Emiteți bon fiscal. Pentru comenzile plătite online și expediate, confirmați cu contabilul că vi se aplică excepția pentru vânzarea prin corespondență."
+msgstr "In Romania, issue a fiscal receipt. For orders that are paid online and shipped, confirm with your accountant that the exception for mail order sales applies to you."
+
+msgid "Firma aplică TVA la încasare"
+msgstr "The company uses cash-basis VAT"
+
+msgid "Odoo folosește data plății. Comparați-o cu data din extras; dacă sunt în luni diferite, corectați data plății înainte de decontul de TVA."
+msgstr "Odoo uses the payment date. Compare it with the date on the statement; if they are in different months, correct the payment date before the VAT return."
+
+msgid "Tranzacția rămâne **În așteptare**"
+msgstr "The transaction stays **Pending**"
+
+msgid "Verificați plata în contul procesatorului. Nu livrați până nu este **Confirmat**."
+msgstr "Check the payment in the provider account. Do not deliver until it is **Confirmed**."
+
+msgid "Plata apare cu **Eroare**"
+msgstr "The payment shows **Error**"
+
+msgid "Comanda nu este confirmată și clientul poate reîncerca. Citiți motivul pe tranzacție."
+msgstr "The order is not confirmed and the customer can try again. Read the reason on the transaction."
+
+msgid "Clientul a închis fereastra procesatorului"
+msgstr "The customer closed the provider window"
+
+msgid "Banii pot fi totuși luați. Verificați în contul procesatorului înainte de a contacta clientul sau de a anula comanda."
+msgstr "The money can still be taken. Check in the provider account before you contact the customer or cancel the order."
+
+msgid "Suma sau moneda din răspuns diferă de tranzacție"
+msgstr "The amount or currency in the response differs from the transaction"
+
+msgid "Tranzacția trece în **Eroare** la procesatorii care trimit aceste date. Verificați suma încasată și nu confirmați manual fără ea."
+msgstr "The transaction goes to **Error** for providers that send this data. Check the collected amount and do not confirm manually without it."
+
+msgid "Totalul comenzii s-a modificat după plată"
+msgstr "The order total changed after the payment"
+
+msgid "Comparați totalul cu suma tranzacției. Încasați diferența separat sau rambursați surplusul."
+msgstr "Compare the total with the transaction amount. Collect the difference separately or refund the surplus."
+
+msgid "Notificarea nu ajunge"
+msgstr "The notification does not arrive"
+
+msgid "Verificați domeniul, HTTPS și adresa de notificare din contul procesatorului. Vedeți articolul despre procesatori."
+msgstr "Check the domain, HTTPS and the notification address in the provider account. See the article about providers."
+
+msgid "Furnizorul nu apare în magazin"
+msgstr "The provider does not appear in the store"
+
+msgid "Verificați că este **Publicat** și că moneda, țara și suma trec de restricții."
+msgstr "Check that it is **Published** and that the currency, the country and the amount pass the restrictions."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Plata cu cardul: procesatori](plata-card-procesatori.md)"
+msgstr "[Card payment: providers](plata-card-procesatori.md)"
+
+msgid "[Comandă online în calitate de client](comanda-online-in-calitate-de-client.md)"
+msgstr "[Order online as a customer](comanda-online-in-calitate-de-client.md)"
+
+msgid "[Comandă de vânzare cu factură de avans](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md)"
+msgstr "[Sales order with a down payment invoice](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md)"
+
+msgid "[Facturi de avans cu TVA](../contabilitate/facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md)"
+msgstr "[Advance invoices with VAT](../contabilitate/facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.md)"
+

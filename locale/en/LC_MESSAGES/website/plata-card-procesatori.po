@@ -1,0 +1,319 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Plata cu cardul: procesatori"
+msgstr "Card payment: providers"
+
+msgid "Pașii comuni sunt în [Plata online cu cardul](plata-card.md). Aici găsiți ce diferă de la un procesator la altul: datele de acces, monedele, capturarea, rambursarea și adresele de notificare. Folosiți numai rândul procesatorului cu care aveți contract. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The common steps are in [Online card payment](plata-card.md). Here you find what differs from one provider to another: the credentials, the currencies, the capture, the refund and the notification addresses. Use only the row of the provider that you have a contract with. The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Aveți contractul și datele de acces de test și de producție."
+msgstr "You have the contract and the test and live credentials."
+
+msgid "Știți că datele se scriu în fila **Configurare**, la **Date autentificare**."
+msgstr "You know that the data is entered on the **Configuration** tab, under **Credentials**."
+
+msgid "Aveți un domeniu public cu HTTPS."
+msgstr "You have a public domain with HTTPS."
+
+msgid "1. Comparați procesatorii"
+msgstr "1\\. Compare the providers"
+
+msgid "Procesator"
+msgstr "Provider"
+
+msgid "Date cerute (numele de pe ecran)"
+msgstr "Required data (names on the screen)"
+
+msgid "Monede"
+msgstr "Currencies"
+
+msgid "Capturare manuală"
+msgstr "Manual capture"
+
+msgid "Rambursare din Odoo"
+msgstr "Refund from Odoo"
+
+msgid "BT iPay"
+msgstr "BT iPay"
+
+msgid "Utilizator BT iPay, Parolă BT iPay, Mod Bt"
+msgstr "BT iPay User, BT iPay Password, Bt Mode"
+
+msgid "RON, EUR, USD"
+msgstr "RON, EUR, USD"
+
+msgid "Da, o singură dată"
+msgstr "Yes, only once"
+
+msgid "Nu"
+msgstr "No"
+
+msgid "EuPlatesc.ro"
+msgstr "EuPlatesc.ro"
+
+msgid "ID Comerciant, Cheie EuPlatesc.ro"
+msgstr "Merchant ID, EuPlatesc.ro Key"
+
+msgid "Fără limită în Odoo"
+msgstr "No limit in Odoo"
+
+msgid "Global Payments"
+msgstr "Global Payments"
+
+msgid "App ID, App Key, Nume cont, Țara comerciantului"
+msgstr "App ID, App Key, Account Name, Merchant Country"
+
+msgid "AUD, BGN, CAD, CHF, CZK, DKK, EUR, GBP, HUF, NOK, NZD, PLN, RON, SEK, USD"
+msgstr "AUD, BGN, CAD, CHF, CZK, DKK, EUR, GBP, HUF, NOK, NZD, PLN, RON, SEK, USD"
+
+msgid "Da, integral"
+msgstr "Yes, in full"
+
+msgid "Totală și parțială"
+msgstr "Full and partial"
+
+msgid "GP webpay"
+msgstr "GP webpay"
+
+msgid "Număr comerciant, Procesator, Cheie privată, Parola cheii private, Certificat GP webpay"
+msgstr "Merchant Number, Acquirer, Private Key, Private Key Password, GP webpay Certificate"
+
+msgid "CZK, EUR, GBP, HUF, PLN, RON, USD"
+msgstr "CZK, EUR, GBP, HUF, PLN, RON, USD"
+
+msgid "ING WebPay"
+msgstr "ING WebPay"
+
+msgid "Utilizator ING WebPay, Parolă ING WebPay"
+msgstr "ING WebPay Username, ING WebPay Password"
+
+msgid "RON, EUR"
+msgstr "RON, EUR"
+
+msgid "Libra Pay"
+msgstr "Libra Pay"
+
+msgid "Terminal, Cheie, Nume comerciant, URL comerciant, Cod comerciant, E-mail comerciant"
+msgstr "Terminal, Key, Merchant name, Merchant URL, Merchant, Merchant Email"
+
+msgid "NETOPIA Payments (MobilPay)"
+msgstr "NETOPIA Payments (MobilPay)"
+
+msgid "Semnătură, API Key, Cheie publică NETOPIA"
+msgstr "Signature, API Key, NETOPIA Public Key"
+
+msgid "Monri (Payten)"
+msgstr "Monri (Payten)"
+
+msgid "Monri Authenticity Token, Monri Merchant Key"
+msgstr "Monri Authenticity Token, Monri Merchant Key"
+
+msgid "PayU România"
+msgstr "PayU România"
+
+msgid "Cod comerciant, Cheie secretă"
+msgstr "Merchant Code, Secret Key"
+
+msgid "PlatiOnline"
+msgstr "PlatiOnline"
+
+msgid "F_LOGIN, Site / POS, RSA Public AUTH, IV AUTH, RSA Private ITSN, IV ITSN"
+msgstr "F_LOGIN, Website / POS, RSA Public AUTH, IV AUTH, RSA Private ITSN, IV ITSN"
+
+msgid "Revolut"
+msgstr "Revolut"
+
+msgid "Cheie API Revolut, Revolut Public Key, Revolut Flow"
+msgstr "Revolut Api Key, Revolut Public Key, Revolut Flow"
+
+msgid "Cele din contul Revolut"
+msgstr "Those of the Revolut account"
+
+msgid "Nu se poate activa"
+msgstr "Cannot be enabled"
+
+msgid "Viva.com"
+msgstr "Viva.com"
+
+msgid "ID client și Secret client Smart Checkout, ID comerciant, Cheie API, Cod sursă"
+msgstr "Smart Checkout Client ID and Smart Checkout Client Secret, Merchant ID, API Key, Source Code"
+
+msgid "CZK, DKK, EUR, GBP, HUF, PLN, RON, SEK"
+msgstr "CZK, DKK, EUR, GBP, HUF, PLN, RON, SEK"
+
+msgid "xMoney (Twispay)"
+msgstr "xMoney (Twispay)"
+
+msgid "ID site, Cheie privată"
+msgstr "Site ID, Private Key"
+
+msgid "CHF, EUR, GBP, ILS, RON, USD"
+msgstr "CHF, EUR, GBP, ILS, RON, USD"
+
+msgid "„Fără limită în Odoo” nu înseamnă că procesatorul acceptă orice monedă. Completați **Monede** în fila **Restricții** cu cele din contract."
+msgstr "“No limit in Odoo” does not mean that the provider accepts any currency. Fill in **Currencies** on the **Restrictions** tab with those in the contract."
+
+msgid "Unde rambursarea din Odoo lipsește, restituiți banii din contul procesatorului. Apoi emiteți stornarea și înregistrați în Odoo plata de restituire."
+msgstr "Where refunds from Odoo are not available, refund the money from the provider account. Then issue the credit note and record the refund payment in Odoo."
+
+msgid "2. Dați procesatorului adresa de notificare"
+msgstr "2\\. Give the provider the notification address"
+
+msgid "Notificarea este mesajul prin care procesatorul anunță rezultatul plății, chiar dacă clientul închide pagina. Adresele folosesc domeniul magazinului dumneavoastră."
+msgstr "The notification is the message that the provider uses to announce the payment result, even if the customer closes the page. The addresses use the domain of your store."
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "EuPlatesc.ro, Global Payments, GP webpay, NETOPIA"
+msgstr "EuPlatesc.ro, Global Payments, GP webpay, NETOPIA"
+
+msgid "Nimic: Odoo trimite adresele cu fiecare plată."
+msgstr "Nothing: Odoo sends the addresses with each payment."
+
+msgid "Nimic. Nu există notificare: rezultatul vine la întoarcerea clientului, iar Odoo reverifică la 15 minute plățile din ultimele 2 zile."
+msgstr "Nothing. There is no notification: the result arrives when the customer returns, and every 15 minutes Odoo checks again the payments from the last 2 days."
+
+msgid "Nimic. Odoo reverifică automat plățile nefinalizate; pe tranzacție puteți cere și manual starea."
+msgstr "Nothing. Odoo automatically checks the unfinished payments again; on the transaction you can also request the state manually."
+
+msgid "În portalul de comerciant, puneți adresa `https://<domeniul>/payment/libra_pay/ipn`."
+msgstr "In the merchant portal, enter the address `https://<domeniul>/payment/libra_pay/ipn`."
+
+msgid "Monri"
+msgstr "Monri"
+
+msgid "Cereți Monri să seteze notificarea pe `https://<domeniul>/payment/monri/webhook`."
+msgstr "Ask Monri to set the notification to `https://<domeniul>/payment/monri/webhook`."
+
+msgid "Copiați **URL IPN** în panoul PayU, cu formatul de notificare V4. Cereți activarea API V4."
+msgstr "Copy **IPN URL** into the PayU panel, with the V4 notification format. Ask for the V4 API to be enabled."
+
+msgid "Copiați **URL ITSN** în contul de comerciant, cu metoda POST, pentru site-ul dumneavoastră."
+msgstr "Copy **ITSN URL** into the merchant account, with the POST method, for your website."
+
+msgid "Cu cheia completată și site-ul public, apăsați **Generate your webhook**."
+msgstr "With the key filled in and the website public, click **Generate your webhook**."
+
+msgid "Creați în Viva.com cele două notificări cu **URL webhook** și setați la sursa de plată adresele de succes și eșec `https://<domeniul>/payment/viva/return`."
+msgstr "Create the two notifications in Viva.com with **Webhook URL** and set the success and failure addresses of the payment source to `https://<domeniul>/payment/viva/return`."
+
+msgid "xMoney"
+msgstr "xMoney"
+
+msgid "Copiați **URL notificare** în setările site-ului din xMoney."
+msgstr "Copy **Notification URL** into the website settings in xMoney."
+
+msgid "La PlatiOnline, formularul arată astfel: bifa **Producție** ①, datele de acces, începând cu **F_LOGIN** ②, și **URL ITSN** ③, pe care îl copiați cu butonul din dreapta. Domeniul din imagine este ascuns."
+msgstr "For PlatiOnline, the form looks like this: the **Live** checkbox ①, the credentials, starting with **F_LOGIN** ②, and **ITSN URL** ③, which you copy with the button on the right. The domain in the image is hidden."
+
+msgid "![Furnizorul PlatiOnline cu datele de acces goale și adresa de notificare](images/crd_10_plationline.png)"
+msgstr "![PlatiOnline provider with empty credentials and the notification address](images/crd_10_plationline.png)"
+
+msgid "Furnizorul PlatiOnline cu datele de acces goale și adresa de notificare"
+msgstr "PlatiOnline provider with empty credentials and the notification address"
+
+msgid "La Libra Pay, câmpurile apar fără etichete. Completați-le în ordinea: ① **Terminal**, ② cheia, ③ numele comerciantului, ④ adresa site-ului comerciantului, ⑤ codul comerciantului, ⑥ e-mailul comerciantului."
+msgstr "For Libra Pay, the fields appear without labels. Fill them in this order: ① **Terminal**, ② the key, ③ the merchant name, ④ the merchant website address, ⑤ the merchant code, ⑥ the merchant email."
+
+msgid "![Furnizorul Libra Pay cu cele șase câmpuri de acces](images/crd_11_librapay.png)"
+msgstr "![Libra Pay provider with the six credential fields](images/crd_11_librapay.png)"
+
+msgid "Furnizorul Libra Pay cu cele șase câmpuri de acces"
+msgstr "Libra Pay provider with the six credential fields"
+
+msgid "Cheia Libra Pay se vede în clar pe ecran. Limitați accesul la formular la persoane de încredere."
+msgstr "The Libra Pay key is visible in clear text on the screen. Limit access to the form to trusted persons."
+
+msgid "3. Țineți cont de particularități"
+msgstr "3\\. Take the particularities into account"
+
+msgid "**BT iPay.** **Mod Bt** alege încasarea într-un pas sau în doi pași. La capturare, dacă o parte din comandă este deja încasată altfel, Odoo capturează numai restul."
+msgstr "**BT iPay.** **Bt Mode** selects collection in one step or in two steps. At capture, if part of the order is already collected in another way, Odoo captures only the rest."
+
+msgid "**EuPlatesc.ro.** Datele de acces sunt obligatorii numai în producție."
+msgstr "**EuPlatesc.ro.** The credentials are required only in the live environment."
+
+msgid "**Global Payments și GP webpay.** Sunt contracte diferite: verificați dacă ați primit App ID și App Key sau număr de comerciant și chei. Butonul **Test Connection** verifică datele. La Global Payments, clientul trebuie să aibă e-mail."
+msgstr "**Global Payments and GP webpay.** These are different contracts: check whether you received App ID and App Key, or a merchant number and keys. The **Test Connection** button checks the data. For Global Payments, the customer must have an email address."
+
+msgid "**GP webpay.** Anularea unei autorizări poate fi refuzată dacă o cereți în altă zi."
+msgstr "**GP webpay.** Voiding an authorization can be refused if you request it on another day."
+
+msgid "**ING WebPay.** Un furnizor folosește o singură monedă. Pentru RON și EUR, duplicați furnizorul și folosiți al doilea set de date. Plata rapidă Google Pay cere datele Google Pay primite de la ING."
+msgstr "**ING WebPay.** One provider uses a single currency. For RON and EUR, duplicate the provider and use the second set of data. Google Pay quick payment requires the Google Pay data received from ING."
+
+msgid "**NETOPIA.** Furnizorul poate avea **Producție** deja bifat la instalare. Debifați-l pentru test. Google Pay și Apple Pay se activează la NETOPIA."
+msgstr "**NETOPIA.** The provider can have **Live** already selected at installation. Clear it for testing. Google Pay and Apple Pay are enabled at NETOPIA."
+
+msgid "**PayU România.** Clientul trebuie să aibă număr de telefon."
+msgstr "**PayU România.** The customer must have a phone number."
+
+msgid "**PlatiOnline.** O rambursare poate fi refuzată dacă depășește suma decontată sau termenul procesatorului."
+msgstr "**PlatiOnline.** A refund can be refused if it exceeds the settled amount or the provider's time limit."
+
+msgid "**Revolut.** **Revolut Flow** alege fereastra peste magazin sau redirecționarea. Bifa de capturare manuală se afișează, dar Odoo refuză activarea."
+msgstr "**Revolut.** **Revolut Flow** selects the window over the store or the redirect. The manual capture checkbox is displayed, but Odoo refuses to enable it."
+
+msgid "**Viva.com.** Suma minimă este de 0,30."
+msgstr "**Viva.com.** The minimum amount is 0.30."
+
+msgid "**Monri.** O plată refuzată sau abandonată poate rămâne **Ciornă** dacă notificarea nu este setată."
+msgstr "**Monri.** A refused or abandoned payment can stay in the **Draft** state if the notification is not set."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Clientul a plătit, dar tranzacția rămâne **În așteptare**"
+msgstr "The customer paid, but the transaction stays **Pending**"
+
+msgid "Verificați adresa de notificare și cheia. O cheie greșită face ca răspunsul să fie respins."
+msgstr "Check the notification address and the key. A wrong key causes the response to be rejected."
+
+msgid "Datele de test nu merg în producție"
+msgstr "The test data does not work in the live environment"
+
+msgid "Sunt separate: completați datele de producție când bifați **Producție**."
+msgstr "They are separate: fill in the live data when you select **Live**."
+
+msgid "ING raportează anulare după confirmare"
+msgstr "ING reports a cancellation after the confirmation"
+
+msgid "Tranzacția apare la **Necesită verificare manuală**. Verificați în contul ING și corectați comanda, factura și plata."
+msgstr "The transaction appears as **Needs Manual Check**. Check in the ING account and correct the order, the invoice and the payment."
+
+msgid "Moneda comenzii nu este acceptată"
+msgstr "The order currency is not accepted"
+
+msgid "Furnizorul nu apare. Alegeți alt furnizor sau altă listă de prețuri."
+msgstr "The provider does not appear. Select another provider or another pricelist."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Plata online cu cardul](plata-card.md)"
+msgstr "[Online card payment](plata-card.md)"
+
+msgid "[Comandă online în calitate de client](comanda-online-in-calitate-de-client.md)"
+msgstr "[Order online as a customer](comanda-online-in-calitate-de-client.md)"
+

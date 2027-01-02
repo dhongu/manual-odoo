@@ -1,0 +1,274 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "GDPR: registrul, cererile persoanelor și ștergerea datelor"
+msgstr "GDPR: the register, data subject requests and erasure of data"
+
+msgid "Aplicația **GDPR** ține în Odoo registrul activităților de prelucrare, cererile persoanelor vizate (cei ale căror date le prelucrați) și incidentele de securitate. O folosiți când un client cere o copie a datelor sale, o corectură sau ștergerea lor, și când trebuie să arătați cum prelucrați datele."
+msgstr "The **GDPR** app keeps in Odoo the records of processing activities, the requests of data subjects (the people whose data you process) and the security incidents. Use it when a customer asks for a copy of their data, a correction or the erasure of the data, and when you must show how you process data."
+
+msgid "Aplicația ține evidența, calculează termenele și oprește unele operații nepermise. Nu face evaluarea juridică și nu trimite nimic persoanei sau autorității. Consimțămintele sunt descrise în [GDPR: consimțăminte](gdpr-consimtaminte.md). Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The app keeps the records, calculates the deadlines and stops some operations that are not allowed. It does not make the legal assessment and does not send anything to the data subject or to the authority. Consents are described in [GDPR: consents](gdpr-consimtaminte.md). The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Publicați o politică de confidențialitate, ca în [GDPR: consimțăminte](gdpr-consimtaminte.md)."
+msgstr "Publish a privacy policy, as described in [GDPR: consents](gdpr-consimtaminte.md)."
+
+msgid "Stabiliți cine răspunde la cereri și cine are voie să exporte sau să șteargă date."
+msgstr "Decide who answers requests and who is allowed to export or erase data."
+
+msgid "1. Dați drepturile de acces"
+msgstr "1\\. Give the access rights"
+
+msgid "În **Setări → Utilizatori & Companii → Utilizatori**, deschideți utilizatorul și, la secțiunea **Servicii**, câmpul **GDPR** ① alegeți nivelul ②. Vedeți și [Utilizatori și drepturi de acces](utilizatori.md)."
+msgstr "In **Settings → Users & Companies → Users**, open the user. In the **Services** section, in the **GDPR** field ①, select the level ②. See also [Users and access rights](utilizatori.md)."
+
+msgid "![Drepturile unui utilizator, cu nivelul GDPR Utilizator](images/gdp_drepturi.png)"
+msgstr "![The rights of a user, with the GDPR level User](images/gdp_drepturi.png)"
+
+msgid "Drepturile unui utilizator, cu nivelul GDPR Utilizator"
+msgstr "The rights of a user, with the GDPR level User"
+
+msgid "**Utilizator** vede aplicația, înregistrează și retrage consimțăminte, creează cereri și incidente, începe și prelungește cereri."
+msgstr "**User** sees the app, records and withdraws consents, creates requests and incidents, starts and extends requests."
+
+msgid "**Administrator** poate în plus să țină registrul, politicile și setările, să exporte, să anonimizeze, să restricționeze, să închidă sau să respingă cereri. Un **Utilizator** nu vede butoanele acestea."
+msgstr "**Manager** can also maintain the register, the policies and the settings, export, anonymize, restrict, and close or reject requests. A **User** does not see these buttons."
+
+msgid "2. Completați setările și registrul"
+msgstr "2\\. Fill in the settings and the register"
+
+msgid "În **GDPR → Configurare → Setări** alegeți **Responsabil cu protecția datelor** ①, **Contact pentru protecția datelor** ② și **Autoritatea de supraveghere** ③. Toate trei se tipăresc pe registru. **Păstrare documente contabile** ④ este numărul de ani, socotiți de la 1 iulie a anului următor închiderii exercițiului în care s-a emis factura (Legea 82/1991, art. 25), în care un contact cu facturi nu poate fi șters. **Propune ștergerea contactelor inactive** este numărul de luni; 0 oprește funcția."
+msgstr "In **GDPR → Configuration → Settings**, select the **Data protection officer** ①, the **Privacy contact** ② and the **Supervisory authority** ③. All three are printed on the register. **Accounting retention** ④ is the number of years during which a contact with invoices cannot be erased. In Romania, the years are counted from 1 July of the year after the end of the financial year in which the invoice was issued (Law 82/1991, art. 25). **Propose erasure of inactive contacts** is the number of months; 0 turns the function off."
+
+msgid "![Setările GDPR, cu contactele pentru registru și păstrarea documentelor](images/gdp_setari.png)"
+msgstr "![The GDPR settings, with the contacts for the register and the retention of documents](images/gdp_setari.png)"
+
+msgid "Setările GDPR, cu contactele pentru registru și păstrarea documentelor"
+msgstr "The GDPR settings, with the contacts for the register and the retention of documents"
+
+msgid "Deschideți **GDPR → Registru**. Aveți patru activități de pornire: relații cu clienții și furnizorii, facturare și contabilitate, marketing și CNP. Verificați-le și adăugați activitățile firmei. Textele de pornire (scop, categorii, destinatari, referință legală) pot fi în engleză; rescrieți-le în română, deoarece apar pe registrul tipărit."
+msgstr "Open **GDPR → Register**. There are four starting activities: customer and supplier relations, invoicing and accounting, marketing, and the personal numeric code (CNP, the Romanian personal identification number). Check them and add the activities of your company. The starting texts (purpose, categories, recipients, legal reference) are delivered in English. Rewrite them in the language of your register, because they appear on the printed register."
+
+msgid "Verificați cu juristul dacă registrul este obligatoriu pentru firmă. Din 18 ianuarie 2027, firmele cu mai puțin de 1.000 de angajați îl țin numai pentru prelucrările care pot genera un risc ridicat sau pentru activitățile principale care cer un responsabil cu protecția datelor (Regulamentul (UE) 2026/2835)."
+msgstr "Check with your legal adviser whether the register is mandatory for your company. From 18 January 2027, companies with fewer than 1,000 employees keep it only for processing that is likely to result in a high risk, or for core activities that require a data protection officer (Regulation (EU) 2026/2835)."
+
+msgid "Apoi, în fila **Ștergere** ① a fiecărei activități, alegeți **La ștergere** ② și **Documente Odoo** ③. Lista de documente contează de două ori: ele apar în exportul datelor, iar la activitățile cu **Păstrează** blochează ștergerea."
+msgstr "Then, on the **Erasure** tab ① of each activity, select **On erasure** ② and **Odoo documents** ③. The list of documents matters twice: the documents appear in the data export, and for activities with **Keep** they block the erasure."
+
+msgid "![Fila Ștergere a unei activități, cu documentele Odoo legate de contact](images/gdp_registru.png)"
+msgstr "![The Erasure tab of an activity, with the Odoo documents linked to the contact](images/gdp_registru.png)"
+
+msgid "Fila Ștergere a unei activități, cu documentele Odoo legate de contact"
+msgstr "The Erasure tab of an activity, with the Odoo documents linked to the contact"
+
+msgid "**Atenție:** la început lista este goală, deci exportul nu arată nicio comandă sau factură. Adăugați documentele folosite de firmă (de exemplu **Comandă de vânzare**, **Pistă**, **Notă contabilă**) la o activitate cu **Anonimizează**. Un document pus la o activitate cu **Păstrează** blochează ștergerea fără limită de timp. Facturile sunt verificate oricum, prin regula de păstrare."
+msgstr "**Warning:** at first the list is empty, so the export does not show any order or invoice. Add the documents that your company uses (for example **Sales Order**, **Lead**, **Journal Entry**) to an activity with **Anonymize**. A document added to an activity with **Keep** blocks the erasure with no time limit. Invoices are checked in any case, by the retention rule."
+
+msgid "Pentru registrul tipărit, bifați activitățile în listă și apăsați **Tipăriți → Registrul activităților de prelucrare**. Citiți PDF-ul înainte să îl predați."
+msgstr "For the printed register, select the activities in the list and click **Print → Record of processing activities**. Read the PDF before you hand it over."
+
+msgid "3. Înregistrați o cerere"
+msgstr "3\\. Record a request"
+
+msgid "Deschideți **GDPR → Cereri ale persoanelor vizate → Nou(ă)** și completați **Persoană vizată**, **Tip**, **Canal**, **Data primirii** și, în fila **Cerere**, ce a cerut persoana. Cererea primește un număr (DSR/2027/…) și **Termen** = data primirii plus o lună. Butonul **Începe** o trece **În curs**."
+msgstr "Open **GDPR → Data subject requests → New** and fill in **Data subject**, **Type**, **Channel**, **Date Received** and, on the **Request** tab, what the person asked for. The request receives a number (DSR/2027/…) and **Deadline** = the date received plus one month. The **Start** button moves it to **In progress**."
+
+msgid "Tipurile sunt: acces, rectificare, ștergere, restricționare, portabilitate, opoziție și retragerea consimțământului."
+msgstr "The types are: access, rectification, erasure, restriction, portability, objection and withdrawal of consent."
+
+msgid "Dacă cererea este complexă, scrieți motivul în fila **Prelungire** și apăsați **Prelungește cu 2 luni**. Termenul ajunge la trei luni de la primire, o singură dată. Comunicați motivul persoanei în prima lună. Filtrul **Depășite** arată cererile deschise cu termenul trecut."
+msgstr "If the request is complex, write the reason on the **Extension** tab and click **Extend by 2 months**. The deadline becomes three months from receipt, only once. Tell the data subject the reason within the first month. The **Overdue** filter shows the open requests with a deadline in the past."
+
+msgid "4. Acces și portabilitate: exportați datele"
+msgstr "4\\. Access and portability: export the data"
+
+msgid "Verificați identitatea persoanei. Bifați **Identitate verificată** ① și scrieți în **Verificat de** cum ați verificat. Fără bifă, Odoo refuză exportul și ștergerea."
+msgstr "Verify the identity of the data subject. Select **Identity Verified** ① and write in **Verified by** how you verified it. Without this checkbox, Odoo refuses the export and the erasure."
+
+msgid "Apăsați **Exportă datele**. Odoo atașează un fișier JSON în câmpul **Export date** ②."
+msgstr "Click **Export data**. Odoo attaches a JSON file in the **Data export** field ②."
+
+msgid "Verificați **Termen** ③, trimiteți răspunsul, notați-l în fila **Răspuns** și apăsați **Marchează ca finalizată** ④."
+msgstr "Check the **Deadline** ③, send the answer, note it on the **Response** tab and click **Mark as done** ④."
+
+msgid "De exemplu, Ana Marin Demo cere pe 15 decembrie 2026 o copie a datelor ei, deci termenul este 15 ianuarie 2027."
+msgstr "For example, Ana Marin Demo asks for a copy of her data on 15 December 2026, so the deadline is 15 January 2027."
+
+msgid "![Cererea de acces, cu identitatea verificată și fișierul exportat](images/gdp_acces.png)"
+msgstr "![The access request, with the identity verified and the exported file](images/gdp_acces.png)"
+
+msgid "Cererea de acces, cu identitatea verificată și fișierul exportat"
+msgstr "The access request, with the identity verified and the exported file"
+
+msgid "Deschideți fișierul înainte să îl trimiteți. Conține datele salvate pe contact (cu denumirile câmpurilor în engleză, inclusiv unele interne, cum sunt conturile contabile), activitățile din registru, consimțămintele, cererile și **numerele** documentelor din registru, nu conținutul lor. Orele sunt în UTC."
+msgstr "Open the file before you send it. It contains the data saved on the contact (with field names in English, including some internal ones, such as the accounting accounts), the activities in the register, the consents, the requests and the **numbers** of the documents in the register, not their content. The times are in UTC."
+
+msgid "Fișierul **nu** conține mesajele și notele din istoric, atașamentele, semnătura și formularul scanat, adresele de livrare separate ale contactului și consimțămintele de pe site care nu au încă un contact. La o cerere de acces, persoana are dreptul la o copie a tuturor datelor sale și la informațiile din GDPR, art. 15 alin. (1), de exemplu scopurile, destinatarii și durata păstrării. Adunați-le separat și protejați datele altor persoane."
+msgstr "The file does **not** contain the messages and notes in the history, the attachments, the signature and the scanned form, the separate delivery addresses of the contact, and the website consents that do not have a contact yet. For an access request, the data subject has the right to a copy of all their data and to the information in GDPR, art. 15(1), for example the purposes, the recipients and the retention period. Collect them separately and protect the data of other people."
+
+msgid "Portabilitatea cuprinde doar datele furnizate de persoană și prelucrate automat, pe bază de acord sau de contract (art. 20)."
+msgstr "Portability covers only the data provided by the data subject and processed by automated means, on the basis of consent or of a contract (art. 20)."
+
+msgid "5. Rectificare, restricționare, opoziție"
+msgstr "5\\. Rectification, restriction, objection"
+
+msgid "Pentru rectificare, corectați datele pe contact și închideți cererea. Pentru restricționare sau opoziție, butonul **Restricționează prelucrarea** bifează **Prelucrare restricționată** pe contact și închide cererea. Contactul, comanda și oportunitatea lui arată un avertisment. Odoo **nu blochează** vânzarea sau e-mailurile: respectarea restricției rămâne în sarcina colegilor."
+msgstr "For rectification, correct the data on the contact and close the request. For restriction of processing or objection, the **Restrict processing** button selects **Processing restricted** on the contact and closes the request. The contact, and the order and the opportunity of the contact, show a warning. Odoo **does not block** sales or e-mails: your colleagues remain responsible for respecting the restriction."
+
+msgid "Pentru o cerere de retragere a consimțământului, **Retrage toate consimțămintele** retrage tot și închide cererea."
+msgstr "For a request to withdraw consent, **Withdraw all consents** withdraws everything and closes the request."
+
+msgid "6. Ștergere: anonimizarea contactului"
+msgstr "6\\. Erasure: anonymize the contact"
+
+msgid "Pe o cerere de **Ștergere**, cu identitatea verificată, apăsați **Anonimizează contactul**. Odoo refuză și arată motivele dacă persoana are facturi în termenul de păstrare, dacă are un cont de utilizator (inclusiv de client pe site; arhivați-l întâi), dacă contactul este o firmă sau are documente la o activitate cu **Păstrează**."
+msgstr "On an **Erasure** request with a verified identity, click **Anonymize contact**. Odoo refuses and shows the reasons if the person has invoices within the retention period, if the person has a user account (including a website customer account; archive it first), if the contact is a company, or if the contact has documents in an activity with **Keep**."
+
+msgid "![Refuzul ștergerii pentru un client cu factură din decembrie 2026](images/gdp_refuz.png)"
+msgstr "![Erasure refused for a customer with an invoice from December 2026](images/gdp_refuz.png)"
+
+msgid "Refuzul ștergerii pentru un client cu factură din decembrie 2026"
+msgstr "Erasure refused for a customer with an invoice from December 2026"
+
+msgid "Pentru o factură din 10 decembrie 2026, contactul poate fi anonimizat abia după 1 iulie 2032. Refuzul privește numai datele necesare documentelor contabile (GDPR, art. 17 alin. (3) lit. b)):"
+msgstr "In Romania, for an invoice dated 10 December 2026, the contact can be anonymized only after 1 July 2032. The refusal covers only the data needed for the accounting documents (GDPR, art. 17(3)(b)):"
+
+msgid "Ștergeți manual restul datelor, de exemplu telefonul, notele și datele de marketing."
+msgstr "Erase the rest of the data manually, for example the phone number, the notes and the marketing data."
+
+msgid "Folosiți **Restricționează prelucrarea** pentru ce rămâne."
+msgstr "Use **Restrict processing** for what remains."
+
+msgid "În cel mult o lună, comunicați persoanei motivul și dreptul de a depune o plângere la autoritatea de supraveghere (ANSPDCP) sau în instanță."
+msgstr "Within one month at the latest, tell the data subject the reason and their right to lodge a complaint with the Romanian supervisory authority (ANSPDCP) or to go to court."
+
+msgid "**Atenție: pasul următor este ireversibil.** Odoo șterge definitiv numele, e-mailul, telefonul, adresa, codul fiscal, nota, funcția și istoricul contactului și al adreselor lui, arhivează contactul și îi retrage consimțămintele. Dezarhivarea nu aduce datele înapoi. Trimiteți mai întâi exportul, dacă persoana l-a cerut, apoi confirmați cu **Ok** ①."
+msgstr "**Warning: the next step cannot be undone.** Odoo permanently deletes the name, e-mail, phone number, address, tax ID, note, job position and history of the contact and of its addresses, archives the contact and withdraws its consents. Unarchiving does not bring the data back. If the data subject asked for the export, send it first, then confirm with **Ok** ①."
+
+msgid "![Confirmarea anonimizării](images/gdp_confirm.png)"
+msgstr "![Confirmation of the anonymization](images/gdp_confirm.png)"
+
+msgid "Confirmarea anonimizării"
+msgstr "Confirmation of the anonymization"
+
+msgid "Ce rămâne și trebuie verificat"
+msgstr "What remains and must be checked"
+
+msgid "Comenzile, livrările și facturile rămân, legate de „Contact anonimizat #…”. Anonimizarea **nu** curăță însă toate locurile. Înainte de a răspunde persoanei, verificați și curățați manual:"
+msgstr "The orders, deliveries and invoices remain, linked to “Anonymized contact #…”. However, anonymization does **not** clean all places. Before you answer the data subject, check and clean these manually:"
+
+msgid "**Pistele și oportunitățile** din CRM: păstrează numele de contact, e-mailul, telefonul, adresa și descrierea, iar denumirea lor poate conține numele."
+msgstr "**Leads and opportunities** in CRM: they keep the contact name, e-mail, phone number, address and description, and their title can contain the name."
+
+msgid "**Istoricul contactului**: rămâne o linie cu numele vechi ① (schimbarea numelui)."
+msgstr "**The history of the contact**: one line with the old name ① remains (the name change)."
+
+msgid "**Exporturile** atașate cererilor anterioare: conțin toate datele. Ștergeți fișierele când nu mai sunt necesare."
+msgstr "**The exports** attached to earlier requests: they contain all the data. Delete the files when you no longer need them."
+
+msgid "**Consimțămintele**, rămase ca dovadă: denumirea documentului sursă, adresa IP, semnătura, formularul scanat."
+msgstr "**The consents**, which remain as proof: the name of the source document, the IP address, the signature, the scanned form."
+
+msgid "**Conturile bancare** ale contactului, mesajele de pe comenzi și consimțămintele de pe site fără contact."
+msgstr "**The bank accounts** of the contact, the messages on orders and the website consents without a contact."
+
+msgid "**Comenzile de la casă, listele de e-mail și copiile de siguranță**."
+msgstr "**Point of sale orders, e-mail lists and backups**."
+
+msgid "**Firmele cărora le-ați transmis datele**: anunțați-le ștergerea (GDPR, art. 19)."
+msgstr "**The companies to which you sent the data**: tell them about the erasure (GDPR, art. 19)."
+
+msgid "![Contactul anonimizat, cu linia rămasă în istoric](images/gdp_anonim.png)"
+msgstr "![The anonymized contact, with the line left in the history](images/gdp_anonim.png)"
+
+msgid "Contactul anonimizat, cu linia rămasă în istoric"
+msgstr "The anonymized contact, with the line left in the history"
+
+msgid "7. Propunerile de ștergere"
+msgstr "7\\. Erasure proposals"
+
+msgid "Dacă ați completat numărul de luni, o acțiune zilnică propune ștergerea pentru persoanele nemodificate și fără consimțământ sau cerere în acea perioadă, dacă nimic nu blochează ștergerea. Filtrați **Propusă de regula de păstrare**, apoi apăsați **Confirmă** sau **Respinge** (cu motivul în fila **Răspuns**). Nimic nu se șterge automat."
+msgstr "If you filled in the number of months, a daily action proposes erasure for people who were not changed and have no consent or request in that period, if nothing blocks the erasure. Filter on **Proposed by retention**, then click **Confirm** or **Reject** (with the reason on the **Response** tab). Nothing is erased automatically."
+
+msgid "8. Incidente de securitate"
+msgstr "8\\. Security incidents"
+
+msgid "Notificați ANSPDCP în 72 de ore de când ați aflat de incident, cu excepția cazului în care un risc pentru persoane este improbabil. La risc ridicat, informați și persoanele, fără întârziere (GDPR, art. 33 și 34)."
+msgstr "In Romania, notify ANSPDCP of a personal data breach within 72 hours after you become aware of it, unless a risk to individuals is unlikely. If the risk is high, also inform the data subjects without delay (GDPR, art. 33 and 34)."
+
+msgid "În **GDPR → Încălcări ale securității datelor** completați titlul, **Detectată la** (momentul în care ați aflat), **Risc**, numărul de persoane afectate, natura incidentului și măsurile. Odoo calculează **Notificarea autorității până la** ① (detectare plus 72 de ore) și **Ore rămase pentru notificare** ②. După ce ați notificat autoritatea în afara Odoo, apăsați **Autoritate notificată** ③. Dacă au trecut cele 72 de ore, completați întâi **Motivele întârzierii**. La risc ridicat, bifați **Persoane vizate informate** după ce le-ați anunțat."
+msgstr "In **GDPR → Data breaches**, fill in the title, **Detected on** (the moment when you became aware), **Risk**, the number of people affected, the nature of the incident and the measures. Odoo calculates **Notify authority by** ① (detection plus 72 hours) and **Hours left to notify** ②. After you notify the authority outside Odoo, click **Authority notified** ③. If the 72 hours have passed, first fill in **Reasons for the delay**. If the risk is high, select **Data subjects informed** after you have informed them."
+
+msgid "![Un incident deschis, cu termenul de notificare](images/gdp_incalcare.png)"
+msgstr "![An open incident, with the notification deadline](images/gdp_incalcare.png)"
+
+msgid "Un incident deschis, cu termenul de notificare"
+msgstr "An open incident, with the notification deadline"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Butonul **Exportă datele** lipsește."
+msgstr "The **Export data** button is missing."
+
+msgid "Aveți nivelul **Utilizator** sau cererea nu este de acces ori portabilitate."
+msgstr "You have the **User** level, or the request is not for access or portability."
+
+msgid "Mesaj „Verificați identitatea persoanei vizate…”"
+msgstr "Message “Verify the identity of the data subject…”"
+
+msgid "Bifați **Identitate verificată**."
+msgstr "Select **Identity Verified**."
+
+msgid "Ștergerea este refuzată pentru un client cu cont pe site."
+msgstr "Erasure is refused for a customer with a website account."
+
+msgid "Arhivați întâi utilizatorul lui."
+msgstr "First archive the user of the customer."
+
+msgid "Cererea este nefondată."
+msgstr "The request is unfounded."
+
+msgid "Scrieți motivul în **Răspuns** și apăsați **Respinge**. În cel mult o lună, comunicați persoanei motivul și dreptul de a se plânge la ANSPDCP sau în instanță."
+msgstr "Write the reason in **Response** and click **Reject**. Within one month at the latest, tell the data subject the reason and their right to complain to ANSPDCP or to go to court."
+
+msgid "Contactul are consimțăminte și nu se poate șterge din listă."
+msgstr "The contact has consents and cannot be deleted from the list."
+
+msgid "Arhivați-l sau anonimizați-l printr-o cerere."
+msgstr "Archive the contact or anonymize it through a request."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[GDPR: consimțăminte](gdpr-consimtaminte.md)"
+msgstr "[GDPR: consents](gdpr-consimtaminte.md)"
+
+msgid "[Utilizatori și drepturi de acces](utilizatori.md)"
+msgstr "[Users and access rights](utilizatori.md)"
+
+msgid "[Gestionare contacte](../contacte/gestionare-contacte.md)"
+msgstr "[Manage contacts](../contacte/gestionare-contacte.md)"
+
