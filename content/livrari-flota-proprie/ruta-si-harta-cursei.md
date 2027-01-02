@@ -21,7 +21,9 @@ Odoo ordonează opririle și completează coloana **Sosire**. Lângă butoane ap
 
 Orele sunt în fusul orar al companiei. Semnul **(+1)** arată o sosire în ziua de după plecare.
 
-**Atenție:** dacă ați marcat deja cursa pregătită, Odoo cere confirmarea. O ordine nouă schimbă și ordinea încărcării, deci anunțați depozitul.
+:::{important}
+Dacă ați marcat deja cursa pregătită, Odoo cere confirmarea. O ordine nouă schimbă și ordinea încărcării, deci anunțați depozitul.
+:::
 
 ## 2. Verificați harta
 

@@ -106,7 +106,9 @@ Materialele revin în stoc la costul cu care au ieșit. Odoo stornează consumul
 
 Dacă returnați materiale consumate într-un an deja închis, întrebați contabilul înainte de validare.
 
-**Atenție:** raportul de consumuri nu scade retururile. Scădeți-le separat când comparați totalurile.
+:::{important}
+Raportul de consumuri nu scade retururile. Scădeți-le separat când comparați totalurile.
+:::
 
 ## Cazuri speciale
 

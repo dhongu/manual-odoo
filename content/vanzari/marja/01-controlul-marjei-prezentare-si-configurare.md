@@ -22,7 +22,9 @@ Articolul este pentru managerul de vânzări, pentru operatori și pentru cel ca
 - Completați câmpul **Cost** pe produse, în pagina **Informații generale**. Fără cost, Odoo nu semnalează nimic.
 - Stabiliți cu conducerea ce se întâmplă la o vânzare sub cost. Este o decizie a conducerii.
 
-**Atenție:** legea (OG 99/2000, art. 17) interzice comercianților să vândă în pierdere, adică la un preț egal cu costul de achiziție sau mai mic. Există excepții, de exemplu lichidarea și soldarea. Confirmați cazurile permise cu un consultant juridic.
+:::{important}
+Legea (OG 99/2000, art. 17) interzice comercianților să vândă în pierdere, adică la un preț egal cu costul de achiziție sau mai mic. Există excepții, de exemplu lichidarea și soldarea. Confirmați cazurile permise cu un consultant juridic.
+:::
 
 ## 1. Alegeți reacția la vânzarea sub cost
 
@@ -37,7 +39,9 @@ Articolul este pentru managerul de vânzări, pentru operatori și pentru cel ca
 
 ![Setări Vânzări, secțiunea Prețuri: câmpul Vânzare sub cost pe Doar avertisment și Limită de marjă](../images/mrj_01_setari_politica.png)
 
-**Atenție:** modul se setează pe fiecare companie. O companie nouă pornește cu **Blochează vânzarea**.
+:::{warning}
+Modul se setează pe fiecare companie. O companie nouă pornește cu **Blochează vânzarea**.
+:::
 
 ![Setările Vânzare sub cost, cu bifa Verifică marja doar la confirmare, și Costul de azi pe liniile nelivrate](../images/mrj_14_verifica_la_confirmare.png)
 
@@ -67,7 +71,9 @@ Confirmarea compară prețul cu costul de pe linie. O scumpire a produsului dup�
 
 Comenzile din magazinul online și din marketplace nu se verifică.
 
-**Atenție:** limita și bifa sunt comune tuturor companiilor. Doar modul diferă de la o companie la alta.
+:::{note}
+Limita și bifa sunt comune tuturor companiilor. Doar modul diferă de la o companie la alta.
+:::
 
 Valoarea negativă tolerează pierderea la marcarea liniei. În modul **Blochează vânzarea**, un preț sub cost este refuzat și cu limită negativă.
 
@@ -110,9 +116,13 @@ Setarea este separată pe fiecare companie.
 
 Pentru o vânzare sub cost în modul blocat, utilizatorul are de regulă nevoie de ambele drepturi de trecere. Cu limita 0 sau pozitivă, dreptul de cost nu ajunge singur.
 
-**Atenție:** grupul de cost ascunde cifrele pe ecranele comenzii și ale facturii. Un export le poate arăta în continuare.
+:::{important}
+Grupul de cost ascunde cifrele pe ecranele comenzii și ale facturii. Un export le poate arăta în continuare.
+:::
 
-**Sfat:** nu dați operatorilor dreptul de a vedea costul. Marcajul liniei nu dezvăluie costul.
+:::{tip}
+Nu dați operatorilor dreptul de a vedea costul. Marcajul liniei nu dezvăluie costul.
+:::
 
 Pentru **Raport analiză profit** și pentru recalcularea costului, dați rolul **Administrator** pe Vânzări.
 

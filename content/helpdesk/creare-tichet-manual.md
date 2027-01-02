@@ -33,7 +33,9 @@ Scrieți detaliile în pagina **Descriere**.
 
 ## 5. Salvați
 
-**Atenție:** la salvare, Odoo trimite clientului e-mailul „Tichet primit”, dacă etapa **Nou(ă)** are șablon și clientul are e-mail.
+:::{note}
+La salvare, Odoo trimite clientului e-mailul „Tichet primit”, dacă etapa **Nou(ă)** are șablon și clientul are e-mail.
+:::
 
 După salvare, tichetul primește un număr. Dacă există o politică SLA potrivită, apar politica și termenul.
 

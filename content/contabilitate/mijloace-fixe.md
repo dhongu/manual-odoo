@@ -83,7 +83,9 @@ Dacă doriți ca amortizarea contabilă să urmeze planul fiscal, alegeți pe mo
 
 Odoo trece mijlocul fix în starea **În execuție** și calculează planul de amortizare. Amortizarea începe din luna următoare punerii în funcțiune.
 
-**Atenție:** notele pentru lunile deja trecute se postează imediat. Verificați datele și conturile înainte de **Confirmă**.
+:::{warning}
+Notele pentru lunile deja trecute se postează imediat. Verificați datele și conturile înainte de **Confirmă**.
+:::
 
 - Deschideți pagina **Panou Devalorizare**.
 

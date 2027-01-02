@@ -29,7 +29,9 @@ Odoo aduce lista mesajelor din ultimele zile, cel mult 60. Un mesaj nou are star
 
 Ultima sincronizare reușită apare în setările **E-Factura românească**, la **Ultima sincronizare a mesajelor SPV**. Acolo administratorul modifică și numărul de zile. Dacă sincronizarea automată eșuează, contabilii-șefi și administratorii primesc o notificare.
 
-**Atenție:** mesajele se pot descărca timp de 60 de zile. După aceea, ANAF le arhivează și le eliberează numai la cerere. Verificați data ultimei sincronizări.
+:::{important}
+Mesajele se pot descărca timp de 60 de zile. După aceea, ANAF le arhivează și le eliberează numai la cerere. Verificați data ultimei sincronizări.
+:::
 
 ## 3. Citiți lista
 
@@ -104,7 +106,9 @@ Pentru mai multe erori, selectați mesajele, apăsați **Găsește factură**, a
 
 ![Mesaj de eroare legat de factura respinsă, cu textul erorii ANAF](images/spv_07_eroare.png)
 
-**Atenție:** pe factura găsită, Odoo șterge fișierele XML și PDF și golește starea de e-Factura. Corectați factura imediat, deoarece trimiterea automată o poate trimite din nou.
+:::{warning}
+Pe factura găsită, Odoo șterge fișierele XML și PDF și golește starea de e-Factura. Corectați factura imediat, deoarece trimiterea automată o poate trimite din nou.
+:::
 
 Apoi trimiteți factura, ca în articolul [E-factura clienți](e-factura-clienti.md). La fiecare **Actualizare**, Odoo șterge mesajele de eroare și le aduce din nou în **Ciornă**.
 

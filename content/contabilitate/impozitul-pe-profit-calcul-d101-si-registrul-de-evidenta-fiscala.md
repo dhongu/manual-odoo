@@ -61,13 +61,17 @@ Calculul citește rulajele anului. Notele de închidere pe 121 sunt excluse, dec
 
 ![Rezultatul contabil, ajustările fiscale și butonul de deducere a pierderii](images/imp_04_rezultat_ajustari.png)
 
-**Atenție:** fără acest buton, pierderea dedusă rămâne 0 și impozitul iese mai mare.
+:::{warning}
+Fără acest buton, pierderea dedusă rămâne 0 și impozitul iese mai mare.
+:::
 
 ![Pierderea reportată, pierderea dedusă și baza impozabilă](images/imp_05_pierdere_baza.png)
 
 ![Impozitul calculat și suma de plată](images/imp_06_impozit_de_plata.png)
 
-**Atenție:** la calculul pentru T2, T3 și anual, completați **Impozit datorat pentru trimestrele anterioare (cumulat)** cu impozitul declarat prin D100 pentru același an. Odoo nu îl preia singur. Altfel, nota înregistrează impozitul a doua oară.
+:::{warning}
+La calculul pentru T2, T3 și anual, completați **Impozit datorat pentru trimestrele anterioare (cumulat)** cu impozitul declarat prin D100 pentru același an. Odoo nu îl preia singur. Altfel, nota înregistrează impozitul a doua oară.
+:::
 
 În exemplu, baza este 69.087 lei, iar impozitul de plată este 11.054 lei.
 
@@ -75,7 +79,9 @@ Câmpul **Cotă impozit (%)** poate afișa 1600. Calculul folosește 16%.
 
 ## 5. Postați calculul
 
-**Atenție:** butonul creează nota contabilă și blochează calculul.
+:::{warning}
+Butonul creează nota contabilă și blochează calculul.
+:::
 
 - Apăsați **Postează nota Dr 691 = Cr 441**.
 
@@ -113,9 +119,13 @@ Dacă impozitul minim este mai mare:
 - Închideți 697 pe 121.
 - Completați manual declarația: D100 pentru trimestrele I–III, D101 la sfârșitul anului.
 
-**Atenție:** nu apăsați **Postează nota Dr 691 = Cr 441**. Odoo ar înregistra și impozitul pe profit.
+:::{warning}
+Nu apăsați **Postează nota Dr 691 = Cr 441**. Odoo ar înregistra și impozitul pe profit.
+:::
 
-**Atenție:** Odoo nu trece impozitul minim în D100 și nu generează D101 dintr-un calcul în ciornă. Dacă generați D100 pentru alte obligații, adăugați impozitul minim înainte de depunere.
+:::{important}
+Odoo nu trece impozitul minim în D100 și nu generează D101 dintr-un calcul în ciornă. Dacă generați D100 pentru alte obligații, adăugați impozitul minim înainte de depunere.
+:::
 
 Rândurile finale ale registrului pornesc de la impozitul de 16%, nu de la impozitul minim. Nu folosiți suma de plată sau de recuperat din registru. Notați separat impozitul minim datorat.
 

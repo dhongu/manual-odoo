@@ -2,7 +2,9 @@
 
 Raportul Z din Odoo compară totalurile tipărite de casa de marcat cu vânzările din punctul de vânzare. Cu el găsiți repede bonurile lipsă, bonurile emise de două ori și plățile trecute pe altă metodă.
 
-**Atenție:** raportul este doar o comparație. Vânzările sunt înregistrate în contabilitate la închiderea casei sau prin nota zilnică, deci nu le mai înregistrați după raportul Z. Documentul contabil rămâne raportul Z tipărit.
+:::{warning}
+Raportul este doar o comparație. Vânzările sunt înregistrate în contabilitate la închiderea casei sau prin nota zilnică, deci nu le mai înregistrați după raportul Z. Documentul contabil rămâne raportul Z tipărit.
+:::
 
 ## Înainte de a începe
 
@@ -55,7 +57,9 @@ Odoo potrivește bonurile cu comenzile și trece cifrele casei de marcat pe rapo
 | **Lipsă în Odoo** | Bonul este în casa de marcat, dar nu are comandă în Odoo. Anunțați contabilul. |
 | **Lipsă în arhiva fiscală** | Comanda este în Odoo, dar bonul nu este în exportul casei de marcat. Anunțați contabilul. |
 
-**Atenție:** importul actualizează și un raport Z deja închis. După import, verificați din nou starea raportului.
+:::{important}
+Importul actualizează și un raport Z deja închis. După import, verificați din nou starea raportului.
+:::
 
 ## Cazuri speciale
 

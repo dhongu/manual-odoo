@@ -19,7 +19,9 @@ Plafoanele se aplică venitului net de dinaintea reținerilor:
 
 Odoo nu include în acest plafon celelalte rețineri de pe fluturaș. Verificați manual totalul. Pentru cesiune, Odoo poate reține până la 1/2; cereți juristului confirmarea plafonului.
 
-**Atenție:** Odoo include în venitul net indemnizația de concediu medical și diurna impozabilă. Indemnizația pentru incapacitate de muncă se poate popri doar pentru întreținere și despăgubiri pentru vătămare sau deces. Din această indemnizație se reține cel mult jumătate. Diurna, indemnizația de maternitate și cea pentru îngrijirea copilului bolnav nu se pot popri. În aceste luni, calculați manual suma și verificați reținerea înainte de validare.
+:::{warning}
+Odoo include în venitul net indemnizația de concediu medical și diurna impozabilă. Indemnizația pentru incapacitate de muncă se poate popri doar pentru întreținere și despăgubiri pentru vătămare sau deces. Din această indemnizație se reține cel mult jumătate. Diurna, indemnizația de maternitate și cea pentru îngrijirea copilului bolnav nu se pot popri. În aceste luni, calculați manual suma și verificați reținerea înainte de validare.
+:::
 
 Odoo reține întâi pensia, apoi poprirea, apoi cesiunea. Această ordine este a programului și nu acoperă toate cazurile din lege.
 

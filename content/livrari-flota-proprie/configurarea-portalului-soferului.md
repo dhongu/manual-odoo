@@ -23,7 +23,9 @@ Odoo trimite șoferului un e-mail cu invitația. Șoferul își alege singur par
 
 Odoo completează șoferul pe cursă când selectați vehiculul. Șoferul vede doar cursele în care este el în câmpul **Șofer**.
 
-**Atenție:** dacă pe cursă este alt contact cu același nume, șoferul nu vede cursa.
+:::{important}
+Dacă pe cursă este alt contact cu același nume, șoferul nu vede cursa.
+:::
 
 ## 3. Stabiliți dovada livrării
 
@@ -49,7 +51,9 @@ Cazul **Descărcare noaptea** se aplică adreselor care au această bifă. Cazul
 
 Dacă lăsați câmpul gol, activitatea ajunge la responsabilul lotului sau al livrării. Dacă nici ei nu sunt completați, o primește cel care a creat cursa.
 
-**Sfat:** completați câmpul. La cursele deschise automat nu există un utilizator care a creat cursa, deci activitatea se poate pierde. Alegeți o persoană cu rolul **Birou distribuție**, ca să poată corecta și rezultatul unei opriri.
+:::{tip}
+Completați câmpul. La cursele deschise automat nu există un utilizator care a creat cursa, deci activitatea se poate pierde. Alegeți o persoană cu rolul **Birou distribuție**, ca să poată corecta și rezultatul unei opriri.
+:::
 
 ## 5. Stabiliți e-mailul către șofer
 
@@ -79,7 +83,9 @@ Odoo vine cu motivele uzuale: **Lăsată în locul convenit**, **Locația este �
 - Cereți-i să nu folosească o filă privată. Într-o filă privată, formularul netrimis nu se păstrează.
 - La prima livrare, browserul poate cere accesul la cameră și la poziție. Poziția este opțională.
 
-**Atenție:** pozele, semnătura, numele și poziția sunt date personale. Informați șoferii și clienții și stabiliți cât timp le păstrați. Semnătura de pe telefon este o dovadă internă, nu o semnătură electronică calificată.
+:::{important}
+Pozele, semnătura, numele și poziția sunt date personale. Informați șoferii și clienții și stabiliți cât timp le păstrați. Semnătura de pe telefon este o dovadă internă, nu o semnătură electronică calificată.
+:::
 
 ## Cazuri speciale
 

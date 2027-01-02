@@ -18,11 +18,15 @@ Verificarea se face înainte de generarea notei contabile, deci nu rămân note 
 
 Odoo stabilește plafonul după codul fiscal al partenerului: cu cod fiscal aplică 5.000 lei, fără cod fiscal aplică 10.000 lei.
 
-**Atenție:** completați codul fiscal pe contactul fiecărei firme și al fiecărui PFA înainte de prima operațiune în numerar. Altfel, Odoo permite 10.000 lei, deși legea permite 5.000 lei.
+:::{important}
+Completați codul fiscal pe contactul fiecărei firme și al fiecărui PFA înainte de prima operațiune în numerar. Altfel, Odoo permite 10.000 lei, deși legea permite 5.000 lei.
+:::
 
 Legea prevede o amendă de 25% din suma care depășește plafonul, dar nu mai puțin de 500 lei.
 
-**Atenție:** legea interzice numerarul la împrumuturile cu persoane fizice, inclusiv la restituirea lor, indiferent de sumă. De exemplu, asociatul nu poate împrumuta firma în numerar. Odoo nu verifică această regulă.
+:::{warning}
+Legea interzice numerarul la împrumuturile cu persoane fizice, inclusiv la restituirea lor, indiferent de sumă. De exemplu, asociatul nu poate împrumuta firma în numerar. Odoo nu verifică această regulă.
+:::
 
 Odoo adună separat încasările și separat plățile în numerar din aceeași zi cu același partener. Dacă partenerul este o companie cu mai multe contacte, Odoo adună operațiunile tuturor contactelor.
 
@@ -42,7 +46,9 @@ Odoo verifică zilnic soldul fiecărei case și trimite alerta responsabilului d
 - Selectați **Responsabilul de trezorerie**. Fără el, Odoo nu trimite alerta de sold.
 - Verificați valorile celor patru plafoane și salvați.
 
-**Atenție:** modificați plafoanele doar împreună cu contabilul. Un plafon modificat se aplică tuturor partenerilor, atât la încasări, cât și la plăți. Dacă debifați opțiunea, Odoo nu mai blochează nicio operațiune.
+:::{warning}
+Modificați plafoanele doar împreună cu contabilul. Un plafon modificat se aplică tuturor partenerilor, atât la încasări, cât și la plăți. Dacă debifați opțiunea, Odoo nu mai blochează nicio operațiune.
+:::
 
 Legea prevede plafoane mai mari pentru unele magazine:
 
@@ -68,13 +74,17 @@ Dacă în aceeași zi confirmați o a doua plată de 1.500 lei către același p
 
 Pentru a continua, plătiți diferența prin bancă sau în altă zi.
 
-**Atenție:** dacă suma ține de aceeași factură, plata în altă zi nu este permisă. Vedeți pasul 4.
+:::{important}
+Dacă suma ține de aceeași factură, plata în altă zi nu este permisă. Vedeți pasul 4.
+:::
 
 ## 4. Ce se întâmplă la o factură peste plafon
 
 O factură cu valoare peste plafon se achită în numerar cel mult până la plafon. Diferența se achită prin bancă, chiar dacă plățile sunt în zile diferite.
 
-**Sfat:** plătiți partea în numerar într-o singură tranșă, deoarece legea interzice plățile fragmentate. Odoo permite mai multe tranșe dacă împreună nu depășesc plafonul.
+:::{tip}
+Plătiți partea în numerar într-o singură tranșă, deoarece legea interzice plățile fragmentate. Odoo permite mai multe tranșe dacă împreună nu depășesc plafonul.
+:::
 
 Exemplu, pentru o factură de 12.100 lei către o firmă:
 

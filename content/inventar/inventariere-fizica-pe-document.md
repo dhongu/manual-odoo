@@ -29,7 +29,9 @@ Alegeți **Blochează locațiile** și **Numărare oarbă** înainte de pornire.
 
 ## 2. Porniți inventarul
 
-**Atenție:** cu **Blochează locațiile**, nimeni nu poate valida livrări, recepții sau transferuri din aceste locații. Anunțați colegii înainte.
+:::{important}
+Cu **Blochează locațiile**, nimeni nu poate valida livrări, recepții sau transferuri din aceste locații. Anunțați colegii înainte.
+:::
 
 Blocarea nu oprește vânzarea în magazin. Casierul încasează bonul și nu primește niciun mesaj, dar transferul de stoc al bonului rămâne nevalidat. Până îl validați, stocul din Odoo este mai mare decât cel de pe raft. De aceea, numărați după închiderea magazinului.
 
@@ -45,7 +47,9 @@ Lista arată cantitatea teoretică, o coloană liberă pentru **Cantitate faptic
 
 ![Lista de numărare, cu cantitățile teoretice și coloana faptică liberă](images/inv_11_lista_de_numarare.png)
 
-**Atenție:** coloanele de valoare și de diferență folosesc cantitățile deja introduse în sistem. Tipăriți lista înainte de numărare.
+:::{important}
+Coloanele de valoare și de diferență folosesc cantitățile deja introduse în sistem. Tipăriți lista înainte de numărare.
+:::
 
 Cu **Numărare oarbă**, lista se tipărește fără stoc și fără valori.
 

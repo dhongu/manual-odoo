@@ -39,7 +39,9 @@ Cursele noi pornesc cu acest tip. Pentru alt tip, apăsați **Tipuri de pachete*
 
 Dacă livrările sunt într-un lot, puteți completa numărul direct pe lot. Numărul de pe lot le înlocuiește pe cele de pe livrări.
 
-**Sfat:** în **Livrări nealocate**, bifați mai multe rânduri și completați numărul o singură dată, pentru toate.
+:::{tip}
+În **Livrări nealocate**, bifați mai multe rânduri și completați numărul o singură dată, pentru toate.
+:::
 
 După validarea livrării, Odoo înlocuiește cifra cu numărul real al cărucioarelor care au număr de serie. Dacă livrarea nu are astfel de cărucioare, rămâne cifra dumneavoastră.
 
@@ -63,7 +65,9 @@ Dacă poziția este ocupată, cele două își schimbă locurile. Un ac arată c
 
 ![Plan modificat manual, cu avertizările și butonul Rearanjează încadrate](images/plan_04_plan_modificat.png)
 
-**Atenție:** **Rearanjează** șterge toate mutările manuale și așază din nou marfa după ordinea opririlor. Butonul cere confirmare.
+:::{warning}
+**Rearanjează** șterge toate mutările manuale și așază din nou marfa după ordinea opririlor. Butonul cere confirmare.
+:::
 
 ## 6. Verificați avertizările
 

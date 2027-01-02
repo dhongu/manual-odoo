@@ -4,7 +4,9 @@ Testul de acceptanță arată că un proces funcționează așa cum aveți nevoi
 
 Aplicația apare numai dacă funcția de procese de implementare este instalată.
 
-**Atenție:** porniți testul și notați rezultatele în baza de lucru. Executați operațiunile descrise de pași numai în **baza de test**.
+:::{important}
+Porniți testul și notați rezultatele în baza de lucru. Executați operațiunile descrise de pași numai în **baza de test**.
+:::
 
 ## Înainte de a începe
 
@@ -34,7 +36,9 @@ Dacă nu vedeți coloana, activați-o din pictograma coloanelor din dreapta tabe
 
 ![Formularul procesului, cu butoanele Documente și Pornire test](images/uat_02_proces.png)
 
-**Atenție:** apăsați butonul o singură dată. Fiecare apăsare creează un test nou, cu pașii procesului. De exemplu, a doua apăsare creează **Test VZ01 #2**.
+:::{important}
+Apăsați butonul o singură dată. Fiecare apăsare creează un test nou, cu pașii procesului. De exemplu, a doua apăsare creează **Test VZ01 #2**.
+:::
 
 Un proces aflat în **Proiectare** are și un buton **Pornire test** în stânga. Acela trece procesul în starea **Test** și nu creează un test.
 
@@ -72,7 +76,9 @@ Dacă aveți nevoie de lămuriri, folosiți **Trimiteți un mesaj**, din partea 
 - Descrieți problema în câmpul **Descriere** (1).
 - Apăsați **Trimite** (2).
 
-**Atenție:** la salvarea unei probleme noi, Odoo trimite managerului de proiect un e-mail, dacă e-mailul este configurat.
+:::{note}
+La salvarea unei probleme noi, Odoo trimite managerului de proiect un e-mail, dacă e-mailul este configurat.
+:::
 
 ![Problema nouă, cu descrierea completată și butonul Trimite](images/uat_06_problema.png)
 
@@ -85,9 +91,13 @@ Problema trece în starea **Deschis**, iar pasul rămâne **Eșuat**. Echipa int
 
 ![Testul cu toți pașii trecuți, progres 100 % și butonul Efectuat](images/uat_07_efectuat.png)
 
-**Atenție:** la 100 % testul nu se închide singur. Trebuie apăsat **Efectuat**.
+:::{important}
+La 100 % testul nu se închide singur. Trebuie apăsat **Efectuat**.
+:::
 
-**Atenție:** **Efectuat** închide testul și când există pași eșuați. Pașii neevaluați devin **Trecut**, iar procesul poate trece în **Gata**. Închideți testul numai după rezolvarea problemelor.
+:::{warning}
+**Efectuat** închide testul și când există pași eșuați. Pașii neevaluați devin **Trecut**, iar procesul poate trece în **Gata**. Închideți testul numai după rezolvarea problemelor.
+:::
 
 ## Cazuri speciale
 

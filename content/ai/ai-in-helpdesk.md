@@ -46,7 +46,9 @@ Agentul găsește soluția numai dacă a fost scrisă în tichetul rezolvat. Cer
 
 Pentru informații destinate numai colegilor, folosiți **Înregistrează ca Notă**, pe care clientul nu o vede.
 
-**Atenție:** tichetele similare pot conține date despre alți clienți. Ștergeți din răspuns orice nume, adresă sau comandă care nu aparține clientului căruia îi scrieți.
+:::{warning}
+Tichetele similare pot conține date despre alți clienți. Ștergeți din răspuns orice nume, adresă sau comandă care nu aparține clientului căruia îi scrieți.
+:::
 
 ## 4. Completați automat prioritatea
 
@@ -73,7 +75,9 @@ Cu o regulă de automatizare, asistentul poate citi descrierea fiecărui tichet 
 
 - Comparați câteva tichete reale cu prioritatea pe care ați fi ales-o manual și completați criteriile, dacă diferă.
 
-**Atenție:** o regulă cu **La creare** se aplică tuturor tichetelor noi. Pentru o singură echipă, apăsați **Adaugă condiție** pe regulă și filtrați după echipă.
+:::{note}
+O regulă cu **La creare** se aplică tuturor tichetelor noi. Pentru o singură echipă, apăsați **Adaugă condiție** pe regulă și filtrați după echipă.
+:::
 
 ## 6. Răspundeți înainte de apariția tichetului
 

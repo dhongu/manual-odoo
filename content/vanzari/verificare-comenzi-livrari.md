@@ -29,7 +29,9 @@ La fiecare rulare cu analiză AI, Odoo trimite datele la serviciul Odoo AI, împ
 
 Bifa **Anonimizează clienții pentru AI** trimite clientul ca „Customer #” urmat de un număr și înlocuiește numele lui în mesaj. Odoo nu mai trimite atunci nota transferului și mesajele din istoric.
 
-**Atenție:** numele agenților de vânzări și numele companiei pleacă și cu anonimizarea bifată. Înainte de activare, decideți dacă firma poate trimite aceste date.
+:::{important}
+Numele agenților de vânzări și numele companiei pleacă și cu anonimizarea bifată. Înainte de activare, decideți dacă firma poate trimite aceste date.
+:::
 
 Asigurați-vă, cu responsabilul cu protecția datelor, că există un temei GDPR pentru trimitere. Aflați ce furnizor de model folosește serviciul, unde prelucrează datele și cât le păstrează. Verificați și costul în credite.
 
@@ -52,7 +54,9 @@ Asigurați-vă, cu responsabilul cu protecția datelor, că există un temei GDP
 
 Salvați. Setările sunt separate pe fiecare companie.
 
-**Atenție:** un transfer creat de mai mult de **Zile de vechime** nu mai este verificat, chiar dacă marfa nu a plecat. La verificarea următoare, anomalia lui deschisă apare **Rezolvată**.
+:::{important}
+Un transfer creat de mai mult de **Zile de vechime** nu mai este verificat, chiar dacă marfa nu a plecat. La verificarea următoare, anomalia lui deschisă apare **Rezolvată**.
+:::
 
 ![Setările vânzărilor, secțiunea Verificarea zilnică a livrărilor, cu perioada, zilele de vechime, destinatarii și opțiunile de analiză AI](images/vzi_01_setari_verificare_zilnica.png)
 

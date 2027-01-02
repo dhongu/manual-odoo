@@ -30,7 +30,9 @@ Starea **Neindexat** apare când ANAF nu a răspuns cu un index. Odoo caută fac
 
 După mai mult de 3 zile, Odoo marchează factura **Respins** și cere să o duplicați.
 
-**Atenție:** nu duplicați factura imediat, deoarece rămân două facturi confirmate pentru aceeași vânzare.
+:::{warning}
+Nu duplicați factura imediat, deoarece rămân două facturi confirmate pentru aceeași vânzare.
+:::
 
 - Căutați factura în SPV.
 - Dacă factura există în SPV, nu o retrimiteți și anunțați contabilul.
@@ -52,7 +54,9 @@ Dacă firma folosește trimiterea automată, Odoo trimite zilnic în SPV facturi
 - sunt din ultimele 30 de zile, fără cele de azi;
 - sunt pentru clienți din România.
 
-**Atenție:** trimiterea automată este activă de la instalare. Corectați o factură înainte de ziua următoare.
+:::{important}
+Trimiterea automată este activă de la instalare. Corectați o factură înainte de ziua următoare.
+:::
 
 Termenul de trimitere este de cel mult 5 zile lucrătoare de la emitere. Verificați zilnic facturile fără stare, deoarece trimiterea automată poate trimite o factură și după termen.
 

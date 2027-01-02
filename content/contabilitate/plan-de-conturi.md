@@ -28,7 +28,9 @@ Un analitic separă sumele unui cont, de exemplu pe bănci sau pe feluri de chel
 
 ![Fișa unui cont cu codul, tipul, reconcilierea și bifa Cont sintetic](images/plan_02_cont.png)
 
-**Atenție:** nu schimbați codul sau tipul unui cont folosit. Modificarea se vede și în rapoartele lunilor închise.
+:::{warning}
+Nu schimbați codul sau tipul unui cont folosit. Modificarea se vede și în rapoartele lunilor închise.
+:::
 
 ## 3. Marcați conturile sintetice
 

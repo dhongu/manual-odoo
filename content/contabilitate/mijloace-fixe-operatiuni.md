@@ -31,7 +31,11 @@ Nota din exemplu, pentru un utilaj de 9.600 lei amortizat cu 500 lei:
 
 Mijlocul fix trece în starea închisă, iar amortizările viitoare nepostate dispar. Implicit, luna casării nu se amortizează.
 
-Dacă bunul a fost reevaluat, Odoo trece rezerva rămasă din 105 pe 117500. **Atenție:** această notă se postează direct.
+Dacă bunul a fost reevaluat, Odoo trece rezerva rămasă din 105 pe 117500.
+
+:::{warning}
+Această notă se postează direct.
+:::
 
 După casare, deschideți pagina **Informații RO**. Completați numărul deciziei de casare și motivul.
 
@@ -68,7 +72,9 @@ Creanța clientului merge automat pe contul 461. Dacă firma folosește **Contab
 
 Reevaluarea se face la sfârșitul exercițiului financiar, pentru toată categoria din care face parte bunul. Cereți raportul evaluatorului.
 
-**Atenție:** postați mai întâi amortizarea lunii. Altfel, registrul poate arăta temporar o amortizare negativă.
+:::{important}
+Postați mai întâi amortizarea lunii. Altfel, registrul poate arăta temporar o amortizare negativă.
+:::
 
 - Deschideți mijlocul fix și pagina **Informații RO**.
 - Apăsați **Reevaluează mijlocul fix**.
@@ -78,7 +84,9 @@ Reevaluarea se face la sfârșitul exercițiului financiar, pentru toată catego
 
 ![Asistentul de reevaluare cu data, metoda, valoarea justă și contul de rezervă](images/mfx_09_reevaluare.png)
 
-**Atenție:** notele de reevaluare se postează direct.
+:::{warning}
+Notele de reevaluare se postează direct.
+:::
 
 Exemplu, metoda **Netă**: un mobilier de 7.500 lei, amortizat cu 416,67 lei, este reevaluat la 8.000 lei. Odoo postează două note, la sfârșitul lunii:
 
@@ -107,7 +115,9 @@ Folosiți acest pas când ați strâns costurile unei investiții în contul 231
 
 ![Asistentul de punere în funcțiune cu două facturi din contul 231](images/mfx_10_punere_in_functiune.png)
 
-**Atenție:** nota contabilă se postează direct. În exemplu: 213100 debit 35.000 lei, 231000 credit 35.000 lei.
+:::{warning}
+Nota contabilă se postează direct. În exemplu: 213100 debit 35.000 lei, 231000 credit 35.000 lei.
+:::
 
 Mijlocul fix apare în ciornă. Selectați modelul de amortizare românesc, verificați durata și jurnalul, apoi confirmați-l.
 
@@ -130,7 +140,9 @@ Verificați la transfer **Responsabilul** nou, deoarece un câmp gol șterge res
 
 ![Închiderea lunii verificată, cu diferență de reconciliere zero](images/mfx_12_inchidere_luna.png)
 
-**Atenție:** butonul **Postează amortizarea și închide** postează notele direct. Verificați luna înainte. Managerul contabil poate apoi bloca perioada.
+:::{warning}
+Butonul **Postează amortizarea și închide** postează notele direct. Verificați luna înainte. Managerul contabil poate apoi bloca perioada.
+:::
 
 ## 7. Verificați registrul imobilizărilor
 

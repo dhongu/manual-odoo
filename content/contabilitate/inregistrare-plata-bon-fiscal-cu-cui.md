@@ -48,7 +48,9 @@ Odoo setează **Tip document D394** la **Bon fiscal**.
 
 - Apăsați **Confirmă**.
 
-**Atenție:** confirmarea postează nota contabilă. Verificați suma, data și contul înainte de confirmare.
+:::{warning}
+Confirmarea postează nota contabilă. Verificați suma, data și contul înainte de confirmare.
+:::
 
 ## 5. Plătiți bonul
 

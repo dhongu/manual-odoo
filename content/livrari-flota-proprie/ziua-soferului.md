@@ -39,7 +39,9 @@ Oprirea cu eticheta **Următoarea** este prima în ordinea planificată.
 
 Puteți deschide și altă oprire, dacă situația de pe drum o cere. Mențiunea **Aceeași adresă, alt client** arată că la adresă aveți două opriri, fiecare cu semnătura ei.
 
-**Atenție:** deschideți pagina opririi cât timp aveți semnal. Fără semnal, pagina nu se poate deschide.
+:::{important}
+Deschideți pagina opririi cât timp aveți semnal. Fără semnal, pagina nu se poate deschide.
+:::
 
 ## 4. Mergeți la client și descărcați
 

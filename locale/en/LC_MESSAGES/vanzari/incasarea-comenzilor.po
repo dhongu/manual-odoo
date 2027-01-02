@@ -23,8 +23,8 @@ msgstr "This article describes how to track the money received for a sales order
 msgid "Pe fiecare comandă vedeți suma încasată, furnizorul de plată și starea încasării. În exemplu, o comandă de 1.210,00 lei se plătește prin transfer bancar."
 msgstr "On each order, you see the amount received, the payment provider and the payment status. In the example, an order of 1,210.00 lei is paid by bank transfer."
 
-msgid "**Atenție:** banii primiți înainte de livrare și de factură sunt un avans de la client. Factura pentru avans se emite cel târziu în a 15-a zi a lunii următoare încasării. Dacă marfa este deja livrată, termenul se socotește de la livrare. Dacă ați emis deja factura, nu mai este nevoie de alta."
-msgstr "**Warning:** in Romania, money received before delivery and before the invoice is a down payment from the customer. Issue the down payment invoice no later than the 15th day of the month after you receive the money. If the goods are already delivered, the deadline counts from the delivery. If you already issued the invoice, you do not need another one."
+msgid "Banii primiți înainte de livrare și de factură sunt un avans de la client. Factura pentru avans se emite cel târziu în a 15-a zi a lunii următoare încasării. Dacă marfa este deja livrată, termenul se socotește de la livrare. Dacă ați emis deja factura, nu mai este nevoie de alta."
+msgstr "In Romania, money received before delivery and before the invoice is a down payment from the customer. Issue the down payment invoice no later than the 15th day of the month after you receive the money. If the goods are already delivered, the deadline counts from the delivery. If you already issued the invoice, you do not need another one."
 
 msgid "Discutați cu contabilul despre factura de avans. Pașii sunt în articolul [Comandă de vânzare cu factură de avans](comanda-de-vanzare-cu-factura-de-avans.md)."
 msgstr "Talk to your accountant about the down payment invoice. The steps are in the article [Sales order with a down payment invoice](comanda-de-vanzare-cu-factura-de-avans.md)."
@@ -71,8 +71,8 @@ msgstr "The Sales settings, with the Online Payment and Automatic Invoicing opti
 msgid "Cu facturarea automată, Odoo facturează comanda confirmată când se confirmă o plată. Dacă plata este parțială, Odoo creează o factură de avans."
 msgstr "With automatic invoicing, Odoo invoices the confirmed order when a payment is confirmed. If the payment is partial, Odoo creates a down payment invoice."
 
-msgid "**Atenție:** la plata integrală, Odoo emite factura întregii comenzi, chiar dacă marfa nu este livrată. Întrebați contabilul înainte de a activa opțiunea."
-msgstr "**Warning:** on full payment, Odoo issues the invoice for the whole order, even if the goods are not delivered. Ask your accountant before you activate the option."
+msgid "La plata integrală, Odoo emite factura întregii comenzi, chiar dacă marfa nu este livrată. Întrebați contabilul înainte de a activa opțiunea."
+msgstr "On full payment, Odoo issues the invoice for the whole order, even if the goods are not delivered. Ask your accountant before you activate the option."
 
 msgid "1. Verificați starea încasării pe comandă"
 msgstr "1\\. Check the payment status on the order"
@@ -188,8 +188,8 @@ msgstr "![The Confirm Payment window, filled in with Wire Transfer and 1,210.00 
 msgid "Fereastra Confirmă încasarea, completată cu Transfer bancar și 1.210,00 lei"
 msgstr "The Confirm Payment window, filled in with Wire Transfer and 1,210.00 lei"
 
-msgid "**Atenție:** **Confirmă** înregistrează banii ca primiți. Odoo poate confirma oferta și poate trimite clientului un e-mail."
-msgstr "**Warning:** **Confirm** records the money as received. Odoo can confirm the quotation and can send the customer an email."
+msgid "**Confirmă** înregistrează banii ca primiți. Odoo poate confirma oferta și poate trimite clientului un e-mail."
+msgstr "**Confirm** records the money as received. Odoo can confirm the quotation and can send the customer an email."
 
 msgid "Apăsați **Confirmă**."
 msgstr "Click **Confirm**."
@@ -227,8 +227,8 @@ msgstr "If it is still **Quotation**, click **Confirm**."
 msgid "La **Transfer bancar**, Odoo creează și plata în jurnalul de bancă, cu data din **Dată încasare**."
 msgstr "For **Wire Transfer**, Odoo also creates the payment in the bank journal, with the date from **Payment Date**."
 
-msgid "**Atenție:** nu înregistrați încă o plată pe factură. Altfel, aceeași încasare apare de două ori. Anunțați contabilul, care leagă plata de extras."
-msgstr "**Warning:** do not record another payment on the invoice. Otherwise, the same money appears twice. Tell your accountant, who matches the payment with the bank statement."
+msgid "Nu înregistrați încă o plată pe factură. Altfel, aceeași încasare apare de două ori. Anunțați contabilul, care leagă plata de extras."
+msgstr "Do not record another payment on the invoice. Otherwise, the same money appears twice. Tell your accountant, who matches the payment with the bank statement."
 
 msgid "Dacă există o linie de extras cu aceeași referință, același partener și aceeași sumă, Odoo poate confirma singur transferul."
 msgstr "If there is a bank statement line with the same reference, the same partner and the same amount, Odoo can confirm the transfer by itself."
@@ -257,8 +257,8 @@ msgstr "![The order list grouped by Payment Status, with the Without, Partial, D
 msgid "Lista comenzilor grupată după Stare încasare, cu grupurile Fără, Parțială, Efectuată și În așteptare"
 msgstr "The order list grouped by Payment Status, with the Without, Partial, Done and Pending groups"
 
-msgid "**Sfat:** verificați zilnic filtrele **Plată în așteptare** și **Plătită parțial**. La plata în avans, livrați doar după starea **Efectuată**."
-msgstr "**Tip:** check the **Payment pending** and **Partially paid** filters every day. For payment in advance, deliver only after the **Done** status."
+msgid "Verificați zilnic filtrele **Plată în așteptare** și **Plătită parțial**. La plata în avans, livrați doar după starea **Efectuată**."
+msgstr "Check the **Payment pending** and **Partially paid** filters every day. For payment in advance, deliver only after the **Done** status."
 
 msgid "Încasarea în numerar"
 msgstr "Cash payment"
@@ -266,8 +266,8 @@ msgstr "Cash payment"
 msgid "Fereastra **Confirmă încasarea** nu înregistrează bani în casă."
 msgstr "The **Confirm Payment** window does not record money in the cash register."
 
-msgid "**Atenție:** numerarul are plafon zilnic: 5.000 lei de la o firmă și 10.000 lei de la o persoană fizică. Nu împărțiți suma în tranșe ca să evitați plafonul."
-msgstr "**Warning:** in Romania, cash has a daily limit: 5,000 lei from a company and 10,000 lei from a natural person. Do not split the amount into instalments to avoid the limit."
+msgid "Numerarul are plafon zilnic: 5.000 lei de la o firmă și 10.000 lei de la o persoană fizică. Nu împărțiți suma în tranșe ca să evitați plafonul."
+msgstr "In Romania, cash has a daily limit: 5,000 lei from a company and 10,000 lei from a natural person. Do not split the amount into instalments to avoid the limit."
 
 msgid "La vânzarea cu amănuntul către populație, încasarea în numerar sau cu cardul cere bon fiscal."
 msgstr "For retail sales to the public, a payment in cash or by card requires a fiscal receipt."

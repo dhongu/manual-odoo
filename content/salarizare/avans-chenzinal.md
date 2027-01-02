@@ -62,7 +62,9 @@ Nu folosiți avansul pentru prime sau stimulente. La acestea, impozitul se reți
 
 La un jurnal de bancă, Odoo creează câte o plată pentru fiecare angajat. La un jurnal de numerar, Odoo creează direct o notă contabilă. Starea devine **Plătit**.
 
-**Atenție:** **Confirmă plata** înregistrează plata în Odoo, dar nu trimite banii la bancă. Modulul nu generează fișier bancar pentru avans.
+:::{important}
+**Confirmă plata** înregistrează plata în Odoo, dar nu trimite banii la bancă. Modulul nu generează fișier bancar pentru avans.
+:::
 
 Dacă lipsește contul de plăți în curs, Odoo afișează mesajul de mai jos și avansul rămâne în ciornă. Completați contul la pasul 1.
 

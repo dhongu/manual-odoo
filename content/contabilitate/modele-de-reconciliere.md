@@ -27,7 +27,9 @@ Lista are modele standard. Verificați contul unui model înainte să îl folosi
 
 O tranzacție trebuie să îndeplinească toate condițiile completate. **Potrivire Regex** folosește o expresie de căutare, utilă când descrierea are coduri care se schimbă.
 
-**Atenție:** suma se compară cu semn, iar plățile sunt negative. Condiția **Este mai mic sau egal cu** 10 include orice plată. Pentru plăți de cel mult 50 lei, folosiți **Este între** -50 și 0.
+:::{important}
+Suma se compară cu semn, iar plățile sunt negative. Condiția **Este mai mic sau egal cu** 10 include orice plată. Pentru plăți de cel mult 50 lei, folosiți **Este între** -50 și 0.
+:::
 
 ## 3. Adăugați contrapartida
 
@@ -48,7 +50,9 @@ Comisioanele bancare obișnuite sunt scutite de TVA, deci lăsați **Taxe** gol.
 
 - Salvați.
 
-**Atenție:** la salvare, Odoo aplică modelul și pe tranzacțiile deja deschise care respectă condițiile.
+:::{warning}
+La salvare, Odoo aplică modelul și pe tranzacțiile deja deschise care respectă condițiile.
+:::
 
 ## 4. Probați modelul manual
 
@@ -74,7 +78,9 @@ Odoo salvează imediat și reconciliază tranzacțiile deschise care respectă c
 
 ![O tranzacție nouă de comision, reconciliată automat](images/mod_06_reconciliere_automata.png)
 
-**Atenție:** un model automatizat fără nicio condiție preia toate tranzacțiile rămase deschise. Încasările și plățile ajung pe un cont greșit, iar facturile rămân neachitate. Verificați condițiile înainte de **Automatizează**.
+:::{warning}
+Un model automatizat fără nicio condiție preia toate tranzacțiile rămase deschise. Încasările și plățile ajung pe un cont greșit, iar facturile rămân neachitate. Verificați condițiile înainte de **Automatizează**.
+:::
 
 Ca să opriți aplicarea automată, apăsați **Setați manual**. Tranzacțiile deja reconciliate rămân așa.
 

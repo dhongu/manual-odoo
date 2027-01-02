@@ -27,7 +27,9 @@ Câteva rapoarte folosite des:
 
 Lista din meniu depinde de funcțiile instalate la firma dumneavoastră.
 
-**Atenție:** în grupul **Rapoarte de extras**, intrarea **Balanța de verificare** deschide bilanțul. Pentru balanță, folosiți grupul **Registre**.
+:::{important}
+În grupul **Rapoarte de extras**, intrarea **Balanța de verificare** deschide bilanțul. Pentru balanță, folosiți grupul **Registre**.
+:::
 
 ## 2. Setați perioada și opțiunile
 

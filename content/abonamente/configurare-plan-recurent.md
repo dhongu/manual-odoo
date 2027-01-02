@@ -50,7 +50,9 @@ Dacă perioada trece în altă lună, venitul se împarte pe luni. Vedeți [Coma
 
 Prețul de pe plan înlocuiește prețul obișnuit al produsului pentru acest plan. Pentru un preț pe o listă de prețuri, folosiți pagina **Prețuri** a produsului.
 
-**Atenție:** nu lăsați rânduri fără produs. Un astfel de rând se salvează cu preț zero.
+:::{important}
+Nu lăsați rânduri fără produs. Un astfel de rând se salvează cu preț zero.
+:::
 
 ![Prețul unui produs pe planul recurent](images/pla_04_preturi.png)
 

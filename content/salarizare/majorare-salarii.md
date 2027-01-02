@@ -61,7 +61,9 @@ Odoo exclude implicit angajații al căror salariu nou nu este mai mare decât c
 
 ## 4. Aplicați majorarea
 
-**Atenție:** la contractele active în REGES, **Aplică** trimite imediat modificarea, chiar dacă data de efect este în viitor. Obțineți acordul scris al angajaților înainte să apăsați **Aplică**. Legea permite transmiterea în 20 de zile lucrătoare de la modificarea salariului. Dacă un angajat nu semnează, corectați imediat contractul și datele din REGES.
+:::{important}
+La contractele active în REGES, **Aplică** trimite imediat modificarea, chiar dacă data de efect este în viitor. Obțineți acordul scris al angajaților înainte să apăsați **Aplică**. Legea permite transmiterea în 20 de zile lucrătoare de la modificarea salariului. Dacă un angajat nu semnează, corectați imediat contractul și datele din REGES.
+:::
 
 - Apăsați **Aplică**.
 - În fereastra **Confirmare**, apăsați **Ok**.

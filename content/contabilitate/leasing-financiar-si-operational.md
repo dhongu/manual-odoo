@@ -60,7 +60,9 @@ Dacă TVA nu se deduce integral, de exemplu la autoturismele folosite și în sc
 
 În exemplu, rata 1 are principal 2.614,99, dobândă 800,00, comision 50,00 și TVA 727,65: total 4.192,64 lei.
 
-**Atenție:** după activare, parametrii financiari și ratele nu se mai pot modifica. Verificați graficul înainte.
+:::{warning}
+După activare, parametrii financiari și ratele nu se mai pot modifica. Verificați graficul înainte.
+:::
 
 - Apăsați **Activează contractul**.
 
@@ -112,7 +114,9 @@ Odoo compară principalul, dobânda și comisionul de pe factură cu rata aleas�
 
 Corectați factura sau apăsați **Omite** pe rată. Dacă diferența este reală, bifați **Acceptă diferențele față de grafic** și completați **Motivul diferențelor**.
 
-**Atenție:** o diferență acceptată la principal rămâne pe contul de datorie. Cereți contabilului nota de corecție, altfel contractul nu se poate finaliza.
+:::{important}
+O diferență acceptată la principal rămâne pe contul de datorie. Cereți contabilului nota de corecție, altfel contractul nu se poate finaliza.
+:::
 
 ## 5. Rulați notele de sfârșit de lună
 
@@ -123,7 +127,9 @@ O parte din datoria pe termen lung trece lunar pe termen scurt.
 
 ![Notele de reclasificare sub un an, cu nota de la 31 octombrie](images/lea_05_note_luna.png)
 
-**Atenție:** notele se postează direct. În exemplu, la 31 octombrie: 167200 debit 2.832,03 lei, 167100 credit 2.832,03 lei.
+:::{warning}
+Notele se postează direct. În exemplu, la 31 octombrie: 167200 debit 2.832,03 lei, 167100 credit 2.832,03 lei.
+:::
 
 Odoo face notele numai pentru lunile încheiate. Dobânda dintre ultima scadență și sfârșitul perioadei nu se calculează automat. Contabilul o înregistrează manual (666000 = 168710) și stornează nota la începutul lunii următoare.
 

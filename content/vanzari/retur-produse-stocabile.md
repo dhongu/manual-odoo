@@ -110,7 +110,9 @@ Nota de credit preia toate liniile facturii. La un retur parțial, modificați c
 
 Nota de credit este o factură cu valori negative. Ea păstrează cota de TVA de pe factura inițială.
 
-**Atenție:** emiteți nota în luna returului, cel târziu până în a 15-a zi a lunii următoare. Transmiteți nota în e-Factura în cel mult 5 zile lucrătoare de la emitere.
+:::{important}
+Emiteți nota în luna returului, cel târziu până în a 15-a zi a lunii următoare. Transmiteți nota în e-Factura în cel mult 5 zile lucrătoare de la emitere.
+:::
 
 - Verificați clientul, liniile, cantitățile și taxele.
 - Apăsați **Confirmă**.

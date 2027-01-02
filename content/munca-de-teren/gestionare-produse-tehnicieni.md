@@ -48,7 +48,9 @@ Catalogul arată toate produsele, cu cantitatea disponibilă în depozitul dumne
 
 ![Produs cu cantitatea 3 și butonul Înapoi la schimb](images/tpr_05_cantitate.png)
 
-**Atenție:** Odoo ia stocul din depozitul utilizatorului care adaugă produsul. Produsele se adaugă de către tehnician, nu de altă persoană.
+:::{important}
+Odoo ia stocul din depozitul utilizatorului care adaugă produsul. Produsele se adaugă de către tehnician, nu de altă persoană.
+:::
 
 ## 3. Verificați scăderea stocului
 

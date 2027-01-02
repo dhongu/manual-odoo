@@ -43,7 +43,9 @@ Dacă Odoo are deja înregistrări la acea dată, coloanele externe pornesc de l
 
 ![Sincronizarea postată, cu nota contabilă a soldurilor inițiale](images/sold_03_postat.png)
 
-**Atenție:** dacă liniile nu sunt echilibrate, diferența ajunge în contul de echilibrare. Pe contul 121, ea este corectă numai dacă este egală cu profitul sau pierderea din balanța veche. Orice altă diferență este o greșeală.
+:::{important}
+Dacă liniile nu sunt echilibrate, diferența ajunge în contul de echilibrare. Pe contul 121, ea este corectă numai dacă este egală cu profitul sau pierderea din balanța veche. Orice altă diferență este o greșeală.
+:::
 
 ## 4. Comparați cu balanța veche
 

@@ -71,7 +71,9 @@ Livrarea este în starea **Efectuat**. Coloana **Cantitate** este egală cu colo
 
 Dacă un client aduce înapoi marfă dintr-o vânzare anterioară și cumpără altceva, puteți pune returul pe factura nouă. Dacă returul depășește vânzarea, emiteți o notă de credit.
 
-**Atenție:** marfa returnată așa intră în stoc la costul curent, nu la costul livrării inițiale. Pentru costul exact, faceți returul din livrarea inițială și emiteți o notă de credit.
+:::{important}
+Marfa returnată așa intră în stoc la costul curent, nu la costul livrării inițiale. Pentru costul exact, faceți returul din livrarea inițială și emiteți o notă de credit.
+:::
 
 - Adăugați produsul returnat cu cantitate negativă.
 - Scrieți în descrierea liniei numărul și data facturii inițiale.

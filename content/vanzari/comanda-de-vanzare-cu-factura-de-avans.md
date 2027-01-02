@@ -74,7 +74,9 @@ Comanda are acum secțiunea **Avansuri**, cu linia avansului și numărul factur
 
 ![Comanda de vânzare cu secțiunea Avansuri și butoanele Livrare și Facturi](images/vz007_06_livrare_produse.png)
 
-**Sfat:** dacă firma livrează numai după încasare, verificați plata avansului înainte de livrare.
+:::{tip}
+Dacă firma livrează numai după încasare, verificați plata avansului înainte de livrare.
+:::
 
 - Apăsați butonul **Livrare**.
 - Verificați cantitățile și apăsați **Validează**.
@@ -83,7 +85,9 @@ Livrarea trece în starea **Efectuat**.
 
 ## 6. Creați factura finală
 
-**Atenție:** creați factura finală după livrare. Înainte de livrare, **Factură normală** generează în acest exemplu o notă de credit pentru avans. Nu confirmați acest document dacă vânzarea continuă.
+:::{important}
+Creați factura finală după livrare. Înainte de livrare, **Factură normală** generează în acest exemplu o notă de credit pentru avans. Nu confirmați acest document dacă vânzarea continuă.
+:::
 
 - Reveniți la comanda de vânzare.
 - Apăsați **Crează factura**.

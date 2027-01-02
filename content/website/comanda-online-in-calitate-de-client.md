@@ -80,7 +80,9 @@ Comanda este în starea **Ofertă trimisă**, pentru că plata prin transfer nu 
 
 - Apăsați **Livrare** și validați transferul.
 
-**Atenție:** la validare, Odoo poate cere confirmarea unui SMS către client. Apăsați **Confirmă** doar dacă vreți să îl trimiteți.
+:::{important}
+La validare, Odoo poate cere confirmarea unui SMS către client. Apăsați **Confirmă** doar dacă vreți să îl trimiteți.
+:::
 
 Pentru factură și încasare, vedeți [Încasarea comenzilor de vânzare](../vanzari/incasarea-comenzilor.md).
 

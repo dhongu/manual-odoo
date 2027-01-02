@@ -66,7 +66,9 @@ Pentru invitații prin e-mail:
 - Completați **Către** sau **E-mailuri suplimentare**.
 - Verificați subiectul și textul, apoi apăsați **Trimite**.
 
-**Atenție:** **Trimite** expediază invitațiile la toate adresele. În editor apar toate variantele textului, iar e-mailul păstrează doar varianta potrivită.
+:::{warning}
+**Trimite** expediază invitațiile la toate adresele. În editor apar toate variantele textului, iar e-mailul păstrează doar varianta potrivită.
+:::
 
 ![Câmpurile pentru destinatarii invitației prin e-mail](images/son_08_trimitere_email.png)
 

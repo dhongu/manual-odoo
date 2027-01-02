@@ -101,8 +101,8 @@ msgstr "![The finished products category, with the valuation, the costing method
 msgid "Categoria Produse finite, cu evaluarea, metoda de cost și conturile 345, 711 și 7015"
 msgstr "The finished products category, with the valuation, the costing method and accounts 345, 711 and 7015"
 
-msgid "**Atenție:** o categorie nouă pornește cu 301 la stoc și 607 la cheltuieli. Dacă le lăsați așa, consumul ajunge pe 607, iar produsul finit ajunge pe 301. Detalii găsiți în [Categorii de produse](../inventar/categorii-de-produse.md)."
-msgstr "**Warning:** a new category starts with 301 for stock and 607 for expenses. If you leave them like this, the consumption goes to 607 and the finished product goes to 301. For details, see [Product categories](../inventar/categorii-de-produse.md)."
+msgid "O categorie nouă pornește cu 301 la stoc și 607 la cheltuieli. Dacă le lăsați așa, consumul ajunge pe 607, iar produsul finit ajunge pe 301. Detalii găsiți în [Categorii de produse](../inventar/categorii-de-produse.md)."
+msgstr "A new category starts with 301 for stock and 607 for expenses. If you leave them like this, the consumption goes to 607 and the finished product goes to 301. For details, see [Product categories](../inventar/categorii-de-produse.md)."
 
 msgid "2. Verificați contul 711 și locația de producție"
 msgstr "2\\. Check account 711 and the production location"
@@ -134,8 +134,8 @@ msgstr "![The production location, with the Cost of Production field empty](imag
 msgid "Locația de producție, cu câmpul Costul producției gol"
 msgstr "The production location, with the Cost of Production field empty"
 
-msgid "**Atenție:** un cont completat aici înlocuiește atât 601 la consum, cât și 711 la obținere. Nu puneți 331: contul 331 se mișcă numai la sfârșitul perioadei, prin 711."
-msgstr "**Warning:** an account filled in here replaces both 601 on consumption and 711 on production. Do not enter 331: account 331 moves only at the end of the period, through 711."
+msgid "Un cont completat aici înlocuiește atât 601 la consum, cât și 711 la obținere. Nu puneți 331: contul 331 se mișcă numai la sfârșitul perioadei, prin 711."
+msgstr "An account filled in here replaces both 601 on consumption and 711 on production. Do not enter 331: account 331 moves only at the end of the period, through 711."
 
 msgid "3. Finalizați comanda de producție"
 msgstr "3\\. Complete the manufacturing order"
@@ -155,8 +155,8 @@ msgstr "![The completed order of 10 units, with a real duration of 5 hours](imag
 msgid "Comanda de 10 bucăți terminată, cu durata reală de 5 ore"
 msgstr "The completed order of 10 units, with a real duration of 5 hours"
 
-msgid "**Atenție:** notele poartă data la care apăsați **Produce**, nu data la care s-a lucrat. Terminați în Odoo comenzile lunii înainte de sfârșitul ei. O comandă închisă pe 2 ianuarie are notele în ianuarie."
-msgstr "**Warning:** the entries have the date on which you click **Produce**, not the date on which the work was done. Complete the orders of the month in Odoo before the end of the month. An order closed on 2 January has its entries in January."
+msgid "Notele poartă data la care apăsați **Produce**, nu data la care s-a lucrat. Terminați în Odoo comenzile lunii înainte de sfârșitul ei. O comandă închisă pe 2 ianuarie are notele în ianuarie."
+msgstr "The entries have the date on which you click **Produce**, not the date on which the work was done. Complete the orders of the month in Odoo before the end of the month. An order closed on 2 January has its entries in January."
 
 msgid "4. Verificați notele comenzii"
 msgstr "4\\. Check the entries of the order"
@@ -236,8 +236,8 @@ msgstr "The customer invoice, with lines 345 and 711 of 600.00 lei"
 msgid "Venitul din vânzare este separat, pe 7015 (1.000,00 lei). Câștigul celor 4 bucăți este 400,00 lei."
 msgstr "The sales revenue is separate, on 7015 (1,000.00 lei). The profit on the 4 units is 400.00 lei."
 
-msgid "**Atenție:** dacă livrați în decembrie și facturați în ianuarie, produsele rămân în 345 la 31 decembrie, deși au plecat din depozit. Pentru livrările nefacturate, înregistrați la sfârșitul lunii venitul (418 = 7015, plus TVA) și descărcarea (711 = 345), pe baza avizelor (OMFP 1802/2014, pct. 310). Stornați-le la facturare."
-msgstr "**Warning:** if you deliver in December and invoice in January, the products remain in 345 at 31 December, although they have left the warehouse. In Romania, for deliveries that are not invoiced, record at the end of the month the revenue (418 = 7015, plus VAT) and the stock removal (711 = 345), based on the delivery notes (OMFP 1802/2014, point 310). Reverse these entries when you invoice."
+msgid "Dacă livrați în decembrie și facturați în ianuarie, produsele rămân în 345 la 31 decembrie, deși au plecat din depozit. Pentru livrările nefacturate, înregistrați la sfârșitul lunii venitul (418 = 7015, plus TVA) și descărcarea (711 = 345), pe baza avizelor (OMFP 1802/2014, pct. 310). Stornați-le la facturare."
+msgstr "If you deliver in December and invoice in January, the products remain in 345 at 31 December, although they have left the warehouse. In Romania, for deliveries that are not invoiced, record at the end of the month the revenue (418 = 7015, plus VAT) and the stock removal (711 = 345), based on the delivery notes (OMFP 1802/2014, point 310). Reverse these entries when you invoice."
 
 msgid "6. Verificați consumul peste rețetă"
 msgstr "6\\. Check consumption above the bill of materials"
@@ -254,8 +254,8 @@ msgstr "![The order of 2 units, with 4 panels to consume and 5 consumed](images/
 msgid "Comanda de 2 bucăți, cu 4 plăci de consumat și 5 consumate"
 msgstr "The order of 2 units, with 4 panels to consume and 5 consumed"
 
-msgid "**Atenție:** Odoo pune în costul produsului tot ce s-a consumat. Pierderile peste limitele normal admise nu se includ însă în costul stocului, ci rămân cheltuială a perioadei (OMFP 1802/2014, pct. 79). Dacă placa în plus este o astfel de pierdere, scoateți valoarea ei din cost:"
-msgstr "**Warning:** Odoo includes in the product cost everything that was consumed. However, in Romania, losses above the normally accepted limits are not included in the cost of stock. They remain an expense of the period (OMFP 1802/2014, point 79). If the extra panel is such a loss, remove its value from the cost:"
+msgid "Odoo pune în costul produsului tot ce s-a consumat. Pierderile peste limitele normal admise nu se includ însă în costul stocului, ci rămân cheltuială a perioadei (OMFP 1802/2014, pct. 79). Dacă placa în plus este o astfel de pierdere, scoateți valoarea ei din cost:"
+msgstr "Odoo includes in the product cost everything that was consumed. However, in Romania, losses above the normally accepted limits are not included in the cost of stock. They remain an expense of the period (OMFP 1802/2014, point 79). If the extra panel is such a loss, remove its value from the cost:"
 
 msgid "Deschideți **Inventar → Raportare → Analiză mișcări** și treceți pe vizualizarea listă."
 msgstr "Open **Inventory → Reporting → Moves Analysis** and switch to the list view."

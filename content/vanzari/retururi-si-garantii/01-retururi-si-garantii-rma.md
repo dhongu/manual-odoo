@@ -57,7 +57,9 @@ Taxa de pe o linie se poate modifica doar în intervalul motivului.
 
 ![Lista Motive de retur, cu cele trei categorii desfășurate](../images/rma_20_motive_de_retur.png)
 
-**Atenție:** la garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite. Lăsați taxa 0 pe motivele de garanție.
+:::{warning}
+La garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite. Lăsați taxa 0 pe motivele de garanție.
+:::
 
 Opțional, completați **Retururi → Configurare → Etichete** și **Motive de închidere**, pentru raportare.
 

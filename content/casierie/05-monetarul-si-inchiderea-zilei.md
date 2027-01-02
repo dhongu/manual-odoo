@@ -42,7 +42,9 @@ Odoo generează situația numerarului pe cupiuri, cu numerarul numărat, soldul 
 
 - Semnați documentul împreună cu persoana care verifică și păstrați documentul lângă registrul zilei.
 
-**Sfat:** tipăriți monetarul înainte de a înregistra diferența. Astfel, documentul arată lipsa sau plusul constatat.
+:::{tip}
+Tipăriți monetarul înainte de a înregistra diferența. Astfel, documentul arată lipsa sau plusul constatat.
+:::
 
 ![Monetarul tipărit, cu bancnotele și monedele pe grupuri, numerarul numărat, soldul scriptic și diferența](images/zi_13_monetar_pdf.png)
 
@@ -54,7 +56,9 @@ Butonul **Înregistrează diferența** apare doar dacă diferența nu este zero.
 
 Odoo deschide fereastra **Operațiune registrul de casă**, completată cu **Retragere** pentru o lipsă sau cu **Depunere** pentru un plus, și cu suma diferenței.
 
-**Atenție:** Odoo propune contul de pierderi sau de profit al jurnalului, dar nu alege contul potrivit situației. Verificați câmpul **Cont** împreună cu contabilul înainte de confirmare.
+:::{important}
+Odoo propune contul de pierderi sau de profit al jurnalului, dar nu alege contul potrivit situației. Verificați câmpul **Cont** împreună cu contabilul înainte de confirmare.
+:::
 
 | Situație | Cont |
 |---|---|
@@ -79,7 +83,9 @@ La o casă în valută, Odoo blochează butonul. Contabilul înregistrează dife
 
 ## 4. Închideți ziua
 
-**Atenție:** închiderea unei zile blochează și toate zilele dinaintea ei, chiar dacă apar ca **Deschisă**. Închideți zilele în ordine, una câte una.
+:::{warning}
+Închiderea unei zile blochează și toate zilele dinaintea ei, chiar dacă apar ca **Deschisă**. Închideți zilele în ordine, una câte una.
+:::
 
 - Apăsați **Închide ziua** și confirmați cu **Ok**.
 
@@ -116,7 +122,9 @@ Documentul justificativ păstrează data reală a operațiunii. Zilele închise 
 
 Butonul **Redeschide** apare doar contabilului. Redeschideți ziua doar dacă este necesar ca o corecție să apară chiar în ziua greșită. Nu redeschideți o zi dintr-o lună deja declarată fără acordul contabilului-șef.
 
-**Atenție:** Odoo redeschide și zilele închise de după ziua selectată, pentru aceeași casă.
+:::{warning}
+Odoo redeschide și zilele închise de după ziua selectată, pentru aceeași casă.
+:::
 
 - Deschideți registrul închis, apăsați **Redeschide** și confirmați cu **Ok**.
 

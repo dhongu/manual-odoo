@@ -63,7 +63,9 @@ Pentru 63 kg, costul este de 30 + 63 × 0,80 = 80,40 lei. El apare ca o linie se
 
 ![Oferta cu linia de transport adăugată](images/trp_03_linie.png)
 
-**Atenție:** linia nu se recalculează singură după ce schimbați produsele. Apăsați **Actualizează costul de livrare** înainte de a trimite oferta.
+:::{important}
+Linia nu se recalculează singură după ce schimbați produsele. Apăsați **Actualizează costul de livrare** înainte de a trimite oferta.
+:::
 
 ## 6. Stabiliți tarife pe categorie pentru magazinul online
 

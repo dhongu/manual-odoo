@@ -80,7 +80,9 @@ La import:
 
 ![Potrivirea coloanelor în valută și separatorul zecimal Punct](images/iex2_05.png)
 
-**Atenție:** cu virgulă la zecimale, importul se oprește cu o eroare. Cu punct în fișier și separatorul lăsat pe **Virgulă**, sumele ies greșite, fără avertisment.
+:::{important}
+Cu virgulă la zecimale, importul se oprește cu o eroare. Cu punct în fișier și separatorul lăsat pe **Virgulă**, sumele ies greșite, fără avertisment.
+:::
 
 Odoo calculează suma în lei cu ultimul curs înregistrat înaintea datei tranzacției. Verificați că este cursul BNR din ultima zi bancară anterioară (vedeți [Monede și cursuri de schimb](monede-si-cursuri.md)). În exemplu, 200,00 euro din 18 decembrie, la cursul de 5,10 lei din 17 decembrie, dau 1.020,00 lei. Comisionul de 12,50 lei este deja în lei. Soldul trece de la 23.010,00 la 21.977,50 lei.
 

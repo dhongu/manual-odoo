@@ -32,7 +32,9 @@ Un prefix gol scoate verificarea din checklist. Dacă închideți 121 doar anual
 
 ![Fereastra de creare, cu tipul checklist, datele lunii și butonul Generează retur](images/inl_02_checklist_nou.png)
 
-**Atenție:** fereastra propune luna precedentă. Verificați datele.
+:::{note}
+Fereastra propune luna precedentă. Verificați datele.
+:::
 
 ## 3. Citiți verificările
 
@@ -65,7 +67,9 @@ Pentru confirmările manuale, după ce ați făcut controlul:
 
 ![Lista de rezultate a unei verificări, cu opțiunea Revizuit](images/inl_05_marcare_rezultat.png)
 
-**Atenție:** puteți marca **Revizuit** și o anomalie. Marcați numai dacă ați verificat cauza și ați notat explicația.
+:::{important}
+Puteți marca **Revizuit** și o anomalie. Marcați numai dacă ați verificat cauza și ați notat explicația.
+:::
 
 Continuarea este în articolul [Situații lunare, validare și blocarea perioadei](situatii-lunare-validare-si-blocarea-perioadei.md).
 
@@ -81,6 +85,8 @@ Continuarea este în articolul [Situații lunare, validare și blocarea perioade
 
 Câte verificări vedeți depinde de funcțiile instalate. O declarație nedepusă rămâne **De revizuit** până la termen, apoi devine **Anomalie**.
 
-**Atenție:** pentru luna noiembrie, D300 și D112 au termen 21 decembrie, nu 25. Checklist-ul poate arăta încă **De revizuit** după acest termen.
+:::{important}
+Pentru luna noiembrie, D300 și D112 au termen 21 decembrie, nu 25. Checklist-ul poate arăta încă **De revizuit** după acest termen.
+:::
 
 **Procese:** CB013, CB047

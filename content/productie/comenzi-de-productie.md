@@ -37,7 +37,10 @@ După confirmare, Odoo rezervă automat componentele din stoc.
 ## 4. Introduceți cantitatea produsă
 
 - La **Cantitate**, introduceți cantitatea fabricată. Odoo recalculează coloana **Consumat**.
-- **Atenție:** **Produce** mișcă stocul și înregistrează notele contabile. Verificați cantitățile înainte.
+
+  :::{warning}
+  **Produce** mișcă stocul și înregistrează notele contabile. Verificați cantitățile înainte.
+  :::
 - Apăsați **Produce**.
 
 ![Comandă confirmată, cu starea componentelor, cantitatea produsă și butonul Produce încadrate](images/cpr_03_confirmata.png)
@@ -77,7 +80,9 @@ Raportul arată **Costul unității** și **Cost CP** (costul comenzii de produc
 
 Valoarea produsului finit include costul operațiilor, calculat cu tariful pe oră al centrului de lucru. Odoo nu face notă separată pentru manoperă. Salariile și celelalte cheltuieli se înregistrează separat, în contabilitate.
 
-**Atenție:** la sfârșitul lunii, comenzile neterminate nu au note contabile. Trimiteți contabilului lista lor, cu materialele consumate și orele lucrate, pentru producția în curs (331).
+:::{warning}
+La sfârșitul lunii, comenzile neterminate nu au note contabile. Trimiteți contabilului lista lor, cu materialele consumate și orele lucrate, pentru producția în curs (331).
+:::
 
 Notele se văd în **Facturare → Contabilitate → Tranzacții → Note contabile**. Stabiliți conturile cu contabilul.
 

@@ -25,9 +25,13 @@ Acest articol descrie drepturile, echipele și limita clientului. Continuați cu
 | **Modifică limite de credit** | de regulă contabilului | modifică limita, zilele de grație și excepția de pe client |
 | **Poate aproba comenzi de vânzare peste limita de credit** | de regulă managerului de vânzări | confirmă comenzile blocate |
 
-**Atenție:** dreptul **Modifică limite de credit** nu permite confirmarea unei comenzi blocate. Dacă aceeași persoană aprobă comenzi, acordați ambele drepturi.
+:::{warning}
+Dreptul **Modifică limite de credit** nu permite confirmarea unei comenzi blocate. Dacă aceeași persoană aprobă comenzi, acordați ambele drepturi.
+:::
 
-**Atenție:** Odoo nu verifică nicio comandă confirmată de un utilizator cu dreptul de aprobare. Acordați acest drept doar persoanelor care decid asupra creditului.
+:::{important}
+Odoo nu verifică nicio comandă confirmată de un utilizator cu dreptul de aprobare. Acordați acest drept doar persoanelor care decid asupra creditului.
+:::
 
 ## 2. Configurați echipele de vânzări
 

@@ -75,7 +75,9 @@ Uneori păstrați o parte din bunuri și le cumpărați de la proprietar. Bunuri
 
 Cele două transferuri înregistrează schimbarea proprietarului, chiar dacă marfa rămâne pe raft. Faceți-le în aceeași zi, ca stocul să rămână corect. Achiziția este descrisă în [Achiziție integrală produse stocabile](../achizitii/achizitie-integrala-produse-stocabile.md).
 
-**Atenție:** nu vindeți și nu consumați bunurile înainte de a le cumpăra, decât dacă înțelegerea cu proprietarul permite. Stabiliți cu contabilul documentele necesare.
+:::{important}
+Nu vindeți și nu consumați bunurile înainte de a le cumpăra, decât dacă înțelegerea cu proprietarul permite. Stabiliți cu contabilul documentele necesare.
+:::
 
 ## Cazuri speciale
 

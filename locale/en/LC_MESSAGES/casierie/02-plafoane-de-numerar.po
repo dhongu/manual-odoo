@@ -74,15 +74,15 @@ msgstr "creates an alert, does not block"
 msgid "Odoo stabilește plafonul după codul fiscal al partenerului: cu cod fiscal aplică 5.000 lei, fără cod fiscal aplică 10.000 lei."
 msgstr "Odoo chooses the limit from the tax ID of the partner: with a tax ID it applies RON 5,000, without a tax ID it applies RON 10,000."
 
-msgid "**Atenție:** completați codul fiscal pe contactul fiecărei firme și al fiecărui PFA înainte de prima operațiune în numerar. Altfel, Odoo permite 10.000 lei, deși legea permite 5.000 lei."
-msgstr "**Warning:** fill in the tax ID on the contact of every company and every sole trader (PFA) before the first cash operation. Otherwise, Odoo allows RON 10,000, although the law allows RON 5,000."
+msgid "Completați codul fiscal pe contactul fiecărei firme și al fiecărui PFA înainte de prima operațiune în numerar. Altfel, Odoo permite 10.000 lei, deși legea permite 5.000 lei."
+msgstr "Fill in the tax ID on the contact of every company and every sole trader (PFA) before the first cash operation. Otherwise, Odoo allows RON 10,000, although the law allows RON 5,000."
 
 #, python-format
 msgid "Legea prevede o amendă de 25% din suma care depășește plafonul, dar nu mai puțin de 500 lei."
 msgstr "The law sets a fine of 25% of the amount above the limit, but not less than RON 500."
 
-msgid "**Atenție:** legea interzice numerarul la împrumuturile cu persoane fizice, inclusiv la restituirea lor, indiferent de sumă. De exemplu, asociatul nu poate împrumuta firma în numerar. Odoo nu verifică această regulă."
-msgstr "**Warning:** the law forbids cash for loans with private individuals, including their repayment, whatever the amount. For example, a shareholder cannot lend cash to the company. Odoo does not check this rule."
+msgid "Legea interzice numerarul la împrumuturile cu persoane fizice, inclusiv la restituirea lor, indiferent de sumă. De exemplu, asociatul nu poate împrumuta firma în numerar. Odoo nu verifică această regulă."
+msgstr "The law forbids cash for loans with private individuals, including their repayment, whatever the amount. For example, a shareholder cannot lend cash to the company. Odoo does not check this rule."
 
 msgid "Odoo adună separat încasările și separat plățile în numerar din aceeași zi cu același partener. Dacă partenerul este o companie cu mai multe contacte, Odoo adună operațiunile tuturor contactelor."
 msgstr "Odoo adds up cash receipts and cash payments separately, for the same day and the same partner. If the partner is a company with several contacts, Odoo adds up the operations of all its contacts."
@@ -117,8 +117,8 @@ msgstr "Select the **Treasury Responsible**. Without it, Odoo does not send the 
 msgid "Verificați valorile celor patru plafoane și salvați."
 msgstr "Check the values of the four limits and save."
 
-msgid "**Atenție:** modificați plafoanele doar împreună cu contabilul. Un plafon modificat se aplică tuturor partenerilor, atât la încasări, cât și la plăți. Dacă debifați opțiunea, Odoo nu mai blochează nicio operațiune."
-msgstr "**Warning:** change the limits only together with the accountant. A changed limit applies to all partners, for both receipts and payments. If you clear the option, Odoo no longer blocks any operation."
+msgid "Modificați plafoanele doar împreună cu contabilul. Un plafon modificat se aplică tuturor partenerilor, atât la încasări, cât și la plăți. Dacă debifați opțiunea, Odoo nu mai blochează nicio operațiune."
+msgstr "Change the limits only together with the accountant. A changed limit applies to all partners, for both receipts and payments. If you clear the option, Odoo no longer blocks any operation."
 
 msgid "Legea prevede plafoane mai mari pentru unele magazine:"
 msgstr "The law sets higher limits for some stores:"
@@ -168,8 +168,8 @@ msgstr "The blocking message when the daily limit for a partner is exceeded"
 msgid "Pentru a continua, plătiți diferența prin bancă sau în altă zi."
 msgstr "To continue, pay the difference by bank or on another day."
 
-msgid "**Atenție:** dacă suma ține de aceeași factură, plata în altă zi nu este permisă. Vedeți pasul 4."
-msgstr "**Warning:** if the amount belongs to the same invoice, payment on another day is not allowed. See step 4."
+msgid "Dacă suma ține de aceeași factură, plata în altă zi nu este permisă. Vedeți pasul 4."
+msgstr "If the amount belongs to the same invoice, payment on another day is not allowed. See step 4."
 
 msgid "4. Ce se întâmplă la o factură peste plafon"
 msgstr "4\\. What happens for an invoice above the limit"
@@ -177,8 +177,8 @@ msgstr "4\\. What happens for an invoice above the limit"
 msgid "O factură cu valoare peste plafon se achită în numerar cel mult până la plafon. Diferența se achită prin bancă, chiar dacă plățile sunt în zile diferite."
 msgstr "An invoice with a value above the limit can be paid in cash only up to the limit. The difference is paid by bank, even if the payments are on different days."
 
-msgid "**Sfat:** plătiți partea în numerar într-o singură tranșă, deoarece legea interzice plățile fragmentate. Odoo permite mai multe tranșe dacă împreună nu depășesc plafonul."
-msgstr "**Tip:** pay the cash part in a single payment, because the law forbids split payments. Odoo allows several payments if together they do not exceed the limit."
+msgid "Plătiți partea în numerar într-o singură tranșă, deoarece legea interzice plățile fragmentate. Odoo permite mai multe tranșe dacă împreună nu depășesc plafonul."
+msgstr "Pay the cash part in a single payment, because the law forbids split payments. Odoo allows several payments if together they do not exceed the limit."
 
 msgid "Exemplu, pentru o factură de 12.100 lei către o firmă:"
 msgstr "Example, for an invoice of RON 12,100 to a company:"

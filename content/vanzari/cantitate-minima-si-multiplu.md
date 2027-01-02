@@ -35,7 +35,9 @@ Dacă produsul are mai multe variante, grupul **Cantitate** nu apare pe fișa pr
 
 ![Varianta unui produs, pagina Vânzări: Cantitate multiplă 6,00 și Cantitate minimă 12,00](images/cmm_03_varianta_cantitati.png)
 
-**Atenție:** valorile date la crearea unui produs cu mai multe variante nu ajung pe variante. Completați-le apoi pe fiecare variantă.
+:::{important}
+Valorile date la crearea unui produs cu mai multe variante nu ajung pe variante. Completați-le apoi pe fiecare variantă.
+:::
 
 ## 2. Introduceți oferta
 
@@ -81,4 +83,6 @@ Exemplu pentru unități de măsură, la un produs cu minimul 12 și multiplul 6
 - 12 unități modificate în pachete de 6 devin 12 pachete, deoarece minimul este acum 2 pachete;
 - 3 pachete modificate în unități devin 12 unități, deoarece 3 este sub minim.
 
-**Atenție:** după ce modificați unitatea de măsură, verificați cantitatea. Aceeași cifră înseamnă altă cantitate de marfă.
+:::{important}
+După ce modificați unitatea de măsură, verificați cantitatea. Aceeași cifră înseamnă altă cantitate de marfă.
+:::

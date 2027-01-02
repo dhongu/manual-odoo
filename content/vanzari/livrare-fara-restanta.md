@@ -26,7 +26,9 @@ Odoo observă diferența și întreabă ce faceți cu produsele rămase.
 
 ![Fereastra de restanță, cu butonul Fără restanță](images/nrs_02_fereastra.png)
 
-**Atenție:** după această alegere, Odoo nu mai urmărește restul cantității, deci creați o comandă nouă dacă vă răzgândiți.
+:::{important}
+După această alegere, Odoo nu mai urmărește restul cantității, deci creați o comandă nouă dacă vă răzgândiți.
+:::
 
 Livrarea trece în starea **Efectuat**, cu 70 de bucăți livrate din 100.
 

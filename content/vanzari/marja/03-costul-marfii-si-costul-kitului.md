@@ -18,7 +18,9 @@ Odoo calculează suma la confirmarea comenzii. Înmulțește **Cost** din fișa 
 
 O ofertă neconfirmată are cost 0. O modificare ulterioară a comenzii sau a costului nu schimbă suma. Suma este o valoare de analiză. Nu este costul înregistrat în contabilitate la livrare.
 
-**Atenție:** această coloană ia **Cost** din fișa produsului, și pentru kituri. Nu adună componentele. Dacă kitul nu are **Cost** completat, coloana nu include costul lui.
+:::{important}
+Această coloană ia **Cost** din fișa produsului, și pentru kituri. Nu adună componentele. Dacă kitul nu are **Cost** completat, coloana nu include costul lui.
+:::
 
 ## 2. Recalculați costul (administrator)
 
@@ -27,7 +29,9 @@ O ofertă neconfirmată are cost 0. O modificare ulterioară a comenzii sau a co
 
 ![Lista de comenzi, cu acțiunea Calculează costul mărfurilor](../images/mrj_11_actiune_calcul_cost.png)
 
-**Atenție:** acțiunea recalculează toate comenzile confirmate, nu doar pe cele selectate. Ea suprascrie costul din momentul confirmării, cu costul curent.
+:::{important}
+Acțiunea recalculează toate comenzile confirmate, nu doar pe cele selectate. Ea suprascrie costul din momentul confirmării, cu costul curent.
+:::
 
 Folosiți acțiunea pentru comenzile confirmate înainte de instalarea funcției.
 

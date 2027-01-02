@@ -9,7 +9,9 @@ Trimiteți extrasele dintr-o campanie și urmăriți cine a răspuns. Campania o
 
 ## 1. Trimiteți extrasele
 
-**Atenție:** e-mailurile pleacă imediat către parteneri. Trimiterea nu poate fi anulată.
+:::{warning}
+E-mailurile pleacă imediat către parteneri. Trimiterea nu poate fi anulată.
+:::
 
 - Apăsați **Trimite email-urile**.
 
@@ -44,7 +46,9 @@ Pentru un răspuns **Neconfirmat**, completați direct în listă:
 
 Odoo calculează **Diferență**. În exemplu: 94.940,90 lei minus 94.000,00 lei înseamnă 940,90 lei. După ce aflați cauza, corectați înregistrările sau cereți partenerului să le corecteze pe ale lui.
 
-**Atenție:** la **Neconfirmat**, completați **Soldul partenerului**. Dacă rămâne gol, diferența se calculează față de zero.
+:::{important}
+La **Neconfirmat**, completați **Soldul partenerului**. Dacă rămâne gol, diferența se calculează față de zero.
+:::
 
 Lista are filtrele **Așteaptă răspuns**, **Răspuns primit**, **Confirmat** și **Neconfirmat**. Grupați după **Campanie** sau **Răspuns**.
 

@@ -89,7 +89,9 @@ Odoo completează liniile, termenii, data de expirare și condițiile de confirm
 
 ![Oferta cu câmpul Șablon completat în pagina Alte informații](images/fo_07_oferta_cu_sablon.png)
 
-**Atenție:** alegerea șablonului înlocuiește liniile deja introduse în ofertă. Alegeți șablonul înainte de a adăuga linii.
+:::{important}
+Alegerea șablonului înlocuiește liniile deja introduse în ofertă. Alegeți șablonul înainte de a adăuga linii.
+:::
 
 ## 7. Alegeți antetul și subsolul ofertei
 

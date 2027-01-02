@@ -72,6 +72,7 @@ import unicodedata  # noqa: E402
 from pathlib import Path  # noqa: E402
 
 from docutils import nodes  # noqa: E402
+from sphinx.locale import admonitionlabels  # noqa: E402
 from sphinx.search import languages  # noqa: E402
 from sphinx.search.ro import SearchRomanian  # noqa: E402
 
@@ -171,6 +172,8 @@ def leaga_codurile(app, doctree, docname):
 
 
 def setup(app):
+    if LIMBA == "ro":  # Sphinx traduce „warning” prin „Atenționare”
+        admonitionlabels["warning"] = "Atenție"
     app.connect("doctree-resolved", leaga_codurile)
     app.connect("doctree-resolved", documentatia_odoo)
     app.connect("html-page-context", adauga_limbile)

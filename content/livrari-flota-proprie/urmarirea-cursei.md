@@ -49,7 +49,9 @@ Folosiți acest pas dacă șoferul nu are telefonul sau semnal. Butoanele apar p
 
 Butonul se aplică tuturor livrărilor opririi. Rezultatele înregistrate astfel nu au poză, semnătură sau marfă colectată.
 
-**Atenție:** nu închideți o oprire pe care șoferul o completează. Formularul lui nu se mai salvează, iar telefonul afișează un mesaj.
+:::{important}
+Nu închideți o oprire pe care șoferul o completează. Formularul lui nu se mai salvează, iar telefonul afișează un mesaj.
+:::
 
 ## 5. Corectați un rezultat
 
@@ -68,7 +70,9 @@ Odoo face următoarele:
 
 Retururile pregătite de birou nu se anulează. Ele așteaptă din nou răspunsul șoferului. După resetare, șoferul deschide oprirea și o completează din nou.
 
-**Atenție:** resetați starea înainte ca depozitul să valideze verificarea retururilor. După aceea, corectați cantitățile printr-un transfer de stoc.
+:::{important}
+Resetați starea înainte ca depozitul să valideze verificarea retururilor. După aceea, corectați cantitățile printr-un transfer de stoc.
+:::
 
 ## Rezultat
 

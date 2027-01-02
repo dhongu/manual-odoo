@@ -23,7 +23,9 @@ Poziția fiscală îi spune lui Odoo ce clienți cumpără cu taxare inversă.
 
 ![Poziția fiscală a plătitorilor de TVA cu taxarea inversă bifată](images/ti_01_pozitie.png)
 
-**Atenție:** nu bifați opțiunea pe poziția neplătitorilor, deoarece regimul s-ar aplica invers.
+:::{important}
+Nu bifați opțiunea pe poziția neplătitorilor, deoarece regimul s-ar aplica invers.
+:::
 
 ## 2. Marcați taxa produselor
 
@@ -36,9 +38,13 @@ Produsele cu taxare inversă au o taxă a lor, separată de cota obișnuită, ch
 
 - Puneți taxa pe fișa fiecărui produs cu taxare inversă, la **Taxe pe vânzări**.
 
-**Atenție:** la telefoane, tablete, laptopuri, console și circuite integrate, taxarea inversă se aplică numai de la 22.500 lei pe factură, fără TVA. Odoo nu verifică acest prag, deci îl verificați dumneavoastră.
+:::{important}
+La telefoane, tablete, laptopuri, console și circuite integrate, taxarea inversă se aplică numai de la 22.500 lei pe factură, fără TVA. Odoo nu verifică acest prag, deci îl verificați dumneavoastră.
+:::
 
-**Atenție:** nu bifați opțiunea pe cota obișnuită, deoarece toate produsele vândute firmelor ar ieși fără TVA.
+:::{important}
+Nu bifați opțiunea pe cota obișnuită, deoarece toate produsele vândute firmelor ar ieși fără TVA.
+:::
 
 ## 3. Verificați taxa de 0%
 

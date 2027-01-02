@@ -87,7 +87,9 @@ Odoo actualizează rândurile cu **id**. Un rând nou, fără **id**, devine pre
 
 Antetele fișierului exportat sunt nume tehnice în engleză. Odoo le recunoaște la import.
 
-**Sfat:** pentru a păstra istoricul, completați **Dată sfârșit** la prețul vechi. Apoi adăugați prețul nou, cu **Dată început**.
+:::{tip}
+Pentru a păstra istoricul, completați **Dată sfârșit** la prețul vechi. Apoi adăugați prețul nou, cu **Dată început**.
+:::
 
 ## 7. Folosiți prețurile în cererea de ofertă
 

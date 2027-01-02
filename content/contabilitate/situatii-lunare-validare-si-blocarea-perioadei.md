@@ -24,7 +24,9 @@ Puteți alege rapoartele implicite în **Setări**, secțiunea **Situații lunar
 
 ## 2. Validați și depuneți checklist-ul
 
-**Atenție:** pentru decembrie, butonul **Validează** blochează deja exercițiul, înainte de **Depune**. Data de blocare nu se retrage de aici.
+:::{warning}
+Pentru decembrie, butonul **Validează** blochează deja exercițiul, înainte de **Depune**. Data de blocare nu se retrage de aici.
+:::
 
 Înainte de pas, postați toate notele din 31.12, în această ordine:
 
@@ -63,7 +65,9 @@ Odoo atașează procesul-verbal cu toate verificările. Tipăriți-l și semnaț
 | **Blochează tot** | Toate înregistrările. Se pot permite excepții. |
 | **Blocare dură** | Toate înregistrările, pentru toți utilizatorii. |
 
-**Atenție:** **Blocare dură** este ireversibilă. Nu o folosiți la închiderea lunară.
+:::{warning}
+**Blocare dură** este ireversibilă. Nu o folosiți la închiderea lunară.
+:::
 
 ## Cazuri speciale
 

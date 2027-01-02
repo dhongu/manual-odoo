@@ -75,7 +75,9 @@ Dacă noul fișier acoperă și zile importate, Odoo sare peste tranzacțiile cu
 
 ![Mesajul că o tranzacție a fost ignorată, cu extrasul din 17 decembrie](images/iex_08.png)
 
-**Atenție:** la fișierele Excel și CSV obișnuite, Odoo **nu** recunoaște dublurile. Vedeți [Importul extraselor din Excel și CSV](importul-extraselor-excel-csv.md).
+:::{important}
+La fișierele Excel și CSV obișnuite, Odoo **nu** recunoaște dublurile. Vedeți [Importul extraselor din Excel și CSV](importul-extraselor-excel-csv.md).
+:::
 
 ## 6. Verificați partenerul
 

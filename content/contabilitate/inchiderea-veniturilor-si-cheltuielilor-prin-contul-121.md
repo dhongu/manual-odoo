@@ -40,7 +40,9 @@ Un cont din această listă este închis cu soldul lui, pe partea corectă. Stab
 - Completați **Date**, de la prima la ultima zi a lunii.
 - Apăsați **Generează retur**.
 
-**Atenție:** în fereastră este preselectat alt tip. Verificați că ați selectat închiderea P&L.
+:::{important}
+În fereastră este preselectat alt tip. Verificați că ați selectat închiderea P&L.
+:::
 
 ![Fereastra Începe un audit, cu tipul de închidere P&L, perioada și butonul Generează retur](images/i121_02_inchidere_noua.png)
 
@@ -56,7 +58,9 @@ Un cont din această listă este închis cu soldul lui, pe partea corectă. Stab
 
 ## 4. Validați închiderea
 
-**Atenție:** **Validează** generează și postează direct nota de închidere.
+:::{warning}
+**Validează** generează și postează direct nota de închidere.
+:::
 
 Odoo permite validarea chiar dacă verificarea nu este revizuită, deci revizuiți soldurile înainte.
 

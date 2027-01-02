@@ -37,7 +37,9 @@ Odoo creează agentul și deschide o pagină cu trei zone: conversațiile în st
 
 ![Sursa procesată, cu ① limitarea răspunsurilor la surse și ② starea indexed](images/agt_03_indexat.png)
 
-**Atenție:** oricine discută cu agentul poate afla informații din surse. Nu adăugați documente confidențiale la un agent folosit pe site.
+:::{warning}
+Oricine discută cu agentul poate afla informații din surse. Nu adăugați documente confidențiale la un agent folosit pe site.
+:::
 
 ## 3. Alegeți ce poate face agentul
 
@@ -53,7 +55,9 @@ Odoo creează agentul și deschide o pagină cu trei zone: conversațiile în st
 
 De exemplu, **Search Database** îi permite să caute în baza de date, iar **Update Records** îi permite să modifice înregistrări.
 
-**Atenție:** un agent care răspunde la întrebări din documente nu are nevoie de aptitudini suplimentare. Nu adăugați **Update Records** sau **Create Records** la un agent folosit pe site.
+:::{important}
+Un agent care răspunde la întrebări din documente nu are nevoie de aptitudini suplimentare. Nu adăugați **Update Records** sau **Create Records** la un agent folosit pe site.
+:::
 
 ## 4. Testați agentul
 
@@ -73,7 +77,9 @@ Puteți pune același agent și pe site, așa cum este descris în [Agentul AI �
 
 Agentul poate porni și singur. În fila **Declanșatoare**, alegeți momentul: după un program, la o dată din înregistrare, după creare sau după actualizare.
 
-**Atenție:** un declanșator consumă din sold la fiecare rulare. Testați întâi agentul manual, apoi adăugați declanșatorul.
+:::{important}
+Un declanșator consumă din sold la fiecare rulare. Testați întâi agentul manual, apoi adăugați declanșatorul.
+:::
 
 ## Cazuri speciale
 

@@ -39,9 +39,13 @@ Alegeți **Rezolvare** înainte de **Repune în stoc** dacă există produse def
 
 ![Transferul de retur pregătit, cu butonul Validează și documentul sursă](../images/rma_16_transfer_retur.png)
 
-**Atenție:** marfa intră în stoc abia după validarea transferului.
+:::{important}
+Marfa intră în stoc abia după validarea transferului.
+:::
 
-**Atenție:** puteți apăsa **Repune în stoc** o singură dată. Completați întâi toate cantitățile și verdictele și nu anulați transferul creat.
+:::{important}
+Puteți apăsa **Repune în stoc** o singură dată. Completați întâi toate cantitățile și verdictele și nu anulați transferul creat.
+:::
 
 Produsele cu verdictul **Defect confirmat** sau **Deteriorat de client sau la transport** intră printr-un transfer separat, în locația pentru marfa defectă. Acest lucru are loc doar dacă locația este setată.
 

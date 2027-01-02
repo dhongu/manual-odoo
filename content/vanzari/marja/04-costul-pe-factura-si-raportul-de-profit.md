@@ -68,9 +68,13 @@ Recalculați dacă livrarea s-a validat după factură sau ați corectat costul 
 
 ![Asistentul Actualizare preț achiziție cu bifele Pentru toate liniile și Preț din livrare](../images/mrj_05_actualizare_pret_achizitie.png)
 
-**Atenție:** recalcularea schimbă profitul deja raportat. Notele contabile nu se modifică. Pentru perioade închise, cereți acordul conducerii.
+:::{warning}
+Recalcularea schimbă profitul deja raportat. Notele contabile nu se modifică. Pentru perioade închise, cereți acordul conducerii.
+:::
 
-**Atenție:** **Pentru toate liniile** recalculează întreg istoricul, nu doar selecția.
+:::{warning}
+**Pentru toate liniile** recalculează întreg istoricul, nu doar selecția.
+:::
 
 Fără **Preț din livrare**, Odoo ia costul curent al produsului pe facturi. Acest cost poate diferi de cel al mărfii livrate atunci. Folosiți varianta bifată.
 

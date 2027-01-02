@@ -16,7 +16,9 @@ Activați importul în **Achiziții → Configurare → Setări**, secțiunea **
 
 ![Cele două bife pentru inteligența artificială](images/ifx_09.png)
 
-**Atenție:** PDF-ul este trimis, împreună cu numele și CUI-ul firmei dumneavoastră, la un serviciu de inteligență artificială din afara bazei (Odoo AI sau furnizorul configurat de firmă). Verificați că aveți voie să trimiteți documentul.
+:::{important}
+PDF-ul este trimis, împreună cu numele și CUI-ul firmei dumneavoastră, la un serviciu de inteligență artificială din afara bazei (Odoo AI sau furnizorul configurat de firmă). Verificați că aveți voie să trimiteți documentul.
+:::
 
 ## 2. Importați factura din PDF
 

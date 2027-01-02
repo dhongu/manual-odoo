@@ -28,7 +28,9 @@ Setările se fac o singură dată pe companie și stabilesc ce propune Odoo la f
 | **Terrabit Agent (SPV upload)** | Odoo trimite fișierul către stația contabilului, care îl încarcă cu certificatul conectat. |
 | **certSIGN Cloud (API)** | Nu este activată încă. Nu o selectați. |
 
-**Atenție:** validarea obligatorie se aplică tuturor declarațiilor companiei, dar Odoo poate valida numai D100, D101, D112, D300, D390, D394, D406 și D700. Dacă depuneți și D205 sau D207 prin această fișă, lăsați opțiunea nebifată.
+:::{important}
+Validarea obligatorie se aplică tuturor declarațiilor companiei, dar Odoo poate valida numai D100, D101, D112, D300, D390, D394, D406 și D700. Dacă depuneți și D205 sau D207 prin această fișă, lăsați opțiunea nebifată.
+:::
 
 ## 2. Creați depunerea
 

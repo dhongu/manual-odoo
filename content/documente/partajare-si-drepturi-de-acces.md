@@ -22,7 +22,9 @@
 - Decideți dacă **Notificare** rămâne activă.
 - Apăsați **Partajează**.
 
-**Atenție:** cu **Notificare** activă, Odoo trimite un e-mail persoanei când apăsați **Partajează**.
+:::{note}
+Cu **Notificare** activă, Odoo trimite un e-mail persoanei când apăsați **Partajează**.
+:::
 
 ![Invitarea unui contact, cu rolul, notificarea și butonul Partajează](images/dpa_02_invitatie.png)
 
@@ -44,7 +46,9 @@ Accesul dat pe folder se aplică și fișierelor din folder.
 
 ![Accesul general, cu utilizatorii interni, accesul prin link și butonul Salvează](images/dpa_04_acces_general.png)
 
-**Atenție:** cu acces prin link, oricine are linkul vede fișierele, fără cont și fără parolă. Persoana care primește linkul îl poate trimite mai departe.
+:::{warning}
+Cu acces prin link, oricine are linkul vede fișierele, fără cont și fără parolă. Persoana care primește linkul îl poate trimite mai departe.
+:::
 
 Așa arată un folder partajat, deschis fără autentificare. Vizitatorul poate descărca fișierele.
 

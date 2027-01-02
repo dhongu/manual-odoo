@@ -44,7 +44,9 @@ Toți angajații pot primi ture. Pentru a modifica setările unui angajat, desch
 
 ![Pagina Stat de plată a angajatului, cu programul de lucru](images/rol_05_angajat_program.png)
 
-**Sfat:** dacă angajatul este tehnician pe teren, completați și **Serviciu de facturat**. Odoo folosește acest serviciu când facturează orele lui.
+:::{tip}
+Dacă angajatul este tehnician pe teren, completați și **Serviciu de facturat**. Odoo folosește acest serviciu când facturează orele lui.
+:::
 
 ## Cazuri speciale
 

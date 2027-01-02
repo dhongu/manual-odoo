@@ -51,7 +51,9 @@ După transfer, colegul apare în conversație și vede mesajele schimbate cu ag
 
 Agentul implicit **Live Chat AI Agent** are și aptitudinea **Create Lead (Livechat)**, cu care poate crea piste din conversații. O puteți adăuga și la agentul dumneavoastră, în fila **Aptitudini**.
 
-**Atenție:** vizitatorii pot scrie date personale în chat, iar textul ajunge la serviciul Odoo AI. Menționați acest lucru în politica de confidențialitate a site-ului.
+:::{important}
+Vizitatorii pot scrie date personale în chat, iar textul ajunge la serviciul Odoo AI. Menționați acest lucru în politica de confidențialitate a site-ului.
+:::
 
 ## Cazuri speciale
 

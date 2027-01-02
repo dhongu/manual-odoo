@@ -29,7 +29,9 @@ Numele casierului autentificat rămâne pe fiecare comandă. La schimbul de tur�
 
 Odoo propune soldul rămas în casă după ultima închidere, deci o diferență arată că banii s-au mișcat între timp. Diferența se înregistrează imediat în contabilitate, ca plus sau ca lipsă de casă. De aceea, numărați banii cu grijă și anunțați contabilul.
 
-**Atenție:** nu treceți aici banii aduși pentru rest sau duși la bancă. Deschideți casa cu suma propusă, apoi înregistrați mișcarea prin **Scoate / Pune bani**. Altfel, suma apare în contabilitate ca venit sau ca pierdere.
+:::{important}
+Nu treceți aici banii aduși pentru rest sau duși la bancă. Deschideți casa cu suma propusă, apoi înregistrați mișcarea prin **Scoate / Pune bani**. Altfel, suma apare în contabilitate ca venit sau ca pierdere.
+:::
 
 Dacă mișcările de numerar se trimit la casa de marcat, browserul descarcă și un fișier pentru ea.
 
@@ -49,7 +51,9 @@ Folosiți acest pas când predați bani, completați sertarul sau faceți o plat
 
 Suma intră în calculul numerarului așteptat la închidere. Dacă opțiunea este pornită în setări, Odoo o trimite și la casa de marcat.
 
-**Atenție:** nu încasați vânzări prin această fereastră, deoarece o vânzare fără comandă nu are bon fiscal.
+:::{important}
+Nu încasați vânzări prin această fereastră, deoarece o vânzare fără comandă nu are bon fiscal.
+:::
 
 ## 4. Întocmiți documentul
 

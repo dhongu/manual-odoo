@@ -54,7 +54,9 @@ Dacă un angajat are concediu medical, depuneți declarația acelei luni până 
 
 În exemplu, declarația din decembrie 2026 are 3 angajați.
 
-**Atenție:** un nou calcul nu actualizează liniile existente. Dacă modificați un fluturaș, apăsați **Resetează** și ștergeți linia angajatului. Apoi apăsați **Calculează**.
+:::{warning}
+Un nou calcul nu actualizează liniile existente. Dacă modificați un fluturaș, apăsați **Resetează** și ștergeți linia angajatului. Apoi apăsați **Calculează**.
+:::
 
 ## 4. Căutați erorile fiscale
 

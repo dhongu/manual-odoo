@@ -12,7 +12,9 @@ Ecranele apar numai dacă funcția este instalată la firma dumneavoastră.
 - În setări sunt alese taxele implicite de vânzare și de cumpărare, cu 21%.
 - Aveți un drept de facturare.
 
-**Atenție:** dacă avansul ține de o comandă de vânzare, folosiți articolul [Comandă de vânzare cu factură de avans](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md). Acele facturi nu apar în ecranele de mai jos. Nu emiteți avansul de două ori.
+:::{important}
+Dacă avansul ține de o comandă de vânzare, folosiți articolul [Comandă de vânzare cu factură de avans](../vanzari/comanda-de-vanzare-cu-factura-de-avans.md). Acele facturi nu apar în ecranele de mai jos. Nu emiteți avansul de două ori.
+:::
 
 ## 1. Deschideți asistentul
 
@@ -46,7 +48,9 @@ Factura se deschide în starea **Ciornă**. Are un mesaj galben, opțiunea **Fac
 
 - Apăsați **Confirmă**.
 
-**Atenție:** confirmarea postează nota contabilă.
+:::{warning}
+Confirmarea postează nota contabilă.
+:::
 
 În exemplu, avansul de 1.000 lei are TVA 210 lei și total 1.210 lei. Încasarea sau plata o reconciliați din tranzacțiile bancare.
 

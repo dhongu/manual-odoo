@@ -15,7 +15,9 @@ Tabloul doar citește contabilitatea, deci nu creează și nu modifică note con
 - În grupul **Alertă tranzacții nereconciliate**, introduceți numărul de zile. Valoarea implicită este 7, iar valoarea 0 oprește alerta.
 - Selectați utilizatorul în câmpul **Responsabil trezorerie** și salvați.
 
-**Atenție:** dacă nu selectați responsabilul, Odoo nu creează nicio alertă.
+:::{important}
+Dacă nu selectați responsabilul, Odoo nu creează nicio alertă.
+:::
 
 ![Secțiunea Casierie și bancă (RO) din setări, cu numărul de zile, responsabilul de trezorerie și plafoanele](images/cb_01_setari.png)
 

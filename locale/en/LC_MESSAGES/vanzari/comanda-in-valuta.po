@@ -23,8 +23,8 @@ msgstr "This article is for companies that negotiate prices in a foreign currenc
 msgid "Fără modulul Terrabit, factura preia moneda comenzii. Cu modulul, factura primește moneda jurnalului ales pe comandă. Dacă nu există o astfel de monedă, factura este în lei. Odoo convertește prețurile din comandă în moneda facturii."
 msgstr "Without the Terrabit module, the invoice takes the currency of the order. With the module, the invoice gets the currency of the journal selected on the order. If there is no such currency, the invoice is in lei. Odoo converts the order prices into the invoice currency."
 
-msgid "**Atenție:** regula se aplică tuturor facturilor create din comenzile de vânzare."
-msgstr "**Warning:** the rule applies to all invoices created from sales orders."
+msgid "Regula se aplică tuturor facturilor create din comenzile de vânzare."
+msgstr "The rule applies to all invoices created from sales orders."
 
 msgid "Înainte de a începe"
 msgstr "Before you start"
@@ -47,8 +47,8 @@ msgstr "You have the right to create invoices."
 msgid "Pentru avansuri, câmpul **Cont plată în avans** este completat în **Contabilitate → Configurare → Setări**. Cereți contul de la contabil."
 msgstr "For down payments, the **Downpayment Account** field is filled in under **Accounting → Configuration → Settings**. Ask the accountant for the account."
 
-msgid "**Atenție:** la importul automat de la BNR, Odoo înregistrează cursul cu data zilei următoare publicării. Îl aplică deci cu o zi mai târziu decât la introducerea manuală. Verificați **Curs client** pe fiecare factură. Dacă diferă de cursul cerut, scrieți cursul corect."
-msgstr "**Warning:** with the automatic import from BNR, Odoo records the rate with the date of the day after publication. It therefore applies the rate one day later than with manual entry. Check the **Customer Rate** on each invoice. If it differs from the required rate, enter the correct rate."
+msgid "La importul automat de la BNR, Odoo înregistrează cursul cu data zilei următoare publicării. Îl aplică deci cu o zi mai târziu decât la introducerea manuală. Verificați **Curs client** pe fiecare factură. Dacă diferă de cursul cerut, scrieți cursul corect."
+msgstr "With the automatic import from BNR, Odoo records the rate with the date of the day after publication. It therefore applies the rate one day later than with manual entry. Check the **Customer Rate** on each invoice. If it differs from the required rate, enter the correct rate."
 
 msgid "1. Creați comanda în valută"
 msgstr "1\\. Create the order in the foreign currency"
@@ -122,8 +122,8 @@ msgstr "Odoo uses the rate valid on the invoice date, that is, the latest rate w
 msgid "La o livrare parțială, verificați **Curs client**. Sau facturați separat cantitatea livrată."
 msgstr "For a partial delivery, check the **Customer Rate**. Or invoice the delivered quantity separately."
 
-msgid "**Atenție:** comparați cursul folosit cu ultimul curs comunicat de BNR înainte de ziua livrării. Dacă factura este emisă înainte de livrare, comparați cu ultimul curs dinaintea datei facturii."
-msgstr "**Warning:** compare the rate used with the latest rate communicated by BNR before the delivery day. If the invoice is issued before delivery, compare with the latest rate before the invoice date."
+msgid "Comparați cursul folosit cu ultimul curs comunicat de BNR înainte de ziua livrării. Dacă factura este emisă înainte de livrare, comparați cu ultimul curs dinaintea datei facturii."
+msgstr "Compare the rate used with the latest rate communicated by BNR before the delivery day. If the invoice is issued before delivery, compare with the latest rate before the invoice date."
 
 msgid "3. Completați data facturii"
 msgstr "3\\. Fill in the invoice date"
@@ -149,8 +149,8 @@ msgstr "Invoice with the changed date and the recalculated price"
 msgid "După salvare poate apărea mesajul **Data la care devine exigibilă taxa s-a schimbat**, deși prețurile sunt deja recalculate. Verificați prețurile. Dacă aveți un curs convenit, nu apăsați **Convertește din nou la cursul curent**."
 msgstr "After you save, the message **The date the tax becomes due changed since the prices were converted** can appear, although the prices are already recalculated. Check the prices. If you have an agreed rate, do not click **Convert again at the current rate**."
 
-msgid "**Atenție:** la schimbarea datei se pierd prețurile modificate manual pe liniile venite din comandă. Completați întâi data, apoi modificați prețurile."
-msgstr "**Warning:** when you change the date, you lose the prices changed manually on the lines that come from the order. Fill in the date first, then change the prices."
+msgid "La schimbarea datei se pierd prețurile modificate manual pe liniile venite din comandă. Completați întâi data, apoi modificați prețurile."
+msgstr "When you change the date, you lose the prices changed manually on the lines that come from the order. Fill in the date first, then change the prices."
 
 msgid "Liniile adăugate manual pe factură nu sunt recalculate de modul."
 msgstr "The module does not recalculate the lines added manually on the invoice."

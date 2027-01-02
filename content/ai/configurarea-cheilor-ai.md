@@ -34,7 +34,9 @@ Dacă primiți un răspuns, toate funcțiile din acest capitol pot folosi servic
 
 Consumul crește odată cu lungimea conversațiilor și cu numărul de documente prelucrate. Câmpurile AI, sortarea documentelor și automatizările consumă din sold și când nu lucrează nimeni în Odoo.
 
-**Atenție:** verificați consumul zilnic în prima săptămână după ce activați o funcție care rulează automat.
+:::{note}
+Verificați consumul zilnic în prima săptămână după ce activați o funcție care rulează automat.
+:::
 
 ## Cazuri speciale
 

@@ -50,7 +50,9 @@ Această cale nu cere modul dezvoltator.
 
 ![Dialogul de editare a etapei](images/het_05_detalii_etapa.png)
 
-**Atenție:** cu un șablon ales, Odoo trimite e-mailul automat, dacă clientul are adresă de e-mail.
+:::{note}
+Cu un șablon ales, Odoo trimite e-mailul automat, dacă clientul are adresă de e-mail.
+:::
 
 ## Cazuri speciale
 

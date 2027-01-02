@@ -27,7 +27,9 @@ Pachetul pentru România adaugă un plan cu nume în engleză. Planul acordă 20
 - La întrebarea despre timpul neutilizat, selectați reportul sau pierderea.
 - Selectați când are loc reportul sau resetarea.
 
-**Atenție:** pentru concediul de odihnă, selectați reportul, nu pierderea. Nu activați calculul după timpul lucrat: concediul medical și maternitatea se consideră perioade lucrate.
+:::{warning}
+Pentru concediul de odihnă, selectați reportul, nu pierderea. Nu activați calculul după timpul lucrat: concediul medical și maternitatea se consideră perioade lucrate.
+:::
 
 Data poate fi **La începutul anului**, **La data alocării** sau o **Dată personalizată**.
 
@@ -42,7 +44,9 @@ Reperul (nivelul) spune cât acumulează angajatul și de când.
 - Selectați ritmul, de exemplu **Lunar**, și ziua din lună.
 - La **Acest reper va fi atins**, selectați **La crearea alocării** sau **După** un număr de zile, luni ori ani.
 
-**Atenție:** fiecare reper are propria regulă de report, implicit **Pierdut (resetat)**. Pentru report, selectați **Reportat** la fiecare reper.
+:::{important}
+Fiecare reper are propria regulă de report, implicit **Pierdut (resetat)**. Pentru report, selectați **Reportat** la fiecare reper.
+:::
 
 - La **Reportat**, puteți limita numărul de zile și valabilitatea zilelor reportate.
 - Dacă este nevoie, definiți un plafon anual sau un plafon de sold.

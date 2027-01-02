@@ -93,7 +93,9 @@ Scanarea funcționează doar în stările **Ofertă** și **Ofertă trimisă**. 
 
 La o comandă confirmată, adăugați produsul manual pe o linie nouă.
 
-**Atenție:** anularea unei comenzi afectează livrările și facturile ei. Nu anulați o comandă doar ca să puteți scana.
+:::{important}
+Anularea unei comenzi afectează livrările și facturile ei. Nu anulați o comandă doar ca să puteți scana.
+:::
 
 ## Cazuri speciale
 

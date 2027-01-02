@@ -20,7 +20,9 @@
 
 Formularul nu are un comutator între firmă și persoană. Odoo consideră firmă un contact care are cod fiscal în **TVA** și nu are **Angajator (companie)**. Restul contactelor sunt persoane.
 
-**Atenție:** o firmă fără cod fiscal apare la filtrul **Persoane**, nu la **Companii**. Completați codul fiscal la toate firmele.
+:::{important}
+O firmă fără cod fiscal apare la filtrul **Persoane**, nu la **Companii**. Completați codul fiscal la toate firmele.
+:::
 
 Pentru o persoană angajată a unei firme, selectați firma în câmpul **Angajator (companie)**.
 

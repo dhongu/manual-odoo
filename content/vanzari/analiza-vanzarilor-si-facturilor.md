@@ -16,7 +16,9 @@ Odoo are două analize diferite:
 
 Indicatorii (cantități și valori) sunt cei standard din Odoo. Dacă aveți aplicația de contabilitate completă, meniul **Facturare** se numește **Contabilitate**.
 
-**Atenție:** **Marjă** și **Valoare stocuri** folosesc costul actual al produsului, nu costul de la data facturii. Nu le folosiți ca rezultat contabil.
+:::{important}
+**Marjă** și **Valoare stocuri** folosesc costul actual al produsului, nu costul de la data facturii. Nu le folosiți ca rezultat contabil.
+:::
 
 Analiza nu se compară direct cu balanța. Ea nu cuprinde veniturile înregistrate fără factură și notele manuale, dar cuprinde facturile de avans.
 
@@ -59,7 +61,9 @@ Dacă tocmai ați validat facturi, apăsați **Reîmprospătare** sub tabel.
 
 Acestea sunt cantități facturate, nu cantități de stoc. Ele pot diferi de recepții și de livrări. Pentru stoc, folosiți rapoartele din **Inventar**.
 
-**Atenție:** o notă de credit doar pentru preț, cu cantitate pe linia produsului, scade și cantitatea din istoric.
+:::{important}
+O notă de credit doar pentru preț, cu cantitate pe linia produsului, scade și cantitatea din istoric.
+:::
 
 ## 2. Ce cantitate și ce valoare am facturat dintr-un produs, pe ani?
 
@@ -87,7 +91,9 @@ Raportul se deschide cu filtrele **Facturat** și **Clienți** și este grupat p
 - În bara de căutare, ștergeți doar gruparea pe luni.
 - La **Grupează după**, selectați **Județ**.
 
-**Atenție:** dacă ștergeți filtrul **Clienți**, apar și facturile furnizorilor, cu minus.
+:::{note}
+Dacă ștergeți filtrul **Clienți**, apar și facturile furnizorilor, cu minus.
+:::
 
 ![Analiza Facturilor cu filtrele Facturat și Clienți, grupată după Județ: trei județe pe rânduri și categoriile de produse pe coloane](images/avf_03_analiza_judet.png)
 

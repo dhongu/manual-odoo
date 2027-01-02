@@ -20,7 +20,9 @@ Recomandăm un utilizator separat pentru asistent. Îi puteți limita drepturile
 
 ![Utilizatorul asistentului, cu ① rolul User și drepturi numai la Vânzări](images/mcp_01_utilizator.png)
 
-**Atenție:** un asistent conectat cu un cont de administrator poate citi și modifica aproape orice din Odoo.
+:::{important}
+Un asistent conectat cu un cont de administrator poate citi și modifica aproape orice din Odoo.
+:::
 
 ## 2. Conectați Claude sau ChatGPT
 
@@ -35,7 +37,9 @@ Recomandăm un utilizator separat pentru asistent. Îi puteți limita drepturile
 
 Aplicația AI revine la lista de conectori, iar Odoo apare conectat. Denumirile din aplicațiile AI se schimbă des și pot fi diferite de cele de mai sus.
 
-**Atenție:** accesul acordat astfel permite și modificări, în limita drepturilor utilizatorului. Dacă nu ați cerut dumneavoastră conectarea, apăsați **Respinge**.
+:::{warning}
+Accesul acordat astfel permite și modificări, în limita drepturilor utilizatorului. Dacă nu ați cerut dumneavoastră conectarea, apăsați **Respinge**.
+:::
 
 ## 3. Conectați o aplicație cu cheie API
 
@@ -57,7 +61,9 @@ Unele aplicații, de exemplu Claude Code, se pot conecta cu o cheie în locul pa
 
 ![Cheia și datele de conectare: adresa serverului, numele și antetul](images/mcp_05_detalii.png)
 
-**Atenție:** în ecranul în limba română, antetul apare ca „Autorizare”. În aplicația AI, scrieți numele în engleză, `Authorization`, altfel conectarea este refuzată.
+:::{important}
+În ecranul în limba română, antetul apare ca „Autorizare”. În aplicația AI, scrieți numele în engleză, `Authorization`, altfel conectarea este refuzată.
+:::
 
 Pentru Claude Code, folosiți comanda de mai jos, cu adresa și cheia dumneavoastră:
 
@@ -84,7 +90,9 @@ Păstrați cheia ca pe o parolă. Nu o trimiteți pe e-mail și nu o scrieți î
 
 Răspunsurile sunt mai bune dacă precizați perioada și cereți întâi totalurile, apoi detaliile. Când o cifră pare greșită, cereți câteva numere de documente și verificați-le în Odoo.
 
-**Atenție:** asistentul poate interpreta greșit o întrebare. Nu luați o decizie pe baza unei cifre pe care nu ați verificat-o.
+:::{important}
+Asistentul poate interpreta greșit o întrebare. Nu luați o decizie pe baza unei cifre pe care nu ați verificat-o.
+:::
 
 ## 5. Cereți o modificare
 
@@ -94,7 +102,9 @@ Răspunsurile sunt mai bune dacă precizați perioada și cereți întâi totalu
 
 Odoo nu mai cere o confirmare: modificarea se face imediat, în numele utilizatorului conectat.
 
-**Atenție:** aplicațiile AI oferă și opțiunea de a aproba automat toate acțiunile. Nu o activați pentru creare și modificare.
+:::{warning}
+Aplicațiile AI oferă și opțiunea de a aproba automat toate acțiunile. Nu o activați pentru creare și modificare.
+:::
 
 ## 6. Opriți accesul
 
@@ -125,7 +135,9 @@ Odoo acceptă la început ChatGPT, Claude, Claude Code și Grok. Pentru altă ap
 
 ![Setările OAuth MCP, cu ① aplicațiile acceptate și ② înregistrarea dinamică](images/mcp_07_setari.png)
 
-**Atenție:** cu a doua opțiune, orice aplicație poate cere accesul. Utilizatorul îl aprobă în continuare în pagina **Acordă acces**.
+:::{important}
+Cu a doua opțiune, orice aplicație poate cere accesul. Utilizatorul îl aprobă în continuare în pagina **Acordă acces**.
+:::
 
 ## Articole conexe
 

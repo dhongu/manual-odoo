@@ -81,7 +81,9 @@ O corecție salvată nu se modifică și nu se șterge. Pentru a o îndrepta, ad
 - Selectați căruciorul și completați motivul.
 - Selectați adresa la care se află. Fără adresă, căruciorul nu mai este la niciun client.
 
-**Atenție:** corecția nu schimbă stocul. Dacă un cărucior pierdut apare din nou în depozit, adăugați-l în stoc printr-un retur.
+:::{note}
+Corecția nu schimbă stocul. Dacă un cărucior pierdut apare din nou în depozit, adăugați-l în stoc printr-un retur.
+:::
 
 ## 7. Verificați ambalajele care pleacă într-o zi
 

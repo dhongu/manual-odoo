@@ -35,7 +35,9 @@ Dacă angajatul a plătit din banii lui, fără avans, puteți folosi aplicația
 
 ## 2. Acordați avansul
 
-**Atenție:** **Avans** postează direct nota contabilă a avansului.
+:::{warning}
+**Avans** postează direct nota contabilă a avansului.
+:::
 
 - Apăsați **Avans**. Decontul primește numărul **DEC/…** și trece în starea **Avans**.
 
@@ -64,7 +66,9 @@ Contul propus este 623 (protocol). Pentru deplasări, selectați 625.
 | **Diurnă** | O diurnă în plus față de cea din antet. | 625 = 542 |
 | **Plată furnizor** | Angajatul a plătit o factură a firmei. | 401 = 542 |
 
-**Atenție:** puneți taxă numai dacă documentul dă drept de deducere. Aceasta înseamnă o factură pe numele firmei sau un bon fiscal de cel mult 100 euro, cu TVA inclus. Pe bon, codul de TVA al firmei trebuie să fie tipărit de casa de marcat. În exemplu, cazarea de 555 lei are factură.
+:::{important}
+Puneți taxă numai dacă documentul dă drept de deducere. Aceasta înseamnă o factură pe numele firmei sau un bon fiscal de cel mult 100 euro, cu TVA inclus. Pe bon, codul de TVA al firmei trebuie să fie tipărit de casa de marcat. În exemplu, cazarea de 555 lei are factură.
+:::
 
 La **Plată furnizor**, butonul **Facturi plătite** deschide facturile furnizorului. Partea nealocată devine avans la furnizor, pe contul 4092. Pentru bunuri sau imobilizări, contabilul reclasifică suma.
 
@@ -72,7 +76,9 @@ La **Plată furnizor**, butonul **Facturi plătite** deschide facturile furnizor
 
 **Diferență** = cheltuieli + diurnă − avans. O valoare negativă înseamnă că angajatul restituie restul.
 
-**Atenție:** **Validează** postează direct toate notele contabile.
+:::{warning}
+**Validează** postează direct toate notele contabile.
+:::
 
 - Verificați **Diferență**.
 - Apăsați **Validează**.
@@ -107,11 +113,15 @@ Cu funcția de plafon instalată, secțiunea **Calcul fiscal diurnă** arată **
 - Verificați **Tip deplasare** și **Cuantum legal aplicabil**.
 - Dacă apare banda galbenă, transmiteți surplusul la salarii.
 
-**Atenție:** la deplasările externe, comparați **Cuantum legal aplicabil** cu anexa HG 518/1995 în vigoare și corectați-l dacă diferă. Pentru Germania, Franța, Italia și Ungaria, diurna din anexă este de 35 de euro pe zi.
+:::{important}
+La deplasările externe, comparați **Cuantum legal aplicabil** cu anexa HG 518/1995 în vigoare și corectați-l dacă diferă. Pentru Germania, Franța, Italia și Ungaria, diurna din anexă este de 35 de euro pe zi.
+:::
 
 ![Decontul cu diurnă peste plafon, cu avertismentul și surplusul impozabil](images/dct_07_diurna_peste_plafon.png)
 
-**Atenție:** fără legătura cu salarizarea Odoo, decontul contează și plătește toată diurna introdusă. Surplusul rămâne venit din salarii: se impozitează și intră în contribuții, dar nu se plătește a doua oară. Stabiliți nota de corecție cu contabilul.
+:::{important}
+Fără legătura cu salarizarea Odoo, decontul contează și plătește toată diurna introdusă. Surplusul rămâne venit din salarii: se impozitează și intră în contribuții, dar nu se plătește a doua oară. Stabiliți nota de corecție cu contabilul.
+:::
 
 Cu legătura instalată, decontul plătește numai partea neimpozabilă, iar surplusul ajunge în fluturaș.
 

@@ -13,7 +13,9 @@ Odoo creează o regulă pentru fiecare produs stocabil nou, cu **Min** 0, **Maxi
 
 Pentru cantități diferite pe mai multe locații, deschideți produsul. În **Acțiuni**, apăsați **Deschide asistentul pentru reguli**.
 
-**Atenție:** asistentul nu verifică dacă există deja o regulă. Alegeți numai locații fără regulă.
+:::{important}
+Asistentul nu verifică dacă există deja o regulă. Alegeți numai locații fără regulă.
+:::
 
 ## 2. Aflați de ce Odoo propune o cantitate
 

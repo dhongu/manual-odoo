@@ -55,7 +55,9 @@ Cu opțiunea activă, Odoo refuză confirmarea facturii de client cu mesajul de 
 
 ![Mesajul care blochează confirmarea facturii](images/ipl2_05_blocaj.png)
 
-**Atenție:** după **Protest**, blocarea dispare, chiar dacă banii nu au fost recuperați.
+:::{warning}
+După **Protest**, blocarea dispare, chiar dacă banii nu au fost recuperați.
+:::
 
 ## 12. Corectați un instrument greșit
 

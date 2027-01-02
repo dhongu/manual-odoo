@@ -53,7 +53,9 @@ Aveți grijă ca orele subsarcinilor să nu depășească orele sarcinii părint
 
 ![Subsolul paginii Fișe de pontaj cu timpul consumat, timpul de pe subsarcini, totalul și timpul rămas](images/sub_04_pontaj_parinte.png)
 
-**Atenție:** linia **Timp alocat subsarcinilor** din subsol arată timpul consumat pe subsarcini, deși eticheta spune „alocat”. Pentru orele planificate folosiți textul de lângă **Timp Alocat**.
+:::{important}
+Linia **Timp alocat subsarcinilor** din subsol arată timpul consumat pe subsarcini, deși eticheta spune „alocat”. Pentru orele planificate folosiți textul de lângă **Timp Alocat**.
+:::
 
 ## Cazuri speciale
 

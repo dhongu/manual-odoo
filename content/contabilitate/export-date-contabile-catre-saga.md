@@ -29,7 +29,9 @@ Codurile SAGA și opțiunile de configurare le stabiliți cu consultantul, înai
 - Lăsați **Opțiuni** ca luna trecută.
 - Apăsați **Export** și așteptați finalizarea.
 
-**Atenție:** cu **Ignoră erorile** bifat, exportul continuă peste documentele cu erori. Citiți mesajele după export.
+:::{important}
+Cu **Ignoră erorile** bifat, exportul continuă peste documentele cu erori. Citiți mesajele după export.
+:::
 
 Dacă exportul se oprește la un pas, apăsați **Generează bucățile rămase**.
 
@@ -48,7 +50,9 @@ Dacă exportul se oprește la un pas, apăsați **Generează bucățile rămase*
 - Derulați la **Reconciliere (venituri vs. total exportat)**.
 - **Diferență** trebuie să fie zero sau să o puteți explica. Controlul acoperă numai veniturile.
 
-**Atenție:** nu apăsați **Trimite în SAGA** pentru importul manual. Butonul trimite fișierele direct către SAGA.
+:::{warning}
+Nu apăsați **Trimite în SAGA** pentru importul manual. Butonul trimite fișierele direct către SAGA.
+:::
 
 ![Controlul total, cu diferența zero și butonul Trimite în SAGA](images/sag_04_control_total.png)
 
@@ -64,7 +68,9 @@ Importați în această ordine:
 | 4 | Note contabile, fără bancă și casă | NC_… | DBF |
 | 5 | Încasări și plăți | I_…, P_… | XML |
 
-**Atenție:** nu importați aceleași facturi sau aceiași parteneri și din XML, și din DBF. Nu importați fișierele NC_ ale jurnalelor de bancă și casă: operațiunile lor sunt în I_ și P_.
+:::{warning}
+Nu importați aceleași facturi sau aceiași parteneri și din XML, și din DBF. Nu importați fișierele NC_ ale jurnalelor de bancă și casă: operațiunile lor sunt în I_ și P_.
+:::
 
 Nu refaceți în SAGA reevaluarea valutară, amortizarea sau repartizarea 471/472, dacă notele vin din Odoo.
 
@@ -83,7 +89,9 @@ Numele fișierelor din arhivă pot diferi puțin, în funcție de jurnale. Numai
 
 ![Exportul salvat, cu butoanele Descarcă și Exportă din nou](images/sag_06_export_salvat.png)
 
-**Atenție:** dacă luna este deja în SAGA, importați din noua arhivă numai documentele care lipsesc.
+:::{warning}
+Dacă luna este deja în SAGA, importați din noua arhivă numai documentele care lipsesc.
+:::
 
 ## Cazuri speciale
 

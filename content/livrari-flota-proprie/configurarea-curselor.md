@@ -35,7 +35,9 @@ Un lot se numără ca o singură livrare. Codul apare lângă numărul cursei.
 
 ![Tipul de operație Comenzi de livrare, cu opțiunea Folosește curse bifată](images/base_02_tip_operatie_curse.png)
 
-**Sfat:** dacă trimiteți marfă și prin curier, folosiți pentru curier un tip de operație separat, fără această bifă.
+:::{tip}
+Dacă trimiteți marfă și prin curier, folosiți pentru curier un tip de operație separat, fără această bifă.
+:::
 
 ## 4. Completați adresele de livrare
 

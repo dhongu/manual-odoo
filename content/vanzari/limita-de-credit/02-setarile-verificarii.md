@@ -54,7 +54,9 @@ Nu treceți conturile 411, 4111 sau 461, deoarece sunt deja în sold. Nu treceț
 
 Comenzile cu facturare la livrare, încă nelivrate, nu intră la **Include comenzile confirmate nefacturate**. După prima livrare parțială, intră toată partea nefacturată a comenzii.
 
-**Atenție:** alegeți una dintre variante: contul 418, pentru livrările nefacturate, sau această opțiune, pentru partea nefacturată a comenzilor. Împreună, livrările nefacturate din aceste comenzi se numără de două ori.
+:::{warning}
+Alegeți una dintre variante: contul 418, pentru livrările nefacturate, sau această opțiune, pentru partea nefacturată a comenzilor. Împreună, livrările nefacturate din aceste comenzi se numără de două ori.
+:::
 
 ## 2. Verificați limita standard Odoo
 

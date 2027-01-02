@@ -99,7 +99,9 @@ Factura este confirmată automat și are banderola **Plătit**.
 | Factură încasată în numerar sau cu cardul, fără bon | Emiteți bonul imediat, în ziua încasării: apăsați **Tipărire bon fiscal** pe factura plătită integral. Pentru transferul bancar nu emiteți bon. |
 | Apare „Bonul a fost deja tipărit” | Nu tipăriți a doua oară. Verificați raportul casei de marcat. |
 
-**Atenție:** nu înregistrați încă o dată în contabilitate vânzările de pe raportul Z. Odoo le-a înregistrat deja. Păstrați raportul Z ca document justificativ și verificați că totalul zilei este același.
+:::{important}
+Nu înregistrați încă o dată în contabilitate vânzările de pe raportul Z. Odoo le-a înregistrat deja. Păstrați raportul Z ca document justificativ și verificați că totalul zilei este același.
+:::
 
 Pentru încasările în numerar, consultați **Plafoane de numerar**. Pentru clientul care nu cere factură, consultați [Vânzarea din magazin către persoane fizice cu bon fiscal (Generic)](vanzarea-din-magazin-catre-persoane-fizice-cu-bon-fiscal-generic.md). Pentru terminalul de card, consultați **Plata cu cardul și plata online la vânzare**.
 

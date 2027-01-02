@@ -10,7 +10,9 @@ Transferul se face prin fișiere, nu în timp real. Exportul lunar este în arti
 - Stabiliți codurile împreună cu contabilul care lucrează în SAGA.
 - Dacă aveți deja o bază SAGA, importați întâi partenerii și articolele, de la pasul 6. Astfel păstrați codurile originale.
 
-**Atenție:** dacă un partener are coduri diferite în Odoo și în SAGA, exportul poate crea dubluri în SAGA.
+:::{important}
+Dacă un partener are coduri diferite în Odoo și în SAGA, exportul poate crea dubluri în SAGA.
+:::
 
 ## 1. Alegeți cum se formează codurile
 
@@ -50,7 +52,9 @@ Codurile sunt separate pentru fiecare companie.
 
 ![Taxa de 21% cu deducere 50%, cu codul N50](images/sagi_04_taxa.png)
 
-**Atenție:** codul este numai o etichetă pentru SAGA și nu schimbă calculul din Odoo. Contabilul verifică dacă și taxa din Odoo împarte suma la fel.
+:::{note}
+Codul este numai o etichetă pentru SAGA și nu schimbă calculul din Odoo. Contabilul verifică dacă și taxa din Odoo împarte suma la fel.
+:::
 
 ## 5. Completați codul pe pozițiile fiscale
 
@@ -84,7 +88,9 @@ Selectați **TVA la încasare** numai pe poziția fiscală pentru TVA la încasa
 | **Resetează codul partenerului** | Schimbă codurile existente. Folosiți opțiunea numai împreună cu echipa de implementare. |
 | **Import cu întârziere** | Rulează importul în fundal, dacă firma folosește această funcție. |
 
-**Atenție:** Odoo recunoaște un partener existent după codul SAGA sau după codul fiscal. Fără niciunul, Odoo creează un partener nou, chiar dacă numele este identic.
+:::{important}
+Odoo recunoaște un partener existent după codul SAGA sau după codul fiscal. Fără niciunul, Odoo creează un partener nou, chiar dacă numele este identic.
+:::
 
 Importați întâi partenerii, apoi facturile și notele contabile. Pentru acestea verificați și jurnalele din fereastră.
 

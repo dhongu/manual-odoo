@@ -70,7 +70,9 @@ Dacă liniile au taxe diferite, Odoo adaugă câte o linie de reducere pentru fi
 
 ![Comanda cu linia de produs și linia separată de reducere](images/vz005_04_rezultat_reducere_globala.png)
 
-**Atenție:** linia de reducere nu se recalculează. Dacă modificați comanda, ștergeți linia de reducere și aplicați reducerea din nou.
+:::{warning}
+Linia de reducere nu se recalculează. Dacă modificați comanda, ștergeți linia de reducere și aplicați reducerea din nou.
+:::
 
 ## 5. Confirmați comanda
 
@@ -79,7 +81,9 @@ Dacă liniile au taxe diferite, Odoo adaugă câte o linie de reducere pentru fi
 
 Oferta trece în starea **Comandă de vânzare**, iar Odoo creează livrarea.
 
-**Atenție:** cu o linie de reducere, butonul **Crează factura** poate apărea înainte de livrare. Nu îl folosiți înainte de livrare: Odoo creează o factură de storno doar pentru reducere, fără o vânzare facturată. Dacă ați creat-o, ștergeți ciorna.
+:::{important}
+Cu o linie de reducere, butonul **Crează factura** poate apărea înainte de livrare. Nu îl folosiți înainte de livrare: Odoo creează o factură de storno doar pentru reducere, fără o vânzare facturată. Dacă ați creat-o, ștergeți ciorna.
+:::
 
 ![Comanda de vânzare confirmată, cu butonul Livrare și linia de reducere](images/vz005_05_confirmare_comanda_de_vanzare.png)
 

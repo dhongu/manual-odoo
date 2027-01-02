@@ -18,7 +18,9 @@ Angajatul își cere concediul din aplicația **Concediu** și urmărește acolo
 
 - Apăsați **Nou(ă) → Concediu Nou** sau butonul **Cerere nouă**.
 
-**Sfat:** puteți trage cu mouse-ul peste zilele din calendar. Odoo deschide cererea cu perioada selectată.
+:::{tip}
+Puteți trage cu mouse-ul peste zilele din calendar. Odoo deschide cererea cu perioada selectată.
+:::
 
 ## 3. Completați și trimiteți cererea
 
@@ -70,7 +72,9 @@ Pentru o cerere în așteptare:
 - Deschideți cererea.
 - Apăsați pictograma ⋮ și apoi **Șterge**.
 
-**Atenție:** ștergerea este definitivă. Nu puteți șterge o cerere din trecut.
+:::{warning}
+Ștergerea este definitivă. Nu puteți șterge o cerere din trecut.
+:::
 
 ## Cazuri speciale
 

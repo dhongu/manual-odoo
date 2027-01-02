@@ -115,7 +115,9 @@ Transferul trece în starea **Efectuat**. Cantitatea apare ca livrată pe comand
 
 Înregistrați ambele facturi în luna livrării. Dacă factura furnizorului nu a sosit până la sfârșitul lunii, anunțați contabilul.
 
-**Atenție:** dacă furnizorul sau clientul este din afara României, întrebați contabilul despre TVA înainte de facturare.
+:::{important}
+Dacă furnizorul sau clientul este din afara României, întrebați contabilul despre TVA înainte de facturare.
+:::
 
 ## Cazuri speciale
 

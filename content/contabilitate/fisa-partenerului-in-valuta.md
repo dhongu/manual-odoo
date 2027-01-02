@@ -29,7 +29,9 @@ Implicit sunt bifate **Creanță** și **Datorie**, adică de regulă clienții 
 - În câmpul **Căutare**, introduceți o parte din numele partenerului.
 - Apăsați săgeata din fața partenerului. Odoo afișează câte un grup pentru fiecare valută.
 
-**Atenție:** rândul de total de sus rămâne pentru toți partenerii, chiar dacă ați căutat un partener.
+:::{note}
+Rândul de total de sus rămâne pentru toți partenerii, chiar dacă ați căutat un partener.
+:::
 
 ![Parteneri externi, cu grupurile Valută EUR și Valută USD](images/fpv_02_partener_valute.png)
 

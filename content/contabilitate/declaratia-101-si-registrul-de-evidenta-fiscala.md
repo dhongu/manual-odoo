@@ -12,7 +12,9 @@ Pentru anul fiscal 2026, D101 se depune și impozitul se plătește până la 25
 
 ## 1. Exportați D101
 
-**Atenție:** Odoo generează fișierul, dar nu îl depune la ANAF.
+:::{important}
+Odoo generează fișierul, dar nu îl depune la ANAF.
+:::
 
 - Pe calculul anual postat, apăsați **Export D101 XML** sau **Export D101 XDP**.
 
@@ -36,7 +38,9 @@ Faceți registrul pentru fiecare perioadă pe care o declarați: trimestrial și
 
 ![Registrul de evidență fiscală, cu butoanele de generare, tipărire și închidere și bifa de reconciliere](images/imp_09_registru.png)
 
-**Atenție:** un registru închis nu se mai modifică.
+:::{warning}
+Un registru închis nu se mai modifică.
+:::
 
 În exemplu, registrul are amenda de 500 lei și pierderea dedusă de 1.000 lei. Baza este 69.087,50 lei, iar calculul folosește 69.087 lei.
 

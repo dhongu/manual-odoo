@@ -12,7 +12,9 @@ Articolul este pentru operatorul de comenzi, pentru responsabilul de vânzări �
 | Reținerea livrării | Blochează livrarea cât timp un motiv este deschis. | Doar cu modulul Terrabit pentru livrări reținute. |
 | Verificarea la curierat | Judecă rambursul după suma de încasat și arată motivul la expediere. | Doar cu modulul Terrabit pentru verificarea la curierat. |
 
-**Atenție:** fără reținerea livrării, motivele de dinaintea livrării sunt doar un semnal. Livrarea poate fi validată.
+:::{important}
+Fără reținerea livrării, motivele de dinaintea livrării sunt doar un semnal. Livrarea poate fi validată.
+:::
 
 Butoanele **Amână** și **Eliberează** sunt descrise în articolul [Amânarea livrării până la încasare](amanare-livrare.md).
 
@@ -42,7 +44,9 @@ Aceste șase reguli sunt oprite la instalare. Pragul, minutele și **Grup de apr
 
 Un motiv de tip **Temporar** dispare singur, odată cu condiția. Un motiv de tip **Aprobare manuală** așteaptă un utilizator, iar plata nefinalizată ajunge aici după 120 de minute.
 
-**Atenție:** pragul de 3.500 este o regulă internă de verificare, nu un plafon legal. Aprobarea în Odoo nu schimbă regulile privind încasările în numerar. Pentru plafonul de numerar la ramburs, confirmați cu contabilul.
+:::{important}
+Pragul de 3.500 este o regulă internă de verificare, nu un plafon legal. Aprobarea în Odoo nu schimbă regulile privind încasările în numerar. Pentru plafonul de numerar la ramburs, confirmați cu contabilul.
+:::
 
 ## 2. Marcați metodele și produsele
 
@@ -76,7 +80,9 @@ Butonul **Verificări** arată toate motivele, cu starea **Deschis**, **Rezolvat
 
 Pentru toate motivele odată, apăsați **Aprobă verificările**, completați **Notă** și apăsați **Aprobă**.
 
-**Atenție:** și un motiv temporar poate fi aprobat. La motivele de plată, verificați întâi că banii au ajuns.
+:::{important}
+Și un motiv temporar poate fi aprobat. La motivele de plată, verificați întâi că banii au ajuns.
+:::
 
 Odoo salvează cine a aprobat și când. Dacă suma verificată se schimbă, motivul se deschide din nou.
 
@@ -90,7 +96,9 @@ Dacă puteți aproba motivele, se deschide fereastra **Confirmă comanda reținu
 
 ![Fereastra Confirmă comanda reținută, cu motivul ferestrei de așteptare și butonul Aprobă](images/vco_13_confirmare_retinuta.png)
 
-**Atenție:** această oprire acționează numai la butonul **Confirmă** din formular. **Acțiuni → Confirmă comenzile** din listă, semnarea sau plata online confirmă oferta fără această verificare, iar motivul ferestrei de așteptare se închide. Regulile de dinaintea livrării se aplică și atunci.
+:::{warning}
+Această oprire acționează numai la butonul **Confirmă** din formular. **Acțiuni → Confirmă comenzile** din listă, semnarea sau plata online confirmă oferta fără această verificare, iar motivul ferestrei de așteptare se închide. Regulile de dinaintea livrării se aplică și atunci.
+:::
 
 ## 6. Lucrați coada zilnică
 
@@ -149,7 +157,9 @@ Comanda reținută nu este procesată, iar mesajul arată motivul. Aprobați mot
 
 La **Ramburs mare**, verificarea la curierat judecă suma rămasă de încasat. Ea scade plățile online efectuate sau autorizate. Comanda fără transportator nu este ramburs.
 
-**Atenție:** orice comandă cu transportator și neîncasată este socotită ramburs, și când clientul plătește la termen. Astfel de comenzi le aprobați manual.
+:::{important}
+Orice comandă cu transportator și neîncasată este socotită ramburs, și când clientul plătește la termen. Astfel de comenzi le aprobați manual.
+:::
 
 Fără această funcție, rambursul este recunoscut doar dacă plata comenzii este de tip numerar la livrare.
 

@@ -25,7 +25,9 @@ Bonurile apar sub jurnalul de închidere al casei. Facturile apar sub jurnalul l
 
 ![Raport de profit grupat pe jurnal și produs, cu facturile și casa separate](../images/mrj_pos_02_raport_profit_pe_jurnal.png)
 
-**Atenție:** la produsele cu FIFO sau cost mediu, costul bonului este provizoriu cât sesiunea de casă este deschisă. Raportul arată costul curent al produsului. După închidere, Odoo pune costul calculat de casă.
+:::{note}
+La produsele cu FIFO sau cost mediu, costul bonului este provizoriu cât sesiunea de casă este deschisă. Raportul arată costul curent al produsului. După închidere, Odoo pune costul calculat de casă.
+:::
 
 ## 3. Vedeți doar vânzările de la casă
 
@@ -39,7 +41,9 @@ Coloana **Comandă POS** arată bonul fiecărui rând. Retururile au cantitate �
 
 ## 4. Facturați un retur de bon
 
-**Atenție:** nu înregistrați returul pe casa de marcat fiscală. Verificați cu administratorul că Odoo nu trimite bonul de retur la aparat. Acest articol descrie doar returul făcut în Odoo.
+:::{important}
+Nu înregistrați returul pe casa de marcat fiscală. Verificați cu administratorul că Odoo nu trimite bonul de retur la aparat. Acest articol descrie doar returul făcut în Odoo.
+:::
 
 La returul mărfii vândute cu bon fiscal, întocmiți dosarul de retur:
 

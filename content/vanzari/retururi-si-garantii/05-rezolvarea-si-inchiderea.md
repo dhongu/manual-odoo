@@ -29,7 +29,9 @@ Totalul notei este egal cu **Total** de pe cerere. Dacă există taxă de manipu
 
 Nota minus factura de taxă dă suma din **De returnat clientului**. Linia de taxă apare și pe comanda inițială a clientului.
 
-**Atenție:** contabilul confirmă nota din **Contabilitate → Clienți → Note credit**. Abia atunci ea devine document contabil. Contabilul o transmite apoi în e-Factura, în cel mult 5 zile lucrătoare de la emitere.
+:::{important}
+Contabilul confirmă nota din **Contabilitate → Clienți → Note credit**. Abia atunci ea devine document contabil. Contabilul o transmite apoi în e-Factura, în cel mult 5 zile lucrătoare de la emitere.
+:::
 
 La facturile în valută, nota păstrează cursul facturii inițiale. Dacă modificați data facturii în ciornă, contabilul verifică din nou cursul.
 

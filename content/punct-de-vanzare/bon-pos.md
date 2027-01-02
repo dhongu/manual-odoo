@@ -35,7 +35,9 @@ După validare, Odoo afișează ecranul **Valoare plătită**. Dacă legătura c
 
 Verificați că bonul fiscal a ieșit din casa de marcat și dați-l clientului, apoi apăsați **Continuați** pentru următoarea vânzare.
 
-**Atenție:** documentul tipărit cu **Tipăriți** este doar un rezumat al comenzii, nu un bon fiscal. Nu îl dați clientului în locul bonului.
+:::{important}
+Documentul tipărit cu **Tipăriți** este doar un rezumat al comenzii, nu un bon fiscal. Nu îl dați clientului în locul bonului.
+:::
 
 ## 3. Verificați bonul în Odoo
 
@@ -59,7 +61,9 @@ Dacă aparatul este legat direct de Odoo și nu poate tipări bonul, apare ferea
 
 ![Fereastra Eroare casă de marcat cu mesajul Lipsă hârtie și butoanele de reluare](images/bon_04_eroare.png)
 
-**Atenție:** nu reluați un bon care a fost deja tipărit, deoarece vânzarea s-ar înregistra de două ori în casa de marcat.
+:::{important}
+Nu reluați un bon care a fost deja tipărit, deoarece vânzarea s-ar înregistra de două ori în casa de marcat.
+:::
 
 ## 5. Înregistrați numărul unui bon emis de casă
 

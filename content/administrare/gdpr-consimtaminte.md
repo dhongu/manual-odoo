@@ -44,7 +44,9 @@ Vizitatorul bifează caseta ① și trimite formularul ②. Caseta nu este bifat
 
 Acordul se înregistrează pe contactul cu același e-mail, cu canalul **Website**, versiunea politicii, adresa IP și browserul. Dacă nu există un contact, așteaptă în **GDPR → Consimțăminte de pe site fără contact** și trece pe contact când îl creați cu acel e-mail.
 
-**Atenție:** adresa tastată într-un formular nu este verificată. Oricine poate bifa caseta cu adresa altcuiva. Confirmați acordul cu titularul adresei înainte de a-l folosi; Odoo nu trimite un e-mail de confirmare.
+:::{warning}
+Adresa tastată într-un formular nu este verificată. Oricine poate bifa caseta cu adresa altcuiva. Confirmați acordul cu titularul adresei înainte de a-l folosi; Odoo nu trimite un e-mail de confirmare.
+:::
 
 Aceeași casetă apare pe pagina de creare a contului. La comandă, clientul bifează caseta ① pe pasul de adresă și apasă **Confirmă** ②. Acordul are ca sursă comanda; este separat de acceptarea termenilor și nu condiționează cumpărarea. Vedeți [Comandă online în calitate de client](../website/comanda-online-in-calitate-de-client.md).
 

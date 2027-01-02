@@ -18,7 +18,9 @@ Aplicația **De făcut** ține sarcinile personale. Fiecare utilizator își ved
 
 ![Formularul unei activități de făcut](images/con_todo_formular.png)
 
-**Sfat:** din orice ecran, apăsați **Ctrl+K** (pe Mac, **⌘+K**) și selectați **Adaugă un de făcut**.
+:::{tip}
+Din orice ecran, apăsați **Ctrl+K** (pe Mac, **⌘+K**) și selectați **Adaugă un de făcut**.
+:::
 
 ## 2. Transformați activitatea în sarcină de proiect
 
@@ -50,7 +52,9 @@ Aveți nevoie de aplicația **Proiect**.
 
 ![Fereastra Planifică activitate, cu tipurile și data](images/con_todo_activitate.png)
 
-**Atenție:** tipul de activitate **To-Do** nu creează o sarcină în aplicația **De făcut**. El este un memento pe înregistrarea respectivă.
+:::{warning}
+Tipul de activitate **To-Do** nu creează o sarcină în aplicația **De făcut**. El este un memento pe înregistrarea respectivă.
+:::
 
 ## 5. Vedeți activitățile în Proiect
 
