@@ -56,3 +56,5 @@ La refuz, cererea trece în **Refuzat**, iar clientul primește un e-mail cu exp
 Când clientul scrie numărul AWB, cererea trece în **Așteptăm coletul**. Echipa poate face același lucru cu butonul **Coletul e pe drum**.
 
 Următorul articol: [Recepția coletului și verificarea produselor](04-receptia-si-verificarea.md).
+
+**Proces:** VZ025
