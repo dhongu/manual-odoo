@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Declarația 394 (D394) – generare, verificare și depunere" href="declaratia-394-d394-generare-verificare-si-depunere.html"><link rel="prev" title="Jurnale de TVA – vânzări și cumpărări" href="jurnale-de-tva-vanzari-si-cumparari.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Reconcilierea cu decontul precompletat e-TVA" href="etva.html"><link rel="prev" title="Jurnale de TVA – vânzări și cumpărări" href="jurnale-de-tva-vanzari-si-cumparari.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/contabilitate/decontul-de-tva-d300-generare-verificare-si-depunere.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -560,18 +560,27 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children"><a class="reference internal" href="tva-si-declaratii.html">TVA și declarații</a><input aria-label="Afișează sau ascunde capitolul TVA și declarații" checked="" class="toctree-checkbox" id="toctree-checkbox-42" name="toctree-checkbox-42" role="switch" type="checkbox"/><label for="toctree-checkbox-42"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul class="current">
+<li class="toctree-l3"><a class="reference internal" href="taxe-servicii.html">Taxele implicite pentru servicii</a></li>
 <li class="toctree-l3"><a class="reference internal" href="tva-incasare.html">TVA la încasare</a></li>
 <li class="toctree-l3"><a class="reference internal" href="tva-incasare-achizitii.html">TVA la încasare: achiziții, ieșirea din sistem și verificare</a></li>
 <li class="toctree-l3"><a class="reference internal" href="deductibilitate-tva.html">TVA deductibil integral, parțial sau nedeductibil</a></li>
 <li class="toctree-l3"><a class="reference internal" href="regularizare-pro-rata.html">Regularizarea anuală a pro-ratei TVA</a></li>
 <li class="toctree-l3"><a class="reference internal" href="jurnale-de-tva-vanzari-si-cumparari.html">Jurnale de TVA – vânzări și cumpărări</a></li>
 <li class="toctree-l3 current current-page"><a class="current reference internal" href="#">Decontul de TVA (D300) – generare, verificare și depunere</a></li>
+<li class="toctree-l3"><a class="reference internal" href="etva.html">Reconcilierea cu decontul precompletat e-TVA</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rambursare-tva.html">Cererile de rambursare a TVA</a></li>
+<li class="toctree-l3"><a class="reference internal" href="rambursare-tva-ue.html">Rambursarea TVA plătite în alt stat UE (D318)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="declaratia-394-d394-generare-verificare-si-depunere.html">Declarația 394 (D394) – generare, verificare și depunere</a></li>
 <li class="toctree-l3"><a class="reference internal" href="d390-declaratie-recapitulativa-ue.html">D390 — Declarație recapitulativă UE</a></li>
+<li class="toctree-l3"><a class="reference internal" href="oss.html">Vânzări la distanță în UE: pragul OSS</a></li>
+<li class="toctree-l3"><a class="reference internal" href="d398.html">Declarația specială de TVA (D398)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="saft.html">Declarația SAF-T (D406)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="declaratia-100.html">Declarația 100 și rectificarea ei</a></li>
 <li class="toctree-l3"><a class="reference internal" href="impozit-micro.html">Impozitul pe veniturile microîntreprinderilor</a></li>
 <li class="toctree-l3"><a class="reference internal" href="impozit-la-sursa.html">Impozitul reținut la sursă: D205 și D207</a></li>
+<li class="toctree-l3"><a class="reference internal" href="declaratia-700.html">Declarația 700: modificarea vectorului fiscal</a></li>
+<li class="toctree-l3"><a class="reference internal" href="situatia-fiscala.html">Vectorul fiscal și fișa pe plătitor din SPV</a></li>
+<li class="toctree-l3"><a class="reference internal" href="audit-declaratii.html">Corelarea declarațiilor fiscale</a></li>
 <li class="toctree-l3"><a class="reference internal" href="depunere-declaratii.html">Validarea și depunerea declarațiilor ANAF</a></li>
 <li class="toctree-l3"><a class="reference internal" href="generare-raport-intrastat.html">Generare raport Intrastat</a></li>
 <li class="toctree-l3"><a class="reference internal" href="e-transport.html">Declararea transporturilor în RO e-Transport</a></li>
@@ -928,7 +937,7 @@
 <li><p>Din <strong>Generează D300 (TVA)</strong> ③ deschideți raportul perioadei.</p></li>
 </ul>
 <p><img alt="Verificările declarației D300" src="../_images/d300_06_verificari.png" /></p>
-<p>Cardul <strong>Opțiuni decont D300</strong> servește pentru cererea de rambursare. Completați-l înainte de generare.</p>
+<p>Pentru cererea de rambursare, alegeți opțiunea înainte de generarea fișierului. Urmați pașii din <a class="reference internal" href="rambursare-tva.html"><span class="std std-doc">Cererile de rambursare a TVA</span></a>, pentru că verificarea <strong>Opțiuni decont D300</strong> poate să nu se deschidă la apăsare.</p>
 </section>
 <section id="inchideti-tva">
 <span id="7-închideți-tva"></span><h2>7. Închideți TVA<a class="headerlink" href="#inchideti-tva" title="Link to this heading">¶</a></h2>
@@ -996,7 +1005,7 @@
 <td><p>TVA intră în decont la încasare sau la plată. Rândurile A, A1, B și B1 arată TVA rămasă neexigibilă sau nededusă și se completează în fișierul ANAF. B și B1 cuprind și facturile primite de la furnizori cu TVA la încasare.</p></td>
 </tr>
 <tr class="row-even"><td><p>Sold negativ de TVA.</p></td>
-<td><p>Soldul se reportează în decontul următor. Rambursarea se poate cere numai peste 5.000 lei, din <strong>Opțiuni decont D300</strong>, înainte de generare.</p></td>
+<td><p>Soldul se reportează în decontul următor. Rambursarea se poate cere numai peste 5.000 lei, înainte de generare. Vedeți <a class="reference internal" href="rambursare-tva.html"><span class="std std-doc">Cererile de rambursare a TVA</span></a>.</p></td>
 </tr>
 <tr class="row-odd"><td><p>Perioada este blocată și trebuie corectat un document.</p></td>
 <td><p>Stabiliți corecția cu contabilul. Pentru un decont depus nu se face decont rectificativ. Corecția intră în decontul unei perioade următoare, la rândurile de regularizări.</p></td>
@@ -1015,12 +1024,12 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="declaratia-394-d394-generare-verificare-si-depunere.html">
+          <a class="next-page" href="etva.html">
               <div class="page-info">
                 <div class="context">
                   <span>Următorul</span>
                 </div>
-                <div class="title">Declarația 394 (D394) – generare, verificare și depunere</div>
+                <div class="title">Reconcilierea cu decontul precompletat e-TVA</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>
