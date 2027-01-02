@@ -26,8 +26,8 @@ msgstr "Then the team receives the parcel, checks the goods and decides what hap
 msgid "Returul comercial și garanția **nu** sunt același lucru cu retragerea legală în 14 zile. Retragerea nu are aprobare și se gestionează separat."
 msgstr "The commercial return and the warranty are **not** the same thing as the statutory 14-day withdrawal. Withdrawal needs no approval and is handled separately."
 
-msgid "Termenul de retragere curge de la primirea coletului și se aplică la vânzările la distanță către consumatori. Nu tratați o retragere ca retur excepțional cu taxă."
-msgstr "The withdrawal period runs from the receipt of the parcel and applies to distance sales to consumers. Do not treat a withdrawal as an exceptional return with a fee."
+msgid "Termenul de retragere curge de la primirea coletului și se aplică la vânzările către consumatori la distanță și în afara spațiilor comerciale. Legea prevede și excepții. Termenul se prelungește dacă nu ați informat consumatorul. Nu tratați o retragere ca retur excepțional cu taxă."
+msgstr "The withdrawal period runs from the receipt of the parcel and applies to distance sales and off-premises sales to consumers. The law also provides exceptions. The period is extended if you did not inform the consumer. Do not treat a withdrawal as an exceptional return with a fee."
 
 msgid "Înainte de a începe"
 msgstr "Before you start"
@@ -128,8 +128,8 @@ msgstr "For the promised times, the value 0 means that you do not promise any ti
 msgid "Termenele de eligibilitate se numără de la data comenzii."
 msgstr "The eligibility periods are counted from the order date."
 
-msgid "Pentru consumatori, garanția legală este de 2 ani de la livrare (OUG 140/2021). Odoo numără de la data comenzii. Setați un termen mai lung, de exemplu 25 de luni, ca să acoperiți durata livrării."
-msgstr "In Romania, for consumers, the legal warranty is 2 years from delivery (Government Emergency Ordinance, OUG 140/2021). Odoo counts from the order date. Set a longer period, for example 25 months, to cover the delivery time."
+msgid "Pentru consumatori, garanția legală pentru produse noi este de regulă de 2 ani de la livrare (OUG 140/2021). Odoo numără de la data comenzii. Setați un termen mai lung, de exemplu 25 de luni, ca să acoperiți durata livrării."
+msgstr "In Romania, for consumers, the legal warranty for new products is usually 2 years from delivery (Government Emergency Ordinance, OUG 140/2021). Odoo counts from the order date. Set a longer period, for example 25 months, to cover the delivery time."
 
 msgid "Dacă debifați accesul pentru toți, acordați dreptul **Utilizator** sau **Responsabil** la **Retururi și garanții** pe fișa fiecărui utilizator."
 msgstr "If you clear the access for everyone, grant the **User** or **Responsible** right in **Returns and Warranty Claims** on the form of each user."
@@ -191,8 +191,11 @@ msgstr "![The Return Reasons list, with the three categories expanded](../images
 msgid "Lista Motive de retur, cu cele trei categorii desfășurate"
 msgstr "The Return Reasons list, with the three categories expanded"
 
-msgid "**Atenție:** la garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite. Lăsați taxa 0 pe motivele de garanție."
-msgstr "**Warning:** under the legal warranty for consumers, repair and replacement are free of charge. Leave the fee at 0 on warranty reasons."
+msgid "**Atenție:** la garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite, inclusiv transportul. Lăsați taxa 0 pe motivele de garanție și bifați **Transportul de retur îl plătim noi**."
+msgstr "**Warning:** under the legal warranty for consumers, repair and replacement are free of charge, including transport. Leave the fee at 0 on warranty reasons and select **We Pay The Return Carriage**."
+
+msgid "**Atenție:** motivul **M-am răzgândit** vine cu taxă minimă de 10%. Dacă un consumator cere returul în termenul legal, tratați cererea ca retragere, fără taxă."
+msgstr "**Warning:** the **I changed my mind** reason comes with a minimum fee of 10%. If a consumer requests the return within the legal period, treat the request as a withdrawal, without a fee."
 
 msgid "Opțional, completați **Retururi → Configurare → Etichete** și **Motive de închidere**, pentru raportare."
 msgstr "Optionally, fill in **Returns → Configuration → Tags** and **Closing Reasons**, for reporting."
@@ -215,26 +218,86 @@ msgstr "For a whole category, select the same field on the product category."
 msgid "Produsele bifate, serviciile și linia de transport a comenzii nu apar în formularul clientului."
 msgstr "The selected products, the services and the shipping line of the order do not appear in the customer form."
 
-msgid "4. Completați marfa defectă și taxa de manipulare"
-msgstr "4\\. Fill in the defective goods and the handling fee"
+msgid "4. Stabiliți locațiile, taxa și notele de credit"
+msgstr "4\\. Set the locations, the fee and the credit notes"
 
-msgid "În blocul **Retururi și garanții**, completați **Marfă defectă** cu o locație internă. Alegeți o locație lângă stocul depozitului, nu sub el."
-msgstr "In the **Returns and Warranty Claims** block, fill in **Defective Goods** with an internal location. Choose a location next to the warehouse stock, not below it."
+msgid "Aceste setări hotărăsc unde intră marfa returnată și ce documente pregătește Odoo. Stabiliți-le împreună cu contabilul."
+msgstr "These settings decide where the returned goods go and which documents Odoo prepares. Set them together with the accountant."
+
+msgid "În blocul **Retururi și garanții**, completați setările din tabel și salvați."
+msgstr "In the **Returns and Warranty Claims** block, fill in the settings from the table and save."
+
+msgid "**Marfă defectă**"
+msgstr "**Defective Goods**"
+
+msgid "locația internă în care intră produsele defecte sau deteriorate"
+msgstr "the internal location that receives the defective or damaged products"
+
+msgid "**Produse bune**"
+msgstr "**Good Products**"
+
+msgid "locația în care intră produsele cu verdictul bun; dacă este goală, produsele intră în locația obișnuită de retur"
+msgstr "the location that receives the products with the good verdict; if it is empty, the products go to the usual return location"
+
+msgid "**Motiv obligatoriu**"
+msgstr "**Reason Required**"
+
+msgid "fiecare linie a cererii are nevoie de un motiv"
+msgstr "each line of the request needs a reason"
+
+msgid "**Factura taxei de manipulare**"
+msgstr "**Handling Fee Invoice**"
+
+msgid "serviciul pe care Odoo facturează taxa reținută"
+msgstr "the service on which Odoo invoices the withheld fee"
+
+msgid "**Taxa de transport**"
+msgstr "**Delivery Charge**"
+
+msgid "când creditează Odoo și transportul plătit de client la comandă"
+msgstr "when Odoo also credits the delivery charge that the customer paid on the order"
+
+msgid "**Niciodată**"
+msgstr "**Never**"
+
+msgid "**IBAN obligatoriu la rambursare**"
+msgstr "**IBAN Required For A Refund**"
+
+msgid "cererea cu **Returnăm banii** nu se închide fără IBAN"
+msgstr "a request with **Refund the money** cannot be closed without an IBAN"
+
+msgid "**Înregistrează notele de credit ale retururilor**"
+msgstr "**Post The Credit Notes Of Returns**"
+
+msgid "butonul **Primește și creditează** înregistrează și nota de credit, în cazurile simple"
+msgstr "the **Receive and Credit** button also posts the credit note, in the simple cases"
+
+msgid "nebifată"
+msgstr "not selected"
+
+msgid "![Setările pentru locații, taxa de manipulare, transport, IBAN și înregistrarea notelor de credit](../images/rma_22_setari_credit.png)"
+msgstr "![The settings for locations, handling fee, delivery charge, IBAN and posting of credit notes](../images/rma_22_setari_credit.png)"
+
+msgid "Setările pentru locații, taxa de manipulare, transport, IBAN și înregistrarea notelor de credit"
+msgstr "The settings for locations, handling fee, delivery charge, IBAN and posting of credit notes"
+
+msgid "La **Marfă defectă**, alegeți o locație lângă stocul depozitului, nu sub el, ca marfa să nu fie oferită la vânzare."
+msgstr "At **Defective Goods**, choose a location next to the warehouse stock, not below it, so that the goods are not offered for sale."
 
 msgid "Fără această locație, marfa defectă nu intră în stoc. Contabilul trebuie atunci să înregistreze separat marfa care a redevenit a firmei."
 msgstr "Without this location, the defective goods do not enter stock. The accountant must then record separately the goods that became the property of the company again."
 
-msgid "La **Motiv obligatoriu**, lăsați bifa dacă doriți ca fiecare linie să aibă un motiv."
-msgstr "At **Reason Required**, leave the checkbox selected if you want each line to have a reason."
+msgid "Dacă banii se întorc și pe altă cale, de exemplu pe cardul folosit la plată, debifați **IBAN obligatoriu la rambursare**."
+msgstr "If the money also goes back another way, for example to the card used for payment, clear **IBAN Required For A Refund**."
 
-msgid "La **Factura taxei de manipulare**, alegeți **Produs pentru taxa de manipulare**. Produsul este un serviciu."
-msgstr "At **Handling Fee Invoice**, select **Handling Fee Product**. The product is a service."
+msgid "La **Taxa de transport**, Odoo creditează transportul numai după ce s-a întors toată marfa facturată pe comandă, printr-o cerere sau prin mai multe. La un retur parțial, transportul nu se creditează. Ultima opțiune din listă creditează transportul și la schimbul pe o comandă nouă."
+msgstr "At **Delivery Charge**, Odoo credits the delivery charge only after all the invoiced goods of the order came back, through one request or several. On a partial return, the delivery charge is not credited. The last option in the list also credits the delivery charge at an exchange on a new order."
 
-msgid "![Setările Marfă defectă, Motiv obligatoriu și Factura taxei de manipulare](../images/rma_22_setari_marfa_defecta_taxa.png)"
-msgstr "![The Defective Goods, Reason Required and Handling Fee Invoice settings](../images/rma_22_setari_marfa_defecta_taxa.png)"
+msgid "La retragerea consumatorului din toată comanda, costul livrării standard se returnează chiar dacă setarea este **Niciodată**."
+msgstr "When a consumer withdraws from the whole order, the cost of standard delivery is refunded even if the setting is **Never**."
 
-msgid "Setările Marfă defectă, Motiv obligatoriu și Factura taxei de manipulare"
-msgstr "The Defective Goods, Reason Required and Handling Fee Invoice settings"
+msgid "**Atenție:** bifați **Înregistrează notele de credit ale retururilor** numai cu acordul contabilului. Fără bifă, toate notele rămân în ciornă și contabilul le confirmă."
+msgstr "**Warning:** select **Post The Credit Notes Of Returns** only with the agreement of the accountant. If it is not selected, all the credit notes stay in draft and the accountant confirms them."
 
 msgid "Dacă o cerere reține o taxă și produsul nu este setat, Odoo nu face nota de credit. Contul și TVA-ul taxei depind de clauza din termenii comerciali. Stabiliți-le cu contabilul înainte de prima cerere cu taxă."
 msgstr "If a request withholds a fee and the product is not set, Odoo does not create the credit note. The account and the VAT of the fee depend on the clause in the commercial terms. Set them with the accountant before the first request with a fee."
@@ -259,4 +322,7 @@ msgstr "[Resolving and closing the request](05-rezolvarea-si-inchiderea.md)"
 
 msgid "[Extensii: loturi, retragerea din contract și asistența](06-extensii-loturi-retragere-asistenta.md)"
 msgstr "[Extensions: lots, withdrawal from contract and support](06-extensii-loturi-retragere-asistenta.md)"
+
+msgid "**Proces:** VZ025"
+msgstr "**Process:** VZ025"
 

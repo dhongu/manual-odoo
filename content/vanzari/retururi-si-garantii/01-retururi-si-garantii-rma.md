@@ -6,7 +6,7 @@ Apoi echipa recepționează coletul, verifică marfa și decide ce se întâmpl�
 
 Returul comercial și garanția **nu** sunt același lucru cu retragerea legală în 14 zile. Retragerea nu are aprobare și se gestionează separat.
 
-Termenul de retragere curge de la primirea coletului și se aplică la vânzările la distanță către consumatori. Nu tratați o retragere ca retur excepțional cu taxă.
+Termenul de retragere curge de la primirea coletului și se aplică la vânzările către consumatori la distanță și în afara spațiilor comerciale. Legea prevede și excepții. Termenul se prelungește dacă nu ați informat consumatorul. Nu tratați o retragere ca retur excepțional cu taxă.
 
 ## Înainte de a începe
 
@@ -34,7 +34,7 @@ Termenul de retragere curge de la primirea coletului și se aplică la vânzări
 - La termenele promise, valoarea 0 înseamnă că nu promiteți niciun termen.
 - Termenele de eligibilitate se numără de la data comenzii.
 
-Pentru consumatori, garanția legală este de 2 ani de la livrare (OUG 140/2021). Odoo numără de la data comenzii. Setați un termen mai lung, de exemplu 25 de luni, ca să acoperiți durata livrării.
+Pentru consumatori, garanția legală pentru produse noi este de regulă de 2 ani de la livrare (OUG 140/2021). Odoo numără de la data comenzii. Setați un termen mai lung, de exemplu 25 de luni, ca să acoperiți durata livrării.
 
 Dacă debifați accesul pentru toți, acordați dreptul **Utilizator** sau **Responsabil** la **Retururi și garanții** pe fișa fiecărui utilizator.
 
@@ -57,7 +57,9 @@ Taxa de pe o linie se poate modifica doar în intervalul motivului.
 
 ![Lista Motive de retur, cu cele trei categorii desfășurate](../images/rma_20_motive_de_retur.png)
 
-**Atenție:** la garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite. Lăsați taxa 0 pe motivele de garanție.
+**Atenție:** la garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite, inclusiv transportul. Lăsați taxa 0 pe motivele de garanție și bifați **Transportul de retur îl plătim noi**.
+
+**Atenție:** motivul **M-am răzgândit** vine cu taxă minimă de 10%. Dacă un consumator cere returul în termenul legal, tratați cererea ca retragere, fără taxă.
 
 Opțional, completați **Retururi → Configurare → Etichete** și **Motive de închidere**, pentru raportare.
 
@@ -71,14 +73,33 @@ Opțional, completați **Retururi → Configurare → Etichete** și **Motive de
 
 Produsele bifate, serviciile și linia de transport a comenzii nu apar în formularul clientului.
 
-## 4. Completați marfa defectă și taxa de manipulare
+## 4. Stabiliți locațiile, taxa și notele de credit
 
-- În blocul **Retururi și garanții**, completați **Marfă defectă** cu o locație internă. Alegeți o locație lângă stocul depozitului, nu sub el.
+Aceste setări hotărăsc unde intră marfa returnată și ce documente pregătește Odoo. Stabiliți-le împreună cu contabilul.
+
+- În blocul **Retururi și garanții**, completați setările din tabel și salvați.
+
+| Setare | Ce face | Valoare inițială |
+|---|---|---|
+| **Marfă defectă** | locația internă în care intră produsele defecte sau deteriorate | necompletat |
+| **Produse bune** | locația în care intră produsele cu verdictul bun; dacă este goală, produsele intră în locația obișnuită de retur | necompletat |
+| **Motiv obligatoriu** | fiecare linie a cererii are nevoie de un motiv | bifată |
+| **Factura taxei de manipulare** | serviciul pe care Odoo facturează taxa reținută | necompletat |
+| **Taxa de transport** | când creditează Odoo și transportul plătit de client la comandă | **Niciodată** |
+| **IBAN obligatoriu la rambursare** | cererea cu **Returnăm banii** nu se închide fără IBAN | bifată |
+| **Înregistrează notele de credit ale retururilor** | butonul **Primește și creditează** înregistrează și nota de credit, în cazurile simple | nebifată |
+
+![Setările pentru locații, taxa de manipulare, transport, IBAN și înregistrarea notelor de credit](../images/rma_22_setari_credit.png)
+
+- La **Marfă defectă**, alegeți o locație lângă stocul depozitului, nu sub el, ca marfa să nu fie oferită la vânzare.
 - Fără această locație, marfa defectă nu intră în stoc. Contabilul trebuie atunci să înregistreze separat marfa care a redevenit a firmei.
-- La **Motiv obligatoriu**, lăsați bifa dacă doriți ca fiecare linie să aibă un motiv.
-- La **Factura taxei de manipulare**, alegeți **Produs pentru taxa de manipulare**. Produsul este un serviciu.
+- Dacă banii se întorc și pe altă cale, de exemplu pe cardul folosit la plată, debifați **IBAN obligatoriu la rambursare**.
 
-![Setările Marfă defectă, Motiv obligatoriu și Factura taxei de manipulare](../images/rma_22_setari_marfa_defecta_taxa.png)
+La **Taxa de transport**, Odoo creditează transportul numai după ce s-a întors toată marfa facturată pe comandă, printr-o cerere sau prin mai multe. La un retur parțial, transportul nu se creditează. Ultima opțiune din listă creditează transportul și la schimbul pe o comandă nouă.
+
+La retragerea consumatorului din toată comanda, costul livrării standard se returnează chiar dacă setarea este **Niciodată**.
+
+**Atenție:** bifați **Înregistrează notele de credit ale retururilor** numai cu acordul contabilului. Fără bifă, toate notele rămân în ciornă și contabilul le confirmă.
 
 Dacă o cerere reține o taxă și produsul nu este setat, Odoo nu face nota de credit. Contul și TVA-ul taxei depind de clauza din termenii comerciali. Stabiliți-le cu contabilul înainte de prima cerere cu taxă.
 
@@ -91,3 +112,5 @@ E-mailurile de aprobare, refuz și rezolvare se pot adapta din **Setări → Teh
 3. [Recepția coletului și verificarea produselor](04-receptia-si-verificarea.md)
 4. [Rezolvarea și închiderea cererii](05-rezolvarea-si-inchiderea.md)
 5. [Extensii: loturi, retragerea din contract și asistența](06-extensii-loturi-retragere-asistenta.md)
+
+**Proces:** VZ025
