@@ -280,6 +280,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz007.html">VZ007 – Sale with an advance invoice</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz008.html">VZ008 – Courier AWB generation</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz020.html">VZ020 – Selling made-to-order products (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../procese/vz025.html">VZ025 – Returns and warranty claims with a return request (RMA)</a></li>
 </ul>
 </li>
 </ul>
@@ -764,15 +765,17 @@
 <section id="dati-verdictul">
 <span id="2-dați-verdictul"></span><h2>2. Give the verdict<a class="headerlink" href="#dati-verdictul" title="Link to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>Check <strong>Quantity Received</strong>. Odoo fills it in with the requested quantity, and <strong>Quantity Missing</strong> shows the difference.</p></li>
+<li><p>Check <strong>Quantity Received</strong>. Odoo fills it in with the requested quantity. If fewer pieces came, correct it, and <strong>Quantity Missing</strong> shows the difference.</p></li>
 <li><p>Select on each line the <strong>Verdict</strong>: <strong>Good, back to stock</strong>, <strong>Defect confirmed</strong>, <strong>No defect found</strong>, <strong>Damaged by the customer or in transit</strong> or <strong>Not in the parcel</strong>.</p></li>
 <li><p>Click <strong>Inspected</strong>. If all products are good, click <strong>All Good</strong>. The button also replaces the verdicts already selected with <strong>Good</strong>.</p></li>
 </ul>
 <p><img alt="The received request, with the All Good button and the Verdict column" src="../../_images/rm_14_verificare.png" /></p>
+<p>The amount to refund and the credit note follow the received quantity, not the requested one. A product with the verdict <strong>Not in the parcel</strong> is not credited.</p>
 <p>Without a verdict on every product, Odoo does not go further and shows <strong>Give a verdict on every product</strong>.</p>
 </section>
 <section id="repuneti-marfa-in-stoc">
 <span id="3-repuneți-marfa-în-stoc"></span><h2>3. Put the goods back in stock<a class="headerlink" href="#repuneti-marfa-in-stoc" title="Link to this heading">¶</a></h2>
+<p>If you refund the money, keep it in the customer account or make an exchange on a new order, you can go straight to the <a class="reference internal" href="05-rezolvarea-si-inchiderea.html"><span class="std std-doc">resolution of the request</span></a>. There, the <strong>Receive and Credit</strong> button also makes the return transfer. In the other cases, follow the steps below.</p>
 <p>Select the <strong>Resolution</strong> before <strong>Put Back In Stock</strong> if there are defective products and a location for defective goods.</p>
 <ul class="simple">
 <li><p>Click <strong>Put Back In Stock</strong>. Odoo creates the return transfer, linked to the original delivery.</p></li>
@@ -809,6 +812,7 @@
 </table>
 </div>
 <p>Next article: <a class="reference internal" href="05-rezolvarea-si-inchiderea.html"><span class="std std-doc">Resolving and closing the request</span></a>.</p>
+<p><strong>Process:</strong> <a class="reference internal" href="../../procese/vz025.html">VZ025</a></p>
 </section>
 </section>
 

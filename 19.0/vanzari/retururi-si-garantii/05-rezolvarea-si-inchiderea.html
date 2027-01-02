@@ -280,6 +280,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz007.html">VZ007 – Vânzare cu factură de avans</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz008.html">VZ008 – Generare AWB curieri</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz020.html">VZ020 – Vânzare de produse făcute la comandă (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../procese/vz025.html">VZ025 – Retururi și garanții cu cerere de retur (RMA)</a></li>
 </ul>
 </li>
 </ul>
@@ -731,9 +732,10 @@
         <article role="main" id="furo-main-content">
           <section id="rezolvarea-si-inchiderea-cererii">
 <span id="rezolvarea-și-închiderea-cererii"></span><h1>Rezolvarea și închiderea cererii<a class="headerlink" href="#rezolvarea-si-inchiderea-cererii" title="Link to this heading">¶</a></h1>
-<p>După verificare, stabiliți ce primește clientul, pregătiți documentele și închideți cererea.</p>
+<p>Stabiliți ce primește clientul, pregătiți documentele și închideți cererea.</p>
 <section id="alegeti-rezolvarea">
 <span id="1-alegeți-rezolvarea"></span><h2>1. Alegeți rezolvarea<a class="headerlink" href="#alegeti-rezolvarea" title="Link to this heading">¶</a></h2>
+<p>Câmpul <strong>Rezolvare</strong> apare după aprobarea cererii, deci puteți hotărî și înainte de sosirea coletului.</p>
 <ul class="simple">
 <li><p>În <strong>Rezolvare</strong>, selectați una dintre opțiunile din tabel.</p></li>
 </ul>
@@ -748,52 +750,98 @@
 <tr class="row-even"><td><p><strong>Trimitem alt produs</strong></p></td>
 <td><p><strong>Comandă de înlocuire</strong> și, dacă există taxă, <strong>Factură taxă</strong></p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Reparăm și returnăm</strong></p></td>
+<tr class="row-odd"><td><p><strong>Schimb pe o comandă nouă</strong></p></td>
+<td><p><strong>Comandă de schimb</strong> și notă de credit</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Reparăm și returnăm</strong></p></td>
 <td><p>niciun document de bani</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Returnăm banii</strong></p></td>
-<td><p><strong>Notă credit</strong>; completați <strong>IBAN pentru returnarea banilor</strong></p></td>
+<tr class="row-odd"><td><p><strong>Returnăm banii</strong></p></td>
+<td><p>notă de credit; completați <strong>IBAN pentru returnarea banilor</strong></p></td>
 </tr>
-<tr class="row-odd"><td><p><strong>Banii rămân în contul clientului</strong></p></td>
-<td><p><strong>Notă credit</strong>, fără IBAN</p></td>
+<tr class="row-even"><td><p><strong>Banii rămân în contul clientului</strong></p></td>
+<td><p>notă de credit, fără IBAN</p></td>
 </tr>
-<tr class="row-even"><td><p><strong>Cerere refuzată</strong></p></td>
+<tr class="row-odd"><td><p><strong>Cerere refuzată</strong></p></td>
 <td><p>niciun document de bani</p></td>
 </tr>
 </tbody>
 </table>
 </div>
-<p><img alt="Cererea verificată, cu Returnăm banii în Rezolvare, IBAN-ul și butonul Notă credit" src="../../_images/rm_15_rezolvare.png" /></p>
 <p>Opțional, completați <strong>Motiv de închidere</strong>, pentru raportare.</p>
 <p>Coloanele <strong>Înlocuit cu</strong> și <strong>Observație</strong> sunt ascunse la început. Le activați din selectorul de coloane al listei de produse.</p>
 </section>
-<section id="pregatiti-nota-de-credit">
-<span id="2-pregătiți-nota-de-credit"></span><h2>2. Pregătiți nota de credit<a class="headerlink" href="#pregatiti-nota-de-credit" title="Link to this heading">¶</a></h2>
+<section id="primiti-marfa-si-faceti-nota-de-credit">
+<span id="2-primiți-marfa-și-faceți-nota-de-credit"></span><h2>2. Primiți marfa și faceți nota de credit<a class="headerlink" href="#primiti-marfa-si-faceti-nota-de-credit" title="Link to this heading">¶</a></h2>
+<p>Butonul <strong>Primește și creditează</strong> încheie recepția și creditarea dintr-o singură apăsare. Butonul apare la <strong>Returnăm banii</strong>, <strong>Banii rămân în contul clientului</strong> și <strong>Schimb pe o comandă nouă</strong>. Îl poate folosi și un operator din depozit fără drepturi de facturare, dacă este utilizator în aplicația <strong>Inventar</strong>.</p>
 <ul class="simple">
-<li><p>Apăsați <strong>Notă credit</strong>. Odoo creează nota în ciornă, legată de factura clientului.</p></li>
-<li><p>Deschideți-o cu butonul <strong>Notă de credit</strong> și verificați totalul.</p></li>
+<li><p>Verificați că fiecare produs are verdict și cantitatea primită corectă.</p></li>
+<li><p>Apăsați <strong>Primește și creditează</strong>.</p></li>
 </ul>
+<p><img alt="Cererea primită, cu Returnăm banii în Rezolvare, IBAN-ul și butonul Primește și creditează" src="../../_images/rm_35_primeste_crediteaza.png" /></p>
+<p>Odoo validează transferurile de retur, apoi creează câte o notă de credit pentru fiecare factură a produselor. Dacă există taxă de manipulare, Odoo creează și o factură separată pentru taxă, în ciornă.</p>
+<p>Responsabilul cererii primește câte o activitate pentru banii de returnat, pentru produsele care nu au fost în colet și pentru cele venite în plus. Odoo nu face plata către client.</p>
+<p><strong>Atenție:</strong> înainte de plată, verificați cu contabilul dacă factura inițială a fost încasată. Dacă nu, nota scade datoria clientului și returnați doar suma încasată în plus.</p>
+<ul class="simple">
+<li><p>Deschideți notele cu butonul <strong>Note de credit</strong> și verificați totalul.</p></li>
+</ul>
+<p><img alt="Cererea după creditare, cu butoanele Note de credit și Transferuri și activitatea pentru banii de returnat" src="../../_images/rm_36_dupa_creditare.png" /></p>
 <p><img alt="Nota de credit în ciornă" src="../../_images/rm_26_nota.png" /></p>
-<p>Totalul notei este egal cu <strong>Total</strong> de pe cerere. Dacă există taxă de manipulare, Odoo face și o factură separată pentru taxă, tot în ciornă.</p>
-<p>Nota minus factura de taxă dă suma din <strong>De returnat clientului</strong>. Linia de taxă apare și pe comanda inițială a clientului.</p>
-<p><strong>Atenție:</strong> contabilul confirmă nota din <strong>Contabilitate → Clienți → Note credit</strong>. Abia atunci ea devine document contabil. Dacă nota intră în RO e-Factura, contabilul o transmite în cel mult 5 zile lucrătoare de la emitere.</p>
-<p>Nota păstrează cota TVA a facturii inițiale. La facturile în valută, nota păstrează și cursul facturii inițiale. Dacă modificați data facturii în ciornă, contabilul verifică din nou cursul.</p>
+<p>Totalul notelor este egal cu <strong>Total</strong> de pe cerere. Dacă setarea <strong>Taxa de transport</strong> o cere și s-a întors toată marfa facturată, notele cuprind și transportul, iar suma apare pe cerere la <strong>Transport creditat</strong>.</p>
+<p>Notele minus factura de taxă dau suma din <strong>De returnat clientului</strong>. Linia de taxă apare și pe comanda inițială a clientului.</p>
+<p><strong>Atenție:</strong> dacă nota este în ciornă, contabilul o confirmă din <strong>Contabilitate → Clienți → Note credit</strong>. Abia atunci ea devine document contabil. Dacă nota intră în RO e-Factura, contabilul o transmite în cel mult 5 zile lucrătoare de la emitere. Termenul curge și pentru notele înregistrate automat.</p>
+<p>Nota păstrează cota TVA a facturii inițiale. La facturile în valută, nota păstrează și cursul facturii inițiale, chiar dacă modificați data notei.</p>
 <ul class="simple">
 <li><p>Un produs fără factură confirmată nu primește notă de credit. Ajustați comanda.</p></li>
 <li><p>Dacă produsul s-a vândut cu bon fiscal, cereți contabilului documentele de retur. Nu se emite bon fiscal negativ.</p></li>
-<li><p>Dacă produsele au fost facturate pe mai multe facturi, contabilul leagă nota de factura potrivită.</p></li>
 <li><p>La <strong>Banii rămân în contul clientului</strong>, suma se compensează cu o factură neîncasată sau cu factura următoare. Alegeți această rezolvare doar cu acordul clientului. Altfel, returnați banii.</p></li>
 </ul>
+<section id="cand-ramane-nota-in-ciorna">
+<span id="când-rămâne-nota-în-ciornă"></span><h3>Când rămâne nota în ciornă<a class="headerlink" href="#cand-ramane-nota-in-ciorna" title="Link to this heading">¶</a></h3>
+<p>Dacă firma a bifat <strong>Înregistrează notele de credit ale retururilor</strong>, Odoo înregistrează singur nota în cazurile simple. Nota rămâne totuși în ciornă, iar motivul apare în istoricul cererii, de exemplu când:</p>
+<ul class="simple">
+<li><p>cererea este de garanție sau un produs creditat nu are verdictul bun;</p></li>
+<li><p>cererea are taxă de manipulare sau comanda are avans ori linie de discount;</p></li>
+<li><p>marfa nu a intrat toată în stoc sau au venit mai multe produse decât s-au cerut;</p></li>
+<li><p>vânzarea are deja o notă de credit făcută de mână;</p></li>
+<li><p>factura este din alt exercițiu financiar, perioada este închisă sau coletul a fost primit în altă lună.</p></li>
+</ul>
+<p>Contabilul verifică aceste note și le confirmă.</p>
+</section>
+<section id="faceti-documentele-pe-rand">
+<span id="faceți-documentele-pe-rând"></span><h3>Faceți documentele pe rând<a class="headerlink" href="#faceti-documentele-pe-rand" title="Link to this heading">¶</a></h3>
+<p>Dacă vreți să verificați fiecare document înainte de următorul, folosiți butoanele separate:</p>
+<ul class="simple">
+<li><p>Apăsați <strong>Repune în stoc</strong>, apoi validați transferul.</p></li>
+<li><p>Apăsați <strong>Notă credit</strong>. Odoo creează notele în ciornă și, dacă este cazul, factura de taxă.</p></li>
+</ul>
+<p><img alt="Cererea verificată, cu Returnăm banii în Rezolvare, IBAN-ul și butonul Notă credit" src="../../_images/rm_15_rezolvare.png" /></p>
+</section>
+</section>
+<section id="schimbati-produsul-pe-o-comanda-noua">
+<span id="3-schimbați-produsul-pe-o-comandă-nouă"></span><h2>3. Schimbați produsul pe o comandă nouă<a class="headerlink" href="#schimbati-produsul-pe-o-comanda-noua" title="Link to this heading">¶</a></h2>
+<p>La <strong>Schimb pe o comandă nouă</strong>, clientul primește alt produs la prețul lui. Schimbul are două documente: nota de credit pentru produsul întors și factura comenzii noi.</p>
+<ul class="simple">
+<li><p>Apăsați <strong>Comandă de schimb</strong>. Odoo creează o ofertă pentru același client, la prețurile obișnuite.</p></li>
+</ul>
+<p><img alt="Cererea aprobată, cu Schimb pe o comandă nouă în Rezolvare și butonul Comandă de schimb" src="../../_images/rm_37_schimb.png" /></p>
+<ul class="simple">
+<li><p>Verificați produsele, cantitățile și prețurile din ofertă, apoi confirmați-o și facturați-o ca pe orice comandă.</p></li>
+<li><p>După sosirea și verificarea coletului, apăsați <strong>Primește și creditează</strong>.</p></li>
+</ul>
+<p>Puteți crea comanda imediat după aprobare, înainte să vină coletul. Dacă noua comandă există deja, selectați-o în câmpul <strong>Comandă de schimb</strong> în loc să apăsați butonul.</p>
+<p>Dacă factura inițială este neîncasată, nota înregistrată se compensează întâi cu ea. Suma rămasă apare pe factura nouă, la creditele nealocate, iar contabilul o alocă. Clientul plătește sau primește diferența.</p>
+<p>Taxa de manipulare se facturează separat și la schimb.</p>
 </section>
 <section id="trimiteti-produsul-inlocuitor-sau-inapoi">
-<span id="3-trimiteți-produsul-înlocuitor-sau-înapoi"></span><h2>3. Trimiteți produsul înlocuitor sau înapoi<a class="headerlink" href="#trimiteti-produsul-inlocuitor-sau-inapoi" title="Link to this heading">¶</a></h2>
+<span id="4-trimiteți-produsul-înlocuitor-sau-înapoi"></span><h2>4. Trimiteți produsul înlocuitor sau înapoi<a class="headerlink" href="#trimiteti-produsul-inlocuitor-sau-inapoi" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Pentru înlocuire, apăsați <strong>Comandă de înlocuire</strong>. Odoo creează o ofertă cu produsul la preț 0.</p></li>
 </ul>
 <p><img alt="Cererea verificată, cu butonul Comandă de înlocuire" src="../../_images/rm_27_inlocuire.png" /></p>
 <ul class="simple">
 <li><p>Folosiți prețul 0 doar pentru același produs, dat în schimb în garanție.</p></li>
-<li><p>Pentru alt produs, chiar de aceeași valoare, faceți notă de credit și o comandă nouă, facturată.</p></li>
+<li><p>Pentru alt produs, chiar de aceeași valoare, alegeți rezolvarea <strong>Schimb pe o comandă nouă</strong>.</p></li>
 <li><p>Produsul înlocuitor pleacă cu aviz de însoțire, cu numărul cererii și cauza reală.</p></li>
 <li><p>La garanție, scrieți pe aviz „înlocuire în garanție, fără factură”.</p></li>
 <li><p>Stabiliți cu contabilul tratamentul TVA și celelalte documente.</p></li>
@@ -806,7 +854,7 @@
 <p><img alt="Cererea verificată, cu butonul Trimite înapoi la client" src="../../_images/rm_28_inapoi.png" /></p>
 </section>
 <section id="inchideti-cererea">
-<span id="4-închideți-cererea"></span><h2>4. Închideți cererea<a class="headerlink" href="#inchideti-cererea" title="Link to this heading">¶</a></h2>
+<span id="5-închideți-cererea"></span><h2>5. Închideți cererea<a class="headerlink" href="#inchideti-cererea" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Apăsați <strong>Rezolvat</strong>. Clientul primește e-mailul de rezolvare.</p></li>
 </ul>
@@ -815,7 +863,7 @@
 <p>La o taxă de manipulare, portalul și fișa arată taxa și ce se întâmplă cu banii.</p>
 </section>
 <section id="urmariti-retururile">
-<span id="5-urmăriți-retururile"></span><h2>5. Urmăriți retururile<a class="headerlink" href="#urmariti-retururile" title="Link to this heading">¶</a></h2>
+<span id="6-urmăriți-retururile"></span><h2>6. Urmăriți retururile<a class="headerlink" href="#urmariti-retururile" title="Link to this heading">¶</a></h2>
 <p>Deschideți <strong>Retururi → Analiză</strong>:</p>
 <ul class="simple">
 <li><p><strong>Retururi pe luni și tipuri</strong>, pentru evoluția cererilor;</p></li>
@@ -834,16 +882,28 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p><strong>Ca să dăm banii înapoi avem nevoie de IBAN-ul clientului</strong></p></td>
-<td><p>completați IBAN-ul sau sunați clientul</p></td>
+<td><p>completați IBAN-ul sau sunați clientul; dacă banii se întorc și pe altă cale, administratorul poate debifa <strong>IBAN obligatoriu la rambursare</strong></p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Alege ce facem</strong></p></td>
 <td><p>completați <strong>Rezolvare</strong></p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Nu e nimic de creditat: niciun produs nu s-a întors în colet</strong></p></td>
+<td><p>corectați cantitatea primită sau verdictul; dacă nu a venit nimic, nu faceți notă de credit</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Transferul … nu are cantitatea primită pe cerere</strong></p></td>
+<td><p>corectați cantitatea de pe transfer; dacă greșeala este pe cerere, anulați transferul și corectați <strong>Cantitate primită</strong>, apoi apăsați din nou</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Transferul … nu s-a putut valida</strong></p></td>
+<td><p>deschideți transferul, completați ce lipsește, de exemplu lotul, și validați-l</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Doar un utilizator de stoc poate primi marfa unui retur</strong></p></td>
+<td><p>cereți dreptul de utilizator în aplicația <strong>Inventar</strong></p></td>
 </tr>
 <tr class="row-even"><td><p><strong>… nu are nicio factură înregistrată</strong></p></td>
 <td><p>ajustați comanda în loc de notă de credit</p></td>
 </tr>
 <tr class="row-odd"><td><p><strong>Această cerere reține o taxă de manipulare</strong></p></td>
-<td><p>setați produsul pentru taxă, apoi apăsați din nou <strong>Notă credit</strong></p></td>
+<td><p>setați produsul pentru taxă, apoi apăsați din nou butonul</p></td>
 </tr>
 <tr class="row-even"><td><p><strong>Taxa de manipulare se facturează pe comanda de vânzare</strong></p></td>
 <td><p>împărțiți cererea pe comenzi sau confirmați comanda</p></td>
@@ -852,6 +912,7 @@
 </table>
 </div>
 <p>O cerere refuzată, anulată sau rezolvată se poate deschide din nou cu <strong>Redeschide</strong>. Butonul <strong>Anulează</strong> închide o cerere fără rezolvare.</p>
+<p><strong>Proces:</strong> <a class="reference internal" href="../../procese/vz025.html">VZ025</a></p>
 </section>
 </section>
 
@@ -911,10 +972,15 @@
             <ul>
 <li><a class="reference internal" href="#">Rezolvarea și închiderea cererii</a><ul>
 <li><a class="reference internal" href="#alegeti-rezolvarea">1. Alegeți rezolvarea</a></li>
-<li><a class="reference internal" href="#pregatiti-nota-de-credit">2. Pregătiți nota de credit</a></li>
-<li><a class="reference internal" href="#trimiteti-produsul-inlocuitor-sau-inapoi">3. Trimiteți produsul înlocuitor sau înapoi</a></li>
-<li><a class="reference internal" href="#inchideti-cererea">4. Închideți cererea</a></li>
-<li><a class="reference internal" href="#urmariti-retururile">5. Urmăriți retururile</a></li>
+<li><a class="reference internal" href="#primiti-marfa-si-faceti-nota-de-credit">2. Primiți marfa și faceți nota de credit</a><ul>
+<li><a class="reference internal" href="#cand-ramane-nota-in-ciorna">Când rămâne nota în ciornă</a></li>
+<li><a class="reference internal" href="#faceti-documentele-pe-rand">Faceți documentele pe rând</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#schimbati-produsul-pe-o-comanda-noua">3. Schimbați produsul pe o comandă nouă</a></li>
+<li><a class="reference internal" href="#trimiteti-produsul-inlocuitor-sau-inapoi">4. Trimiteți produsul înlocuitor sau înapoi</a></li>
+<li><a class="reference internal" href="#inchideti-cererea">5. Închideți cererea</a></li>
+<li><a class="reference internal" href="#urmariti-retururile">6. Urmăriți retururile</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Cazuri speciale</a></li>
 </ul>
 </li>

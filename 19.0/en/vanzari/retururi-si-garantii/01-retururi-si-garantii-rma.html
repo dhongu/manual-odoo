@@ -280,6 +280,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz007.html">VZ007 – Sale with an advance invoice</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz008.html">VZ008 – Courier AWB generation</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz020.html">VZ020 – Selling made-to-order products (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../procese/vz025.html">VZ025 – Returns and warranty claims with a return request (RMA)</a></li>
 </ul>
 </li>
 </ul>
@@ -839,14 +840,61 @@
 </ul>
 <p>The selected products, the services and the shipping line of the order do not appear in the customer form.</p>
 </section>
-<section id="completati-marfa-defecta-si-taxa-de-manipulare">
-<span id="4-completați-marfa-defectă-și-taxa-de-manipulare"></span><h2>4. Fill in the defective goods and the handling fee<a class="headerlink" href="#completati-marfa-defecta-si-taxa-de-manipulare" title="Link to this heading">¶</a></h2>
+<section id="stabiliti-locatiile-taxa-si-notele-de-credit">
+<span id="4-stabiliți-locațiile-taxa-și-notele-de-credit"></span><h2>4. Set the locations, the fee and the credit notes<a class="headerlink" href="#stabiliti-locatiile-taxa-si-notele-de-credit" title="Link to this heading">¶</a></h2>
+<p>These settings decide where the returned goods go and which documents Odoo prepares. Set them together with the accountant.</p>
 <ul class="simple">
-<li><p>In the <strong>Returns and Warranty Claims</strong> block, fill in <strong>Defective Goods</strong> with an internal location. Choose a location next to the warehouse stock, not below it.</p></li>
-<li><p>Without this location, the defective goods do not enter stock. The accountant must then record separately the goods that became the property of the company again.</p></li>
-<li><p>At <strong>Reason Required</strong>, leave the checkbox selected if you want each line to have a reason.</p></li>
-<li><p>At <strong>Handling Fee Invoice</strong>, select <strong>Handling Fee Product</strong>. The product is a service.</p></li>
+<li><p>In the <strong>Returns and Warranty Claims</strong> block, fill in the settings from the table and save.</p></li>
 </ul>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Setting</p></th>
+<th class="head"><p>What it does</p></th>
+<th class="head"><p>Initial value</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><strong>Defective Goods</strong></p></td>
+<td><p>the internal location that receives the defective or damaged products</p></td>
+<td><p>empty</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Good Products</strong></p></td>
+<td><p>the location that receives the products with the good verdict; if it is empty, the products go to the usual return location</p></td>
+<td><p>empty</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Reason Required</strong></p></td>
+<td><p>each line of the request needs a reason</p></td>
+<td><p>selected</p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>Handling Fee Invoice</strong></p></td>
+<td><p>the service on which Odoo invoices the withheld fee</p></td>
+<td><p>empty</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Delivery Charge</strong></p></td>
+<td><p>when Odoo also credits the delivery charge that the customer paid on the order</p></td>
+<td><p><strong>Never</strong></p></td>
+</tr>
+<tr class="row-odd"><td><p><strong>IBAN Required For A Refund</strong></p></td>
+<td><p>a request with <strong>Refund the money</strong> cannot be closed without an IBAN</p></td>
+<td><p>selected</p></td>
+</tr>
+<tr class="row-even"><td><p><strong>Post The Credit Notes Of Returns</strong></p></td>
+<td><p>the <strong>Receive and Credit</strong> button also posts the credit note, in the simple cases</p></td>
+<td><p>not selected</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><img alt="The settings for locations, handling fee, delivery charge, IBAN and posting of credit notes" src="../../_images/rm_22_setari_credit.png" /></p>
+<ul class="simple">
+<li><p>At <strong>Defective Goods</strong>, choose a location next to the warehouse stock, not below it, so that the goods are not offered for sale.</p></li>
+<li><p>Without this location, the defective goods do not enter stock. The accountant must then record separately the goods that became the property of the company again.</p></li>
+<li><p>If the money also goes back another way, for example to the card used for payment, clear <strong>IBAN Required For A Refund</strong>.</p></li>
+</ul>
+<p>At <strong>Delivery Charge</strong>, Odoo credits the delivery charge only after all the invoiced goods of the order came back, through one request or several. On a partial return, the delivery charge is not credited. The last option in the list also credits the delivery charge at an exchange on a new order.</p>
+<p>When a consumer withdraws from the whole order, the cost of standard delivery is refunded even if the setting is <strong>Never</strong>.</p>
+<p><strong>Warning:</strong> select <strong>Post The Credit Notes Of Returns</strong> only with the agreement of the accountant. If it is not selected, all the credit notes stay in draft and the accountant confirms them.</p>
 <p>If a request withholds a fee and the product is not set, Odoo does not create the credit note. The account and the VAT of the fee depend on the clause in the commercial terms. Set them with the accountant before the first request with a fee.</p>
 <p>The approval, refusal and resolution emails can be adapted from <strong>Settings → Technical → Email Templates</strong>. Then send a test message.</p>
 </section>
@@ -859,6 +907,7 @@
 <li><p><a class="reference internal" href="05-rezolvarea-si-inchiderea.html"><span class="std std-doc">Resolving and closing the request</span></a></p></li>
 <li><p><a class="reference internal" href="06-extensii-loturi-retragere-asistenta.html"><span class="std std-doc">Extensions: lots, withdrawal from contract and support</span></a></p></li>
 </ol>
+<p><strong>Process:</strong> <a class="reference internal" href="../../procese/vz025.html">VZ025</a></p>
 </section>
 </section>
 
@@ -921,7 +970,7 @@
 <li><a class="reference internal" href="#stabiliti-accesul-si-termenele">1. Set the access and the periods</a></li>
 <li><a class="reference internal" href="#configurati-motivele-de-retur">2. Configure the return reasons</a></li>
 <li><a class="reference internal" href="#excludeti-produsele-care-nu-se-pot-returna">3. Exclude the products that cannot be returned</a></li>
-<li><a class="reference internal" href="#completati-marfa-defecta-si-taxa-de-manipulare">4. Fill in the defective goods and the handling fee</a></li>
+<li><a class="reference internal" href="#stabiliti-locatiile-taxa-si-notele-de-credit">4. Set the locations, the fee and the credit notes</a></li>
 <li><a class="reference internal" href="#continuati-cu">Continue with</a></li>
 </ul>
 </li>

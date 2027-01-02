@@ -280,6 +280,7 @@
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz007.html">VZ007 – Vânzare cu factură de avans</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz008.html">VZ008 – Generare AWB curieri</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../../procese/vz020.html">VZ020 – Vânzare de produse făcute la comandă (MTO)</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../../procese/vz025.html">VZ025 – Retururi și garanții cu cerere de retur (RMA)</a></li>
 </ul>
 </li>
 </ul>
@@ -765,11 +766,16 @@
 <p>Clientul primește pe e-mail fișa de retur, cu un mesaj care nu vorbește despre aprobare.</p>
 <p>Clientul fără cont deschide pagina returului din linkul <strong>Retururile mele</strong> al mesajului. Acolo poate scrie mesaje, de exemplu numărul de expediere. Butoanele din pagină cer autentificare.</p>
 <p><strong>Atenție:</strong> oricine are linkul poate vedea returul și poate scrie pe pagina lui.</p>
-<p>Continuați cu recepția, verificarea și <strong>Notă credit</strong>, ca la orice retur.</p>
-<p>Pentru <strong>Rezolvat</strong> cu <strong>Returnăm banii</strong>, cererea cere <strong>IBAN pentru returnarea banilor</strong>, chiar dacă banii se întorc pe card.</p>
+<p>Continuați cu recepția, verificarea și <strong>Primește și creditează</strong>, ca la orice retur.</p>
+<p>Dacă setarea <strong>IBAN obligatoriu la rambursare</strong> este bifată, cererea cere <strong>IBAN pentru returnarea banilor</strong> înainte de <strong>Rezolvat</strong>, chiar dacă banii se întorc pe card.</p>
 <p><strong>Atenție:</strong> returnați banii în cel mult 14 zile de la data la care ați primit declarația de retragere. Folosiți aceeași metodă de plată, dacă nu ați convenit alta cu clientul. Puteți aștepta până primiți produsele sau dovada că au fost trimise, dacă nu v-ați oferit să le ridicați dumneavoastră.</p>
 <p>Apoi, pe retragere, apăsați <strong>Marchează ca rambursat</strong>.</p>
-<p><strong>Atenție:</strong> faceți o singură notă de credit pe retragere. Nota creată din cerere cuprinde doar produsele. La retragerea din toată comanda, adăugați în ciornă și costul livrării standard plătit de client.</p>
+<p><strong>Atenție:</strong> nu faceți de mână altă notă de credit pentru aceleași produse. La retragerea din toată comanda, clientul primește înapoi și costul livrării standard:</p>
+<ul class="simple">
+<li><p>Dacă setarea <strong>Taxa de transport</strong> este <strong>Când s-a întors toată marfa facturată</strong>, Odoo adaugă transportul pe notă. Dacă clientul a ales o livrare mai scumpă decât cea standard, corectați suma în ciornă.</p></li>
+<li><p>Dacă setarea este <strong>Niciodată</strong>, adăugați în ciornă costul livrării standard.</p></li>
+</ul>
+<p><strong>Atenție:</strong> dacă setarea <strong>Înregistrează notele de credit ale retururilor</strong> este bifată, nota se poate înregistra automat, fără ciornă. Pentru retrageri, alegeți la <strong>Taxa de transport</strong> opțiunea <strong>Când s-a întors toată marfa facturată</strong>. Dacă transportul de pe nota înregistrată lipsește sau diferă de livrarea standard, anunțați contabilul înainte să returnați banii.</p>
 <p>Motivul rezervat retragerii nu apare în formularul din portal.</p>
 </section>
 <section id="deschideti-un-retur-dintr-un-tichet-de-asistenta">
