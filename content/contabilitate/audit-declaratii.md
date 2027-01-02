@@ -18,7 +18,9 @@ Numai prima secțiune compară sume între declarații. Nu verifică D390 și nu
 
 Dacă funcția din care se iau datele nu este instalată, secțiunea arată **Verificare indisponibilă (modul neinstalat).** Fără D300 sau fără jurnalele de TVA lipsește prima comparație, fără validatorul SAF-T lipsește a doua, iar fără deduplicarea e-Factura lipsește a treia.
 
-**Atenție:** secțiunea TVA poate arăta **Verificare indisponibilă** și atunci când D300 și jurnalele de TVA sunt instalate. Mesajul înseamnă că sumele **nu au fost comparate**, nu că ele coincid. Faceți comparația după pasul 5.
+:::{important}
+Secțiunea TVA poate arăta **Verificare indisponibilă** și atunci când D300 și jurnalele de TVA sunt instalate. Mesajul înseamnă că sumele **nu au fost comparate**, nu că ele coincid. Faceți comparația după pasul 5.
+:::
 
 ## Înainte de a începe
 
@@ -112,7 +114,9 @@ O diferență de cel mult 1 leu vine din rotunjire. Pentru una mai mare, căuta�
 
 PDF-ul arată starea din momentul tipăririi. Dacă prima secțiune rămâne **Verificare indisponibilă**, păstrați lângă el și comparația făcută la pasul 5.
 
-**Atenție:** un raport fără constatări nu înseamnă că declarația SAF-T va fi acceptată. Auditul rulează numai o parte dintre verificări. De exemplu, nu caută partenerii fără județ, produsele fără categorie și nota de închidere a TVA care lipsește. Rulați și **Contabilitate → Raportare → Validator SAF-T**, apoi validați fișierul după pașii din [Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md).
+:::{important}
+Un raport fără constatări nu înseamnă că declarația SAF-T va fi acceptată. Auditul rulează numai o parte dintre verificări. De exemplu, nu caută partenerii fără județ, produsele fără categorie și nota de închidere a TVA care lipsește. Rulați și **Contabilitate → Raportare → Validator SAF-T**, apoi validați fișierul după pașii din [Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md).
+:::
 
 ## Cazuri speciale
 

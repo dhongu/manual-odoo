@@ -9,10 +9,12 @@ Există două reguli diferite:
 - **Linie suplimentară:** un produs cere un al doilea produs (pașii 1-4);
 - **Paletizare:** o cantitate umple un palet (pașii 5-8).
 
-**Atenție:** Odoo ia taxa și contul de pe produsul adăugat. Stabiliți-le cu contabilul înainte de prima vânzare:
+:::{important}
+Odoo ia taxa și contul de pe produsul adăugat. Stabiliți-le cu contabilul înainte de prima vânzare:
 
 - Garanția SGR nu intră în sfera TVA. Puneți-o pe linie separată, fără TVA și în afara conturilor de venituri.
 - Paleții și ambalajele facturate au TVA. Cele date cu garanție bănească, fără facturare, au alt regim.
+:::
 
 ## Înainte de a începe
 
@@ -95,7 +97,9 @@ Pentru retur:
 
 Casa completează cantitatea liniei suplimentare, dar un retur neîncasat cu aceeași linie trebuie finalizat întâi.
 
-**Atenție:** returul nu se înregistrează pe casa de marcat fiscală. Întocmiți documentele de retur stabilite cu contabilul.
+:::{important}
+Returul nu se înregistrează pe casa de marcat fiscală. Întocmiți documentele de retur stabilite cu contabilul.
+:::
 
 ![Retur de pe un bon plătit: o sticlă de apă de returnat și o garanție completată automat](images/lin_06_casa_retur.png)
 
@@ -128,7 +132,9 @@ Produsele care folosesc același palet se adună. De exemplu, 60 și 60, la 100 
 
 Paleții se adaugă în formularul comenzii. La adăugarea din **Catalog**, linia de palet nu apare; modificați apoi o linie în formular și verificați paleții.
 
-**Atenție:** introduceți cantitatea în unitatea de măsură a produsului. Odoo nu convertește baxurile sau duzinele la calculul paleților.
+:::{important}
+Introduceți cantitatea în unitatea de măsură a produsului. Odoo nu convertește baxurile sau duzinele la calculul paleților.
+:::
 
 Odoo rescrie cantitatea de pe linia de palet la fiecare modificare a liniilor. Deci păstrați o singură linie pentru fiecare palet.
 

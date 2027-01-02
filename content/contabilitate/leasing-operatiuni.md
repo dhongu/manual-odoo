@@ -21,7 +21,9 @@ Factura trebuie să fie în moneda contractului. Odoo nu leagă o factură în l
 - Dacă societatea de leasing facturează în lei, stabiliți întâi cu contabilul cum introduceți contractul și factura.
 - La sfârșitul fiecărei luni, datoria în valută se reevaluează la cursul BNR din ultima zi bancară.
 
-**Atenție:** diferențele de curs merg pe 665 sau 765. La un contract în lei legat de cursul unei valute, ele merg pe 668 sau 768.
+:::{important}
+Diferențele de curs merg pe 665 sau 765. La un contract în lei legat de cursul unei valute, ele merg pe 668 sau 768.
+:::
 
 ## 3. Finalizați contractul la termen
 
@@ -46,7 +48,9 @@ Pașii se aplică dacă firma cumpără bunul. Dacă îl restituie, cereți cont
 
 ![Asistentul de închidere anticipată, cu factura și principalul rămas](images/lea_07_inchidere_anticipata.png)
 
-**Atenție:** ratele rămase se anulează. În exemplu, factura are principal 112.102,62 lei și TVA 23.541,55 lei. Odoo trece 81.760,63 lei de pe 167200 pe 167100. Contractul devine **Finalizat**, cu **Rest de plată** zero.
+:::{note}
+Ratele rămase se anulează. În exemplu, factura are principal 112.102,62 lei și TVA 23.541,55 lei. Odoo trece 81.760,63 lei de pe 167200 pe 167100. Contractul devine **Finalizat**, cu **Rest de plată** zero.
+:::
 
 Dacă anulați factura de închidere, contractul se redeschide.
 

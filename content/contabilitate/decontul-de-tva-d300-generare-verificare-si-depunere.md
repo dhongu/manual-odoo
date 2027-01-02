@@ -58,7 +58,9 @@ Comparați cu jurnalele de TVA. Dacă un rând diferă, verificați documentul �
 
 ![Cardurile declarațiilor lunii noiembrie 2026](images/d300_05_declaratii.png)
 
-**Atenție:** Odoo afișează termenul 25 decembrie. Pentru noiembrie respectați 21 decembrie.
+:::{important}
+Odoo afișează termenul 25 decembrie. Pentru noiembrie respectați 21 decembrie.
+:::
 
 ## 6. Parcurgeți verificările
 
@@ -72,7 +74,9 @@ Pentru cererea de rambursare, alegeți opțiunea înainte de generarea fișierul
 
 ## 7. Închideți TVA
 
-**Atenție:** **Validează** postează direct nota de închidere a TVA și blochează perioada pentru taxe. Apăsați numai după ce ați verificat rândurile.
+:::{warning}
+**Validează** postează direct nota de închidere a TVA și blochează perioada pentru taxe. Apăsați numai după ce ați verificat rândurile.
+:::
 
 - Apăsați **Validează**. Odoo afișează suma de plată ①.
 

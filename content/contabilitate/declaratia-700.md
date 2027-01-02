@@ -19,7 +19,9 @@ Formularul ANAF are mai multe secțiuni decât ecranul din Odoo. Verificați în
 | Înregistrarea în scopuri de TVA sau anularea ei, renunțarea la TVA la încasare | Pe formularul ANAF, secțiunea B |
 | Impozit pe profit sau pe veniturile microîntreprinderilor | Pe formularul ANAF, secțiunea C |
 
-**Atenție:** nu folosiți bifa **Schimbare perioadă fiscală TVA** pentru a trece de la TVA trimestrial la TVA lunar. În fișier, ea completează subsecțiunea B.III, adică opțiunea de a aplica TVA din țara clientului la vânzările la distanță și la serviciile electronice către persoane fizice din UE. Opțiunea se aplică cel puțin doi ani calendaristici. Vedeți [Regimul OSS](oss.md).
+:::{warning}
+Nu folosiți bifa **Schimbare perioadă fiscală TVA** pentru a trece de la TVA trimestrial la TVA lunar. În fișier, ea completează subsecțiunea B.III, adică opțiunea de a aplica TVA din țara clientului la vânzările la distanță și la serviciile electronice către persoane fizice din UE. Opțiunea se aplică cel puțin doi ani calendaristici. Vedeți [Regimul OSS](oss.md).
+:::
 
 ## Înainte de a începe
 
@@ -123,7 +125,9 @@ Validatorul verifică forma, nu intenția. De aceea citiți și formularul PDF p
 
 Avertismentul „Formularul urmeaza sa fie prelucrat la organul fiscal competent” este normal.
 
-**Atenție:** verificați și prima pagină a formularului. Adresa firmei apare la „Adresa reprezentanta”, iar întrebarea despre contabilitatea ținută pe bază de contract rămâne fără răspuns. Dacă aceste date nu corespund situației firmei, completați cererea pe formularul ANAF și folosiți declarația din Odoo ca model.
+:::{important}
+Verificați și prima pagină a formularului. Adresa firmei apare la „Adresa reprezentanta”, iar întrebarea despre contabilitatea ținută pe bază de contract rămâne fără răspuns. Dacă aceste date nu corespund situației firmei, completați cererea pe formularul ANAF și folosiți declarația din Odoo ca model.
+:::
 
 Semnarea, depunerea și recipisa sunt descrise în [Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md).
 

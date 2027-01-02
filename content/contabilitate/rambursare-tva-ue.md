@@ -32,7 +32,9 @@ Odoo adună facturile cu TVA străină, le grupează pe state și face câte un 
 
 ![Taxa TVA DE 19%, pe contul 461100, cu închiderea fiscală debifată](images/rue_01_taxa.png)
 
+:::{warning}
 **Nu săriți peste ultimul pas.** Cu bifa pusă, nota de închidere a TVA scoate TVA străină din 461 și micșorează cu ea TVA de plată în România. Debifați după ce ați ales contul, fiindcă Odoo pune din nou bifa la schimbarea lui.
+:::
 
 ## 2. Alegeți codul de cheltuială
 

@@ -34,7 +34,9 @@ Implicit, filtrul **Afișare** ascunde tichetele din etapele pliate, de exemplu 
 
 ![Bara de etape și butoanele de mesaj și notă](images/opt_03_etapa_mesaj.png)
 
-**Atenție:** unele etape trimit un e-mail automat la mutare.
+:::{note}
+Unele etape trimit un e-mail automat la mutare.
+:::
 
 ## 4. Planificați o intervenție
 
@@ -47,7 +49,9 @@ Implicit, filtrul **Afișare** ascunde tichetele din etapele pliate, de exemplu 
 - La **Dată**, stabiliți intervalul.
 - Apăsați **Salvează**.
 
-**Atenție:** **Publică** anunță tehnicianul despre intervenție. Folosiți-l când programarea este sigură.
+:::{important}
+**Publică** anunță tehnicianul despre intervenție. Folosiți-l când programarea este sigură.
+:::
 
 ![Fereastra Adaugă schimb pentru intervenție](images/opt_05_schimb.png)
 

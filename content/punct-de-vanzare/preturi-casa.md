@@ -20,7 +20,9 @@ La casă, prețul vine de pe fișa produsului, dintr-o listă de prețuri sau di
 
 Când **Control preț** este activ, butonul **Preț** apare blocat pentru casieri. Dacă bifați și **Inclusiv managerii**, nici responsabilii nu mai pot schimba prețul.
 
-**Atenție:** Odoo nu limitează procentul reducerii de linie. Dacă aveți o limită, comunicați-o casierilor și verificați zilnic reducerile. Angajații cu rolul **Restricționat** nu pot da reduceri.
+:::{warning}
+Odoo nu limitează procentul reducerii de linie. Dacă aveți o limită, comunicați-o casierilor și verificați zilnic reducerile. Angajații cu rolul **Restricționat** nu pot da reduceri.
+:::
 
 ## 2. Creați o listă de prețuri
 
@@ -47,7 +49,9 @@ O promoție se aplică singură atunci când comanda îndeplinește condiția, d
 
 Completați perioada la **Date de disponibilitate**, ca promoția să se oprească singură. Cardurile cadou se creează din **Punct de vânzare → Produse → Carduri cadou și portofel electronic**.
 
-**Atenție:** dacă vindeți ambalaje SGR, nu folosiți reduceri la toate produsele sau la toată comanda. Alegeți categorii fără articolul SGR, deoarece garanția nu se reduce.
+:::{important}
+Dacă vindeți ambalaje SGR, nu folosiți reduceri la toate produsele sau la toată comanda. Alegeți categorii fără articolul SGR, deoarece garanția nu se reduce.
+:::
 
 ## 4. Schimbați lista de prețuri pe o comandă
 

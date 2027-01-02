@@ -86,8 +86,8 @@ msgstr "![A new reconciliation for November 2026, with the file uploaded](images
 msgid "Reconciliere nouă pentru noiembrie 2026, cu fișierul încărcat"
 msgstr "A new reconciliation for November 2026, with the file uploaded"
 
-msgid "**Atenție:** Odoo nu compară perioada și codul fiscal din fișier cu cele de pe ecran. Verificați că fișierul este al firmei dumneavoastră și al lunii alese, altfel toate rândurile vor arăta diferențe."
-msgstr "**Warning:** Odoo does not compare the period and the tax identification number in the file with those on the screen. Check that the file belongs to your company and to the chosen month, otherwise all lines will show differences."
+msgid "Odoo nu compară perioada și codul fiscal din fișier cu cele de pe ecran. Verificați că fișierul este al firmei dumneavoastră și al lunii alese, altfel toate rândurile vor arăta diferențe."
+msgstr "Odoo does not compare the period and the tax identification number in the file with those on the screen. Check that the file belongs to your company and to the chosen month, otherwise all lines will show differences."
 
 msgid "3. Comparați cu D300"
 msgstr "3\\. Compare with D300"
@@ -110,8 +110,8 @@ msgstr "The comparison line by line: seven critical errors, the first at row 24"
 msgid "Coloanele **Bază ANAF** și **TVA ANAF** vin din fișier. **Bază internă** și **TVA internă** vin din D300 calculat de Odoo pentru aceeași perioadă. Diferența este suma ANAF minus suma din Odoo: o valoare pozitivă înseamnă că ANAF are mai mult decât aveți în contabilitate."
 msgstr "The **ANAF Base** and **ANAF VAT** columns come from the file. **Internal Base** and **Internal VAT** come from the D300 calculated by Odoo for the same period. The difference is the ANAF amount minus the Odoo amount: a positive value means that ANAF has more than you have in accounting."
 
-msgid "**Atenție:** comparați denumirea rândului, nu numai numărul. Formularul precompletat are altă numerotare decât D300 de la rd. 26: totalul TVA deductibile este la rd. 31, nu la rd. 30, iar regularizările la rd. 34, nu la rd. 33. Odoo afișează numerele și denumirile din D300. Verificați că suma din **TVA ANAF** este cea de pe rândul cu aceeași denumire din decontul primit. Dacă nu este, nu folosiți comparația pentru acel rând și semnalați situația consultantului Odoo."
-msgstr "**Warning:** compare the name of the line, not only the number. The pre-filled form has a different numbering from D300 starting with row 26: the total deductible VAT is at row 31, not at row 30, and the adjustments are at row 34, not at row 33. Odoo displays the numbers and names from D300. Check that the amount in **ANAF VAT** is the one on the line with the same name in the received return. If it is not, do not use the comparison for that line and report the situation to your Odoo consultant."
+msgid "Comparați denumirea rândului, nu numai numărul. Formularul precompletat are altă numerotare decât D300 de la rd. 26: totalul TVA deductibile este la rd. 31, nu la rd. 30, iar regularizările la rd. 34, nu la rd. 33. Odoo afișează numerele și denumirile din D300. Verificați că suma din **TVA ANAF** este cea de pe rândul cu aceeași denumire din decontul primit. Dacă nu este, nu folosiți comparația pentru acel rând și semnalați situația consultantului Odoo."
+msgstr "Compare the name of the line, not only the number. The pre-filled form has a different numbering from D300 starting with row 26: the total deductible VAT is at row 31, not at row 30, and the adjustments are at row 34, not at row 33. Odoo displays the numbers and names from D300. Check that the amount in **ANAF VAT** is the one on the line with the same name in the received return. If it is not, do not use the comparison for that line and report the situation to your Odoo consultant."
 
 msgid "Derulați tabelul spre dreapta pentru diferența de bază ①, diferența de TVA ② și **Severitate** ③."
 msgstr "Scroll the table to the right to see the base difference ①, the VAT difference ② and **Severity** ③."
@@ -272,8 +272,8 @@ msgstr "The November reconciliation, with the remaining critical errors and the 
 msgid "Raportul tipărit cuprinde rândurile și severitatea lor, dar nu și observațiile. Păstrați explicațiile și separat, lângă PDF."
 msgstr "The printed report includes the lines and their severity, but not the notes. Keep the explanations separately too, next to the PDF."
 
-msgid "**Atenție:** cât timp există erori critice, lăsați reconcilierea în starea **Reconciliat**. Butonul **Marchează justificat** cere o justificare pe fiecare rând critic, iar coloana **Justificare diferență** nu se poate completa din acest ecran. Nu măriți pragurile doar pentru ca erorile să dispară."
-msgstr "**Warning:** as long as there are critical errors, leave the reconciliation in the **Reconciled** state. The **Mark as Justified** button requires a justification on each critical line, and the **Difference Justification** column cannot be filled in from this screen. Do not raise the thresholds only to make the errors disappear."
+msgid "Cât timp există erori critice, lăsați reconcilierea în starea **Reconciliat**. Butonul **Marchează justificat** cere o justificare pe fiecare rând critic, iar coloana **Justificare diferență** nu se poate completa din acest ecran. Nu măriți pragurile doar pentru ca erorile să dispară."
+msgstr "As long as there are critical errors, leave the reconciliation in the **Reconciled** state. The **Mark as Justified** button requires a justification on each critical line, and the **Difference Justification** column cannot be filled in from this screen. Do not raise the thresholds only to make the errors disappear."
 
 msgid "Dacă reconcilierea are numai avertismente, apăsați **Marchează justificat**, apoi **Închide**. Starea devine **Închis**."
 msgstr "If the reconciliation has only warnings, click **Mark as Justified**, then **Close**. The state becomes **Closed**."

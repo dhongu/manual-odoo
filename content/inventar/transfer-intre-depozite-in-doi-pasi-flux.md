@@ -24,7 +24,9 @@ Apoi apăsați **Confirmă**.
 
 ![Fereastra de reaprovizionare cu depozitul, traseul, cantitatea și Confirmă](images/tdp_07_fereastra_reaprovizionare.png)
 
-**Atenție:** când schimbați depozitul, **Cantitate** revine la 1. **Traseul preferat** nu se schimbă singur, deci un traseu greșit trimite marfa în alt depozit.
+:::{warning}
+Când schimbați depozitul, **Cantitate** revine la 1. **Traseul preferat** nu se schimbă singur, deci un traseu greșit trimite marfa în alt depozit.
+:::
 
 Titlul ferestrei apare în engleză. Odoo afișează numărul recepției create și creează și transferul de ieșire.
 
@@ -53,7 +55,9 @@ Până la validarea ieșirii, recepția stă în starea **În așteptarea altei 
 
 ![Recepția în așteptarea ieșirii, cu cantitatea 0](images/tdp_10_receptie_asteptare.png)
 
-**Atenție:** Odoo nu blochează o recepție cu cantitatea completată manual. Validați recepția numai după ieșirea din depozitul central.
+:::{important}
+Odoo nu blochează o recepție cu cantitatea completată manual. Validați recepția numai după ieșirea din depozitul central.
+:::
 
 - După ieșire, recepția trece în **Pregătit**, cu cantitatea completată.
 - La sosirea mărfii, verificați produsele și apăsați **Validează**.
@@ -104,7 +108,9 @@ Pe transferul de ieșire în starea **Pregătit**:
 
 Recepția copiază cantitățile din momentul creării. Modificările făcute apoi pe ieșire nu trec pe recepție.
 
-**Atenție:** nu folosiți butonul pe tranzitul rutei de aprovizionare. Odoo creează acolo și recepția standard, deci apar două recepții pentru aceeași marfă.
+:::{important}
+Nu folosiți butonul pe tranzitul rutei de aprovizionare. Odoo creează acolo și recepția standard, deci apar două recepții pentru aceeași marfă.
+:::
 
 Cu opțiunea **Transfer secundar automat** pe tipul de ieșire, recepția apare la validare. Completați atunci **Contact** cu adresa depozitului destinatar.
 

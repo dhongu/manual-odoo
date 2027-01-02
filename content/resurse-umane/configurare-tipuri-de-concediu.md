@@ -67,7 +67,9 @@ La **Aprobare**, în secțiunea **Cereri Concediu**, selectați cine aprobă cer
 | **Se solicită document justificativ** | Angajatul vede că are de atașat un document. |
 | **Permite valori negative** | Soldul poate coborî sub zero, până la limita pe care o completați. |
 
-**Atenție:** pentru concediul de odihnă, lăsați **Zile lucrătoare** și nu bifați **Ignoră sărbătorile legale**.
+:::{important}
+Pentru concediul de odihnă, lăsați **Zile lucrătoare** și nu bifați **Ignoră sărbătorile legale**.
+:::
 
 Opțiunea **Permite valori negative** apare doar dacă tipul necesită alocare.
 

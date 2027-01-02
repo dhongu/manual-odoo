@@ -87,9 +87,13 @@ Vânzările fără factură ajung în contabilitate printr-o notă comună. În 
 
 În modul **Zilnic**, nota se face la ora aleasă chiar dacă nimeni nu a închis casa. Ea nu înlocuiește închiderea, deoarece numerarul din sertar se numără tot de către casier.
 
-**Atenție:** nota primește data zilei în care se face, nu data vânzărilor. Ce vindeți după ora aleasă intră în nota următoare, deci la sfârșitul lunii vânzările pot ajunge în luna greșită. Verificați ora și după trecerea la ora de vară sau de iarnă.
+:::{warning}
+Nota primește data zilei în care se face, nu data vânzărilor. Ce vindeți după ora aleasă intră în nota următoare, deci la sfârșitul lunii vânzările pot ajunge în luna greșită. Verificați ora și după trecerea la ora de vară sau de iarnă.
+:::
 
-**Atenție:** dacă o comandă are o eroare de fiscalizare nerezolvată, nota zilnică nu se face, iar Odoo nu vă anunță. Cereți contabilului să verifice nota în fiecare dimineață.
+:::{warning}
+Dacă o comandă are o eroare de fiscalizare nerezolvată, nota zilnică nu se face, iar Odoo nu vă anunță. Cereți contabilului să verifice nota în fiecare dimineață.
+:::
 
 - În secțiunea **Inventar**, verificați tipul operațiunii de stoc, deoarece el stabilește din ce depozit iese marfa vândută.
 
@@ -104,7 +108,9 @@ Odoo poate tipări un rezumat al comenzii, separat de bonul fiscal. Aspectul lui
 
 ![Secțiunea Bancnote și Bonuri cu antetul, tipărirea automată și bonul cadou](images/cfg_05_bonuri.png)
 
-**Atenție:** acest document nu este bon fiscal și nu îl înlocuiește. Bonul fiscal îl tipărește casa de marcat (vedeți [Bon fiscal din punctul de vânzare: configurare](bon-pos-configurare.md)).
+:::{warning}
+Acest document nu este bon fiscal și nu îl înlocuiește. Bonul fiscal îl tipărește casa de marcat (vedeți [Bon fiscal din punctul de vânzare: configurare](bon-pos-configurare.md)).
+:::
 
 ## 8. Faceți o vânzare de probă
 

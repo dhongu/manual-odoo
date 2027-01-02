@@ -47,7 +47,9 @@ Returul trece în starea **Efectuat**. Odoo scade marfa din stoc și din coloana
 
 De regulă, marfa primită pe aviz iese la prețul recepției. În unele cazuri, Odoo folosește costul curent: la cost standard, la evaluare pe lot sau dacă marfa recepției a fost deja consumată.
 
-**Atenție:** la recepția fără notă pe **408**, returul nu generează notă contabilă. Până la nota de credit, contul de stoc include și marfa returnată. Dacă nota nu sosește până la sfârșitul lunii, anunțați contabilul.
+:::{important}
+La recepția fără notă pe **408**, returul nu generează notă contabilă. Până la nota de credit, contul de stoc include și marfa returnată. Dacă nota nu sosește până la sfârșitul lunii, anunțați contabilul.
+:::
 
 ![Returul validat, cu butonul Schimb](images/ac002_04_retur_validat.png)
 

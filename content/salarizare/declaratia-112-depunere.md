@@ -13,7 +13,9 @@ După validare, generați fișierul, depuneți declarația la ANAF și pregăti�
 - Verificați **Nume fișier XML**.
 - Apăsați **Descarcă XML**.
 
-**Atenție:** după **Descarcă XML**, declarația nu se mai poate modifica. Dacă depuneți PDF-ul, apăsați **Descarcă XML** numai după ce ANAF a acceptat declarația.
+:::{warning}
+După **Descarcă XML**, declarația nu se mai poate modifica. Dacă depuneți PDF-ul, apăsați **Descarcă XML** numai după ce ANAF a acceptat declarația.
+:::
 
 Pentru formularul PDF al ANAF, apăsați **Descarcă PDF (Soft A)**. Butonul apare pentru declarațiile din 2026 și din anii următori.
 

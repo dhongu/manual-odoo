@@ -48,7 +48,9 @@ Implicit, raportul filtrează după **Dată sfârșit** din anul curent.
 
 Indicatorii care conțin „estimat” arată costul estimat, pentru comparație cu cel real.
 
-**Atenție:** nu adunați costurile pe unitate ale unor produse diferite. În grafic, folosiți **Cost total**.
+:::{warning}
+Nu adunați costurile pe unitate ale unor produse diferite. În grafic, folosiți **Cost total**.
+:::
 
 ## 4. Analizați comenzile de lucru
 

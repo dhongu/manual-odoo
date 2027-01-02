@@ -22,7 +22,9 @@ Ambele declarații se depun până în ultima zi a lunii februarie a anului urm�
 - Aveți CNP-ul sau NIF-ul fiecărui rezident și codul fiscal străin al fiecărui nerezident.
 - Pentru fiecare beneficiar, știți suma la care s-a aplicat cota de impozit.
 
-**Atenție:** la plata dividendelor înregistrată prin ecranul de dividende, Odoo trece impozitul într-o singură sumă, fără partener. Aceste sume nu se importă, deci adăugați beneficiarii manual, după pasul 2.
+:::{important}
+La plata dividendelor înregistrată prin ecranul de dividende, Odoo trece impozitul într-o singură sumă, fără partener. Aceste sume nu se importă, deci adăugați beneficiarii manual, după pasul 2.
+:::
 
 ## 1. Creați declarația 205 și importați beneficiarii
 

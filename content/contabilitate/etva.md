@@ -36,7 +36,9 @@ O diferență devine eroare critică numai dacă depășește **ambele** praguri
 
 ![Reconciliere nouă pentru noiembrie 2026, cu fișierul încărcat](images/etv_02_import.png)
 
-**Atenție:** Odoo nu compară perioada și codul fiscal din fișier cu cele de pe ecran. Verificați că fișierul este al firmei dumneavoastră și al lunii alese, altfel toate rândurile vor arăta diferențe.
+:::{important}
+Odoo nu compară perioada și codul fiscal din fișier cu cele de pe ecran. Verificați că fișierul este al firmei dumneavoastră și al lunii alese, altfel toate rândurile vor arăta diferențe.
+:::
 
 ## 3. Comparați cu D300
 
@@ -48,7 +50,9 @@ O diferență devine eroare critică numai dacă depășește **ambele** praguri
 
 Coloanele **Bază ANAF** și **TVA ANAF** vin din fișier. **Bază internă** și **TVA internă** vin din D300 calculat de Odoo pentru aceeași perioadă. Diferența este suma ANAF minus suma din Odoo: o valoare pozitivă înseamnă că ANAF are mai mult decât aveți în contabilitate.
 
-**Atenție:** comparați denumirea rândului, nu numai numărul. Formularul precompletat are altă numerotare decât D300 de la rd. 26: totalul TVA deductibile este la rd. 31, nu la rd. 30, iar regularizările la rd. 34, nu la rd. 33. Odoo afișează numerele și denumirile din D300. Verificați că suma din **TVA ANAF** este cea de pe rândul cu aceeași denumire din decontul primit. Dacă nu este, nu folosiți comparația pentru acel rând și semnalați situația consultantului Odoo.
+:::{important}
+Comparați denumirea rândului, nu numai numărul. Formularul precompletat are altă numerotare decât D300 de la rd. 26: totalul TVA deductibile este la rd. 31, nu la rd. 30, iar regularizările la rd. 34, nu la rd. 33. Odoo afișează numerele și denumirile din D300. Verificați că suma din **TVA ANAF** este cea de pe rândul cu aceeași denumire din decontul primit. Dacă nu este, nu folosiți comparația pentru acel rând și semnalați situația consultantului Odoo.
+:::
 
 Derulați tabelul spre dreapta pentru diferența de bază ①, diferența de TVA ② și **Severitate** ③.
 
@@ -107,7 +111,9 @@ Diferența din noiembrie rămâne, fiindcă decontul acelei luni nu s-a schimbat
 
 Raportul tipărit cuprinde rândurile și severitatea lor, dar nu și observațiile. Păstrați explicațiile și separat, lângă PDF.
 
-**Atenție:** cât timp există erori critice, lăsați reconcilierea în starea **Reconciliat**. Butonul **Marchează justificat** cere o justificare pe fiecare rând critic, iar coloana **Justificare diferență** nu se poate completa din acest ecran. Nu măriți pragurile doar pentru ca erorile să dispară.
+:::{important}
+Cât timp există erori critice, lăsați reconcilierea în starea **Reconciliat**. Butonul **Marchează justificat** cere o justificare pe fiecare rând critic, iar coloana **Justificare diferență** nu se poate completa din acest ecran. Nu măriți pragurile doar pentru ca erorile să dispară.
+:::
 
 Dacă reconcilierea are numai avertismente, apăsați **Marchează justificat**, apoi **Închide**. Starea devine **Închis**.
 

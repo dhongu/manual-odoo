@@ -38,7 +38,9 @@ Aveți două variante:
 
 Bifa este vizibilă doar pentru aprobatori. La salvare, Odoo reține valoarea comenzii ca sumă aprobată.
 
-**Atenție:** dacă bifați în timpul creării, înainte de prima salvare, Odoo nu reține o sumă. Aprobarea acoperă atunci orice valoare.
+:::{important}
+Dacă bifați în timpul creării, înainte de prima salvare, Odoo nu reține o sumă. Aprobarea acoperă atunci orice valoare.
+:::
 
 La fel se întâmplă la comenzile noi pe care aprobatorul le importă cu bifa pusă. La duplicare, Odoo nu copiază bifa.
 

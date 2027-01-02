@@ -38,7 +38,9 @@ Odoo numără lunile încheiate dinaintea datei emiterii. La șomaj și la creș
 
 Fila **Text** se completează singură din fișa angajatului.
 
-**Atenție:** dacă schimbați un câmp din formular, Odoo rescrie textul și pierdeți modificările voastre. Completați întâi câmpurile și editați textul la sfârșit.
+:::{warning}
+Dacă schimbați un câmp din formular, Odoo rescrie textul și pierdeți modificările voastre. Completați întâi câmpurile și editați textul la sfârșit.
+:::
 
 ## Verificați datele
 
@@ -47,7 +49,9 @@ Fila **Text** se completează singură din fișa angajatului.
 
 ![Fila Date a adeverinței de venit, cu tabelul și butonul Emite încadrate](images/adv_date.png)
 
-**Atenție:** tabelul unei ciorne nu se actualizează când validați un fluturaș. Schimbați **Luni** sau **Data emiterii**, apoi reveniți la valoarea dorită.
+:::{important}
+Tabelul unei ciorne nu se actualizează când validați un fluturaș. Schimbați **Luni** sau **Data emiterii**, apoi reveniți la valoarea dorită.
+:::
 
 La adeverința de venit, venitul net este brutul minus CAS, CASS și impozit. Tichetele de masă, popririle și indemnizațiile medicale au coloane separate, când există.
 
@@ -69,11 +73,15 @@ Pentru o corectură:
 - Apăsați **Anulează** pe adeverința greșită.
 - Apăsați **Nou** și creați altă adeverință.
 
-**Atenție:** nu refolosiți adeverința anulată prin **Setează ca ciornă**. Ea păstrează textul și tabelul vechi, iar formularele oficiale păstrează și numărul vechi.
+:::{important}
+Nu refolosiți adeverința anulată prin **Setează ca ciornă**. Ea păstrează textul și tabelul vechi, iar formularele oficiale păstrează și numărul vechi.
+:::
 
 ## Baza pentru concediul medical
 
-**Atenție:** aceasta nu este adeverința cerută de medic. Medicul cere modelul din Anexa nr. 7 la Normele OUG 158/2005. Odoo nu îl generează prin acest tip.
+:::{important}
+Aceasta nu este adeverința cerută de medic. Medicul cere modelul din Anexa nr. 7 la Normele OUG 158/2005. Odoo nu îl generează prin acest tip.
+:::
 
 Adeverința cuprinde cele 12 luni dinaintea lunii emiterii. Venitul realizat este baza contribuției asiguratorii pentru muncă, fără suma neimpozabilă. La ea se adaugă indemnizațiile de concediu medical plătite din FNUASS.
 

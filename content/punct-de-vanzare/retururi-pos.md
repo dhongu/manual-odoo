@@ -11,7 +11,9 @@ Când clientul aduce marfa înapoi, casierul face returul pornind de la comanda 
 
 ![Setările Facturarea retururilor cu factura automată și clientul obligatoriu](images/ret_00_setari_retur.png)
 
-**Atenție:** porniți ambele opțiuni. Fără factura automată, returul se înregistrează, dar rămâne fără factură.
+:::{important}
+Porniți ambele opțiuni. Fără factura automată, returul se înregistrează, dar rămâne fără factură.
+:::
 
 ## 1. Alegeți comanda și cantitatea
 
@@ -32,7 +34,9 @@ Când clientul aduce marfa înapoi, casierul face returul pornind de la comanda 
 
 Odoo afișează suma restituită, cu semnul minus, iar **Continuați** vă duce la comanda următoare. Contactul folosit pentru vânzări anonime nu poate primi o factură de retur, deci alegeți sau creați persoana reală.
 
-**Atenție:** verificați contactul înainte de validare, deoarece după retur clientul comenzii nu se mai poate schimba de la casă.
+:::{important}
+Verificați contactul înainte de validare, deoarece după retur clientul comenzii nu se mai poate schimba de la casă.
+:::
 
 ## 3. Completați contactul, dacă lipsesc date
 
@@ -44,7 +48,9 @@ Când adresa clientului este incompletă, Odoo refuză returul și arată ce lip
 - La casă, apăsați **Comenzi** și alegeți filtrul **Activ**, unde returul a rămas neterminat.
 - Selectați returul, apăsați **Încarcă comanda**, apoi apăsați din nou **Validează**.
 
-**Atenție:** nu faceți un retur nou pentru aceeași marfă. Până la validarea celui vechi, factura de retur nu este emisă, chiar dacă ați dat deja banii clientului.
+:::{important}
+Nu faceți un retur nou pentru aceeași marfă. Până la validarea celui vechi, factura de retur nu este emisă, chiar dacă ați dat deja banii clientului.
+:::
 
 ## 4. Întocmiți documentele returului
 
@@ -56,7 +62,9 @@ Pe lângă factura de retur, dosarul cuprinde documentele care arată că marfa 
 
 Dacă opțiunea este pornită în setări, Odoo trimite casei de marcat suma scoasă în numerar. La returul cu cardul nu se trimite nimic. Documentul scos de aparat nu înlocuiește dispoziția de plată.
 
-**Atenție:** restituiți în numerar cel mult 5.000 lei unei firme și 10.000 lei unei persoane fizice. Ce depășește aceste sume se restituie prin bancă.
+:::{warning}
+Restituiți în numerar cel mult 5.000 lei unei firme și 10.000 lei unei persoane fizice. Ce depășește aceste sume se restituie prin bancă.
+:::
 
 ## 5. Verificați factura și stocul
 
@@ -87,7 +95,9 @@ Acest pas este pentru contabil și privește retururile făcute fără factură.
 
 - Reîncărcați lista și verificați că fiecare comandă are acum factură.
 
-**Atenție:** factura emisă ulterior primește data de azi, nu data returului. Nu schimbați data facturii, ci scrieți data returului ca mențiune. Dacă returul este din altă lună, anunțați contabilul.
+:::{important}
+Factura emisă ulterior primește data de azi, nu data returului. Nu schimbați data facturii, ci scrieți data returului ca mențiune. Dacă returul este din altă lună, anunțați contabilul.
+:::
 
 ## Cazuri speciale
 

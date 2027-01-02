@@ -16,7 +16,9 @@ Fiecare rând din declarație are un cod, numit creanță. Odoo completează aut
 | 150 | Impozit pe dividende distribuite persoanelor juridice | După configurarea făcută de consultant. |
 | 604 | Impozit pe dividende ale persoanelor fizice | După configurarea făcută de consultant. |
 
-**Atenție:** în sistemul trimestrial, impozitul pe profit pentru trimestrul IV se declară prin D101, nu prin D100. Dacă nota lui este postată în decembrie, suma apare totuși pe rândul 103 și ajunge în fișier. Nu depuneți fișierul în această formă.
+:::{warning}
+În sistemul trimestrial, impozitul pe profit pentru trimestrul IV se declară prin D101, nu prin D100. Dacă nota lui este postată în decembrie, suma apare totuși pe rândul 103 și ajunge în fișier. Nu depuneți fișierul în această formă.
+:::
 
 La dividende, același cont de impozite poate conține și alte obligații. Din acest motiv, consultantul stabilește împreună cu contabilul ce analitice intră pe fiecare rând.
 
@@ -48,7 +50,9 @@ Raportul arată ce s-a înregistrat în conturi în luna aleasă, deci o notă p
 
 Dacă suma lipsește, verificați dacă nota este postată, dacă are data în luna selectată și dacă folosește contul din planul de conturi standard.
 
-**Atenție:** dacă firma trebuie să declare o creanță și în lunile sau trimestrele cu suma zero, Odoo nu o include în fișier. Completați acea declarație în programul ANAF.
+:::{important}
+Dacă firma trebuie să declare o creanță și în lunile sau trimestrele cu suma zero, Odoo nu o include în fișier. Completați acea declarație în programul ANAF.
+:::
 
 ## 3. Exportați și depuneți
 
@@ -69,7 +73,9 @@ Dacă suma lipsește, verificați dacă nota este postată, dacă are data în l
 
 Dacă termenul cade într-o zi nelucrătoare, trece pe prima zi lucrătoare. Pentru obligațiile cu termen de 25 decembrie, respectați data de 21 decembrie. De exemplu, aceasta este situația dividendelor plătite în noiembrie. Dacă 21 decembrie este nelucrătoare, termenul este ultima zi lucrătoare dinainte.
 
-**Atenție:** la 1 ianuarie 2027, validatorul ANAF cerea pentru trimestrul IV 2026 al microîntreprinderilor scadența 25 iunie 2027, deși legea prevede 25 ianuarie 2027. Plătiți impozitul la termenul legal. Înainte de depunere, actualizați validatorul, iar dacă eroarea persistă, întrebați contabilul cum depuneți declarația.
+:::{warning}
+La 1 ianuarie 2027, validatorul ANAF cerea pentru trimestrul IV 2026 al microîntreprinderilor scadența 25 iunie 2027, deși legea prevede 25 ianuarie 2027. Plătiți impozitul la termenul legal. Înainte de depunere, actualizați validatorul, iar dacă eroarea persistă, întrebați contabilul cum depuneți declarația.
+:::
 
 Dividendele distribuite începând cu 1 ianuarie 2026 se impozitează cu 16%. Pentru cele distribuite în 2025 rămâne cota de 10%, chiar dacă le plătiți mai târziu. Între firme românești nu se datorează impozit dacă beneficiarul deține cel puțin 10% de minimum un an și sunt îndeplinite celelalte condiții din Codul fiscal.
 
@@ -100,7 +106,9 @@ Suma corectată este suma totală corectă, nu diferența. În exemplu, s-au dec
 
 Lăsați necompletate **Anulează declarația** și **Temei legal**. Ele se folosesc numai la corecțiile depuse după anularea rezervei verificării ulterioare, pe care le stabiliți cu contabilul.
 
-**Atenție:** pentru creanța 121, fișierul din Odoo nu conține cota de impozit, iar validatorul ANAF îl respinge. Completați rectificarea impozitului pe veniturile microîntreprinderilor în programul ANAF.
+:::{warning}
+Pentru creanța 121, fișierul din Odoo nu conține cota de impozit, iar validatorul ANAF îl respinge. Completați rectificarea impozitului pe veniturile microîntreprinderilor în programul ANAF.
+:::
 
 ## 6. Exportați rectificarea
 

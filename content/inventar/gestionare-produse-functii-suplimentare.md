@@ -59,7 +59,9 @@ Dacă aveți mai multe firme în aceeași bază, categoriile sunt comune în mod
 - Debifați **Trimite categoria de produse tuturor companiilor** și apăsați **Salvează**.
 - Pe fiecare categorie, completați **Companie**. Lăsați câmpul gol pentru o categorie comună.
 
-**Atenție:** la instalarea funcției, categoriile existente primesc compania utilizatorului care o instalează. Verificați-le înainte de a debifa opțiunea.
+:::{important}
+La instalarea funcției, categoriile existente primesc compania utilizatorului care o instalează. Verificați-le înainte de a debifa opțiunea.
+:::
 
 Un produs nou primește compania curentă. Pentru un produs comun, goliți câmpul **Companie**.
 
@@ -70,6 +72,8 @@ Cu această funcție, mesajele și notele de pe produs nu pot fi editate sau șt
 - Deschideți fișa utilizatorului, pagina **Drepturi de acces**.
 - La **Produse**, în categoria **Date de bază**, selectați **Sterge mesaje Chatter produs**.
 
-**Atenție:** rubrica **Produse** acceptă o singură opțiune. Dacă utilizatorul avea **Creează**, adăugați-l în grup din **Setări → Utilizatori & Companii → Grupuri** (modul dezvoltator).
+:::{important}
+Rubrica **Produse** acceptă o singură opțiune. Dacă utilizatorul avea **Creează**, adăugați-l în grup din **Setări → Utilizatori & Companii → Grupuri** (modul dezvoltator).
+:::
 
 Fără acest drept, Odoo refuză ștergerea cu un mesaj despre permisiune. Ștergerea unui atașament direct din conversație nu este protejată.

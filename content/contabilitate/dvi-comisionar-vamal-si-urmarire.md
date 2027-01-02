@@ -32,7 +32,9 @@ Nota este 371 = 473. În exemplu, 350 lei închid contul 473, iar costul unitar 
 
 Pe factura comisionarului apare și butonul **DVI**. Nu îl folosiți aici.
 
-**Atenție:** dacă comisionarul a plătit taxa vamală și TVA în numele firmei, suma stinge 446200. Nu o înregistrați încă o dată la cost sau la TVA.
+:::{important}
+Dacă comisionarul a plătit taxa vamală și TVA în numele firmei, suma stinge 446200. Nu o înregistrați încă o dată la cost sau la TVA.
+:::
 
 ## 8. Urmăriți declarațiile
 

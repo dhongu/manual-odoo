@@ -36,7 +36,9 @@ Dacă diferența este deja în contabilitate, cele două valori coincid și nu o
 
 În exemplu, activele însumează 268.500 lei (imobilizări 50.000, stocuri 29.000, creanțe 33.600, bani 155.900). Capitalurile de 222.113 lei și datoriile de 46.387 lei dau tot 268.500 lei. Rândul de total din Odoo (537.000 lei) adună activele cu pasivele, deci nu îl folosiți ca total al bilanțului.
 
-**Atenție:** dacă aveți pierdere, profit repartizat (129), împrumuturi (16x) sau ajustări pentru creanțe (49x), comparați liniile cu balanța și corectați-le manual. Odoo nu tratează corect aceste conturi în registru.
+:::{warning}
+Dacă aveți pierdere, profit repartizat (129), împrumuturi (16x) sau ajustări pentru creanțe (49x), comparați liniile cu balanța și corectați-le manual. Odoo nu tratează corect aceste conturi în registru.
+:::
 
 Valorile din coloana **Recapitulație** apar în limba engleză, pe ecran, în PDF și în fișierul Excel. În pagina **Linii registru**, coloana **Categorie** are denumirile în română. În paginile de detaliere, și categoriile sunt în engleză.
 
@@ -55,7 +57,9 @@ Lista vine din [mijloacele fixe](mijloace-fixe.md). O diferență față de sold
 
 ![Anexele analitice, pe cont și pe partener](images/rin_4.png)
 
-**Atenție:** anexele arată soldurile brute. Conturile de amortizare și de ajustări (de exemplu 2813 și 397) nu apar, deci autoutilitara figurează cu 60.000 lei, iar marfa cu 30.000 lei. Totalul anexelor nu coincide cu registrul.
+:::{important}
+Anexele arată soldurile brute. Conturile de amortizare și de ajustări (de exemplu 2813 și 397) nu apar, deci autoutilitara figurează cu 60.000 lei, iar marfa cu 30.000 lei. Totalul anexelor nu coincide cu registrul.
+:::
 
 ## 5. Confirmați și tipăriți
 

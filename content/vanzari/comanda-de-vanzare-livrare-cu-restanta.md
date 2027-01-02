@@ -95,7 +95,9 @@ Câmpul **Restanță la** arată prima livrare, iar câmpul **Produs disponibil*
 
 Livrarea trece în starea **Efectuat**.
 
-**Sfat:** restanțele tuturor clienților se văd în aplicația **Inventar**. Pe cardul **Comenzi de livrare**, apăsați **Restanță**.
+:::{tip}
+Restanțele tuturor clienților se văd în aplicația **Inventar**. Pe cardul **Comenzi de livrare**, apăsați **Restanță**.
+:::
 
 ## 7. Facturați restanța
 

@@ -29,7 +29,9 @@ Numele tipului de operație poate fi diferit în baza dumneavoastră, de exemplu
 
 ![Pagina Informații suplimentare, cu proiectul selectat](images/cpr_02_proiect.png)
 
-**Atenție:** selectați proiectul înainte de validare, deoarece Odoo înregistrează costul proiectului în momentul validării.
+:::{important}
+Selectați proiectul înainte de validare, deoarece Odoo înregistrează costul proiectului în momentul validării.
+:::
 
 ## 3. Validați consumul
 

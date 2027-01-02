@@ -36,7 +36,9 @@ Sus, Odoo afișează totalurile **De Depus**, **Asteapta aprobare** și **În a�
 - Verificați **Dată** și completați data de pe document.
 - La **Plătit de**, selectați **Angajat** sau **Cardul companiei**.
 
-**Atenție:** dacă ați primit avans spre decontare, nu folosiți **Angajat**. Justificați avansul prin decont, împreună cu contabilul.
+:::{important}
+Dacă ați primit avans spre decontare, nu folosiți **Angajat**. Justificați avansul prin decont, împreună cu contabilul.
+:::
 
 **Angajat** înseamnă că ați plătit din banii proprii și firma vă rambursează suma.
 
@@ -56,7 +58,9 @@ Odoo afișează documentul lângă formular. După aprobare, nu mai puteți adă
 
 ![Cheltuiala cu bonul atașat, afișat în dreapta formularului](images/ch_03_chitanta.png)
 
-**Sfat:** din listă, butonul **Încărcare** creează câte o cheltuială în ciornă pentru fiecare fișier. Apoi completați **Descriere**, **Produs** și **Total**.
+:::{tip}
+Din listă, butonul **Încărcare** creează câte o cheltuială în ciornă pentru fiecare fișier. Apoi completați **Descriere**, **Produs** și **Total**.
+:::
 
 ## 4. Trimiteți cheltuiala spre aprobare
 

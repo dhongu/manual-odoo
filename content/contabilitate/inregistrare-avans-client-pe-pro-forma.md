@@ -27,7 +27,9 @@ Odoo deschide fereastra de e-mail, cu fișierul PDF atașat.
 - Verificați destinatarul și fișierul atașat.
 - Apăsați **Trimite**.
 
-**Atenție:** e-mailul pleacă la client numai după **Trimite**. Dacă nu vreți să-l trimiteți, apăsați **Abandonează**.
+:::{note}
+E-mailul pleacă la client numai după **Trimite**. Dacă nu vreți să-l trimiteți, apăsați **Abandonează**.
+:::
 
 ![Fereastra de e-mail, cu fișierul PRO FORMA atașat și butonul Trimite](images/apf_02_fereastra_email.png)
 
@@ -73,7 +75,9 @@ Factura are o singură linie, pe contul avansurilor.
 - Bifați linia cu suma facturii de avans, **200,00 lei**.
 - Apăsați **Selectează**.
 
-**Atenție:** fereastra arată și linia **Avans**, cu minus. Nu o bifați, deoarece ea ține evidența avansului până la factura finală.
+:::{important}
+Fereastra arată și linia **Avans**, cu minus. Nu o bifați, deoarece ea ține evidența avansului până la factura finală.
+:::
 
 ![Lista de potrivit, cu linia de 200 lei bifată și butonul Selectează](images/apf_09_selectare_factura.png)
 

@@ -66,7 +66,9 @@ Etichetele modulului rămân în engleză în setări și în coloanele adăugat
 
 Pentru termenul de livrare, completați **Termen de livrare** pe produs sau **Termen livrare** pe linia ofertei.
 
-**Atenție:** Odoo are și opțiuni proprii în același bloc. Dacă bifați **Numere de linie** împreună cu **Counter sale order**, liniile se numerotează de două ori. La fel, **Afișează imaginile produselor** împreună cu **Include imaginea** tipărește imaginea de două ori în PDF. Păstrați câte o singură opțiune din fiecare pereche.
+:::{warning}
+Odoo are și opțiuni proprii în același bloc. Dacă bifați **Numere de linie** împreună cu **Counter sale order**, liniile se numerotează de două ori. La fel, **Afișează imaginile produselor** împreună cu **Include imaginea** tipărește imaginea de două ori în PDF. Păstrați câte o singură opțiune din fiecare pereche.
+:::
 
 ## 5. Tipăriți proforma de avans
 
@@ -99,7 +101,9 @@ Fără acest modul, suma este totalul comenzii minus prima linie a termenului de
 
 Dacă suma este un rest de plată, linia are textul **Sold … conform comenzii #**.
 
-**Atenție:** fără modulul Terrabit de plăți pe comenzi, documentul presupune că avansul a fost încasat. Verificați încasarea înainte să îl trimiteți.
+:::{important}
+Fără modulul Terrabit de plăți pe comenzi, documentul presupune că avansul a fost încasat. Verificați încasarea înainte să îl trimiteți.
+:::
 
 Proforma nu este factură: nu are număr din seria de facturi, nu se înregistrează în contabilitate și nu înlocuiește factura.
 

@@ -30,7 +30,9 @@ Conturile din note se iau de pe categoria produsului, deci aveți nevoie de o ca
 
 ![Categoria Produse finite, cu evaluarea, metoda de cost și conturile 345, 711 și 7015](images/cpr_11_categorie.png)
 
-**Atenție:** o categorie nouă pornește cu 301 la stoc și 607 la cheltuieli. Dacă le lăsați așa, consumul ajunge pe 607, iar produsul finit ajunge pe 301. Detalii găsiți în [Categorii de produse](../inventar/categorii-de-produse.md).
+:::{important}
+O categorie nouă pornește cu 301 la stoc și 607 la cheltuieli. Dacă le lăsați așa, consumul ajunge pe 607, iar produsul finit ajunge pe 301. Detalii găsiți în [Categorii de produse](../inventar/categorii-de-produse.md).
+:::
 
 ## 2. Verificați contul 711 și locația de producție
 
@@ -46,7 +48,9 @@ Contul de manoperă din aceeași secțiune este doar o referință și nu intră
 
 ![Locația de producție, cu câmpul Costul producției gol](images/cpr_13_locatie.png)
 
-**Atenție:** un cont completat aici înlocuiește atât 601 la consum, cât și 711 la obținere. Nu puneți 331: contul 331 se mișcă numai la sfârșitul perioadei, prin 711.
+:::{important}
+Un cont completat aici înlocuiește atât 601 la consum, cât și 711 la obținere. Nu puneți 331: contul 331 se mișcă numai la sfârșitul perioadei, prin 711.
+:::
 
 ## 3. Finalizați comanda de producție
 
@@ -56,7 +60,9 @@ Contul de manoperă din aceeași secțiune este doar o referință și nu intră
 
 ![Comanda de 10 bucăți terminată, cu durata reală de 5 ore](images/cpr_14_manopera.png)
 
-**Atenție:** notele poartă data la care apăsați **Produce**, nu data la care s-a lucrat. Terminați în Odoo comenzile lunii înainte de sfârșitul ei. O comandă închisă pe 2 ianuarie are notele în ianuarie.
+:::{important}
+Notele poartă data la care apăsați **Produce**, nu data la care s-a lucrat. Terminați în Odoo comenzile lunii înainte de sfârșitul ei. O comandă închisă pe 2 ianuarie are notele în ianuarie.
+:::
 
 ## 4. Verificați notele comenzii
 
@@ -89,7 +95,9 @@ Ieșirea produsului finit din gestiune se înregistrează la postarea facturii d
 
 Venitul din vânzare este separat, pe 7015 (1.000,00 lei). Câștigul celor 4 bucăți este 400,00 lei.
 
-**Atenție:** dacă livrați în decembrie și facturați în ianuarie, produsele rămân în 345 la 31 decembrie, deși au plecat din depozit. Pentru livrările nefacturate, înregistrați la sfârșitul lunii venitul (418 = 7015, plus TVA) și descărcarea (711 = 345), pe baza avizelor (OMFP 1802/2014, pct. 310). Stornați-le la facturare.
+:::{warning}
+Dacă livrați în decembrie și facturați în ianuarie, produsele rămân în 345 la 31 decembrie, deși au plecat din depozit. Pentru livrările nefacturate, înregistrați la sfârșitul lunii venitul (418 = 7015, plus TVA) și descărcarea (711 = 345), pe baza avizelor (OMFP 1802/2014, pct. 310). Stornați-le la facturare.
+:::
 
 ## 6. Verificați consumul peste rețetă
 
@@ -99,7 +107,9 @@ Dacă în comandă consumați altă cantitate decât cea din lista de materiale,
 
 ![Comanda de 2 bucăți, cu 4 plăci de consumat și 5 consumate](images/cpr_18_peste_reteta.png)
 
-**Atenție:** Odoo pune în costul produsului tot ce s-a consumat. Pierderile peste limitele normal admise nu se includ însă în costul stocului, ci rămân cheltuială a perioadei (OMFP 1802/2014, pct. 79). Dacă placa în plus este o astfel de pierdere, scoateți valoarea ei din cost:
+:::{warning}
+Odoo pune în costul produsului tot ce s-a consumat. Pierderile peste limitele normal admise nu se includ însă în costul stocului, ci rămân cheltuială a perioadei (OMFP 1802/2014, pct. 79). Dacă placa în plus este o astfel de pierdere, scoateți valoarea ei din cost:
+:::
 
 - Deschideți **Inventar → Raportare → Analiză mișcări** și treceți pe vizualizarea listă.
 - Bifați mișcarea prin care produsul finit a intrat în stoc din comanda respectivă.

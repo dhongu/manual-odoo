@@ -46,7 +46,9 @@ Fiind primul jurnal de bancă, **Ramburs curier** poate fi propus și în alte d
 
 ![Fereastra Încasează plata, cu suma de 1.119,25 lei de încasat](images/rbs_09_incaseaza.png)
 
-**Atenție:** această fereastră este doar un memento. Butonul **Confirmă plata** nu înregistrează niciun ban. Comanda rămâne neîncasată până validați situația curierului.
+:::{warning}
+Această fereastră este doar un memento. Butonul **Confirmă plata** nu înregistrează niciun ban. Comanda rămâne neîncasată până validați situația curierului.
+:::
 
 ## 3. Emiteți factura
 
@@ -59,7 +61,9 @@ Completați AWB-ul pe livrare înainte de a confirma factura. Altfel, referința
 
 Emiteți factură pentru fiecare comandă și trimiteți-o în RO e-Factura, și pentru persoane fizice. În acest flux, Odoo nu emite bon fiscal.
 
-**Atenție:** dacă livrați cu mașina firmei sau clientul plătește la sediu, în numerar sau cu cardul, emiteți bon fiscal. Pentru livrarea prin curier, confirmați cu contabilul că vi se aplică excepția pentru vânzarea prin corespondență.
+:::{important}
+Dacă livrați cu mașina firmei sau clientul plătește la sediu, în numerar sau cu cardul, emiteți bon fiscal. Pentru livrarea prin curier, confirmați cu contabilul că vi se aplică excepția pentru vânzarea prin corespondență.
+:::
 
 ## 4. Înregistrați situația curierului
 
@@ -78,7 +82,9 @@ Starea **Eroare** înseamnă că suma diferă, fie și cu un ban, sau că referi
 
 Rândurile din această listă sunt temporare. Validați-le în aceeași sesiune și păstrați fișierul curierului ca document justificativ.
 
-**Atenție:** dacă introduceți doar numărul unei comenzi care nu are o tranzacție de ramburs, Odoo creează una cu valoarea din rând, fără să o compare cu totalul comenzii. Verificați mai întâi că acea comandă este ramburs și că nu a fost deja încasată altfel.
+:::{warning}
+Dacă introduceți doar numărul unei comenzi care nu are o tranzacție de ramburs, Odoo creează una cu valoarea din rând, fără să o compare cu totalul comenzii. Verificați mai întâi că acea comandă este ramburs și că nu a fost deja încasată altfel.
+:::
 
 Nu marcați manual plata ramburs ca efectuată. Odoo refuză acest lucru, ca suma să nu fie înregistrată de două ori.
 

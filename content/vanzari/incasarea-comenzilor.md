@@ -4,7 +4,9 @@ Acest articol descrie cum urmăriți banii primiți pentru o comandă de vânzar
 
 Pe fiecare comandă vedeți suma încasată, furnizorul de plată și starea încasării. În exemplu, o comandă de 1.210,00 lei se plătește prin transfer bancar.
 
-**Atenție:** banii primiți înainte de livrare și de factură sunt un avans de la client. Factura pentru avans se emite cel târziu în a 15-a zi a lunii următoare încasării. Dacă marfa este deja livrată, termenul se socotește de la livrare. Dacă ați emis deja factura, nu mai este nevoie de alta.
+:::{important}
+Banii primiți înainte de livrare și de factură sunt un avans de la client. Factura pentru avans se emite cel târziu în a 15-a zi a lunii următoare încasării. Dacă marfa este deja livrată, termenul se socotește de la livrare. Dacă ați emis deja factura, nu mai este nevoie de alta.
+:::
 
 Discutați cu contabilul despre factura de avans. Pașii sunt în articolul [Comandă de vânzare cu factură de avans](comanda-de-vanzare-cu-factura-de-avans.md).
 
@@ -29,7 +31,9 @@ Facturarea automată este opțională:
 
 Cu facturarea automată, Odoo facturează comanda confirmată când se confirmă o plată. Dacă plata este parțială, Odoo creează o factură de avans.
 
-**Atenție:** la plata integrală, Odoo emite factura întregii comenzi, chiar dacă marfa nu este livrată. Întrebați contabilul înainte de a activa opțiunea.
+:::{warning}
+La plata integrală, Odoo emite factura întregii comenzi, chiar dacă marfa nu este livrată. Întrebați contabilul înainte de a activa opțiunea.
+:::
 
 ## 1. Verificați starea încasării pe comandă
 
@@ -75,7 +79,9 @@ Dacă există o plată neconfirmată, Odoo completează singur **Tranzacție**, 
 
 ![Fereastra Confirmă încasarea, completată cu Transfer bancar și 1.210,00 lei](images/icv_03_wizard_confirma_incasarea.png)
 
-**Atenție:** **Confirmă** înregistrează banii ca primiți. Odoo poate confirma oferta și poate trimite clientului un e-mail.
+:::{warning}
+**Confirmă** înregistrează banii ca primiți. Odoo poate confirma oferta și poate trimite clientului un e-mail.
+:::
 
 - Apăsați **Confirmă**.
 
@@ -97,7 +103,9 @@ Dacă încasarea acoperă totalul sau avansul cerut pe ofertă, Odoo confirmă o
 
 La **Transfer bancar**, Odoo creează și plata în jurnalul de bancă, cu data din **Dată încasare**.
 
-**Atenție:** nu înregistrați încă o plată pe factură. Altfel, aceeași încasare apare de două ori. Anunțați contabilul, care leagă plata de extras.
+:::{warning}
+Nu înregistrați încă o plată pe factură. Altfel, aceeași încasare apare de două ori. Anunțați contabilul, care leagă plata de extras.
+:::
 
 Dacă există o linie de extras cu aceeași referință, același partener și aceeași sumă, Odoo poate confirma singur transferul.
 
@@ -113,13 +121,17 @@ Coloana **Stare încasare** este vizibilă implicit. Puteți adăuga coloana **P
 
 ![Lista comenzilor grupată după Stare încasare, cu grupurile Fără, Parțială, Efectuată și În așteptare](images/icv_05_lista_grupata_stare_incasare.png)
 
-**Sfat:** verificați zilnic filtrele **Plată în așteptare** și **Plătită parțial**. La plata în avans, livrați doar după starea **Efectuată**.
+:::{tip}
+Verificați zilnic filtrele **Plată în așteptare** și **Plătită parțial**. La plata în avans, livrați doar după starea **Efectuată**.
+:::
 
 ## Încasarea în numerar
 
 Fereastra **Confirmă încasarea** nu înregistrează bani în casă.
 
-**Atenție:** numerarul are plafon zilnic: 5.000 lei de la o firmă și 10.000 lei de la o persoană fizică. Nu împărțiți suma în tranșe ca să evitați plafonul.
+:::{warning}
+Numerarul are plafon zilnic: 5.000 lei de la o firmă și 10.000 lei de la o persoană fizică. Nu împărțiți suma în tranșe ca să evitați plafonul.
+:::
 
 - La vânzarea cu amănuntul către populație, încasarea în numerar sau cu cardul cere bon fiscal.
 - La ramburs prin curier, confirmați cu contabilul cine emite documentul de încasare. Întrebați și dacă este nevoie de bon fiscal și dacă suma intră în plafonul de numerar.

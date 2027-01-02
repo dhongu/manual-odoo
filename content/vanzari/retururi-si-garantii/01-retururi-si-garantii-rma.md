@@ -57,9 +57,13 @@ Taxa de pe o linie se poate modifica doar în intervalul motivului.
 
 ![Lista Motive de retur, cu cele trei categorii desfășurate](../images/rma_20_motive_de_retur.png)
 
-**Atenție:** la garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite, inclusiv transportul. Lăsați taxa 0 pe motivele de garanție și bifați **Transportul de retur îl plătim noi**.
+:::{warning}
+La garanția legală a consumatorilor, repararea și înlocuirea sunt gratuite, inclusiv transportul. Lăsați taxa 0 pe motivele de garanție și bifați **Transportul de retur îl plătim noi**.
+:::
 
-**Atenție:** motivul **M-am răzgândit** vine cu taxă minimă de 10%. Dacă un consumator cere returul în termenul legal, tratați cererea ca retragere, fără taxă.
+:::{warning}
+Motivul **M-am răzgândit** vine cu taxă minimă de 10%. Dacă un consumator cere returul în termenul legal, tratați cererea ca retragere, fără taxă.
+:::
 
 Opțional, completați **Retururi → Configurare → Etichete** și **Motive de închidere**, pentru raportare.
 
@@ -99,7 +103,9 @@ La **Taxa de transport**, Odoo creditează transportul numai după ce s-a întor
 
 La retragerea consumatorului din toată comanda, costul livrării standard se returnează chiar dacă setarea este **Niciodată**.
 
-**Atenție:** bifați **Înregistrează notele de credit ale retururilor** numai cu acordul contabilului. Fără bifă, toate notele rămân în ciornă și contabilul le confirmă.
+:::{important}
+Bifați **Înregistrează notele de credit ale retururilor** numai cu acordul contabilului. Fără bifă, toate notele rămân în ciornă și contabilul le confirmă.
+:::
 
 Dacă o cerere reține o taxă și produsul nu este setat, Odoo nu face nota de credit. Contul și TVA-ul taxei depind de clauza din termenii comerciali. Stabiliți-le cu contabilul înainte de prima cerere cu taxă.
 

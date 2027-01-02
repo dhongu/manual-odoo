@@ -26,7 +26,9 @@ Marfa iese din stoc. **Starea distribuției** devine **Așteaptă încărcarea**
 
 Dacă livrați doar o parte, restanța nu intră în cursă. O găsiți în **Livrări nealocate**, cu aceeași zonă.
 
-**Atenție:** dacă validați separat o livrare dintr-un lot, ea iese din lot, dar rămâne în cursă. Marcați-o separat ca încărcată.
+:::{important}
+Dacă validați separat o livrare dintr-un lot, ea iese din lot, dar rămâne în cursă. Marcați-o separat ca încărcată.
+:::
 
 ## 3. Încărcați camionul
 
@@ -46,7 +48,9 @@ Puteți apăsa **Încărcată** și pe rândul livrării, în pagina **Livrări*
 
 Livrările încărcate trec în starea **Pe drum**. Butonul apare doar pentru rolul **Planificator**. Cursa poate fi pornită și de șofer, de pe telefon. Stabiliți în firmă cine apasă butonul.
 
-**Atenție:** după plecare, livrările nu se mai pot muta în altă cursă, iar ruta și planul de încărcare nu se mai schimbă.
+:::{warning}
+După plecare, livrările nu se mai pot muta în altă cursă, iar ruta și planul de încărcare nu se mai schimbă.
+:::
 
 ## Ce se întâmplă cu marfa rămasă în depozit
 

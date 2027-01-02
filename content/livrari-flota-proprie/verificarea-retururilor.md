@@ -36,7 +36,9 @@ Coloana **Sursă** arată de unde vine rândul:
 
 Bifa **Numărat** se pune singură doar când scrieți o cantitate.
 
-**Atenție:** bifați **Numărat** la marfa lipsă înainte de pasul 3. Altfel, **Restul ca la șofer** o completează cu cantitatea șoferului, ca și cum s-ar fi întors.
+:::{important}
+Bifați **Numărat** la marfa lipsă înainte de pasul 3. Altfel, **Restul ca la șofer** o completează cu cantitatea șoferului, ca și cum s-ar fi întors.
+:::
 
 ## 3. Completați rândurile corecte
 
@@ -75,7 +77,9 @@ Diferențele apar și în mesajele cursei, unde le vede biroul.
 
 ![Cursa finalizată, cu butonul Verificare retururi în starea Verificat](images/verif_04_cursa.png)
 
-**Atenție:** după validare, verificarea nu se mai modifică, iar livrările nu se mai pot reseta.
+:::{warning}
+După validare, verificarea nu se mai modifică, iar livrările nu se mai pot reseta.
+:::
 
 ## 7. Comparați cursele între ele
 

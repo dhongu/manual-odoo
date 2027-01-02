@@ -27,7 +27,9 @@ Categoria produsului are:
 
 ![Categoria obiectelor de inventar cu evaluarea perpetuă și conturile 303 și 603](images/obi_02_categorie.png)
 
-**Atenție:** cu contabilitatea de stoc românească, Odoo ia conturile notei de dare în folosință de pe categorie. Nota corectă este 603 = 303. Cu o categorie de mărfuri, nota poate fi 607 = 371. Dacă pe categorie lipsesc conturile, Odoo folosește conturile implicite ale firmei.
+:::{warning}
+Cu contabilitatea de stoc românească, Odoo ia conturile notei de dare în folosință de pe categorie. Nota corectă este 603 = 303. Cu o categorie de mărfuri, nota poate fi 607 = 371. Dacă pe categorie lipsesc conturile, Odoo folosește conturile implicite ale firmei.
+:::
 
 ## 1. Verificați obiectul în registru
 

@@ -13,7 +13,9 @@ Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră.
 - Aveți lista producției neterminate, inventariată în secție la sfârșitul lunii. Soldul contului 331 se stabilește pe bază de inventar, iar calculul din Odoo trebuie să corespundă cu el.
 - Aveți un jurnal de tip **Diverse** pentru aceste note.
 
-**Atenție:** faceți calculul înainte de a finaliza în ianuarie comenzile rămase din decembrie. Evaluarea ia numai comenzile deschise în momentul calculului, chiar dacă data ei este 31 decembrie.
+:::{warning}
+Faceți calculul înainte de a finaliza în ianuarie comenzile rămase din decembrie. Evaluarea ia numai comenzile deschise în momentul calculului, chiar dacă data ei este 31 decembrie.
+:::
 
 În exemplu, la 31 decembrie 2026 este deschisă o comandă de 5 etajere. S-au folosit 10 plăci PAL (500,00 lei) și 5 seturi de feronerie (100,00 lei) și s-a lucrat o oră și jumătate la 60,00 lei pe oră (90,00 lei).
 
@@ -75,7 +77,9 @@ Stornarea este în roșu: aceleași conturi, pe aceleași părți, cu minus ①.
 
 - Pentru documentul justificativ, apăsați **PV PDF** (③ în imaginea evaluării). Procesul-verbal are valoarea pe fiecare comandă și loc pentru trei semnături.
 
-**Atenție:** sub titlul procesului-verbal este tipărit „pct. 302–305” din OMFP 1802/2014. Aceste puncte se referă la conturile la bănci și la casierie. Înainte de semnare, corectați trimiterea: temeiul este pct. 288 din OMFP 1802/2014 și pct. 23–25 din OMFP 2861/2009.
+:::{important}
+Sub titlul procesului-verbal este tipărit „pct. 302–305” din OMFP 1802/2014. Aceste puncte se referă la conturile la bănci și la casierie. Înainte de semnare, corectați trimiterea: temeiul este pct. 288 din OMFP 1802/2014 și pct. 23–25 din OMFP 2861/2009.
+:::
 
 ## 5. Verificați notele și soldurile
 

@@ -4,7 +4,9 @@ Dispoziția de casă (cod 14-4-4) dispune casieriei o plată sau o încasare. La
 
 Folosiți dispoziția de încasare pentru sume care nu sunt venituri din vânzări, de exemplu un avans nefolosit.
 
-**Atenție:** dispoziția nu generează notă contabilă și nu verifică plafoanele de numerar. Verificați plafonul înainte de plată. Nota contabilă se înregistrează separat, la plata sau la încasarea din casă.
+:::{important}
+Dispoziția nu generează notă contabilă și nu verifică plafoanele de numerar. Verificați plafonul înainte de plată. Nota contabilă se înregistrează separat, la plata sau la încasarea din casă.
+:::
 
 ## Înainte de a începe
 
@@ -47,7 +49,9 @@ Dacă dispoziția este deja emisă, apăsați din nou **Tipărește**. Odoo o re
 
 Înregistrați separat mișcarea de numerar în registrul de casă și scrieți pe ea numărul dispoziției.
 
-**Atenție:** plata din casă poate primi și ea un număr DP, iar încasarea un număr DI. Documentul justificativ este dispoziția tipărită și semnată. Nu tipăriți o a doua dispoziție pentru aceeași sumă.
+:::{important}
+Plata din casă poate primi și ea un număr DP, iar încasarea un număr DI. Documentul justificativ este dispoziția tipărită și semnată. Nu tipăriți o a doua dispoziție pentru aceeași sumă.
+:::
 
 Nota contabilă depinde de situație:
 

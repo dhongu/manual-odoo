@@ -66,7 +66,9 @@ Legea cere să adăugați la bază și elemente pe care Odoo nu le calculează:
 
 Dacă aveți astfel de sume, corectați veniturile direct pe calcul, cât timp este în **Ciornă**, și notați motivul în mesajele din dreapta. Nu mai apăsați apoi **Calculează venituri**, deoarece Odoo înlocuiește sumele modificate.
 
-**Atenție:** verificați separat conturile excluse care au sold debitor pe trimestru, de exemplu 711 atunci când stocurile scad. În acest caz, Odoo nu le elimină din calcul, iar impozitul iese prea mic. Pentru vânzări de 100.000 lei și un sold debitor de 30.000 lei pe 711, baza corectă este 100.000 lei, nu 70.000 lei.
+:::{warning}
+Verificați separat conturile excluse care au sold debitor pe trimestru, de exemplu 711 atunci când stocurile scad. În acest caz, Odoo nu le elimină din calcul, iar impozitul iese prea mic. Pentru vânzări de 100.000 lei și un sold debitor de 30.000 lei pe 711, baza corectă este 100.000 lei, nu 70.000 lei.
+:::
 
 Pentru a corecta calculul, cât timp este în **Ciornă**:
 

@@ -34,7 +34,9 @@ Declarația se depune până în ultima zi a lunii următoare perioadei. Dacă z
 
 Cardul **D406 — SAF-T Active** este declarația anuală a mijloacelor fixe și se depune până la termenul situațiilor financiare.
 
-**Atenție:** dacă termenul legal cade chiar în ajunul unei sărbători legale, calendarul poate afișa o dată mai târzie. Respectați termenul legal: 31 decembrie 2026 pentru luna noiembrie 2026 și 31 mai 2027 pentru activele anului 2026.
+:::{warning}
+Dacă termenul legal cade chiar în ajunul unei sărbători legale, calendarul poate afișa o dată mai târzie. Respectați termenul legal: 31 decembrie 2026 pentru luna noiembrie 2026 și 31 mai 2027 pentru activele anului 2026.
+:::
 
 Periodicitatea se setează în **Contabilitate → Configurare → Tipurile de declarații**. Dacă rămâne necompletată, Odoo folosește periodicitatea decontului D300, iar pentru firmele neînregistrate în scopuri de TVA folosește trimestrul. Odoo recunoaște înregistrarea după prefixul RO al codului fiscal. Dacă perioada dumneavoastră de TVA este semestrul sau anul, D406 rămâne trimestrială, deci selectați trimestrul.
 

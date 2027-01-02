@@ -60,7 +60,9 @@ Pentru PDF fără trimitere, apăsați **Tipăriți**.
 
 Suma din mesaj este tot restul scadent al clientului, nu doar al facturilor bifate.
 
-**Atenție:** citiți tot textul înainte de trimitere. Numele firmei poate lipsi din șablonul standard. Cereți administratorului să corecteze șablonul.
+:::{important}
+Citiți tot textul înainte de trimitere. Numele firmei poate lipsi din șablonul standard. Cereți administratorului să corecteze șablonul.
+:::
 
 ## 5. Activați mementourile automate
 
@@ -71,7 +73,9 @@ Suma din mesaj este tot restul scadent al clientului, nu doar al facturilor bifa
 
 ![Setările pentru mementouri](images/urm_01_setari.png)
 
-**Atenție:** după salvare, Odoo trimite zilnic mementouri clienților, fără să vă mai întrebe. Verificați întâi nivelurile și șabloanele.
+:::{warning}
+După salvare, Odoo trimite zilnic mementouri clienților, fără să vă mai întrebe. Verificați întâi nivelurile și șabloanele.
+:::
 
 ## 6. Configurați nivelurile
 
@@ -88,7 +92,9 @@ Suma din mesaj este tot restul scadent al clientului, nu doar al facturilor bifa
 
 Nivelurile la 7, 15 și 30 de zile există deja. Opțiunea **Reamintire înainte de scadență** creează un nivel cu o zi **înainte**, cu e-mail și SMS. SMS-ul se trimite contra cost.
 
-**Atenție:** Odoo începe cu cel mai mic nivel, și pentru facturile deja restante. Un client cu restanțe vechi poate primi întâi textul „înainte de scadență”.
+:::{warning}
+Odoo începe cu cel mai mic nivel, și pentru facturile deja restante. Un client cu restanțe vechi poate primi întâi textul „înainte de scadență”.
+:::
 
 ## 7. Setați comportamentul pentru un client
 
@@ -109,7 +115,9 @@ Extrasul arată mișcările dintr-o perioadă, nu doar facturile neîncasate.
 - Apăsați **Acțiuni → Deschideți extrasele de client**.
 - Apăsați perioada din bara de sus și selectați luna, trimestrul sau anul.
 
-**Atenție:** perioada propusă este luna trecută.
+:::{note}
+Perioada propusă este luna trecută.
+:::
 
 Extrasul trimis nu înlocuiește confirmarea soldului. Pentru inventariere, cereți clientului un răspuns scris.
 

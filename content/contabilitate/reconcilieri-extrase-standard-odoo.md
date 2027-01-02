@@ -24,7 +24,9 @@ Pentru un fișier CSV sau Excel, Odoo afișează potrivirea coloanelor.
   - **Valoare**, pentru sumă (plus la încasare, minus la plată).
 - Dacă numele este în două coloane, selectați **Nume partener** la ambele.
 
-**Atenție:** verificați **Separator zecimal** și **Separator pentru mii**, ca să corespundă cu fișierul. Altfel, Odoo poate importa 1210.00 ca 121.000 lei, iar **Test** nu vă avertizează.
+:::{warning}
+Verificați **Separator zecimal** și **Separator pentru mii**, ca să corespundă cu fișierul. Altfel, Odoo poate importa 1210.00 ca 121.000 lei, iar **Test** nu vă avertizează.
+:::
 
 - Apăsați **Test**. Dacă apare **Totul pare valabil.**, apăsați **Importă**.
 

@@ -34,7 +34,9 @@ Starea devine **În desfășurare** și ora de început se modifică în ora cur
 
 ## 5. Finalizați intervenția
 
-**Atenție:** **Completat** validează livrarea produselor și generează nota contabilă. Verificați cantitățile înainte.
+:::{warning}
+**Completat** validează livrarea produselor și generează nota contabilă. Verificați cantitățile înainte.
+:::
 
 - Apăsați **Completat** imediat când terminați.
 
@@ -48,7 +50,9 @@ Cu mai mulți tehnicieni, fiecare primește o fișă de pontaj cu aceeași durat
 
 Semnați după **Completat**, ca raportul să cuprindă și orele.
 
-**Atenție:** semnarea trimite automat clientului raportul semnat, prin e-mail. Verificați adresa și datele înainte.
+:::{warning}
+Semnarea trimite automat clientului raportul semnat, prin e-mail. Verificați adresa și datele înainte.
+:::
 
 - Apăsați **Semnează raportul** pe intervenție. Se deschide raportul clientului.
 

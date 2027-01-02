@@ -37,11 +37,13 @@ Pentru o lipsă imputată, selectați **Imputat**, alegeți salariat sau terț �
 
 Dacă firma a stabilit altă sumă în documentul de imputare, completați-o. Nota din Odoo nu înlocuiește documentele. Nu rețineți suma din salariu fără confirmarea responsabilului de personal.
 
-**Atenție:** Odoo nu ajustează TVA-ul dedus la cumpărare. Contabilul decide, înainte de decontul lunii:
+:::{warning}
+Odoo nu ajustează TVA-ul dedus la cumpărare. Contabilul decide, înainte de decontul lunii:
 
 - **Lipsă imputată:** suma imputată nu poartă TVA. Ajustarea TVA-ului dedus la cumpărare poate fi totuși necesară.
 - **Lipsă neimputată:** TVA-ul dedus se ajustează de regulă, dacă firma nu dovedește distrugerea, pierderea sau furtul (Codul fiscal, art. 304). Cheltuiala poate fi nedeductibilă la impozitul pe profit.
 - **Casare:** păstrați procesul-verbal și dovada distrugerii. Fără dovezi, organul fiscal poate cere ajustarea TVA-ului.
+:::
 
 Pentru obiectele deja date în folosință, cereți confirmarea consultantului contabil sau fiscal.
 

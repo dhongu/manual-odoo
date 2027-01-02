@@ -41,7 +41,9 @@ Butonul apare dacă oferta are cel puțin un produs care nu este serviciu și nu
 - Completați **Număr de colete** și bifați **Este plic**, dacă este cazul.
 - Verificați **Sumă de încasat**, adică rambursul cerut de curier la livrare.
 
-**Atenție:** dacă oferta nu are o plată online înregistrată, Odoo propune rambursul pe toată suma. Pentru altă valoare, bifați **Sumă de încasat stabilită manual** și completați suma.
+:::{important}
+Dacă oferta nu are o plată online înregistrată, Odoo propune rambursul pe toată suma. Pentru altă valoare, bifați **Sumă de încasat stabilită manual** și completați suma.
+:::
 
 Clientul cu **Fără ramburs** bifat pe fișa firmei primește suma 0, dacă comanda nu are o plată înregistrată.
 

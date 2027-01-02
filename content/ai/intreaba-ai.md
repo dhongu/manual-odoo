@@ -54,7 +54,9 @@ Primele două acțiuni deschid fereastra de redactare, astfel încât puteți co
 
 ![Nota internă pregătită din răspunsul asistentului, înainte de salvare](images/ask_05_nota.png)
 
-**Atenție:** asistentul poate greși sume, date și nume. Comparați răspunsul cu înregistrarea înainte de a-l trimite unui client sau de a lua o decizie pe baza lui.
+:::{important}
+Asistentul poate greși sume, date și nume. Comparați răspunsul cu înregistrarea înainte de a-l trimite unui client sau de a lua o decizie pe baza lui.
+:::
 
 ## 5. Cereți o modificare
 
@@ -67,7 +69,9 @@ Asistentul poate crea sau modifica înregistrări, în limita drepturilor dumnea
 
 După confirmare, conversația arată înregistrarea actualizată, cu un link către ea.
 
-**Atenție:** opțiunea **Da, aprobă întotdeauna în această conversație** aplică următoarele modificări fără să vă mai întrebe. Folosiți-o numai pentru operații pe care le puteți verifica ușor.
+:::{warning}
+Opțiunea **Da, aprobă întotdeauna în această conversație** aplică următoarele modificări fără să vă mai întrebe. Folosiți-o numai pentru operații pe care le puteți verifica ușor.
+:::
 
 ## 6. Ajustați conversația
 

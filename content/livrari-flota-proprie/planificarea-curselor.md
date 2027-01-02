@@ -121,7 +121,9 @@ Odoo trimite șoferului un e-mail cu data, vehiculul și opririle în ordine. Da
 
 Dacă schimbați apoi șoferul, data sau vehiculul, Odoo trimite un e-mail nou. Șoferul înlocuit află că nu mai are cursa.
 
-**Atenție:** la schimbarea opririlor sau a ordinii lor nu pleacă niciun e-mail. Apăsați **Trimite șoferului** când planul este gata.
+:::{note}
+La schimbarea opririlor sau a ordinii lor nu pleacă niciun e-mail. Apăsați **Trimite șoferului** când planul este gata.
+:::
 
 Pentru a reveni, apăsați **Înapoi în planificare**. Odoo anunță șoferul că nu mai are cursa. Îl anunță și când închideți o cursă pregătită.
 

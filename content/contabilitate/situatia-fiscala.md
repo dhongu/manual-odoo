@@ -57,7 +57,9 @@ Dacă o obligație nu mai apare într-o descărcare nouă, Odoo o arhivează. Pe
 
 Data este cea a descărcării în care obligația a lipsit, nu data legală a scoaterii din evidență. Pe aceasta o găsiți în documentul din SPV sau în declarația 700 depusă.
 
-**Atenție:** dacă toate obligațiile dispar odată, răspunsul primit a fost probabil incomplet. Nu trageți concluzia că firma nu mai are obligații. Verificați în SPV și cereți datele din nou.
+:::{important}
+Dacă toate obligațiile dispar odată, răspunsul primit a fost probabil incomplet. Nu trageți concluzia că firma nu mai are obligații. Verificați în SPV și cereți datele din nou.
+:::
 
 Când se schimbă numai periodicitatea, Odoo înlocuiește valoarea veche și nu păstrează istoricul ei. Înainte de o schimbare, salvați documentul din SPV.
 
@@ -71,7 +73,9 @@ Când se schimbă numai periodicitatea, Odoo înlocuiește valoarea veche și nu
 
 Fiecare descărcare adaugă o fotografie nouă, iar cele vechi rămân. În exemplu, TVA de 1.500 lei pentru noiembrie era de plată la 10 decembrie. La 2 ianuarie a trecut la restanță și are accesorii de 5 lei. Termenul a fost 21 decembrie, nu 25.
 
-**Atenție:** totalul din josul listei adună toate descărcările. În exemplu arată 3.005 lei, pentru că numără de două ori aceeași TVA, deși la 2 ianuarie totalul este 1.505 lei. Folosiți numai totalul grupului.
+:::{important}
+Totalul din josul listei adună toate descărcările. În exemplu arată 3.005 lei, pentru că numără de două ori aceeași TVA, deși la 2 ianuarie totalul este 1.505 lei. Folosiți numai totalul grupului.
+:::
 
 **Total datorat** adună cele trei coloane. Comparați-l cu documentul din SPV. Dacă suma de plată din document include deja restanța, totalul din Odoo o numără de două ori.
 

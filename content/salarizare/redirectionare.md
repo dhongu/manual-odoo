@@ -26,9 +26,13 @@ Impozitul se reține integral. Netul salariatului nu se schimbă.
 
 ![Formularul redirecționării, cu angajatul, tipul, beneficiarul, CIF-ul, cota și perioada încadrate](images/red_formular.png)
 
-**Atenție:** câmpul cotei pornește de la 3,5. La o entitate, schimbați-l, altfel Odoo nu salvează.
+:::{important}
+Câmpul cotei pornește de la 3,5. La o entitate, schimbați-l, altfel Odoo nu salvează.
+:::
 
-**Atenție:** completați mereu data de sfârșit. Fără ea, redirecționarea se aplică fără limită.
+:::{important}
+Completați mereu data de sfârșit. Fără ea, redirecționarea se aplică fără limită.
+:::
 
 Verificați cu atenție CIF-ul. Odoo îl acceptă și greșit, iar D112 îl respinge abia la generarea fișierului.
 
@@ -38,7 +42,9 @@ Legea permite mai mulți beneficiari. Odoo acceptă cel mult o entitate și o bu
 
 Legea permite până la 3,5% și pentru o singură entitate. În Odoo, cota unei entități este doar 1 sau 2. Pentru o cotă de 3,5% către o entitate, nu acceptați cererea prin Odoo. Salariatul poate folosi formularul 230.
 
-**Atenție:** Odoo generează D112 pentru o bursă doar dacă există și o entitate. Este o limită a programului, nu a legii.
+:::{important}
+Odoo generează D112 pentru o bursă doar dacă există și o entitate. Este o limită a programului, nu a legii.
+:::
 
 Beneficiarul bursei nu poate fi rudă sau afin până la gradul al IV-lea.
 
@@ -83,7 +89,9 @@ Nota nu desparte suma pe beneficiari. Țineți această evidență separat.
 
 **Total impozit venit** arată impozitul întreg, aici 690 lei. Suma redirecționată scade impozitul de plată numai în fișierul XML: aici 676 lei.
 
-**Atenție:** ecranul declarației nu arată beneficiarul. Verificați în fișierul XML denumirea, CIF-ul, cota și suma.
+:::{important}
+Ecranul declarației nu arată beneficiarul. Verificați în fișierul XML denumirea, CIF-ul, cota și suma.
+:::
 
 Odoo preia redirecționarea când adaugă linia angajatului în declarație. Dacă o schimbați, apăsați **Resetează**, ștergeți linia și apăsați **Calculează**.
 

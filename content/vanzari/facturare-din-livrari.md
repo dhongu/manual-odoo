@@ -24,7 +24,9 @@ Pentru vânzarea cu o singură livrare, vedeți articolul [Comandă de vânzare 
 
 Cu **La validare**, factura se creează imediat ce apăsați **Validează** pe transfer. Cu **Programat**, Odoo facturează transferurile o dată pe zi, cel mult 100 la o rulare.
 
-**Atenție:** TVA se datorează în luna livrării, chiar dacă factura are data din luna următoare. La sfârșit de lună, facturați toate livrările înainte de închidere sau anunțați contabilul.
+:::{warning}
+TVA se datorează în luna livrării, chiar dacă factura are data din luna următoare. La sfârșit de lună, facturați toate livrările înainte de închidere sau anunțați contabilul.
+:::
 
 Confirmarea nu înseamnă transmitere. Verificați separat transmiterea în RO e-Factura. Termenul legal este de 5 zile lucrătoare de la emitere, dar nu mai târziu de 5 zile lucrătoare de la termenul-limită de emitere a facturii.
 

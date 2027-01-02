@@ -60,7 +60,9 @@ Pagina produsului arată aceleași două prețuri ①. O reducere simplă din li
 
 ## 5. Verificați coșul
 
-**Atenție:** coșul nu folosește prețul de referință. Când opțiunea **Reduceri** este activă în setările **Vânzări**, coșul taie prețul de vânzare ①, aici 302,50 lei, în loc de 242,00 lei. Coșul anunță astfel o reducere față de un reper mai mare decât cel permis. Aplicați una dintre soluțiile de mai jos înainte de a porni reducerea.
+:::{warning}
+Coșul nu folosește prețul de referință. Când opțiunea **Reduceri** este activă în setările **Vânzări**, coșul taie prețul de vânzare ①, aici 302,50 lei, în loc de 242,00 lei. Coșul anunță astfel o reducere față de un reper mai mare decât cel permis. Aplicați una dintre soluțiile de mai jos înainte de a porni reducerea.
+:::
 
 ![Coșul taie prețul de vânzare, nu prețul de referință](images/red_06_cos.png)
 

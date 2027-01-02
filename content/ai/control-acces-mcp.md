@@ -37,9 +37,13 @@ Fila **Modele** conține câte un rând pentru fiecare tip de document la care a
 
 ![Politica Vânzări, cu ① mascarea datelor personale, ② dreptul de creare și modificare și ③ câmpurile ascunse](images/cam_02_politica.png)
 
-**Atenție:** numele, adresa de e-mail și telefonul nu sunt mascate automat. Adăugați-le la **Câmpuri mascate**, dacă nu trebuie să iasă din companie.
+:::{important}
+Numele, adresa de e-mail și telefonul nu sunt mascate automat. Adăugați-le la **Câmpuri mascate**, dacă nu trebuie să iasă din companie.
+:::
 
-**Atenție:** mascarea nu se aplică în rapoartele PDF. Șablonul **Vânzări** bifează **Atașamente** pe comenzi; debifați coloana, dacă documentele conțin date sensibile.
+:::{important}
+Mascarea nu se aplică în rapoartele PDF. Șablonul **Vânzări** bifează **Atașamente** pe comenzi; debifați coloana, dacă documentele conțin date sensibile.
+:::
 
 În partea de sus puteți limita numărul de apeluri pe minut și volumul de date pe zi. Valoarea 0 la plafoanele zilnice înseamnă fără limită.
 
@@ -64,7 +68,9 @@ După instalare, asistentul poate numai să citească, chiar dacă politica perm
 
 Setarea se aplică tuturor politicilor. Pentru un asistent care trebuie doar să citească, păstrați în politica lui numai dreptul de citire.
 
-**Atenție:** șablonul **Vânzări** permite și confirmarea ofertelor. Dacă nu doriți acest lucru, eliminați acțiunea din fila **Unelte** a politicii.
+:::{important}
+Șablonul **Vânzări** permite și confirmarea ofertelor. Dacă nu doriți acest lucru, eliminați acțiunea din fila **Unelte** a politicii.
+:::
 
 ## 5. Aprobați o cerere de acces
 

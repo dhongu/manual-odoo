@@ -85,7 +85,9 @@ Odoo creează o factură furnizor ciornă cu liniile din XML și atașează fiș
 
 ![Factura creată din mesaj, cu contul și taxa propuse de Odoo](images/fsp_07_factura_creata.png)
 
-**Atenție:** Odoo poate propune pentru un serviciu un cont de mărfuri și o taxă pentru bunuri. În exemplu, schimbați contul în **628000** și taxa în **21% S**.
+:::{important}
+Odoo poate propune pentru un serviciu un cont de mărfuri și o taxă pentru bunuri. În exemplu, schimbați contul în **628000** și taxa în **21% S**.
+:::
 
 Odoo caută produsul de pe linie după codul furnizorului, codul de bare, codul intern și denumire. Dacă nu îl găsește, linia rămâne fără produs. Pe o linie cu produs, contul vine din categoria produsului.
 

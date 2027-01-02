@@ -2,7 +2,9 @@
 
 Dacă magazinul vinde prin comenzi de vânzare, fără punct de vânzare, folosiți **Raport Z vânzări magazin**. Raportul adună documentele cu bon tipărit din Odoo, pentru comparația cu raportul Z al casei.
 
-**Atenție:** comenzile din **Punct de vânzare** nu au locul aici. Pentru ele, vedeți [Închiderea casei: raportul Z în Odoo](inchidere-casa-raport-z.md).
+:::{note}
+Comenzile din **Punct de vânzare** nu au locul aici. Pentru ele, vedeți [Închiderea casei: raportul Z în Odoo](inchidere-casa-raport-z.md).
+:::
 
 ## Înainte de a începe
 

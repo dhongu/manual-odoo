@@ -65,7 +65,9 @@ Postarea trece în starea **Programat**. Odoo o publică la data aleasă.
 - Verificați conturile, textul și imaginile.
 - Apăsați **Postează Acum**.
 
-**Atenție:** postarea fără dată se publică imediat, fără o fereastră de confirmare. Verificați totul înainte.
+:::{warning}
+Postarea fără dată se publică imediat, fără o fereastră de confirmare. Verificați totul înainte.
+:::
 
 ![Butonul Postează Acum, în partea de sus a postării](images/mso_07_posteaza_acum.png)
 

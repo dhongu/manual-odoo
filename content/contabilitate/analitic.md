@@ -73,7 +73,9 @@ Bugetul compară sumele planificate cu cele înregistrate pe conturile analitice
 
 Coloana **Realizat** ④ arată sumele din facturile și notele confirmate. Coloana **Angajamente** adaugă și comenzile de achiziție confirmate, astfel încât vedeți din timp o depășire.
 
-**Atenție:** numele coloanelor seamănă. **Angajament** este suma pe care ați planificat-o, iar **Angajamente** este calculată de Odoo.
+:::{note}
+Numele coloanelor seamănă. **Angajament** este suma pe care ați planificat-o, iar **Angajamente** este calculată de Odoo.
+:::
 
 - Apăsați **Raport buget** ⑤ pentru analiza pe perioade și pe conturi.
 

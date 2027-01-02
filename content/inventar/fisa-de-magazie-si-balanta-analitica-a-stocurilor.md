@@ -62,7 +62,9 @@ O diferență apare când un document lipsește sau când cineva face o notă ma
 
 ![Explică diferența pentru toner: 360 lei din recepția nefacturată](images/fmg_05_explica_diferenta.png)
 
-**Atenție:** textul afișat propune închiderea de stoc. Pentru o recepție nefacturată, nu o faceți.
+:::{important}
+Textul afișat propune închiderea de stoc. Pentru o recepție nefacturată, nu o faceți.
+:::
 
 - Dacă factura sosește în aceeași lună, înregistrați factura.
 - Dacă nu sosește până la sfârșitul lunii, anunțați contabilul: marfa și datoria se înregistrează prin contul **408**.
@@ -71,7 +73,9 @@ Butonul **Rezumă cu AI** trimite cifrele unui serviciu de AI, deci folosiți-l 
 
 ## 6. Generați nota de regularizare, numai după verificare
 
-**Atenție:** Odoo postează nota imediat, pentru toate conturile de stoc. Verificați întâi cauza cu **Explică diferența** și stabiliți data cu contabilul.
+:::{warning}
+Odoo postează nota imediat, pentru toate conturile de stoc. Verificați întâi cauza cu **Explică diferența** și stabiliți data cu contabilul.
+:::
 
 Cu localizarea contabilă instalată, notele se fac la fiecare mișcare. Închiderea nu este un pas lunar obligatoriu.
 

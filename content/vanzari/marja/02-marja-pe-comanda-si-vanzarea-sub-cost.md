@@ -64,7 +64,9 @@ Membrii grupului **Nu permite modificarea prețului în comanda de vânzare** nu
 
 Restricția se aplică și la modificările făcute prin import sau prin alte programe. O linie nouă creată cu un preț nu este blocată.
 
-**Atenție:** dacă un asemenea utilizator schimbă **Listă de prețuri** pe o ofertă salvată, ecranul arată prețul nou. După salvare rămâne prețul vechi. Ștergeți linia, adăugați-o din nou și verificați prețul.
+:::{important}
+Dacă un asemenea utilizator schimbă **Listă de prețuri** pe o ofertă salvată, ecranul arată prețul nou. După salvare rămâne prețul vechi. Ștergeți linia, adăugați-o din nou și verificați prețul.
+:::
 
 ## Cazuri speciale
 

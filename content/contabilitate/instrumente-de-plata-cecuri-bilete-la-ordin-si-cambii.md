@@ -10,7 +10,9 @@ Acest articol descrie instrumentele primite de la clienți. Ecranul apare numai 
 - Facturile plătite cu instrumentul sunt confirmate.
 - **Data operației** este data notei contabile. Completați-o înainte de fiecare buton, cu data documentului.
 
-**Atenție:** butoanele de operație postează direct nota. După fiecare operație, **Data operației** revine la ziua curentă.
+:::{warning}
+Butoanele de operație postează direct nota. După fiecare operație, **Data operației** revine la ziua curentă.
+:::
 
 ## 1. Înregistrați instrumentul primit
 
@@ -52,7 +54,9 @@ Faceți pasul numai după ce încasarea apare în extrasul de cont.
 
 Fără contul 512102, încasarea apare de două ori în bancă. Apoi potriviți linia din extras cu această notă.
 
-**Atenție:** **Onorat** este o stare finală. Instrumentul nu mai poate fi refuzat sau modificat.
+:::{warning}
+**Onorat** este o stare finală. Instrumentul nu mai poate fi refuzat sau modificat.
+:::
 
 ## 4. Marcați refuzul
 
@@ -85,7 +89,9 @@ Puteți da unui furnizor un BO sau o cambie aflată **În portofoliu**. Cecurile
 
 ## 7. Stingeți factura furnizorului
 
-**Atenție:** andosarea nu stinge singură factura furnizorului.
+:::{important}
+Andosarea nu stinge singură factura furnizorului.
+:::
 
 - Deschideți factura furnizorului.
 - Sub totaluri, la **Debit nealocat**, apăsați **Adaugă** pe linia andosării.

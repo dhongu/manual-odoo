@@ -9,7 +9,9 @@ O finanțare nerambursabilă (de exemplu PNRR sau fonduri structurale) se urmăr
 - Creați contul analitic al proiectului în **Contabilitate → Configurare → Contabilitate analitică**.
 - Verificați tipul conturilor 475110 și 475120. Tipul corect este **Datorii Curente**, respectiv **Pasivele Imobilizate**, nu **Alte venituri**.
 
-**Atenție:** cu tipul **Alte venituri**, subvenția amânată apare în rezultat. Cereți contabilului să corecteze tipul înainte de prima tranșă.
+:::{important}
+Cu tipul **Alte venituri**, subvenția amânată apare în rezultat. Cereți contabilului să corecteze tipul înainte de prima tranșă.
+:::
 
 ## 1. Creați contractul de finanțare
 
@@ -45,7 +47,9 @@ O categorie fără conturi eligibile nu apare în cererile de rambursare.
 
 ## 4. Înregistrați tranșa primită
 
-**Atenție:** **Contabilizează** postează direct nota de încasare în bancă. Folosiți butonul numai după ce banii au intrat.
+:::{warning}
+**Contabilizează** postează direct nota de încasare în bancă. Folosiți butonul numai după ce banii au intrat.
+:::
 
 - În pagina **Tranșe primite**, apăsați **Adăugă o linie**.
 - Completați **Denumire tranșă**, **Data primirii** și **Sumă primită**, apoi salvați.
@@ -64,7 +68,9 @@ Dacă încasarea apare și în extrasul bancar, nu o înregistrați a doua oară
 
 Odoo 20 nu înregistrează creanța pentru o sumă cuvenită, dar neîncasată. Contabilul o înregistrează manual (445100 = 475110 sau 475120).
 
-**Atenție:** dacă există această notă, **Contabilizează** pe tranșă dublează contul 475. Stabiliți înainte cum se închide creanța.
+:::{warning}
+Dacă există această notă, **Contabilizează** pe tranșă dublează contul 475. Stabiliți înainte cum se închide creanța.
+:::
 
 ## 5. Înregistrați cheltuielile și actualizați eligibilitatea
 
@@ -96,7 +102,9 @@ Suma urmează amortizarea, chiar dacă ați încasat doar o tranșă. În exempl
 | 475110 Subvenții pentru investiții | 673,61 | |
 | 758400 Venituri din subvenții pentru investiții | | 673,61 |
 
-**Atenție:** Odoo nu verifică dacă suma depășește venitul rămas amânat. Comparați suma cu **Rămas amânat (475/131)**. Câmpul arată numai tranșele contabilizate din contract, nu și creanța înregistrată manual.
+:::{important}
+Odoo nu verifică dacă suma depășește venitul rămas amânat. Comparați suma cu **Rămas amânat (475/131)**. Câmpul arată numai tranșele contabilizate din contract, nu și creanța înregistrată manual.
+:::
 
 Există și o acțiune programată de recunoaștere lunară pentru subvențiile de active, dezactivată implicit. Ea calculează după durata proiectului, nu după amortizare. Activați-o numai cu acordul contabilului.
 

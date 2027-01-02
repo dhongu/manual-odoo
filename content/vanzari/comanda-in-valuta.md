@@ -4,7 +4,9 @@ Acest articol este pentru firmele care negociază prețurile în valută, de exe
 
 Fără modulul Terrabit, factura preia moneda comenzii. Cu modulul, factura primește moneda jurnalului ales pe comandă. Dacă nu există o astfel de monedă, factura este în lei. Odoo convertește prețurile din comandă în moneda facturii.
 
-**Atenție:** regula se aplică tuturor facturilor create din comenzile de vânzare.
+:::{warning}
+Regula se aplică tuturor facturilor create din comenzile de vânzare.
+:::
 
 ## Înainte de a începe
 
@@ -15,7 +17,9 @@ Fără modulul Terrabit, factura preia moneda comenzii. Cu modulul, factura prim
 - Aveți dreptul de a crea facturi.
 - Pentru avansuri, câmpul **Cont plată în avans** este completat în **Contabilitate → Configurare → Setări**. Cereți contul de la contabil.
 
-**Atenție:** la importul automat de la BNR, Odoo înregistrează cursul cu data zilei următoare publicării. Îl aplică deci cu o zi mai târziu decât la introducerea manuală. Verificați **Curs client** pe fiecare factură. Dacă diferă de cursul cerut, scrieți cursul corect.
+:::{important}
+La importul automat de la BNR, Odoo înregistrează cursul cu data zilei următoare publicării. Îl aplică deci cu o zi mai târziu decât la introducerea manuală. Verificați **Curs client** pe fiecare factură. Dacă diferă de cursul cerut, scrieți cursul corect.
+:::
 
 ## 1. Creați comanda în valută
 
@@ -51,7 +55,9 @@ Odoo folosește cursul valabil la data facturii, adică ultimul curs cu o dată 
 
 La o livrare parțială, verificați **Curs client**. Sau facturați separat cantitatea livrată.
 
-**Atenție:** comparați cursul folosit cu ultimul curs comunicat de BNR înainte de ziua livrării. Dacă factura este emisă înainte de livrare, comparați cu ultimul curs dinaintea datei facturii.
+:::{important}
+Comparați cursul folosit cu ultimul curs comunicat de BNR înainte de ziua livrării. Dacă factura este emisă înainte de livrare, comparați cu ultimul curs dinaintea datei facturii.
+:::
 
 ## 3. Completați data facturii
 
@@ -65,7 +71,9 @@ Când modificați **Data facturii**, Odoo recalculează cursul și prețurile. R
 
 După salvare poate apărea mesajul **Data la care devine exigibilă taxa s-a schimbat**, deși prețurile sunt deja recalculate. Verificați prețurile. Dacă aveți un curs convenit, nu apăsați **Convertește din nou la cursul curent**.
 
-**Atenție:** la schimbarea datei se pierd prețurile modificate manual pe liniile venite din comandă. Completați întâi data, apoi modificați prețurile.
+:::{important}
+La schimbarea datei se pierd prețurile modificate manual pe liniile venite din comandă. Completați întâi data, apoi modificați prețurile.
+:::
 
 Liniile adăugate manual pe factură nu sunt recalculate de modul.
 

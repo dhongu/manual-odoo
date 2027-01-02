@@ -40,7 +40,9 @@ Pentru câmpurile de tip text, text pe mai multe linii și HTML, Odoo completeaz
 
 La celelalte tipuri de câmpuri și la înregistrările mai vechi, valoarea se calculează numai când apăsați pictograma.
 
-**Atenție:** fiecare valoare generată consumă din soldul serviciului. Dacă se adaugă zilnic multe înregistrări, urmăriți costul în **AI → Usage**.
+:::{note}
+Fiecare valoare generată consumă din soldul serviciului. Dacă se adaugă zilnic multe înregistrări, urmăriți costul în **AI → Usage**.
+:::
 
 ## Cazuri speciale
 

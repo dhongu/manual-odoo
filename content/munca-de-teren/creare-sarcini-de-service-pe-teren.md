@@ -28,7 +28,9 @@ Sarcina de pe 19 este acum o tură cu client, numită în continuare intervenți
 
 Câmpul **Titlu** de pe 19 nu mai există. Odoo afișează în calendar numele clientului.
 
-**Atenție:** la **Publică**, Odoo trimite tehnicianului e-mail. Dacă în **Setări** este bifat **E-mail de confirmare**, Odoo trimite e-mail și clientului.
+:::{warning}
+La **Publică**, Odoo trimite tehnicianului e-mail. Dacă în **Setări** este bifat **E-mail de confirmare**, Odoo trimite e-mail și clientului.
+:::
 
 ## 3. Pregătiți fișa de lucru (opțional)
 

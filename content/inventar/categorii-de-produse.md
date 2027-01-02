@@ -41,7 +41,9 @@ Metoda trebuie să fie cea din politica contabilă a firmei și se păstrează d
   - **Perpetuă (la facturare)**: notele contabile se fac în timpul lunii, la facturare sau la mișcarea stocului, după funcțiile instalate;
   - **Periodic (la închidere)**: valoarea stocului se înregistrează la închiderea perioadei.
 
-**Atenție:** nu schimbați metoda de cost sau evaluarea la o categorie care are deja stoc. Ea înseamnă schimbarea politicii contabile, deci trebuie justificată și aprobată, apoi aplicată împreună cu echipa de implementare.
+:::{important}
+Nu schimbați metoda de cost sau evaluarea la o categorie care are deja stoc. Ea înseamnă schimbarea politicii contabile, deci trebuie justificată și aprobată, apoi aplicată împreună cu echipa de implementare.
+:::
 
 ## 5. Completați conturile
 
@@ -54,7 +56,9 @@ Conturile de pe categorie se folosesc la toate produsele ei care nu au conturi p
 
 ![Categoria Mărfuri cu metoda de cost, evaluarea și conturile](images/cat_01_formular.png)
 
-**Atenție:** o categorie nouă pornește cu contul de stoc 301, chiar dacă veniturile și cheltuielile sunt 707 și 607. La mărfuri, înlocuiți 301 cu 371 și verificați din nou **Variație stoc**.
+:::{important}
+O categorie nouă pornește cu contul de stoc 301, chiar dacă veniturile și cheltuielile sunt 707 și 607. La mărfuri, înlocuiți 301 cu 371 și verificați din nou **Variație stoc**.
+:::
 
 Conturile uzuale pentru câteva feluri de produse sunt cele de mai jos, iar contabilul le confirmă pe cele folosite de firmă.
 

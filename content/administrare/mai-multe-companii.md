@@ -34,7 +34,9 @@ Un utilizator vede numai documentele firmelor la care are acces, de aceea adăug
 
 ![Selectorul de companii din bara de sus, cu cele două firme](images/mc_03_selector.png)
 
-**Atenție:** documentele noi se creează în firma al cărei nume apare în bara de sus. Verificați numele înainte de a emite o factură.
+:::{important}
+Documentele noi se creează în firma al cărei nume apare în bara de sus. Verificați numele înainte de a emite o factură.
+:::
 
 ## 4. Pregătiți contabilitatea firmei noi
 

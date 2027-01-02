@@ -60,7 +60,9 @@ Un angajat nu trebuie să fie utilizator. Pentru efectul asupra abonamentului, v
 
 Odoo creează un utilizator cu acces limitat și trimite pe e-mail linkul de înregistrare. Dacă există deja un utilizator potrivit, Odoo îl folosește.
 
-**Atenție:** butonul **Invită** trimite un e-mail. Verificați adresa înainte. Butonul este vizibil numai cu dreptul de administrare **Drepturi de acces**.
+:::{important}
+Butonul **Invită** trimite un e-mail. Verificați adresa înainte. Butonul este vizibil numai cu dreptul de administrare **Drepturi de acces**.
+:::
 
 ## Cazuri speciale
 

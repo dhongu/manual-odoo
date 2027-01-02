@@ -29,7 +29,9 @@ Odoo creează direct o recepție nouă, în starea **Ciornă**, cu toate cantit�
 
 ![Recepția produsului adus la reparat, cu proprietarul completat](images/rep_02_receptie.png)
 
-**Atenție:** completați **Alocare proprietar** înainte de validare. Fără proprietar, Odoo tratează recepția ca pe un retur de marfă, stornează costul vânzării și trece produsul clientului în stocul firmei.
+:::{warning}
+Completați **Alocare proprietar** înainte de validare. Fără proprietar, Odoo tratează recepția ca pe un retur de marfă, stornează costul vânzării și trece produsul clientului în stocul firmei.
+:::
 
 Până la predare, comanda de vânzare arată o cantitate livrată mai mică. Nu creați o notă de credit, deoarece produsul se întoarce la client.
 
@@ -51,7 +53,9 @@ Coloana **Tip** arată ce se întâmplă cu fiecare piesă:
 - **Elimină**: piesa demontată nu se mai folosește. Dacă această linie oprește finalizarea reparației, vedeți „Cazuri speciale”.
 - **Reciclare**: piesa demontată intră în stocul firmei și se poate folosi din nou.
 
-**Atenție:** la **Reciclare**, piesa veche intră în stoc la costul uneia noi. Folosiți opțiunea numai cu acordul clientului și după ce stabiliți valoarea cu contabilul.
+:::{warning}
+La **Reciclare**, piesa veche intră în stoc la costul uneia noi. Folosiți opțiunea numai cu acordul clientului și după ce stabiliți valoarea cu contabilul.
+:::
 
 Dacă reparația se plătește, adăugați manopera în fila **Servicii**, ca să ajungă pe oferta clientului. Descrieți defectul reclamat în fila **Note Reparare**, ca tehnicianul să știe ce verifică.
 
@@ -79,7 +83,9 @@ Dacă reparația se plătește, cereți acordul clientului înainte de a începe
 
 ![Comanda de vânzare creată din reparație, cu piesa și cu manopera](images/rep_08_oferta.png)
 
-**Atenție:** după finalizare, pe comanda de reparație apare și butonul **Factură**, care creează o factură fără ofertă. Această factură poate prelua piesele la prețul de cost, nu la prețul de vânzare. Folosiți oferta sau corectați prețurile înainte de a confirma factura.
+:::{important}
+După finalizare, pe comanda de reparație apare și butonul **Factură**, care creează o factură fără ofertă. Această factură poate prelua piesele la prețul de cost, nu la prețul de vânzare. Folosiți oferta sau corectați prețurile înainte de a confirma factura.
+:::
 
 La o reparație în garanție nu faceți ofertă și nu apăsați **Factură**, deoarece piesele și serviciile au prețul zero.
 

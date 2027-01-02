@@ -13,7 +13,9 @@ Tipul de comandă se definește în **Vânzări → Configurare → Tipuri coman
 
 ![Tipul de comandă Vânzare cu bon fiscal, cu valorile implicite pentru client, jurnal și cele două bife](images/pf_00_tip_comanda.png)
 
-**Atenție:** nu modificați datele clientului **Generic**. Orice modificare poate altera înregistrările contabile. Administratorul poate bifa în setări **Protejează partenerul generic**.
+:::{important}
+Nu modificați datele clientului **Generic**. Orice modificare poate altera înregistrările contabile. Administratorul poate bifa în setări **Protejează partenerul generic**.
+:::
 
 ## 1. Creați oferta
 
@@ -83,7 +85,9 @@ Factura preia încasarea bonului și apare **Plătit**. Odoo mută suma de pe cl
 
 ![Mesajul Nu sunt toate produsele disponibile](images/pf_06_stoc_insuficient.png)
 
-**Atenție:** nu înregistrați încă o dată în contabilitate vânzările de pe raportul Z. Odoo le-a înregistrat deja. Păstrați raportul Z ca document justificativ și verificați că totalul zilei este același.
+:::{important}
+Nu înregistrați încă o dată în contabilitate vânzările de pe raportul Z. Odoo le-a înregistrat deja. Păstrați raportul Z ca document justificativ și verificați că totalul zilei este același.
+:::
 
 Pentru clientul care cere factură de la început, consultați [Vânzarea din magazin cu factură și bon fiscal](vanzarea-din-magazin-cu-factura-si-bon-fiscal.md). Pentru încasările în numerar, consultați **Plafoane de numerar**.
 

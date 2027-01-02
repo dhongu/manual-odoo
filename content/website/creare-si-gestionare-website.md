@@ -44,7 +44,9 @@ Copia apare sub blocul original.
 
 ![Pagina Temă a editorului, cu culorile, tema și fonturile site-ului](images/web_05_tema.png)
 
-**Atenție:** tema se aplică pe tot site-ul. După schimbare, verificați toate paginile.
+:::{important}
+Tema se aplică pe tot site-ul. După schimbare, verificați toate paginile.
+:::
 
 ## 4. Creați o pagină nouă
 

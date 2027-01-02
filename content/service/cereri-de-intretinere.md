@@ -45,7 +45,9 @@ Cererea are o etapă, în bara de sus, și o stare, în dreapta titlului. Etapa 
 
 ![Cererea închisă, cu etapa Reparat, starea Efectuat și data închiderii](images/cmi_07_efectuat.png)
 
-**Atenție:** etapa **Reparat** nu închide singură cererea. Fără starea **Efectuat**, cererea rămâne deschisă, nu intră în calculele de fiabilitate și nu programează revizia următoare.
+:::{warning}
+Etapa **Reparat** nu închide singură cererea. Fără starea **Efectuat**, cererea rămâne deschisă, nu intră în calculele de fiabilitate și nu programează revizia următoare.
+:::
 
 Dacă utilajul nu mai poate fi reparat, apăsați etapa **Rebut**, apoi alegeți starea **Efectuat**. Etapa nu scoate utilajul din contabilitate. Anunțați contabilul, care înregistrează casarea după procesul-verbal întocmit de comisie și aprobat de conducere.
 
@@ -62,7 +64,9 @@ Dacă utilajul nu mai poate fi reparat, apăsați etapa **Rebut**, apoi alegeți
 
 Când treceți revizia în starea **Efectuat**, Odoo creează automat cererea următoare. În exemplu, revizia din 11 ianuarie a generat-o pe cea din 11 februarie.
 
-**Atenție:** cererea următoare apare numai după închiderea celei curente. O revizie rămasă deschisă oprește toată seria, deci verificați periodic cererile depășite.
+:::{important}
+Cererea următoare apare numai după închiderea celei curente. O revizie rămasă deschisă oprește toată seria, deci verificați periodic cererile depășite.
+:::
 
 ## 5. Verificați fiabilitatea utilajului
 

@@ -37,7 +37,9 @@ Odoo deschide o ofertă cu clientul deja completat.
 
 Odoo deschide un mesaj cu oferta atașată în format PDF. Verificați destinatarul și textul. Apoi apăsați **Trimite** în fereastră.
 
-**Atenție:** butonul **Trimite** din fereastră trimite e-mailul clientului. Un e-mail trimis nu mai poate fi retras.
+:::{warning}
+Butonul **Trimite** din fereastră trimite e-mailul clientului. Un e-mail trimis nu mai poate fi retras.
+:::
 
 Pentru detalii despre ofertă, vedeți [Formular de ofertă](../vanzari/formular-de-oferta.md) și [Formular de ofertă - tipărire și trimitere](../vanzari/formular-de-oferta-tiparire.md).
 

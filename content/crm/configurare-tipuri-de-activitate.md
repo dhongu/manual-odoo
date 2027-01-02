@@ -61,7 +61,9 @@ Odoo propune acest tip după ce marcați activitatea ca efectuată. Nu îl plani
 
 ![Fereastra Planifică activitate, cu tipul Apel de revenire selectat](images/tac_04_planificare.png)
 
-**Atenție:** butonul **Efectuat** din această fereastră închide activitatea imediat. Pentru o sarcină viitoare, apăsați **Salvează**.
+:::{important}
+Butonul **Efectuat** din această fereastră închide activitatea imediat. Pentru o sarcină viitoare, apăsați **Salvează**.
+:::
 
 ## 5. Închideți activitatea
 

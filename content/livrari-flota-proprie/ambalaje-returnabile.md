@@ -30,7 +30,9 @@ Creați câte un produs pentru fiecare fel de ladă sau tavă.
 - La **Trasabilitate**, selectați **Prin număr serial unic**.
 - Introduceți în stoc cărucioarele aflate în depozit, fiecare cu numărul lui de serie.
 
-**Sfat:** scrieți același număr și pe cărucior, pe o etichetă pe care șoferul o poate citi.
+:::{tip}
+Scrieți același număr și pe cărucior, pe o etichetă pe care șoferul o poate citi.
+:::
 
 ## 3. Alegeți cum porniți soldurile
 
@@ -64,7 +66,9 @@ Stocul nu se modifică și nu se facturează nimic.
 
 Dacă aveți multe solduri, importați-le dintr-un fișier. Nu puneți în fișier coloana **Tip**.
 
-**Atenție:** o linie salvată nu se mai modifică și nu se șterge. Dacă ați greșit, adăugați o linie nouă, cu diferența.
+:::{important}
+O linie salvată nu se mai modifică și nu se șterge. Dacă ați greșit, adăugați o linie nouă, cu diferența.
+:::
 
 ## 6. Introduceți cărucioarele aflate la clienți
 

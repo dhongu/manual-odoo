@@ -64,7 +64,9 @@ Alegeți moneda în câmpul **Moneda** înainte de confirmare. Odoo ia ultimul c
 
 ## 6. Încasați în numerar și tipăriți chitanța
 
-**Atenție:** la vânzarea cu amănuntul încasată în numerar sau cu cardul emiteți bon fiscal, chiar dacă plătește o firmă. Nu dați chitanță în locul bonului. Folosiți chitanța când nu aveți obligația de bon; dacă nu sunteți sigur, întrebați contabilul.
+:::{warning}
+La vânzarea cu amănuntul încasată în numerar sau cu cardul emiteți bon fiscal, chiar dacă plătește o firmă. Nu dați chitanță în locul bonului. Folosiți chitanța când nu aveți obligația de bon; dacă nu sunteți sigur, întrebați contabilul.
+:::
 
 Chitanța o emite cel care primește banii, în momentul încasării. Se tipărește din încasare. Înainte de a primi numerarul, verificați [plafoanele de numerar](../casierie/02-plafoane-de-numerar.md).
 

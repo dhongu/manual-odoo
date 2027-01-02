@@ -47,7 +47,9 @@ La început, lista arată doar cererile de aprobat și aprobate. Pentru cele res
 
 ![Butoanele Aprobă, Validează și Refuză pe rândurile cererilor](images/tbc_03_aprobare.png)
 
-**Atenție:** **Refuză** respinge cererea imediat, fără fereastră de confirmare și fără motiv. Nu refuzați concediile pe care legea vă obligă să le acordați, de exemplu cel de îngrijitor.
+:::{warning}
+**Refuză** respinge cererea imediat, fără fereastră de confirmare și fără motiv. Nu refuzați concediile pe care legea vă obligă să le acordați, de exemplu cel de îngrijitor.
+:::
 
 Odoo aplică regulile de aprobare ale tipului de concediu. La un tip cu două aprobări, aprobatorul trece cererea în **A doua aprobare**. Un utilizator care poate face și a doua aprobare trece cererea direct în **Aprobat(a)**.
 

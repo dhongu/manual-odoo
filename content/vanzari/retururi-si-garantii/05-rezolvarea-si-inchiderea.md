@@ -34,7 +34,9 @@ Odoo validează transferurile de retur, apoi creează câte o notă de credit pe
 
 Responsabilul cererii primește câte o activitate pentru banii de returnat, pentru produsele care nu au fost în colet și pentru cele venite în plus. Odoo nu face plata către client.
 
-**Atenție:** înainte de plată, verificați cu contabilul dacă factura inițială a fost încasată. Dacă nu, nota scade datoria clientului și returnați doar suma încasată în plus.
+:::{important}
+Înainte de plată, verificați cu contabilul dacă factura inițială a fost încasată. Dacă nu, nota scade datoria clientului și returnați doar suma încasată în plus.
+:::
 
 - Deschideți notele cu butonul **Note de credit** și verificați totalul.
 
@@ -46,7 +48,9 @@ Totalul notelor este egal cu **Total** de pe cerere. Dacă setarea **Taxa de tra
 
 Notele minus factura de taxă dau suma din **De returnat clientului**. Linia de taxă apare și pe comanda inițială a clientului.
 
-**Atenție:** dacă nota este în ciornă, contabilul o confirmă din **Contabilitate → Clienți → Note credit**. Abia atunci ea devine document contabil. Dacă nota intră în RO e-Factura, contabilul o transmite în cel mult 5 zile lucrătoare de la emitere. Termenul curge și pentru notele înregistrate automat.
+:::{important}
+Dacă nota este în ciornă, contabilul o confirmă din **Contabilitate → Clienți → Note credit**. Abia atunci ea devine document contabil. Dacă nota intră în RO e-Factura, contabilul o transmite în cel mult 5 zile lucrătoare de la emitere. Termenul curge și pentru notele înregistrate automat.
+:::
 
 Nota păstrează cota TVA a facturii inițiale. La facturile în valută, nota păstrează și cursul facturii inițiale, chiar dacă modificați data notei.
 

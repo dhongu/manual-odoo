@@ -81,7 +81,9 @@ Opțiunea **Memento de închidere automată** trimite clientului un e-mail înai
 - **Reparații**: creați comenzi de reparație.
 - **Munca de teren**: planificați intervenții la client.
 
-**Atenție:** la salvare, Odoo poate instala aplicații suplimentare pentru opțiunea bifată. Discutați înainte cu administratorul.
+:::{important}
+La salvare, Odoo poate instala aplicații suplimentare pentru opțiunea bifată. Discutați înainte cu administratorul.
+:::
 
 ![Opțiunile din secțiunea După Vânzare](images/hec_07_dupa_vanzare.png)
 

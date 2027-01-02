@@ -24,7 +24,9 @@ Reprezentantul legal sau împuternicitul lui obține datele în portalul REGES, 
 - Deschideți **Setări → Angajator → Utile** și, la **Acces sistem extern**, apăsați **Obține credențialele**.
 - Salvați imediat utilizatorul (ID angajator) și parola.
 
-**Atenție:** fiecare apăsare pe **Obține credențialele** schimbă parola. Parola veche nu mai funcționează.
+:::{warning}
+Fiecare apăsare pe **Obține credențialele** schimbă parola. Parola veche nu mai funcționează.
+:::
 
 ## 2. Configurați accesul în Odoo
 

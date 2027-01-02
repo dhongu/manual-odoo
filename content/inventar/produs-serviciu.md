@@ -16,7 +16,9 @@ O categorie separată ține serviciile departe de conturile de marfă.
 - Înlocuiți contul de venituri propus cu cel indicat de contabil, de regulă **704** pentru servicii prestate.
 - Înlocuiți contul de cheltuieli, de exemplu cu **628** pentru serviciile cumpărate de la terți.
 
-**Atenție:** o categorie nouă pornește de la conturile de marfă, 707 și 607. Dacă nu le schimbați, veniturile din servicii ajung în contul mărfurilor.
+:::{important}
+O categorie nouă pornește de la conturile de marfă, 707 și 607. Dacă nu le schimbați, veniturile din servicii ajung în contul mărfurilor.
+:::
 
 ## 2. Creați serviciul
 

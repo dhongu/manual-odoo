@@ -20,7 +20,9 @@ Prețul calculat este o propunere. Îl puteți modifica pe linia ofertei.
 
 Apare meniul **Liste de prețuri**. Odoo creează lista **Implicit**, în moneda companiei.
 
-**Atenție:** dacă debifați opțiunea, Odoo arhivează toate listele de prețuri active.
+:::{warning}
+Dacă debifați opțiunea, Odoo arhivează toate listele de prețuri active.
+:::
 
 ## 2. Deschideți listele de prețuri
 
@@ -69,7 +71,9 @@ La **Reducere** și **Majorare** aveți și două câmpuri opționale:
 - **Rotunjește la**: Odoo rotunjește prețul la un multiplu al acestei valori.
 - **Adaugă**: o sumă fixă, adăugată după rotunjire. O valoare negativă se scade.
 
-**Sfat:** pentru prețuri terminate în 9,99, completați **Rotunjește la** cu 10 și **Adaugă** cu -0,01.
+:::{tip}
+Pentru prețuri terminate în 9,99, completați **Rotunjește la** cu 10 și **Adaugă** cu -0,01.
+:::
 
 Jos în fereastră, Odoo arată un exemplu de calcul pentru un preț de 100 de lei.
 
@@ -80,7 +84,9 @@ Jos în fereastră, Odoo arată un exemplu de calcul pentru un preț de 100 de l
 - În calendar, apăsați **Limita** pentru a trece de la o singură dată la un interval. Selectați data de început și data de sfârșit.
 - Apăsați **Aplică**.
 
-**Atenție:** datele au și oră. Pentru a include ultima zi, puneți ora de sfârșit 23:59.
+:::{warning}
+Datele au și oră. Pentru a include ultima zi, puneți ora de sfârșit 23:59.
+:::
 
 ![Regula completă: reducere de 10% pentru fotoliu, de la 10 bucăți, cu perioadă de valabilitate](images/vz006_10_introducere_cantitate_minima.png)
 
@@ -116,7 +122,9 @@ Dacă opțiunea **Reduceri** este activă în setări, Odoo arată separat reduc
 
 Puteți selecta altă listă direct pe ofertă. Odoo recalculează atunci prețurile liniilor și reducerile.
 
-**Atenție:** la schimbarea listei, prețurile și reducerile introduse manual se pot pierde. După confirmarea comenzii, lista nu se mai poate schimba.
+:::{warning}
+La schimbarea listei, prețurile și reducerile introduse manual se pot pierde. După confirmarea comenzii, lista nu se mai poate schimba.
+:::
 
 ## 10. Adăugați sau modificați mai multe reguli deodată
 
@@ -160,7 +168,9 @@ Puteți porni și din lista de produse. Bifați produsele și alegeți **Acțiun
 
 Butonul **Aplică formula** apare doar dacă lista are reguli. Câmpurile nebifate rămân neschimbate pe fiecare regulă.
 
-**Atenție:** un calcul nou îl înlocuiește pe cel vechi. De exemplu, prețul fix vechi se pierde.
+:::{warning}
+Un calcul nou îl înlocuiește pe cel vechi. De exemplu, prețul fix vechi se pierde.
+:::
 
 ## 11. Căutați regulile într-o listă separată
 
@@ -193,7 +203,9 @@ Pe o ofertă în lei, Odoo convertește prețul la cursul din data ofertei. Curs
 
 ![Oferta în lei: prețul de 300 de euro apare convertit la 1.500 de lei](images/lp_17_oferta_pret_convertit.png)
 
-**Atenție:** schimbarea monedei nu convertește prețurile existente. De exemplu, 600 de lei devin 600 de euro. Actualizați prețurile produselor după schimbare.
+:::{warning}
+Schimbarea monedei nu convertește prețurile existente. De exemplu, 600 de lei devin 600 de euro. Actualizați prețurile produselor după schimbare.
+:::
 
 La instalare, fiecare companie primește moneda ei. Pe o bază cu o versiune mai veche a modulului, verificați dacă a rămas euro.
 

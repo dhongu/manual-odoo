@@ -43,7 +43,9 @@ Când legătura cu casa de marcat se face prin fișier, browserul descarcă fiș
 
 Odoo înregistrează diferența de numerar în contabilitate. Diferența la card se înregistrează numai dacă jurnalul băncii are completate conturile pentru diferențe. Anunțați contabilul în aceeași zi pentru orice lipsă sau plus.
 
-**Atenție:** nu completați lipsa din banii dumneavoastră și nu scoateți plusul din sertar, deoarece diferența reală nu s-ar mai vedea.
+:::{warning}
+Nu completați lipsa din banii dumneavoastră și nu scoateți plusul din sertar, deoarece diferența reală nu s-ar mai vedea.
+:::
 
 Închideți casa în aceeași zi cu raportul Z, înainte de miezul nopții. Nota contabilă primește data la care închideți casa.
 
@@ -60,7 +62,9 @@ Odoo refuză închiderea dacă o comandă are starea **Eroare fiscalizare**, adi
 - Dacă aparatul este defect, treceți vânzarea în registrul special și dați clientului chitanță. Apoi responsabilul bifează **Eroare justificată** pe comandă.
 - După ce ați rezolvat toate comenzile, reveniți la casă și închideți-o din nou.
 
-**Atenție:** o comandă cu **Stare fiscalizare** goală nu blochează închiderea. Când legătura se face prin fișier, toate comenzile rămân așa, chiar dacă bonul nu a ieșit. De aceea, comparați zilnic comenzile cu casa de marcat.
+:::{important}
+O comandă cu **Stare fiscalizare** goală nu blochează închiderea. Când legătura se face prin fișier, toate comenzile rămân așa, chiar dacă bonul nu a ieșit. De aceea, comparați zilnic comenzile cu casa de marcat.
+:::
 
 ## 5. Verificați sesiunea
 

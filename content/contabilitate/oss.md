@@ -44,7 +44,9 @@ D300 cere și totalul acestor vânzări, fără TVA, pe anul precedent și pe an
 
 ![Setările pragului OSS](images/oss_02_setari.png)
 
-**Atenție:** Codul fiscal fixează echivalentul pragului la 46.337 lei (art. 278^1 alin. (5)), pe când Odoo compară totalul în euro cu 10.000. La un curs de 5,10 lei, suma din lege înseamnă numai 9.085 de euro. Pentru o avertizare mai apropiată de pragul în lei, scrieți în **Prag OSS (EUR/an)** rezultatul împărțirii 46.337 la cel mai mare curs din an. Calculul este aproximativ, deci comparați și totalul în lei. Textele avertizărilor arată în continuare 10.000.
+:::{important}
+Codul fiscal fixează echivalentul pragului la 46.337 lei (art. 278^1 alin. (5)), pe când Odoo compară totalul în euro cu 10.000. La un curs de 5,10 lei, suma din lege înseamnă numai 9.085 de euro. Pentru o avertizare mai apropiată de pragul în lei, scrieți în **Prag OSS (EUR/an)** rezultatul împărțirii 46.337 la cel mai mare curs din an. Calculul este aproximativ, deci comparați și totalul în lei. Textele avertizărilor arată în continuare 10.000.
+:::
 
 ## 3. Urmăriți totalul anului
 

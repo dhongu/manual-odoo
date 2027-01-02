@@ -28,7 +28,9 @@ Dacă este instalată funcția de muncă de teren, formularul are și câmpurile
 
 ## 3. Publicați tura
 
-**Atenție:** la publicare, Odoo trimite angajatului programul prin e-mail. E-mailul nu se poate retrage.
+:::{warning}
+La publicare, Odoo trimite angajatului programul prin e-mail. E-mailul nu se poate retrage.
+:::
 
 - Pentru o singură tură, deschideți tura și apăsați **Publică**.
 

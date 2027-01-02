@@ -27,7 +27,9 @@ Odoo completează și salvează contactul. Completează denumirea, adresa ① (l
 
 Starea de inactiv sau radiat nu se completează în acest moment. Ea vine la prima sincronizare din fila **Monitorizare ANAF** ⑤.
 
-**Atenție:** dacă lăsați CUI-ul în câmpul numelui și părăsiți formularul, contactul se salvează și se completează la fel. Verificați banda **Posibile duplicate**, ca să nu aveți firma de două ori.
+:::{important}
+Dacă lăsați CUI-ul în câmpul numelui și părăsiți formularul, contactul se salvează și se completează la fel. Verificați banda **Posibile duplicate**, ca să nu aveți firma de două ori.
+:::
 
 ## 2. Sincronizați și citiți situația fiscală
 
@@ -70,7 +72,9 @@ Dacă corectați adresa după o sincronizare, sincronizările următoare păstre
 
 Pentru a scoate adresa complet din sincronizare, bifați **Nu actualiza adresa din ANAF** în fila **Monitorizare ANAF**.
 
-**Atenție:** butonul **Actualizează din ANAF** de lângă **TVA** rescrie adresa chiar și cu această bifă. La contactele cu adresă ținută de mână folosiți numai **Sincronizează cu ANAF**.
+:::{warning}
+Butonul **Actualizează din ANAF** de lângă **TVA** rescrie adresa chiar și cu această bifă. La contactele cu adresă ținută de mână folosiți numai **Sincronizează cu ANAF**.
+:::
 
 ## 6. Actualizați mai multe contacte
 

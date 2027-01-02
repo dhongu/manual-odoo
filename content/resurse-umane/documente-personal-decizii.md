@@ -2,7 +2,9 @@
 
 Aici întocmiți actul adițional, deciziile de suspendare și de încetare, cererea de demisie și adeverința de vechime. Contractul este în [Documente de personal](documente-personal.md).
 
-**Atenție:** textele sunt modele uzuale. Cereți consilierului juridic al firmei să le verifice.
+:::{warning}
+Textele sunt modele uzuale. Cereți consilierului juridic al firmei să le verifice.
+:::
 
 ## Înainte de a începe
 

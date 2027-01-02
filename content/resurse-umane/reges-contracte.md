@@ -88,7 +88,9 @@ Odoo are trei acțiuni planificate, inactive după instalare. Administratorul le
 - **REGES: Sincronizare nomenclator COR** actualizează ocupațiile săptămânal.
 - **REGES: Trimitere contracte înainte de termen** trimite zilnic contractele netrimise cu început până mâine.
 
-**Atenție:** a treia acțiune trimite și contractele vechi care în Odoo au starea **Netransmis**. Nu o activați dacă există contracte deja raportate în portal.
+:::{warning}
+A treia acțiune trimite și contractele vechi care în Odoo au starea **Netransmis**. Nu o activați dacă există contracte deja raportate în portal.
+:::
 
 ## Cazuri speciale
 

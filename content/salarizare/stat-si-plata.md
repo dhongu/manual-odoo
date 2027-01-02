@@ -69,7 +69,9 @@ Sunt disponibile formate pentru BT, BRD, BCR, ING, CEC, Raiffeisen, UniCredit, O
 
 Odoo nu trimite fișierul la bancă. Pentru altă bancă, reluați pasul 4 cu formatul ei.
 
-**Atenție:** lotul păstrează un singur fișier, iar fiecare generare îl înlocuiește. Descărcați fiecare fișier înainte de următorul.
+:::{warning}
+Lotul păstrează un singur fișier, iar fiecare generare îl înlocuiește. Descărcați fiecare fișier înainte de următorul.
+:::
 
 ![Lotul cu butonul de descărcare a ultimului fișier generat](images/stat_07_lot_fisier.png)
 
@@ -77,7 +79,9 @@ Odoo nu trimite fișierul la bancă. Pentru altă bancă, reluați pasul 4 cu fo
 
 După ce banca execută plățile, marcați lotul.
 
-**Atenție:** fereastra se poate deschide cu modul **CSV**. În acest mod, marcarea înlocuiește fișierul băncii cu un CSV general.
+:::{important}
+Fereastra se poate deschide cu modul **CSV**. În acest mod, marcarea înlocuiește fișierul băncii cu un CSV general.
+:::
 
 - Pe lot, apăsați **Plătește**.
 - La **Mod**, selectați **Manually** (plată manuală), apoi apăsați **Marcați ca plătit**.

@@ -41,7 +41,9 @@ Factura primește starea **Trimis** și un **Index E- Factură**. Pentru un clie
 
 Odoo preia stările și automat, o dată pe zi. Dacă firma folosește controalele suplimentare, Odoo verifică facturile mai des.
 
-**Atenție:** o factură **Trimis** sau **Validat** nu mai poate fi readusă în ciornă. Pentru o factură **Trimis**, preluați întâi starea.
+:::{important}
+O factură **Trimis** sau **Validat** nu mai poate fi readusă în ciornă. Pentru o factură **Trimis**, preluați întâi starea.
+:::
 
 O factură **Validat** nu se mai modifică. Pentru o corecție, cereți contabilului să emită o notă de credit și, dacă este cazul, o factură nouă. Trimiteți-le și pe acestea în SPV.
 

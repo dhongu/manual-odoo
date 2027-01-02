@@ -33,7 +33,9 @@ Faceți acest pas la început și când apare un cont sau un centru de cost nou.
 
 ![Pagina Mapare centre de cost, cu două coduri legate de conturile analitice](images/ins_02_mapare_centre_cost.png)
 
-**Atenție:** dacă un simbol nu este în mapare, Odoo ia primul cont care începe cu acel simbol, fără mesaj. Un simbol scurt sau greșit poate ajunge astfel pe alt cont. Verificați conturile la pasul 3.
+:::{warning}
+Dacă un simbol nu este în mapare, Odoo ia primul cont care începe cu acel simbol, fără mesaj. Un simbol scurt sau greșit poate ajunge astfel pe alt cont. Verificați conturile la pasul 3.
+:::
 
 ## 2. Pregătiți și importați fișierul
 
@@ -81,7 +83,9 @@ Mesajul **Notă echilibrată** arată că documentul are linii. El nu verifică 
 
 ![Documentul validat, cu butonul Contabilizează](images/ins_05_import_validat.png)
 
-**Atenție:** **Contabilizează** postează direct nota contabilă.
+:::{warning}
+**Contabilizează** postează direct nota contabilă.
+:::
 
 - Apăsați **Contabilizează**.
 - Apăsați **Vezi nota contabilă**.
@@ -112,7 +116,9 @@ Exemplul nu are deducere personală.
 
 ![Elementele analitice, cu centrul de cost și valoarea fiecărei cheltuieli](images/ins_08_elemente_analitice.png)
 
-**Atenție:** și linia de credit primește distribuția analitică. Fără filtrul de mai sus, totalul unui centru de cost iese zero.
+:::{important}
+Și linia de credit primește distribuția analitică. Fără filtrul de mai sus, totalul unui centru de cost iese zero.
+:::
 
 ## Cazuri speciale
 

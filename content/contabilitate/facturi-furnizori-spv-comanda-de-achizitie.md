@@ -46,7 +46,9 @@ Odoo caută întâi o comandă. Dacă nu găsește, creează o cerere de ofertă
 
 ## 4. Recepționați marfa
 
-**Atenție:** recepționați marfa înainte de a crea factura. Altfel factura are cantități zero sau nu se leagă de comandă.
+:::{important}
+Recepționați marfa înainte de a crea factura. Altfel factura are cantități zero sau nu se leagă de comandă.
+:::
 
 - Pe comandă, apăsați **Primire**.
 - Verificați cantitățile primite și apăsați **Validează**.
@@ -65,7 +67,9 @@ Odoo leagă factura de comandă. Pe factură apar butonul **Achiziții** și lin
 - Verificați cantitățile, prețurile și totalul.
 - Verificați coloanele **Cont** și **Taxe**. Contul vine din categoria produsului.
 
-**Atenție:** nu apăsați **Încarcă factură** pe comandă pentru aceeași factură, ca să nu o înregistrați de două ori.
+:::{important}
+Nu apăsați **Încarcă factură** pe comandă pentru aceeași factură, ca să nu o înregistrați de două ori.
+:::
 
 ## 6. Confirmați factura și închideți mesajul
 

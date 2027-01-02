@@ -32,7 +32,9 @@ Apoi, în fila **Ștergere** ① a fiecărei activități, alegeți **La șterge
 
 ![Fila Ștergere a unei activități, cu documentele Odoo legate de contact](images/gdp_registru.png)
 
-**Atenție:** la început lista este goală, deci exportul nu arată nicio comandă sau factură. Adăugați documentele folosite de firmă (de exemplu **Comandă de vânzare**, **Pistă**, **Notă contabilă**) la o activitate cu **Anonimizează**. Un document pus la o activitate cu **Păstrează** blochează ștergerea fără limită de timp. Facturile sunt verificate oricum, prin regula de păstrare.
+:::{important}
+La început lista este goală, deci exportul nu arată nicio comandă sau factură. Adăugați documentele folosite de firmă (de exemplu **Comandă de vânzare**, **Pistă**, **Notă contabilă**) la o activitate cu **Anonimizează**. Un document pus la o activitate cu **Păstrează** blochează ștergerea fără limită de timp. Facturile sunt verificate oricum, prin regula de păstrare.
+:::
 
 Pentru registrul tipărit, bifați activitățile în listă și apăsați **Tipăriți → Registrul activităților de prelucrare**. Citiți PDF-ul înainte să îl predați.
 

@@ -20,7 +20,9 @@ Odoo 20 are un formular standard de retragere pentru site, iar funcția noastră
 
 Pașii 1–7 descriu funcția de retragere. Formularul standard este la [pasul 8](#formularul-standard).
 
-**Atenție:** formularul standard, fără modificări, nu are toate elementele cerute de lege pentru vânzarea online. Nu îl folosiți singur înainte de verificarea juristului.
+:::{important}
+Formularul standard, fără modificări, nu are toate elementele cerute de lege pentru vânzarea online. Nu îl folosiți singur înainte de verificarea juristului.
+:::
 
 ## Înainte de a începe
 
@@ -54,7 +56,9 @@ Unele bunuri nu se pot returna prin retragere, de exemplu cele făcute după spe
 
 Dacă excepția este valabilă pentru o categorie întreagă, selectați-o pe categoria de produse.
 
-**Atenție:** marcați numai produsele care se încadrează într-o excepție din lege. Clientul vede excepția în pagina de retragere.
+:::{warning}
+Marcați numai produsele care se încadrează într-o excepție din lege. Clientul vede excepția în pagina de retragere.
+:::
 
 ## 3. Verificați termenul pe comandă
 
@@ -142,7 +146,9 @@ După trimitere, clientul și colegii primesc câte un e-mail, iar cererea apare
 - Notați pe comandă termenul de rambursare: 14 zile de la data la care clientul a trimis retragerea.
 - Faceți nota de credit și plata ca la pasul 7, fără butonul **Marchează ca rambursat**.
 
-**Atenție:** e-mailul standard vorbește despre anularea comenzii și despre analizarea cererii. Retragerea este însă un drept al clientului și nu are nevoie de aprobare.
+:::{important}
+E-mailul standard vorbește despre anularea comenzii și despre analizarea cererii. Retragerea este însă un drept al clientului și nu are nevoie de aprobare.
+:::
 
 Înainte de publicare, cereți juristului să verifice:
 

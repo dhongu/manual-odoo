@@ -4,7 +4,9 @@ Tabloul arată într-un singur ecran ce aveți de făcut acum și cum a mers per
 
 Spre deosebire de rapoartele standard Odoo din **Vânzări → Raportare**, care analizează date, acest ecran numără lucrurile de urmărit și deschide lista lor. Pentru analiza pe ani, județ sau furnizor, vedeți articolul [Analiza vânzărilor și a facturilor](analiza-vanzarilor-si-facturilor.md).
 
-**Atenție:** cifrele sunt indicatori de lucru. Nu le folosiți ca cifre contabile.
+:::{warning}
+Cifrele sunt indicatori de lucru. Nu le folosiți ca cifre contabile.
+:::
 
 ## Înainte de a începe
 

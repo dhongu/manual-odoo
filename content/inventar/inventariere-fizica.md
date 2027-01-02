@@ -56,7 +56,9 @@ Dacă găsiți un produs care nu apare în listă, adăugați-l.
 - Verificați câmpul **Locație** și selectați locația numărată.
 - Apăsați **Confirmă**.
 
-**Atenție:** dacă nu schimbați locația, produsul poate ajunge pe altă locație decât cea numărată.
+:::{important}
+Dacă nu schimbați locația, produsul poate ajunge pe altă locație decât cea numărată.
+:::
 
 ![Adăugarea unui produs găsit pe raft, cu locația Raft C](images/inv_05_adaugare_produs.png)
 
@@ -104,7 +106,9 @@ Dacă firma folosește documentele de inventariere, Odoo creează și un documen
 
 Aplicarea diferențelor schimbă cantitatea și valoarea stocului. Un minus scade valoarea stocului, un plus o crește. În funcție de configurarea firmei, Odoo creează nota contabilă la aplicare. Altfel, diferența se înregistrează la închiderea stocului.
 
-**Atenție:** nota creată la aplicare are data zilei în care aplicați, nu **Data inventarierii**. Aplicați diferențele în luna la care se referă inventarul. Înainte de aplicare, trimiteți contabilului lista diferențelor.
+:::{important}
+Nota creată la aplicare are data zilei în care aplicați, nu **Data inventarierii**. Aplicați diferențele în luna la care se referă inventarul. Înainte de aplicare, trimiteți contabilului lista diferențelor.
+:::
 
 Dacă firma folosește închiderea de inventar pentru România, nu apăsați **Generare note contabile** pe documentul creat din această listă. Diferența poate fi deja înregistrată, iar butonul o poate înregistra a doua oară. Anunțați contabilul.
 

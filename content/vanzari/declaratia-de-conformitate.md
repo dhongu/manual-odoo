@@ -6,7 +6,9 @@ Articolul este pentru responsabilul de calitate, gestionar și operatorul de fac
 
 La prima tipărire, Odoo creează declarația și îi dă un număr de forma DC/00001. La tipăririle următoare, Odoo folosește din nou aceeași declarație.
 
-**Atenție:** textul declarației este fix. Această declarație nu înlocuiește declarația UE de conformitate pentru produsele cu marcaj CE. Dacă un client cere alt formular, aveți nevoie de un raport separat.
+:::{important}
+Textul declarației este fix. Această declarație nu înlocuiește declarația UE de conformitate pentru produsele cu marcaj CE. Dacă un client cere alt formular, aveți nevoie de un raport separat.
+:::
 
 ## Înainte de a începe
 
@@ -54,7 +56,9 @@ Declarația tipărește doar referințele completate.
 
 Data producerii devine data declarației lotului. La loturile cu dată de expirare, ea este și data planului de control al calității. **Data producere** nu modifică data expirării.
 
-**Atenție:** completați data înainte de prima tipărire. Declarația păstrează data pe care o are la creare. Dacă ștergeți data, Odoo pune la loc data creării lotului.
+:::{important}
+Completați data înainte de prima tipărire. Declarația păstrează data pe care o are la creare. Dacă ștergeți data, Odoo pune la loc data creării lotului.
+:::
 
 ![Formularul unui lot, cu câmpul Data producere în secțiunea Informații](images/dcf_02_lot_data_producere.png)
 
@@ -108,7 +112,9 @@ Folosiți acest formular dacă clientul vrea un singur document pentru toată li
 
 Folosiți formularul doar pentru produsele la care firma poate susține acest angajament. Responsabilul de calitate aprobă folosirea lui.
 
-**Atenție:** nu folosiți formularul la produsele cu dată limită de consum. Păstrați o copie a documentului semnat.
+:::{important}
+Nu folosiți formularul la produsele cu dată limită de consum. Păstrați o copie a documentului semnat.
+:::
 
 Documentul arată compania, punctul de lucru al depozitului, comanda clientului și un tabel cu produsele. Coloana **Condiții de păstrare și transport** preia textul din **Standarde** de pe produs.
 
@@ -147,7 +153,9 @@ Declarațiile create anterior din recepții sau din facturi de furnizor rămân 
 
 În formularul unei declarații puteți corecta **Produs**, **Lot** și **Data Declarație**. Referințele de calitate doar se afișează. Le modificați pe produs.
 
-**Atenție:** o declarație retipărită arată referințele actuale ale produsului și codul actual al companiei, nu cele de la prima tipărire.
+:::{important}
+O declarație retipărită arată referințele actuale ale produsului și codul actual al companiei, nu cele de la prima tipărire.
+:::
 
 Pentru a retipări, apăsați meniul **⋮** și selectați **Tipăriți → Declarație de conformitate**.
 

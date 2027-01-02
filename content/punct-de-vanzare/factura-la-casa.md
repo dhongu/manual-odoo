@@ -18,7 +18,9 @@ Un client firmă poate primi factura direct din punctul de vânzare, fără să 
 
 Dacă firma nu există, apăsați **Creează** și completați codul fiscal, denumirea și adresa completă, așa cum trebuie să apară pe factură.
 
-**Atenție:** verificați firma înainte de plată. Factura se emite pe clientul ales, iar după validare el nu se mai poate schimba de la casă.
+:::{important}
+Verificați firma înainte de plată. Factura se emite pe clientul ales, iar după validare el nu se mai poate schimba de la casă.
+:::
 
 ## 2. Încasați cu factură
 
@@ -31,7 +33,9 @@ Dacă firma nu există, apăsați **Creează** și completați codul fiscal, den
 
 Odoo emite factura odată cu validarea. Dacă vreți ca documentul PDF să se descarce singur la casă, administratorul bifează **Descarcă factura** în setări, secțiunea **Contabilitate**. Bonul fiscal pleacă la casa de marcat, ca la orice vânzare.
 
-**Atenție:** de la o firmă încasați în numerar cel mult 5.000 lei pe zi, iar la magazinele cash and carry cel mult 10.000 lei. Nu împărțiți o factură mai mare în mai multe încasări în numerar.
+:::{important}
+De la o firmă încasați în numerar cel mult 5.000 lei pe zi, iar la magazinele cash and carry cel mult 10.000 lei. Nu împărțiți o factură mai mare în mai multe încasări în numerar.
+:::
 
 ## 3. Verificați factura
 
@@ -59,7 +63,9 @@ Folosiți acest pas când clientul cere factura după ce a primit bonul. Factura
 
 Factura primește data la care o emiteți, chiar dacă vânzarea este din altă zi. Dacă vânzarea este deja în nota contabilă comună, Odoo o stornează separat, la data facturii. Nota inițială nu se schimbă, iar TVA-ul rămâne în luna vânzării.
 
-**Atenție:** emiteți factura cel târziu în ziua 15 a lunii următoare vânzării. Dacă termenul a trecut, anunțați contabilul.
+:::{warning}
+Emiteți factura cel târziu în ziua 15 a lunii următoare vânzării. Dacă termenul a trecut, anunțați contabilul.
+:::
 
 Puteți face aceeași operațiune și la casă: apăsați **Comenzi**, alegeți filtrul **Plătit**, selectați comanda și apăsați **Factură**.
 

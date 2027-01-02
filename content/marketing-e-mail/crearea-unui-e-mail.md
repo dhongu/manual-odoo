@@ -66,7 +66,9 @@ Apar și alte opțiuni, după aplicațiile instalate. Pentru ele, câmpul **Dome
 - În **Destinatari**, scrieți adresa dumneavoastră.
 - Apăsați **Trimite test**.
 
-**Atenție:** testul trimite un e-mail real la adresele din câmp.
+:::{warning}
+Testul trimite un e-mail real la adresele din câmp.
+:::
 
 ![Fereastra Test mail, cu adresa completată și butonul Trimite test](images/mem_06_test.png)
 
@@ -86,7 +88,9 @@ Pentru trimiterea imediată:
 - Citiți fereastra de confirmare.
 - Apăsați **Trimite la toți** sau **Abandonează**.
 
-**Atenție:** un e-mail trimis nu mai poate fi retras. Verificați lista, subiectul și textul.
+:::{warning}
+Un e-mail trimis nu mai poate fi retras. Verificați lista, subiectul și textul.
+:::
 
 ![Fereastra de confirmare, cu butoanele Trimite la toți și Abandonează](images/mem_08_confirmare_trimitere.png)
 

@@ -13,7 +13,9 @@ Dacă firma folosește această funcție, Odoo completează comanda de achiziți
 
 Dacă identifică toate liniile după cod sau cod de bare și totalul corespunde, Odoo importă direct. Afișează notificarea **Factură importată**. Altfel deschide fereastra **Import factură**.
 
-**Atenție:** importul schimbă cantitatea și prețul din comandă după factură, chiar și pe o comandă confirmată. Totalul corespunde după schimbare, deci importul direct nu vă întreabă. Comparați comanda cu factura și citiți istoricul comenzii.
+:::{warning}
+Importul schimbă cantitatea și prețul din comandă după factură, chiar și pe o comandă confirmată. Totalul corespunde după schimbare, deci importul direct nu vă întreabă. Comparați comanda cu factura și citiți istoricul comenzii.
+:::
 
 ## 2. Verificați previzualizarea
 

@@ -2,7 +2,9 @@
 
 Îmbinarea unește contactele duplicate într-o singură fișă. Documentele fișelor absorbite trec pe fișa păstrată.
 
-**Atenție:** îmbinarea este definitivă. Fișele absorbite se șterg. Verificați că sunt aceeași persoană sau aceeași firmă.
+:::{danger}
+Îmbinarea este definitivă. Fișele absorbite se șterg. Verificați că sunt aceeași persoană sau aceeași firmă.
+:::
 
 Îmbinarea mută și facturile din lunile închise. Declarațiile și e-Facturile deja trimise nu se modifică.
 

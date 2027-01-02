@@ -2,7 +2,9 @@
 
 Odoo întocmește documentele de personal din fișa angajatului: contractul, actul adițional, deciziile, cererea de demisie și adeverința de vechime. Fiecare document primește număr și PDF.
 
-**Atenție:** modelul de contract nu cuprinde toate elementele obligatorii din Ordinul 2.171/2022. Completați-l și cereți verificarea consilierului juridic înainte de folosire.
+:::{important}
+Modelul de contract nu cuprinde toate elementele obligatorii din Ordinul 2.171/2022. Completați-l și cereți verificarea consilierului juridic înainte de folosire.
+:::
 
 Acest articol arată contractul individual de muncă. Celelalte documente sunt în [Acte adiționale, decizii și adeverințe](documente-personal-decizii.md).
 

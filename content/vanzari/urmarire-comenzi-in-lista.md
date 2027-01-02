@@ -41,7 +41,9 @@ Rândurile verzi sunt ofertele și comenzile pregătite. În căutare, filtrul *
 
 La oferte, stocul disponibil este cel din gestiune, minus ce aveți deja de livrat. Indicatorul se actualizează și la recepția mărfii, dar nu o rezervă. Comenzile facturate integral și cele anulate nu sunt verzi.
 
-**Atenție:** o linie de serviciu nu are stoc. La a doua politică, o ofertă cu transport nu devine verde. La prima politică, o secțiune sau o notă poate face oferta verde fără stoc.
+:::{note}
+O linie de serviciu nu are stoc. La a doua politică, o ofertă cu transport nu devine verde. La prima politică, o secțiune sau o notă poate face oferta verde fără stoc.
+:::
 
 ![Lista ofertelor filtrată după Este gata, cu rândurile afișate în verde](images/urm_09_lista_este_gata.png)
 

@@ -26,7 +26,9 @@ Odoo poate prelua singur cursurile de la BNR, deci nu mai trebuie să le introdu
 - La **Interval** ②, alegeți **Zilnic**. Cu **Manual**, cursurile se aduc doar când apăsați butonul de actualizare.
 - Verificați data de la **Următoarea execuție** ③, apoi apăsați **Salvează**.
 
-**Atenție:** cursul BNR preluat automat primește data din ziua următoare publicării, deci se aplică cu o zi mai târziu. De exemplu, o factură de vineri poate primi cursul publicat miercuri, nu joi. Înainte de a confirma un document în valută, comparați cursul cu cel publicat de BNR în ultima zi bancară dinaintea operațiunii. Dacă diferă, întrebați contabilul.
+:::{warning}
+Cursul BNR preluat automat primește data din ziua următoare publicării, deci se aplică cu o zi mai târziu. De exemplu, o factură de vineri poate primi cursul publicat miercuri, nu joi. Înainte de a confirma un document în valută, comparați cursul cu cel publicat de BNR în ultima zi bancară dinaintea operațiunii. Dacă diferă, întrebați contabilul.
+:::
 
 ![Cursurile valutare automate, cu serviciul, intervalul și următoarea execuție](images/val_03_automat.png)
 
@@ -39,7 +41,9 @@ Odoo poate prelua singur cursurile de la BNR, deci nu mai trebuie să le introdu
 
 ![Cursurile monedei EUR, cu data și valoarea în lei](images/val_02_curs.png)
 
-**Atenție:** nu scrieți cursul în coloana **Unitate/Bază**. Ea arată câți euro valorează un leu, deci o valoare ca 5,12 ar strica toate conversiile.
+:::{warning}
+Nu scrieți cursul în coloana **Unitate/Bază**. Ea arată câți euro valorează un leu, deci o valoare ca 5,12 ar strica toate conversiile.
+:::
 
 ## 4. Folosiți moneda pe documente
 

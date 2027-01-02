@@ -46,7 +46,9 @@ Când toate cantitățile sunt complete, liniile devin verzi.
 
 ## 5. Validați recepția
 
-**Atenție:** dacă nu ați scanat nicio bucată, **Validează** primește toate cantitățile comandate. Numărați întâi marfa prin scanare.
+:::{warning}
+Dacă nu ați scanat nicio bucată, **Validează** primește toate cantitățile comandate. Numărați întâi marfa prin scanare.
+:::
 
 - Verificați cantitățile.
 - Apăsați **Validează**.
