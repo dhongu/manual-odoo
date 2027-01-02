@@ -5,7 +5,7 @@
     <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
 
 <link rel="alternate" hreflang="ro" href="https://dhongu.github.io/manual-odoo/20.0/contabilitate/banca-si-incasari.html">
-<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/banca-si-incasari.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Reconcilieri extrase standard Odoo" href="reconcilieri-extrase-standard-odoo.html"><link rel="prev" title="Importul facturii pe comanda de achiziție" href="importul-facturii-pe-comanda-de-achizitie.html">
+<link rel="alternate" hreflang="en" href="https://dhongu.github.io/manual-odoo/20.0/en/contabilitate/banca-si-incasari.html"><link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Căutare" href="../search.html"><link rel="next" title="Importul extraselor bancare" href="importul-extraselor-bancare.html"><link rel="prev" title="Importul facturii pe comanda de achiziție" href="importul-facturii-pe-comanda-de-achizitie.html">
         <link rel="canonical" href="https://dhongu.github.io/manual-odoo/20.0/contabilitate/banca-si-incasari.html">
         <link rel="prefetch" href="../_static/terrabit_logo.svg" as="image">
         <link rel="prefetch" href="../_static/terrabit_logo_dark.svg" as="image">
@@ -299,6 +299,7 @@
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../contacte.html">Contacte</a><input aria-label="Afișează sau ascunde capitolul Contacte" class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" role="switch" type="checkbox"/><label for="toctree-checkbox-10"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../contacte/gestionare-contacte.html">Gestionare contacte</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/date-anaf.html">Preluarea datelor firmelor din ANAF</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../contacte/date-comerciale-contact.html">Datele comerciale și de facturare ale contactului</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../contacte/date-personale-si-partener-generic.html">Datele personale și partenerul generic</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../contacte/imbinare-contacte.html">Îmbinare contacte</a></li>
@@ -396,6 +397,8 @@
 <li class="toctree-l2 has-children"><a class="reference internal" href="../achizitii/comenzi-receptii-si-facturi.html">Comenzi, recepții și facturi</a><input aria-label="Afișează sau ascunde capitolul Comenzi, recepții și facturi" class="toctree-checkbox" id="toctree-checkbox-22" name="toctree-checkbox-22" role="switch" type="checkbox"/><label for="toctree-checkbox-22"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/achizitie-integrala-produse-stocabile.html">Achiziție integrală produse stocabile</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.html">Achiziție produse stocabile cu recepție pe bază de aviz</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/import-factura.html">Importul facturii de furnizor din XML</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/import-factura-ai.html">Importul facturii de furnizor cu AI: PDF și potrivirea produselor</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/achizitie-de-servicii.html">Achiziție de servicii</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/achizitie-produse-in-alta-moneda.html">Achiziție produse în altă monedă</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/comanda-in-eur-factura-in-lei.html">Comandă în EUR, factură în lei</a></li>
@@ -512,6 +515,8 @@
 </ul>
 </li>
 <li class="toctree-l2 current has-children current-page"><a class="current reference internal" href="#">Bancă și încasări</a><input aria-label="Afișează sau ascunde capitolul Bancă și încasări" checked="" class="toctree-checkbox" id="toctree-checkbox-38" name="toctree-checkbox-38" role="switch" type="checkbox"/><label for="toctree-checkbox-38"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="importul-extraselor-bancare.html">Importul extraselor bancare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="importul-extraselor-excel-csv.html">Importul extraselor din Excel și CSV</a></li>
 <li class="toctree-l3"><a class="reference internal" href="reconcilieri-extrase-standard-odoo.html">Reconcilieri extrase standard Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="modele-de-reconciliere.html">Modele de reconciliere</a></li>
 <li class="toctree-l3"><a class="reference internal" href="import-extrase-bancare.html">Plata salariilor în extrasele bancare</a></li>
@@ -528,6 +533,7 @@
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="facturi-avansuri-si-plati.html">Facturi, avansuri și plăți</a><input aria-label="Afișează sau ascunde capitolul Facturi, avansuri și plăți" class="toctree-checkbox" id="toctree-checkbox-40" name="toctree-checkbox-40" role="switch" type="checkbox"/><label for="toctree-checkbox-40"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="factura-romaneasca.html">Factura și chitanța în format românesc</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inregistrare-avans-client-pe-pro-forma.html">Înregistrare avans client pe pro-formă</a></li>
 <li class="toctree-l3"><a class="reference internal" href="facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.html">Facturi de avans cu TVA – Clienți (419) și Furnizori (4091)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inregistrare-plata-bon-fiscal-cu-cui.html">Înregistrare plată bon fiscal cu CUI</a></li>
@@ -840,6 +846,8 @@
 <span id="bancă-și-încasări"></span><h1>Bancă și încasări<a class="headerlink" href="#banca-si-incasari" title="Link to this heading">¶</a></h1>
 <div class="toctree-wrapper compound">
 <ul>
+<li class="toctree-l1"><a class="reference internal" href="importul-extraselor-bancare.html">Importul extraselor bancare</a></li>
+<li class="toctree-l1"><a class="reference internal" href="importul-extraselor-excel-csv.html">Importul extraselor din Excel și CSV</a></li>
 <li class="toctree-l1"><a class="reference internal" href="reconcilieri-extrase-standard-odoo.html">Reconcilieri extrase standard Odoo</a></li>
 <li class="toctree-l1"><a class="reference internal" href="modele-de-reconciliere.html">Modele de reconciliere</a></li>
 <li class="toctree-l1"><a class="reference internal" href="import-extrase-bancare.html">Plata salariilor în extrasele bancare</a></li>
@@ -854,12 +862,12 @@
       <footer>
         
         <div class="related-pages">
-          <a class="next-page" href="reconcilieri-extrase-standard-odoo.html">
+          <a class="next-page" href="importul-extraselor-bancare.html">
               <div class="page-info">
                 <div class="context">
                   <span>Următorul</span>
                 </div>
-                <div class="title">Reconcilieri extrase standard Odoo</div>
+                <div class="title">Importul extraselor bancare</div>
               </div>
               <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
             </a>

@@ -299,6 +299,7 @@
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../contacte.html">Contacts</a><input aria-label="Toggle navigation of Contacts" class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" role="switch" type="checkbox"/><label for="toctree-checkbox-10"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../contacte/gestionare-contacte.html">Manage contacts</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/date-anaf.html">Get company data from ANAF</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../contacte/date-comerciale-contact.html">Commercial and invoicing data of a contact</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../contacte/date-personale-si-partener-generic.html">Personal data and the generic partner</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../contacte/imbinare-contacte.html">Merge contacts</a></li>
@@ -396,6 +397,8 @@
 <li class="toctree-l2 has-children"><a class="reference internal" href="../achizitii/comenzi-receptii-si-facturi.html">Orders, receipts and bills</a><input aria-label="Toggle navigation of Orders, receipts and bills" class="toctree-checkbox" id="toctree-checkbox-22" name="toctree-checkbox-22" role="switch" type="checkbox"/><label for="toctree-checkbox-22"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/achizitie-integrala-produse-stocabile.html">Full purchase of storable products</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.html">Purchase of storable products with receipt on delivery notice</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/import-factura.html">Import a vendor invoice from XML</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/import-factura-ai.html">Import a vendor invoice with AI: PDF and product matching</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/achizitie-de-servicii.html">Purchase of services</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/achizitie-produse-in-alta-moneda.html">Purchase of products in another currency</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/comanda-in-eur-factura-in-lei.html">Order in EUR, bill in lei</a></li>
@@ -512,6 +515,8 @@
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="banca-si-incasari.html">Bank and receipts</a><input aria-label="Toggle navigation of Bank and receipts" class="toctree-checkbox" id="toctree-checkbox-38" name="toctree-checkbox-38" role="switch" type="checkbox"/><label for="toctree-checkbox-38"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="importul-extraselor-bancare.html">Importing bank statements</a></li>
+<li class="toctree-l3"><a class="reference internal" href="importul-extraselor-excel-csv.html">Importing statements from Excel and CSV</a></li>
 <li class="toctree-l3"><a class="reference internal" href="reconcilieri-extrase-standard-odoo.html">Bank statement reconciliation, standard Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="modele-de-reconciliere.html">Reconciliation models</a></li>
 <li class="toctree-l3"><a class="reference internal" href="import-extrase-bancare.html">Salary payments in bank statements</a></li>
@@ -528,6 +533,7 @@
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="facturi-avansuri-si-plati.html">Invoices, advances and payments</a><input aria-label="Toggle navigation of Invoices, advances and payments" class="toctree-checkbox" id="toctree-checkbox-40" name="toctree-checkbox-40" role="switch" type="checkbox"/><label for="toctree-checkbox-40"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="factura-romaneasca.html">Invoice and receipt in the Romanian format</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inregistrare-avans-client-pe-pro-forma.html">Record a customer advance on a pro forma</a></li>
 <li class="toctree-l3"><a class="reference internal" href="facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.html">Advance invoices with VAT – Customers (419) and Vendors (4091)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inregistrare-plata-bon-fiscal-cu-cui.html">Record the payment of a fiscal receipt with the VAT number</a></li>
@@ -860,6 +866,7 @@
 <li><p>In <strong>Interval</strong> ②, select <strong>Daily</strong>. With <strong>Manual</strong>, the rates are brought in only when you click the update button.</p></li>
 <li><p>Check the date in <strong>Next Run</strong> ③, then click <strong>Save</strong>.</p></li>
 </ul>
+<p><strong>Warning:</strong> the BNR (National Bank of Romania) rate that Odoo imports automatically gets the date of the day after publication, so it applies one day later. For example, an invoice dated Friday can get the rate published on Wednesday, not on Thursday. Before you confirm a document in a foreign currency, compare its rate with the one that the BNR published on the last banking day before the transaction. If they differ, ask the accountant.</p>
 <p><img alt="Automatic currency rates, with the service, interval and next run" src="../_images/val_03_automat.png" /></p>
 </section>
 <section id="verificati-sau-introduceti-cursul-manual">
@@ -867,7 +874,7 @@
 <ul class="simple">
 <li><p>Open the currency from the list of currencies and check that it is active ①.</p></li>
 <li><p>On the <strong>Rates</strong> tab, check the date and the rate of the newest lines, so that you know whether the update works.</p></li>
-<li><p>To enter a rate, click <strong>Add a line</strong> ② and fill in the day after publication. The rate published on Friday is entered with the date of Saturday and applies up to and including Monday.</p></li>
+<li><p>To enter a rate, click <strong>Add a line</strong> ② and fill in the publication date. Odoo applies a rate only to documents dated after it. Enter the rate published on Friday with the date of Friday; it applies from Saturday up to and including Monday.</p></li>
 <li><p>Enter the rate in the <strong>Base/Unit</strong> column ③, for example <strong>5.12</strong> lei for one euro. The other column is calculated automatically.</p></li>
 </ul>
 <p><img alt="The rates of the EUR currency, with the date and the value in lei" src="../_images/val_02_curs.png" /></p>
@@ -879,7 +886,7 @@
 <li><p>Select the currency on the invoice before you add the lines, so that the prices are entered directly in foreign currency.</p></li>
 <li><p>Check the rate used, especially on received bills with an older date.</p></li>
 </ul>
-<p>If there is no rate on the day of the document, Odoo uses the last rate before it, for example on weekends or holidays.</p>
+<p>Odoo uses the last rate dated before the document. After a weekend or a public holiday, this is the rate of the last banking day before it.</p>
 <p>When the invoice is paid, the rate is usually different, and Odoo records the difference by itself in the <strong>Exchange Difference</strong> journal.</p>
 </section>
 <section id="urmariti-soldurile-in-valuta">

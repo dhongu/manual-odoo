@@ -299,6 +299,7 @@
 </li>
 <li class="toctree-l1 has-children"><a class="reference internal" href="../contacte.html">Contacte</a><input aria-label="Afișează sau ascunde capitolul Contacte" class="toctree-checkbox" id="toctree-checkbox-10" name="toctree-checkbox-10" role="switch" type="checkbox"/><label for="toctree-checkbox-10"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l2"><a class="reference internal" href="../contacte/gestionare-contacte.html">Gestionare contacte</a></li>
+<li class="toctree-l2"><a class="reference internal" href="../contacte/date-anaf.html">Preluarea datelor firmelor din ANAF</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../contacte/date-comerciale-contact.html">Datele comerciale și de facturare ale contactului</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../contacte/date-personale-si-partener-generic.html">Datele personale și partenerul generic</a></li>
 <li class="toctree-l2"><a class="reference internal" href="../contacte/imbinare-contacte.html">Îmbinare contacte</a></li>
@@ -396,6 +397,8 @@
 <li class="toctree-l2 has-children"><a class="reference internal" href="../achizitii/comenzi-receptii-si-facturi.html">Comenzi, recepții și facturi</a><input aria-label="Afișează sau ascunde capitolul Comenzi, recepții și facturi" class="toctree-checkbox" id="toctree-checkbox-22" name="toctree-checkbox-22" role="switch" type="checkbox"/><label for="toctree-checkbox-22"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/achizitie-integrala-produse-stocabile.html">Achiziție integrală produse stocabile</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/achizitie-produse-stocabile-cu-receptie-pe-baza-de-aviz.html">Achiziție produse stocabile cu recepție pe bază de aviz</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/import-factura.html">Importul facturii de furnizor din XML</a></li>
+<li class="toctree-l3"><a class="reference internal" href="../achizitii/import-factura-ai.html">Importul facturii de furnizor cu AI: PDF și potrivirea produselor</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/achizitie-de-servicii.html">Achiziție de servicii</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/achizitie-produse-in-alta-moneda.html">Achiziție produse în altă monedă</a></li>
 <li class="toctree-l3"><a class="reference internal" href="../achizitii/comanda-in-eur-factura-in-lei.html">Comandă în EUR, factură în lei</a></li>
@@ -512,6 +515,8 @@
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="banca-si-incasari.html">Bancă și încasări</a><input aria-label="Afișează sau ascunde capitolul Bancă și încasări" class="toctree-checkbox" id="toctree-checkbox-38" name="toctree-checkbox-38" role="switch" type="checkbox"/><label for="toctree-checkbox-38"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="importul-extraselor-bancare.html">Importul extraselor bancare</a></li>
+<li class="toctree-l3"><a class="reference internal" href="importul-extraselor-excel-csv.html">Importul extraselor din Excel și CSV</a></li>
 <li class="toctree-l3"><a class="reference internal" href="reconcilieri-extrase-standard-odoo.html">Reconcilieri extrase standard Odoo</a></li>
 <li class="toctree-l3"><a class="reference internal" href="modele-de-reconciliere.html">Modele de reconciliere</a></li>
 <li class="toctree-l3"><a class="reference internal" href="import-extrase-bancare.html">Plata salariilor în extrasele bancare</a></li>
@@ -528,6 +533,7 @@
 </ul>
 </li>
 <li class="toctree-l2 has-children"><a class="reference internal" href="facturi-avansuri-si-plati.html">Facturi, avansuri și plăți</a><input aria-label="Afișează sau ascunde capitolul Facturi, avansuri și plăți" class="toctree-checkbox" id="toctree-checkbox-40" name="toctree-checkbox-40" role="switch" type="checkbox"/><label for="toctree-checkbox-40"><span class="icon"><svg><use href="#svg-arrow-right"></use></svg></span></label><ul>
+<li class="toctree-l3"><a class="reference internal" href="factura-romaneasca.html">Factura și chitanța în format românesc</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inregistrare-avans-client-pe-pro-forma.html">Înregistrare avans client pe pro-formă</a></li>
 <li class="toctree-l3"><a class="reference internal" href="facturi-de-avans-cu-tva-clienti-419-si-furnizori-4091.html">Facturi de avans cu TVA – Clienți (419) și Furnizori (4091)</a></li>
 <li class="toctree-l3"><a class="reference internal" href="inregistrare-plata-bon-fiscal-cu-cui.html">Înregistrare plată bon fiscal cu CUI</a></li>
@@ -865,6 +871,7 @@
 <li><p>La <strong>Interval</strong> ②, alegeți <strong>Zilnic</strong>. Cu <strong>Manual</strong>, cursurile se aduc doar când apăsați butonul de actualizare.</p></li>
 <li><p>Verificați data de la <strong>Următoarea execuție</strong> ③, apoi apăsați <strong>Salvează</strong>.</p></li>
 </ul>
+<p><strong>Atenție:</strong> cursul BNR preluat automat primește data din ziua următoare publicării, deci se aplică cu o zi mai târziu. De exemplu, o factură de vineri poate primi cursul publicat miercuri, nu joi. Înainte de a confirma un document în valută, comparați cursul cu cel publicat de BNR în ultima zi bancară dinaintea operațiunii. Dacă diferă, întrebați contabilul.</p>
 <p><img alt="Cursurile valutare automate, cu serviciul, intervalul și următoarea execuție" src="../_images/val_03_automat.png" /></p>
 </section>
 <section id="verificati-sau-introduceti-cursul-manual">
@@ -872,7 +879,7 @@
 <ul class="simple">
 <li><p>Deschideți moneda din lista de valute și verificați că este activă ①.</p></li>
 <li><p>Pe pagina <strong>Tarife</strong>, verificați data și cursul celor mai noi linii, ca să știți dacă actualizarea funcționează.</p></li>
-<li><p>Pentru a introduce un curs, apăsați <strong>Adăugă o linie</strong> ② și completați ziua următoare publicării. Cursul publicat vineri se scrie cu data de sâmbătă și se aplică până luni inclusiv.</p></li>
+<li><p>Pentru a introduce un curs, apăsați <strong>Adăugă o linie</strong> ② și completați data publicării. Odoo aplică un curs numai documentelor de după data lui. Cursul publicat vineri se scrie cu data de vineri și se aplică de sâmbătă până luni inclusiv.</p></li>
 <li><p>Scrieți cursul în coloana <strong>Bază/Unitate</strong> ③, de exemplu <strong>5,12</strong> lei pentru un euro. Cealaltă coloană se calculează singură.</p></li>
 </ul>
 <p><img alt="Cursurile monedei EUR, cu data și valoarea în lei" src="../_images/val_02_curs.png" /></p>
@@ -884,7 +891,7 @@
 <li><p>Alegeți moneda pe factură înainte de a adăuga liniile, ca prețurile să fie introduse direct în valută.</p></li>
 <li><p>Verificați cursul folosit, mai ales la facturile primite cu dată mai veche.</p></li>
 </ul>
-<p>Dacă nu există curs în ziua documentului, Odoo folosește ultimul curs dinaintea ei, de exemplu în weekend sau de sărbători.</p>
+<p>Odoo folosește ultimul curs cu dată anterioară documentului. După un weekend sau o sărbătoare, acesta este cursul din ultima zi bancară dinainte.</p>
 <p>La plata facturii, cursul este de obicei altul, iar Odoo înregistrează singur diferența în jurnalul <strong>Diferență curs</strong>.</p>
 </section>
 <section id="urmariti-soldurile-in-valuta">
