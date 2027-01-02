@@ -1,0 +1,265 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Import și export de linii pe achiziții, transferuri, inventar și producție"
+msgstr "Import and export lines on purchases, transfers, inventory and manufacturing"
+
+msgid "Pașii de bază ai ferestrei **Import linii** sunt descriși în [Importul liniilor de document din Excel](import-linii.md): fișierul, coloanele, previzualizarea și maparea salvată. Aici găsiți ce diferă pe fiecare document și cum exportați liniile în Excel."
+msgstr "The basic steps of the **Import Lines** window are described in [Import document lines from Excel](import-linii.md): the file, the columns, the preview and the saved mapping. Here you find what differs on each document and how to export the lines to Excel."
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Document"
+msgstr "Document"
+
+msgid "Buton"
+msgstr "Button"
+
+msgid "Când apare"
+msgstr "When it appears"
+
+msgid "Coloane opționale"
+msgstr "Optional columns"
+
+msgid "Cerere de ofertă de achiziție"
+msgstr "Purchase request for quotation"
+
+msgid "**Import linii**"
+msgstr "**Import Lines**"
+
+msgid "înainte de confirmare"
+msgstr "before confirmation"
+
+msgid "preț, reducere, unitate, descriere"
+msgstr "price, discount, unit, description"
+
+msgid "Recepție, livrare, transfer intern"
+msgstr "Receipt, delivery, internal transfer"
+
+msgid "până la validare"
+msgstr "until validation"
+
+msgid "unitate, lot, descriere"
+msgstr "unit, lot, description"
+
+msgid "Inventariere fizică"
+msgstr "Physical inventory"
+
+msgid "**Import cantități numărate**"
+msgstr "**Import Counts**"
+
+msgid "utilizatorii de stoc"
+msgstr "stock users"
+
+msgid "unitate, lot"
+msgstr "unit, lot"
+
+msgid "Comandă de producție"
+msgstr "Manufacturing order"
+
+msgid "**Import componente**"
+msgstr "**Import Components**"
+
+msgid "ciornă sau confirmată"
+msgstr "draft or confirmed"
+
+msgid "unitate"
+msgstr "unit"
+
+msgid "1. Achiziții, după codul furnizorului"
+msgstr "1\\. Purchases, by vendor code"
+
+msgid "Mergeți la **Achiziții → Comenzi → Cereri de ofertă** și deschideți cererea furnizorului. La **Caută produsul după** alegeți **Cod produs furnizor**. Codurile se caută numai la furnizorul de pe comandă, iar coloana **Produs din fișier** ① arată ce s-a citit."
+msgstr "Go to **Purchase → Orders → Requests for Quotation** and open the request of the vendor. In **Match Product By**, select **Vendor Product Code**. The codes are searched only for the vendor on the order, and the **File Product** ① column shows what was read."
+
+msgid "În acest mod nu se mai caută după referința internă: în exemplu, `DEMO-LAMPA` apare ca **Produs negăsit** ②, la fel ca un cod inexistent. Un rând fără preț ia prețul și reducerea din lista de prețuri a furnizorului."
+msgstr "In this mode the internal reference is no longer searched: in the example, `DEMO-LAMPA` appears as **Product not found** ②, the same as a code that does not exist. A row without a price takes the price and the discount from the vendor pricelist."
+
+msgid "![Previzualizarea pe cererea de ofertă](images/xls_07_achizitie_cod_furnizor.png)"
+msgstr "![The preview on the request for quotation](images/xls_07_achizitie_cod_furnizor.png)"
+
+msgid "Previzualizarea pe cererea de ofertă"
+msgstr "The preview on the request for quotation"
+
+msgid "În exemplu rezultă 10 scaune a 300 lei, 4 dulapuri a 700 lei cu reducere 5% și 5 mese a 390 lei. Totalul este 7.610 lei fără TVA și 9.208,10 lei cu TVA. Ca la vânzare, un preț din fișier se pierde dacă modificați apoi cantitatea."
+msgstr "The example gives 10 chairs at 300 lei, 4 cabinets at 700 lei with a 5% discount and 5 tables at 390 lei. The total is 7,610 lei without VAT and 9,208.10 lei with VAT. As on sales, a price from the file is lost if you then change the quantity."
+
+msgid "2. Recepții, livrări și transferuri"
+msgstr "2\\. Receipts, deliveries and transfers"
+
+msgid "Deschideți transferul din **Inventar → Operații** și apăsați **Import linii** ①. Pentru loturi, coloana din fișier primește destinația **Lot/Număr de serie**."
+msgstr "Open the transfer from **Inventory → Operations** and click **Import Lines** ①. For lots, the column in the file gets the **Lot/Serial Number** destination."
+
+msgid "Pe recepții, un lot nou este acceptat, dacă tipul de operațiune permite crearea de loturi."
+msgstr "On receipts, a new lot is accepted if the operation type allows lot creation."
+
+msgid "Pe livrări și transferuri interne, lotul trebuie să existe deja."
+msgstr "On deliveries and internal transfers, the lot must already exist."
+
+msgid "Un număr de serie are cantitatea 1 și apare pe un singur rând."
+msgstr "A serial number has a quantity of 1 and appears on a single row."
+
+msgid "Un lot pe un produs fără urmărire este respins."
+msgstr "A lot on a product without tracking is rejected."
+
+msgid "Pe un transfer deja pregătit, cantitatea importată se adună la linia existentă. În exemplu, recepția avea 3 scaune, iar fișierul aduce încă 5: linia are acum 8 ②. Cele două loturi de vopsea, de 20 și 10, formează o linie de 30 ③, cu loturile în **Detalii**. Validați recepția ca de obicei, după ce numărați marfa."
+msgstr "On a transfer that is already prepared, the imported quantity is added to the existing line. In the example, the receipt had 3 chairs and the file brings 5 more: the line now has 8 ②. The two paint lots, of 20 and 10, form one line of 30 ③, with the lots in **Details**. Validate the receipt as usual, after you count the goods."
+
+msgid "![Recepția după import](images/xls_08_receptie.png)"
+msgstr "![The receipt after the import](images/xls_08_receptie.png)"
+
+msgid "Recepția după import"
+msgstr "The receipt after the import"
+
+msgid "3. Inventariere fizică"
+msgstr "3\\. Physical inventory"
+
+msgid "Mergeți la **Inventar → Operații → Inventariere fizică** și apăsați **Import cantități numărate** ①. În primul pas alegeți și **Locație inventariată**."
+msgstr "Go to **Inventory → Operations → Physical Inventory** and click **Import Counts** ①. In the first step, also select the **Counted Location**."
+
+msgid "Importul completează numai coloana **Faptic**. Rândurile aceluiași produs și lot se adună: 30 și 5 scaune dau 35 ②. Un produs urmărit cere un lot care există ③. Cantitatea zero este acceptată. Produsele care lipsesc din fișier nu se modifică."
+msgstr "The import fills in only the **Counted** column. Rows of the same product and lot are added together: 30 and 5 chairs give 35 ②. A tracked product requires a lot that exists ③. A zero quantity is accepted. Products that are missing from the file do not change."
+
+msgid "![Inventarul fizic cu cantitățile numărate](images/xls_09_inventar.png)"
+msgstr "![The physical inventory with the counted quantities](images/xls_09_inventar.png)"
+
+msgid "Inventarul fizic cu cantitățile numărate"
+msgstr "The physical inventory with the counted quantities"
+
+msgid "Un import nou **înlocuiește** cantitatea numărată, nu o adună. Verificați coloana **Diferență**, apoi apăsați **Aplică** pe rând sau **Aplică tot**. Abia atunci se modifică stocul."
+msgstr "A new import **replaces** the counted quantity, it does not add to it. Check the **Difference** column, then click **Apply** on the row or **Apply All**. Only then does the stock change."
+
+msgid "4. Componentele unei comenzi de producție"
+msgstr "4\\. Components of a manufacturing order"
+
+msgid "Deschideți comanda din **Producție → Operații → Comenzi de producție** și apăsați **Import componente** ①. În exemplu se adaugă 2 rafturi ② și 1 scaun ③. Pe o comandă confirmată, componentele noi se confirmă imediat. Produsul fabricat nu poate fi importat drept componentă. Nu importați același fișier de două ori: cantitățile se dublează."
+msgstr "Open the order from **Manufacturing → Operations → Manufacturing Orders** and click **Import Components** ①. In the example, 2 shelves ② and 1 chair ③ are added. On a confirmed order, the new components are confirmed immediately. The manufactured product cannot be imported as a component. Do not import the same file twice: the quantities are doubled."
+
+msgid "![Comanda de producție cu componentele importate](images/xls_10_productie.png)"
+msgstr "![The manufacturing order with the imported components](images/xls_10_productie.png)"
+
+msgid "Comanda de producție cu componentele importate"
+msgstr "The manufacturing order with the imported components"
+
+msgid "5. Exportul și actualizarea liniilor de vânzare"
+msgstr "5\\. Export and update sales lines"
+
+msgid "Pe comanda de vânzare, butonul **Order lines** deschide lista liniilor. Bifați liniile și alegeți **Acțiuni → Exportă**. În fereastra de export, ștergeți coloanele care încep cu **Linii analitice**, dacă nu aveți nevoie de ele."
+msgstr "On the sales order, the **Order lines** button opens the list of lines. Select the lines and choose **Actions → Export**. In the export window, delete the columns that start with **Analytic Lines** if you do not need them."
+
+msgid "Pentru a încărca fișierul înapoi, deschideți meniul ⋮ de lângă titlul listei și alegeți **Importă** ①. Încărcați fișierul, apăsați **Test**, apoi **Importă**."
+msgstr "To load the file back, open the ⋮ menu next to the list title and select **Import** ①. Upload the file, click **Test**, then **Import**."
+
+msgid "![Lista liniilor, cu opțiunea Importă](images/xls_11_linii_comanda.png)"
+msgstr "![The list of lines, with the Import option](images/xls_11_linii_comanda.png)"
+
+msgid "Lista liniilor, cu opțiunea Importă"
+msgstr "The list of lines, with the Import option"
+
+msgid "Acest import nu adaugă linii pe o comandă care are deja linii: le **actualizează** după produs. Un produs care nu este pe comandă este sărit, cu un avertisment. Pe o comandă fără linii, rândurile devin linii noi."
+msgstr "This import does not add lines to an order that already has lines: it **updates** them by product. A product that is not on the order is skipped, with a warning. On an order without lines, the rows become new lines."
+
+msgid "**Nu reimportați un fișier în care același produs apare de două ori.** Toate rândurile lui se scriu peste prima linie, fără avertisment. În exemplu, comanda are 10 scaune a 450 lei, 2 dulapuri și încă 2 scaune a 430 lei. După reimportul fișierului nemodificat, totalul fără TVA scade de la 7.261 lei la 3.621 lei. Lista apare și pe comenzile confirmate, unde o cantitate importată modifică și livrarea."
+msgstr "**Do not re-import a file in which the same product appears twice.** All its rows are written over the first line, without a warning. In the example, the order has 10 chairs at 450 lei, 2 cabinets and 2 more chairs at 430 lei. After you re-import the unchanged file, the total without VAT drops from 7,261 lei to 3,621 lei. The list also appears on confirmed orders, where an imported quantity also changes the delivery."
+
+msgid "6. Exportul și importul liniilor de achiziție în Excel"
+msgstr "6\\. Export and import purchase lines in Excel"
+
+msgid "Pentru export, deschideți meniul ⋮ al comenzii, apoi **Tipăriți → Export linii achizitie**. Apăsați **Aplica** și descărcați fișierul. Are coloanele `Code` (codul furnizorului), `Internal Code`, `Name`, `Qty`, `Price` și `Unit of Measure`."
+msgstr "To export, open the ⋮ menu of the order, then **Print → Export Purchase Lines**. Click **Apply** and download the file. It has the columns `Code` (the vendor code), `Internal Code`, `Name`, `Qty`, `Price` and `Unit of Measure`."
+
+msgid "Fișierul se poate încărca într-o cerere de ofertă în ciornă, netrimisă. Alegeți **Import linie achizitie** din meniul ⋮:"
+msgstr "You can load the file into a draft request for quotation that has not been sent. Select **Import Purchase Line** from the ⋮ menu:"
+
+msgid "încărcați fișierul XLSX ①;"
+msgstr "upload the XLSX file ①;"
+
+msgid "bifați **Rand antet** ②, altfel apare eroarea „cantitatea «Qty» nu este un număr”;"
+msgstr "tick **Header row** ②, or the error \"the quantity \"Qty\" is not a number\" appears;"
+
+msgid "apăsați **Aplica** ③."
+msgstr "click **Apply** ③."
+
+msgid "![Fereastra de import a liniilor de achiziție](images/xls_12_import_achizitie.png)"
+msgstr "![The window for importing purchase lines](images/xls_12_import_achizitie.png)"
+
+msgid "Fereastra de import a liniilor de achiziție"
+msgstr "The window for importing purchase lines"
+
+msgid "Liniile se adaugă la cele existente. Dacă reimportați fișierul în aceeași comandă, totalul se dublează."
+msgstr "The lines are added to the existing ones. If you re-import the file into the same order, the total doubles."
+
+msgid "**Numărați liniile după import.** Un rând fără preț, sau cu prețul scris ca text (de exemplu `390,50` într-o celulă text), este sărit fără mesaj. Reducerea nu se exportă: se ia din nou din lista de prețuri a furnizorului."
+msgstr "**Count the lines after the import.** A row without a price, or with the price written as text (for example `390,50` in a text cell), is skipped without a message. The discount is not exported: it is taken again from the vendor pricelist."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Un cod necunoscut oprește importul liniilor de achiziție"
+msgstr "An unknown code stops the import of purchase lines"
+
+msgid "Nu se importă nimic. Corectați codul în fișier. Nu bifați **Creare produs lipsa** dacă nu doriți produse noi."
+msgstr "Nothing is imported. Correct the code in the file. Do not tick **Create missing product** if you do not want new products."
+
+msgid "Unitatea din fișier diferă de a produsului, la **Import linie achizitie**"
+msgstr "The unit in the file differs from the product unit, in **Import Purchase Line**"
+
+msgid "Importul se oprește. Exprimați cantitatea în unitatea produsului."
+msgstr "The import stops. Express the quantity in the product unit."
+
+msgid "Coloana de preț conține valoarea liniei, nu prețul unitar"
+msgstr "The price column contains the line value, not the unit price"
+
+msgid "Bifați **Is amount**: prețul unitar se calculează din valoare și cantitate."
+msgstr "Tick **Is amount**: the unit price is calculated from the value and the quantity."
+
+msgid "„Lotul … nu există, iar această operațiune nu poate crea loturi”"
+msgstr "\"Lot … does not exist and this operation cannot create lots.\""
+
+msgid "Verificați numele lotului sau faceți mai întâi recepția lui."
+msgstr "Check the lot name or first receive it."
+
+msgid "Un produs urmărit apare cu **Eroare lot/serie** la inventar"
+msgstr "A tracked product appears with **Lot/serial error** on the inventory"
+
+msgid "Completați coloana de lot cu un lot existent."
+msgstr "Fill in the lot column with an existing lot."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Importul liniilor de document din Excel](import-linii.md)"
+msgstr "[Import document lines from Excel](import-linii.md)"
+
+msgid "[Importul facturii de furnizor din XML](../achizitii/import-factura.md)"
+msgstr "[Import a vendor invoice from XML](../achizitii/import-factura.md)"
+
+msgid "[Inventariere fizică](../inventar/inventariere-fizica.md)"
+msgstr "[Physical inventory](../inventar/inventariere-fizica.md)"
+
+msgid "[Comenzi de producție](../productie/comenzi-de-productie.md)"
+msgstr "[Manufacturing orders](../productie/comenzi-de-productie.md)"
+

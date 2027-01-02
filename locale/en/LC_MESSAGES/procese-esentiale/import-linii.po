@@ -1,0 +1,325 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Importul liniilor de document din Excel"
+msgstr "Import document lines from Excel"
+
+msgid "Clienții trimit comenzi în Excel, furnizorii trimit oferte cu codurile lor, iar depozitul numără pe foi de calcul. Butonul **Import linii** încarcă un astfel de fișier direct în document, fără să introduceți liniile una câte una."
+msgstr "Customers send orders in Excel, vendors send offers with their own codes, and the warehouse counts on spreadsheets. The **Import Lines** button loads such a file directly into the document, so you do not enter the lines one by one."
+
+msgid "Importul are trei pași: alegeți fișierul, spuneți ce conține fiecare coloană și verificați previzualizarea. Până nu apăsați **Importă**, documentul nu se modifică. Liniile importate se **adaugă** la cele existente: nu le înlocuiesc și nu se adună cu ele pe comanda de vânzare."
+msgstr "The import has three steps: select the file, state what each column contains and check the preview. Until you click **Import**, the document does not change. The imported lines are **added** to the existing ones: they do not replace them and are not summed with them on the sales order."
+
+msgid "Articolul arată pașii comuni pe o ofertă de vânzare. Pentru achiziții, transferuri, inventar, producție și exportul în Excel, vedeți [Import și export de linii pe celelalte documente](import-linii-documente.md). Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "This article shows the common steps on a sales quotation. For purchases, transfers, inventory, manufacturing and export to Excel, see [Import and export lines on the other documents](import-linii-documente.md). The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Fișierul poate fi XLSX, XLS, ODS, CSV sau TXT. Dintr-un registru de calcul se citește numai prima foaie."
+msgstr "The file can be XLSX, XLS, ODS, CSV or TXT. In a spreadsheet workbook, only the first sheet is read."
+
+msgid "Preferați XLSX. Într-un CSV, titlurile cu diacritice pot fi citite greșit, iar coloana respectivă rămâne fără destinație."
+msgstr "Prefer XLSX. In a CSV, headers with accented characters can be read wrongly, and that column then has no destination."
+
+msgid "Fiecare rând are un cod de produs și o cantitate. Restul coloanelor sunt opționale: preț, reducere, unitate de măsură, descriere."
+msgstr "Each row has a product code and a quantity. The other columns are optional: price, discount, unit of measure, description."
+
+msgid "Comanda de vânzare este în starea **Ofertă** sau **Ofertă trimisă**. După confirmare, butonul dispare."
+msgstr "The sales order is in the **Quotation** or **Quotation Sent** state. After confirmation, the button disappears."
+
+msgid "Pentru coloana de unitate de măsură, activați **Unități de măsură și ambalaje** în setările aplicației Vânzări."
+msgstr "For the unit of measure column, activate **Units of Measure & Packagings** in the Sales app settings."
+
+msgid "În exemplu, Client Demo SRL trimite un fișier cu coloanele **Cod**, **Denumire**, **Cantitate**, **Preț unitar** și **U.M.** Oferta are deja o linie: 2 rafturi a 320 lei."
+msgstr "In the example, Client Demo SRL sends a file with the columns **Code**, **Name**, **Quantity**, **Unit Price** and **UoM**. The quotation already has one line: 2 shelves at 320 lei."
+
+msgid "Cod"
+msgstr "Code"
+
+msgid "Cantitate"
+msgstr "Quantity"
+
+msgid "Preț unitar"
+msgstr "Unit Price"
+
+msgid "U.M."
+msgstr "UoM"
+
+msgid "DEMO-SCAUN"
+msgstr "DEMO-SCAUN"
+
+msgid "10"
+msgstr "10"
+
+msgid "DEMO-DULAP"
+msgstr "DEMO-DULAP"
+
+msgid "2"
+msgstr "2"
+
+msgid "950,50"
+msgstr "950.50"
+
+msgid "DEMO-MASA"
+msgstr "DEMO-MASA"
+
+msgid "4"
+msgstr "4"
+
+msgid "580"
+msgstr "580"
+
+msgid "430"
+msgstr "430"
+
+msgid "DEMO-LAMPA"
+msgstr "DEMO-LAMPA"
+
+msgid "1"
+msgstr "1"
+
+msgid "Pachet de 6"
+msgstr "Pack of 6"
+
+msgid "DEMO-XX99"
+msgstr "DEMO-XX99"
+
+msgid "100"
+msgstr "100"
+
+msgid "DEMO-FOTOLIU"
+msgstr "DEMO-FOTOLIU"
+
+msgid "doi"
+msgstr "two"
+
+msgid "DEMO-BIROU"
+msgstr "DEMO-BIROU"
+
+msgid "3"
+msgstr "3"
+
+msgid "800"
+msgstr "800"
+
+msgid "kg"
+msgstr "kg"
+
+msgid "1. Deschideți oferta"
+msgstr "1\\. Open the quotation"
+
+msgid "Mergeți la **Vânzări → Comenzi → Oferte**, deschideți oferta clientului și apăsați **Import linii** ①."
+msgstr "Go to **Sales → Orders → Quotations**, open the customer quotation and click **Import Lines** ①."
+
+msgid "![Oferta cu o linie și butonul Import linii](images/xls_01_buton_import.png)"
+msgstr "![The quotation with one line and the Import Lines button](images/xls_01_buton_import.png)"
+
+msgid "Oferta cu o linie și butonul Import linii"
+msgstr "The quotation with one line and the Import Lines button"
+
+msgid "2. Alegeți fișierul"
+msgstr "2\\. Select the file"
+
+msgid "Încărcați fișierul în câmpul **Fișier** ①."
+msgstr "Upload the file in the **File** ① field."
+
+msgid "La **Caută produsul după** ② alegeți **Referință internă**, **Cod de bare** sau **Nume produs**. Referința trebuie scrisă exact, cu aceleași litere mari și mici."
+msgstr "In **Match Product By** ②, select **Internal Reference**, **Barcode** or **Product Name**. The reference must be written exactly, with the same upper and lower case letters."
+
+msgid "Lăsați bifat **Rând de antet** dacă primul rând conține titlurile. Câmpul **Separator** se completează doar dacă separatorul unui CSV nu este recunoscut."
+msgstr "Keep **Header Row** ticked if the first row contains the headers. Fill in the **Separator** field only if the separator of a CSV is not recognised."
+
+msgid "Apăsați **Următorul** ③."
+msgstr "Click **Next** ③."
+
+msgid "![Fereastra de import, la alegerea fișierului](images/xls_02_fisier.png)"
+msgstr "![The import window, at file selection](images/xls_02_fisier.png)"
+
+msgid "Fereastra de import, la alegerea fișierului"
+msgstr "The import window, at file selection"
+
+msgid "3. Spuneți ce conține fiecare coloană"
+msgstr "3\\. State what each column contains"
+
+msgid "Titlurile uzuale (Cod, Cantitate, Preț unitar, U.M.) primesc singure o destinație în **Importă ca**. **Produs** și **Cantitate** sunt obligatorii, fiecare pe o singură coloană."
+msgstr "The usual headers (Code, Quantity, Unit Price, UoM) get a destination automatically in **Import As**. **Product** and **Quantity** are mandatory, each on a single column."
+
+msgid "Atenție la coloana **Denumire**: primește destinația **Descriere**, iar textul din fișier înlocuiește descrierea produsului pe linie. Dacă nu doriți asta, faceți clic în **Importă ca**, ștergeți textul selectat cu tasta Delete și faceți clic în altă parte ①."
+msgstr "Pay attention to the **Name** column: it gets the **Description** destination, and the text from the file replaces the product description on the line. If you do not want this, click in **Import As**, delete the selected text with the Delete key and click elsewhere ①."
+
+msgid "Pentru fișierele viitoare, completați **Nume mapare**, bifați **Doar pentru acest partener** și apăsați **Salvează maparea** ②. Apoi apăsați **Previzualizare** ③."
+msgstr "For future files, fill in **Mapping Name**, tick **Only For This Partner** and click **Save Mapping** ②. Then click **Preview** ③."
+
+msgid "![Maparea coloanelor, cu destinația coloanei Denumire ștearsă](images/xls_03_coloane.png)"
+msgstr "![The column mapping, with the destination of the Name column deleted](images/xls_03_coloane.png)"
+
+msgid "Maparea coloanelor, cu destinația coloanei Denumire ștearsă"
+msgstr "The column mapping, with the destination of the Name column deleted"
+
+msgid "4. Verificați previzualizarea"
+msgstr "4\\. Check the preview"
+
+msgid "Rândurile cu probleme apar primele, cu roșu. Coloana **Stare** ① spune ce este greșit, iar **Mesaj** arată valoarea respinsă."
+msgstr "The rows with problems appear first, in red. The **Status** ① column states what is wrong, and **Message** shows the rejected value."
+
+msgid "Stare"
+msgstr "Status"
+
+msgid "Ce înseamnă"
+msgstr "What it means"
+
+msgid "Produs negăsit"
+msgstr "Product not found"
+
+msgid "codul nu există sau produsul nu se vinde"
+msgstr "the code does not exist or the product is not sold"
+
+msgid "Mai multe produse"
+msgstr "Several products"
+
+msgid "codul sau numele se potrivește cu mai multe produse"
+msgstr "the code or the name matches several products"
+
+msgid "Cantitate invalidă"
+msgstr "Invalid quantity"
+
+msgid "text, zero, număr negativ sau celulă goală"
+msgstr "text, zero, a negative number or an empty cell"
+
+msgid "Număr invalid"
+msgstr "Invalid number"
+
+msgid "prețul sau reducerea nu se pot citi"
+msgstr "the price or the discount cannot be read"
+
+msgid "Unitate de măsură invalidă"
+msgstr "Invalid unit of measure"
+
+msgid "unitatea nu există sau nu se potrivește cu a produsului"
+msgstr "the unit does not exist or does not fit the unit of the product"
+
+msgid "Puteți corecta fișierul și să îl încărcați din nou. Sau bifați **Omite rândurile cu erori** ② și apăsați **Importă** ③. Rândurile omise nu mai ajung în document, așa că notați-le înainte. Rândurile fără cod (de exemplu un rând de total) sunt ignorate fără mesaj."
+msgstr "You can correct the file and upload it again. Or tick **Skip Rows With Errors** ② and click **Import** ③. The skipped rows do not reach the document, so write them down first. Rows without a code (for example a total row) are ignored without a message."
+
+msgid "![Previzualizarea cu trei rânduri cu erori](images/xls_04_previzualizare.png)"
+msgstr "![The preview with three rows with errors](images/xls_04_previzualizare.png)"
+
+msgid "Previzualizarea cu trei rânduri cu erori"
+msgstr "The preview with three rows with errors"
+
+msgid "5. Verificați oferta"
+msgstr "5\\. Check the quotation"
+
+msgid "Cele cinci rânduri corecte s-au adăugat sub linia existentă. Același produs de pe două rânduri dă două linii: 10 scaune la 450 lei și 2 scaune la 430 lei. Rândul fără preț ia prețul din lista de prețuri. Un pachet de 6 lămpi primește prețul a șase bucăți, 1.200 lei ①."
+msgstr "The five correct rows were added below the existing line. The same product on two rows gives two lines: 10 chairs at 450 lei and 2 chairs at 430 lei. The row without a price takes the price from the pricelist. A pack of 6 lamps gets the price of six pieces, 1,200 lei ①."
+
+msgid "Totalul ② este 11.421 lei fără TVA, 2.398,41 lei TVA și 13.819,41 lei cu TVA."
+msgstr "The total ② is 11,421 lei without VAT, 2,398.41 lei VAT and 13,819.41 lei with VAT."
+
+msgid "![Oferta după import, cu totalul](images/xls_05_comanda.png)"
+msgstr "![The quotation after the import, with the total](images/xls_05_comanda.png)"
+
+msgid "Oferta după import, cu totalul"
+msgstr "The quotation after the import, with the total"
+
+msgid "**Prețul din fișier se pierde dacă modificați apoi cantitatea.** De exemplu, masa importată la 580 lei revine la 600 lei, prețul din lista de prețuri, când cantitatea trece de la 4 la 5. Corectați cantitățile în fișier, înainte de import, sau rescrieți prețul după modificare. Verificați prețurile înainte de a trimite oferta."
+msgstr "**The price from the file is lost if you then change the quantity.** For example, the table imported at 580 lei goes back to 600 lei, the price from the pricelist, when the quantity changes from 4 to 5. Correct the quantities in the file before the import, or type the price again after the change. Check the prices before you send the quotation."
+
+msgid "6. Refolosiți maparea"
+msgstr "6\\. Reuse the mapping"
+
+msgid "La următorul fișier al aceluiași client, câmpul **Mapare salvată** este completat singur. O mapare fără partener se aplică tuturor ofertelor. Cu o mapare aleasă, coloanele cu alte titluri nu mai sunt recunoscute automat."
+msgstr "For the next file of the same customer, the **Saved Mapping** field is filled in automatically. A mapping without a partner applies to all quotations. With a mapping selected, columns with other headers are no longer recognised automatically."
+
+msgid "Mapările se văd și se modifică în **Vânzări → Configurare → Mapări import linii**. În exemplu, maparea este legată de partener ① și reține cele patru coloane folosite ②."
+msgstr "You can see and change the mappings in **Sales → Configuration → Import Line Mappings**. In the example, the mapping is linked to the partner ① and keeps the four columns used ②."
+
+msgid "![Maparea salvată pentru Client Demo SRL](images/xls_06_mapare.png)"
+msgstr "![The mapping saved for Client Demo SRL](images/xls_06_mapare.png)"
+
+msgid "Maparea salvată pentru Client Demo SRL"
+msgstr "The mapping saved for Client Demo SRL"
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "La **Următorul** apare „Nu aveți permisiunea de a șterge înregistrările 'Import baza'”"
+msgstr "After you click **Next**, the message \"You are not allowed to delete 'Base Import' … records\" appears"
+
+msgid "Importul nu poate continua. Cereți administratorului actualizarea funcției de import."
+msgstr "The import cannot continue. Ask the administrator to update the import feature."
+
+msgid "O cantitate sau un preț de forma `1,234` apare ca invalid"
+msgstr "A quantity or price like `1,234` appears as invalid"
+
+msgid "Scrieți `1234` pentru un număr întreg sau `1.234` pentru zecimal."
+msgstr "Write `1234` for a whole number or `1.234` for a decimal."
+
+msgid "Un CSV are mii scrise cu punct (`1.234`)"
+msgstr "A CSV has thousands written with a dot (`1.234`)"
+
+msgid "Numărul este citit ca 1,234, fără avertisment. Scrieți miile fără punct."
+msgstr "The number is read as the decimal 1.234, without a warning. Write thousands without a dot."
+
+msgid "Reducerea este formatată în Excel ca procent (10%)"
+msgstr "The discount is formatted in Excel as a percentage (10%)"
+
+msgid "Se importă 0,1%. Scrieți numărul 10, în format general."
+msgstr "0.1% is imported. Write the number 10, in the general format."
+
+msgid "Prețul sau reducerea din fișier sunt negative ori peste 100%"
+msgstr "The price or the discount in the file is negative or above 100%"
+
+msgid "Se importă așa. Verificați liniile după import."
+msgstr "It is imported as it is. Check the lines after the import."
+
+msgid "Coloana **Preț unitar** rămâne fără destinație"
+msgstr "The **Unit Price** column has no destination"
+
+msgid "Titlul nu a fost recunoscut. Alegeți manual **Preț unitar** în **Importă ca**."
+msgstr "The header was not recognised. Select **Unit Price** manually in **Import As**."
+
+msgid "Mesajul spune că documentul nu folosește o destinație"
+msgstr "The message says that the document does not use a destination"
+
+msgid "Ștergeți destinația **Lot/Număr de serie**, care nu există pe comenzi."
+msgstr "Delete the **Lot/Serial Number** destination, which does not exist on orders."
+
+msgid "Ați importat de două ori același fișier"
+msgstr "You imported the same file twice"
+
+msgid "Liniile sunt dublate. Ștergeți-le pe cele în plus."
+msgstr "The lines are doubled. Delete the extra ones."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Import și export de linii pe celelalte documente](import-linii-documente.md)"
+msgstr "[Import and export lines on the other documents](import-linii-documente.md)"
+
+msgid "[Comandă de vânzare cu livrare integrală](../vanzari/comanda-de-vanzare-livrare-integrala.md)"
+msgstr "[Sales order - full delivery](../vanzari/comanda-de-vanzare-livrare-integrala.md)"
+
+msgid "[Formular de ofertă](../vanzari/formular-de-oferta.md)"
+msgstr "[Quotation template](../vanzari/formular-de-oferta.md)"
+

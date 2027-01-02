@@ -1,0 +1,327 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Alimentări și carduri de combustibil"
+msgstr "Fuel logs and fuel cards"
+
+msgid "Firma plătește carburantul prin facturi de furnizor, dar responsabilul de flotă are nevoie de litri și de kilometri pe fiecare vehicul. Odoo creează alimentările direct din liniile de factură, primește de la șofer bonul fotografiat și semnalează ce pare greșit. Costul apare la vehicul o singură dată."
+msgstr "The company pays for fuel with vendor bills, but the fleet manager needs litres and kilometres for each vehicle. Odoo creates the fuel logs directly from the bill lines, receives the photo of the receipt from the driver and flags what looks wrong. The cost appears on the vehicle only once."
+
+msgid "În exemplu, furnizorul facturează pe 16 decembrie 2026 carburantul a două vehicule: 34 l pentru B 101 DEM și 40 l pentru B 202 DEM, la 6,00 lei fără TVA. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "In the example, on 16 December 2026 the vendor bills the fuel of two vehicles: 34 l for B 101 DEM and 40 l for B 202 DEM, at 6.00 lei without VAT. The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Vehiculele au **Consum mediu** și **Capacitate rezervor**. Vedeți [Foaia de parcurs a vehiculului](foi-de-parcurs.md)."
+msgstr "The vehicles have **Average Consumption** and **Reservoir capacity**. See [Vehicle map sheet](foi-de-parcurs.md)."
+
+msgid "Pentru alerte, completați **Manager Parc Auto** pe vehicul."
+msgstr "For alerts, fill in **Fleet Manager** on the vehicle."
+
+msgid "Cine confirmă o factură cu vehicul pe linie trebuie să fie și administrator în aplicația **Flotă**."
+msgstr "The person who confirms a bill with a vehicle on a line must also be an Administrator in the **Fleet** app."
+
+msgid "Șoferul este setat ca **Șofer** sau **Șofer de rezervă** pe vehicul și are acces de portal."
+msgstr "The driver is set as **Driver** or **Backup Driver** on the vehicle and has portal access."
+
+msgid "1. Configurați controlul carburantului"
+msgstr "1\\. Configure fuel control"
+
+msgid "Deschideți **Flotă → Configurare → Setări**, secțiunea **Controlul carburantului**."
+msgstr "Open **Fleet → Configuration → Settings**, the **Fuel Control** section."
+
+msgid "La **Conturi de carburant** ① alegeți contul de cheltuieli cu combustibilul (în exemplu, 602200). O linie cu vehicul pe acest cont creează o alimentare. Contul 6022 se folosește pentru carburantul consumat direct; carburantul pus în stoc intră în 3022 și trece pe 6022 la consum."
+msgstr "In **Fuel Accounts** ① select the fuel expense account (in the example, 602200). A line with a vehicle on this account creates a fuel log. In Romania, account 6022 is used for fuel consumed directly. Fuel put into stock goes to account 3022 and moves to 6022 when it is consumed."
+
+msgid "La **Responsabil carburant** ② alegeți cine primește alertele vehiculelor fără manager."
+msgstr "In **Fuel Responsible** ② select who receives the alerts of vehicles without a manager."
+
+msgid "La **Toleranța la consum** lăsați 15% pe ultimele 3 luni ③ și 25% la un plin ④, sau alegeți alte valori."
+msgstr "In **Consumption Tolerance**, keep 15% for the last 3 months ③ and 25% for one full tank ④, or select other values."
+
+msgid "![Setările Flotei, secțiunea Controlul carburantului](images/alm_01_setari.png)"
+msgstr "![The Fleet settings, the Fuel Control section](images/alm_01_setari.png)"
+
+msgid "Setările Flotei, secțiunea Controlul carburantului"
+msgstr "The Fleet settings, the Fuel Control section"
+
+msgid "În **Flotă → Flotă → Date de bază → Carburanți** puteți lega produsele de pe factură de un carburant, în coloana **Produse**. Dacă folosiți conturile de carburant, pasul este opțional."
+msgstr "In **Fleet → Fleet → Master data → Fuels** you can link the products on the bill to a fuel, in the **Products** column. If you use the fuel accounts, this step is optional."
+
+msgid "2. Înregistrați cardurile"
+msgstr "2\\. Record the cards"
+
+msgid "Deschideți **Flotă → Flotă → Date de bază → Card**. Completați **Serie card** ① (unică) și **Vehicule** ②. Opțional, alegeți **Tip card**."
+msgstr "Open **Fleet → Fleet → Master data → Card**. Fill in **Series card** ① (unique) and **Vehicles** ②. Optionally, select the **Type Card**."
+
+msgid "![Cardul DEMO-CARD-0001 alocat vehiculului B 101 DEM](images/alm_02_card.png)"
+msgstr "![Card DEMO-CARD-0001 assigned to vehicle B 101 DEM](images/alm_02_card.png)"
+
+msgid "Cardul DEMO-CARD-0001 alocat vehiculului B 101 DEM"
+msgstr "Card DEMO-CARD-0001 assigned to vehicle B 101 DEM"
+
+msgid "Cardul se alege pe alimentare. Odoo nu îl citește din factură sau din bon și nu împarte o factură după carduri: vehiculul de pe fiecare linie de factură îl completați dumneavoastră."
+msgstr "You select the card on the fuel log. Odoo does not read it from the bill or the receipt and does not split a bill by card. You fill in the vehicle on each bill line."
+
+msgid "3. Șoferul trimite bonul"
+msgstr "3\\. The driver sends the receipt"
+
+msgid "Șoferul deschide portalul, **Bonuri de carburant**, apoi **Bon nou**. Alege **Vehicul** ①, completează **Data și ora** ②, **Kilometraj** ③, **Litri** ④ și **Total plătit** ⑤, cu TVA. Adaugă **Poza bonului** ⑥ și apasă **Trimite** ⑦. Bifa **Plin** rămâne dacă a făcut plinul."
+msgstr "The driver opens the portal, **Fuel Receipts**, then **New receipt**. The driver selects the **Vehicle** ① and fills in **Date and time** ②, **Odometer** ③, **Litres** ④ and **Total paid** ⑤, with VAT. Then the driver adds the **Photo of the receipt** ⑥ and clicks **Send** ⑦. The **Full tank** box stays ticked if the tank was filled up."
+
+msgid "![Formularul de bon al șoferului](images/alm_03_bon.png)"
+msgstr "![The receipt form of the driver](images/alm_03_bon.png)"
+
+msgid "Formularul de bon al șoferului"
+msgstr "The receipt form of the driver"
+
+msgid "Odoo refuză un kilometraj cu peste 5.000 mai mare decât ultimul cunoscut, o dată din viitor sau un bon fără poză. Șoferul poate corecta bonul până când este legat de o factură sau marcat ca verificat."
+msgstr "Odoo refuses an odometer value more than 5,000 above the last known one, a date in the future or a receipt without a photo. The driver can correct the receipt until it is linked to a bill or marked as checked."
+
+msgid "Bonul din portal nu creează notă contabilă și nu deduce TVA. Păstrați originalul:"
+msgstr "The portal receipt does not create a journal entry and does not deduct VAT. Keep the original:"
+
+msgid "Bonul permite deducerea dacă are cel mult 100 euro, cu TVA, și codul de TVA al firmei, tipărit de casa de marcat (Codul fiscal, art. 319 alin. (12); HG 1/2016, titlul VII, pct. 69). Altfel, cereți factură."
+msgstr "In Romania, the receipt allows the deduction if it is at most 100 euros, with VAT, and has the company VAT number printed by the cash register (Fiscal Code, art. 319 paragraph (12); Government Decision (GD) 1/2016, Title VII, point 69). Otherwise, ask for an invoice."
+
+msgid "Dacă șoferul a plătit, înregistrați [bonul](../contabilitate/inregistrare-plata-bon-fiscal-cu-cui.md) sau [decontul](../contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md)."
+msgstr "If the driver paid, record the [receipt](../contabilitate/inregistrare-plata-bon-fiscal-cu-cui.md) or the [expense report](../contabilitate/decont-de-cheltuieli-din-avans-de-trezorerie-542-si-diurna.md)."
+
+msgid "Dacă primiți factură pentru aceeași alimentare, înregistrați numai factura."
+msgstr "If you receive an invoice for the same refuelling, record only the invoice."
+
+msgid "4. Confirmați factura furnizorului"
+msgstr "4\\. Confirm the vendor bill"
+
+msgid "Deschideți **Contabilitate → Furnizori → Facturi**. Dacă lipsesc coloanele **Vehicul** și **Litri de carburant**, activați-le din butonul de opțiuni al liniilor. Pentru fiecare linie de carburant alegeți **Vehicul** ① și taxa ② potrivită vehiculului. Dacă cantitatea liniei nu este în litri, completați **Litri de carburant**. Apoi confirmați factura."
+msgstr "Open **Accounting → Vendors → Bills**. If the **Vehicle** and **Fuel Litres** columns are missing, activate them with the options button of the lines. For each fuel line, select the **Vehicle** ① and the tax ② that fits the vehicle. If the line quantity is not in litres, fill in **Fuel Litres**. Then confirm the bill."
+
+msgid "![Factura cu două vehicule: linia B 101 DEM cu TVA integrală, linia B 202 DEM cu TVA deductibilă 50%](images/alm_04_factura.png)"
+msgstr "![The bill with two vehicles: the B 101 DEM line with full VAT, the B 202 DEM line with 50% deductible VAT](images/alm_04_factura.png)"
+
+msgid "Factura cu două vehicule: linia B 101 DEM cu TVA integrală, linia B 202 DEM cu TVA deductibilă 50%"
+msgstr "The bill with two vehicles: the B 101 DEM line with full VAT, the B 202 DEM line with 50% deductible VAT"
+
+msgid "Nota contabilă a facturii, în exemplu, cu B 202 DEM pe taxa **21% ND 50%**:"
+msgstr "The journal entry of the bill, in the example, with B 202 DEM on the **21% ND 50%** tax:"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Suma"
+msgstr "Amount"
+
+msgid "6022 Cheltuieli privind combustibilul"
+msgstr "6022 Fuel expenses"
+
+msgid "401 Furnizori"
+msgstr "401 Suppliers"
+
+msgid "444,00 lei"
+msgstr "444.00 lei"
+
+msgid "4426 TVA deductibilă"
+msgstr "4426 Deductible VAT"
+
+msgid "68,04 lei"
+msgstr "68.04 lei"
+
+msgid "6352 (partea de TVA nedeductibilă)"
+msgstr "6352 (the non-deductible part of the VAT)"
+
+msgid "25,20 lei"
+msgstr "25.20 lei"
+
+msgid "![Elementele de jurnal ale facturii](images/alm_05_nota.png)"
+msgstr "![The journal items of the bill](images/alm_05_nota.png)"
+
+msgid "Elementele de jurnal ale facturii"
+msgstr "The journal items of the bill"
+
+msgid "Taxa o alegeți dumneavoastră: Odoo nu o schimbă după vehicul și nu o verifică. Regulile de deducere sunt în [TVA deductibil integral, parțial sau nedeductibil](../contabilitate/deductibilitate-tva.md)."
+msgstr "You select the tax: Odoo does not change it according to the vehicle and does not check it. The deduction rules are in [Fully, partially or non-deductible VAT](../contabilitate/deductibilitate-tva.md)."
+
+#, python-format
+msgid "La impozitul pe profit, dacă vehiculul nu este folosit exclusiv în activitatea economică, 50% din cheltuieli sunt nedeductibile, inclusiv din TVA-ul nededus (Codul fiscal, art. 25 alin. (3) lit. l)). Pentru B 202 DEM: 50% × (240,00 + 25,20) = 132,60 lei. Amortizarea nu intră în această limită. La microîntreprinderi limita nu contează, deoarece impozitul se aplică pe venituri; limita de TVA rămâne."
+msgstr "In Romania, for corporate income tax, if the vehicle is not used only in the economic activity, 50% of the expenses are non-deductible, including the non-deducted VAT (Fiscal Code, art. 25 paragraph (3) letter l)). For B 202 DEM: 50% × (240.00 + 25.20) = 132.60 lei. Depreciation is not part of this limit. For micro-enterprises the limit does not matter, because the tax applies to revenue. The VAT limit stays."
+
+msgid "5. Verificați alimentarea creată"
+msgstr "5\\. Check the created fuel log"
+
+msgid "Dacă șoferul trimisese bonul, Odoo îl leagă de linia de factură și rămâne o singură alimentare. Legarea cere același vehicul, aceeași zi și aceeași sumă cu TVA. Pentru o factură care acoperă o perioadă, cere aceeași sumă și aceiași litri, cu cel mult 31 de zile înaintea facturii."
+msgstr "If the driver had sent the receipt, Odoo links it to the bill line and only one fuel log remains. The link requires the same vehicle, the same day and the same amount with VAT. For a bill that covers a period, it requires the same amount and the same litres, at most 31 days before the bill."
+
+msgid "Deschideți **Flotă → Flotă → Alimentări combustibil**. Alimentarea legată are **Sursă** ① „Șofer” și **Element de jurnal** ②. **Cost** ③ este acum valoarea fără TVA din factură (204,00 lei), iar **Suma de pe bon** ④ rămâne 246,84 lei. **Poza bonului** ⑤ rămâne atașată."
+msgstr "Open **Fleet → Fleet → Fuel Logs**. The linked fuel log has **Source** ① \"Driver\" and **Account Move Line** ②. **Cost** ③ is now the value without VAT from the bill (204.00 lei), and **Amount on Receipt** ④ stays 246.84 lei. The **Receipt Photo** ⑤ stays attached."
+
+msgid "![Alimentarea vehiculului B 101 DEM, legată de factură, cu poza bonului](images/alm_06_legata.png)"
+msgstr "![The fuel log of vehicle B 101 DEM, linked to the bill, with the photo of the receipt](images/alm_06_legata.png)"
+
+msgid "Alimentarea vehiculului B 101 DEM, legată de factură, cu poza bonului"
+msgstr "The fuel log of vehicle B 101 DEM, linked to the bill, with the photo of the receipt"
+
+msgid "La B 202 DEM nu există bon, deci alimentarea vine doar din factură, cu data facturii. Completați pe ea **Valoarea kilometrajului**, **Până la plin** și **Card**. Fără kilometraj, consumul nu se poate calcula."
+msgstr "B 202 DEM has no receipt, so the fuel log comes only from the bill, with the bill date. Fill in **Odometer Value**, **To full** and **Card** on it. Without the odometer value, the consumption cannot be calculated."
+
+msgid "Dacă resetați factura la ciornă, alimentarea din factură dispare, iar bonul șoferului rămâne, cu suma de pe bon. La o nouă confirmare, legătura se reface."
+msgstr "If you reset the bill to draft, the fuel log from the bill disappears, and the driver receipt stays, with the amount on the receipt. When you confirm the bill again, the link is restored."
+
+msgid "Puteți introduce și manual o alimentare, cu **Nou(ă)**: vehicul, **Dată și oră**, **Litri**, **Preț pe litru** sau **Cost** și kilometraj. Nu introduceți manual un plin care vine și din factură."
+msgstr "You can also enter a fuel log manually, with **New**: vehicle, **Date Time**, **Liter**, **Price Per Liter** or **Cost**, and odometer. Do not enter manually a full tank that also comes from a bill."
+
+msgid "6. Rezolvați alimentările semnalate"
+msgstr "6\\. Handle the flagged fuel logs"
+
+msgid "Deschideți **Flotă → Flotă → Alimentări de verificat**. Lista are filtrul **De verificat**; coloana **Motiv** ① spune problema (deplasați lista spre dreapta dacă nu o vedeți)."
+msgstr "Open **Fleet → Fleet → Fuel Logs to Check**. The list has the **To Check** filter. The **Reason** ① column states the problem (scroll the list to the right if you do not see it)."
+
+msgid "![Alimentările de verificat și motivele lor](images/alm_07_verificare.png)"
+msgstr "![The fuel logs to check and their reasons](images/alm_07_verificare.png)"
+
+msgid "Alimentările de verificat și motivele lor"
+msgstr "The fuel logs to check and their reasons"
+
+msgid "Motiv"
+msgstr "Reason"
+
+msgid "Când apare"
+msgstr "When it appears"
+
+msgid "Litri lipsă"
+msgstr "Litres missing"
+
+msgid "Alimentarea nu are litri."
+msgstr "The fuel log has no litres."
+
+msgid "Kilometraj mai mic decât la alimentarea anterioară"
+msgstr "Odometer lower than on the previous fuel log"
+
+msgid "Kilometrii scad față de plinul precedent."
+msgstr "The kilometres are lower than at the previous refuelling."
+
+msgid "Mai mulți litri decât capacitatea rezervorului"
+msgstr "More litres than the tank capacity"
+
+msgid "Litrii depășesc capacitatea cu peste 5% (52 l la un rezervor de 45 l)."
+msgstr "The litres exceed the capacity by more than 5% (52 l for a 45 l tank)."
+
+msgid "Consum peste medie"
+msgstr "Consumption above average"
+
+msgid "Între două plinuri, consumul depășește norma cu toleranța pentru un plin."
+msgstr "Between two full tanks, the consumption exceeds the standard by more than the tolerance for one full tank."
+
+msgid "Șoferul a trimis bonuri nelegate de o factură: posibilă dublură"
+msgstr "The driver sent receipts that are not tied to a bill: possible double"
+
+msgid "Factura nu se potrivește cu niciun bon al șoferului."
+msgstr "The bill does not match any driver receipt."
+
+msgid "Deschideți alimentarea, comparați cu bonul, corectați valoarea greșită sau, dacă este corectă, apăsați **Marchează ca verificat** ②. Avertismentul ① spune motivul."
+msgstr "Open the fuel log and compare it with the receipt. Correct the wrong value or, if the value is correct, click **Mark as Checked** ②. The warning ① states the reason."
+
+msgid "![O alimentare cu avertisment și butonul Marchează ca verificat](images/alm_08_motiv.png)"
+msgstr "![A fuel log with a warning and the Mark as Checked button](images/alm_08_motiv.png)"
+
+msgid "O alimentare cu avertisment și butonul Marchează ca verificat"
+msgstr "A fuel log with a warning and the Mark as Checked button"
+
+msgid "La o posibilă dublură, verificați bonul: șoferul îl corectează în portal, iar Odoo îl leagă de factură la salvare. În exemplu, un bon de 180,00 lei corectat la 181,50 lei s-a legat imediat."
+msgstr "For a possible duplicate, check the receipt: the driver corrects it in the portal, and Odoo links it to the bill on save. In the example, a receipt of 180.00 lei corrected to 181.50 lei was linked immediately."
+
+msgid "Două alimentări manuale identice **nu** sunt semnalate. Verificați dublurile manuale din lista alimentărilor."
+msgstr "Two identical manual fuel logs are **not** flagged. Check manual duplicates in the fuel log list."
+
+msgid "7. Urmăriți alertele de consum"
+msgstr "7\\. Follow the consumption alerts"
+
+msgid "Zilnic, Odoo compară consumul ultimelor 3 luni încheiate cu **Consum mediu**. Dacă abaterea depășește toleranța, managerul vehiculului primește o activitate, o singură dată pentru perioada respectivă."
+msgstr "Every day, Odoo compares the consumption of the last 3 completed months with **Average Consumption**. If the deviation exceeds the tolerance, the vehicle manager receives an activity, only once for that period."
+
+#, python-format
+msgid "Deschideți vehiculul, fila **Consum**. Pentru B 202 DEM, plinurile din 14 noiembrie (45 l) și 16 decembrie (40 l), raportate la cei 1.000 km parcurși de la citirea din 15 octombrie, dau **Consum în ultimele 3 luni** ① 8,50 l/100 km, adică **Abatere față de medie** ② 30,77% față de norma de 6,5. Activitatea ③ apare sub fișă."
+msgstr "Open the vehicle, on the **Consumption** tab. For B 202 DEM, take the full tanks of 14 November (45 l) and 16 December (40 l) against the 1,000 km travelled since the reading of 15 October. They give **Consumption, Last 3 Months** ① 8.50 l/100 km. The **Deviation from Average (%)** ② is 30.77% compared with the standard of 6.5. The activity ③ appears below the form."
+
+msgid "![Alerta de consum pentru vehiculul B 202 DEM](images/alm_09_alerta.png)"
+msgstr "![The consumption alert for vehicle B 202 DEM](images/alm_09_alerta.png)"
+
+msgid "Alerta de consum pentru vehiculul B 202 DEM"
+msgstr "The consumption alert for vehicle B 202 DEM"
+
+msgid "Alerta este de control intern; cauza depășirii o justificați separat. Consumul rămâne gol sub 300 km în perioadă sau dacă o alimentare nu are litri."
+msgstr "The alert is for internal control. You justify the cause of the excess separately. The consumption stays empty if the period has less than 300 km or if a fuel log has no litres."
+
+msgid "Rapoarte"
+msgstr "Reports"
+
+msgid "**Flotă → Flotă → Alimentări combustibil**: litri, cost și consum, grupate pe vehicul. Totalurile de grup la **Preț pe litru** și **Consum** adună valorile, deci nu sunt medii."
+msgstr "**Fleet → Fleet → Fuel Logs**: litres, cost and consumption, grouped by vehicle. The group totals for **Price Per Liter** and **Consumption** add up the values, so they are not averages."
+
+msgid "**Flotă → Raportare → Raport distanțe**: costul pe kilometru. Vedeți [Foaia de parcurs](foi-de-parcurs.md)."
+msgstr "**Fleet → Reporting → Distance Report**: the cost per kilometre. See [Vehicle map sheet](foi-de-parcurs.md)."
+
+msgid "**Flotă → Raportare → Costuri**: costurile vehiculelor."
+msgstr "**Fleet → Reporting → Costs**: the costs of the vehicles."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Factura are o notă de credit integrală."
+msgstr "The bill has a full credit note."
+
+msgid "Alimentarea din factură dispare cu costul ei; bonul rămâne."
+msgstr "The fuel log from the bill disappears together with its cost. The receipt stays."
+
+msgid "Nota de credit este parțială."
+msgstr "The credit note is partial."
+
+msgid "Alimentarea nu se schimbă. Corectați-o manual."
+msgstr "The fuel log does not change. Correct it manually."
+
+msgid "Ați greșit vehiculul pe factura confirmată."
+msgstr "You selected the wrong vehicle on the confirmed bill."
+
+msgid "Schimbați vehiculul pe linie; alimentarea trece la vehiculul corect."
+msgstr "Change the vehicle on the line. The fuel log moves to the correct vehicle."
+
+msgid "**Nivel rezervor** depășește capacitatea."
+msgstr "**Level Reservoir** exceeds the capacity."
+
+msgid "Nivelul scade numai prin cursele din foile de parcurs."
+msgstr "The level decreases only with the trips on the map sheets."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Foaia de parcurs a vehiculului](foi-de-parcurs.md)"
+msgstr "[Vehicle map sheet](foi-de-parcurs.md)"
+
+msgid "[Creare formular de service](creare-formular-de-service.md)"
+msgstr "[Create a service record](creare-formular-de-service.md)"
+
+msgid "[TVA deductibil integral, parțial sau nedeductibil](../contabilitate/deductibilitate-tva.md)"
+msgstr "[Fully, partially or non-deductible VAT](../contabilitate/deductibilitate-tva.md)"
+
