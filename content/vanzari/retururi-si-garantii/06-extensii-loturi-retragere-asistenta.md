@@ -42,7 +42,7 @@ Clientul primește pe e-mail fișa de retur, cu un mesaj care nu vorbește despr
 
 Clientul fără cont deschide pagina returului din linkul **Retururile mele** al mesajului. Acolo poate scrie mesaje, de exemplu numărul de expediere. Butoanele din pagină cer autentificare.
 
-:::{warning}
+:::{important}
 Oricine are linkul poate vedea returul și poate scrie pe pagina lui.
 :::
 
@@ -50,7 +50,7 @@ Continuați cu recepția, verificarea și **Primește și creditează**, ca la o
 
 Dacă setarea **IBAN obligatoriu la rambursare** este bifată, cererea cere **IBAN pentru returnarea banilor** înainte de **Rezolvat**, chiar dacă banii se întorc pe card.
 
-:::{warning}
+:::{important}
 Returnați banii în cel mult 14 zile de la data la care ați primit declarația de retragere. Folosiți aceeași metodă de plată, dacă nu ați convenit alta cu clientul. Puteți aștepta până primiți produsele sau dovada că au fost trimise, dacă nu v-ați oferit să le ridicați dumneavoastră.
 :::
 
