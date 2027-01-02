@@ -1,0 +1,316 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Rambursarea TVA plătite în alt stat UE (D318)"
+msgstr "Refund of VAT paid in another EU state (D318)"
+
+msgid "Când cumpărați motorină, cazare sau bilete la un târg în alt stat din Uniunea Europeană, furnizorul pune pe factură TVA din țara lui. Această TVA nu se deduce în decontul românesc. O puteți cere înapoi de la statul respectiv, prin declarația 318, depusă la ANAF. ANAF o trimite statului care face rambursarea."
+msgstr "When you buy diesel, accommodation or trade fair tickets in another European Union state, the supplier charges the VAT of that country on the invoice. This VAT is not deducted in the Romanian VAT return. You can claim it back from that state, through declaration 318, filed with ANAF. ANAF sends it to the state that makes the refund."
+
+msgid "Dreptul la rambursare urmează regulile statului în care ați cumpărat. Firma trebuie să fie înregistrată în scopuri de TVA în România și să aibă operațiuni cu drept de deducere."
+msgstr "The right to a refund follows the rules of the state where you bought. The company must be registered for VAT in Romania and must have operations with a right of deduction."
+
+msgid "În perioada cerută, firma nu trebuie să fi avut livrări sau prestări în statul respectiv, cu excepțiile legale (de exemplu, unele transporturi sau operațiuni cu taxare inversă). Dacă este înregistrată acolo în scopuri de TVA, verificați recuperarea prin decontul local."
+msgstr "In the requested period, the company must not have made supplies of goods or services in that state, with the legal exceptions (for example, some transport services or reverse charge operations). If it is registered for VAT there, check the recovery through the local VAT return."
+
+msgid "Odoo adună facturile cu TVA străină, le grupează pe state și face câte un fișier pentru fiecare. Până la rambursare, TVA stă într-un cont de creanțe, separat de 4426. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "Odoo collects the invoices with foreign VAT, groups them by state and creates one file for each. Until the refund, the VAT stays in a receivable account, separate from 4426. The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Verificați că factura are TVA străină. Achizițiile intracomunitare cu taxare inversă nu intră aici: ele rămân în [D300](decontul-de-tva-d300-generare-verificare-si-depunere.md)."
+msgstr "Check that the invoice has foreign VAT. Intra-Community acquisitions with reverse charge do not belong here: they stay in [D300](decontul-de-tva-d300-generare-verificare-si-depunere.md)."
+
+msgid "Dacă furnizorul a pus TVA din greșeală, cereți-i o factură corectată. Rambursarea nu se acordă pentru TVA facturată incorect."
+msgstr "If the supplier charged VAT by mistake, ask for a corrected invoice. No refund is granted for incorrectly invoiced VAT."
+
+msgid "Completați pe companie CUI-ul, adresa, e-mailul și un cont bancar cu IBAN și BIC."
+msgstr "Fill in on the company the tax ID (CUI), the address, the email and a bank account with IBAN and BIC."
+
+msgid "Activați monedele statelor în care cumpărați. Vedeți [Monede și cursuri](monede-si-cursuri.md)."
+msgstr "Activate the currencies of the states where you buy. See [Currencies and exchange rates](monede-si-cursuri.md)."
+
+msgid "Termenul și sumele minime"
+msgstr "The deadline and the minimum amounts"
+
+msgid "Cererea se depune până la 30 septembrie a anului următor."
+msgstr "The request is filed by 30 September of the following year."
+
+msgid "Perioada este de cel puțin 3 luni și de cel mult un an. Poate fi mai scurtă numai dacă este restul anului, de exemplu noiembrie și decembrie."
+msgstr "The period is at least 3 months and at most one year. It can be shorter only if it is the rest of the year, for example November and December."
+
+msgid "Pentru un an întreg sau pentru restul anului, suma cerută unui stat este de cel puțin 50 EUR. Pentru o perioadă mai mică de un an, dar mai mare de 3 luni, este de cel puțin 400 EUR. Pentru o perioadă de exact 3 luni, verificați pragul cu statul care rambursează, înainte de depunere. În afara zonei euro se ia echivalentul în moneda statului."
+msgstr "For a whole year or for the rest of the year, the amount claimed from a state is at least 50 EUR. For a period shorter than one year but longer than 3 months, it is at least 400 EUR. For a period of exactly 3 months, check the threshold with the refunding state before you file. Outside the euro area, the equivalent in the currency of that state applies."
+
+msgid "**Odoo nu verifică aceste limite**, și nici validatorul ANAF instalat local. Fișierul se generează și pentru o sumă prea mică sau pentru o singură lună. Verificați-le separat pentru fiecare stat."
+msgstr "**Odoo does not check these limits**, and neither does the locally installed ANAF validator. The file is generated also for an amount that is too small or for a single month. Check them separately for each state."
+
+msgid "1. Pregătiți contul și taxele"
+msgstr "1\\. Prepare the account and the taxes"
+
+msgid "În **Contabilitate → Configurare → Contabilitate → Plan de Conturi**, creați un analitic al contului 461, de exemplu 461100 „TVA de recuperat din alte state UE”, cu tipul **Active Curente**. Contul 461000 din plan este de tip creanță și Odoo nu îl propune pe linia unei taxe."
+msgstr "In **Accounting → Configuration → Accounting → Chart of Accounts**, create an analytic account of account 461, for example 461100 “VAT to be recovered from other EU states”, with the type **Current Assets**. Account 461000 in the chart is of the receivable type, and Odoo does not offer it on a tax line."
+
+msgid "În **Contabilitate → Configurare → Contabilitate → Taxe**, creați câte o taxă pentru fiecare stat și cotă, de exemplu „TVA DE 19%”. La **Tipul Taxei** alegeți **Achiziții** ①."
+msgstr "In **Accounting → Configuration → Accounting → Taxes**, create one tax for each state and rate, for example “VAT DE 19%”. In **Tax Type**, choose **Purchases** ①."
+
+msgid "În **Definiție**, puneți contul 461100 ② pe linia taxei, la facturi și la rambursări. Lăsați goală coloana **Grile fiscale**, ca taxa să nu intre în D300."
+msgstr "In **Definition**, set account 461100 ② on the tax line, for invoices and for refunds. Leave the **Tax Grids** column empty, so that the tax does not enter the D300."
+
+msgid "Din butonul de coloane al fiecărei liste, afișați **Închiderea intrării fiscale** și debifați-o la facturi ③ și la rambursări ④."
+msgstr "From the column button of each list, show **Tax Closing Entry** and untick it for invoices ③ and for refunds ④."
+
+msgid "![Taxa TVA DE 19%, pe contul 461100, cu închiderea fiscală debifată](images/rue_01_taxa.png)"
+msgstr "![The VAT DE 19% tax, on account 461100, with the tax closing unticked](images/rue_01_taxa.png)"
+
+msgid "Taxa TVA DE 19%, pe contul 461100, cu închiderea fiscală debifată"
+msgstr "The VAT DE 19% tax, on account 461100, with the tax closing unticked"
+
+msgid "**Nu săriți peste ultimul pas.** Cu bifa pusă, nota de închidere a TVA scoate TVA străină din 461 și micșorează cu ea TVA de plată în România. Debifați după ce ați ales contul, fiindcă Odoo pune din nou bifa la schimbarea lui."
+msgstr "**Do not skip the last step.** With the box ticked, the VAT closing entry removes the foreign VAT from 461 and reduces the VAT payable in Romania by that amount. Untick it after you have chosen the account, because Odoo ticks it again when you change the account."
+
+msgid "2. Alegeți codul de cheltuială"
+msgstr "2\\. Choose the expense code"
+
+msgid "Declarația cere natura fiecărei cheltuieli, printr-un cod de la 1 la 10. Odoo îl ia de pe contul de cheltuieli."
+msgstr "The declaration requires the nature of each expense, through a code from 1 to 10. Odoo takes it from the expense account."
+
+msgid "Deschideți contul din **Plan de Conturi** și alegeți **Cod cheltuială D318** ①."
+msgstr "Open the account from the **Chart of Accounts** and choose the **D318 expense code** ①."
+
+msgid "![Contul 602200, cu codul 1 - Combustibil](images/rue_02_cont.png)"
+msgstr "![Account 602200, with the code 1 - Fuel](images/rue_02_cont.png)"
+
+msgid "Contul 602200, cu codul 1 - Combustibil"
+msgstr "Account 602200, with the code 1 - Fuel"
+
+msgid "În exemplu, 602200 are codul **1 - Combustibil**, iar 625000 are codul **6 - Cazare**. Un cont fără cod intră la **10 - Altele**. Dacă pe același cont țineți cheltuieli de naturi diferite, faceți conturi analitice."
+msgstr "In the example, 602200 has the code **1 - Fuel**, and 625000 has the code **6 - Accommodation**. An account without a code goes to **10 - Other**. If you keep expenses of different natures on the same account, create analytic accounts."
+
+msgid "3. Înregistrați facturile"
+msgstr "3\\. Record the invoices"
+
+msgid "Creați [factura de furnizor](facturi-avansuri-si-plati.md). Furnizorul ① are nevoie de țară, adresă și cod de TVA."
+msgstr "Create the [vendor bill](facturi-avansuri-si-plati.md). The vendor ① needs a country, an address and a VAT number."
+
+msgid "Alegeți moneda statului care rambursează ②: EUR pentru Germania, HUF pentru Ungaria. Scrieți baza și TVA exact ca pe factură."
+msgstr "Choose the currency of the refunding state ②: EUR for Germany, HUF for Hungary. Enter the base and the VAT exactly as on the invoice."
+
+msgid "Pe linie, înlocuiți taxa propusă cu taxa străină ③. Pentru un furnizor din UE, Odoo propune regimul intracomunitar."
+msgstr "On the line, replace the proposed tax with the foreign tax ③. For a vendor from the EU, Odoo proposes the intra-Community regime."
+
+msgid "Scrieți numărul facturii în **Referință factură**. El ajunge în declarație."
+msgstr "Enter the invoice number in **Bill Reference**. It goes into the declaration."
+
+msgid "![Factura de motorină de la Autohof Demo GmbH, de 500 EUR plus TVA 95 EUR](images/rue_03_factura.png)"
+msgstr "![The diesel bill from Autohof Demo GmbH, of 500 EUR plus 95 EUR VAT](images/rue_03_factura.png)"
+
+msgid "Factura de motorină de la Autohof Demo GmbH, de 500 EUR plus TVA 95 EUR"
+msgstr "The diesel bill from Autohof Demo GmbH, of 500 EUR plus 95 EUR VAT"
+
+msgid "După **Confirmă**, verificați fila **Elemente jurnal**. La un curs de 5 lei, TVA de 95 EUR este pe 461100 ①, cu 475 lei, iar cheltuiala rămâne fără TVA."
+msgstr "After **Confirm**, check the **Journal Items** tab. At a rate of 5 lei, the VAT of 95 EUR is on 461100 ①, as 475 lei, and the expense remains without VAT."
+
+msgid "![Nota facturii: 2.500 lei în 602200 și 475 lei în 461100](images/rue_04_nota.png)"
+msgstr "![The bill entry: 2,500 lei in 602200 and 475 lei in 461100](images/rue_04_nota.png)"
+
+msgid "Nota facturii: 2.500 lei în 602200 și 475 lei în 461100"
+msgstr "The bill entry: 2,500 lei in 602200 and 475 lei in 461100"
+
+msgid "Pentru o corecție a furnizorului, apăsați **Notă credit** pe factura inițială. Așa documentele rămân legate și Odoo scade corecția din suma cerută."
+msgstr "For a correction from the vendor, click **Credit Note** on the original bill. This keeps the documents linked, and Odoo subtracts the correction from the claimed amount."
+
+msgid "4. Completați setările cererii"
+msgstr "4\\. Fill in the request settings"
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea **Declarații ANAF România**."
+msgstr "Open **Accounting → Configuration → Settings**, section **Romanian ANAF Declarations**."
+
+msgid "Alegeți **Limba cererii D318** ①. Verificați ce limbi acceptă statul respectiv."
+msgstr "Choose the **D318 request language** ①. Check which languages that state accepts."
+
+msgid "Alegeți **Tip titular cont D318** ② și **Cont bancar rambursare D318** ③. Fără un cont ales, Odoo îl folosește pe primul al companiei."
+msgstr "Choose the **D318 account holder type** ② and the **D318 refund bank account** ③. If no account is chosen, Odoo uses the first one of the company."
+
+msgid "Apăsați **Salvează**."
+msgstr "Click **Save**."
+
+msgid "![Setările D318: limba, titularul și contul bancar](images/rue_05_setari.png)"
+msgstr "![The D318 settings: language, account holder and bank account](images/rue_05_setari.png)"
+
+msgid "Setările D318: limba, titularul și contul bancar"
+msgstr "The D318 settings: language, account holder and bank account"
+
+msgid "5. Verificați raportul"
+msgstr "5\\. Check the report"
+
+msgid "Deschideți **Contabilitate → Raportare → Rapoarte de extras → D318 - Rambursare TVA UE**."
+msgstr "Open **Accounting → Reporting → Statement Reports → D318 - EU VAT Refund**."
+
+msgid "Alegeți perioada ①. Raportul se deschide pe anul curent, deci în ianuarie 2027 treceți la 2026."
+msgstr "Choose the period ①. The report opens on the current year, so in January 2027 switch to 2026."
+
+msgid "![Raportul D318 pe 2026: Germania cu 104 EUR și Ungaria cu 27.000 HUF](images/rue_06_raport.png)"
+msgstr "![The D318 report for 2026: Germany with 104 EUR and Hungary with 27,000 HUF](images/rue_06_raport.png)"
+
+msgid "Raportul D318 pe 2026: Germania cu 104 EUR și Ungaria cu 27.000 HUF"
+msgstr "The D318 report for 2026: Germany with 104 EUR and Hungary with 27,000 HUF"
+
+msgid "Fiecare stat are grupul și moneda lui. Germania ② are 104 EUR. Factura de motorină ③ apare cu 76 EUR, adică 95 EUR minus 19 EUR dintr-o notă de credit. Ungaria ④ are 27.000 HUF. Totalul general apare numai când toate statele au aceeași monedă."
+msgstr "Each state has its own group and currency. Germany ② has 104 EUR. The diesel bill ③ appears with 76 EUR, that is 95 EUR minus 19 EUR from a credit note. Hungary ④ has 27,000 HUF. The grand total appears only when all states have the same currency."
+
+msgid "Comparați fiecare linie cu factura. Apoi verificați suma în coloana **TVA deductibil**: ea este egală cu toată TVA de pe factură. Dacă aveți [pro-rata](deductibilitate-tva.md) sau dacă statul nu rambursează integral o cheltuială, suma cerută trebuie redusă înainte de depunere, iar Odoo nu face acest calcul."
+msgstr "Compare each line with the invoice. Then check the amount in the **Deductible VAT** column: it equals the whole VAT on the invoice. If you have a [pro-rata](deductibilitate-tva.md) or if the state does not refund an expense in full, you must reduce the claimed amount before you file, and Odoo does not make this calculation."
+
+msgid "Nu exportați cât timp există rânduri cu o explicație în paranteză:"
+msgstr "Do not export while there are rows with an explanation in brackets:"
+
+msgid "**notă de credit fără factura ei în această cerere** ①: dacă factura este într-o altă perioadă a anului, extindeți perioada. Dacă ați cerut-o deja, anunțați statul după procedura lui;"
+msgstr "**credit note without its invoice in this request** ①: if the invoice is in another period of the year, extend the period. If you have already claimed it, notify the state according to its procedure;"
+
+msgid "**în EUR, se așteaptă HUF** ②: înregistrați factura în moneda statului. Până atunci, totalul grupului adună monede diferite și nu este corect."
+msgstr "**in EUR, HUF expected** ②: record the invoice in the currency of the state. Until then, the group total adds up different currencies and is not correct."
+
+msgid "![Rânduri de corectat: o notă de credit fără factură și o factură în altă monedă](images/rue_07_verificare.png)"
+msgstr "![Rows to correct: a credit note without an invoice and an invoice in another currency](images/rue_07_verificare.png)"
+
+msgid "Rânduri de corectat: o notă de credit fără factură și o factură în altă monedă"
+msgstr "Rows to correct: a credit note without an invoice and an invoice in another currency"
+
+msgid "6. Generați fișierul și depuneți"
+msgstr "6\\. Generate the file and submit it"
+
+msgid "Apăsați **D318 file XML (Soft J)** ⑤, din raportul de la pasul 5. Pentru mai multe state primiți o arhivă cu câte un fișier pentru fiecare."
+msgstr "Click **D318 file XML (Soft J)** ⑤, in the report from step 5. For several states you get an archive with one file for each."
+
+msgid "Verificați fiecare fișier cu DUKIntegrator, apoi depuneți-l. Vedeți [Depunerea declarațiilor](depunere-declaratii.md)."
+msgstr "Check each file with DUKIntegrator, then file it. See [Filing declarations](depunere-declaratii.md)."
+
+msgid "Păstrați facturile. Statul care rambursează vă poate cere copii și informații suplimentare."
+msgstr "Keep the invoices. The refunding state can ask you for copies and additional information."
+
+msgid "Notați ce perioadă ați cerut. Odoo nu marchează facturile trimise, deci o perioadă aleasă greșit le poate include din nou."
+msgstr "Write down the period you claimed. Odoo does not mark the invoices already sent, so a wrongly chosen period can include them again."
+
+msgid "7. Înregistrați rezultatul"
+msgstr "7\\. Record the result"
+
+msgid "Statul german aprobă 100 EUR din 104, iar cursul din ziua încasării este 5,10 lei. Faceți înregistrările din extrasul de bancă și printr-o notă manuală:"
+msgstr "The German state approves 100 EUR out of 104, and the exchange rate on the day of receipt is 5.10 lei. Make the entries from the bank statement and through a manual entry:"
+
+msgid "Operațiunea"
+msgstr "Transaction"
+
+msgid "Debit"
+msgstr "Debit"
+
+msgid "Credit"
+msgstr "Credit"
+
+msgid "Suma"
+msgstr "Amount"
+
+msgid "Încasarea a 100 EUR, la cursul din factură"
+msgstr "Receipt of 100 EUR, at the invoice rate"
+
+msgid "5124"
+msgstr "5124"
+
+msgid "461"
+msgstr "461"
+
+msgid "500 lei"
+msgstr "500 lei"
+
+msgid "Diferența favorabilă de curs"
+msgstr "Foreign exchange gain"
+
+msgid "765"
+msgstr "765"
+
+msgid "10 lei"
+msgstr "10 lei"
+
+msgid "Partea respinsă, 4 EUR"
+msgstr "Rejected part, 4 EUR"
+
+msgid "625"
+msgstr "625"
+
+msgid "20 lei"
+msgstr "20 lei"
+
+msgid "Dacă banii intră într-un cont în lei, folosiți 5121. O diferență nefavorabilă merge în 665. Partea respinsă trece pe contul cheltuielii inițiale. După aceste note, în 461 rămâne numai TVA cerută Ungariei."
+msgstr "If the money arrives in a lei account, use 5121. A foreign exchange loss goes to 665. The rejected part goes to the account of the original expense. After these entries, only the VAT claimed from Hungary remains in 461."
+
+msgid "La sfârșitul fiecărei luni, creanța în valută intră în [reevaluarea valutară](reevaluare-valutara-lunara-omfp-1802-fara-stornare.md). Atunci diferența de la încasare se calculează față de ultimul curs de reevaluare."
+msgstr "At the end of each month, the receivable in foreign currency enters the [currency revaluation](reevaluare-valutara-lunara-omfp-1802-fara-stornare.md). The difference at receipt is then calculated against the last revaluation rate."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What you do"
+
+msgid "Factura nu apare în raport."
+msgstr "The invoice does not appear in the report."
+
+msgid "Verificați că este confirmată, că are TVA și că furnizorul are altă țară din UE decât România. Perioada se alege după **Data facturii**."
+msgstr "Check that it is confirmed, that it has VAT and that the vendor has an EU country other than Romania. The period is selected by the **Bill Date**."
+
+msgid "Apare în raport o factură care nu se rambursează."
+msgstr "The report shows an invoice that is not refundable."
+
+msgid "Raportul ia orice factură cu TVA de la un furnizor din UE. Verificați taxa și dreptul la rambursare."
+msgstr "The report takes every invoice with VAT from an EU vendor. Check the tax and the right to a refund."
+
+msgid "Nota de închidere a TVA a stins contul 461."
+msgstr "The VAT closing entry cleared account 461."
+
+msgid "Debifați închiderea pe taxă. Dacă decontul nu este depus, resetați declarația lunii și validați-o din nou."
+msgstr "Untick the closing on the tax. If the return is not filed, reset the month's return and validate it again."
+
+msgid "Exportul cere cont bancar sau e-mail."
+msgstr "The export asks for a bank account or an email."
+
+msgid "Completați IBAN-ul și BIC-ul contului, respectiv e-mailul companiei."
+msgstr "Fill in the IBAN and BIC of the account, or the company email."
+
+msgid "Suma este sub limită."
+msgstr "The amount is below the limit."
+
+msgid "Așteptați și cereți tot anul într-o singură cerere. Dacă nici anul nu ajunge la 50 EUR, treceți TVA pe cheltuială."
+msgstr "Wait and claim the whole year in a single request. If even the year does not reach 50 EUR, move the VAT to expenses."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Cererile de rambursare a TVA](rambursare-tva.md)"
+msgstr "[VAT refund requests](rambursare-tva.md)"
+
+msgid "[Decontul de TVA (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+msgstr "[VAT return (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+
+msgid "[Taxare inversă](taxare-inversa.md)"
+msgstr "[Reverse charge](taxare-inversa.md)"
+
+msgid "[Reconcilieri și extrase](reconcilieri-extrase-standard-odoo.md)"
+msgstr "[Reconciliations and bank statements](reconcilieri-extrase-standard-odoo.md)"
+

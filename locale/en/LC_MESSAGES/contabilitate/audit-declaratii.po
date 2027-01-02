@@ -1,0 +1,331 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Corelarea declarațiilor fiscale"
+msgstr "Reconciling the tax returns"
+
+msgid "Aceeași factură ajunge în mai multe declarații: în decontul de TVA, în D394, în SAF-T și, prin SPV, în e-Factura. ANAF le poate compara între ele, deci este mai bine să găsiți nepotrivirile înainte de depunere. Raportul **Audit corelare declarații** adună într-un singur ecran câteva dintre aceste verificări, pentru perioada aleasă."
+msgstr "The same invoice reaches several returns: the VAT return, D394, SAF-T and, through SPV, e-Factura. ANAF can compare them with each other, so it is better to find the mismatches before filing. The **Audit corelare declarații** (returns reconciliation audit) report gathers some of these checks on a single screen, for the chosen period."
+
+msgid "Rulați-l după ce ați confirmat documentele lunii și înainte de a închide TVA. Raportul nu corectează nimic și nu creează note contabile. El arată documentele de verificat, iar corecția o faceți în document."
+msgstr "Run it after you have confirmed the documents of the month and before you close VAT. The report corrects nothing and creates no journal entries. It shows the documents to check, and you make the correction in the document."
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The screens appear only if the features are installed in your database."
+
+msgid "Ce verifică raportul"
+msgstr "What the report checks"
+
+msgid "Secțiunea"
+msgstr "Section"
+
+msgid "Ce compară"
+msgstr "What it compares"
+
+msgid "De unde ia datele"
+msgstr "Where it takes the data from"
+
+msgid "**TVA: D300 ↔ Jurnale TVA (D394)**"
+msgstr "**TVA: D300 ↔ Jurnale TVA (D394)** (VAT: D300 against VAT journals)"
+
+msgid "Totalul TVA colectate și al TVA deductibile din decont cu totalurile jurnalelor de TVA."
+msgstr "The total collected VAT and deductible VAT in the return with the totals of the VAT journals."
+
+msgid "D300 și jurnalele de vânzări și de cumpărări."
+msgstr "D300 and the sales and purchase journals."
+
+msgid "**SAF-T (D406) — pre-validare**"
+msgstr "**SAF-T (D406) — pre-validare** (pre-validation)"
+
+msgid "Datele firmei, codul fiscal și țara partenerilor, tipul conturilor, codurile SAF-T ale taxelor."
+msgstr "The company data, the tax identification number and country of the partners, the account types, the SAF-T codes of the taxes."
+
+msgid "Notele confirmate ale perioadei, partenerii și taxele lor."
+msgstr "The posted entries of the period, the partners and their taxes."
+
+msgid "**e-Factura recepționată — duplicate**"
+msgstr "**e-Factura recepționată — duplicate** (received e-Factura: duplicates)"
+
+msgid "Facturile de furnizor cu același cod fiscal, număr, dată și total."
+msgstr "Vendor bills with the same tax identification number, number, date and total."
+
+msgid "Facturile din Odoo cu data facturii în perioadă, inclusiv ciornele. Cele anulate nu se iau în calcul."
+msgstr "The bills in Odoo with the bill date in the period, including drafts. Cancelled ones are not taken into account."
+
+msgid "Numai prima secțiune compară sume între declarații. Nu verifică D390 și nu citește fișierul D394: compară D300 cu jurnalele de TVA. De asemenea, **nu** compară totalurile din SAF-T cu D300, nu caută facturi din SPV neînregistrate și nu verifică facturile emise. Pentru facturile lipsă folosiți [Reconcilierea cu decontul precompletat e-TVA](etva.md) și lista [Mesaje SPV](mesaje-spv.md)."
+msgstr "Only the first section compares amounts between returns. It does not check D390 and does not read the D394 file: it compares D300 with the VAT journals. Also, it does **not** compare the SAF-T totals with D300, does not look for unrecorded invoices in SPV and does not check the issued invoices. For missing invoices use [Reconciliation with the pre-filled e-VAT return](etva.md) and the [SPV messages](mesaje-spv.md) list."
+
+msgid "Dacă funcția din care se iau datele nu este instalată, secțiunea arată **Verificare indisponibilă (modul neinstalat).** Fără D300 sau fără jurnalele de TVA lipsește prima comparație, fără validatorul SAF-T lipsește a doua, iar fără deduplicarea e-Factura lipsește a treia."
+msgstr "If the feature from which the data are taken is not installed, the section shows **Verificare indisponibilă (modul neinstalat).** (check unavailable, module not installed). Without D300 or without the VAT journals the first comparison is missing, without the SAF-T validator the second is missing, and without e-Factura deduplication the third is missing."
+
+msgid "**Atenție:** secțiunea TVA poate arăta **Verificare indisponibilă** și atunci când D300 și jurnalele de TVA sunt instalate. Mesajul înseamnă că sumele **nu au fost comparate**, nu că ele coincid. Faceți comparația după pasul 5."
+msgstr "**Warning:** the VAT section can show **Verificare indisponibilă** (check unavailable) even when D300 and the VAT journals are installed. The message means that the amounts **were not compared**, not that they match. Make the comparison following step 5."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Facturile și notele lunii sunt confirmate."
+msgstr "The invoices and entries of the month are confirmed."
+
+msgid "Compania are cod fiscal, adresă completă, telefon, cont bancar și o persoană de contact cu nume, prenume și telefon."
+msgstr "The company has a tax identification number, a complete address, a phone number, a bank account and a contact person with last name, first name and phone number."
+
+msgid "Baza contabilă fiscală SAF-T a companiei este completată. Vedeți [Declarația SAF-T](saft.md)."
+msgstr "The SAF-T tax accounting basis of the company is filled in. See [The SAF-T declaration](saft.md)."
+
+msgid "1. Rulați raportul"
+msgstr "1\\. Run the report"
+
+msgid "Deschideți **Contabilitate → Raportare → Audit corelare declarații**, din grupul **Rapoarte de extras**."
+msgstr "Open **Accounting → Reporting → Audit corelare declarații**, in the **Statement Reports** group."
+
+msgid "Apăsați butonul cu data ① și selectați perioada. Raportul se deschide pe luna curentă, deci alegeți luna pe care o declarați."
+msgstr "Click the date button ① and select the period. The report opens on the current month, so choose the month that you declare."
+
+msgid "Citiți numărul de lângă simbolul ⚠ din titlul fiecărei secțiuni. El arată câte rânduri aveți de verificat."
+msgstr "Read the number next to the ⚠ symbol in the title of each section. It shows how many lines you have to check."
+
+msgid "![Auditul pe decembrie 2026, cu un partener fără cod fiscal și două facturi posibil duplicate](images/adc_01_raport.png)"
+msgstr "![The audit for December 2026, with a partner without a tax identification number and two possibly duplicate invoices](images/adc_01_raport.png)"
+
+msgid "Auditul pe decembrie 2026, cu un partener fără cod fiscal și două facturi posibil duplicate"
+msgstr "The audit for December 2026, with a partner without a tax identification number and two possibly duplicate invoices"
+
+msgid "În exemplu, raportul pe decembrie 2026 semnalează două probleme:"
+msgstr "In the example, the report for December 2026 flags two problems:"
+
+msgid "**Client Demo SRL** nu are cod fiscal ②. Odoo îl tratează ca persoană fizică tocmai pentru că îi lipsește codul."
+msgstr "**Client Demo SRL** has no tax identification number ②. Odoo treats it as a private individual precisely because the number is missing."
+
+msgid "Două facturi de furnizor, de câte 2.420 lei, par a fi același document ③."
+msgstr "Two vendor bills, of 2,420 lei each, seem to be the same document ③."
+
+msgid "Coloanele **Așteptat** și **Diferență** sunt goale la aceste constatări, deoarece nu compară două sume. La duplicate, **Găsit** arată totalul facturii."
+msgstr "The **Așteptat** (expected) and **Diferență** (difference) columns are empty for these findings, because they do not compare two amounts. For duplicates, **Găsit** (found) shows the bill total."
+
+msgid "2. Deschideți factura semnalată"
+msgstr "2\\. Open the flagged bill"
+
+msgid "Lângă **Posibil duplicat**, apăsați ⋮ și alegeți **Vizualizează nota contabilă** ①."
+msgstr "Next to **Posibil duplicat** (possible duplicate), click ⋮ and choose **View Journal Entry** ①."
+
+msgid "![Meniul constatării, cu opțiunea Vizualizează nota contabilă](images/adc_02_meniu.png)"
+msgstr "![The finding menu, with the View Journal Entry option](images/adc_02_meniu.png)"
+
+msgid "Meniul constatării, cu opțiunea Vizualizează nota contabilă"
+msgstr "The finding menu, with the View Journal Entry option"
+
+msgid "Citiți avertismentul de duplicat ①."
+msgstr "Read the duplicate warning ①."
+
+msgid "Comparați **Referință factură** ②, furnizorul, data și totalul cu documentul primit."
+msgstr "Compare **Bill Reference** ②, the vendor, the date and the total with the received document."
+
+msgid "![Factura înregistrată a doua oară, cu avertismentul și referința BET-1215](images/adc_03_factura.png)"
+msgstr "![The bill recorded a second time, with the warning and the reference BET-1215](images/adc_03_factura.png)"
+
+msgid "Factura înregistrată a doua oară, cu avertismentul și referința BET-1215"
+msgstr "The bill recorded a second time, with the warning and the reference BET-1215"
+
+msgid "Aceeași factură apare de două ori, de regulă, când a fost introdusă manual și apoi creată din SPV. Dacă în SPV există un singur document, una dintre înregistrări este în plus."
+msgstr "The same bill usually appears twice when it was entered manually and then created from SPV. If there is a single document in SPV, one of the records is extra."
+
+msgid "3. Anulați duplicatul"
+msgstr "3\\. Cancel the duplicate"
+
+msgid "Păstrați factura legată de mesajul din SPV, de recepție sau de plată și anulați-o pe cealaltă."
+msgstr "Keep the bill linked to the SPV message, to the receipt or to the payment, and cancel the other one."
+
+msgid "Pe factura în plus, apăsați **Resetare la Ciornă** ③."
+msgstr "On the extra bill, click **Reset to Draft** ③."
+
+msgid "Apăsați **Anulează**."
+msgstr "Click **Cancel**."
+
+msgid "Duplicatul nu dublează doar datoria către furnizor. În exemplu, rd. 30 din D300 arăta 840 lei TVA deductibilă, iar după anulare arată 420 lei. Jurnalul de cumpărări conținea aceeași eroare, deci o comparație între D300 și jurnale nu ar fi găsit-o."
+msgstr "The duplicate does not only double the debt to the vendor. In the example, row 30 of D300 showed 840 lei of deductible VAT, and after cancelling it shows 420 lei. The purchase journal contained the same error, so a comparison between D300 and the journals would not have found it."
+
+msgid "Dacă perioada este deja declarată"
+msgstr "If the period is already declared"
+
+msgid "Nu anulați factura. Stornați dublura în perioada curentă printr-o notă de credit internă, cu taxa **21% REG D** sau **11% REG D**, ca TVA să scadă la rd. 33. Pentru o dublură de 2.000 lei, nota de credit pune la rd. 33 baza -2.000 lei și TVA -420 lei."
+msgstr "Do not cancel the bill. Reverse the duplicate in the current period with an internal credit note, with the tax **21% REG D** or **11% REG D**, so that the VAT decreases at row 33. For a duplicate of 2,000 lei, the credit note puts at row 33 a base of -2,000 lei and VAT of -420 lei."
+
+msgid "Dacă dublura a intrat în D394 sau în SAF-T, stabiliți cu contabilul redepunerea lor pentru perioada inițială. Dacă factura este din alt an, stabiliți și contul de corecție (1174)."
+msgstr "If the duplicate was included in D394 or in SAF-T, decide with the accountant whether to file them again for the original period. If the bill is from another year, also set the correction account (1174)."
+
+msgid "4. Completați datele partenerului"
+msgstr "4\\. Complete the partner data"
+
+msgid "Deschideți **Contabilitate → Clienți → Clienți** și clientul semnalat."
+msgstr "Open **Accounting → Customers → Customers** and the flagged customer."
+
+msgid "Completați **TVA** ① cu codul fiscal din documentele lui și salvați."
+msgstr "Fill in **VAT** ① with the tax identification number from the customer's documents and save."
+
+msgid "![Fișa clientului, cu codul fiscal completat](images/adc_04_cod_fiscal.png)"
+msgstr "![The customer form, with the tax identification number filled in](images/adc_04_cod_fiscal.png)"
+
+msgid "Fișa clientului, cu codul fiscal completat"
+msgstr "The customer form, with the tax identification number filled in"
+
+msgid "Dacă partenerul are CUI, dar nu este plătitor de TVA, lăsați **TVA** necompletat. Apăsați **+** de lângă acest câmp, alegeți **ID Companie** și scrieți CUI-ul fără RO. Raportul acceptă și acest cod."
+msgstr "If the partner has a CUI but is not a VAT payer, leave **VAT** empty. Click **+** next to this field, choose **Company ID** and write the CUI without RO. The report also accepts this code."
+
+msgid "Nu introduceți un cod inventat pentru ca rândul să dispară. Pentru o persoană fizică reală, constatarea poate rămâne în raport. Verificați în [Declarația SAF-T](saft.md) cum se tratează partenerii fără cod fiscal."
+msgstr "Do not enter an invented number to make the line disappear. For a real private individual, the finding can remain in the report. Check in [The SAF-T declaration](saft.md) how partners without a tax identification number are handled."
+
+msgid "5. Comparați D300 cu jurnalele de TVA"
+msgstr "5\\. Compare D300 with the VAT journals"
+
+msgid "Faceți această comparație dacă prima secțiune arată **Verificare indisponibilă**."
+msgstr "Make this comparison if the first section shows **Verificare indisponibilă** (check unavailable)."
+
+msgid "Deschideți **Contabilitate → Raportare → Declarații ANAF → Declarație 300** pe aceeași perioadă."
+msgstr "Open **Accounting → Reporting → ANAF Declarations → D300 Declaration** for the same period."
+
+msgid "Notați TVA de la rd. 19 ① și de la rd. 30 ②."
+msgstr "Note the VAT at row 19 ① and at row 30 ②."
+
+msgid "![Decontul pe decembrie 2026, cu totalul TVA colectate și al TVA deductibile](images/adc_05_d300.png)"
+msgstr "![The December 2026 return, with the total collected VAT and deductible VAT](images/adc_05_d300.png)"
+
+msgid "Decontul pe decembrie 2026, cu totalul TVA colectate și al TVA deductibile"
+msgstr "The December 2026 return, with the total collected VAT and deductible VAT"
+
+msgid "Deschideți jurnalele de vânzări și de cumpărări și comparați totalurile."
+msgstr "Open the sales and purchase journals and compare the totals."
+
+msgid "D300"
+msgstr "D300"
+
+msgid "Jurnalele de TVA"
+msgstr "VAT journals"
+
+msgid "În exemplu"
+msgstr "In the example"
+
+msgid "Rd. 19, TVA colectată"
+msgstr "Row 19, collected VAT"
+
+msgid "Jurnal de vânzări, **TVA**, plus jurnal de cumpărări, **TVA colectată (taxare inversă)**"
+msgstr "Sales journal, **VAT**, plus purchase journal, **VAT Collected (Reverse Charge)**"
+
+msgid "17.123,40 lei + 0 lei"
+msgstr "17,123.40 lei + 0 lei"
+
+msgid "Rd. 30, TVA deductibilă"
+msgstr "Row 30, deductible VAT"
+
+msgid "Jurnal de cumpărări, **TVA deductibilă totală**"
+msgstr "Purchase journal, **Total Deductible VAT**"
+
+msgid "420 lei"
+msgstr "420 lei"
+
+msgid "Rd. 30 nu cuprinde rd. 33, dar coloana **TVA deductibilă totală** include și facturile cu **REG D**. Dacă aveți astfel de facturi, comparați coloana cu suma rândurilor 30 și 33. Diferența față de rd. 30 este atunci justificată."
+msgstr "Row 30 does not include row 33, but the **Total Deductible VAT** column also includes the bills with **REG D**. If you have such bills, compare the column with the sum of rows 30 and 33. The difference against row 30 is then justified."
+
+msgid "Nu uitați a doua coloană de la rd. 19. Dacă aveți achiziții cu taxare inversă și comparați numai jurnalul de vânzări, obțineți o diferență care nu este o eroare. Comparația pe fiecare rând este descrisă în [Jurnale de TVA](jurnale-de-tva-vanzari-si-cumparari.md#5-comparați-recapitulația-cu-d300)."
+msgstr "Do not forget the second column for row 19. If you have purchases with reverse charge and compare only the sales journal, you get a difference that is not an error. The comparison line by line is described in [VAT journals](jurnale-de-tva-vanzari-si-cumparari.md#5-comparați-recapitulația-cu-d300)."
+
+msgid "O diferență de cel mult 1 leu vine din rotunjire. Pentru una mai mare, căutați un document cu sumă în **TVA fără grile D300**: taxa lui nu duce la niciun rând din decont."
+msgstr "A difference of at most 1 leu comes from rounding. For a larger one, look for a document with an amount in **VAT without D300 Grids**: its tax does not lead to any row of the return."
+
+msgid "6. Rulați din nou raportul"
+msgstr "6\\. Run the report again"
+
+msgid "Deschideți din nou auditul, pe aceeași perioadă."
+msgstr "Open the audit again, for the same period."
+
+msgid "Verificați că secțiunile corectate arată **✓ Concordant — nicio neconcordanță.**"
+msgstr "Check that the corrected sections show **✓ Concordant — nicio neconcordanță.** (consistent, no mismatch)."
+
+msgid "Apăsați **Tipăriți** ① și păstrați PDF-ul la dosarul lunii. Pentru Excel, apăsați rotița de lângă titlu, apoi **XLSX**."
+msgstr "Click **Print** ① and keep the PDF in the month file. For Excel, click the gear next to the title, then **XLSX**."
+
+msgid "![Auditul după corecții: SAF-T și e-Factura sunt concordante](images/adc_06_raport_curat.png)"
+msgstr "![The audit after the corrections: SAF-T and e-Factura are consistent](images/adc_06_raport_curat.png)"
+
+msgid "Auditul după corecții: SAF-T și e-Factura sunt concordante"
+msgstr "The audit after the corrections: SAF-T and e-Factura are consistent"
+
+msgid "PDF-ul arată starea din momentul tipăririi. Dacă prima secțiune rămâne **Verificare indisponibilă**, păstrați lângă el și comparația făcută la pasul 5."
+msgstr "The PDF shows the situation at the time of printing. If the first section remains **Verificare indisponibilă** (check unavailable), keep next to it the comparison made at step 5."
+
+msgid "**Atenție:** un raport fără constatări nu înseamnă că declarația SAF-T va fi acceptată. Auditul rulează numai o parte dintre verificări. De exemplu, nu caută partenerii fără județ, produsele fără categorie și nota de închidere a TVA care lipsește. Rulați și **Contabilitate → Raportare → Validator SAF-T**, apoi validați fișierul după pașii din [Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md)."
+msgstr "**Warning:** a report without findings does not mean that the SAF-T declaration will be accepted. The audit runs only some of the checks. For example, it does not look for partners without a county, products without a category or the missing VAT closing entry. Also run **Accounting → Reporting → SAF-T Validator**, then validate the file following the steps in [Validating and filing ANAF returns](depunere-declaratii.md)."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What you do"
+
+msgid "Ambele facturi semnalate sunt reale."
+msgstr "Both flagged bills are real."
+
+msgid "Comparați numerele din documentele originale. Dacă diferă, corectați **Referință factură**. Dacă toate datele coincid, cereți furnizorului o confirmare înainte de a păstra două înregistrări."
+msgstr "Compare the numbers on the original documents. If they differ, correct **Bill Reference**. If all data match, ask the vendor for a confirmation before you keep two records."
+
+msgid "Duplicatul nu apare în raport."
+msgstr "The duplicate does not appear in the report."
+
+msgid "Cele două facturi diferă prin număr, dată sau total. Căutați în lista de facturi după furnizor și sumă."
+msgstr "The two bills differ in number, date or total. Search the list of bills by vendor and amount."
+
+msgid "Lipsesc date ale companiei."
+msgstr "Company data are missing."
+
+msgid "Completați-le în setările companiei. Fără cont bancar, telefon sau persoană de contact, fișierul SAF-T nu se poate genera corect."
+msgstr "Fill them in the company settings. Without a bank account, phone number or contact person, the SAF-T file cannot be generated correctly."
+
+msgid "O taxă nu are cod SAF-T."
+msgstr "A tax has no SAF-T code."
+
+msgid "Completați codul pe taxă, după pasul 1 din [Declarația SAF-T](saft.md)."
+msgstr "Fill in the code on the tax, following step 1 in [The SAF-T declaration](saft.md)."
+
+msgid "Textul unei constatări este tăiat pe ecran."
+msgstr "The text of a finding is cut off on the screen."
+
+msgid "Citiți mesajul întreg în **Validator SAF-T**, rulat pe aceeași perioadă."
+msgstr "Read the full message in the **SAF-T Validator**, run for the same period."
+
+msgid "Declarați trimestrial."
+msgstr "You declare quarterly."
+
+msgid "Alegeți trimestrul din butonul cu data."
+msgstr "Choose the quarter from the date button."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Decontul de TVA (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+msgstr "[The VAT return (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+
+msgid "[Declarația 394](declaratia-394-d394-generare-verificare-si-depunere.md)"
+msgstr "[Declaration 394 (D394)](declaratia-394-d394-generare-verificare-si-depunere.md)"
+
+msgid "[Reconcilierea cu decontul precompletat e-TVA](etva.md)"
+msgstr "[Reconciliation with the pre-filled e-VAT return](etva.md)"
+
+msgid "[Închiderea de lună: checklist](inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)"
+msgstr "[Month-end closing: the checklist](inchiderea-de-luna-checklist-de-inchidere-a-perioadei.md)"
+

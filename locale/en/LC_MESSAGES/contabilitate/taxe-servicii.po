@@ -1,0 +1,225 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Taxele implicite pentru servicii"
+msgstr "The default taxes for services"
+
+#, python-format
+msgid "Planul de conturi românesc are taxe separate pentru bunuri și pentru servicii, chiar la aceeași cotă: **21% G** pentru bunuri și **21% S** pentru servicii. Într-o factură internă nu observați nicio diferență, pentru că TVA, contul și rândul din decont sunt aceleași."
+msgstr "The Romanian chart of accounts has separate taxes for goods and for services, even at the same rate: **21% G** for goods and **21% S** for services. On a domestic invoice you see no difference, because the VAT, the account and the row in the VAT return are the same."
+
+msgid "Diferența apare la partenerii din Uniunea Europeană. Poziția fiscală înlocuiește taxa produsului cu cea intracomunitară, iar tipul taxei hotărăște rândul din D300 și codul din D390. Un serviciu cu taxa de bunuri se declară ca livrare sau achiziție de bunuri."
+msgstr "The difference appears with partners in the European Union. The fiscal position replaces the product's tax with the intra-Community one, and the type of the tax decides the row in D300 and the code in D390. A service with the goods tax is declared as a supply or acquisition of goods."
+
+msgid "Odoo propune pe orice produs nou o singură pereche de taxe, cea de bunuri. Cu setarea de mai jos, produsele de tip serviciu primesc taxele lor. Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "Odoo proposes a single pair of taxes on every new product, the goods pair. With the setting below, products of the service type receive their own taxes. The screens appear only if the features are installed in your database."
+
+msgid "Operațiune cu o firmă din UE"
+msgstr "Operation with an EU company"
+
+msgid "Cu taxa de servicii"
+msgstr "With the services tax"
+
+msgid "Cu taxa de bunuri"
+msgstr "With the goods tax"
+
+msgid "Vânzare"
+msgstr "Sale"
+
+#, python-format
+msgid "**0% EU S**: D300 rd. 3 și 3.1, D390 cod P"
+msgstr "**0% EU S**: D300 rows 3 and 3.1, D390 code P"
+
+#, python-format
+msgid "**0% EU G**: D300 rd. 1, D390 cod L"
+msgstr "**0% EU G**: D300 row 1, D390 code L"
+
+msgid "Achiziție, cu taxare inversă"
+msgstr "Purchase, with reverse charge"
+
+#, python-format
+msgid "**21% EU S**: D300 rd. 7, 7.1, 22 și 22.1, D390 cod S"
+msgstr "**21% EU S**: D300 rows 7, 7.1, 22 and 22.1, D390 code S"
+
+#, python-format
+msgid "**21% EU G**: D300 rd. 5, 5.1, 20 și 20.1, D390 cod A"
+msgstr "**21% EU G**: D300 rows 5, 5.1, 20 and 20.1, D390 code A"
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "Firma folosește planul de conturi românesc, iar țara fiscală este România."
+msgstr "The company uses the Romanian chart of accounts, and the fiscal country is Romania."
+
+msgid "Aveți drepturi de administrator în Contabilitate pentru setare."
+msgstr "You need administrator rights in Accounting for the setting."
+
+msgid "1. Verificați setarea"
+msgstr "1\\. Check the setting"
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, secțiunea **Taxe**."
+msgstr "Open **Accounting → Configuration → Settings**, section **Taxes**."
+
+#, python-format
+msgid "Verificați **Taxe implicite** ①: **21% G** la vânzare și la cumpărare."
+msgstr "Check **Default Taxes** ①: **21% G** for sales and for purchases."
+
+msgid "Verificați **Taxe implicite pentru servicii** ②: **21% S** în **Taxă de vânzare** și în **Taxă de cumpărare**."
+msgstr "Check **Default Service Taxes** ②: **21% S** in **Sales Tax** and in **Purchase Tax**."
+
+msgid "Dacă ați schimbat ceva, apăsați **Salvează**."
+msgstr "If you changed anything, click **Save**."
+
+msgid "![Taxele implicite pentru bunuri și pentru servicii](images/tsv_01_setari.png)"
+msgstr "![The default taxes for goods and for services](images/tsv_01_setari.png)"
+
+msgid "Taxele implicite pentru bunuri și pentru servicii"
+msgstr "The default taxes for goods and for services"
+
+msgid "La o firmă neplătitoare de TVA, câmpul **Taxă de vânzare** nu apare, iar serviciile nu primesc taxă la vânzare."
+msgstr "For a company that is not VAT registered, the **Sales Tax** field does not appear, and services do not receive a sales tax."
+
+msgid "2. Creați un serviciu"
+msgstr "2\\. Create a service"
+
+msgid "Deschideți **Contabilitate → Clienți → Produse** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Customers → Products** and click **New**."
+
+msgid "Completați numele și alegeți **Tip produs**: **Service** ①."
+msgstr "Fill in the name and choose **Product Type**: **Service** ①."
+
+#, python-format
+msgid "Verificați că **Taxe pe vânzări** ② și **Taxe de achiziție** ③ au trecut din **21% G** în **21% S**."
+msgstr "Check that **Sales Taxes** ② and **Purchase Taxes** ③ changed from **21% G** to **21% S**."
+
+msgid "Salvați."
+msgstr "Save."
+
+msgid "![Un serviciu nou, cu taxele 21% S](images/tsv_02_serviciu.png)"
+msgstr "![A new service, with the 21% S taxes](images/tsv_02_serviciu.png)"
+
+msgid "Un serviciu nou, cu taxele 21% S"
+msgstr "A new service, with the 21% S taxes"
+
+msgid "Alegeți întâi tipul și abia apoi o taxă diferită, de exemplu cota de 11%. La trecerea pe **Service**, Odoo înlocuiește orice taxă aflată pe produs, chiar dacă ați ales-o dumneavoastră."
+msgstr "Choose the type first and only then a different tax, for example the 11% rate. When you switch to **Service**, Odoo replaces any tax on the product, even if you chose it yourself."
+
+#, python-format
+msgid "La trecerea înapoi pe **Bunuri**, **21% S** redevine **21% G**. O taxă aleasă de mână, de exemplu **11% S**, rămâne pe produs, deci o corectați dumneavoastră."
+msgstr "When you switch back to **Goods**, **21% S** becomes **21% G** again. A tax chosen manually, for example **11% S**, stays on the product, so you correct it yourself."
+
+msgid "3. Corectați produsele existente"
+msgstr "3\\. Correct the existing products"
+
+msgid "Setarea lucrează numai când alegeți tipul pe formular. Produsele create înainte sau importate din fișier își păstrează taxele, așa că merită verificate o dată."
+msgstr "The setting works only when you choose the type on the form. Products created earlier or imported from a file keep their taxes, so check them once."
+
+msgid "Deschideți **Contabilitate → Furnizori → Produse** și vizualizarea listă."
+msgstr "Open **Accounting → Vendors → Products** and the list view."
+
+msgid "Aplicați filtrul **Servicii** ①."
+msgstr "Apply the **Services** filter ①."
+
+#, python-format
+msgid "Căutați **21% G** în coloana **Taxe de achiziție** ②, deschideți produsul și puneți **21% S**."
+msgstr "Look for **21% G** in the **Purchase Taxes** column ②, open the product and set **21% S**."
+
+msgid "Repetați din **Contabilitate → Clienți → Produse**, unde lista arată **Taxe pe vânzări**."
+msgstr "Repeat from **Accounting → Customers → Products**, where the list shows **Sales Taxes**."
+
+msgid "![Servicii existente cu taxa de achiziție pentru bunuri](images/tsv_03_lista.png)"
+msgstr "![Existing services with the goods purchase tax](images/tsv_03_lista.png)"
+
+msgid "Servicii existente cu taxa de achiziție pentru bunuri"
+msgstr "Existing services with the goods purchase tax"
+
+msgid "Schimbarea produsului nu modifică facturile deja create. Dacă o factură din UE are taxa greșită, corectați-o înainte de a depune [D300](decontul-de-tva-d300-generare-verificare-si-depunere.md) și [D390](d390-declaratie-recapitulativa-ue.md). Dacă declarațiile sunt depuse, verificați dacă trebuie rectificate."
+msgstr "Changing the product does not modify invoices already created. If an EU invoice has the wrong tax, correct it before you submit [D300](decontul-de-tva-d300-generare-verificare-si-depunere.md) and [D390](d390-declaratie-recapitulativa-ue.md). If the returns are already submitted, check whether they must be rectified."
+
+msgid "4. Verificați taxa pe factură"
+msgstr "4\\. Check the tax on the invoice"
+
+msgid "Poziția fiscală pornește de la taxa produsului. Nu alegeți manual taxa intracomunitară pe produs, pentru că ar apărea și pe facturile interne."
+msgstr "The fiscal position starts from the product's tax. Do not choose the intra-Community tax manually on the product, because it would also appear on domestic invoices."
+
+msgid "Creați o factură către o firmă din UE cu cod de TVA."
+msgstr "Create an invoice to an EU company with a VAT number."
+
+msgid "În fila **Alte informații**, verificați **Poziție fiscală**: **Schema intracomunitară (TVA)**."
+msgstr "On the **Other Info** tab, check **Fiscal Position**: **Intra-Community Scheme (VAT)**."
+
+#, python-format
+msgid "Pe linia serviciului, verificați taxa **0% EU S**. La o factură de la un furnizor din UE, taxa este **21% EU S**."
+msgstr "On the service line, check the **0% EU S** tax. On a bill from an EU vendor, the tax is **21% EU S**."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Ce faceți"
+msgstr "What to do"
+
+msgid "Serviciu obișnuit pentru o persoană fizică din UE."
+msgstr "Ordinary service for an EU private individual."
+
+msgid "TVA este din România, cu **21% S**. Verificați că factura nu are 0%. Vedeți [Pragul OSS](oss.md), pasul 1."
+msgstr "The VAT is Romanian, with **21% S**. Check that the invoice does not have 0%. See [The OSS threshold](oss.md), step 1."
+
+msgid "Serviciu electronic pentru o persoană fizică din UE, sub pragul OSS."
+msgstr "Electronic service for an EU private individual, below the OSS threshold."
+
+msgid "Alegeți **21% VD** pe linia facturii, nu pe produs. Vânzarea se declară la rd. 17 din D300. Vedeți [Pragul OSS](oss.md), pasul 1."
+msgstr "Choose **21% VD** on the invoice line, not on the product. The sale is declared on row 17 of D300. See [The OSS threshold](oss.md), step 1."
+
+msgid "Serviciu electronic pentru o persoană fizică din UE, peste pragul OSS."
+msgstr "Electronic service for an EU private individual, above the OSS threshold."
+
+msgid "Se aplică TVA din statul clientului. Taxa OSS trebuie să conțină **21% S** în **Înlocuiește**. Vedeți [Pragul OSS](oss.md), pasul 5."
+msgstr "The VAT of the customer's state applies. The OSS tax must have **21% S** in **Replaces**. See [The OSS threshold](oss.md), step 5."
+
+msgid "Serviciu legat de un imobil, transport de călători sau eveniment în alt stat UE, pentru o persoană fizică."
+msgstr "Service related to immovable property, passenger transport or an event in another EU state, for a private individual."
+
+msgid "TVA este din acel stat de la prima vânzare, fără prag, și se poate declara prin OSS. Alegeți taxa pe factură. Vedeți [Pragul OSS](oss.md), „Cazuri speciale”."
+msgstr "The VAT is that of the other state from the first sale, with no threshold, and it can be declared through OSS. Choose the tax on the invoice. See [The OSS threshold](oss.md), “Special cases”."
+
+msgid "Blocul **Taxe implicite pentru servicii** lipsește din setări."
+msgstr "The **Default Service Taxes** block is missing from the settings."
+
+msgid "Verificați **Țară Fiscală** în aceeași pagină."
+msgstr "Check **Fiscal Country** on the same page."
+
+#, python-format
+msgid "Serviciul nou primește **21% G**."
+msgstr "The new service receives **21% G**."
+
+msgid "Completați cele două câmpuri din setare, apoi alegeți din nou **Service** pe produs."
+msgstr "Fill in the two fields of the setting, then choose **Service** on the product again."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Taxare inversă](taxare-inversa.md)"
+msgstr "[Reverse charge](taxare-inversa.md)"
+
+msgid "[D390 — Declarație recapitulativă UE](d390-declaratie-recapitulativa-ue.md)"
+msgstr "[D390 — EU recapitulative statement](d390-declaratie-recapitulativa-ue.md)"
+
+msgid "[Decontul de TVA (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+msgstr "[The VAT return (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+

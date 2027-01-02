@@ -1,0 +1,376 @@
+# Traducerea manualului Odoo Terrabit.
+msgid ""
+msgstr ""
+"Project-Id-Version: Manual Odoo 20.0\n"
+"Report-Msgid-Bugs-To: https://github.com/dhongu/manual-odoo/issues\n"
+"POT-Creation-Date: 2026-01-01 00:00+0000\n"
+"PO-Revision-Date: 2026-01-01 00:00+0000\n"
+"Last-Translator: Terrabit Solutions\n"
+"Language: en\n"
+"Language-Team: Terrabit Solutions\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.19.0\n"
+
+msgid "Reconcilierea cu decontul precompletat e-TVA"
+msgstr "Reconciliation with the pre-filled e-VAT return"
+
+msgid "ANAF întocmește pentru fiecare perioadă un decont de TVA precompletat, din datele pe care le are deja: RO e-Factura, e-Transport, SAF-T, casele de marcat, vama și declarațiile D390 și D394. Îl primiți în SPV și îl comparați cu decontul pe care l-ați depus. Dacă o sumă diferă, ori lipsește ceva din contabilitate, ori există o explicație pe care este bine să o aveți scrisă."
+msgstr "For each period, ANAF prepares a pre-filled VAT return from the data it already has: RO e-Factura, e-Transport, SAF-T, cash registers, customs and the D390 and D394 statements. You receive it in SPV and compare it with the return that you filed. If an amount differs, either something is missing from the accounting, or there is an explanation that you should have in writing."
+
+msgid "Odoo citește fișierul precompletat, îl pune rând cu rând lângă D300 calculat din contabilitate și arată diferențele importante. Ecranul este un instrument de control: nu creează note contabile, nu modifică D300 și nu trimite nimic la ANAF."
+msgstr "Odoo reads the pre-filled file, puts it line by line next to the D300 calculated from accounting and shows the important differences. The screen is a control tool: it does not create journal entries, does not change D300 and does not send anything to ANAF."
+
+msgid "Ecranele apar numai dacă funcțiile sunt instalate în baza dumneavoastră."
+msgstr "The screens appear only if the features are installed in your database."
+
+msgid "Înainte de a începe"
+msgstr "Before you start"
+
+msgid "[Decontul D300](decontul-de-tva-d300-generare-verificare-si-depunere.md) al perioadei este depus, iar perioada este blocată."
+msgstr "The [D300 return](decontul-de-tva-d300-generare-verificare-si-depunere.md) for the period is filed, and the period is locked."
+
+msgid "Ați descărcat din SPV decontul precompletat al aceleiași perioade, ca fișier XML. Un PDF nu se poate importa."
+msgstr "You have downloaded from SPV the pre-filled return for the same period, as an XML file. A PDF cannot be imported."
+
+msgid "ANAF transmite decontul precompletat după termenul D300: până la data de 5 inclusiv a lunii următoare acestui termen. Pentru noiembrie 2026, D300 se depune până la 21 decembrie 2026, iar decontul precompletat vine până la 5 ianuarie 2027. Nu amânați D300 ca să îl așteptați. Ce descoperiți la comparație se corectează într-un decont următor."
+msgstr "ANAF sends the pre-filled return after the D300 deadline: by the 5th inclusive of the month following this deadline. For November 2026, D300 is filed by 21 December 2026, and the pre-filled return arrives by 5 January 2027. Do not postpone D300 to wait for it. What you discover at comparison is corrected in a later return."
+
+msgid "Exemplul de mai jos este pentru noiembrie 2026. Firma are vânzări de 15.000 lei, o achiziție intracomunitară de 2.000 euro și facturi de la furnizori din România."
+msgstr "The example below is for November 2026. The company has sales of 15,000 lei, an intra-Community acquisition of 2,000 euros and invoices from suppliers in Romania."
+
+msgid "1. Verificați pragurile"
+msgstr "1\\. Check the thresholds"
+
+msgid "Pragurile separă diferențele mici de cele care cer o explicație. Le stabiliți o singură dată pe companie."
+msgstr "The thresholds separate the small differences from those that require an explanation. You set them only once per company."
+
+msgid "Deschideți **Contabilitate → Configurare → Setări**, la **Praguri reconciliere e-TVA**."
+msgstr "Open **Accounting → Configuration → Settings**, at **e-VAT Reconciliation Thresholds**."
+
+msgid "Verificați **Prag valoric diferență e-TVA** ① și **Prag procentual diferență e-TVA (%)** ②."
+msgstr "Check **e-VAT Difference Amount Threshold** ① and **e-VAT Difference Percentage Threshold (%)** ②."
+
+msgid "Dacă le-ați modificat, apăsați **Salvează**."
+msgstr "If you have changed them, click **Save**."
+
+msgid "![Pragurile de reconciliere: 1.000 lei și 20%](images/etv_01_praguri.png)"
+msgstr "![The reconciliation thresholds: 1,000 lei and 20%](images/etv_01_praguri.png)"
+
+msgid "Pragurile de reconciliere: 1.000 lei și 20%"
+msgstr "The reconciliation thresholds: 1,000 lei and 20%"
+
+msgid "O diferență devine eroare critică numai dacă depășește **ambele** praguri. La valorile implicite, de 1.000 lei și 20%, o diferență de 1.500 lei la o bază de 12.500 lei rămâne avertisment, deoarece reprezintă doar 12%. Procentul se calculează față de cea mai mare dintre cele două valori. Odoo verifică și baza, și TVA, apoi păstrează rezultatul mai grav. Pragurile sunt un reper intern, nu o limită legală."
+msgstr "A difference becomes a critical error only if it exceeds **both** thresholds. With the default values of 1,000 lei and 20%, a difference of 1,500 lei on a base of 12,500 lei remains a warning, because it is only 12%. The percentage is calculated against the larger of the two values. Odoo checks both the base and the VAT, then keeps the more serious result. The thresholds are an internal benchmark, not a legal limit."
+
+msgid "2. Importați fișierul"
+msgstr "2\\. Import the file"
+
+msgid "Deschideți **Contabilitate → Raportare → e-TVA → Reconciliere decont precompletat** și apăsați **Nou(ă)**."
+msgstr "Open **Accounting → Reporting → e-VAT → Pre-filled Return Reconciliation** and click **New**."
+
+msgid "Completați **Perioadă de la** ① și **Perioadă până la** ② cu perioada decontului."
+msgstr "Fill in **Period From** ① and **Period To** ② with the period of the return."
+
+msgid "Încărcați fișierul în **Fișier e-TVA (XML ANAF)** ③."
+msgstr "Upload the file in **e-VAT File (ANAF XML)** ③."
+
+msgid "Apăsați **Importă fișierul** ④."
+msgstr "Click **Import File** ④."
+
+msgid "![Reconciliere nouă pentru noiembrie 2026, cu fișierul încărcat](images/etv_02_import.png)"
+msgstr "![A new reconciliation for November 2026, with the file uploaded](images/etv_02_import.png)"
+
+msgid "Reconciliere nouă pentru noiembrie 2026, cu fișierul încărcat"
+msgstr "A new reconciliation for November 2026, with the file uploaded"
+
+msgid "**Atenție:** Odoo nu compară perioada și codul fiscal din fișier cu cele de pe ecran. Verificați că fișierul este al firmei dumneavoastră și al lunii alese, altfel toate rândurile vor arăta diferențe."
+msgstr "**Warning:** Odoo does not compare the period and the tax identification number in the file with those on the screen. Check that the file belongs to your company and to the chosen month, otherwise all lines will show differences."
+
+msgid "3. Comparați cu D300"
+msgstr "3\\. Compare with D300"
+
+msgid "Apăsați **Reconciliază cu D300** ④."
+msgstr "Click **Reconcile with D300** ④."
+
+msgid "Citiți **Erori critice** ① și **Erori critice nejustificate** ②."
+msgstr "Read **Critical Errors** ① and **Unjustified Critical Errors** ②."
+
+msgid "Căutați primul rând roșu, aici rd. 24 ③."
+msgstr "Look for the first red line, here row 24 ③."
+
+msgid "![Comparația pe rânduri: șapte erori critice, prima la rd. 24](images/etv_03_reconciliere.png)"
+msgstr "![The comparison line by line: seven critical errors, the first at row 24](images/etv_03_reconciliere.png)"
+
+msgid "Comparația pe rânduri: șapte erori critice, prima la rd. 24"
+msgstr "The comparison line by line: seven critical errors, the first at row 24"
+
+msgid "Coloanele **Bază ANAF** și **TVA ANAF** vin din fișier. **Bază internă** și **TVA internă** vin din D300 calculat de Odoo pentru aceeași perioadă. Diferența este suma ANAF minus suma din Odoo: o valoare pozitivă înseamnă că ANAF are mai mult decât aveți în contabilitate."
+msgstr "The **ANAF Base** and **ANAF VAT** columns come from the file. **Internal Base** and **Internal VAT** come from the D300 calculated by Odoo for the same period. The difference is the ANAF amount minus the Odoo amount: a positive value means that ANAF has more than you have in accounting."
+
+msgid "**Atenție:** comparați denumirea rândului, nu numai numărul. Formularul precompletat are altă numerotare decât D300 de la rd. 26: totalul TVA deductibile este la rd. 31, nu la rd. 30, iar regularizările la rd. 34, nu la rd. 33. Odoo afișează numerele și denumirile din D300. Verificați că suma din **TVA ANAF** este cea de pe rândul cu aceeași denumire din decontul primit. Dacă nu este, nu folosiți comparația pentru acel rând și semnalați situația consultantului Odoo."
+msgstr "**Warning:** compare the name of the line, not only the number. The pre-filled form has a different numbering from D300 starting with row 26: the total deductible VAT is at row 31, not at row 30, and the adjustments are at row 34, not at row 33. Odoo displays the numbers and names from D300. Check that the amount in **ANAF VAT** is the one on the line with the same name in the received return. If it is not, do not use the comparison for that line and report the situation to your Odoo consultant."
+
+msgid "Derulați tabelul spre dreapta pentru diferența de bază ①, diferența de TVA ② și **Severitate** ③."
+msgstr "Scroll the table to the right to see the base difference ①, the VAT difference ② and **Severity** ③."
+
+msgid "![Diferențele și severitatea fiecărui rând](images/etv_04_severitate.png)"
+msgstr "![The differences and the severity of each line](images/etv_04_severitate.png)"
+
+msgid "Diferențele și severitatea fiecărui rând"
+msgstr "The differences and the severity of each line"
+
+msgid "Severitate"
+msgstr "Severity"
+
+msgid "Ce înseamnă"
+msgstr "What it means"
+
+msgid "**Coincide**"
+msgstr "**Match**"
+
+msgid "Sumele sunt egale sau diferă cu mai puțin de 1 leu, din rotunjire."
+msgstr "The amounts are equal or differ by less than 1 leu, due to rounding."
+
+msgid "**Avertisment**"
+msgstr "**Warning**"
+
+msgid "Diferența este de cel puțin 1 leu, dar nu depășește ambele praguri."
+msgstr "The difference is at least 1 leu, but does not exceed both thresholds."
+
+msgid "**Eroare critică**"
+msgstr "**Critical Error**"
+
+msgid "Diferența depășește ambele praguri."
+msgstr "The difference exceeds both thresholds."
+
+msgid "Începeți cu rândurile de operațiuni, nu cu totalurile. Rândurile 30, 31, 35, 37, 40 și 44 adună sau preiau rândurile de deasupra, deci o singură cauză le înroșește pe toate. În exemplu, din șapte erori critice, numai rd. 24 trebuie cercetat."
+msgstr "Start with the lines of operations, not with the totals. Rows 30, 31, 35, 37, 40 and 44 add up or take over the rows above, so a single cause turns all of them red. In the example, out of seven critical errors, only row 24 needs to be investigated."
+
+msgid "4. Găsiți cauza diferențelor"
+msgstr "4\\. Find the cause of the differences"
+
+msgid "La rd. 24, ANAF are baza 12.500 lei, iar Odoo are 6.000 lei. Deschideți [jurnalul de TVA de cumpărări](jurnale-de-tva-vanzari-si-cumparari.md) și comparați-l cu facturile din [Mesaje SPV](mesaje-spv.md). Diferența de 6.500 lei are două explicații:"
+msgstr "At row 24, ANAF has a base of 12,500 lei, and Odoo has 6,000 lei. Open the [purchase VAT journal](jurnale-de-tva-vanzari-si-cumparari.md) and compare it with the invoices in [SPV messages](mesaje-spv.md). The difference of 6,500 lei has two explanations:"
+
+msgid "factura DEL-0093, de 5.000 lei și TVA 1.050 lei, este în SPV, dar nu a fost înregistrată în Odoo;"
+msgstr "invoice DEL-0093, of 5,000 lei and VAT 1,050 lei, is in SPV, but it was not recorded in Odoo;"
+
+msgid "factura GAM-0217, de 1.500 lei și TVA 315 lei, vine de la un furnizor cu TVA la încasare și nu este plătită."
+msgstr "invoice GAM-0217, of 1,500 lei and VAT 315 lei, comes from a supplier with VAT on payment and is not paid."
+
+msgid "Prima este o lipsă care se corectează în perioada curentă. A doua este corectă în Odoo și se explică."
+msgstr "The first is a missing entry that is corrected in the current period. The second is correct in Odoo and is explained."
+
+msgid "Cauza"
+msgstr "The cause"
+
+msgid "Cum o recunoașteți"
+msgstr "How you recognize it"
+
+msgid "Ce faceți"
+msgstr "What you do"
+
+msgid "Factură neînregistrată"
+msgstr "Invoice not recorded"
+
+msgid "Apare în SPV, dar nu în jurnalul de cumpărări."
+msgstr "It appears in SPV, but not in the purchase journal."
+
+msgid "Înregistrați-o în perioada curentă, după pasul 5."
+msgstr "Record it in the current period, following step 5."
+
+msgid "[TVA la încasare](tva-incasare.md)"
+msgstr "[VAT on payment](tva-incasare.md)"
+
+msgid "Factura este în jurnal, cu suma în **TVA neexigibilă (TVA la încasare)**."
+msgstr "The invoice is in the journal, with the amount in **Non-Eligible VAT (Cash Basis)**."
+
+msgid "Nu modificați factura. Notați că TVA se deduce la plată sau se colectează la încasare."
+msgstr "Do not change the invoice. Note that the VAT is deducted at payment or collected at receipt."
+
+msgid "Curs valutar"
+msgstr "Exchange rate"
+
+msgid "Diferențe mici la achizițiile în valută, pe ambele părți ale taxării inverse."
+msgstr "Small differences on purchases in foreign currency, on both sides of the reverse charge."
+
+msgid "Verificați data și cursul facturii. Dacă sunt corecte, notați cele două cursuri."
+msgstr "Check the date and the rate of the invoice. If they are correct, note both rates."
+
+msgid "Perioadă diferită"
+msgstr "Different period"
+
+msgid "Factura este emisă la sfârșitul unei luni și înregistrată în următoarea."
+msgstr "The invoice is issued at the end of one month and recorded in the next one."
+
+msgid "Verificați data contabilă și perioada în care aveți dreptul de deducere, apoi notați decontul în care apare."
+msgstr "Check the accounting date and the period in which you have the right to deduct, then note the return in which it appears."
+
+msgid "Factură înregistrată de două ori"
+msgstr "Invoice recorded twice"
+
+msgid "TVA internă este mai mare decât TVA ANAF."
+msgstr "Internal VAT is higher than ANAF VAT."
+
+msgid "Stornați dublura în perioada curentă, după pasul 3 din [Corelarea declarațiilor fiscale](audit-declaratii.md#3-anulați-duplicatul)."
+msgstr "Reverse the duplicate in the current period, following step 3 in [Reconciling the tax returns](audit-declaratii.md#3-anulați-duplicatul)."
+
+msgid "În exemplu, rândurile 5, 5.1, 19, 20 și 20.1 diferă cu 20 lei la bază și 4 lei la TVA. Fișierul folosește cursul 5,10, iar factura din Odoo cursul 5,09."
+msgstr "In the example, rows 5, 5.1, 19, 20 and 20.1 differ by 20 lei in the base and 4 lei in VAT. The file uses the rate 5.10, and the invoice in Odoo uses the rate 5.09."
+
+msgid "Nu modificați un document corect numai pentru a ajunge la suma din decontul precompletat. Acesta poate fi incomplet, fiindcă nu toate operațiunile se raportează la ANAF."
+msgstr "Do not change a correct document only to reach the amount in the pre-filled return. The latter may be incomplete, because not all operations are reported to ANAF."
+
+msgid "5. Înregistrați factura omisă în perioada curentă"
+msgstr "5\\. Record the omitted invoice in the current period"
+
+msgid "Decontul pe noiembrie este depus, deci factura DEL-0093 nu mai intră în el. TVA se deduce în decembrie, la rândul de regularizări."
+msgstr "The November return is filed, so invoice DEL-0093 no longer goes into it. The VAT is deducted in December, on the adjustments row."
+
+msgid "Înregistrați factura din [Mesaje SPV](gestionare-facturi-furnizori-prin-mesaje-spv.md) și păstrați în **Data facturii** data din document, 24 noiembrie 2026."
+msgstr "Record the invoice from [SPV messages](gestionare-facturi-furnizori-prin-mesaje-spv.md) and keep in **Bill Date** the date on the document, 24 November 2026."
+
+msgid "Dacă ați primit factura la timp și ați omis-o, alegeți pe linie taxa **21% REG D** sau **11% REG D** în locul taxei obișnuite."
+msgstr "If you received the invoice in time and omitted it, choose on the line the tax **21% REG D** or **11% REG D** instead of the usual tax."
+
+msgid "Confirmați factura și verificați **Dată contabilă**. Perioada noiembrie este blocată, deci Odoo a mutat data la 31 decembrie 2026."
+msgstr "Confirm the invoice and check **Accounting Date**. The November period is locked, so Odoo moved the date to 31 December 2026."
+
+msgid "Deschideți D300 pe decembrie și verificați rd. 33 ①: baza 5.000 lei și TVA 1.050 lei."
+msgstr "Open D300 for December and check row 33 ①: base 5,000 lei and VAT 1,050 lei."
+
+msgid "![Decontul pe decembrie 2026, cu factura omisă la rd. 33](images/etv_05_regularizare.png)"
+msgstr "![The December 2026 return, with the omitted invoice at row 33](images/etv_05_regularizare.png)"
+
+msgid "Decontul pe decembrie 2026, cu factura omisă la rd. 33"
+msgstr "The December 2026 return, with the omitted invoice at row 33"
+
+msgid "Pentru o factură primită după perioada ei, vedeți [cazurile speciale ale decontului D300](decontul-de-tva-d300-generare-verificare-si-depunere.md#cazuri-speciale)."
+msgstr "For an invoice received after its period, see [the special cases of the D300 return](decontul-de-tva-d300-generare-verificare-si-depunere.md#cazuri-speciale)."
+
+msgid "6. Scrieți explicațiile și păstrați raportul"
+msgstr "6\\. Write the explanations and keep the report"
+
+msgid "Diferența din noiembrie rămâne, fiindcă decontul acelei luni nu s-a schimbat. Dacă apăsați din nou **Reconciliază cu D300**, rd. 24 arată tot 6.000 lei, iar **Erori critice nejustificate** arată tot 7 ①. Este rezultatul corect, pe care îl explicați."
+msgstr "The November difference remains, because the return for that month has not changed. If you click **Reconcile with D300** again, row 24 still shows 6,000 lei, and **Unjustified Critical Errors** still shows 7 ①. This is the correct result, which you explain."
+
+msgid "Scrieți explicațiile în câmpul de observații de sub tabel ②: numărul facturii, suma, motivul și decontul în care apare corecția."
+msgstr "Write the explanations in the notes field below the table ②: the invoice number, the amount, the reason and the return in which the correction appears."
+
+msgid "Apăsați **Tipărește raport** ③ și păstrați PDF-ul la dosarul decontului."
+msgstr "Click **Print Report** ③ and keep the PDF in the return file."
+
+msgid "![Reconcilierea pe noiembrie, cu erorile critice rămase și explicațiile sub tabel](images/etv_06_explicatii.png)"
+msgstr "![The November reconciliation, with the remaining critical errors and the explanations below the table](images/etv_06_explicatii.png)"
+
+msgid "Reconcilierea pe noiembrie, cu erorile critice rămase și explicațiile sub tabel"
+msgstr "The November reconciliation, with the remaining critical errors and the explanations below the table"
+
+msgid "Raportul tipărit cuprinde rândurile și severitatea lor, dar nu și observațiile. Păstrați explicațiile și separat, lângă PDF."
+msgstr "The printed report includes the lines and their severity, but not the notes. Keep the explanations separately too, next to the PDF."
+
+msgid "**Atenție:** cât timp există erori critice, lăsați reconcilierea în starea **Reconciliat**. Butonul **Marchează justificat** cere o justificare pe fiecare rând critic, iar coloana **Justificare diferență** nu se poate completa din acest ecran. Nu măriți pragurile doar pentru ca erorile să dispară."
+msgstr "**Warning:** as long as there are critical errors, leave the reconciliation in the **Reconciled** state. The **Mark as Justified** button requires a justification on each critical line, and the **Difference Justification** column cannot be filled in from this screen. Do not raise the thresholds only to make the errors disappear."
+
+msgid "Dacă reconcilierea are numai avertismente, apăsați **Marchează justificat**, apoi **Închide**. Starea devine **Închis**."
+msgstr "If the reconciliation has only warnings, click **Mark as Justified**, then **Close**. The state becomes **Closed**."
+
+msgid "7. Notați concluzia în declarația perioadei"
+msgstr "7\\. Note the conclusion in the return of the period"
+
+msgid "Declarația D300 a lunii are și o verificare pentru e-TVA, care nu citește rezultatul reconcilierii."
+msgstr "The D300 return of the month also has an e-VAT check, which does not read the result of the reconciliation."
+
+msgid "Deschideți **Contabilitate → Contabilitate → Închidere → Declarații fiscale**."
+msgstr "Open **Accounting → Accounting → Closing → Tax Returns**."
+
+msgid "Apăsați pe titlul declarației **D300** a lunii. Dacă nu o vedeți, scoateți filtrul **De făcut**."
+msgstr "Click the title of the **D300** return of the month. If you do not see it, remove the **To Do** filter."
+
+msgid "La **Reconciliere e-TVA (decont precompletat)**, scrieți concluzia în notă ①."
+msgstr "At **e-VAT Reconciliation (pre-filled return)**, write the conclusion in the note ①."
+
+msgid "![Verificarea e-TVA din declarația validată, cu nota completată](images/etv_07_verificare.png)"
+msgstr "![The e-VAT check in the validated return, with the note filled in](images/etv_07_verificare.png)"
+
+msgid "Verificarea e-TVA din declarația validată, cu nota completată"
+msgstr "The e-VAT check in the validated return, with the note filled in"
+
+msgid "Rezultatul ② nu se mai poate schimba după ce ați apăsat **Validează** pe declarație, deci rămâne **De revizuit**. Nu resetați declarația numai pentru a-l modifica."
+msgstr "The result ② can no longer be changed after you click **Validate** on the return, so it remains **To Review**. Do not reset the return only to change it."
+
+msgid "Mesajul roșu din reconciliere și textul verificării, ambele în engleză, spun că depunerea este blocată. În realitate, Odoo nu blochează validarea declarației."
+msgstr "The red message in the reconciliation and the text of the check both say that filing is blocked. In reality, Odoo does not block the validation of the return."
+
+msgid "Dacă primiți un document de la ANAF"
+msgstr "If you receive a document from ANAF"
+
+msgid "Obligația de a răspunde la notificarea de conformare RO e-TVA a fost eliminată de la 1 ianuarie 2026, iar notificarea a fost abrogată în martie 2026. Decontul precompletat se transmite în continuare și trebuie verificat. Dacă primiți alt document de la ANAF, respectați temeiul și termenul scrise în el."
+msgstr "The obligation to answer the RO e-VAT compliance notification was removed from 1 January 2026, and the notification was repealed in March 2026. The pre-filled return is still sent and must be checked. If you receive another document from ANAF, follow the legal basis and the deadline written in it."
+
+msgid "Cazuri speciale"
+msgstr "Special cases"
+
+msgid "Situație"
+msgstr "Situation"
+
+msgid "Apare mesajul „Încărcați mai întâi fișierul e-TVA primit de la ANAF.”"
+msgstr "The message “Please upload the e-VAT file received from ANAF first.” appears."
+
+msgid "Încărcați fișierul XML, apoi apăsați din nou **Importă fișierul**."
+msgstr "Upload the XML file, then click **Import File** again."
+
+msgid "Apare mesajul „Nu am găsit valori D300…”."
+msgstr "The message “No D300 values…” appears."
+
+msgid "Fișierul nu are structura decontului de TVA. Verificați că ați descărcat decontul precompletat, nu recipisa sau alt document."
+msgstr "The file does not have the structure of the VAT return. Check that you downloaded the pre-filled return, not the receipt or another document."
+
+msgid "Ați încărcat fișierul altei luni."
+msgstr "You uploaded the file of another month."
+
+msgid "Apăsați **Resetează**, corectați perioada sau fișierul și reluați importul."
+msgstr "Click **Reset**, correct the period or the file and repeat the import."
+
+msgid "Toate rândurile au zero în coloanele interne."
+msgstr "All lines have zero in the internal columns."
+
+msgid "Verificați perioada și starea facturilor. Ciornele nu intră în D300."
+msgstr "Check the period and the state of the invoices. Drafts are not included in D300."
+
+msgid "ANAF nu are date pe un rând, iar dumneavoastră aveți."
+msgstr "ANAF has no data on a line, and you do."
+
+msgid "Verificați dacă operațiunea se raportează la ANAF. Păstrați documentul justificativ și notați explicația."
+msgstr "Check whether the operation is reported to ANAF. Keep the supporting document and note the explanation."
+
+msgid "Factura era corect în jurnal, dar suma a fost preluată greșit în decont."
+msgstr "The invoice was correct in the journal, but the amount was carried over wrongly into the return."
+
+msgid "Puteți cere la ANAF corectarea erorii materiale din decont. Procedura nu se aplică facturilor neînregistrate."
+msgstr "You can ask ANAF to correct the material error in the return. The procedure does not apply to invoices that were not recorded."
+
+msgid "Ați modificat un document după reconciliere."
+msgstr "You changed a document after the reconciliation."
+
+msgid "Apăsați din nou **Reconciliază cu D300**. Valorile de pe ecran nu se actualizează singure."
+msgstr "Click **Reconcile with D300** again. The values on the screen do not update by themselves."
+
+msgid "Articole conexe"
+msgstr "Related articles"
+
+msgid "[Decontul de TVA (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+msgstr "[The VAT return (D300)](decontul-de-tva-d300-generare-verificare-si-depunere.md)"
+
+msgid "[Jurnale de TVA: vânzări și cumpărări](jurnale-de-tva-vanzari-si-cumparari.md)"
+msgstr "[VAT journals: sales and purchases](jurnale-de-tva-vanzari-si-cumparari.md)"
+
+msgid "[Corelarea declarațiilor fiscale](audit-declaratii.md)"
+msgstr "[Reconciling the tax returns](audit-declaratii.md)"
+
+msgid "[Validarea și depunerea declarațiilor ANAF](depunere-declaratii.md)"
+msgstr "[Validating and filing ANAF returns](depunere-declaratii.md)"
+
