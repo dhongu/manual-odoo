@@ -852,7 +852,7 @@
 <p>Agentul de vânzări face acest pas, înainte de confirmarea comenzii.</p>
 <ul class="simple">
 <li><p>Deschideți oferta, apoi pagina <strong>Alte informații</strong>.</p></li>
-<li><p>Verificați câmpul <strong>Zonă de distribuție</strong>. Odoo îl completează din adresa de livrare.</p></li>
+<li><p>Verificați câmpul <strong>Zonă de distribuție</strong>. Odoo îl completează din adresa de livrare sau, dacă adresa nu are zonă, de pe client.</p></li>
 <li><p>Dacă doar această comandă pleacă pe altă rută, selectați altă zonă.</p></li>
 </ul>
 <p><img alt="Oferta, pagina Alte informații, cu câmpul Zonă de distribuție încadrat" src="../_images/base_04_zona_pe_comanda.png" /></p>
@@ -891,7 +891,7 @@
 <td><p>Mutați livrările clientului în aceeași cursă, dacă încap.</p></td>
 </tr>
 <tr class="row-even"><td><p><strong>Fără zonă</strong></p></td>
-<td><p>Completați zona pe livrare și pe adresa clientului.</p></td>
+<td><p>Completați zona pe livrare. Pentru livrările viitoare, completați-o și pe client sau pe adresă.</p></td>
 </tr>
 </tbody>
 </table>
@@ -965,7 +965,10 @@
 <li><p>După ce ați stabilit și ordinea opririlor, apăsați <strong>Marchează pregătită</strong>.</p></li>
 </ul>
 <p>Cursa trece în starea <strong>Pregătită</strong> și apare pe telefonul șoferului în ziua plecării. Odoo nu mai adaugă singur livrări în ea. Dumneavoastră le puteți muta în continuare.</p>
-<p>Pentru a reveni, apăsați <strong>Înapoi în planificare</strong>.</p>
+<p>Odoo trimite șoferului un e-mail cu data, vehiculul și opririle în ordine. Dacă ruta este calculată, e-mailul arată și orele de sosire.</p>
+<p>Dacă schimbați apoi șoferul, data sau vehiculul, Odoo trimite un e-mail nou. Șoferul înlocuit află că nu mai are cursa.</p>
+<p><strong>Atenție:</strong> la schimbarea opririlor sau a ordinii lor nu pleacă niciun e-mail. Apăsați <strong>Trimite șoferului</strong> când planul este gata.</p>
+<p>Pentru a reveni, apăsați <strong>Înapoi în planificare</strong>. Odoo anunță șoferul că nu mai are cursa. Îl anunță și când închideți o cursă pregătită.</p>
 </section>
 <section id="cazuri-speciale">
 <h2>Cazuri speciale<a class="headerlink" href="#cazuri-speciale" title="Link to this heading">¶</a></h2>
@@ -1001,19 +1004,28 @@
 <tr class="row-odd"><td><p>„… nu are livrări.”</p></td>
 <td><p>Adăugați cel puțin o livrare, apoi marcați cursa pregătită.</p></td>
 </tr>
-<tr class="row-even"><td><p>„Selectați cel puțin două curse de unit.”</p></td>
+<tr class="row-even"><td><p>„Cursa nu are șofer, deci nu a fost anunțat nimeni.”</p></td>
+<td><p>Alegeți vehiculul sau șoferul.</p></td>
+</tr>
+<tr class="row-odd"><td><p>„… nu are o adresă de e-mail validă, deci șoferul nu a fost anunțat…”</p></td>
+<td><p>Completați e-mailul pe contactul șoferului, apoi apăsați <strong>Trimite șoferului</strong>. Cursa poate pleca și așa.</p></td>
+</tr>
+<tr class="row-even"><td><p>„… nu a fost anunțat despre această cursă. Folosiți butonul Trimite șoferului.”</p></td>
+<td><p>Apăsați <strong>Trimite șoferului</strong>.</p></td>
+</tr>
+<tr class="row-odd"><td><p>„Selectați cel puțin două curse de unit.”</p></td>
 <td><p>Bifați încă o cursă.</p></td>
 </tr>
-<tr class="row-odd"><td><p>O comandă nouă vine după marcarea cursei</p></td>
+<tr class="row-even"><td><p>O comandă nouă vine după marcarea cursei</p></td>
 <td><p>Livrarea rămâne la <strong>Nealocate</strong>. Trageți-o în cursă.</p></td>
 </tr>
-<tr class="row-even"><td><p>Schimbați <strong>Data planificată</strong> pe o livrare</p></td>
+<tr class="row-odd"><td><p>Schimbați <strong>Data planificată</strong> pe o livrare</p></td>
 <td><p>Livrarea iese din cursă. Dacă este în lot, iese tot lotul.</p></td>
 </tr>
-<tr class="row-odd"><td><p>Anulați o livrare</p></td>
+<tr class="row-even"><td><p>Anulați o livrare</p></td>
 <td><p>Livrarea iese din cursă.</p></td>
 </tr>
-<tr class="row-even"><td><p>Nu vedeți cursele închise sau terminate</p></td>
+<tr class="row-odd"><td><p>Nu vedeți cursele închise sau terminate</p></td>
 <td><p>Scoateți filtrul <strong>Nefinalizate</strong> din lista <strong>Curse</strong>.</p></td>
 </tr>
 </tbody>

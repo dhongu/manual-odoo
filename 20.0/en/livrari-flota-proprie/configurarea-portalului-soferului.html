@@ -907,8 +907,17 @@
 <p>If the field is empty, the person responsible for the batch or for the delivery gets the activity. If they are not set, the person who created the distribution gets it.</p>
 <p><strong>Tip:</strong> complete the field. No user creates the distributions that Odoo opens, so the activity can be lost. Select a person with the role <strong>Distribution Office</strong>, so that they can also correct the result of a stop.</p>
 </section>
+<section id="stabiliti-e-mailul-catre-sofer">
+<span id="5-stabiliți-e-mailul-către-șofer"></span><h2>5. Set the email to the driver<a class="headerlink" href="#stabiliti-e-mailul-catre-sofer" title="Link to this heading">¶</a></h2>
+<p>When the planner sets a distribution to ready, Odoo sends the driver an email with the date, the vehicle and the stops.</p>
+<ul class="simple">
+<li><p>On the contact of the driver, make sure that the email address and the language are correct. The email uses the language of the contact.</p></li>
+<li><p>To send the trips only manually, clear <strong>E-mail to the Driver</strong> in the same settings and save.</p></li>
+</ul>
+<p>The setting is active from the start, for each company.</p>
+</section>
 <section id="verificati-listele-de-motive">
-<span id="5-verificați-listele-de-motive"></span><h2>5. Check the lists of reasons<a class="headerlink" href="#verificati-listele-de-motive" title="Link to this heading">¶</a></h2>
+<span id="6-verificați-listele-de-motive"></span><h2>6. Check the lists of reasons<a class="headerlink" href="#verificati-listele-de-motive" title="Link to this heading">¶</a></h2>
 <p>The driver selects the reason from a list and does not write text.</p>
 <ul class="simple">
 <li><p>Open <strong>Inventory → Configuration → Warehouse Management → Nobody Present Reasons</strong>.</p></li>
@@ -921,7 +930,7 @@
 <p>Odoo has the usual reasons: <strong>Left at the agreed place</strong>, <strong>The location is closed</strong> and <strong>The customer does not answer</strong> for an absent recipient. For a refusal: <strong>Damaged in transport</strong>, <strong>Wrong size</strong>, <strong>Customer absent</strong> and <strong>Site not ready</strong>.</p>
 </section>
 <section id="pregatiti-telefonul-soferului">
-<span id="6-pregătiți-telefonul-șoferului"></span><h2>6. Prepare the phone of the driver<a class="headerlink" href="#pregatiti-telefonul-soferului" title="Link to this heading">¶</a></h2>
+<span id="7-pregătiți-telefonul-șoferului"></span><h2>7. Prepare the phone of the driver<a class="headerlink" href="#pregatiti-telefonul-soferului" title="Link to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Ask the driver to sign in to the portal in the browser of the phone. The driver saves the page as a bookmark.</p></li>
 <li><p>Ask the driver not to use a private tab. In a private tab, the phone does not keep a form that is not sent.</p></li>
@@ -945,7 +954,10 @@
 <tr class="row-odd"><td><p>The driver did not get the invitation</p></td>
 <td><p>Open <strong>Grant portal access</strong> again and click <strong>Re-Invite</strong>.</p></td>
 </tr>
-<tr class="row-even"><td><p>A driver leaves the company</p></td>
+<tr class="row-even"><td><p>The driver did not get the email about the trip</p></td>
+<td><p>Make sure that the address on the contact is correct, then click <strong>Send to Driver</strong> on the distribution.</p></td>
+</tr>
+<tr class="row-odd"><td><p>A driver leaves the company</p></td>
 <td><p>Open <strong>Grant portal access</strong> and click <strong>Revoke Access</strong>.</p></td>
 </tr>
 </tbody>
@@ -1016,8 +1028,9 @@
 <li><a class="reference internal" href="#legati-soferul-de-vehicul">2. Connect the driver to the vehicle</a></li>
 <li><a class="reference internal" href="#stabiliti-dovada-livrarii">3. Set the proof of delivery</a></li>
 <li><a class="reference internal" href="#alegeti-cine-urmareste-refuzurile">4. Select who follows the refusals</a></li>
-<li><a class="reference internal" href="#verificati-listele-de-motive">5. Check the lists of reasons</a></li>
-<li><a class="reference internal" href="#pregatiti-telefonul-soferului">6. Prepare the phone of the driver</a></li>
+<li><a class="reference internal" href="#stabiliti-e-mailul-catre-sofer">5. Set the email to the driver</a></li>
+<li><a class="reference internal" href="#verificati-listele-de-motive">6. Check the lists of reasons</a></li>
+<li><a class="reference internal" href="#pregatiti-telefonul-soferului">7. Prepare the phone of the driver</a></li>
 <li><a class="reference internal" href="#cazuri-speciale">Special cases</a></li>
 </ul>
 </li>
